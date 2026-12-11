@@ -158,16 +158,16 @@ export const lessonContent = {
     title:'Changer les plans en cours de route',
     setting:'Sur un sentier de montagne, après un changement de météo',
     dialogue:[
-     {speaker:'Le voyageur',original:'علاش واقفين هنا؟ واش كاين شي مشكل؟',latin:'3lash waqfin hna? Wash kayn shi moshkil?',fr:'Pourquoi est-ce qu’on s’arrête ici ? Il y a un problème ?'},
-     {speaker:'Le guide',original:'الطريق اللي كنا غاديين منها مسدودة.',latin:'T-triq lli kunna ghadyin menha msduda.',fr:'La route que nous devions prendre est fermée.'},
-     {speaker:'Le voyageur',original:'واش غادي نرجعو للقرية؟',latin:'Wash ghadi nrj3u l-l-qrya?',fr:'Est-ce qu’on va retourner au village ?'},
-     {speaker:'Le guide',original:'لا، نقدروا ندوزوا من طريق أخرى، ولكن غادي تكون طويلة شوية.',latin:'La, nqderu nduzu men triq khra, walakin ghadi tkoun twila shwiya.',fr:'Non, on peut passer par un autre chemin, mais ce sera un peu plus long.'},
-     {speaker:'Le voyageur',original:'شحال غادي نزيدوا فالوقت؟',latin:'Shhal ghadi nzidu f-l-waqt?',fr:'Combien de temps allons-nous ajouter ?'},
-     {speaker:'Le guide',original:'تقريبا ساعة، إلا ما طاحش الشتا كثر.',latin:'Tqriban sa3a, ila ma tahsh sh-shta kter.',fr:'Environ une heure, s’il ne pleut pas davantage.'},
-     {speaker:'Le voyageur',original:'السما ولات كحلة. ما حسنش نوقفو هنا؟',latin:'S-sma wallat kehlla. Ma hsen-sh nwqfu hna?',fr:'Le ciel est devenu sombre. Ne vaudrait-il pas mieux s’arrêter ici ?'},
-     {speaker:'Le guide',original:'عندك الصح، الأحسن نستناو شوية حتى تفوت هاد الشتا.',latin:'3andek s-sahh, l-ahsen nstnaw shwiya hetta tfut had sh-shta.',fr:'Tu as raison, le mieux est d’attendre un peu que cette pluie passe.'},
-     {speaker:'Le voyageur',original:'ما كاينش شي بلاصة نحتميو فيها؟',latin:'Ma kaynsh shi blasa nhtamyu fiha?',fr:'Il n’y a pas un endroit où nous abriter ?'},
-     {speaker:'Le guide',original:'إييه، كاين واحد المأوى قريب من هنا. يلا نمشيو.',latin:'Iyyeh, kayn wahed l-maawa qrib men hna. Yalla nmshiw.',fr:'Si, il y a un abri tout près d’ici. Allons-y.'}
+     {speaker:'Le voyageur',original:'عْلَاشْ وَاقْفِينْ هْنَا؟ وَاشْ كَايْنْ شِي مُشْكِلْ؟',latin:'3lash waqfin hna? Wash kayn shi moshkil?',fr:'Pourquoi est-ce qu’on s’arrête ici ? Il y a un problème ?'},
+     {speaker:'Le guide',original:'الطَّرِيقْ اللِّي كُنَّا غَادْيِينْ مِنْهَا مْسْدُودَة.',latin:'T-triq lli kunna ghadyin menha msduda.',fr:'La route que nous devions prendre est fermée.'},
+     {speaker:'Le voyageur',original:'وَاشْ غَادِي نْرَجْعُو لْلْقَرْيَة؟',latin:'Wash ghadi nrj3u l-l-qrya?',fr:'Est-ce qu’on va retourner au village ?'},
+     {speaker:'Le guide',original:'لَا، نْقْدَرُو نْدُوزُو مِنْ طَرِيقْ خْرَى، وَلَكِنْ غَادِي تْكُونْ طْوِيلَة شْوِيَّة.',latin:'La, nqderu nduzu men triq khra, walakin ghadi tkoun twila shwiya.',fr:'Non, on peut passer par un autre chemin, mais ce sera un peu plus long.'},
+     {speaker:'Le voyageur',original:'شْحَالْ غَادِي نْزِيدُو فْالوَقْتْ؟',latin:'Shhal ghadi nzidu f-l-waqt?',fr:'Combien de temps allons-nous ajouter ?'},
+     {speaker:'Le guide',original:'تْقْرِيبًا سَاعَة، إِلَا مَا طَاحْشْ الشْتَا كْتَرْ.',latin:'Tqriban sa3a, ila ma tahsh sh-shta kter.',fr:'Environ une heure, s’il ne pleut pas davantage.'},
+     {speaker:'Le voyageur',original:'السَّمَا وْلَّاتْ كَحْلَة. مَا حْسَنْشْ نْوَقْفُو هْنَا؟',latin:'S-sma wallat kehlla. Ma hsen-sh nwqfu hna?',fr:'Le ciel est devenu sombre. Ne vaudrait-il pas mieux s’arrêter ici ?'},
+     {speaker:'Le guide',original:'عَنْدَكْ الصَّحّ، الأَحْسَنْ نْسْتَنَّاوْ شْوِيَّة حَتَّى تْفُوتْ هَادْ الشْتَا.',latin:'3andek s-sahh, l-ahsen nstnaw shwiya hetta tfut had sh-shta.',fr:'Tu as raison, le mieux est d’attendre un peu que cette pluie passe.'},
+     {speaker:'Le voyageur',original:'مَا كَايْنْشْ شِي بْلَاصَة نْحْتَامْيُو فِيهَا؟',latin:'Ma kaynsh shi blasa nhtamyu fiha?',fr:'Il n’y a pas un endroit où nous abriter ?'},
+     {speaker:'Le guide',original:'إِيِيهْ، كَايْنْ وَاحْدْ المَأْوَى قْرِيبْ مِنْ هْنَا. يَلَّا نْمْشِيو.',latin:'Iyyeh, kayn wahed l-maawa qrib men hna. Yalla nmshiw.',fr:'Si, il y a un abri tout près d’ici. Allons-y.'}
     ],
     grammar:[
      {title:'Construire une relative avec اللي',example:'الطريق اللي كنا غاديين منها',explanation:'اللي est un pronom relatif invariable, qui signifie « qui », « que » ou « dont » selon la phrase. Il relie ici الطريق à la précision « que nous devions prendre ».'},
@@ -199,16 +199,16 @@ export const lessonContent = {
     title:'Partager un repas chez l’habitant',
     setting:'Le soir, autour d’un tajine dans une maison du village',
     dialogue:[
-     {speaker:'La voyageuse',original:'الله يخليكم على هاد العشا، الريحة كتشهي!',latin:'Allah ykhellikom 3la had l-3sha, r-riha katshhi!',fr:'Merci beaucoup pour ce dîner, l’odeur donne vraiment envie !'},
-     {speaker:'L’hôtesse',original:'بالصحة والراحة. هاد الطاجين طيبناه بالخضرة ديال الجنان.',latin:'B-sseḥḥa w r-raḥa. Had t-tajin tayyebnah b-l-khodra dyal l-jnan.',fr:'Bon appétit ! Nous avons préparé ce tajine avec les légumes du jardin.'},
-     {speaker:'La voyageuse',original:'بنين بزاف! شنو درتو فيه باش جا بهاد المذاق؟',latin:'Bnin bzzaf! Shnu dirtu fih bash ja b-had l-mdhaq?',fr:'C’est délicieux ! Qu’avez-vous mis dedans pour lui donner ce goût ?'},
-     {speaker:'L’hôtesse',original:'زدنا ليه شوية ديال القزبر والسكنجبير والتوابل.',latin:'Zedna lih shwiya dyal l-qezbor w s-skenjbir w t-twabel.',fr:'Nous y avons ajouté un peu de coriandre, de gingembre et des épices.'},
-     {speaker:'La voyageuse',original:'عمري ما كليت طاجين بنين بحال هادا.',latin:'3omri ma klit tajin bnin bhal hada.',fr:'Je n’ai jamais mangé un tajine aussi délicieux.'},
-     {speaker:'L’hôtesse',original:'مرحبا بيك فأي وقت. المرة الجاية نعلموك كيفاش توجديه.',latin:'Marhba bik f-ay waqt. L-marra jaya n3ellmuk kifash twjjedih.',fr:'Tu es la bienvenue quand tu veux. La prochaine fois, nous t’apprendrons à le préparer.'},
-     {speaker:'La voyageuse',original:'بغيت هادشي بصح! واش كتستعملو غير مواد بلادكم؟',latin:'Bghit hadshi b-sseḥḥ! Wash katsta3mlu ghir mawad bladkom?',fr:'J’adorerais ! Est-ce que vous utilisez uniquement des produits de votre région ?'},
-     {speaker:'L’hôtesse',original:'أغلبية الحوايج من هنا، وشي حوايج كنشريوهم من السوق.',latin:'Aghlabiyya l-ḥwayj men hna, w shi ḥwayj kanshriwhom men s-suq.',fr:'La plupart des choses viennent d’ici, et certains produits, nous les achetons au marché.'},
-     {speaker:'La voyageuse',original:'إلا بغيت نعاونكم فغسيل الماعن، فين نقدر نغسلهم؟',latin:'Ila bghit n3awenkom f-ghsil l-ma3en, fin nqder nghselhom?',fr:'Si je veux vous aider à faire la vaisselle, où est-ce que je peux la laver ?'},
-     {speaker:'L’hôtesse',original:'ما تعييش راسك، ارتاحي. ضيافنا عزاز علينا.',latin:'Ma t3iyyish rask, rtahi. Diyafna 3zaz 3lina.',fr:'Ne te donne pas cette peine, repose-toi. Nos invités nous sont chers.'}
+     {speaker:'La voyageuse',original:'اللَّهْ يْخَلِّيكُمْ عَلَى هَادْ العْشَا، الرِّيحَة كَتْشَهِّي!',latin:'Allah ykhellikom 3la had l-3sha, r-riha katshhi!',fr:'Merci beaucoup pour ce dîner, l’odeur donne vraiment envie !'},
+     {speaker:'L’hôtesse',original:'بِالصِّحَّة وَالرَّاحَة. هَادْ الطَّاجِينْ طَيَّبْنَاهْ بِالخْضْرَة دْيَالْ الجْنَانْ.',latin:'B-sseḥḥa w r-raḥa. Had t-tajin tayyebnah b-l-khodra dyal l-jnan.',fr:'Bon appétit ! Nous avons préparé ce tajine avec les légumes du jardin.'},
+     {speaker:'La voyageuse',original:'بْنِينْ بْزَّافْ! شْنُو دْرْتُو فِيهْ بَاشْ جَا بِهَادْ المْذَاقْ؟',latin:'Bnin bzzaf! Shnu dirtu fih bash ja b-had l-mdhaq?',fr:'C’est délicieux ! Qu’avez-vous mis dedans pour lui donner ce goût ?'},
+     {speaker:'L’hôtesse',original:'زَدْنَا لِيهْ شْوِيَّة دْيَالْ القْزْبَرْ وَالسْكَنْجْبِيرْ وَالتَّوَابِلْ.',latin:'Zedna lih shwiya dyal l-qezbor w s-skenjbir w t-twabel.',fr:'Nous y avons ajouté un peu de coriandre, de gingembre et des épices.'},
+     {speaker:'La voyageuse',original:'عُمْرِي مَا كْلِيتْ طَاجِينْ بْنِينْ بْحَالْ هَادَا.',latin:'3omri ma klit tajin bnin bhal hada.',fr:'Je n’ai jamais mangé un tajine aussi délicieux.'},
+     {speaker:'L’hôtesse',original:'مْرَحْبَا بِيكْ فْأَيّ وَقْتْ. المَرَّة الجَايَة نْعَلْمُوكْ كِيفَاشْ تْوَجْدِيهْ.',latin:'Marhba bik f-ay waqt. L-marra jaya n3ellmuk kifash twjjedih.',fr:'Tu es la bienvenue quand tu veux. La prochaine fois, nous t’apprendrons à le préparer.'},
+     {speaker:'La voyageuse',original:'بْغِيتْ هَادْشِي بِالصَّحّ! وَاشْ كَتْسْتَعْمْلُو غِيرْ مَوَادّ بْلَادْكُمْ؟',latin:'Bghit hadshi b-sseḥḥ! Wash katsta3mlu ghir mawad bladkom?',fr:'J’adorerais ! Est-ce que vous utilisez uniquement des produits de votre région ?'},
+     {speaker:'L’hôtesse',original:'أَغْلَبِيَّة الحْوَايْجْ مِنْ هْنَا، وْشِي حْوَايْجْ كَنْشْرِيوهُمْ مِنْ السُّوقْ.',latin:'Aghlabiyya l-ḥwayj men hna, w shi ḥwayj kanshriwhom men s-suq.',fr:'La plupart des choses viennent d’ici, et certains produits, nous les achetons au marché.'},
+     {speaker:'La voyageuse',original:'إِلَا بْغِيتْ نْعَاوْنْكُمْ فْغْسِيلْ المَاعَنْ، فِينْ نْقْدَرْ نْغْسْلْهُمْ؟',latin:'Ila bghit n3awenkom f-ghsil l-ma3en, fin nqder nghselhom?',fr:'Si je veux vous aider à faire la vaisselle, où est-ce que je peux la laver ?'},
+     {speaker:'L’hôtesse',original:'مَا تْعَيِّيشْ رَاسَكْ، رْتَاحِي. ضْيَافْنَا عْزَازْ عَلِينَا.',latin:'Ma t3iyyish rask, rtahi. Diyafna 3zaz 3lina.',fr:'Ne te donne pas cette peine, repose-toi. Nos invités nous sont chers.'}
     ],
     grammar:[
      {title:'Parler d’une expérience jamais vécue avec عمري ما',example:'عمري ما كليت طاجين',explanation:'عمري ما signifie littéralement « de ma vie, jamais ». Avec un verbe au passé, la construction exprime une expérience que l’on n’a jamais vécue.'},
