@@ -5,7 +5,7 @@ export const languages = [
  {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1','A2'],native:'السودانية'},
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն'},
  {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1','A2'],native:'普通话 · Pinyin'},
- {id:'darija',name:'Darija marocain',levels:['A2','B1','B2'],native:'الدارجة المغربية'},
+ {id:'darija',name:'Darija marocain',levels:['A2','B1','B2','C1'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
  {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
@@ -78,9 +78,9 @@ export const lessonContent = {
      {speaker:'Le voyageur',original:'بْغِيتْ نْسَوْلَكْ عَلَى شِي مَسْلَكْ دْيَالْ المْشِي قْرِيبْ مِنْ هْنَا.',latin:'Bghit nsowlek 3la shi maslak dyal l-mshi qrib men hna.',fr:'Je voudrais te demander s’il y a un sentier de randonnée près d’ici.'},
      {speaker:'L’hôte',original:'إِيِيه، كَايْنْ وَاحْدْ المَسْلَكْ كَيْدُوزْ مِنْ وَسْطْ الغَابَة وَكَيْطْلَعْ لْوَاحْدْ القْرْيَة صْغِيرَة.',latin:'Iyyeh, kayn wahed l-maslak kaydouz men west l-ghaba w kaytla3 l-wahed l-qrya sghira.',fr:'Oui, il y a un sentier qui traverse la forêt et monte jusqu’à un petit village.'},
      {speaker:'Le voyageur',original:'شْحَالْ كَيْخْدْ هَادْ المَسْلَكْ؟',latin:'Shhal kaykhed had l-maslak?',fr:'Combien de temps prend ce sentier ?'},
-     {speaker:'L’hôte',original:'تْقْرِيبًا ثْلَاثَة دْيَالْ السَّاعَاتْ، عَلَى حْسَابْ السُّرْعَة دْيَالَكْ.',latin:'Tqriban tlata dyal s-sa3at, 3la hsab s-sor3a dyalek.',fr:'Environ trois heures, selon ton rythme.'},
+     {speaker:'L’hôte',original:'تْقْرِيبًا ثْلَاثَة دْيَالْ السَّاعَاتْ، عَلَى حْسَابْ السُّرْعَة دْيَالَكْ. فْالأَوَّلْ سَاهْلَة، وْمْنْ بَعْدْ كَاتْطْلَعْ شْوِيَّة، وْخَاصَّكْ تْلْبَسْ صْبَاطْ مْرِيحْ.',latin:'Tqriban tlata dyal s-sa3at, 3la hsab s-sor3a dyalek. F-l-awwel sahla, w men ba3d kat-tla3 shwiya, w khassak telbes sbbat mrih.',fr:'Environ trois heures, selon ton rythme. Au début, le sentier est facile ; ensuite, il monte un peu, donc il faut porter des chaussures confortables.'},
      {speaker:'Le voyageur',original:'وَاشْ الطَّرِيقْ صْعِيبَة؟',latin:'Wash t-triq s3iba?',fr:'Est-ce que le chemin est difficile ?'},
-     {speaker:'L’hôte',original:'فْالأَوَّلْ سَاهْلَة، وْمْنْ بَعْدْ كَاتْطْلَعْ شْوِيَّة، وْخَاصَّكْ تْلْبَسْ صْبَاطْ مْرِيحْ.',latin:'F-l-awwel sahla, w men ba3d kat-tla3 shwiya, w khassak telbes sbbat mrih.',fr:'Au début, c’est facile ; ensuite, ça monte un peu, et il faut porter des chaussures confortables.'},
+
      {speaker:'Le voyageur',original:'نْقْدَرْ نْمْشِي بُوحْدِي وَلَّا خَاصْنِي شِي دْلِيلْ؟',latin:'Nqder nmshi b-waḥdi wlla khassni shi dalil?',fr:'Est-ce que je peux y aller seul ou me faut-il un guide ?'},
      {speaker:'L’hôte',original:'الأَحْسَنْ تْمْشِي مْعَ شِي دْلِيلْ، حِيتْ كَايْعْرَفْ المَنْطْقَة مْزْيَانْ.',latin:'L-ahsan tmshi m3a shi dalil, hit kay3ref l-mantaqa mzyan.',fr:'Le mieux, c’est d’y aller avec un guide, car il connaît bien la région.'},
      {speaker:'Le voyageur',original:'مْزْيَانْ. وَاشْ تْقْدَرْ تْعَيَّطْ لِيهْ لِيَّا؟',latin:'Mzyan. Wash tqder t3eyyet lih liya?',fr:'D’accord. Est-ce que tu peux l’appeler pour moi ?'},
@@ -776,6 +776,213 @@ export const lessonContent = {
    }
   }
  },
+  C1: {
+   1: {
+    title:'Négocier une rémunération plus juste pour les producteurs',
+    setting:'Lors d’une réunion d’une coopérative agricole dans le Souss',
+    dialogue:[
+     {speaker:'Le producteur',original:'وَاخَّا المُنْتُوجْ دْيَالْنَا كَيْتْبَاعْ بِثْمَنْ غَالِي فْالمَدِينَة، حْنَا مَا كَيْوْصَلْنَاشْ غِيرْ لْجُزْءْ صْغِيرْ مِنْ دَاكْ المَبْلَغْ.',latin:'Wakha l-montoj dyalna kaytba3 b-tmen ghali f-l-mdina, ḥna ma kaywṣelnash ghir l-juz2 sghir men dak l-mablagh.',fr:'Même si nos produits se vendent cher en ville, nous ne touchons qu’une petite partie de cette somme.'},
+     {speaker:'La présidente',original:'المُشْكِلْ مَا شِي فِي الثَّمَنْ بْحَالُو، وَلَكِنْ فِي السِّلْسِلَة اللِّي كَاتْجْمَعْ بَيْنَ الفَلَّاحْ وَالمُسْتَهْلِكْ.',latin:'L-moshkil mashi f-t-tmen bḥalu, walakin f-s-selsela lli katjme3 bin l-fellaḥ w l-mostehlik.',fr:'Le problème ne tient pas au prix en lui-même, mais à toute la chaîne qui relie le producteur au consommateur.'},
+     {speaker:'Le producteur',original:'إِيوَا، إِلَا بْقِينَا كَنْبِيعُو لِلْوُسَطَاءْ، غَادِي يْبْقَى نَفْسْ الخَلَلْ كَيْتْعَاوْدْ كُلّ عَامْ.',latin:'Iwa, ila bqina kanbi3u l-l-wosṭa2, ghadi ybqa nefs l-khlal kayt3awed kull 3am.',fr:'Alors, si nous continuons à vendre aux intermédiaires, le même déséquilibre se reproduira chaque année.'},
+     {speaker:'La présidente',original:'مَا دَامْ عَنْدْنَا تْعَاوُنِيَّة، نْقَدْرُو نْفَاوْضُو بِاسْمْ الجْمِيعْ، وَلَكِنْ خَاصْنَا نْضْمَنُو الجَوْدَة وَالاسْتِمْرَارِيَّة.',latin:'Ma dam 3andna t3awoniya, nqedru nfawḍu b-ssem l-jmi3, walakin khassna nḍemnu l-jawda w l-istimrariya.',fr:'Puisque nous avons une coopérative, nous pouvons négocier au nom de tous, mais nous devons garantir la qualité et la régularité.'},
+     {speaker:'Le producteur',original:'وَشْ مَعْنَاهَا نْسْتَثْمْرُو فْالتَّخْزِينْ وَالنَّقْلْ؟ حِيتْ هَادْشِي غَادِي يْزِيدْ عَلِينَا المَصَارِيفْ.',latin:'Wash m3naha nstethmru f-t-takhzin w n-naql? Ḥit hadshi ghadi yzid 3lina l-maṣarif.',fr:'Cela veut-il dire investir dans le stockage et le transport ? Car cela augmentera nos dépenses.'},
+     {speaker:'La présidente',original:'صَحِيحْ، وَلَكِنْ مَا شِي ضَرُورِي نْبْدَاوْ بِكُلّشِي دْفْعَة وَاحْدَة؛ نْقَدْرُو نْجَرَّبُو فْمَوْسِمْ وَاحْدْ.',latin:'Ṣaḥiḥ, walakin mashi ḍruri nbdaو b-kullshi def3a waḥda; nqedru njerrbu f-mawsim waḥed.',fr:'C’est vrai, mais nous ne sommes pas obligés de tout lancer d’un seul coup ; nous pouvons faire un essai sur une saison.'},
+     {speaker:'Le producteur',original:'إِلَا دَارْ هَادْ التَّجْرِيبْ نَتِيجَة مْقْبُولَة، كِيفَاشْ غَادِي نْقَسْمُو المَدَاخِيلْ وَالمَسْؤُولِيَّاتْ؟',latin:'Ila dar had t-tjريب natija mqبولa, kifash ghadi nqesmu l-madakhil w l-mas2uliyat?',fr:'Si cette expérimentation donne un résultat satisfaisant, comment répartirons-nous les recettes et les responsabilités ?'},
+     {speaker:'La présidente',original:'نْحَطُّو مِعْيَارْ وَاضِحْ قْبَلْ مَا نْبْدَاوْ، وَكُلّ وَاحْدْ يْعْرَفْ شْنُو عَلِيهْ وَشْنُو لِيهْ.',latin:'Nḥeṭṭu mi3yar waḍeḥ qbel ma nbdaو, w kull waḥed y3ref shنو 3lih w shنو lih.',fr:'Nous fixerons des critères clairs avant de commencer, afin que chacun sache ce qui lui incombe et ce à quoi il a droit.'},
+     {speaker:'Le producteur',original:'بْغِيتْ غِيرْ نْتَأَكْدُو بْلِي القَرَارْ مَا غَادِيشْ يْتَّاخْدْ بْلا مَا نْسْمَعُو لْكُلّ المُنْخَرِطِينْ.',latin:'Bghit ghir nt2ekkdu belli l-qrar ma ghadi-sh yttakhḍ bla ma nsme3u l-kull l-monkhariṭin.',fr:'Je veux simplement m’assurer que la décision ne sera pas prise sans avoir entendu tous les adhérents.'},
+     {speaker:'La présidente',original:'مْتَّافْقَة مْعَاكْ؛ غَادِي نْدِيرُو جَمْعْ عَامّ، وَنْصَوّْتُو عَلَى تْجْرِيبْ مَحْدُودْ قْبَلْ مَا نْوَسَّعُوهْ.',latin:'Mttafqa m3ak; ghadi ndiru jme3 3am, w nṣewwtu 3la tjrib maḥdud qbel ma nwess3uh.',fr:'Je suis d’accord avec vous : nous organiserons une assemblée générale et voterons sur un essai limité avant de l’étendre.'}
+    ],
+    grammar:[
+     {title:'Nuancer une concession avec واخّا…',example:'واخّا المنتوج كيتباع بثمن غالي، حنا ما كيوصلناش الربح',explanation:'واخّا introduit une concession proche de « même si ». La phrase principale présente ensuite le contraste ou la limite.'},
+     {title:'Exprimer une cause déjà admise avec ما دام',example:'ما دام عندنا تعاونية، نقدروا نفاوضو',explanation:'ما دام signifie « puisque / du moment que ». On l’emploie pour présenter un fait comme acquis avant d’en tirer une conséquence.'},
+     {title:'Présenter une alternative progressive avec ماشي ضروري…',example:'ماشي ضروري نبداو بكلشي دفعة وحدة',explanation:'ماشي ضروري signifie « il n’est pas nécessaire de ». Cette tournure permet de contester une obligation supposée et de proposer une approche graduelle.'},
+     {title:'Exprimer une condition préalable avec قبل ما',example:'قبل ما نبداو، نحطّو معيار واضح',explanation:'قبل ما signifie « avant de / avant que ». Il introduit l’action qui doit précéder une autre ; le verbe qui suit reste à la forme non accomplie.'},
+     {title:'Construire une répartition avec شنو عليه وشنو ليه',example:'كل واحد يعرف شنو عليه وشنو ليه',explanation:'Cette paire distingue les obligations de chacun (شنو عليه) et ses droits ou bénéfices (شنو ليه). Elle est utile dans les discussions collectives et professionnelles.'}
+    ],
+    vocabulary:[
+     {term:'السِّلْسِلَة',latin:'s-selsela',meaning:'la chaîne, la filière',kind:'Nom féminin'},
+     {term:'الوُسَطَاء',latin:'l-wosṭa2',meaning:'les intermédiaires',kind:'Nom masculin pluriel'},
+     {term:'التَّخْزِين',latin:'t-takhzin',meaning:'le stockage',kind:'Nom masculin'},
+     {term:'المَصَارِيف',latin:'l-maṣarif',meaning:'les dépenses, les frais',kind:'Nom féminin pluriel'},
+     {term:'المَدَاخِيل',latin:'l-madakhil',meaning:'les recettes, les revenus',kind:'Nom masculin pluriel'},
+     {term:'المَسْؤُولِيَّة',latin:'l-mas2uliya',meaning:'la responsabilité',kind:'Nom féminin'},
+     {term:'مِعْيَار',latin:'mi3yar',meaning:'un critère',kind:'Nom masculin'},
+     {term:'يْفَاوْض',latin:'yfawḍ',meaning:'négocier',kind:'Verbe',forms:'Présent : كيفاوض · Passé : فاوض · Futur : غادي يفاوض'},
+     {term:'يْسْتَثْمَر',latin:'ystethmer',meaning:'investir',kind:'Verbe',forms:'Présent : كيستثمر · Passé : استثمر · Futur : غادي يستثمر'},
+     {term:'يْوَسَّع',latin:'ywessa3',meaning:'élargir, étendre',kind:'Verbe',forms:'Présent : كيوسّع · Passé : وسّع · Futur : غادي يوسّع'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « puisque / du moment que » ?',options:['ما دام','بلا ما','من بعد'],accepted:['ما دام'],explanation:'ما دام introduit une cause considérée comme acquise.'},
+     {type:'text',question:'Complétez : « avant de commencer ».',prompt:'___ ما نبداو',accepted:['قبل'],solution:'قبل',explanation:'قبل ما signifie « avant de ».'},
+     {type:'text',question:'Traduisez « les intermédiaires ».',prompt:'Écrivez en arabe.',accepted:['الوسطاء'],solution:'الوسطاء',explanation:'الوسطاء est le pluriel de وسيط.'},
+     {type:'text',question:'Complétez : « chacun sait ce qui lui incombe ».',prompt:'كل واحد يعرف شنو ___',accepted:['عليه'],solution:'عليه',explanation:'شنو عليه désigne ce qui relève de ses obligations.'}
+    ]
+   },
+   2: {
+    title:'Choisir entre rester au pays et travailler à distance',
+    setting:'Dans un espace de coworking à Agadir',
+    dialogue:[
+     {speaker:'La développeuse',original:'مِنْ نَاحِيَة، الخِدْمَة عَنْ بُعْدْ عْطَاتْنِي الحُرِّيَّة نْعِيشْ فِينْ مَا بْغِيتْ، وَلَكِنْ مَا كَانْتْشْ سَاهْلَة كِيمَا كَنْتْ مُتْصَوَّرَة.',latin:'Men naḥiya, l-khedma 3en b3d 3ṭatni l-ḥorriya n3ish fin ma bghit, walakin ma kantsh sahla kima kont metṣewwra.',fr:'D’un côté, le télétravail m’a donné la liberté de vivre où je le souhaite ; mais cela n’a pas été aussi simple que je l’imaginais.'},
+     {speaker:'Son ami',original:'عْلَاشْ؟ وَاشْ المَشْكِلْ فِي التَّنْظِيمْ وَلَّا فِي العَلَاقَة مْعَ الفَرِيقْ؟',latin:'3lash? Wash l-moshkil f-t-tanẓim wlla f-l-3alaqa m3a l-friq?',fr:'Pourquoi ? Le problème vient-il de l’organisation ou de la relation avec l’équipe ?'},
+     {speaker:'La développeuse',original:'بْجُوجْ، حِيتْ كَيْوَلِّي صْعِيبْ تْفْصَلْ بَيْنْ وَقْتْ الخِدْمَة وَوَقْتْ الرَّاحَة، خُصُوصًا مْلِّي كَيْخْتَالْفُو التَّوَاقِيتْ.',latin:'B-juj, ḥit kaywlli ṣ3ib tfṣel bin waqt l-khedma w waqt r-raḥa, khuṣusan mlli kaykhtalfu t-tawaqit.',fr:'Les deux, car il devient difficile de séparer le temps de travail et celui du repos, surtout lorsque les horaires ne coïncident pas.'},
+     {speaker:'Son ami',original:'مَا دَامْ هَادْ النِّظَامْ غَادِي يْبْقَى، خَاصَّكُمْ تْتَّافْقُو عَلَى سَاعَاتْ كَيْكُونْ فِيهَا الجَمِيعْ مُتَاحْ.',latin:'Ma dam had n-niẓam ghadi ybqa, khasskom ttafequ 3la sa3at kaykun fiha l-jmi3 motaḥ.',fr:'Puisque ce fonctionnement va durer, vous devriez convenir de plages horaires pendant lesquelles tout le monde est disponible.'},
+     {speaker:'La développeuse',original:'جَرَّبْنَا هَادْشِي، وَلَكِنْ كَيْبْقَى دَايْمًا شِي وَاحْدْ كَيْرُدّ عَلَى الرَّسَائِلْ حَتَّى فْاللِّيلْ.',latin:'Jerrbna hadshi, walakin kaybqa dayman shi waḥed kayredd 3la r-rasa2il ḥtta f-l-lil.',fr:'Nous avons essayé, mais il y a toujours quelqu’un qui répond aux messages jusque tard dans la nuit.'},
+     {speaker:'Son ami',original:'هْنَا كَايْبَانْ بْلِي المُشْكِلْ مَا شِي فِي التِّقْنِيَّة، بَلْ فِي التَّوَقُّعَاتْ اللِّي مَا مْتَّافْقِينْشْ عَلِيهَا.',latin:'Hna kayban belli l-moshkil mashi f-t-tiqniya, bel f-t-tawaqqo3at lli ma mttafeqinsh 3liha.',fr:'On voit ici que le problème ne vient pas de la technologie, mais des attentes sur lesquelles vous ne vous êtes pas mis d’accord.'},
+     {speaker:'La développeuse',original:'عَنْدَكْ الحَقّ؛ خَاصْنَا نْحَدُّو وَقْتْ الرَّدّ، وَنْوَضَّحُو بْلِي الرَّدّ الفَوْرِي مَا شِي مَطْلُوبْ فْكُلّ وَقْتْ.',latin:'3andek l-ḥaqq; khassna nḥeddu waqt r-radd, w nwḍḥu belli r-radd l-fawri mashi maṭlub f-kull waqt.',fr:'Tu as raison ; nous devons fixer des délais de réponse et préciser qu’une réponse immédiate n’est pas attendue à toute heure.'},
+     {speaker:'Son ami',original:'وَزِيدْ عَلَى هَادْشِي، اللِّي خْتَارْ يْخْدَمْ مِنْ بْلَاصَة بْعِيدَة مَا خَاصُّوشْ يْبْقَى مَعْزُولْ عَلَى المُسْتَوَى المْهَنِي.',latin:'W zid 3la hadshi, lli khtar ykhdem men blasa b3ida ma khassush ybqa m3zul 3la l-mostaوى l-mihani.',fr:'Et en plus, celui qui choisit de travailler depuis un endroit éloigné ne doit pas être isolé sur le plan professionnel.'},
+     {speaker:'La développeuse',original:'بْالضَّبْطْ؛ التَّوَاصُلْ مَا كَيْتْقَاسْشْ بِعَدَدْ الرَّسَائِلْ، وَلَكِنْ بِوُضُوحْهَا وَبِالوَقْتْ المُنَاسِبْ.',latin:'B-ḍḍebṭ; t-twaṣol ma kaytqassh b-3dad r-rasa2il, walakin b-wuḍuḥha w b-l-waqt l-monaseb.',fr:'Exactement ; la qualité de la communication ne se mesure pas au nombre de messages, mais à leur clarté et au bon moment.'},
+     {speaker:'Son ami',original:'إِلَا قْدَرْتِي تْفْرَضِي هَادْ الحُدُودْ بْوُضُوحْ، غَادِي تْسْتَافْدِي مِنْ الحُرِّيَّة دْيَالْ الخِدْمَة عَنْ بُعْدْ بْلَا مَا تْخَلِّصِي عَلِيهَا مِنْ رَاحْتَكْ.',latin:'Ila qderti tferḍi had l-ḥdud b-wuḍuḥ, ghadi tstafdi men l-ḥorriya dyal l-khedma 3en b3d bla ma tkhlliṣi 3liha men raḥtek.',fr:'Si tu arrives à poser clairement ces limites, tu profiteras de la liberté du télétravail sans la payer au prix de ton repos.'}
+    ],
+    grammar:[
+     {title:'Opposer deux aspects avec من ناحية…',example:'من ناحية، عندي الحرية، ولكن الخدمة ماشي سهلة',explanation:'من ناحية introduit un premier angle d’analyse. Il peut être suivi de ومن ناحية أخرى pour développer le second.'},
+     {title:'Exprimer une difficulté progressive avec كيولي',example:'كيولي صعيب تفصل بين الخدمة والراحة',explanation:'كيولي signifie « devient ». Il sert à décrire une évolution ou un changement d’état.'},
+     {title:'Insister sur une cause persistante avec ما دام',example:'ما دام هاد النظام غادي يبقى',explanation:'La tournure présente une situation durable comme point de départ d’une recommandation ou d’une conclusion.'},
+     {title:'Rectifier une interprétation avec ماشي… بل',example:'المشكل ماشي فالتقنية، بل فالتوقعات',explanation:'ماشي… بل oppose une explication à une autre : « ce n’est pas…, mais… ». C’est utile pour argumenter avec précision.'},
+     {title:'Exprimer un coût indirect avec خلّص على',example:'ما تخلصيش على الحرية من راحتك',explanation:'Dans ce contexte, خلّص على signifie « payer quelque chose au prix de ». La construction permet d’évoquer une conséquence négative indirecte.'}
+    ],
+    vocabulary:[
+     {term:'الخِدْمَة عَنْ بُعْدْ',latin:'l-khedma 3en b3d',meaning:'le télétravail',kind:'Groupe nominal'},
+     {term:'التَّوَاقِيت',latin:'t-tawaqit',meaning:'les horaires',kind:'Nom masculin pluriel'},
+     {term:'التَّوَقُّعَات',latin:'t-tawaqqo3at',meaning:'les attentes',kind:'Nom féminin pluriel'},
+     {term:'التَّوَاصُل',latin:'t-twaṣol',meaning:'la communication',kind:'Nom masculin'},
+     {term:'الحُدُود',latin:'l-ḥdud',meaning:'les limites',kind:'Nom masculin pluriel'},
+     {term:'مَعْزُول',latin:'m3zul',meaning:'isolé',kind:'Adjectif masculin'},
+     {term:'فَوْرِي',latin:'fawri',meaning:'immédiat',kind:'Adjectif masculin'},
+     {term:'يْفْصَل',latin:'yfṣel',meaning:'séparer, distinguer',kind:'Verbe',forms:'Présent : كيفصل · Passé : فصل · Futur : غادي يفصل'},
+     {term:'يْحَدّ',latin:'yḥedd',meaning:'délimiter, fixer une limite',kind:'Verbe',forms:'Présent : كيحدّ · Passé : حدّ · Futur : غادي يحدّ'},
+     {term:'يْسْتَافْد',latin:'ystafed',meaning:'profiter de, bénéficier de',kind:'Verbe',forms:'Présent : كيستافد · Passé : استفاد · Futur : غادي يستافد'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle tournure oppose deux explications ?',options:['ماشي… بل','ما دام','قبل ما'],accepted:['ماشي… بل'],explanation:'ماشي… بل signifie « ce n’est pas…, mais… ».'},
+     {type:'text',question:'Complétez : « les attentes ».',prompt:'___',accepted:['التوقعات'],solution:'التوقعات',explanation:'التوقعات désigne les attentes ou les anticipations.'},
+     {type:'text',question:'Traduisez : « Il devient difficile de séparer les deux. »',prompt:'كيولي صعيب ___ بجوج',accepted:['تفصل'],solution:'تفصل',explanation:'تفصل signifie « séparer / distinguer ».'},
+     {type:'text',question:'Complétez : « puisque ce système va durer ».',prompt:'___ هاد النظام غادي يبقى',accepted:['ما دام'],solution:'ما دام',explanation:'ما دام introduit la situation qui justifie la suite.'}
+    ]
+   },
+   3: {
+    title:'Contester une décision administrative sans rompre le dialogue',
+    setting:'Dans une permanence associative à Casablanca',
+    dialogue:[
+     {speaker:'La responsable',original:'مَا عَنْدْنَاشْ اعْتِرَاضْ عَلَى تْنْظِيمْ المِلَفَّاتْ، وَلَكِنْ كَيْنْ شِي قَرَارَاتْ تْخْدَاتْ بْلَا مَا يْتْسْمَعْ صَوْتْ النَّاسْ المَعْنِيِّينْ.',latin:'Ma 3andnash i3tiraḍ 3la tnḍim l-milaffat, walakin kayn shi qararat tkhdات bla ma ytsme3 ṣot n-nas l-ma3niyyin.',fr:'Nous ne contestons pas le classement des dossiers, mais certaines décisions ont été prises sans que les personnes concernées soient entendues.'},
+     {speaker:'Le médiateur',original:'فَاهْمْ المَلَاحَظَة دْيَالْكُمْ، وَلَكِنْ خَاصْنَا نْفَرْقُو بَيْنْ القَرَارْ فْحَدّ ذَاتُو وَالطَّرِيقَة اللِّي تْبَلَّغْ بِيهَا.',latin:'Fahm l-molaḥaḍa dyalkom, walakin khassna nferqu bin l-qrar f-ḥedd dato w ṭ-ṭriqa lli tblagh biha.',fr:'Je comprends votre remarque, mais il faut distinguer la décision elle-même de la manière dont elle a été communiquée.'},
+     {speaker:'La responsable',original:'مَا دَامْ التَّأْثِيرْ غَادِي يْمَسّْ حَيَاة النَّاسْ، مَا كَافِيشْ نْعْلْنُو عَلَى القَرَارْ؛ خَاصْ حَتَّى نْشَرْحُو المُبَرِّرَاتْ.',latin:'Ma dam t-ta2thir ghadi ymess ḥyat n-nas, ma kafish n3elnu 3la l-qrar; khass ḥtta nshrḥu l-mobarrirat.',fr:'Puisque les conséquences toucheront la vie des gens, annoncer la décision ne suffit pas ; il faut aussi en expliquer les motifs.'},
+     {speaker:'Le médiateur',original:'مْتَّافْقْ، وَمُمْكِنْ نْفْتَحُو بَابْ تَلَقِّي المَلَاحَظَاتْ فْأَجَلْ مَحْدُودْ، بَاشْ مَا يْبْقَاشْ النِّقَاشْ مْفْتُوحْ بْلَا نِهَايَة.',latin:'Mttafeq, w momkin nfteḥu bab telaqqi l-molaḥaḍat f-ajal maḥdud, bash ma ybqash n-niqash meftuḥ bla nihaya.',fr:'Je suis d’accord. Nous pouvons ouvrir une période limitée de recueil des observations, afin que le débat ne reste pas ouvert indéfiniment.'},
+     {speaker:'La responsable',original:'المُهِمّْ هُوَ مَا يْتْفَهْمْشْ هَادْ الأَجَلْ بْحَالْ إِلَا كَانْ شَكْلِيّ، وَالقَرَارْ رَاهْ مْحْسُومْ مِنْ قْبَلْ.',latin:'L-mohimm huwa ma ytfhemsh had l-ajal bḥal ila kan shakli, w l-qrar rah mḥsum men qbel.',fr:'L’essentiel est que ce délai ne soit pas perçu comme une formalité, avec une décision déjà arrêtée à l’avance.'},
+     {speaker:'Le médiateur',original:'عَنْدَكُمْ الحَقّْ تْطْلْبُو هَادْ الضَّمَانْ، وَنْقَدْرُو نْكْتْبُوهْ فْمَحْضَرْ الاجْتِمَاعْ.',latin:'3andkom l-ḥaqq tṭlbu had ḍ-ḍaman, w nqedru nktbuh f-maḥḍer l-ijtima3.',fr:'Vous êtes en droit de demander cette garantie, et nous pouvons l’inscrire dans le compte rendu de la réunion.'},
+     {speaker:'La responsable',original:'إِلَا تْسَجَّلْ هَادْ الالتِزَامْ، غَادِي يْكُونْ عِنْدْنَا أَسَاسْ نْتَابْعُو عَلَى ضَوْئُهْ.',latin:'Ila tsjjel had l-iltizam, ghadi ykun 3andna asas ntab3u 3la ḍو2u.',fr:'Si cet engagement est consigné, nous aurons une base sur laquelle assurer le suivi.'},
+     {speaker:'Le médiateur',original:'وَمِنْ جْهَتْنَا، غَادِي نْوَفْرُو جَوَابْ مُعَلَّلْ عَلَى كُلّ مُلَاحَظَة، مَا شِي غِيرْ قَبُولْ وَلَّا رَفْضْ.',latin:'W men jihtna, ghadi nwferu jawb m3allel 3la kull molaḥaḍa, mashi ghir qبول wlla refḍ.',fr:'De notre côté, nous fournirons une réponse motivée à chaque observation, et pas seulement une acceptation ou un refus.'},
+     {speaker:'La responsable',original:'هَادْشِي غَادِي يْسَاعَدْ عَلَى بْنَاءْ الثِّقَة، حِيتْ النَّاسْ مَا كَيْطْلْبُوشْ دَايْمًا يْتْقْبَلْ رَأْيْهُمْ، وَلَكِنْ يْتْعَامَلْ مْعَاهْ بِجِدِّيَّة.',latin:'Hadshi ghadi ysa3ed 3la bna2 t-tiqa, ḥit n-nas ma kayṭlbush dayman yetqbel ra2yhom, walakin yet3amel m3ah b-jeddiya.',fr:'Cela contribuera à instaurer la confiance : les gens ne demandent pas toujours que leur avis soit retenu, mais qu’il soit pris au sérieux.'},
+     {speaker:'Le médiateur',original:'إِيوَا نْبْدَاوْ بِهَادْ الصِّيَاغَة، وَإِلَا بَانْ شِي خَلَلْ فَالتَّطْبِيقْ نْرَاجْعُوهْ فْالوَقْتْ المُنَاسِبْ.',latin:'Iwa nbdaو b-had ṣṣiyagha, w ila ban shi khalal f-t-taṭbiq nراجعوه f-l-waqt l-monaseb.',fr:'Commençons avec cette formulation ; si un problème apparaît dans son application, nous la réexaminerons au moment opportun.'}
+    ],
+    grammar:[
+     {title:'Exprimer une réserve avec ما عندناش اعتراض على… ولكن',example:'ما عندناش اعتراض على التنظيم، ولكن…',explanation:'Cette formule permet de marquer un accord partiel avant de présenter une objection précise.'},
+     {title:'Dire « il ne suffit pas de… » avec ما كافيش',example:'ما كافيش نعلنو على القرار',explanation:'ما كافيش signifie « cela ne suffit pas ». Il est suivi de l’action jugée insuffisante.'},
+     {title:'Éviter une interprétation avec ما يتفهمش بحال إلا',example:'ما يتفهمش بحال إلا القرار محسوم',explanation:'بحال إلا signifie « comme si ». Avec la négation, la formule sert à prévenir une interprétation indésirable.'},
+     {title:'Exprimer un droit avec عندكم الحق',example:'عندكم الحق تطلبو هاد الضمان',explanation:'عندك الحق / عندكم الحق signifie « tu as / vous avez le droit de ». Le verbe qui suit exprime l’action autorisée ou légitime.'},
+     {title:'Introduire une réponse justifiée avec معلّل',example:'جواب معلّل على كل ملاحظة',explanation:'معلّل signifie « motivé, justifié ». L’adjectif qualifie une réponse qui expose les raisons d’une décision.'}
+    ],
+    vocabulary:[
+     {term:'اعْتِرَاض',latin:'i3tiraḍ',meaning:'objection, opposition',kind:'Nom masculin'},
+     {term:'المُبَرِّرَات',latin:'l-mobarrirat',meaning:'les motifs, les justifications',kind:'Nom féminin pluriel'},
+     {term:'أَجَل',latin:'ajal',meaning:'délai, échéance',kind:'Nom masculin'},
+     {term:'شَكْلِيّ',latin:'shakli',meaning:'formel, de pure forme',kind:'Adjectif'},
+     {term:'مَحْضَر',latin:'maḥḍer',meaning:'procès-verbal, compte rendu',kind:'Nom masculin'},
+     {term:'الْتِزَام',latin:'iltizam',meaning:'engagement',kind:'Nom masculin'},
+     {term:'مُعَلَّل',latin:'m3allel',meaning:'motivé, justifié',kind:'Adjectif'},
+     {term:'يْسَجَّل',latin:'ysjjel',meaning:'être consigné, être enregistré',kind:'Verbe',forms:'Présent : كيتسجّل · Passé : تسجّل · Futur : غادي يتسجّل'},
+     {term:'يْتَابَع',latin:'ytaba3',meaning:'faire l’objet d’un suivi',kind:'Verbe',forms:'Présent : كيتابع · Passé : تابع · Futur : غادي يتابع'},
+     {term:'يْطَبَّق',latin:'yṭebbeq',meaning:'appliquer, mettre en œuvre',kind:'Verbe',forms:'Présent : كيطبّق · Passé : طبّق · Futur : غادي يطبّق'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle formule signifie « cela ne suffit pas » ?',options:['ما كافيش','عندكم الحق','من بعد'],accepted:['ما كافيش'],explanation:'ما كافيش exprime l’insuffisance.'},
+     {type:'text',question:'Complétez : « un délai limité ».',prompt:'أجل ___',accepted:['محدود'],solution:'محدود',explanation:'محدود signifie « limité ».'},
+     {type:'text',question:'Traduisez « compte rendu de réunion ».',prompt:'محضر ___',accepted:['الاجتماع'],solution:'الاجتماع',explanation:'محضر الاجتماع désigne le procès-verbal de la réunion.'},
+     {type:'text',question:'Complétez : « vous avez le droit de demander ».',prompt:'عندكم الحق ___',accepted:['تطلبو'],solution:'تطلبو',explanation:'عندكم الحق est suivi du verbe qui exprime le droit exercé.'}
+    ]
+   },
+   4: {
+    title:'Préserver les archives orales d’un quartier',
+    setting:'Dans une association qui recueille les récits des anciens habitants',
+    dialogue:[
+     {speaker:'L’archiviste',original:'مَا بْغِينَاشْ نْجَمْعُو غِيرْ التَّصَاوَرْ وَالتَّسْجِيلَاتْ؛ بْغِينَا نْحَافْظُو حَتَّى عَلَى السِّيَاقْ اللِّي تْقَالَتْ فِيهْ هَادْ الحْكَايَاتْ.',latin:'Ma bghinash njem3u ghir t-tṣawer w t-tsjilat; bghina nḥafḍu ḥtta 3la s-siyaq lli tqalat fih had l-ḥkayat.',fr:'Nous ne voulons pas seulement collecter des photos et des enregistrements ; nous voulons aussi préserver le contexte dans lequel ces histoires ont été racontées.'},
+     {speaker:'La bénévole',original:'مْعْنَاهَا خَاصْنَا نْكْتْبُو شْكُونْ كَيْهْضَرْ، وَفَاشْ، وَعْلَاشْ اخْتَارْ يْحْكِي هَادْ التَّجْرِبَة؟',latin:'M3naha khassna nktbu shkun kayhḍer, w fash, w 3lash khtar yḥki had t-tjriba?',fr:'Cela signifie qu’il faut noter qui parle, à quel moment et pourquoi cette personne a choisi de raconter cette expérience ?'},
+     {speaker:'L’archiviste',original:'بْالضَّبْطْ، حِيتْ نَفْسْ الرِّوَايَة تْقْدَرْ تْتْفَهْمْ بْطَرِيقَة مُخْتَلِفَة حَسَبْ الظُّرُوفْ اللِّي تْرْوَاتْ فِيهَا.',latin:'B-ḍḍebṭ, ḥit nefs r-riwaya tqder ttfhem b-ṭriqa mkhtalfa ḥseb ḍ-ḍروف lli trwat fiha.',fr:'Exactement, car un même récit peut être compris différemment selon les circonstances dans lesquelles il a été rapporté.'},
+     {speaker:'La bénévole',original:'وَإِلَا كَانْتْ فِيهْ مَعْلُومَاتْ شَخْصِيَّة، وَاشْ نْقَدْرُو نْنْشْرُوهْ كَامْلْ؟',latin:'W ila kant fih ma3lumat shakhsiyya, wash nqedru nnshruwh kamel?',fr:'Et s’il contient des informations personnelles, pouvons-nous le publier dans son intégralité ?'},
+     {speaker:'L’archiviste',original:'مَا شِي بِالضَّرُورَة؛ خَاصْنَا نْطْلْبُو المُوَافَقَة، وَنْحْيِيدُو أَيّ تَفَاصِيلْ تْقْدَرْ تْكْشَفْ هُوِيَّة شِي وَاحْدْ.',latin:'Mashi b-ḍḍarura; khassna nṭlbu l-mwafqa, w nḥiydu ayy tafasil tqder tkshf howiyyet shi waḥed.',fr:'Pas nécessairement : nous devons demander le consentement et retirer tout détail susceptible de révéler l’identité de quelqu’un.'},
+     {speaker:'La bénévole',original:'وَكِيفَاشْ نْتْعَامْلُو مْعَاخْتِلَافْ الرِّوَايَاتْ عَلَى نَفْسْ الحَدَثْ؟',latin:'W kifash nt3amlu m3a khtilaf r-riwayat 3la nefs l-ḥadath?',fr:'Et comment traiter les divergences entre les récits d’un même événement ?'},
+     {speaker:'L’archiviste',original:'مَا خَاصَّنَاشْ نْفَرْضُو رِوَايَة وَاحْدَة بْحَالْ إِلَا كَانَتْ هِيَ الحَقِيقَة الوَحِيدَة؛ نْخَلِّيو كُلّ شَخْصْ يْعَبَّرْ عَلَى التَّجْرِبَة دْيَالُهْ.',latin:'Ma khassnash nferḍu riwaya waḥda bḥal ila kant hiya l-ḥqiqa l-waḥida; nkhليو kull shakhṣ y3abber 3la t-tjriba dyalu.',fr:'Nous ne devons pas imposer un récit unique comme s’il s’agissait de la seule vérité ; laissons chacun exprimer sa propre expérience.'},
+     {speaker:'La bénévole',original:'إِيوَا خَاصْنَا نْوَضَّحُو فَالأَرْشِيفْ بْلِي هَادْ الشَّهَادَاتْ ذَاكِرَة شَخْصِيَّة، مَا شِي تَارِيخْ رَسْمِيّ.',latin:'Iwa khassna nwḍḥu f-l-archive belli had sh-shahadat dakira shakhsiyya, mashi tarik rasmi.',fr:'Il faut donc préciser dans les archives que ces témoignages relèvent de la mémoire personnelle et non de l’histoire officielle.'},
+     {speaker:'L’archiviste',original:'صَحِيحْ، وَنْذَكْرُو حَتَّى شْنُو مَا قْدَرْنَاشْ نْتَأَكْدُو مِنُّو، بَاشْ مَا نْعْطِيوشْ لِلْمَعْلُومَة قِيمَة أَكْثَرْ مِمَّا كَاتْسْتَاهَلْ.',latin:'Ṣaḥiḥ, w ndkru ḥtta shnu ma qdernash nt2ekkdu mno, bash ma n3ṭiush l-lma3luma qima akthar menma katstahal.',fr:'Exactement. Nous indiquerons aussi ce que nous n’avons pas pu vérifier, afin de ne pas accorder à une information plus de valeur qu’elle n’en mérite.'},
+     {speaker:'La bénévole',original:'هَادْ المَنْهَجْ غَادِي يْخَلِّي الأَرْشِيفْ أَمِينْ، وَفْنَفْسْ الوَقْتْ يْحْتَرَمْ النَّاسْ اللِّي شَارْكُو فِيهْ.',latin:'Had l-manhaj ghadi ykhlli l-archive amin, w f-nefs l-waqt yḥtarem n-nas lli sharku fih.',fr:'Cette méthode rendra les archives fiables tout en respectant les personnes qui y ont contribué.'}
+    ],
+    grammar:[
+     {title:'Exprimer une finalité avec ما بغيناش غير… بغينا حتى',example:'ما بغيناش غير نجمعو الصور، بغينا حتى نحافظو على السياق',explanation:'Cette construction dépasse la simple énumération : elle oppose un objectif minimal à un objectif plus complet.'},
+     {title:'Introduire une hypothèse avec إلا كان',example:'إلا كانت فيه معلومات شخصية',explanation:'إلا كان / إلا كانت introduit une condition. L’accord du verbe كان se fait avec le sujet qui suit.'},
+     {title:'Exprimer une possibilité avec تقدر',example:'تفاصيل تقدر تكشف الهوية',explanation:'تقدر signifie « peut / est susceptible de ». La tournure sert à évoquer une conséquence possible sans l’affirmer comme certaine.'},
+     {title:'Éviter une fausse équivalence avec ماشي بحال إلا',example:'ماشي بحال إلا كانت هي الحقيقة الوحيدة',explanation:'بحال إلا signifie « comme si ». La négation permet de rejeter une comparaison ou une interprétation trompeuse.'},
+     {title:'Préciser une limite épistémique avec ما قدرناش نتأكدو',example:'شنو ما قدرناش نتأكدو منو',explanation:'La construction signifie « ce que nous n’avons pas pu vérifier ». Elle permet de distinguer témoignage, interprétation et fait établi.'}
+    ],
+    vocabulary:[
+     {term:'السِّيَاق',latin:'s-siyaq',meaning:'le contexte',kind:'Nom masculin'},
+     {term:'التَّسْجِيلَات',latin:'t-tsjilat',meaning:'les enregistrements',kind:'Nom féminin pluriel'},
+     {term:'المُوَافَقَة',latin:'l-mwafqa',meaning:'le consentement',kind:'Nom féminin'},
+     {term:'الهُوِيَّة',latin:'l-howiyya',meaning:'l’identité',kind:'Nom féminin'},
+     {term:'الشَّهَادَات',latin:'sh-shahadat',meaning:'les témoignages',kind:'Nom féminin pluriel'},
+     {term:'ذَاكِرَة',latin:'dakra',meaning:'mémoire, souvenir',kind:'Nom féminin'},
+     {term:'أَرْشِيف',latin:'archive',meaning:'archives',kind:'Nom masculin'},
+     {term:'يْكْشَف',latin:'ykshf',meaning:'révéler, dévoiler',kind:'Verbe',forms:'Présent : كيكشف · Passé : كشف · Futur : غادي يكشف'},
+     {term:'يْحْتَرَم',latin:'yḥtarem',meaning:'respecter',kind:'Verbe',forms:'Présent : كيحترم · Passé : احترم · Futur : غادي يحترم'},
+     {term:'يْتَأَكْد',latin:'yt2ekked',meaning:'vérifier, s’assurer',kind:'Verbe',forms:'Présent : كيتأكد · Passé : تأكد · Futur : غادي يتأكد'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « pas nécessairement » ?',options:['ماشي بالضرورة','بلا ما','على حساب'],accepted:['ماشي بالضرورة'],explanation:'ماشي بالضرورة signifie « pas nécessairement ».'},
+     {type:'text',question:'Complétez : « demander le consentement ».',prompt:'نطلبو ___',accepted:['الموافقة'],solution:'الموافقة',explanation:'الموافقة signifie « le consentement ».'},
+     {type:'text',question:'Traduisez : « révéler l’identité ».',prompt:'يكشف ___',accepted:['الهوية'],solution:'الهوية',explanation:'يكشف الهوية signifie « révéler l’identité ».'},
+     {type:'text',question:'Complétez : « ce que nous n’avons pas pu vérifier ».',prompt:'شنو ما قدرناش ___ منو',accepted:['نتأكدو'],solution:'نتأكدو',explanation:'نتأكدو من signifie « vérifier / s’assurer de ».'}
+    ]
+   },
+   5: {
+    title:'Repenser les déplacements quotidiens entre ville et périphérie',
+    setting:'Lors d’un atelier citoyen sur les transports à la périphérie de Rabat',
+    dialogue:[
+     {speaker:'L’habitante',original:'المُشْكِلْ مَا بْقَاشْ غِيرْ فْعَدَدْ الطُّوبِيسَاتْ؛ حَتَّى فْالتَّنْسِيقْ بَيْنْ الخُطُوطْ وَالمَوَاعِيدْ.',latin:'L-moshkil ma bqash ghir f-3dad ṭ-ṭubisat; ḥtta f-t-tansiq bin l-khuṭuṭ w l-mawa3id.',fr:'Le problème ne se limite plus au nombre de bus ; il concerne aussi la coordination entre les lignes et les horaires.'},
+     {speaker:'Le responsable',original:'صَحِيحْ، وَإِلَا مَا تْوَافْقَاتْشْ مَوَاعِيدْ الحَافِلَاتْ مَعَ القْطَارْ، المُسَافِرْ غَادِي يْضِيعْ عَلِيهْ الوَقْتْ فْالانْتِظَارْ.',latin:'Ṣaḥiḥ, w ila ma twafqatsh mawa3id l-ḥafilat m3a l-qṭar, l-mosafir ghadi yḍi3 3lih l-waqt f-l-intiḍar.',fr:'C’est vrai ; si les horaires des bus ne correspondent pas à ceux du train, le voyageur perdra du temps à attendre.'},
+     {speaker:'L’habitante',original:'وَزِيدْ عَلَى هَادْشِي، كَايْنِينْ مَنَاطِقْ كَيْوْصَلُوهَا غِيرْ فْوَقْتْ الذُّرْوَة، وَمْنْ بَعْدْ كَيْقَلّ الخِدْمَة.',latin:'W zid 3la hadshi, kaynin manatiq kaywṣluha ghir f-waqt d-dorwa, w men ba3d kayqell l-khedma.',fr:'En outre, certains quartiers ne sont desservis qu’aux heures de pointe, puis le service se raréfie.'},
+     {speaker:'Le responsable',original:'إِلَا بْغِينَا نْشَجَّعُو النَّاسْ يْخَلِّيو الطُّومُوبِيلَاتْ، خَاصْ البَدِيلْ يْكُونْ مَوْثُوقْ وَمَا يْفْرَضْشْ عَلِيهُمْ تْبْدِيلَاتْ كَثِيرَة.',latin:'Ila bghina nshج3u n-nas ykhليو ṭ-ṭomobilat, khass l-bdil ykun mawthuq w ma yferḍsh 3lihom tbḍilat ktira.',fr:'Si nous voulons encourager les gens à laisser leur voiture, l’alternative doit être fiable et ne pas leur imposer trop de correspondances.'},
+     {speaker:'L’habitante',original:'مَا شِي مَعْقُولْ نْطْلْبُو مِنْ وَاحْدْ يْخْتَارْ النَّقْلْ العُمُومِي، وَهُوَ مَا ضَامْنْشْ شْحَالْ غَادِي يْسْتَنَّى.',latin:'Mashi ma3qul nṭlbu men waḥed ykhtar n-naql l-3omumi, w huwa ma ḍamensh shḥal ghadi ystennى.',fr:'Il n’est pas raisonnable de demander à quelqu’un de choisir les transports publics sans qu’il sache combien de temps il devra attendre.'},
+     {speaker:'Le responsable',original:'عْنْدَكْ الحَقّ، وَخَاصْنَا نْعْتَامْدُو مَعْلُومَاتْ مُحَيَّنَة عَلَى التَّأَخُّرَاتْ وَالاكْتِظَاظْ.',latin:'3andek l-ḥaqq, w khassna n3tamdu ma3lumat mḥayyena 3la t-ta2akhkhorat w l-iktiḍaḍ.',fr:'Tu as raison ; nous devons nous appuyer sur des informations actualisées concernant les retards et l’affluence.'},
+     {speaker:'L’habitante',original:'وَاشْ غَادِي تْكُونْ هَادْ المَعْلُومَاتْ مُتَاحَة حَتَّى لْلنَّاسْ اللِّي مَا كَيْسْتَعْمْلُوشْ التَّطْبِيقَاتْ؟',latin:'Wash ghadi tkون had l-ma3lumat motaḥa ḥtta n-nas lli ma kaysta3mlush t-taṭbiqat?',fr:'Ces informations seront-elles aussi accessibles aux personnes qui n’utilisent pas les applications ?'},
+     {speaker:'Le responsable',original:'طَبْعًا، خَاصْنَا نْخَلِّيو حَتَّى الإِعْلَانَاتْ فَالمَحَطَّاتْ وَالرَّقْمْ الهَاتِفِيّ خْدَّامْ.',latin:'Ṭab3an, khassna nkhليو ḥtta l-i3lanat f-l-maḥaṭṭat w r-raqm l-hatifi khddam.',fr:'Bien sûr. Nous devons maintenir les annonces dans les stations et une ligne téléphonique fonctionnelle.'},
+     {speaker:'L’habitante',original:'إِلَا تْجْمَعَاتْ هَادْ المَعْطِيَاتْ، نْقَدْرُو نْقِيسُو وَاشْ التَّحْسِينْ وَصَلْ لْلْمَنَاطِقْ اللِّي كَانَتْ مْهْمَّلَة.',latin:'Ila tjm3at had l-ma3ṭiyat, nqedru nqisu wash t-taḥsin wṣel l-l-manatiq lli kant mhmmla.',fr:'Une fois ces données réunies, nous pourrons mesurer si les améliorations ont atteint les quartiers qui étaient négligés.'},
+     {speaker:'Le responsable',original:'هَادَا هُوَ المَقْصُودْ؛ مَا شِي غِيرْ نْزِيدُو الخُطُوطْ، وَلَكِنْ نْخَلِّيو التَّنَقُّلْ أَسْهَلْ وَأَكْثَرْ عَدَالَة بَيْنْ المَنَاطِقْ.',latin:'Hada huwa l-maqṣud; mashi ghir nzidu l-khuṭuṭ, walakin nkhليو t-tanaqqul ashal w akthar 3adala bin l-manatiq.',fr:'C’est bien l’objectif : il ne s’agit pas seulement d’ajouter des lignes, mais de rendre les déplacements plus simples et plus équitables entre les quartiers.'}
+    ],
+    grammar:[
+     {title:'Élargir un problème avec ما بقاش غير…',example:'المشكل ما بقاش غير فعدد الطوبيسات',explanation:'ما بقاش غير signifie « ne se limite plus à ». La tournure sert à montrer qu’un problème a plusieurs dimensions.'},
+     {title:'Exprimer une conséquence conditionnelle avec إلا ما…ش',example:'إلا ما توافقاتش المواعيد، المسافر غادي يضيع الوقت',explanation:'إلا ما…ش forme une condition négative : « si… ne… pas ». La conséquence est souvent introduite par غادي.'},
+     {title:'Présenter une condition souhaitée avec إلا بغينا',example:'إلا بغينا نشجعو الناس',explanation:'إلا بغينا signifie « si nous voulons ». La forme بغينا exprime la première personne du pluriel au passé, employée ici dans une condition.'},
+     {title:'Exprimer une obligation avec خاص',example:'خاص البديل يكون موثوق',explanation:'خاص suivi d’un sujet et d’un verbe exprime une exigence : « il faut que l’alternative soit fiable ». La forme varie selon le destinataire.'},
+     {title:'Mesurer un résultat avec واش وصل',example:'نقيسو واش التحسين وصل للمناطق',explanation:'واش introduit ici une question indirecte : « mesurer si l’amélioration a atteint… ». La phrase n’attend pas une réponse immédiate de l’interlocuteur.'}
+    ],
+    vocabulary:[
+     {term:'التَّنْسِيق',latin:'t-tansiq',meaning:'la coordination',kind:'Nom masculin'},
+     {term:'الذُّرْوَة',latin:'d-dorwa',meaning:'l’heure de pointe',kind:'Nom féminin'},
+     {term:'البَدِيل',latin:'l-bdil',meaning:'l’alternative',kind:'Nom masculin'},
+     {term:'النَّقْل العُمُومِي',latin:'n-naql l-3omumi',meaning:'les transports publics',kind:'Groupe nominal'},
+     {term:'التَّأَخُّرَات',latin:'t-ta2akhkhorat',meaning:'les retards',kind:'Nom masculin pluriel'},
+     {term:'الاكْتِظَاظ',latin:'l-iktiḍaḍ',meaning:'l’affluence, la surcharge',kind:'Nom masculin'},
+     {term:'مَعْلُومَات مُحَيَّنَة',latin:'ma3lumat mḥayyena',meaning:'des informations actualisées',kind:'Groupe nominal'},
+     {term:'يْعْتَامْد',latin:'y3tam ed',meaning:'s’appuyer sur, se fonder sur',kind:'Verbe',forms:'Présent : كيعتمد · Passé : اعتمد · Futur : غادي يعتمد'},
+     {term:'يْقِيس',latin:'yqis',meaning:'mesurer, évaluer',kind:'Verbe',forms:'Présent : كيقيس · Passé : قاس · Futur : غادي يقيس'},
+     {term:'يْهَمَّل',latin:'yhammel',meaning:'négliger, laisser de côté',kind:'Verbe',forms:'Présent : كيهمّل · Passé : همّل · Futur : غادي يهمّل'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « ne se limite plus à » ?',options:['ما بقاش غير','ما دام','على حساب'],accepted:['ما بقاش غير'],explanation:'ما بقاش غير élargit le problème à d’autres dimensions.'},
+     {type:'text',question:'Complétez : « les transports publics ».',prompt:'النقل ___',accepted:['العمومي'],solution:'العمومي',explanation:'النقل العمومي est l’expression courante pour les transports publics.'},
+     {type:'text',question:'Traduisez : « les retards ».',prompt:'___',accepted:['التأخرات'],solution:'التأخرات',explanation:'التأخرات désigne les retards.'},
+     {type:'text',question:'Complétez la condition négative : « si les horaires ne correspondent pas ».',prompt:'إلا ___ المواعيدش',accepted:['ما توافقات'],solution:'ما توافقاتش',explanation:'La négation conditionnelle se construit avec إلا ما…ش.'}
+    ]
+   }
+  }
  masri: {
   A1: {
    1: {
