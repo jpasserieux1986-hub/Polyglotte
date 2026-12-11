@@ -319,6 +319,7 @@ export const lessonContent = {
      {type:'text',question:'Traduisez : « Je voudrais éviter de rentrer de nuit. »',prompt:'بغيت ___ الرجوع فالليل.',accepted:['نتجنب'],solution:'نتجنب',explanation:'نتجنب signifie « j’évite ». Le préfixe نـ marque ici la première personne du singulier.'},
      {type:'text',question:'Complétez : « au cas où il y aurait un retard »',prompt:'إلا طرا شي ___',accepted:['تأخير'],solution:'تأخير',explanation:'تأخير signifie « retard ». La construction إلا طرا شي… évoque une éventualité.'}
     ]
+    },
    3: {
     title:'Négocier un trajet en grand taxi',
     setting:'À la station de taxis d’un village, un voyageur cherche à rejoindre une vallée voisine',
