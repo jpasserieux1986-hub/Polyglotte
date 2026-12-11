@@ -2926,7 +2926,7 @@ export const lessonContent = {
       {
         "speaker": "Salma",
         "original": "عَشَانْ كِدَه اقْتَرَحْتْ نِسْتَخْدِمْ مُوَرِّدِينْ مَحَلِّيِّينْ فِي جُزْءْ مِنَ الشُّغْلْ.",
-        "latin": "3ashan kida e2taraḥt nestaخدم mawarridin maḥalliyyin fi goz2 min ish-shoghl.",
+        "latin": "3ashan kida e2taraḥt nestaخدمkhدم mawarridin maḥalliyyin fi goz2 min ish-shoghl.",
         "fr": "C’est pourquoi j’ai proposé de recourir à des fournisseurs locaux pour une partie du travail."
       },
       {
@@ -3158,7 +3158,7 @@ export const lessonContent = {
       {
         "speaker": "L’agente",
         "original": "طَبْعًا، هَيِوْصَلَكْ رِسَالَة فِيهَا الرَّقْمْ، وَالمُرَاجَعَة عَادَةً بِتَاخُدْ تَلَاتْ أَيَّامْ شُغْلْ.",
-        "latin": "Ṭab3an, hayewṣalak resala fiha ir-ra2m, wil-moraga3a 3adatan beta5od talat ayyام shoghl.",
+        "latin": "Ṭab3an, hayewṣalak resala fiha ir-ra2m, wil-moraga3a 3adatan betakhod talat ayyam shoghl.",
         "fr": "Bien sûr. Vous recevrez un message avec le numéro ; l’examen prend généralement trois jours ouvrés."
       }
     ],
@@ -3312,12 +3312,12 @@ export const lessonContent = {
       {
         "speaker": "Le voisin",
         "original": "أَنَا فَاهِمْ إِنَّ الصَّوْتْ مُضَايِقْكُمْ، بَسّ أَحْيَانًا بِنِكُونْ لِسَّه صَاحْيِينْ مَعَ ضُيُوفْ.",
-        "latin": "Ana فاهم enn iṣ-ṣot moḍaye2kom, bass aḥyanan benekun lessa ṣaḥyin ma3 ḍyuf.",
+        "latin": "Ana fahim enn iṣ-ṣot moḍaye2kom, bass aḥyanan benekun lessa ṣaḥyin ma3 ḍyuf.",
         "fr": "Je comprends que le bruit vous dérange, mais il nous arrive d’être encore éveillés avec des invités."
       },
       {
         "speaker": "Dina",
-        "original": "مَشْ بَطْلُبْ إِنَّكُمْ مَا تِسْتَقْبَلُوشْ حَدّ، إِنَّمَا نِحَاوِلْ نِحَافِظْ عَلَى وَقْتْ رَاحَة الجِيرَانْ.",
+        "original": "مَشْ بَطْلُبْ إِنَّكُمْ مَا تِسْتَقْبِلُوشْ حَدّ، إِنَّمَا نِحَاوِلْ نِحَافِظْ عَلَى وَقْتْ رَاحَة الجِيرَانْ.",
         "latin": "Mish baṭlob ennekum ma تستقبلوش ḥadd, ennama neḥawel neḥafeẓ 3ala wa2t raḥet ig-giran.",
         "fr": "Je ne vous demande pas de ne recevoir personne ; essayons simplement de respecter le repos des voisins."
       },
@@ -3758,7 +3758,7 @@ export const lessonContent = {
       {
         "speaker": "La responsable",
         "original": "أَيُوَهْ، المَطْلُوبْ إِنَّنَا نِجَرِّبْ النِّظَامْ، مَشْ إِنَّنَا نِلْتَزِمْ بِيهْ مَهْمَا كَانَتْ النَّتِيجَة.",
-        "latin": "Aywa, il-maṭlub ennina negarreb in-neẓam, mish ennina niltزم bih mahma kanet in-natiga.",
+        "latin": "Aywa, il-maṭlub ennina negarreb in-neẓam, mish ennina neltezim bih mahma kanet in-natiga.",
         "fr": "Oui. L’objectif est de tester le système, pas de nous y tenir quel que soit le résultat."
       },
       {
@@ -3853,7 +3853,7 @@ export const lessonContent = {
       },
       {
         "term": "يلتزم بـ",
-        "latin": "yeltزم be",
+        "latin": "yeltezim be",
         "meaning": "s’en tenir à",
         "kind": "Verbe",
         "forms": "Présent : يلتزم بـ · Passé : التزم بـ · Futur : هيلتزم بـ"
