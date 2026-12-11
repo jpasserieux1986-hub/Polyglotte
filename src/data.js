@@ -486,6 +486,48 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « les déchets »',prompt:'___',accepted:['النفايات'],solution:'النفايات',explanation:'النفايات est le pluriel de « déchet ».'}
     ]
    }
+   ,
+   2: {
+    title:'Débattre du partage de l’eau en période de sécheresse',
+    setting:'Lors d’une réunion locale, une agricultrice et un habitant discutent des restrictions d’eau',
+    dialogue:[
+     {speaker:'L’habitant',original:'السَّنَة هَادِي النَّشَافْ طَوَّلْ، وَوْلَّاوْ النَّاسْ كَيْتْخَاصْمُو عَلَى المَا. كِيفَاشْ غَادِي نْقْدَرُو نْتْفَاهْمُو؟',latin:'S-sena hadi n-nshaf ṭawwel, w wllaw n-nas kaytkhaṣmu 3la l-ma. Kifash ghadi nqedru ntfahmu?',fr:'Cette année, la sécheresse dure depuis longtemps et les gens commencent à se disputer pour l’eau. Comment allons-nous réussir à trouver un accord ?'},
+     {speaker:'L’agricultrice',original:'خَاصْنَا نْفَرْقُو بَيْنَ المَاء اللِّي ضْرُورِيّ لِلشُّرْبْ، وَالمَاء اللِّي كَيْتْسْتَعْمَلْ فِي السَّقْي.',latin:'Khaṣṣna nferqu bin l-ma lli ḍruri l-sh-shrb, w l-ma lli kaytste3mel f-s-sqi.',fr:'Il faut distinguer l’eau indispensable à la consommation et celle qui est utilisée pour l’irrigation.'},
+     {speaker:'L’habitant',original:'مْتَّافْقْ مْعَاكْ، وَلَكِنْ بْعْضْ الفَلَّاحَة كَيْقُولُو بْلِي إِلَا نَقَّصُو السَّقْي، المَحْصُولْ غَادِي يْضْعَفْ.',latin:'Mttafeq m3ak, walakin b3ḍ l-fellaḥa kayqulu belli ila nqeṣṣu s-sqi, l-maḥṣul ghadi yḍ3ef.',fr:'Je suis d’accord avec toi, mais certains agriculteurs disent que si l’on réduit l’irrigation, les récoltes vont diminuer.'},
+     {speaker:'L’agricultrice',original:'هَادْ الشِّي مُمْكِنْ، وْلَكِنْ كَايْنِينْ طُرُقْ كَتْقَلَّلْ ضَيَاعْ المَا، بْحَالْ السَّقْي بِالتَّنْقِيطْ.',latin:'Had shi momkin, walakin kaynin ṭruq katqellel ḍya3 l-ma, bḥal s-sqi b-t-tanqiṭ.',fr:'C’est possible, mais il existe des méthodes qui réduisent le gaspillage de l’eau, comme l’irrigation au goutte-à-goutte.'},
+     {speaker:'L’habitant',original:'وَاشْ هَادْ الطَّرِيقَة مَا كَتْكَلَّفْشْ كْتَرْ مِنَ السَّقْي العَادِي؟',latin:'Wash had ṭ-ṭriqa ma katkellefsh kter men s-sqi l-3adi?',fr:'Cette méthode ne coûte-t-elle pas plus cher que l’irrigation habituelle ?'},
+     {speaker:'L’agricultrice',original:'فِي البْدَايَة كَتْحْتَاجْ لِاسْتِثْمَارْ، وَلَكِنْ عَلَى المَدَى البْعِيدْ كَتْوَفَّرْ المَا وَالمَصَارِيفْ.',latin:'F-l-bdaya katḥtaj l-istithmar, walakin 3la l-mada l-b3id katwffer l-ma w l-maṣarif.',fr:'Au départ, elle nécessite un investissement, mais à long terme elle permet d’économiser l’eau et les dépenses.'},
+     {speaker:'L’habitant',original:'إِيوَا، خَاصْنَا نْطْلْبُو مِنَ الجْمَاعَة تْسَاعْدْ الفَلَّاحَة اللِّي مَا عَنْدْهُمْشْ الإِمْكَانِيَّاتْ.',latin:'Iwa, khaṣṣna nṭelbu men l-jma3a tsa3ed l-fellaḥa lli ma 3andhumsh l-imkaniyyat.',fr:'Alors, il faut demander à la commune d’aider les agriculteurs qui n’en ont pas les moyens.'},
+     {speaker:'L’agricultrice',original:'إِلَا تْوَفَّرْ الدَّعْمْ، غَادِي يْقْدَرُو حَتَّى هُمَا يْبَدْلُو الطَّرِيقَة دْيَالْهُمْ، وَمَا غَادِيشْ يْبْقَاوْ مُعْتَمْدِينْ عَلَى السَّقْي الكْثِيرْ.',latin:'Ila twffer d-da3m, ghadi yqedru ḥtta huma ybdlu ṭ-ṭriqa dyalhum, w ma ghadi-sh ybqaw m3tمدin 3la s-sqi l-kthir.',fr:'Si l’aide est disponible, ils pourront eux aussi changer leurs pratiques et ne plus dépendre d’une irrigation abondante.'},
+     {speaker:'L’habitant',original:'وَخَاصْنَا حَتَّى نْرَاقْبُو الآبَارْ، حِيتْ بْعْضْهَا كَيْتْسْتَعْمَلْ بِزَّافْ بْلَا حْسَابْ.',latin:'W khaṣṣna ḥtta nraqbu l-abar, ḥit b3ḍha kaytste3mel bzzaf bla ḥsab.',fr:'Il faut aussi surveiller les puits, car certains sont utilisés excessivement sans contrôle.'},
+     {speaker:'L’agricultrice',original:'صَحِيحْ. إِلَا تْقَاسْمْنَا المَسْؤُولِيَّة وَخْدَمْنَا كَاعْ، نْقْدَرُو نْحَافْظُو عَلَى المَا لِلْيُومْ وَلِلْجِيلْ اللِّي جَاي.',latin:'Ṣeḥiḥ. Ila tqasemna l-mas2uliya w khdemna ka3, nqedru nḥafḍu 3la l-ma l-lyum w l-lil jil lli jay.',fr:'Exactement. Si nous partageons la responsabilité et agissons tous ensemble, nous pourrons préserver l’eau pour aujourd’hui et pour la génération à venir.'}
+    ],
+    grammar:[
+     {title:'Distinguer deux catégories avec بين… و',example:'نفرقو بين الماء الضروري للشرب والماء ديال السقي',explanation:'بين… و permet de mettre en contraste deux éléments : « distinguer entre… et… ». La construction est utile pour organiser une explication.'},
+     {title:'Exprimer une concession avec ولكن',example:'هاد الشي ممكن، ولكن كاينين طرق أخرى',explanation:'ولكن signifie « mais / cependant ». Il permet de reconnaître une idée avant d’introduire une limite ou un contre-argument.'},
+     {title:'Nuancer une durée avec على المدى البعيد',example:'على المدى البعيد كتوفّر الماء',explanation:'على المدى البعيد signifie « à long terme ». À l’inverse, فالبداية situe une conséquence au début d’un processus.'},
+     {title:'Exprimer une condition collective avec إلا',example:'إلا توفّر الدعم، غادي يقدرو يبدلو',explanation:'إلا introduit une condition. La conséquence peut être formulée avec غادي suivi de l’inaccompli.'},
+     {title:'Insister sur une action commune avec كاع',example:'خدمنا كاع',explanation:'كاع signifie ici « tous / ensemble ». Placé après le verbe ou le groupe concerné, il renforce l’idée de participation collective.'}
+    ],
+    vocabulary:[
+     {term:'النَّشَاف',latin:'n-nshaf',meaning:'la sécheresse',kind:'Nom masculin'},
+     {term:'السَّقْي',latin:'s-sqi',meaning:'l’irrigation',kind:'Nom masculin'},
+     {term:'المَحْصُول',latin:'l-maḥṣul',meaning:'la récolte',kind:'Nom masculin'},
+     {term:'ضَيَاع المَا',latin:'ḍya3 l-ma',meaning:'le gaspillage de l’eau',kind:'Groupe nominal masculin'},
+     {term:'التَّنْقِيط',latin:'t-tanqiṭ',meaning:'le goutte-à-goutte',kind:'Nom masculin'},
+     {term:'الاسْتِثْمَار',latin:'l-istithmar',meaning:'l’investissement',kind:'Nom masculin'},
+     {term:'المَسْؤُولِيَّة',latin:'l-mas2uliya',meaning:'la responsabilité',kind:'Nom féminin'},
+     {term:'يْقَلَّل',latin:'yqellel',meaning:'réduire, diminuer',kind:'Verbe',forms:'Présent : كيقلّل · Passé : قلّل · Futur : غادي يقلّل'},
+     {term:'يْوَفَّر',latin:'yweffer',meaning:'économiser, fournir',kind:'Verbe',forms:'Présent : كيوفّر · Passé : وفّر · Futur : غادي يوفّر'},
+     {term:'يْرَاقَب',latin:'yraqeb',meaning:'surveiller, contrôler',kind:'Verbe',forms:'Présent : كيراقب · Passé : راقب · Futur : غادي يراقب'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « à long terme » ?',options:['على المدى البعيد','فالبداية','بلا حساب'],accepted:['على المدى البعيد'],explanation:'على المدى البعيد situe une conséquence dans le long terme.'},
+     {type:'text',question:'Complétez : « distinguer entre l’eau potable et l’eau d’irrigation »',prompt:'نفرقو ___ الماء الضروري للشرب و الماء ديال السقي.',accepted:['بين'],solution:'بين',explanation:'بين introduit le premier terme d’une distinction بين… و.'},
+     {type:'text',question:'Traduisez : « Si l’aide est disponible, ils pourront changer. »',prompt:'إلا ___ الدعم، غادي يقدرو يبدلو.',accepted:['توفّر'],solution:'توفّر',explanation:'إلا introduit la condition : إلا توفّر الدعم.'},
+     {type:'text',question:'Complétez : « la responsabilité »',prompt:'___',accepted:['المسؤولية'],solution:'المسؤولية',explanation:'المسؤولية signifie « la responsabilité ».'}
+    ]
+   }
 
  }
 };
