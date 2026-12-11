@@ -121,3 +121,12 @@
 .marocemoi-trigger{display:inline-flex;align-items:center;border:1px solid #c7b18e;border-radius:4px;background:#fbf8f1;color:#85663e;padding:10px 13px;font:600 11px 'DM Sans';text-decoration:none;white-space:nowrap}
 .marocemoi-trigger:hover{background:#f3eadb;border-color:#ad9166}
 @media(max-width:760px){.marocemoi-trigger{font-size:10px;padding:8px 9px}}
+
+
+/* Ressource vidéo propre à chaque langue */
+.language-video-resource{display:flex;align-items:center;gap:14px;margin:-8px 0 22px;padding:10px 13px;border:1px solid #dce8e7;border-radius:4px;background:#f8fbfa}
+.language-video-resource>span{color:#78908e;font-size:8px;font-weight:700;letter-spacing:1.3px;white-space:nowrap}
+.language-video-resource a{color:#2c7180;font-size:11px;font-weight:600;text-decoration:none}
+.language-video-resource a:hover{text-decoration:underline}
+.language-video-resource a b{font-size:12px}
+@media(max-width:600px){.language-video-resource{align-items:flex-start;flex-direction:column;gap:5px;margin:-4px 0 17px}}
