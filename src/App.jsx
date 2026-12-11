@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { languages, resources, darijaResources, lessonContent } from './data';
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
@@ -16,6 +16,13 @@ const googleTranslateUrl = (languageId, phrase) =>
 
 export default function App(){
  const [languageId,setLanguageId]=useState('darija');
+ const [translateText,setTranslateText]=useState('');
+ const [translateSource,setTranslateSource]=useState('auto');
+ const [translateTarget,setTranslateTarget]=useState('fr');
+ const [isOnline,setIsOnline]=useState(typeof navigator==='undefined'?true:navigator.onLine);
+ useEffect(()=>{const update=()=>setIsOnline(navigator.onLine);window.addEventListener('online',update);window.addEventListener('offline',update);return()=>{window.removeEventListener('online',update);window.removeEventListener('offline',update)}},[]);
+ const translateCodes={fr:'fr',...googleLanguageCodes};
+ const openTranslation=(event)=>{event.preventDefault();if(!translateText.trim())return;const url='https://translate.google.com/?sl='+translateSource+'&tl='+translateCodes[translateTarget]+'&text='+encodeURIComponent(translateText.trim())+'&op=translate';window.open(url,'_blank','noopener,noreferrer')};
  const language=languages.find(x=>x.id===languageId) || languages[0];
  const [level,setLevel]=useState(language.levels[0]);
  const [lesson,setLesson]=useState(1);
@@ -36,6 +43,7 @@ export default function App(){
    <div className="top-actions">{allResources.map(r=><a key={r.label} href={r.url} target="_blank" rel="noreferrer">{r.label}<span>↗</span></a>)}</div>
    <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Ouvrir le menu" aria-expanded={mobileOpen}>☰</button>
   </header>
+  <section className="translation-bar" aria-label="Barre de traduction"><div className="translation-bar-heading"><span>TRADUCTEUR</span><span className={'connection-status '+(isOnline?'online':'offline')}><i/> {isOnline?'EN LIGNE':'HORS CONNEXION'}</span></div><form className="translation-form" onSubmit={openTranslation}><input className="translation-input" aria-label="Texte à traduire" value={translateText} onChange={e=>setTranslateText(e.target.value)} placeholder="Écrivez un mot ou une phrase à traduire…"/><label className="translation-select-wrap"><span>DE</span><select aria-label="Langue source" value={translateSource} onChange={e=>setTranslateSource(e.target.value)}><option value="auto">Détection auto.</option>{languages.map(l=><option key={l.id} value={googleLanguageCodes[l.id]||'auto'}>{l.name}</option>)}</select></label><span className="translation-arrow" aria-hidden="true">→</span><label className="translation-select-wrap"><span>VERS</span><select aria-label="Langue cible" value={translateTarget} onChange={e=>setTranslateTarget(e.target.value)}><option value="fr">Français</option>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></label><button className="translation-submit" type="submit" disabled={!translateText.trim()||!isOnline}>Traduire ↗</button></form>{!isOnline&&<p className="translation-offline-note">La traduction en ligne sera disponible dès le retour du réseau. Vos leçons restent accessibles.</p>}</section>
   <div className="hero-strip"><div className="hero-inner"><div><p className="eyebrow">CARNET DE VOYAGE · CARNET DE LANGUES</p><h1>Le monde s’ouvre<br/><em>quand on parle.</em></h1><p className="hero-copy">Une langue, une rencontre, un nouveau voyage.</p></div><div className="travel-art" aria-hidden="true"><span className="sun">☼</span><span className="mountain m1"></span><span className="mountain m2"></span><span className="road">〰</span><span className="stamp">BON<br/>VOYAGE</span></div></div></div>
   <div className="workspace">
    <aside className={'sidebar '+(mobileOpen?'open':'')}>
