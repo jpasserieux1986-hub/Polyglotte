@@ -118,14 +118,14 @@ export const lessonContent = {
     setting: 'Au souk d’un village de montagne',
     dialogue: [
      {speaker:'La voyageuse',original:'السَّلَامْ عَلِيكْ، بْغِيتْ نْشْرِي شِي خْضْرَة وَفَاكْهَة لْغْدَا.',latin:'S-slam 3lik, bghit nshri shi khodra w fakha l-ghdda.',fr:'Bonjour, je voudrais acheter quelques légumes et des fruits pour demain.'},
-     {speaker:'Le marchand',original:'مْرَحْبَا، عَنْدِي طْمَاطِشْ، خْيَارْ، وَجْزَرْ. شْنُو بْغِيتِي بِالضَّبْطْ؟',latin:'Marhba, 3ndi tmatem, khyar, w jزر. Shنو bghiti b-ddebt?',fr:'Bienvenue ! J’ai des tomates, des concombres et des carottes. Qu’est-ce que tu voudrais exactement ?'},
+     {speaker:'Le marchand',original:'مْرَحْبَا، عَنْدِي طْمَاطِشْ، خْيَارْ، وَجْزَرْ. شْنُو بْغِيتِي بِالضَّبْطْ؟',latin:'Marhba, 3ndi tmatem, khyar, w jazar. Shنو bghiti b-ddebt?',fr:'Bienvenue ! J’ai des tomates, des concombres et des carottes. Qu’est-ce que tu voudrais exactement ?'},
      {speaker:'La voyageuse',original:'عْطِينِي نْصّ كِيلُو دْ الطْمَاطِشْ وَرْبْعْ كِيلُو دْ الخْيَارْ، عَافَاكْ.',latin:'3tini nss kilo d-tmatem w rb3 kilo d-l-khyar, 3afak.',fr:'Donne-moi un demi-kilo de tomates et un quart de kilo de concombres, s’il te plaît.'},
-     {speaker:'Le marchand',original:'حَاضْرْ. وَالفَاكْهَة؟ عَنْدِي بْرْتْقَالْ حْلُو وَتْفَّاحْ.',latin:'Hader. W l-fakha? 3ndi bورتقال hلو w tffah.',fr:'Bien sûr. Et pour les fruits ? J’ai de bonnes oranges sucrées et des pommes.'},
+     {speaker:'Le marchand',original:'حَاضْرْ. وَالفَاكْهَة؟ عَنْدِي بْرْتْقَالْ حْلُو وَتْفَّاحْ.',latin:'Hader. W l-fakha? 3ndi bortqal ḥlou w tffah.',fr:'Bien sûr. Et pour les fruits ? J’ai de bonnes oranges sucrées et des pommes.'},
      {speaker:'La voyageuse',original:'نْخُدْ جُوجْ بْرْتْقَالَاتْ وَثْلَاثَة دْ التْفَّاحَاتْ. وَاشْ هَادْشِي كُلُّو طَازَجْ؟',latin:'Nkhod joj bortqalat w tlata d-tffahat. Wash hadshi kullu tazej?',fr:'Je vais prendre deux oranges et trois pommes. Tout cela est-il frais ?'},
      {speaker:'Le marchand',original:'إِيِيهْ، جَابُوهْ هَادْ الصْبَاحْ مِنْ الضِّيْعَة.',latin:'Iyyeh, jabouh had s-sbah men d-dyi3a.',fr:'Oui, on les a apportés ce matin de la ferme.'},
      {speaker:'La voyageuse',original:'شْحَالْ غَادِي يْجِي الثَّمَنْ دْهَادْشِي كُلُّو؟',latin:'Shhal ghadi yji t-taman d-hadshi kullu?',fr:'Combien est-ce que tout cela va coûter ?'},
-     {speaker:'Le marchand',original:'غَادِي يْجِي سْتِّينْ دْرْهَمْ. نْقْدَرْ نْنْقَصْ لِيكْ شْوِيَّة.',latin:'Ghadi yji sttin derhem. Nqder ننقص lik shwiya.',fr:'Cela fera soixante dirhams. Je peux te faire une petite réduction.'},
-     {speaker:'La voyageuse',original:'إِلَا دِيرْ لِي خَمْسِينْ دْرْهَمْ، نْزِيدْ نْشْرِي عَنْدَكْ شِي مَوْزْ.',latin:'Ila dir li khمسin derhem, nzid nshri 3ndek shi moz.',fr:'Si tu me fais cinquante dirhams, je prendrai aussi quelques bananes chez toi.'},
+     {speaker:'Le marchand',original:'غَادِي يْجِي سْتِّينْ دْرْهَمْ. نْقْدَرْ نْنْقَصْ لِيكْ شْوِيَّة.',latin:'Ghadi yji sttin derhem. Nqder nnqes lik shwiya.',fr:'Cela fera soixante dirhams. Je peux te faire une petite réduction.'},
+     {speaker:'La voyageuse',original:'إِلَا دِيرْ لِي خَمْسِينْ دْرْهَمْ، نْزِيدْ نْشْرِي عَنْدَكْ شِي مَوْزْ.',latin:'Ila dir li khmsin derhem, nzid nshri 3ndek shi moz.',fr:'Si tu me fais cinquante dirhams, je prendrai aussi quelques bananes chez toi.'},
      {speaker:'Le marchand',original:'صَافِي، مْتَّافْقِينْ. تْفَضَّلِي، وَبْالصِّحَّة وَالرَّاحَة!',latin:'Safi, mttafqin. Tfeḍḍli, w b-sseḥḥa w r-raḥa!',fr:'D’accord, marché conclu. Voilà, et bon appétit !'}
     ],
     grammar: [
@@ -140,7 +140,7 @@ export const lessonContent = {
      {term:'فَاكْهَة',latin:'fakha',meaning:'fruits',kind:'Nom féminin collectif'},
      {term:'طْمَاطِش',latin:'tmatem',meaning:'tomates',kind:'Nom féminin pluriel / collectif'},
      {term:'خْيَار',latin:'khyar',meaning:'concombre',kind:'Nom masculin'},
-     {term:'جَزَر',latin:'jزر',meaning:'carotte',kind:'Nom féminin collectif'},
+     {term:'جَزَر',latin:'jazar',meaning:'carotte',kind:'Nom féminin collectif'},
      {term:'بْرْتْقَال',latin:'bortqal',meaning:'orange',kind:'Nom masculin'},
      {term:'تْفَّاح',latin:'tffah',meaning:'pomme',kind:'Nom masculin collectif'},
      {term:'طَازَج',latin:'tazej',meaning:'frais',kind:'Adjectif masculin'},
@@ -151,7 +151,7 @@ export const lessonContent = {
      {type:'choice',question:'Que signifie ربع كيلو ?',options:['Un demi-kilo','Un quart de kilo','Un kilo'],accepted:['Un quart de kilo'],explanation:'ربع signifie « un quart » ; نصّ signifie « la moitié ».'},
      {type:'text',question:'Complétez : « Je voudrais acheter des fruits. »',prompt:'بغيت ___ فاكهة.',accepted:['نشري'],solution:'نشري',explanation:'Après بغيت, on utilise l’inaccompli : بغيت نشري.'},
      {type:'text',question:'Traduisez : « Combien cela va-t-il coûter ? »',prompt:'شحال غادي ___ الثمن؟',accepted:['يجي'],solution:'يجي',explanation:'غادي يجي signifie ici « cela va revenir à / coûter ».'},
-     {type:'text',question:'Dites : « Si tu me fais cinquante dirhams, j’achèterai aussi des bananes. »',prompt:'إلا دير ليا خمسين درهم، ___ نشري عندك شي موز.',accepted:['غادي','غادي نزيد'],solution:'نزيد',explanation:'نزيد نشري signifie « je prendrai aussi / j’ajouterai un achat ». La phrase du dialogue emploie nzid nshri.'}
+     {type:'text',question:'Dites : « Si tu me fais cinquante dirhams, j’achèterai aussi des bananes. »',prompt:'إلا دير ليا خمسين درهم، ___ نشري عندك شي موز.',accepted:['نزيد'],solution:'نزيد',explanation:'نزيد نشري signifie « je prendrai aussi / j’ajouterai un achat ». La phrase du dialogue emploie nzid nshri.'}
     ]
    }
   }
