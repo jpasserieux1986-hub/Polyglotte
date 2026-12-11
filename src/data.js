@@ -2926,7 +2926,7 @@ export const lessonContent = {
       {
         "speaker": "Salma",
         "original": "عَشَانْ كِدَه اقْتَرَحْتْ نِسْتَخْدِمْ مُوَرِّدِينْ مَحَلِّيِّينْ فِي جُزْءْ مِنَ الشُّغْلْ.",
-        "latin": "3ashan kida e2taraḥt nestaخدمkhدم mawarridin maḥalliyyin fi goz2 min ish-shoghl.",
+        "latin": "3ashan kida e2taraḥt nestaخدم mawarridin maḥalliyyin fi goz2 min ish-shoghl",
         "fr": "C’est pourquoi j’ai proposé de recourir à des fournisseurs locaux pour une partie du travail."
       },
       {
@@ -3318,7 +3318,7 @@ export const lessonContent = {
       {
         "speaker": "Dina",
         "original": "مَشْ بَطْلُبْ إِنَّكُمْ مَا تِسْتَقْبِلُوشْ حَدّ، إِنَّمَا نِحَاوِلْ نِحَافِظْ عَلَى وَقْتْ رَاحَة الجِيرَانْ.",
-        "latin": "Mish baṭlob ennekum ma تستقبلوش ḥadd, ennama neḥawel neḥafeẓ 3ala wa2t raḥet ig-giran.",
+        "latin": "Mish baṭlob ennekum ma testa2belush ḥadd, ennama neḥawel neḥafeẓ 3ala wa2t raḥet ig-giran.",
         "fr": "Je ne vous demande pas de ne recevoir personne ; essayons simplement de respecter le repos des voisins."
       },
       {
@@ -3336,7 +3336,7 @@ export const lessonContent = {
       {
         "speaker": "Le voisin",
         "original": "مَفِيشْ مُشْكِلَة. وَإِحْنَا كَمَانْ عِنْدِنَا شَكْوَى مِنْ صَوْتْ البَابْ فِي السُّلَّمْ.",
-        "latin": "Mafish moshkela. We eḥna kaman 3andena شكوى men ṣot il-bab fis-sellem.",
+        "latin": "Mafish moshkela. We eḥna kaman 3andena shekwa men ṣot il-bab fis-sellem.",
         "fr": "Pas de problème. De notre côté, nous avons aussi une plainte concernant le bruit de la porte dans l’escalier."
       },
       {
@@ -3354,7 +3354,7 @@ export const lessonContent = {
       {
         "speaker": "Dina",
         "original": "خَلِّينَا نِكْتُبْ النِّقَاطْ اللِّي اتَّفَقْنَا عَلَيْهَا فِي مَحْضَرْ صَغِيرْ.",
-        "latin": "Khallina nekteb in-no2aṭ illi ettafa2na 3aleha fi maḥḍar ṣoghयyar.",
+        "latin": "Khallina nekteb in-no2aṭ illi ettafa2na 3aleha fi maḥḍar ṣoghayyar.",
         "fr": "Notons les points sur lesquels nous nous sommes mis d’accord dans un petit compte rendu."
       },
       {
@@ -3514,7 +3514,7 @@ export const lessonContent = {
       {
         "speaker": "Youssef",
         "original": "صَحّ، بَسّ المَحَطَّة بَعِيدَة عَنِ الأَحْيَاءْ اللِّي جَنْبِنَا، فَمَشْ كُلّ النَّاسْ قَادْرَة تِسْتَفِيدْ.",
-        "latin": "Ṣaḥḥ, bass il-maḥaṭṭa ba3ida 3an il-aḥya illi ganbena, fa-mish koll in-nas 2adra تستفيد.",
+        "latin": "Ṣaḥḥ, bass il-maḥaṭṭa ba3ida 3an il-aḥya illi ganbena, fa-mish koll in-nas 2adra testefid.",
         "fr": "C’est vrai, mais la station est loin des quartiers voisins, donc tout le monde ne peut pas en profiter."
       },
       {
@@ -3544,7 +3544,7 @@ export const lessonContent = {
       {
         "speaker": "Mona",
         "original": "قَرَأْتْ التَّقْرِيرْ، وَهُوَّ بِيِقُولْ إِنَّ الطَّلَبْ عَلَى الخَطّ هَيِزِيدْ فِي أَوْقَاتْ الذُّرْوَة.",
-        "latin": "2ara2t it-ta2rir, w howwa بيقول enn iṭ-ṭalab 3ala il-khaṭṭ hayizid fi aw2at iz-zorwa.",
+        "latin": "2ara2t it-ta2rir, w howwa beyi2ul enn iṭ-ṭalab 3ala il-khaṭṭ hayizid fi aw2at iz-zorwa.",
         "fr": "J’ai lu le rapport : il indique que la demande augmentera aux heures de pointe."
       },
       {
@@ -3853,7 +3853,7 @@ export const lessonContent = {
       },
       {
         "term": "يلتزم بـ",
-        "latin": "yeltezim be",
+        "latin": "yeltezem be",
         "meaning": "s’en tenir à",
         "kind": "Verbe",
         "forms": "Présent : يلتزم بـ · Passé : التزم بـ · Futur : هيلتزم بـ"
