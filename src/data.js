@@ -528,6 +528,6 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « la responsabilité »',prompt:'___',accepted:['المسؤولية'],solution:'المسؤولية',explanation:'المسؤولية signifie « la responsabilité ».'}
     ]
    }
-
+  }
  }
 };
