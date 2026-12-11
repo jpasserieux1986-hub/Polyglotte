@@ -152,6 +152,87 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « Je voudrais acheter des fruits. »',prompt:'بغيت ___ فاكهة.',accepted:['نشري'],solution:'نشري',explanation:'Après بغيت, on utilise l’inaccompli : بغيت نشري.'},
      {type:'text',question:'Traduisez : « Combien cela va-t-il coûter ? »',prompt:'شحال غادي ___ الثمن؟',accepted:['يجي'],solution:'يجي',explanation:'غادي يجي signifie ici « cela va revenir à / coûter ».'},
      {type:'text',question:'Dites : « Si tu me fais cinquante dirhams, j’achèterai aussi des bananes. »',prompt:'إلا دير ليا خمسين درهم، ___ نشري عندك شي موز.',accepted:['نزيد'],solution:'نزيد',explanation:'نزيد نشري signifie « je prendrai aussi / j’ajouterai un achat ». La phrase du dialogue emploie nzid nshri.'}
+    ],
+   4: {
+    title:'Changer les plans en cours de route',
+    setting:'Sur un sentier de montagne, après un changement de météo',
+    dialogue:[
+     {speaker:'Le voyageur',original:'علاش واقفين هنا؟ واش كاين شي مشكل؟',latin:'3lash waqfin hna? Wash kayn shi moshkil?',fr:'Pourquoi est-ce qu’on s’arrête ici ? Il y a un problème ?'},
+     {speaker:'Le guide',original:'الطريق اللي كنا غاديين منها مسدودة.',latin:'T-triq lli kunna ghadyin menha msduda.',fr:'La route que nous devions prendre est fermée.'},
+     {speaker:'Le voyageur',original:'واش غادي نرجعو للقرية؟',latin:'Wash ghadi nrj3u l-l-qrya?',fr:'Est-ce qu’on va retourner au village ?'},
+     {speaker:'Le guide',original:'لا، نقدروا ندوزوا من طريق أخرى، ولكن غادي تكون طويلة شوية.',latin:'La, nqderu nduzu men triq khra, walakin ghadi tkoun twila shwiya.',fr:'Non, on peut passer par un autre chemin, mais ce sera un peu plus long.'},
+     {speaker:'Le voyageur',original:'شحال غادي نزيدوا فالوقت؟',latin:'Shhal ghadi nzidu f-l-waqt?',fr:'Combien de temps allons-nous ajouter ?'},
+     {speaker:'Le guide',original:'تقريبا ساعة، إلا ما طاحش الشتا كثر.',latin:'Tqriban sa3a, ila ma tahsh sh-shta kter.',fr:'Environ une heure, s’il ne pleut pas davantage.'},
+     {speaker:'Le voyageur',original:'السما ولات كحلة. ما حسنش نكملوا؟',latin:'S-sma wallat kehlla. Ma hsen-sh nkemlu?',fr:'Le ciel est devenu sombre. Ne vaudrait-il pas mieux continuer ?'},
+     {speaker:'Le guide',original:'عندك الصح، الأحسن نستناو شوية حتى تفوت هاد الشتا.',latin:'3andek s-sahh, l-ahsen nstnaw shwiya hetta tfut had sh-shta.',fr:'Tu as raison, le mieux est d’attendre un peu que cette pluie passe.'},
+     {speaker:'Le voyageur',original:'ما كاينش شي بلاصة نحتميو فيها؟',latin:'Ma kaynsh shi blasa nhtamyu fiha?',fr:'Il n’y a pas un endroit où nous abriter ?'},
+     {speaker:'Le guide',original:'إييه، كاين واحد المأوى قريب من هنا. يلا نمشيو.',latin:'Iyyeh, kayn wahed l-maawa qrib men hna. Yalla nmshiw.',fr:'Si, il y a un abri tout près d’ici. Allons-y.'}
+    ],
+    grammar:[
+     {title:'Rapporter un constat avec بان ليا',example:'بان ليا بلي الطريق مسدودة',explanation:'بان ليا signifie « j’ai constaté / il m’est apparu ». بلي introduit l’information constatée : « j’ai vu que… ».'},
+     {title:'Exprimer la capacité avec نقدر',example:'نقدروا ندوزوا',explanation:'نقدروا signifie « nous pouvons ». Il est suivi directement d’un verbe à l’inaccompli, ici ندوزوا (« passer »).'},
+     {title:'Opposer deux idées avec ولكن',example:'ولكن غادي تكون طويلة',explanation:'ولكن signifie « mais ». Il relie deux propositions qui contrastent.'},
+     {title:'Construire une condition négative',example:'إلا ما طاحش الشتا',explanation:'إلا signifie « si ». La négation du verbe se construit avec ما avant et ش après : ما طاحش (« il n’a pas plu »).'},
+     {title:'Faire une suggestion avec الأحسن',example:'الأحسن نستناو شوية',explanation:'الأحسن signifie « le mieux ». Avec un verbe à la première personne du pluriel, on propose une action commune : « le mieux est que nous attendions ».'}
+    ],
+    vocabulary:[
+     {term:'طريق',latin:'triq',meaning:'route, chemin',kind:'Nom féminin'},
+     {term:'مسدودة',latin:'msduda',meaning:'fermée, barrée',kind:'Adjectif féminin'},
+     {term:'القرية',latin:'l-qrya',meaning:'le village',kind:'Nom féminin'},
+     {term:'الوقت',latin:'l-waqt',meaning:'le temps',kind:'Nom masculin'},
+     {term:'الشتا',latin:'sh-shta',meaning:'la pluie',kind:'Nom féminin'},
+     {term:'السما',latin:'s-sma',meaning:'le ciel',kind:'Nom féminin'},
+     {term:'مأوى',latin:'maawa',meaning:'abri, refuge',kind:'Nom masculin'},
+     {term:'يدوز',latin:'ydouz',meaning:'passer, traverser',kind:'Verbe',forms:'Présent : كيدوز · Passé : داز · Futur : غادي يدوز'},
+     {term:'يتسنى',latin:'ystenna',meaning:'attendre',kind:'Verbe',forms:'Présent : كيتسنى · Passé : تسنى · Futur : غادي يتسنى'},
+     {term:'يفوت',latin:'yfut',meaning:'passer (pluie, temps)',kind:'Verbe',forms:'Présent : كيفوت · Passé : فات · Futur : غادي يفوت'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « mais » ?',options:['حيت','ولكن','الأحسن'],accepted:['ولكن'],explanation:'ولكن introduit une opposition.'},
+     {type:'text',question:'Complétez : « Nous pouvons passer par un autre chemin. »',prompt:'نقدروا ___ من طريق أخرى.',accepted:['ندوزوا'],solution:'ندوزوا',explanation:'Après نقدروا, on place le verbe à l’inaccompli : ندوزوا.'},
+     {type:'text',question:'Traduisez : « Le mieux est d’attendre un peu. »',prompt:'الأحسن ___ شوية.',accepted:['نستناو'],solution:'نستناو',explanation:'نستناو est la forme « nous attendons ».'},
+     {type:'text',question:'Complétez : « s’il ne pleut pas davantage »',prompt:'إلا ___ الشتا كثر',accepted:['ما طاحش'],solution:'ما طاحش',explanation:'La négation encadre le verbe : ما…ش.'}
+    ]
+   },
+   5: {
+    title:'Partager un repas chez l’habitant',
+    setting:'Le soir, autour d’un tajine dans une maison du village',
+    dialogue:[
+     {speaker:'La voyageuse',original:'الله يخليكم على هاد العشا، الريحة كتشهي!',latin:'Allah ykhellikom 3la had l-3sha, r-riha katshhi!',fr:'Merci beaucoup pour ce dîner, l’odeur donne vraiment envie !'},
+     {speaker:'L’hôtesse',original:'بالصحة والراحة. هاد الطاجين طيبناه بالخضرة ديال الجنان.',latin:'B-sseḥḥa w r-raḥa. Had t-tajin tayyebnah b-l-khodra dyal l-jnan.',fr:'Bon appétit ! Nous avons préparé ce tajine avec les légumes du jardin.'},
+     {speaker:'La voyageuse',original:'بنين بزاف! شنو درتو فيه باش جا بهاد المذاق؟',latin:'Bnin bzzaf! Shnu dirtu fih bash ja b-had l-mdhaq?',fr:'C’est délicieux ! Qu’avez-vous mis dedans pour lui donner ce goût ?'},
+     {speaker:'L’hôtesse',original:'زدنا ليه شوية ديال القزبر والسكنجبير والتوابل.',latin:'Zedna lih shwiya dyal l-qezbor w s-skenjbir w t-twabel.',fr:'Nous y avons ajouté un peu de coriandre, de gingembre et des épices.'},
+     {speaker:'La voyageuse',original:'عمري ما كليت طاجين بهاد البنان.',latin:'3omri ma klit tajin b-had l-bnan.',fr:'Je n’ai jamais mangé un tajine aussi délicieux.'},
+     {speaker:'L’hôtesse',original:'مرحبا بيك فأي وقت. المرة الجاية نعلموك كيفاش توجديه.',latin:'Marhba bik f-ay waqt. L-marra jaya n3ellmuk kifash twjjedih.',fr:'Tu es la bienvenue quand tu veux. La prochaine fois, nous t’apprendrons à le préparer.'},
+     {speaker:'La voyageuse',original:'بغيت هادشي بصح! واش كتستعملو غير مواد بلادكم؟',latin:'Bghit hadshi b-sseḥḥ! Wash katsta3mlu ghir mawad bladkom?',fr:'J’adorerais ! Est-ce que vous utilisez uniquement des produits de votre région ?'},
+     {speaker:'L’hôtesse',original:'أغلبية الحوايج من هنا، وشي حوايج كنشريوهم من السوق.',latin:'Aghlabiyya l-ḥwayj men hna, w shi ḥwayj kanshriwhom men s-suq.',fr:'La plupart des choses viennent d’ici, et certains produits, nous les achetons au marché.'},
+     {speaker:'La voyageuse',original:'إلا بغيت نعاونكم فغسيل الماعن، فين نلقى الماعن؟',latin:'Ila bghit n3awenkom f-ghsil l-ma3en, fin nlqa l-ma3en?',fr:'Si je veux vous aider à faire la vaisselle, où trouverai-je de quoi la faire ?'},
+     {speaker:'L’hôtesse',original:'ما تعييش راسك، ارتاحي. ضيافنا عزاز علينا.',latin:'Ma t3iyyish rask, rtahi. Diyafna 3zaz 3lina.',fr:'Ne te donne pas cette peine, repose-toi. Nos invités nous sont chers.'}
+    ],
+    grammar:[
+     {title:'Parler d’une expérience jamais vécue avec عمري ما',example:'عمري ما كليت طاجين',explanation:'عمري ما signifie littéralement « de ma vie, jamais ». Avec un verbe au passé, la construction exprime une expérience que l’on n’a jamais vécue.'},
+     {title:'Demander comment faire avec كيفاش',example:'كيفاش توجديه؟',explanation:'كيفاش signifie « comment ». Il se place devant le verbe pour demander la manière de faire.'},
+     {title:'Introduire un but ou un résultat avec باش',example:'باش جا بهاد المذاق',explanation:'باش peut signifier « pour / afin de » et introduire le résultat recherché.'},
+     {title:'Indiquer la provenance avec من',example:'الحوايج من هنا',explanation:'من signifie « de / depuis » : من هنا (« d’ici »), من السوق (« du marché »).'},
+     {title:'Exprimer une condition avec إلا بغيت',example:'إلا بغيت نعاونكم',explanation:'إلا بغيت signifie « si je veux ». بغيت est suivi d’un verbe à l’inaccompli : نعاونكم (« vous aider »).'}
+    ],
+    vocabulary:[
+     {term:'العشا',latin:'l-3sha',meaning:'le dîner',kind:'Nom masculin'},
+     {term:'الطاجين',latin:'t-tajin',meaning:'le tajine',kind:'Nom masculin'},
+     {term:'بنين',latin:'bnin',meaning:'délicieux',kind:'Adjectif'},
+     {term:'القزبر',latin:'l-qezbor',meaning:'la coriandre',kind:'Nom masculin'},
+     {term:'السكنجبير',latin:'s-skenjbir',meaning:'le gingembre',kind:'Nom masculin'},
+     {term:'التوابل',latin:'t-twabel',meaning:'les épices',kind:'Nom féminin pluriel'},
+     {term:'السوق',latin:'s-suq',meaning:'le marché',kind:'Nom masculin'},
+     {term:'يطيب',latin:'ytyeyeb',meaning:'cuisiner, faire cuire',kind:'Verbe',forms:'Présent : كيطيب · Passé : طيّب · Futur : غادي يطيب'},
+     {term:'يعاون',latin:'y3awen',meaning:'aider',kind:'Verbe',forms:'Présent : كيعاون · Passé : عاون · Futur : غادي يعاون'},
+     {term:'يرتاح',latin:'yrtaḥ',meaning:'se reposer',kind:'Verbe',forms:'Présent : كيرتاح · Passé : ارتاح · Futur : غادي يرتاح'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « de ma vie, jamais » ?',options:['عمري ما','فأي وقت','أغلبية'],accepted:['عمري ما'],explanation:'عمري ما introduit une expérience que l’on n’a jamais vécue.'},
+     {type:'text',question:'Complétez : « Comment est-ce que tu le prépares ? »',prompt:'كيفاش ___؟',accepted:['توجديه'],solution:'توجديه',explanation:'كيفاش introduit la question sur la manière ; توجديه s’adresse ici à une femme.'},
+     {type:'text',question:'Traduisez : « Je veux vous aider. »',prompt:'بغيت ___',accepted:['نعاونكم'],solution:'نعاونكم',explanation:'بغيت est suivi de l’inaccompli : نعاونكم.'},
+     {type:'text',question:'Complétez : « Si je veux apprendre… »',prompt:'إلا ___ نتعلم',accepted:['بغيت'],solution:'بغيت',explanation:'إلا بغيت signifie « si je veux ».'}
     ]
    }
   }
