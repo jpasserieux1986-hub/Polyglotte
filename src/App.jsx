@@ -3,6 +3,21 @@ import { languages, resources, lessonContent } from './data';
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
+const languageVideoResources = {
+ german:{label:'Easy German · YouTube',url:'https://www.youtube.com/@EasyGerman'},
+ masri:{label:'Easy Arabic Videos · YouTube',url:'https://www.youtube.com/@EasyArabicVideos'},
+ portuguese:{label:'Portuguese with Leo · YouTube',url:'https://www.youtube.com/@PortugueseWithLeo'},
+ greek:{label:'Easy Greek · YouTube',url:'https://www.youtube.com/@EasyGreekVideos'},
+ dutch:{label:'Russell de Haan · YouTube',url:'https://www.youtube.com/@RusselldeHaan'},
+ georgian:{label:'Apprendre le géorgien · YouTube',url:'https://www.youtube.com/@ApprendreLeGeorgien'},
+ albanian:{label:'Vidéo pour apprendre l’albanais · YouTube',url:'https://www.youtube.com/watch?v=W7wRWgzBu-A'},
+ sudanese:{label:'Learn Sudanese Arabic with Daff · YouTube',url:'https://www.youtube.com/@LearnSudaneseArabicwithDaff'},
+ japanese:{label:'Cours de japonais · YouTube',url:'https://www.youtube.com/watch?v=o22o2URXJAM&t=2957s'},
+ chinese:{label:'Cours de chinois · YouTube',url:'https://www.youtube.com/watch?v=bsxrsBs1Y3U'},
+ armenian:{label:'Rafael Yan · YouTube',url:'https://www.youtube.com/@RafaelYanYoutube/videos'},
+ hebrew:{label:'Hébreu avec Dan · YouTube',url:'https://www.youtube.com/@HebreuavecDan/featured'},
+ pashto:{label:'Apprendre le pachto · YouTube',url:'https://www.youtube.com/@Apprendrelefran%C3%A7aisavecKhan'}
+};
 const googleLanguageCodes = {
  albanian:'sq', german:'de', masri:'ar', sudanese:'ar', armenian:'hy',
  chinese:'zh-CN', darija:'ar', georgian:'ka', greek:'el', hebrew:'he',
@@ -69,6 +84,7 @@ export default function App(){
    <main className="content">
     <div className="breadcrumb">ACCUEIL <span>/</span> {language.name.toUpperCase()} <span>/</span> {level} <span>/</span> LEÇON {lesson}</div>
     <div className="lesson-heading"><div><p className="eyebrow">{content?'IMMERSION · '+content.setting.toUpperCase():'VOTRE PROCHAINE ÉTAPE'}</p><h2>{content?content.title:language.name} <span>{level}</span></h2><p className="muted">Leçon {lesson} · Parcours {level}</p></div><div className="lesson-heading-actions">{languageId==='darija'&&<><button className="darija-translator-trigger" onClick={()=>setDarijaTranslatorOpen(true)}>ترجمة · Traducteur Darija ↗</button><a className="marocemoi-trigger" href="https://www.marocemoi.com/login" target="_blank" rel="noreferrer">Maroc &amp; Moi ↗</a></>}<div className="lesson-number">0{lesson}<small>/ 05</small></div></div></div>
+    {languageVideoResources[languageId]&&<div className="language-video-resource"><span>POUR ALLER PLUS LOIN</span><a href={languageVideoResources[languageId].url} target="_blank" rel="noreferrer">{languageVideoResources[languageId].label} <b>↗</b></a></div>}
     <nav className="tabs" aria-label="Rubriques de la leçon">{[['dialogue','Dialogue'],['grammar','Grammaire'],['vocabulary','Vocabulaire'],['exercise','Exercices']].map(([id,label])=><button key={id} className={tab===id?'active':''} onClick={()=>setTab(id)} aria-current={tab===id?'page':undefined}>{label}</button>)}</nav>
     {tab==='dialogue'&&<section className="paper"><div className="section-kicker">01 — IMMERSION</div><h3>{content?'Une rencontre à l’accueil':'Le dialogue du jour'}</h3>{content?<div className="dialogue-list">{content.dialogue.map((line,index)=><article className="dialogue-line" key={index}><div className="line-meta"><span className="line-number">{String(index+1).padStart(2,'0')}</span><span className="speaker">{line.speaker}</span></div><a className="original-line" href={googleTranslateUrl(languageId,line.original)} target="_blank" rel="noreferrer" lang={googleLanguageCodes[languageId] || 'und'} dir={isArabicScript(languageId)?'rtl':'ltr'} title="Écouter cette phrase sur Google Traduction" aria-label="Écouter la phrase originale sur Google Traduction">{line.original}<span className="audio-link" aria-hidden="true">▶</span></a><p className="transliteration" dir="ltr">{line.latin}</p><p className="french-line">{line.fr}</p></article>)}</div>:<div className="empty-state"><div className="empty-icon">✈</div><h4>Votre prochaine conversation commence ici.</h4><p>Le dialogue de cette leçon sera intégré après rédaction et vérification : exactement 10 répliques, une traduction naturelle et, lorsque nécessaire, une translittération.</p><span className="status-pill">CONTENU EN PRÉPARATION</span></div>}</section>}
     {tab==='grammar'&&<section className="paper"><div className="section-kicker">02 — LES CLÉS DE LA LANGUE</div><h3>Grammaire essentielle</h3>{content?<div className="grammar-list">{content.grammar.map((point,index)=><article className="grammar-point" key={index}><div className="grammar-index">{String(index+1).padStart(2,'0')}</div><div><h4>{point.title}</h4><div className="grammar-example" dir="rtl">{point.example}</div><p>{point.explanation}</p></div></article>)}</div>:<div className="empty-state compact"><div className="empty-icon">✎</div><h4>Cinq points de grammaire par leçon</h4><p>Les explications seront directement liées au dialogue et adaptées à la progression du niveau {level}.</p></div>}</section>}
