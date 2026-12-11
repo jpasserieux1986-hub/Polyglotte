@@ -21,9 +21,7 @@ export const languages = [
  {id:'wolof',name:'Wolof',levels:['A0','A1'],native:'Wolof'}
 ];
 export const resources = [
- {label:'Langues',url:'https://docs.google.com/spreadsheets/d/1lHtY_twsBx0vIEr0q44JXYgIq4MsZYTR9d9b1tjppmI/edit?usp=drive_link'},
- {label:'I Love Languages',url:'https://ilovelanguages.org/'},
- {label:'Maroc & Moi',url:'https://www.marocemoi.com/login'}
+ {label:'I Love Languages',url:'https://ilovelanguages.org/'}
 ];
 export const darijaResources = [
  {label:'Learn Moroccan – Traducteur',url:'https://www.learnmoroccan.com/fr/translator'}
