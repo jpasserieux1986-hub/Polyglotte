@@ -235,6 +235,48 @@ export const lessonContent = {
      {type:'text',question:'Traduisez : « Je veux vous aider. »',prompt:'بغيت ___',accepted:['نعاونكم'],solution:'نعاونكم',explanation:'بغيت est suivi de l’inaccompli : نعاونكم.'},
      {type:'text',question:'Complétez : « Si je veux apprendre… »',prompt:'إلا ___ نتعلم',accepted:['بغيت'],solution:'بغيت',explanation:'إلا بغيت signifie « si je veux ».'}
     ]
+   },
+  B1: {
+   1: {
+    title:'Modifier un itinéraire après un imprévu',
+    setting:'Dans un café de montagne, un voyageur discute avec son guide de la randonnée du lendemain',
+    dialogue:[
+     {speaker:'Le voyageur',original:'بْغِيتْ نْبَدَّلْ شْوِيَّة البْرْنَامَجْ دْيَالْ غْدَا، حِيتْ سْمَعْتْ بْلِي الطَّرِيقْ اللِّي كَاتْدُوزْ مِنْ الوَادْ تْسَدَّاتْ.',latin:'Bghit nbeddel shwiya l-bernamaj dyal ghdda, hit sme3t belli t-triq lli katdouz men l-wad tseddat.',fr:'Je voudrais modifier un peu le programme de demain, parce que j’ai entendu dire que la route qui passe par la vallée a été fermée.'},
+     {speaker:'Le guide',original:'صْحِيحْ، تْسَدَّاتْ البَارْحْ مْنْ بَعْدْ مَا طَاحْتْ الشْتَا بْزَّافْ.',latin:'Sseḥḥ, tseddat l-bareḥ men ba3d ma taḥet sh-shta bzzaf.',fr:'C’est vrai, elle a été fermée hier après les fortes pluies.'},
+     {speaker:'Le voyageur',original:'وَاشْ كَايْنْ شِي طَرِيقْ خْرَى تْوَصَّلْنَا لْلدُّوَّارْ؟',latin:'Wash kayn shi triq khra twesselna l-ddwwar?',fr:'Est-ce qu’il y a un autre chemin qui nous permette d’arriver au village ?'},
+     {speaker:'Le guide',original:'كَايْنَة وَاحْدْ الطَّرِيقْ مِنْ الجْهَة الخْرَى، وَلَكِنْ خَاصَّنَا نْطَلْعُو شْوِيَّة فْالأَوَّلْ.',latin:'Kayna waḥed t-triq men j-jiha l-khra, walakin khassna ntel3u shwiya f-l-awwel.',fr:'Il y en a une autre de l’autre côté, mais il faut d’abord monter un peu.'},
+     {speaker:'Le voyageur',original:'إِلَا خْرَجْنَا مْعَ الثَّمَانْيَة، وَاشْ غَادِي نْوَصْلُو قْبَلْ مَا يْبْدَا السُّوقْ؟',latin:'Ila khrejna m3a t-tmenya, wash ghadi nweslu qbel ma ybda s-suq?',fr:'Si nous partons à huit heures, arriverons-nous avant l’ouverture du marché ?'},
+     {speaker:'Le guide',original:'إِيِيهْ، إِلَا مَا تْعَطَّلْنَاشْ فْالطَّرِيقْ، غَادِي نْوَصْلُو قْبْلْ التَّاسْعَة.',latin:'Iyyeh, ila ma t3ettelناsh f-t-triq, ghadi nweslu qbel t-tas3a.',fr:'Oui, si nous ne sommes pas retardés en chemin, nous arriverons avant neuf heures.'},
+     {speaker:'Le voyageur',original:'مَا عَنْدِيشْ مُشْكِلْ نْمْشِيو شْوِيَّة زْيَادَة، غِيرْ بْغِيتْ نْتَجَنَّبْ الرُّجُوعْ فْاللِّيلْ.',latin:'Ma 3ndish moshkil nmshiw shwiya zyada, ghir bghit ntjennab r-ruju3 f-lil.',fr:'Cela ne me dérange pas de marcher un peu plus ; je voudrais simplement éviter de rentrer de nuit.'},
+     {speaker:'Le guide',original:'عَنْدَكْ الحَقّ. مِنَ الأَحْسَنْ نْبْدَاوْ بْكْرِي، وَنْخَلِّيو وَقْتْ احْتِيَاطِي إِلَا طْرَا شِي تْأْخِيرْ.',latin:'3andek l-ḥeqq. Men l-aḥsen nbdew bekri, w nkhليw waqt iḥtiyati ila ṭra shi t-akhir.',fr:'Tu as raison. Le mieux est de partir tôt et de prévoir une marge au cas où il y aurait du retard.'},
+     {speaker:'Le voyageur',original:'وَإِلَا مَا لْحَقْنَاشْ لْلسُّوقْ، نْقْدَرُو نْزُورُو الدُّوَّارْ وَنْرَجْعُو نْهَارْ آخُرْ.',latin:'W ila ma lheqnash l-s-suq, nqedru nzuru d-dwwar w nrj3u nhar akhor.',fr:'Et si nous n’arrivons pas à temps pour le marché, nous pourrons visiter le village et revenir un autre jour.'},
+     {speaker:'Le guide',original:'مْتَّافْقِينْ. غَادِي نْصِيفْطْ لِيكْ المَسَارْ فْالتِّلِيفُونْ، وَنْتْلَاقَاوْ غْدَا قْدَّامْ البِيسْتْرُو.',latin:'Mttafqin. Ghadi nsifṭ lik l-masar f-t-tilifun, w ntla9aw ghdda qddam l-bistro.',fr:'Entendu. Je vais t’envoyer l’itinéraire sur ton téléphone et nous nous retrouverons demain devant le bistrot.'}
+    ],
+    grammar:[
+     {title:'Rapporter une information avec سمعت بلي',example:'سمعت بلي الطريق تسدات',explanation:'سمعت (« j’ai entendu ») est suivi de بلي (« que ») pour rapporter une information : « j’ai entendu dire que la route a été fermée ». Cette tournure est très courante à l’oral.'},
+     {title:'Construire une relative avec اللي',example:'الطريق اللي كاتدوز من الواد',explanation:'اللي relie un nom à une précision, comme « qui » ou « que » en français. Ici, il introduit l’information qui précise de quelle route on parle.'},
+     {title:'Exprimer une condition future avec إلا',example:'إلا خرجنا مع الثمانية، غادي نوصلو',explanation:'إلا introduit la condition. Le verbe de la condition est souvent au passé en darija, même si l’on parle de demain ; la conséquence peut être au futur avec غادي.'},
+     {title:'Exprimer une réserve avec غير',example:'غير بغيت نتجنب الرجوع فالليل',explanation:'غير signifie ici « seulement / simplement ». Il permet d’ajouter une limite ou une préférence à ce qui vient d’être dit.'},
+     {title:'Prévoir une éventualité avec إلا طرا',example:'إلا طرا شي تأخير',explanation:'طرا signifie « se produire / arriver ». إلا طرا شي… veut dire « s’il se produit quelque chose… » et sert à évoquer une éventualité.'}
+    ],
+    vocabulary:[
+     {term:'البَرْنَامَج',latin:'l-bernamaj',meaning:'le programme',kind:'Nom masculin'},
+     {term:'الوَاد',latin:'l-wad',meaning:'la vallée, le cours d’eau',kind:'Nom masculin'},
+     {term:'الجْهَة',latin:'j-jiha',meaning:'le côté, la direction',kind:'Nom féminin'},
+     {term:'السُّوق',latin:'s-suq',meaning:'le marché',kind:'Nom masculin'},
+     {term:'التَّأْخِير',latin:'t-takhir',meaning:'le retard',kind:'Nom masculin'},
+     {term:'وَقْت احْتِيَاطِي',latin:'waqt iḥtiyati',meaning:'une marge de temps',kind:'Groupe nominal masculin'},
+     {term:'المَسَار',latin:'l-masar',meaning:'l’itinéraire',kind:'Nom masculin'},
+     {term:'يْبَدَّل',latin:'ybeddel',meaning:'modifier, changer',kind:'Verbe',forms:'Présent : كيبدّل · Passé : بدّل · Futur : غادي يبدّل'},
+     {term:'يْتْجَنَّب',latin:'ytjennab',meaning:'éviter',kind:'Verbe',forms:'Présent : كيتجنّب · Passé : تجنّب · Futur : غادي يتجنّب'},
+     {term:'يْصِيفْط',latin:'ysifṭ',meaning:'envoyer',kind:'Verbe',forms:'Présent : كيسيفط · Passé : صيفط · Futur : غادي يصيفط'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression introduit une information rapportée ?',options:['سمعت بلي','من الأحسن','غير'],accepted:['سمعت بلي'],explanation:'سمعت بلي signifie « j’ai entendu dire que… ».'},
+     {type:'text',question:'Complétez : « Si nous partons à huit heures… »',prompt:'إلا ___ مع الثمانية',accepted:['خرجنا'],solution:'خرجنا',explanation:'Après إلا, la condition est ici formulée au passé : إلا خرجنا.'},
+     {type:'text',question:'Traduisez : « Je voudrais éviter de rentrer de nuit. »',prompt:'بغيت ___ الرجوع فالليل.',accepted:['نتجنب'],solution:'نتجنب',explanation:'نتجنب signifie « j’évite ». Le préfixe نـ marque ici la première personne du singulier.'},
+     {type:'text',question:'Complétez : « au cas où il y aurait un retard »',prompt:'إلا طرا شي ___',accepted:['تأخير'],solution:'تأخير',explanation:'تأخير signifie « retard ». La construction إلا طرا شي… évoque une éventualité.'}
+    ]
    }
   }
  }
