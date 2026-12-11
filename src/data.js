@@ -443,6 +443,49 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « sans payer davantage »',prompt:'بلا ما ___ كتر',accepted:['تخلص'],solution:'تخلص',explanation:'بلا ما est suivi du verbe à l’inaccompli : تخلص.'}
     ]
    },
-  }
+  },
+  B2: {
+   1: {
+    title:'Discuter du tourisme responsable dans un village',
+    setting:'Dans un café, une habitante et un voyageur échangent sur les effets du tourisme dans la région',
+    dialogue:[
+     {speaker:'Le voyageur',original:'وَاشْ كَايْنْ شِي مَشْرُوعْ فْالقَرْيَة كَيْحَاوَلْ يْطَوَّرْ السِّيَاحَة وْفْنَفْسْ الوَقْتْ يْحَافَظْ عَلَى الطَّبِيعَة؟',latin:'Wash kayn shi mashru3 f-l-qrya kayḥawel yṭewwer s-siyaḥa w f-nefs l-waqt yḥafeḍ 3la ṭ-ṭbi3a?',fr:'Y a-t-il un projet dans le village qui cherche à développer le tourisme tout en préservant la nature ?'},
+     {speaker:'L’habitante',original:'إِيِيهْ، بْدَاوْ شِي شْبَابْ كَيْنَظَّمُو جَوْلَاتْ مَعَ مُرْشِدِينْ مِنْ هْنَا، بَاشْ المَدْخُولْ يْبْقَى فْالمَنْطِقَة.',latin:'Iyyeh, bdaw shi shbab kayneḍḍmu jawlat m3a murshedin men hna, bash l-medkhul ybqa f-l-menṭiqa.',fr:'Oui, des jeunes ont commencé à organiser des excursions avec des guides du coin, afin que les revenus restent dans la région.'},
+     {speaker:'Le voyageur',original:'هَادْ الفِكْرَة زْوِينَة، وَلَكِنْ كَيْفَاشْ كَيْضْمَنُو بْلِي الزُّوَّارْ مَا يْخَلِّيوشْ النُّفَايَاتْ فْالمَسَالِكْ؟',latin:'Had l-fekra zwina, walakin kifash kayḍemnu belli z-zuwwar ma ykhelliwsh n-nifayat f-l-masalik?',fr:'C’est une bonne idée, mais comment s’assurent-ils que les visiteurs ne laissent pas de déchets sur les sentiers ?'},
+     {speaker:'L’habitante',original:'مِنْ جْهَة، كَيْوَعِّيو النَّاسْ قْبَلْ مَا يْبْدَاوْ الجَوْلَة، وَمِنْ جْهَة خْرَى كَيْجْمَعُو النُّفَايَاتْ اللِّي كَيْلْقَاوْهَا فْالطَّرِيقْ.',latin:'Men jiha, kayw3يو n-nas qbel ma ybdaw l-jawla, w men jiha khra kayjme3u n-nifayat lli kaylqawha f-t-triq.',fr:'D’un côté, ils sensibilisent les gens avant le départ ; de l’autre, ils ramassent les déchets qu’ils trouvent sur le chemin.'},
+     {speaker:'Le voyageur',original:'وَاشْ كَيْفَرْضُو شِي قَوَاعِدْ عَلَى المَجْمُوعَاتْ، مْثَلًا عَدَدْ مُعَيَّنْ دْيَالْ الزُّوَّارْ فْكُلّ جَوْلَة؟',latin:'Wash kayferḍu shi qawa3ed 3la l-majmu3at, methlan 3adad m3ayyen dyal z-zuwwar f-kull jawla?',fr:'Imposent-ils certaines règles aux groupes, par exemple un nombre limité de visiteurs par excursion ?'},
+     {speaker:'L’habitante',original:'بْعْضْ المَسَالِكْ فِيهَا حَدّ أَقْصَى، حِيتْ إِلَا كَثْرُو النَّاسْ كَيْتْضَرَّرْ الغْطَاء النَّبَاتِي.',latin:'B3ḍ l-masalik fiha ḥedd aqṣa, ḥit ila kethru n-nas kaytḍerrer l-ghṭa n-nabati.',fr:'Certains sentiers ont une limite maximale, car si les visiteurs sont trop nombreux, la couverture végétale est endommagée.'},
+     {speaker:'Le voyageur',original:'فْهَمْتْ. وَمِنْ نَاحِيَة أُخْرَى، وَاشْ هَادْ النَّشَاطْ كَيْخَلَّقْ فُرَصْ خِدْمَة لِلشَّبَابْ؟',latin:'Fhemt. W men naḥiya okhra, wash had n-nshaṭ kaykhelleq foras khidma l-sh-shbab?',fr:'Je comprends. Et par ailleurs, cette activité crée-t-elle des possibilités d’emploi pour les jeunes ?'},
+     {speaker:'L’habitante',original:'بْالطَّبْعْ، مَا شِي غِيرْ فِي الإِرْشَادْ، بَلْ حَتَّى فْالنَّقْلْ وَالطَّبْخْ وَبَيْعْ المُنْتَجَاتْ المَحَلِّيَّة.',latin:'B-ṭṭeb3, mashi ghir f-l-irshad, bel ḥtta f-n-naql w ṭ-ṭbkh w be3 l-montajat l-maḥalliya.',fr:'Bien sûr, pas seulement dans le guidage, mais aussi dans le transport, la cuisine et la vente de produits locaux.'},
+     {speaker:'Le voyageur',original:'إِيوَا، إِلَا تْوَسَّعْ هَادْ المَشْرُوعْ، خَاصُّهْ يْبْقَى مُرْتَبِطْ بِاحْتِيَاجَاتْ السَّاكْنَة، مَا شِي غِيرْ بِرَغْبَاتْ السِّيَاحْ.',latin:'Iwa, ila twesse3 had l-mashru3, khassu ybqa mرتبط b-iḥtiyajat s-sakna, mashi ghir b-rghbat s-siyyaḥ.',fr:'Alors, si ce projet se développe, il doit rester lié aux besoins des habitants, et pas seulement aux envies des touristes.'},
+     {speaker:'L’habitante',original:'هَادْشِي هُوَ الهَدَفْ. كُلَّمَا كَانْ التَّوَازُنْ مْحْفُوظْ، كُلَّمَا قْدَرْنَا نْسْتَافْدُو مِنْ السِّيَاحَة بْلَا مَا نْخْسْرُو الخْصَائِصْ دْيَالْ المَنْطِقَة.',latin:'Hadshi huwa l-hadaf. Kullama kan t-tawazun mḥfuḍ, kullama qderna nstafdu men s-siyaḥa bla ma nkhsru l-khaṣa2iṣ dyal l-menṭiqa.',fr:'C’est bien l’objectif. Plus l’équilibre est préservé, plus nous pouvons profiter du tourisme sans perdre les particularités de la région.'}
+    ],
+    grammar:[
+     {title:'Exprimer deux actions simultanées avec وفنفس الوقت',example:'يطور السياحة وفنفس الوقت يحافظ على الطبيعة',explanation:'وفنفس الوقت signifie « tout en même temps ». Cette tournure permet d’associer deux objectifs qui doivent être poursuivis simultanément.'},
+     {title:'Organiser une argumentation avec من جهة… ومن جهة أخرى',example:'من جهة كيوعيو الناس، ومن جهة أخرى كيجمعو النفايات',explanation:'Cette paire signifie « d’un côté… de l’autre ». Elle permet de présenter deux aspects complémentaires d’une même question.'},
+     {title:'Exprimer une limite avec حد أقصى',example:'عدد معين ديال الزوار',explanation:'حد أقصى signifie « limite maximale ». On peut l’utiliser pour parler d’une quantité autorisée ou d’un seuil à ne pas dépasser.'},
+     {title:'Renforcer une énumération avec ماشي غير… بل حتى',example:'ماشي غير فالإرشاد، بل حتى فالنقل',explanation:'ماشي غير… بل حتى signifie « non seulement… mais aussi ». Cette structure sert à élargir une idée ou à ajouter un élément important.'},
+     {title:'Construire une corrélation avec كلما… كلما',example:'كلما كان التوازن محفوظ، كلما قدرنا نستافدو',explanation:'كلما… كلما exprime une relation proportionnelle : « plus… plus… ». Le verbe reste dans une forme adaptée au contexte, souvent au passé ou à l’inaccompli.'}
+    ],
+    vocabulary:[
+     {term:'السِّيَاحَة',latin:'s-siyaḥa',meaning:'le tourisme',kind:'Nom féminin'},
+     {term:'المَدْخُول',latin:'l-medkhul',meaning:'le revenu',kind:'Nom masculin'},
+     {term:'النُّفَايَات',latin:'n-nifayat',meaning:'les déchets',kind:'Nom féminin pluriel'},
+     {term:'المَسَالِك',latin:'l-masalik',meaning:'les sentiers',kind:'Nom masculin pluriel'},
+     {term:'الغِطَاء النَّبَاتِي',latin:'l-ghṭa n-nabati',meaning:'la couverture végétale',kind:'Groupe nominal masculin'},
+     {term:'فُرَص الخِدْمَة',latin:'foras l-khidma',meaning:'les possibilités d’emploi',kind:'Groupe nominal féminin pluriel'},
+     {term:'التَّوَازُن',latin:'t-tawazun',meaning:'l’équilibre',kind:'Nom masculin'},
+     {term:'يْحَافَظ',latin:'yḥafeḍ',meaning:'préserver, conserver',kind:'Verbe',forms:'Présent : كيحافظ · Passé : حافظ · Futur : غادي يحافظ'},
+     {term:'يْوَعِّي',latin:'yw3i',meaning:'sensibiliser, informer',kind:'Verbe',forms:'Présent : كيوعّي · Passé : وعّى · Futur : غادي يوعّي'},
+     {term:'يْتْضَرَّر',latin:'ytḍerrer',meaning:'être endommagé, subir des dégâts',kind:'Verbe',forms:'Présent : كيتضرّر · Passé : تضرّر · Futur : غادي يتضرّر'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle structure signifie « non seulement… mais aussi » ?',options:['ماشي غير… بل حتى','من جهة… ومن جهة أخرى','كلما… كلما'],accepted:['ماشي غير… بل حتى'],explanation:'ماشي غير… بل حتى permet d’ajouter un deuxième élément à une première idée.'},
+     {type:'text',question:'Complétez : « D’un côté… de l’autre… »',prompt:'___ كيوعيو الناس، و___ كيجمعو النفايات.',accepted:['من جهة','من جهة أخرى'],solution:'من جهة / من جهة أخرى',explanation:'La paire من جهة… ومن جهة أخرى structure deux aspects d’un raisonnement.'},
+     {type:'text',question:'Traduisez : « Plus l’équilibre est préservé, plus nous en profitons. »',prompt:'___ كان التوازن محفوظ، ___ قدرنا نستافدو.',accepted:['كلما','كلما'],solution:'كلما / كلما',explanation:'كلما… كلما exprime une corrélation proportionnelle : plus… plus….'},
+     {type:'text',question:'Complétez : « les déchets »',prompt:'___',accepted:['النفايات'],solution:'النفايات',explanation:'النفايات est le pluriel de « déchet ».'}
+    ]
+   }
+
  }
 };
