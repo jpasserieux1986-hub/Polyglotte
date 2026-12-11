@@ -36,8 +36,8 @@ export const lessonContent = {
     title: 'Arriver dans une maison d’hôtes',
     setting: 'À l’accueil d’une maison d’hôtes dans le Haut Atlas',
     dialogue: [
-     {speaker:'Le voyageur',original:'السَّلَامُ عَلَيْكُمْ، وَاشْ عَنْدْكُمْ شِي غْرْفَة خَاوْيَة لْجُوجْ لْيَالِي؟',latin:'S-slam 3likom, wash 3andkom shi ghorfa khawya l-joj lyali?',fr:'Bonjour, avez-vous une chambre libre pour deux nuits ?'},
-     {speaker:'La réceptionniste',original:'وَعَلَيْكُمُ السَّلَام، مْرَحْبَا بِيك. إِيِيه، عَنْدْنَا غْرْفَة فِيهَا جُوجْ دْيَالْ السَّرَايْر.',latin:'Wa 3likom s-slam, marhba bik. Iyyeh, 3andna ghorfa fiha joj dyal s-srayr.',fr:'Bonjour, bienvenue. Oui, nous avons une chambre avec deux lits.'},
+     {speaker:'Le voyageur',original:'السَّلَامُ عَلَيْكُمْ، وَاشْ عَنْدْكُمْ شِي غْرْفَة خَاوْيَة لْيُومَيْنْ؟',latin:'S-slam 3likom, wash 3andkom shi ghorfa khawya l-yōmēn?',fr:'Bonjour, avez-vous une chambre libre pour deux nuits ?'},
+     {speaker:'La réceptionniste',original:'وَعَلَيْكُمُ السَّلَام، مْرَحْبَا بِيك. إِيِيه، عَنْدْنَا غْرْفَة فِيهَا فْرَاشْ.',latin:'Wa 3likom s-slam, marhba bik. Iyyeh, 3andna ghorfa fiha frash.',fr:'Bonjour, bienvenue. Oui, nous avons une chambre avec deux lits.'},
      {speaker:'Le voyageur',original:'وَاشْ مُمْكِنْ نْشُوفْ الغْرْفَة قْبَلْ مَا نْحْجَزْ؟',latin:'Wash momkin nshuf l-ghorfa qbel ma nhjez?',fr:'Est-ce que je peux voir la chambre avant de réserver ?'},
      {speaker:'La réceptionniste',original:'طْبَعًا، تْفَضَّلْ مْعَايَا، رَاهْ فَالطَّابَقْ الفُوقَانِي.',latin:'Tbe3an, tfaddel m3aya, rah f-t-tabq l-fouqani.',fr:'Bien sûr, suivez-moi, elle est à l’étage.'},
      {speaker:'Le voyageur',original:'وَاشْ الحَمَّامْ دَاخِلْ الغْرْفَة وَلَّا مُشْتَرَكْ؟',latin:'Wash l-hmmam dakhel l-ghorfa wlla moshtarak?',fr:'La salle de bains est-elle dans la chambre ou partagée ?'},
