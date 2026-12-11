@@ -2505,8 +2505,8 @@ export const lessonContent = {
       },
       {
         "speaker": "Nour",
-        "original": "إِزَّايْ؟ هِيَّ كَاتْبَة إِنَّ مَصْدَرْ رَسْمِيّ أَكَّدَ الخَبَرْ.",
-        "latin": "Izzay? Heyya katba in maṣdar rasmi akked il-khabar.",
+        "original": "إِزَّايْ؟ مَكْتُوبْ فِي البُوسْتْ إِنَّ مَصْدَرْ رَسْمِيّ أَكَّدَ الخَبَرْ.",
+        "latin": "Izzay? Maktub fil-post in maṣdar rasmi akked il-khabar.",
         "fr": "Comment ça ? Elle écrit que l’information a été confirmée par une source officielle."
       },
       {
@@ -2696,8 +2696,8 @@ export const lessonContent = {
     "dialogue": [
       {
         "speaker": "Mariam",
-        "original": "إِحْنَا عَايْزِينْ نِنَظَّمْ يَوْمْ تَطَوُّعْ يَوْمَ السَّبْتْ.",
-        "latin": "Eḥna 3ayzin nenaẓẓem yom taṭawwo3 yom is-sabt.",
+        "original": "إِحْنَا عَايْزِينْ نِنَظَّمْ يَوْمْ تَطَوُّعِيّ يَوْمَ السَّبْتْ.",
+        "latin": "Eḥna 3ayzin nenaẓẓem yom taṭawwo3i yom is-sabt.",
         "fr": "Nous voulons organiser une journée de bénévolat samedi."
       },
       {
@@ -2732,8 +2732,8 @@ export const lessonContent = {
       },
       {
         "speaker": "Mariam",
-        "original": "مُمْكِنْ نِطْلُبْهَا مِنَ الجَمْعِيَّة اللِّي تَعَاوَنْتْ مَعَاهَا السَّنَة اللِّي فَاتَتْ.",
-        "latin": "Momkin niṭlobha men il-gam3eyya illi ta3awent ma3aha is-sana illi fatet.",
+        "original": "مُمْكِنْ نِطْلُبْهُمْ مِنَ الجَمْعِيَّة اللِّي تَعَاوَنْتْ مَعَاهَا السَّنَة اللِّي فَاتَتْ.",
+        "latin": "Momkin niṭlobhom men il-gam3eyya illi ta3awent ma3aha is-sana illi fatet.",
         "fr": "Nous pouvons les demander à l’association avec laquelle j’ai collaboré l’année dernière."
       },
       {
