@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { languages, resources, darijaResources, lessonContent } from './data';
 
-const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
+const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
 export default function App(){
  const [languageId,setLanguageId]=useState('darija');
