@@ -1885,13 +1885,13 @@ export const lessonContent = {
     "dialogue": [
       {
         "speaker": "La voyageuse",
-        "original": "مَعْلِشْ، الشَّنْطَة بِتَاعْتِي مَا طِلْعَتْشْ عَلَى السَّيَّارَة.",
-        "latin": "Ma3lesh, ish-shanṭa beta3ti ma ṭil3etsh 3ala is-sayyara.",
+        "original": "مَعْلِشْ، الشَّنْطَة بِتَاعْتِي مَا طِلْعَتْشْ عَلَى السِّيرْ.",
+        "latin": "Ma3lesh, ish-shanṭa beta3ti ma ṭil3etsh 3ala is-seir.",
         "fr": "Excusez-moi, ma valise n’est pas arrivée sur le tapis."
       },
       {
         "speaker": "L’employé",
-        "original": "مُمْكِنْ تِوَصِّفِيهَا لِي؟",
+        "original": "مُمْكِنْ تِوْصِفِيهَا لِي؟",
         "latin": "Momkin tewaṣṣifiha li?",
         "fr": "Pouvez-vous me la décrire ?"
       },
@@ -1910,7 +1910,7 @@ export const lessonContent = {
       {
         "speaker": "La voyageuse",
         "original": "فِيهَا هَدُومِي وَشَاحِنْ المَوْبَايِلْ، بَسّ مَفِيشْ أَوْرَاقْ مُهِمَّة.",
-        "latin": "Fiha هدومي w shaḥen il-mobayel, bass mafish awra2 mohemma.",
+        "latin": "Fiha hodumi w shaḥen il-mobayel, bass mafish awra2 mohemma.",
         "fr": "Il y a mes vêtements et le chargeur du téléphone, mais aucun document important."
       },
       {
@@ -1939,8 +1939,8 @@ export const lessonContent = {
       },
       {
         "speaker": "L’employé",
-        "original": "دِي رَقْمَة البَلَاغْ. هَنِكَلِّمِكْ أَوَّلْ مَا يِبْقَى فِيهْ جَدِيدْ.",
-        "latin": "Di ra2met il-balagh. Hanikallemik awwel ma yeb2a fiih gedid.",
+        "original": "دَهْ رَقْمُ البَلَاغْ. هَنِكَلِّمِكْ أَوَّلْ مَا يِبْقَى فِيهْ جَدِيدْ.",
+        "latin": "Da ra2m il-balagh. Hanikallemik awwel ma yeb2a fiih gedid.",
         "fr": "Voici le numéro du dossier. Nous vous appellerons dès qu’il y aura du nouveau."
       }
     ],
@@ -1979,8 +1979,8 @@ export const lessonContent = {
         "kind": "Nom féminin"
       },
       {
-        "term": "سَيَّارَة الأَمْتِعَة",
-        "latin": "sayyaret il-amti3a",
+        "term": "سِير الأَمْتِعَة",
+        "latin": "seir il-amti3a",
         "meaning": "le tapis à bagages",
         "kind": "Groupe nominal féminin"
       },
@@ -2015,8 +2015,8 @@ export const lessonContent = {
         "kind": "Nom féminin"
       },
       {
-        "term": "يِوَصِّف",
-        "latin": "yewaṣṣef",
+        "term": "يِوْصِف",
+        "latin": "yewṣef",
         "meaning": "décrire",
         "kind": "Verbe",
         "forms": "Présent : يوصف · Passé : وصف · Futur : هيوصف"
@@ -2119,13 +2119,13 @@ export const lessonContent = {
       {
         "speaker": "L’employée",
         "original": "بِالظَّبْطْ. وَمُمْكِنْ تِزَوِّدْ تَأْمِينْ يُقَلِّلْ المَبْلَغْ دَهْ.",
-        "latin": "Biḍ-ḍabṭ. W momkin tezawwed ta2min ye2allel il-mablagh dah.",
+        "latin": "Biḍ-ḍabṭ. W momkin tezawwed ta2min iḍafi ye2allel nesbet it-taḥammol.",
         "fr": "Exactement. Vous pouvez ajouter une assurance qui réduit cette somme."
       },
       {
         "speaker": "Le client",
         "original": "طَيِّبْ، فِيهْ حَدّ لِلْكِيلُومِتْرَاتْ فِي اليَوْمْ؟",
-        "latin": "Ṭayyeb, fiih ḥadd lil-kilomet rat fil-yom?",
+        "latin": "Ṭayyeb, fiih ḥadd lil-kilometrat fil-yom?",
         "fr": "D’accord. Y a-t-il une limite de kilomètres par jour ?"
       },
       {
@@ -2308,14 +2308,14 @@ export const lessonContent = {
       },
       {
         "speaker": "La responsable",
-        "original": "كُنْتْ مُفَضَّلَة تِقُولْ لِي قَبْلَ مَا الجَدْوَلْ يِتْعَمِلْ.",
-        "latin": "Kont mofaḍḍala te2olli li abl ma il-gadwal yit3emel.",
+        "original": "كُنْتْ أَفْضَلْ إِنَّكْ تِقُولْ لِي قَبْلَ مَا الجَدْوَلْ يِتْعَمِلْ.",
+        "latin": "Kont afḍal ennak te2olli li abl ma il-gadwal yet3emel.",
         "fr": "J’aurais préféré que vous me le disiez avant que le planning soit établi."
       },
       {
         "speaker": "L’employé",
-        "original": "عِنْدِكْ حَقّ، وَأَنَا آسِفْ. مُمْكِنْ أَبْدَأْ أَبْكَرْ سَاعَة؟",
-        "latin": "3andik ḥa22, w ana asef. Momkin abda2 abkar sa3a?",
+        "original": "عِنْدِكْ حَقّ، وَأَنَا آسِفْ. مُمْكِنْ أَبْدَأْ قَبْلَ مِيعَادِي بِسَاعَة؟",
+        "latin": "3andik ḥa22, w ana asef. Momkin abda2 abl mi3adi b-sa3a?",
         "fr": "Vous avez raison, et je suis désolé. Est-ce que je peux commencer une heure plus tôt ?"
       },
       {
@@ -2499,14 +2499,14 @@ export const lessonContent = {
       },
       {
         "speaker": "Hani",
-        "original": "أَيُوَهْ، بَسّ مَشْ مُقْتَنِعْ بِالكَلَامْ اللِّي فِيهَا.",
-        "latin": "Aywa, bass mish mo2tane3 bil-kalam illi fiha.",
+        "original": "أَيُوَهْ، بَسّ مَشْ مُقْتَنِعْ بِالكَلَامْ المَكْتُوبْ فِي البُوسْتْ.",
+        "latin": "Aywa, bass mish mo2tane3 bil-kalam il-maktub fil-post.",
         "fr": "Oui, mais je ne suis pas convaincu par ce qu’elle raconte."
       },
       {
         "speaker": "Nour",
-        "original": "إِزَّايْ؟ هِيَّ كَاتْبَة إِنَّ الخَبَرْ اتْأَكَّدْ مِنْ مَصْدَرْ رَسْمِيّ.",
-        "latin": "Izzay? Heyya katba in il-khabar it2akked men maṣdar rasmi.",
+        "original": "إِزَّايْ؟ هِيَّ كَاتْبَة إِنَّ مَصْدَرْ رَسْمِيّ أَكَّدَ الخَبَرْ.",
+        "latin": "Izzay? Heyya katba in maṣdar rasmi akked il-khabar.",
         "fr": "Comment ça ? Elle écrit que l’information a été confirmée par une source officielle."
       },
       {
@@ -2738,8 +2738,8 @@ export const lessonContent = {
       },
       {
         "speaker": "Omar",
-        "original": "وَلازِمْ نِفْصِلْ البِلَاسْتِيكْ عَنِ الوَرَقْ، عَشَانْ يِتْعَادْ تَدْوِيرُهُمْ.",
-        "latin": "W lazim nifṣel il-plastik 3an il-wara2, 3ashan yit3ad tadwirhom.",
+        "original": "وَلازِمْ نِفْصِلْ البِلَاسْتِيكْ عَنِ الوَرَقْ، عَشَانْ نِقْدَرْ نِعِيدْ تَدْوِيرُهُمْ.",
+        "latin": "W lazim nifṣel il-plastik 3an il-wara2, 3ashan ni2dar ni3id tadwirhom.",
         "fr": "Et nous devons séparer le plastique du papier pour qu’ils soient recyclés."
       },
       {
@@ -2839,11 +2839,11 @@ export const lessonContent = {
         "forms": "Présent : ينظّم · Passé : نظّم · Futur : هينظّم"
       },
       {
-        "term": "يِتْعَاد تَدْوِير",
-        "latin": "yit3ad tadwir",
+        "term": "يِعِيد تَدْوِير",
+        "latin": "yi3id tadwir",
         "meaning": "être recyclé",
         "kind": "Expression verbale",
-        "forms": "Présent : يتعاد تدوير · Passé : اتعاد تدوير · Futur : هيتعاد تدوير"
+        "forms": "Présent : يعيد تدوير · Passé : أعاد تدوير · Futur : هيعيد تدوير"
       }
     ],
     "exercises": [
