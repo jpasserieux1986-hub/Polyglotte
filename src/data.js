@@ -651,6 +651,7 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « au lieu de compliquer la situation »',prompt:'___ ما نعقدو الوضع',accepted:['بلاصت'],solution:'بلاصت',explanation:'بلاصت ما signifie « au lieu de ».'}
     ]
    },
+  },
   C1: {
    1: {
     title:'Négocier une rémunération plus juste pour les producteurs',
@@ -858,6 +859,7 @@ export const lessonContent = {
     ]
    }
   }
+ },
  },
  masri: {
   A1: {
