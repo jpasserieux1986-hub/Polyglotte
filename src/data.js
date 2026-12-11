@@ -4115,6 +4115,7 @@ export const lessonContent = {
 }
 
  ,
+ },
  sudanese: {
   A0: {
    1: {
