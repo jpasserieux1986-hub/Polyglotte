@@ -361,6 +361,88 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « Si tu paies le prix des places restantes… »',prompt:'إلا ___ ثمن البلايص اللي باقيين',accepted:['خلصتي'],solution:'خلصتي',explanation:'خلصتي est la forme de « tu as payé / tu paies » dans la condition.'}
     ]
    },
+   4: {
+    title:'Découvrir une coopérative artisanale',
+    setting:'Un guide accompagne une voyageuse dans une coopérative de tissage en montagne',
+    dialogue:[
+     {speaker:'La voyageuse',original:'سْمَعْتْ بْلِي كَايْنَة وَاحْدْ التَّعَاوُنِيَّة فْهَادْ النَّاحِيَة، وَبْغِيتْ نْزُورْهَا.',latin:'Sme3t belli kayna waḥed t-ta3awoniya f-had n-naḥiya, w bghit nzurha.',fr:'J’ai entendu dire qu’il y a une coopérative dans cette région et j’aimerais la visiter.'},
+     {speaker:'Le guide',original:'صْحِيحْ، النِّسَا تَمَّا كَيْنْسْجُو الزَّرَابِي وَكَيْبِيعُوهُمْ لِلزُّوَّارْ.',latin:'Sseḥḥ, n-nsa temma kaynsju z-zrabi w kaybi3uhom l-z-zuwwar.',fr:'C’est vrai. Les femmes y tissent des tapis et les vendent aux visiteurs.'},
+     {speaker:'La voyageuse',original:'وَاشْ كَيْخْدَمُو بِالصُّوفْ اللِّي كَيْجِيبُوهْ مِنْ القْرَايَة القْرِيبَة؟',latin:'Wash kaykhdmu b-s-suf lli kayjibuh men l-qrayat l-qriba?',fr:'Est-ce qu’elles travaillent avec la laine qu’elles apportent des villages voisins ?'},
+     {speaker:'Le guide',original:'إِيِيهْ، وَكَيْصَبْغُوهَا حَتَّى هِيَ بِمَوَادّ طْبِيعِيَّة، مْشِي بِالأَصْبَاغْ الصِّنَاعِيَّة.',latin:'Iyyeh, w kayṣebghuha ḥtta hiya b-mawad ṭbi3iya, mshi b-l-aṣbagh ṣ-ṣina3iya.',fr:'Oui, et elles la teignent aussi avec des produits naturels, pas avec des colorants industriels.'},
+     {speaker:'La voyageuse',original:'عْجْبَاتْنِي هَادْ الطَّرِيقَة. شْحَالْ كَيْخْدْ وَاحْدْ الزَّرْبِيَّة بَاشْ تْوَجَّدْ؟',latin:'3jbatni had t-triqa. Shḥal kaykhed waḥed z-zrbiyya bash twjjed?',fr:'Cette méthode me plaît. Combien de temps faut-il pour fabriquer un tapis ?'},
+     {speaker:'Le guide',original:'عَلَى حْسَابْ الحْجْمْ وَالنَّقْشَة، وَلَكِنْ بَعْضْ المَرَّاتْ كَيْطْلَبْ شْهُورْ.',latin:'3la ḥsab l-ḥjem w n-naqsha, walakin ba3ḍ l-merrat kayṭleb shhur.',fr:'Cela dépend de la taille et du motif, mais parfois cela demande des mois.'},
+     {speaker:'La voyageuse',original:'إِلَا شْرِيتْ وَاحْدَة، وَاشْ تْقْدَرْ تْصِيفْطْهَا لِيَّا لْفْرَنْسَا؟',latin:'Ila shrit waḥda, wash tqder tsifṭha liya l-Fransa?',fr:'Si j’en achète un, pourrez-vous me l’envoyer en France ?'},
+     {speaker:'L’artisane',original:'طْبَعًا، عَنْدْنَا وَاحْدْ الشَّرِكَة كَتْكَلَّفْ بِالتَّوْصِيلْ لْبَرَّا.',latin:'Tbe3an, 3andna waḥed sh-sharika katkellef b-t-twṣil l-berra.',fr:'Bien sûr. Nous travaillons avec une entreprise qui s’occupe des livraisons à l’étranger.'},
+     {speaker:'La voyageuse',original:'مْزْيَانْ، غَادِي نْفَكَّرْ فِي المَوْضُوعْ وَنْرْجَعْ عَنْدْكُمْ قْبَلْ مَا نْمْشِي.',latin:'Mzyan, ghadi nfekker f-l-mawḍu3 w nrje3 3andkom qbel ma nmshi.',fr:'Très bien. Je vais y réfléchir et je repasserai vous voir avant de partir.'},
+     {speaker:'L’artisane',original:'مَرْحْبَا بِيكْ فْأَيّ وَقْتْ. إِلَا عْنْدَكْ شِي سُؤَالْ، رَاهْ نْقَدْرُو نْشْرْحُو لِيكْ كُلْشِي.',latin:'Marḥba bik f-ay waqt. Ila 3andek shi su2al, rah nqedru nshrḥu lik kullshi.',fr:'Tu es la bienvenue à tout moment. Si tu as une question, nous pouvons tout t’expliquer.'}
+    ],
+    grammar:[
+     {title:'Rapporter une information avec سمعت بلي',example:'سمعت بلي كاينة تعاونية',explanation:'سمعت بلي permet de rapporter une information entendue : « j’ai entendu dire qu’il y a… ».'},
+     {title:'Employer une relative avec اللي',example:'الصوف اللي كيجيبوه',explanation:'اللي relie le nom الصوف à une précision : « la laine qu’elles apportent ». Le pronom reste invariable.'},
+     {title:'Exprimer une durée nécessaire avec كيطلب',example:'كيطلب شهور',explanation:'كيطلب signifie ici « demander / nécessiter ». Il permet d’indiquer le temps ou les moyens nécessaires à une réalisation.'},
+     {title:'Exprimer une condition avec إلا',example:'إلا شريت واحدة',explanation:'إلا introduit une condition. شريت est ici la forme de première personne au passé, employée dans une hypothèse tournée vers l’avenir.'},
+     {title:'Exprimer une intention avec غادي',example:'غادي نفكر فالموضوع',explanation:'غادي suivi d’un verbe à l’inaccompli exprime une intention ou une action future : « je vais réfléchir au sujet ».'}
+    ],
+    vocabulary:[
+     {term:'التَّعَاوُنِيَّة',latin:'t-ta3awoniya',meaning:'la coopérative',kind:'Nom féminin'},
+     {term:'النِّسَاجَة',latin:'n-nsaja',meaning:'le tissage',kind:'Nom féminin'},
+     {term:'الصُّوف',latin:'s-suf',meaning:'la laine',kind:'Nom masculin'},
+     {term:'الزَّرْبِيَّة',latin:'z-zrbiyya',meaning:'le tapis',kind:'Nom féminin'},
+     {term:'النَّقْشَة',latin:'n-naqsha',meaning:'le motif',kind:'Nom féminin'},
+     {term:'الأَصْبَاغ',latin:'l-aṣbagh',meaning:'les teintures, les colorants',kind:'Nom masculin pluriel'},
+     {term:'التَّوْصِيل',latin:'t-twṣil',meaning:'la livraison',kind:'Nom masculin'},
+     {term:'يْنْسَج',latin:'ynsej',meaning:'tisser',kind:'Verbe',forms:'Présent : كينسج · Passé : نسج · Futur : غادي ينسج'},
+     {term:'يْصَبْغ',latin:'yṣebgh',meaning:'teindre',kind:'Verbe',forms:'Présent : كيصبغ · Passé : صبغ · Futur : غادي يصبغ'},
+     {term:'يْفَكَّر',latin:'yfekker',meaning:'réfléchir',kind:'Verbe',forms:'Présent : كيفكّر · Passé : فكّر · Futur : غادي يفكّر'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quel mot signifie « la laine » ?',options:['الصوف','الزربية','النقشة'],accepted:['الصوف'],explanation:'الصوف signifie « la laine ».'},
+     {type:'text',question:'Complétez : « la laine qu’elles apportent »',prompt:'الصوف ___ كيجيبوه',accepted:['اللي'],solution:'اللي',explanation:'اللي introduit une proposition relative.'},
+     {type:'text',question:'Traduisez : « Je vais réfléchir au sujet. »',prompt:'غادي ___ فالموضوع.',accepted:['نفكر'],solution:'نفكر',explanation:'غادي نفكر exprime une intention future : « je vais réfléchir ».'},
+     {type:'text',question:'Complétez : « Si j’achète un tapis… »',prompt:'إلا ___ واحد الزربية',accepted:['شريت'],solution:'شريت',explanation:'شريت est la forme de « j’ai acheté / j’achète » utilisée dans la condition.'}
+    ]
+   },
+   5: {
+    title:'Réagir à un changement d’horaire de transport',
+    setting:'À la gare routière, un voyageur apprend que son car pour la ville suivante est retardé',
+    dialogue:[
+     {speaker:'Le voyageur',original:'عَافَاكْ، بْغِيتْ نْعْرَفْ وَاشْ الكَارْ اللِّي غَادِي لْوَرْزَازَاتْ خْرَجْ فْالوَقْتْ.',latin:'3afak, bghit n3ref wash l-kar lli ghadi l-Warzazat khrej f-l-waqt.',fr:'S’il vous plaît, je voudrais savoir si le car pour Ouarzazate est parti à l’heure.'},
+     {speaker:'L’employé',original:'لَا، كَايْنْ تْأْخِيرْ حْوَالِي سَاعَة، حِيتْ الطَّرِيقْ مْسْدُودَة فْشِي مَقَاطِعْ.',latin:'La, kayn t-akhir ḥwali sa3a, ḥit t-triq msduda f-shi maqati3.',fr:'Non, il y a environ une heure de retard, car la route est fermée sur certains tronçons.'},
+     {speaker:'Le voyageur',original:'وَاشْ عَنْدِي الوَقْتْ نْبَدَّلْ التَّذْكِرَة دْيَالِي وْنْخُدْ كَارْ آخُرْ؟',latin:'Wash 3ndi l-waqt nbeddel t-tadkira dyali w nkhod kar akhor?',fr:'Ai-je le temps de changer mon billet et d’en prendre un autre ?'},
+     {speaker:'L’employé',original:'نْقْدَرْ نْشُوفْ لِيكْ شِي اخْتِيَارْ، وَلَكِنْ خَاصَّنِي نْعْرَفْ فَاشْ وَاقْفْ بْالضَّبْطْ.',latin:'Nqder nshuf lik shi ikhtiyar, walakin khassni n3ref fash waqef b-ddebt.',fr:'Je peux regarder les possibilités pour vous, mais il faut que je sache exactement où vous voulez descendre.'},
+     {speaker:'Le voyageur',original:'فْالأَصْلْ خَاصَّنِي نْوْصَلْ لْتِينْغِيرْ قْبَلْ العْشِيَّة، حِيتْ عَنْدِي حَجْزْ تَمَّا.',latin:'F-l-aṣl khassni nwṣel l-Tinghir qbel l-3shiya, ḥit 3ndi ḥjez temma.',fr:'À la base, je dois arriver à Tinghir avant le soir, car j’ai une réservation là-bas.'},
+     {speaker:'L’employé',original:'كَايْنْ كَارْ آخُرْ كَيْمْشِي لْتِينْغِيرْ عَنْ طَرِيقْ تَارُودَانْتْ، وَلَكِنْ غَادِي يْوْصَلْ مُتَأَخَّرْ شْوِيَّة.',latin:'Kayn kar akhor kaymshi l-Tinghir 3en ṭriq Tarudant, walakin ghadi ywṣel mt2akhkher shwiya.',fr:'Il y a un autre car pour Tinghir qui passe par Taroudant, mais il arrivera un peu tard.'},
+     {speaker:'Le voyageur',original:'شْحَالْ غَادِي يْزِيدْ فْالوَقْتْ إِلَا خْدِيتْ هَادَاكْ؟',latin:'Shḥal ghadi yزيد f-l-waqt ila khdit hadak?',fr:'Combien de temps supplémentaire cela prendra-t-il si je prends celui-là ?'},
+     {speaker:'L’employé',original:'تْقْرِيبًا نْصّ سَاعَة زْيَادَة، وَنْقْدَرْ نْبَدَّلْ لِيكْ التَّذْكِرَة بْلَا مَا تْخَلَّصْ كْتَرْ.',latin:'Tqriban nss sa3a zyada, w nqder nbeddel lik t-tadkira bla ma tkhelles kter.',fr:'Environ une demi-heure de plus, et je peux changer votre billet sans que vous payiez davantage.'},
+     {speaker:'Le voyageur',original:'هَادْ الحَلّ أَحْسَنْ مِنْ نْتْسَنَّى سَاعَة كَامْلَة. بَدَّلْهَا لِي عَافَاكْ.',latin:'Had l-ḥell aḥsen men ntsenna sa3a kamla. Beddelha li 3afak.',fr:'Cette solution est préférable à attendre une heure entière. Changez-le-moi, s’il vous plaît.'},
+     {speaker:'L’employé',original:'حَاضْرْ، غَادِي نْطْبَعْ لِيكْ التَّذْكِرَة الجْدِيدَة. رَاهْ الكَارْ غَادِي يْخْرَجْ مِنْ الرَّصِيفْ رْقْمْ ثْلَاثَة.',latin:'Ḥader, ghadi nṭbe3 lik t-tadkira l-jdida. Rah l-kar ghadi ykhrej men r-rṣif rqem tlata.',fr:'Très bien, je vais imprimer votre nouveau billet. Le car partira du quai numéro trois.'}
+    ],
+    grammar:[
+     {title:'Exprimer une approximation avec حْوَالِي',example:'حْوَالِي سَاعَة',explanation:'حْوَالِي signifie « environ / à peu près ». Il permet d’indiquer une durée ou une quantité approximative.'},
+     {title:'Exprimer un objectif nécessaire avec خاصني',example:'خاصني نوصل قبل العشية',explanation:'خاصني signifie « il faut que je ». Il est suivi d’un verbe à l’inaccompli pour exprimer une nécessité personnelle.'},
+     {title:'Comparer deux solutions avec أحسن من',example:'هاد الحل أحسن من نتسنى',explanation:'أحسن من signifie « meilleur que / préférable à ». Le verbe qui suit peut exprimer l’action que l’on préfère éviter ou choisir.'},
+     {title:'Exprimer une exception ou une absence de moyen avec بلا ما',example:'بلا ما تخلص كتر',explanation:'بلا ما signifie « sans que / sans ». Il est suivi d’un verbe à l’inaccompli : بلا ما تخلص (« sans payer »).'},
+     {title:'Demander une durée supplémentaire avec شحال غادي يزيد',example:'شحال غادي يزيد فالوقت؟',explanation:'شحال غادي يزيد demande combien de temps ou quelle quantité va s’ajouter : « combien cela va-t-il prendre en plus ? ».'}
+    ],
+    vocabulary:[
+     {term:'التَّذْكِرَة',latin:'t-tadkira',meaning:'le billet',kind:'Nom féminin'},
+     {term:'التَّأْخِير',latin:'t-takhir',meaning:'le retard',kind:'Nom masculin'},
+     {term:'الرَّصِيف',latin:'r-rṣif',meaning:'le quai',kind:'Nom masculin'},
+     {term:'الاخْتِيَار',latin:'l-ikhtiyar',meaning:'le choix, la possibilité',kind:'Nom masculin'},
+     {term:'العْشِيَّة',latin:'l-3shiya',meaning:'la fin d’après-midi, le soir',kind:'Nom féminin'},
+     {term:'الحَلّ',latin:'l-ḥell',meaning:'la solution',kind:'Nom masculin'},
+     {term:'الجْدِيدَة',latin:'l-jdida',meaning:'la nouvelle (féminin)',kind:'Adjectif féminin'},
+     {term:'يْبَدَّل',latin:'ybeddel',meaning:'changer, modifier',kind:'Verbe',forms:'Présent : كيبدّل · Passé : بدّل · Futur : غادي يبدّل'},
+     {term:'يْطْبَع',latin:'yṭbe3',meaning:'imprimer',kind:'Verbe',forms:'Présent : كيطبّع · Passé : طبّع · Futur : غادي يطبّع'},
+     {term:'يْزِيد',latin:'yzid',meaning:'ajouter, augmenter',kind:'Verbe',forms:'Présent : كيزيد · Passé : زاد · Futur : غادي يزيد'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « sans que / sans » ?',options:['بلا ما','حوالي','أحسن من'],accepted:['بلا ما'],explanation:'بلا ما introduit une action qui n’a pas lieu.'},
+     {type:'text',question:'Complétez : « Je dois arriver avant le soir. »',prompt:'خاصني ___ قبل العشية.',accepted:['نوصل'],solution:'نوصل',explanation:'خاصني est suivi de l’inaccompli : نوصل.'},
+     {type:'text',question:'Traduisez : « environ une heure »',prompt:'___ ساعة',accepted:['حوالي'],solution:'حوالي',explanation:'حوالي signifie « environ ».'},
+     {type:'text',question:'Complétez : « sans payer davantage »',prompt:'بلا ما ___ كتر',accepted:['تخلص'],solution:'تخلص',explanation:'بلا ما est suivi du verbe à l’inaccompli : تخلص.'}
+    ]
+   },
   }
  }
 };
