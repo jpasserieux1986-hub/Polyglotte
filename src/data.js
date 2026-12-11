@@ -1877,6 +1877,1021 @@ export const lessonContent = {
       }
     ]
   }
+},
+ B1: {
+  "1": {
+    "title": "Signaler un bagage qui n’est pas arrivé",
+    "setting": "Au comptoir des bagages perdus de l’aéroport",
+    "dialogue": [
+      {
+        "speaker": "La voyageuse",
+        "original": "مَعْلِشْ، الشَّنْطَة بِتَاعْتِي مَا طِلْعَتْشْ عَلَى السَّيَّارَة.",
+        "latin": "Ma3lesh, ish-shanṭa beta3ti ma ṭil3etsh 3ala is-sayyara.",
+        "fr": "Excusez-moi, ma valise n’est pas arrivée sur le tapis."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "مُمْكِنْ تِوَصِّفِيهَا لِي؟",
+        "latin": "Momkin tewaṣṣifiha li?",
+        "fr": "Pouvez-vous me la décrire ?"
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "هِيَّ سَوْدَا وَكَبِيرَة، وَعَلَيْهَا شَرِيطْ أَحْمَرْ.",
+        "latin": "Heyya soda w kebira, w 3aleha sharit aḥmar.",
+        "fr": "Elle est noire et grande, avec une sangle rouge."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "كَانْ فِيهَا حَاجَة مُهِمَّة أَوْ أَدْوِيَة؟",
+        "latin": "Kan fiha ḥaga mohemma aw adweya?",
+        "fr": "Y avait-il quelque chose d’important ou des médicaments dedans ?"
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "فِيهَا هَدُومِي وَشَاحِنْ المَوْبَايِلْ، بَسّ مَفِيشْ أَوْرَاقْ مُهِمَّة.",
+        "latin": "Fiha هدومي w shaḥen il-mobayel, bass mafish awra2 mohemma.",
+        "fr": "Il y a mes vêtements et le chargeur du téléphone, mais aucun document important."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "هَنِفْتَحْ بَلَاغْ، وَمُحْتَاجِينْ رَقْمَ التَّذْكَرَة.",
+        "latin": "Haniftaḥ balagh, w moḥtagin ra2m it-tazkara.",
+        "fr": "Nous allons ouvrir un dossier et nous avons besoin du numéro de votre billet."
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "هُوَ مَكْتُوبْ عَلَى الإِيمِيلْ اللِّي وَصَلْنِي مِنَ الشَّرِكَة.",
+        "latin": "Howwa maktub 3ala il-email illi wiṣelni min ish-sharika.",
+        "fr": "Il est indiqué dans le courriel que la compagnie m’a envoyé."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "تَمَامْ. لَوْ لَقِينَا الشَّنْطَة، نِقْدَرْ نِبْعَتْهَا عَلَى الفُنْدُقْ.",
+        "latin": "Tamam. Law la2ina ish-shanṭa, ni2dar nib3atha 3ala il-fondoq.",
+        "fr": "Très bien. Si nous retrouvons la valise, nous pouvons l’envoyer à votre hôtel."
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "يَارِيتْ، عَشَانْ عِنْدِي سَفَرْ تَانِي بُكْرَة الصُّبْحْ.",
+        "latin": "Ya reit, 3ashan 3andi safar tani bokra iṣ-ṣobḥ.",
+        "fr": "Ce serait parfait, car je repars demain matin."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "دِي رَقْمَة البَلَاغْ. هَنِكَلِّمِكْ أَوَّلْ مَا يِبْقَى فِيهْ جَدِيدْ.",
+        "latin": "Di ra2met il-balagh. Hanikallemik awwel ma yeb2a fiih gedid.",
+        "fr": "Voici le numéro du dossier. Nous vous appellerons dès qu’il y aura du nouveau."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Nier une action au passé avec ما...ش",
+        "example": "الشنطة ما طلعتش",
+        "explanation": "ما...ش encadre le verbe pour nier une action passée."
+      },
+      {
+        "title": "Demander une description avec توصف",
+        "example": "ممكن توصفيها لي؟",
+        "explanation": "توصفي est la forme adressée à une femme ; le suffixe ها reprend « la »."
+      },
+      {
+        "title": "Exprimer une condition avec لو",
+        "example": "لو لقينا الشنطة، نبعتها",
+        "explanation": "لو introduit une condition : « si nous retrouvons la valise, nous l’enverrons »."
+      },
+      {
+        "title": "Rapporter une information avec اللي",
+        "example": "الإيميل اللي وصلني",
+        "explanation": "اللي relie un nom à une proposition qui le précise."
+      },
+      {
+        "title": "Exprimer une action immédiate avec أول ما",
+        "example": "أول ما يبقى فيه جديد",
+        "explanation": "أول ما signifie « dès que »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "شَنْطَة",
+        "latin": "shanṭa",
+        "meaning": "une valise, un sac",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "سَيَّارَة الأَمْتِعَة",
+        "latin": "sayyaret il-amti3a",
+        "meaning": "le tapis à bagages",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "شَرِيط",
+        "latin": "sharit",
+        "meaning": "une sangle, un ruban",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "شَاحِن",
+        "latin": "shaḥen",
+        "meaning": "un chargeur",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "بَلَاغ",
+        "latin": "balagh",
+        "meaning": "une déclaration, un dossier de signalement",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "رَقْم",
+        "latin": "ra2m",
+        "meaning": "un numéro",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "شَرِكَة",
+        "latin": "sharika",
+        "meaning": "une compagnie, une entreprise",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "يِوَصِّف",
+        "latin": "yewaṣṣef",
+        "meaning": "décrire",
+        "kind": "Verbe",
+        "forms": "Présent : يوصف · Passé : وصف · Futur : هيوصف"
+      },
+      {
+        "term": "يِلَاقِي",
+        "latin": "yila2i",
+        "meaning": "retrouver, trouver",
+        "kind": "Verbe",
+        "forms": "Présent : يلاقي · Passé : لاقى · Futur : هيلاقي"
+      },
+      {
+        "term": "يِبْعَت",
+        "latin": "yib3at",
+        "meaning": "envoyer",
+        "kind": "Verbe",
+        "forms": "Présent : يبعت · Passé : بعت · Futur : هيبعت"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « dès que » ?",
+        "options": [
+          "أول ما",
+          "لو",
+          "عشان"
+        ],
+        "accepted": [
+          "أول ما"
+        ],
+        "explanation": "أول ما introduit une action qui se produit dès qu’une autre est réalisée."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Si nous retrouvons la valise… »",
+        "prompt": "___ لقينا الشنطة",
+        "accepted": [
+          "لو"
+        ],
+        "solution": "لو",
+        "explanation": "لو introduit une condition."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « le courriel que j’ai reçu »",
+        "prompt": "الإيميل ___ وصلني",
+        "accepted": [
+          "اللي"
+        ],
+        "solution": "اللي",
+        "explanation": "اللي est le pronom relatif « que / qui »."
+      },
+      {
+        "type": "text",
+        "question": "Demandez à une femme de décrire la valise.",
+        "prompt": "ممكن ___ لي؟",
+        "accepted": [
+          "توصفيها"
+        ],
+        "solution": "توصفيها",
+        "explanation": "توصفي est la forme féminine ; ها reprend la valise."
+      }
+    ]
+  },
+  "2": {
+    "title": "Louer une voiture et choisir une assurance",
+    "setting": "Dans une agence de location de voitures",
+    "dialogue": [
+      {
+        "speaker": "Le client",
+        "original": "أَنَا حَاجِزْ عَرَبِيَّة مِنْ عَلَى الإِنْتَرْنِتْ، بِاسْمْ كَرِيمْ.",
+        "latin": "Ana ḥagez 3arabeyya men 3ala il-internet, b-esm Karim.",
+        "fr": "J’ai réservé une voiture sur Internet, au nom de Karim."
+      },
+      {
+        "speaker": "L’employée",
+        "original": "أَهْلًا بِيكْ. مَعَاكْ رُخْصَة سَوَاقَة سَارِيَة؟",
+        "latin": "Ahlan bik. Ma3ak rokḥet sewa2a sarya?",
+        "fr": "Bienvenue. Vous avez un permis de conduire en cours de validité ?"
+      },
+      {
+        "speaker": "Le client",
+        "original": "أَيُوَهْ، اتْفَضَّلِي. عَايِزْ أَعْرَفْ التَّأْمِينْ شَامِلْ إِيه.",
+        "latin": "Aywa, itfaḍḍali. 3ayez a3raf it-ta2min shamel eh.",
+        "fr": "Oui, le voici. Je voudrais savoir ce que couvre l’assurance."
+      },
+      {
+        "speaker": "L’employée",
+        "original": "التَّأْمِينْ الأَسَاسِيّ بِيِغَطِّي الحَوَادِثْ، بَسّ فِيهْ نِسْبَة تَحَمُّلْ.",
+        "latin": "It-ta2min il-asasi biyighaṭṭi il-ḥawades, bass fiih nesbet taḥammol.",
+        "fr": "L’assurance de base couvre les accidents, mais il reste une franchise à votre charge."
+      },
+      {
+        "speaker": "Le client",
+        "original": "يَعْنِي لَوْ حَصَلْ خَبْطَة، هَدْفَعْ جُزْءْ مِنَ التَّصْلِيحْ؟",
+        "latin": "Ya3ni law ḥaṣalet khabṭa, hadfa3 goz2 min it-taṣliḥ?",
+        "fr": "Cela veut dire que si j’ai un accrochage, je paierai une partie des réparations ?"
+      },
+      {
+        "speaker": "L’employée",
+        "original": "بِالظَّبْطْ. وَمُمْكِنْ تِزَوِّدْ تَأْمِينْ يُقَلِّلْ المَبْلَغْ دَهْ.",
+        "latin": "Biḍ-ḍabṭ. W momkin tezawwed ta2min ye2allel il-mablagh dah.",
+        "fr": "Exactement. Vous pouvez ajouter une assurance qui réduit cette somme."
+      },
+      {
+        "speaker": "Le client",
+        "original": "طَيِّبْ، فِيهْ حَدّ لِلْكِيلُومِتْرَاتْ فِي اليَوْمْ؟",
+        "latin": "Ṭayyeb, fiih ḥadd lil-kilomet rat fil-yom?",
+        "fr": "D’accord. Y a-t-il une limite de kilomètres par jour ?"
+      },
+      {
+        "speaker": "L’employée",
+        "original": "لَأْ، الكِيلُومِتْرَاتْ مَفْتُوحَة، بَسّ خُدْ بَالَكْ مِنْ سِيَاسَة البَنْزِينْ.",
+        "latin": "La2, il-kilomet rat maftuḥa, bass khod balak men siyasat il-benzin.",
+        "fr": "Non, le kilométrage est illimité, mais faites attention à la politique de carburant."
+      },
+      {
+        "speaker": "Le client",
+        "original": "هَاسْتَلِمْهَا مَلْيَانَة وَأَرْجَعْهَا مَلْيَانَة، صَحّ؟",
+        "latin": "Hastelimaha malyana w arga3ha malyana, ṣaḥḥ?",
+        "fr": "Je la prends avec le plein et je la rends avec le plein, c’est bien ça ?"
+      },
+      {
+        "speaker": "L’employée",
+        "original": "أَيُوَهْ، وَخَلِّينَا نِصَوِّرْ أَيّ خَدْشْ فِي العَرَبِيَّة قَبْلَ مَا تِمْشِي.",
+        "latin": "Aywa, w khallina niṣawwer ayy khadsh fil-3arabeyya abl ma temshi.",
+        "fr": "Oui, et photographions toute rayure sur la voiture avant votre départ."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer une réservation antérieure avec حاجز",
+        "example": "أنا حاجز عربية",
+        "explanation": "حاجز décrit ici un état résultant : le client a déjà effectué sa réservation."
+      },
+      {
+        "title": "Demander le contenu d’une couverture avec شامل إيه",
+        "example": "التأمين شامل إيه؟",
+        "explanation": "شامل إيه signifie « qu’est-ce que cela couvre / comprend ? »."
+      },
+      {
+        "title": "Exprimer une hypothèse avec لو",
+        "example": "لو حصلت خبطة، هدفع",
+        "explanation": "لو introduit une situation hypothétique ; le futur هـ exprime sa conséquence."
+      },
+      {
+        "title": "Exprimer un conseil avec خد بالك",
+        "example": "خد بالك من سياسة البنزين",
+        "explanation": "خد بالك signifie « fais attention ». La forme féminine est خدي بالك."
+      },
+      {
+        "title": "Proposer une action commune avec خلّينا",
+        "example": "خلّينا نصوّر أي خدش",
+        "explanation": "خلّينا suivi d’un verbe sert à proposer de faire quelque chose ensemble."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "رُخْصَة سَوَاقَة",
+        "latin": "rokhṣet sewa2a",
+        "meaning": "un permis de conduire",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "تَأْمِين",
+        "latin": "ta2min",
+        "meaning": "une assurance",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "حَادِثَة",
+        "latin": "ḥadsa",
+        "meaning": "un accident",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "نِسْبَة تَحَمُّل",
+        "latin": "nesbet taḥammol",
+        "meaning": "une franchise, une part restant à charge",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "تَصْلِيح",
+        "latin": "taṣliḥ",
+        "meaning": "une réparation",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "كِيلُومِتْر",
+        "latin": "kilometr",
+        "meaning": "un kilomètre",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "بَنْزِين",
+        "latin": "benzin",
+        "meaning": "de l’essence",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "خَدْش",
+        "latin": "khadsh",
+        "meaning": "une rayure",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "يِسْتَلِم",
+        "latin": "yistelim",
+        "meaning": "prendre livraison, réceptionner",
+        "kind": "Verbe",
+        "forms": "Présent : يستلم · Passé : استلم · Futur : هيستلم"
+      },
+      {
+        "term": "يِصَوِّر",
+        "latin": "yiṣawwer",
+        "meaning": "photographier",
+        "kind": "Verbe",
+        "forms": "Présent : يصوّر · Passé : صوّر · Futur : هيصوّر"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Que signifie خد بالك ?",
+        "options": [
+          "Fais attention",
+          "Prends la voiture",
+          "Paie l’assurance"
+        ],
+        "accepted": [
+          "Fais attention"
+        ],
+        "explanation": "خد بالك est une expression courante pour avertir ou conseiller."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Si j’ai un accrochage… »",
+        "prompt": "___ حصلت خبطة",
+        "accepted": [
+          "لو"
+        ],
+        "solution": "لو",
+        "explanation": "لو introduit l’hypothèse."
+      },
+      {
+        "type": "text",
+        "question": "Demandez ce que couvre l’assurance.",
+        "prompt": "التأمين شامل ___؟",
+        "accepted": [
+          "إيه"
+        ],
+        "solution": "إيه",
+        "explanation": "شامل إيه signifie « qu’est-ce que cela couvre ? »."
+      },
+      {
+        "type": "text",
+        "question": "Proposez de photographier les rayures ensemble.",
+        "prompt": "خلّينا ___ أي خدش",
+        "accepted": [
+          "نصوّر"
+        ],
+        "solution": "نصوّر",
+        "explanation": "خلّينا suivi du verbe exprime une proposition commune."
+      }
+    ]
+  },
+  "3": {
+    "title": "Négocier un changement d’horaires au travail",
+    "setting": "Dans le bureau d’une responsable d’équipe",
+    "dialogue": [
+      {
+        "speaker": "L’employé",
+        "original": "كُنْتْ عَايِزْ أَتْكَلِّمْ مَعَاكِ بِخُصُوصْ مَوَاعِيدْ الشُّغْلْ.",
+        "latin": "Kont 3ayez atkallem ma3aki bekhoṣus mawa3id ish-shoghl.",
+        "fr": "Je voulais vous parler des horaires de travail."
+      },
+      {
+        "speaker": "La responsable",
+        "original": "طَبْعًا، فِيهْ مُشْكِلَة فِي الجَدْوَلْ الحَالِيّ؟",
+        "latin": "Ṭab3an, fiih moshkela fil-gadwal il-ḥali?",
+        "fr": "Bien sûr. Y a-t-il un problème avec le planning actuel ?"
+      },
+      {
+        "speaker": "L’employé",
+        "original": "أَنَا بَدَأْتْ كُورْسْ مَسَا، وَمَشْ هَلْحَقْ أَوْصَلْ فِي مِيعَادِي.",
+        "latin": "Ana bada2t kors masa, w mish halaḥa awṣal fi mi3adi.",
+        "fr": "J’ai commencé un cours le soir et je n’arriverai plus à l’heure."
+      },
+      {
+        "speaker": "La responsable",
+        "original": "كُنْتْ مُفَضَّلَة تِقُولْ لِي قَبْلَ مَا الجَدْوَلْ يِتْعَمِلْ.",
+        "latin": "Kont mofaḍḍala te2olli li abl ma il-gadwal yit3emel.",
+        "fr": "J’aurais préféré que vous me le disiez avant que le planning soit établi."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "عِنْدِكْ حَقّ، وَأَنَا آسِفْ. مُمْكِنْ أَبْدَأْ أَبْكَرْ سَاعَة؟",
+        "latin": "3andik ḥa22, w ana asef. Momkin abda2 abkar sa3a?",
+        "fr": "Vous avez raison, et je suis désolé. Est-ce que je peux commencer une heure plus tôt ?"
+      },
+      {
+        "speaker": "La responsable",
+        "original": "لَوْ بَدَأْتْ أَبْكَرْ، هَتِقْدَرْ تِخَلَّصْ كُلّ مَهَامَّكْ؟",
+        "latin": "Law bada2t abkar, hat2dar tekhallaṣ koll mahammak?",
+        "fr": "Si vous commencez plus tôt, pourrez-vous terminer toutes vos tâches ?"
+      },
+      {
+        "speaker": "L’employé",
+        "original": "أَيُوَهْ، وَمُمْكِنْ أَكَمِّلْ بَعْضَ الشُّغْلْ مِنَ البَيْتْ لَوْ احْتَجْنَا.",
+        "latin": "Aywa, w momkin akammel ba3ḍ ish-shoghl men il-bet law eḥtagna.",
+        "fr": "Oui, et je peux terminer une partie du travail depuis chez moi si nécessaire."
+      },
+      {
+        "speaker": "La responsable",
+        "original": "خَلِّينَا نِجَرِّبْ الأُسْبُوعْ الجَاي، وَنِرَاجِعْ النَّتِيجَة بَعْدَهَا.",
+        "latin": "Khallina nigarrib il-osbu3 ig-gay, w nirage3 in-natiga ba3deha.",
+        "fr": "Essayons la semaine prochaine et nous ferons le point ensuite."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "مُمْتَازْ. هَبْعَتْلِكْ طَلَبْ رَسْمِيّ بِالتَّعْدِيلَاتْ.",
+        "latin": "Momtaz. Hab3atlek ṭalab rasmi bit-ta3dilat.",
+        "fr": "Parfait. Je vous enverrai une demande officielle avec les modifications."
+      },
+      {
+        "speaker": "La responsable",
+        "original": "تَمَامْ، لَمَّا يِوْصَلْنِي الطَّلَبْ هَأَكِّدْلَكْ الجَدْوَلْ الجَدِيدْ.",
+        "latin": "Tamam, lamma yewṣalni iṭ-ṭalab ha2akkedlak il-gadwal il-gedid.",
+        "fr": "Très bien. Quand je recevrai la demande, je vous confirmerai le nouveau planning."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Adoucir une demande avec كنت عايز",
+        "example": "كنت عايز أتكلم معاك",
+        "explanation": "Cette formule rend une demande plus douce : « je voulais vous parler »."
+      },
+      {
+        "title": "Exprimer un regret avec كنت مفضّل",
+        "example": "كنت مفضّلة تقولي لي",
+        "explanation": "كنت مفضّل suivi d’un verbe exprime une préférence qui n’a pas été respectée."
+      },
+      {
+        "title": "Faire une hypothèse avec لو",
+        "example": "لو بدأت أبكر، هتقدر تخلص",
+        "explanation": "لو introduit la condition et هـ marque la conséquence future."
+      },
+      {
+        "title": "Proposer un essai avec خلّينا",
+        "example": "خلّينا نجرب الأسبوع الجاي",
+        "explanation": "خلّينا + verbe permet de proposer une solution à tester ensemble."
+      },
+      {
+        "title": "Situer une action avec لما",
+        "example": "لما يوصلني الطلب، هأكدلك",
+        "explanation": "لما signifie « quand / lorsque » et introduit l’événement qui précède l’action principale."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "مَوَاعِيد",
+        "latin": "mawa3id",
+        "meaning": "des horaires, des rendez-vous",
+        "kind": "Nom pluriel"
+      },
+      {
+        "term": "جَدْوَل",
+        "latin": "gadwal",
+        "meaning": "un planning, un tableau",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "كُورْس",
+        "latin": "kors",
+        "meaning": "un cours",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مَهَمَّة",
+        "latin": "mahamma",
+        "meaning": "une tâche",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "تَعْدِيل",
+        "latin": "ta3dil",
+        "meaning": "une modification",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "طَلَب رَسْمِيّ",
+        "latin": "ṭalab rasmi",
+        "meaning": "une demande officielle",
+        "kind": "Groupe nominal masculin"
+      },
+      {
+        "term": "نَتِيجَة",
+        "latin": "natiga",
+        "meaning": "un résultat",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "يِبْدَأ",
+        "latin": "yibda2",
+        "meaning": "commencer",
+        "kind": "Verbe",
+        "forms": "Présent : يبدأ · Passé : بدأ · Futur : هيبدأ"
+      },
+      {
+        "term": "يِخَلَّص",
+        "latin": "yikhallaṣ",
+        "meaning": "terminer",
+        "kind": "Verbe",
+        "forms": "Présent : يخلّص · Passé : خلّص · Futur : هيخلّص"
+      },
+      {
+        "term": "يِرَاجِع",
+        "latin": "yirage3",
+        "meaning": "revoir, faire le point",
+        "kind": "Verbe",
+        "forms": "Présent : يراجع · Passé : راجع · Futur : هيراجع"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle formule adoucit une demande en signifiant « je voulais » ?",
+        "options": [
+          "كنت عايز",
+          "عندك حق",
+          "لما"
+        ],
+        "accepted": [
+          "كنت عايز"
+        ],
+        "explanation": "كنت عايز rend l’intention moins directe."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Si je commence plus tôt, je pourrai terminer. »",
+        "prompt": "لو بدأت أبكر، ___ أقدر أخلص.",
+        "accepted": [
+          "هقدر"
+        ],
+        "solution": "هقدر",
+        "explanation": "هـ marque ici la conséquence future."
+      },
+      {
+        "type": "text",
+        "question": "Proposez : « Essayons la semaine prochaine. »",
+        "prompt": "خلّينا ___ الأسبوع الجاي.",
+        "accepted": [
+          "نجرب"
+        ],
+        "solution": "نجرب",
+        "explanation": "خلّينا est suivi du verbe à la première personne du pluriel."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « quand la demande arrivera »",
+        "prompt": "لما ___ الطلب",
+        "accepted": [
+          "يوصلني"
+        ],
+        "solution": "يوصلني",
+        "explanation": "لما introduit l’événement futur ; يوصلني signifie « me parvenir »."
+      }
+    ]
+  },
+  "4": {
+    "title": "Donner son avis sur une information douteuse",
+    "setting": "Deux amis discutent d’une publication partagée sur Internet",
+    "dialogue": [
+      {
+        "speaker": "Nour",
+        "original": "شُفْتْ البُوسْتْ اللِّي انْتَشَرْ عَنِ المَوْضُوعْ دَهْ؟",
+        "latin": "Shoft il-post illi intashar 3an il-mawḍu3 dah?",
+        "fr": "Tu as vu la publication qui a circulé à propos de ce sujet ?"
+      },
+      {
+        "speaker": "Hani",
+        "original": "أَيُوَهْ، بَسّ مَشْ مُقْتَنِعْ بِالكَلَامْ اللِّي فِيهَا.",
+        "latin": "Aywa, bass mish mo2tane3 bil-kalam illi fiha.",
+        "fr": "Oui, mais je ne suis pas convaincu par ce qu’elle raconte."
+      },
+      {
+        "speaker": "Nour",
+        "original": "إِزَّايْ؟ هِيَّ كَاتْبَة إِنَّ الخَبَرْ اتْأَكَّدْ مِنْ مَصْدَرْ رَسْمِيّ.",
+        "latin": "Izzay? Heyya katba in il-khabar it2akked men maṣdar rasmi.",
+        "fr": "Comment ça ? Elle écrit que l’information a été confirmée par une source officielle."
+      },
+      {
+        "speaker": "Hani",
+        "original": "مَفِيشْ رَابِطْ لِلْمَصْدَرْ، وَالصُّورَة مُمْكِنْ تَكُونْ قَدِيمَة.",
+        "latin": "Mafish rabeṭ lil-maṣdar, wiṣ-ṣura momkin tekun adima.",
+        "fr": "Il n’y a aucun lien vers la source, et la photo peut être ancienne."
+      },
+      {
+        "speaker": "Nour",
+        "original": "طَيِّبْ، نِقْدَرْ نِدَوَّرْ عَلَى نَفْسِ الخَبَرْ فِي مَوْقِعْ مَوْثُوقْ.",
+        "latin": "Ṭayyeb, ni2dar nidawwar 3ala nafs il-khabar fi maw2e3 mawthu2.",
+        "fr": "D’accord, nous pouvons chercher la même information sur un site fiable."
+      },
+      {
+        "speaker": "Hani",
+        "original": "دَوَّرْتْ قَبْلَ كِدَه، وَلَقِيتْ إِنَّ الصُّورَة مِنْ سَنَة فَاتَتْ.",
+        "latin": "Dawwart abl kida, w la2eit in iṣ-ṣura men sana fatet.",
+        "fr": "J’ai déjà cherché et j’ai trouvé que la photo datait de l’année dernière."
+      },
+      {
+        "speaker": "Nour",
+        "original": "يَعْنِي المَنْشُورْ مُضَلِّلْ، حَتَّى لَوْ كَانْ فِيهْ جُزْءْ صَحِيحْ.",
+        "latin": "Ya3ni il-manshur moḍallel, ḥatta law kan fiih goz2 ṣaḥiḥ.",
+        "fr": "Donc la publication est trompeuse, même si elle contient une part de vérité."
+      },
+      {
+        "speaker": "Hani",
+        "original": "بِالظَّبْطْ. الأَحْسَنْ مَا نِعِيدْشْ نَشْرَهَا قَبْلَ مَا نِتَأَكَّدْ.",
+        "latin": "Biḍ-ḍabṭ. Il-aḥsan ma ni3idsh nansharha abl ma nit2akked.",
+        "fr": "Exactement. Mieux vaut ne pas la repartager avant d’avoir vérifié."
+      },
+      {
+        "speaker": "Nour",
+        "original": "هَبْعَتْ لِلصَّحَابْ رَسَالَة وَأَقُولْ لَهُمْ يِمْسَحُوا البُوسْتْ.",
+        "latin": "Hab3at liṣ-ṣaḥab resala w a2ul lahom yemsaḥu il-post.",
+        "fr": "Je vais envoyer un message à mes amis pour leur dire de supprimer la publication."
+      },
+      {
+        "speaker": "Hani",
+        "original": "وَفَكِّرْهُمْ إِنَّ التَّأَكُّدْ مِنَ المَصْدَرْ أَهَمّ مِنْ سُرْعَة المُشَارَكَة.",
+        "latin": "W fakkirhom in it-ta2akkod min il-maṣdar ahamm men sor3et il-mosharaka.",
+        "fr": "Et rappelle-leur que vérifier la source est plus important que partager rapidement."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Relier un nom avec اللي",
+        "example": "البوست اللي انتشر",
+        "explanation": "اللي introduit une proposition relative."
+      },
+      {
+        "title": "Rapporter une information avec إنّ",
+        "example": "كاتبة إن الخبر اتأكد",
+        "explanation": "إنّ introduit le contenu rapporté, proche de « que »."
+      },
+      {
+        "title": "Exprimer une possibilité avec ممكن",
+        "example": "الصورة ممكن تكون قديمة",
+        "explanation": "ممكن suivi d’un verbe exprime une possibilité."
+      },
+      {
+        "title": "Exprimer une concession avec حتى لو",
+        "example": "حتى لو كان فيه جزء صحيح",
+        "explanation": "حتى لو signifie « même si »."
+      },
+      {
+        "title": "Comparer deux priorités avec أهم من",
+        "example": "التأكد أهم من سرعة المشاركة",
+        "explanation": "أهم من signifie « plus important que »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "مَنْشُور",
+        "latin": "manshur",
+        "meaning": "une publication",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مَصْدَر",
+        "latin": "maṣdar",
+        "meaning": "une source",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "رَابِط",
+        "latin": "rabeṭ",
+        "meaning": "un lien Internet",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مَوْثُوق",
+        "latin": "mawthu2",
+        "meaning": "fiable",
+        "kind": "Adjectif masculin"
+      },
+      {
+        "term": "مُضَلِّل",
+        "latin": "moḍallel",
+        "meaning": "trompeur",
+        "kind": "Adjectif masculin"
+      },
+      {
+        "term": "تَأَكُّد",
+        "latin": "ta2akkod",
+        "meaning": "une vérification, le fait de s’assurer",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مُشَارَكَة",
+        "latin": "mosharaka",
+        "meaning": "un partage, une participation",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "يِنْتَشِر",
+        "latin": "yintisher",
+        "meaning": "se répandre, circuler",
+        "kind": "Verbe",
+        "forms": "Présent : ينتشر · Passé : انتشر · Futur : هينتشر"
+      },
+      {
+        "term": "يِتَأَكَّد",
+        "latin": "yit2akked",
+        "meaning": "vérifier, s’assurer",
+        "kind": "Verbe",
+        "forms": "Présent : يتأكد · Passé : اتأكد · Futur : هيتأكد"
+      },
+      {
+        "term": "يِمْسَح",
+        "latin": "yimsaḥ",
+        "meaning": "effacer, supprimer",
+        "kind": "Verbe",
+        "forms": "Présent : يمسح · Passé : مسح · Futur : هيمسح"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « même si » ?",
+        "options": [
+          "حتى لو",
+          "أهم من",
+          "قبل كده"
+        ],
+        "accepted": [
+          "حتى لو"
+        ],
+        "explanation": "حتى لو introduit une concession."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « une source fiable »",
+        "prompt": "مصدر ___",
+        "accepted": [
+          "موثوق"
+        ],
+        "solution": "موثوق",
+        "explanation": "موثوق signifie « fiable »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « vérifier la source »",
+        "prompt": "___ من المصدر",
+        "accepted": [
+          "التأكد"
+        ],
+        "solution": "التأكد",
+        "explanation": "التأكد signifie « le fait de vérifier / s’assurer »."
+      },
+      {
+        "type": "text",
+        "question": "Dites : « La photo peut être ancienne. »",
+        "prompt": "الصورة ممكن ___ قديمة.",
+        "accepted": [
+          "تكون"
+        ],
+        "solution": "تكون",
+        "explanation": "ممكن تكون exprime la possibilité."
+      }
+    ]
+  },
+  "5": {
+    "title": "Organiser une journée de bénévolat",
+    "setting": "Une équipe prépare une action de nettoyage au bord du Nil",
+    "dialogue": [
+      {
+        "speaker": "Mariam",
+        "original": "إِحْنَا عَايْزِينْ نِنَظَّمْ يَوْمْ تَطَوُّعْ يَوْمَ السَّبْتْ.",
+        "latin": "Eḥna 3ayzin nenaẓẓem yom taṭawwo3 yom is-sabt.",
+        "fr": "Nous voulons organiser une journée de bénévolat samedi."
+      },
+      {
+        "speaker": "Omar",
+        "original": "فِكْرَة حِلْوَة. هَنِعْمِلْهَا فِينْ بِالظَّبْطْ؟",
+        "latin": "Fekra ḥelwa. Han3emelha fein biḍ-ḍabṭ?",
+        "fr": "Bonne idée. Où exactement allons-nous l’organiser ?"
+      },
+      {
+        "speaker": "Mariam",
+        "original": "عَلَى ضِفَّة النِّيلْ، فِي المِنْطَقَة اللِّي جَنْبَ الكُوبْرِي.",
+        "latin": "3ala ḍeffet in-Nil, fil-minṭa2a illi ganb il-kobri.",
+        "fr": "Sur la rive du Nil, dans le secteur près du pont."
+      },
+      {
+        "speaker": "Omar",
+        "original": "لازِمْ نِطْلَعْ تَصْرِيحْ مِنَ الحَيّ قَبْلَ مَا نِبْدَأْ.",
+        "latin": "Lazem niṭla3 taṣriḥ men il-ḥayy abl ma nibda2.",
+        "fr": "Il faut obtenir une autorisation de la municipalité avant de commencer."
+      },
+      {
+        "speaker": "Mariam",
+        "original": "أَنَا كَلَّمْتْهُمْ، وَقَالُوا إِنَّهُمْ هَيِبْعَتُوا حَدّ يِسَاعِدْنَا فِي تَنْظِيمْ المَكَانْ.",
+        "latin": "Ana kallamtohom, w 2alu ennehom hayib3atu ḥadd yisa3edna fi tanẓim il-makan.",
+        "fr": "Je les ai contactés et ils ont dit qu’ils enverraient quelqu’un pour nous aider à organiser le lieu."
+      },
+      {
+        "speaker": "Omar",
+        "original": "مُمْتَازْ. بَسّ مُحْتَاجِينْ قُفَّازَاتْ وَأَكْيَاسْ كَبِيرَة لِلزِّبَالَة.",
+        "latin": "Momtaz. Bass moḥtagin 2offazat w akyas kebira liz-zebala.",
+        "fr": "Excellent. Mais il nous faut des gants et de grands sacs-poubelle."
+      },
+      {
+        "speaker": "Mariam",
+        "original": "مُمْكِنْ نِطْلُبْهَا مِنَ الجَمْعِيَّة اللِّي تَعَاوَنْتْ مَعَاهَا السَّنَة اللِّي فَاتَتْ.",
+        "latin": "Momkin niṭlobha men il-gam3eyya illi ta3awent ma3aha is-sana illi fatet.",
+        "fr": "Nous pouvons les demander à l’association avec laquelle j’ai collaboré l’année dernière."
+      },
+      {
+        "speaker": "Omar",
+        "original": "وَلازِمْ نِفْصِلْ البِلَاسْتِيكْ عَنِ الوَرَقْ، عَشَانْ يِتْعَادْ تَدْوِيرُهُمْ.",
+        "latin": "W lazim nifṣel il-plastik 3an il-wara2, 3ashan yit3ad tadwirhom.",
+        "fr": "Et nous devons séparer le plastique du papier pour qu’ils soient recyclés."
+      },
+      {
+        "speaker": "Mariam",
+        "original": "هَابْعَتْ دَعْوَة لِلْمُتَطَوِّعِينْ، وَهَطْلُبْ مِنْ كُلّ وَاحِدْ يِأَكِّدْ حُضُورُهْ.",
+        "latin": "Hab3at da3wa lil-motaṭawwe3in, w haṭlob men koll waḥed yi2akked ḥoḍuro.",
+        "fr": "Je vais envoyer une invitation aux bénévoles et demander à chacun de confirmer sa présence."
+      },
+      {
+        "speaker": "Omar",
+        "original": "كِدَه تَمَامْ. لَوْ كُلّ وَاحِدْ جَابْ مَعَاهُ شَخْصْ، هَنِقْدَرْ نِعْمِلْ شُغْلْ أَكْبَرْ.",
+        "latin": "Kida tamam. Law koll waḥed gab ma3ah shakhs, hani2dar ni3mel shoghl akbar.",
+        "fr": "Parfait. Si chacun vient avec une personne, nous pourrons accomplir davantage."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer une nécessité avec لازم",
+        "example": "لازم نطلع تصريح",
+        "explanation": "لازم signifie « il faut / devoir » et est suivi directement du verbe."
+      },
+      {
+        "title": "Rapporter des paroles avec قالوا إن",
+        "example": "قالوا إنهم هيبعتوا حد",
+        "explanation": "إن introduit le contenu de ce qui a été dit."
+      },
+      {
+        "title": "Relier un nom avec اللي",
+        "example": "الجمعية اللي تعاونت معاها",
+        "explanation": "اللي introduit une relative ; معاها signifie « avec laquelle » ici."
+      },
+      {
+        "title": "Exprimer le but avec عشان",
+        "example": "عشان يتعاد تدويرهم",
+        "explanation": "عشان introduit le but ; يتعاد تدويرهم signifie « qu’ils soient recyclés »."
+      },
+      {
+        "title": "Faire une hypothèse avec لو",
+        "example": "لو كل واحد جاب معاه شخص",
+        "explanation": "لو introduit une condition dont la conséquence est exprimée au futur."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "تَطَوُّع",
+        "latin": "taṭawwo3",
+        "meaning": "du bénévolat",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "ضِفَّة",
+        "latin": "ḍeffa",
+        "meaning": "une rive",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "تَصْرِيح",
+        "latin": "taṣriḥ",
+        "meaning": "une autorisation",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "الحَيّ",
+        "latin": "il-ḥayy",
+        "meaning": "la municipalité, le quartier administratif",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "قُفَّاز",
+        "latin": "2offaz",
+        "meaning": "un gant",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "زِبَالَة",
+        "latin": "zebala",
+        "meaning": "des déchets, des ordures",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "جَمْعِيَّة",
+        "latin": "gam3eyya",
+        "meaning": "une association",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "مُتَطَوِّع",
+        "latin": "motaṭawwe3",
+        "meaning": "un bénévole",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "يِنَظَّم",
+        "latin": "yenaẓẓem",
+        "meaning": "organiser",
+        "kind": "Verbe",
+        "forms": "Présent : ينظّم · Passé : نظّم · Futur : هينظّم"
+      },
+      {
+        "term": "يِتْعَاد تَدْوِير",
+        "latin": "yit3ad tadwir",
+        "meaning": "être recyclé",
+        "kind": "Expression verbale",
+        "forms": "Présent : يتعاد تدوير · Passé : اتعاد تدوير · Futur : هيتعاد تدوير"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel mot signifie « autorisation » ?",
+        "options": [
+          "تصريح",
+          "ضفة",
+          "دعوة"
+        ],
+        "accepted": [
+          "تصريح"
+        ],
+        "explanation": "تصريح désigne une autorisation officielle."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Il faut obtenir une autorisation. »",
+        "prompt": "لازم نطلع ___",
+        "accepted": [
+          "تصريح"
+        ],
+        "solution": "تصريح",
+        "explanation": "لازم exprime la nécessité ; تصريح signifie « autorisation »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « avec laquelle j’ai collaboré »",
+        "prompt": "اللي ___ معاها",
+        "accepted": [
+          "تعاونت"
+        ],
+        "solution": "تعاونت",
+        "explanation": "تعاونت signifie « j’ai collaboré » ; اللي relie la relative au nom."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Si chacun vient avec une personne… »",
+        "prompt": "لو كل واحد ___ معاه شخص",
+        "accepted": [
+          "جاب"
+        ],
+        "solution": "جاب",
+        "explanation": "لو introduit la condition ; جاب signifie « a amené »."
+      }
+    ]
+  }
 }
  }
 };
