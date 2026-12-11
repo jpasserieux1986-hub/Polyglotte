@@ -319,7 +319,47 @@ export const lessonContent = {
      {type:'text',question:'Traduisez : « Je voudrais éviter de rentrer de nuit. »',prompt:'بغيت ___ الرجوع فالليل.',accepted:['نتجنب'],solution:'نتجنب',explanation:'نتجنب signifie « j’évite ». Le préfixe نـ marque ici la première personne du singulier.'},
      {type:'text',question:'Complétez : « au cas où il y aurait un retard »',prompt:'إلا طرا شي ___',accepted:['تأخير'],solution:'تأخير',explanation:'تأخير signifie « retard ». La construction إلا طرا شي… évoque une éventualité.'}
     ]
-   }
+   3: {
+    title:'Négocier un trajet en grand taxi',
+    setting:'À la station de taxis d’un village, un voyageur cherche à rejoindre une vallée voisine',
+    dialogue:[
+     {speaker:'Le voyageur',original:'السَّلَامْ عَلِيكْ، بْغِيتْ نْمْشِي لْوَاحْدْ الدُّوَّارْ فْوَادْ تْغْيَغْتْ. وَاشْ كَايْنْ شِي طَاكْسِي غَادِي لْتَمَّا؟',latin:'S-slam 3lik, bghit nmshi l-waḥed d-dwwar f-wad Tghyght. Wash kayn shi taxi ghadi l-temma?',fr:'Bonjour, je voudrais aller dans un village de la vallée de Tighyght. Y a-t-il un taxi qui s’y rend ?'},
+     {speaker:'Le chauffeur',original:'إِيِيهْ، كَايْنْ طَاكْسِي كْبِيرْ كَيْخْرَجْ مْنْ هْنَا، وَلَكِنْ خَاصُّو يْكْمَّلْ الرُّكَّابْ.',latin:'Iyyeh, kayn taxi kbir kaykhrej men hna, walakin khassu ykmmel r-rkkab.',fr:'Oui, un grand taxi part d’ici, mais il faut qu’il complète le nombre de passagers.'},
+     {speaker:'Le voyageur',original:'شْحَالْ بَاقِي لِيهْ بَاشْ يْخْرَجْ؟',latin:'Shḥal baqi lih bash ykhrej?',fr:'Combien de temps lui reste-t-il avant de partir ?'},
+     {speaker:'Le chauffeur',original:'مُمْكِنْ عَشْرِينْ دْقِيقَة، وَمُمْكِنْ نْتْسَنَّاوْ كْتَرْ إِلَا مَا جَاوْشْ النَّاسْ.',latin:'Momkin 3shrin dqiqa, w momkin ntsennaw kter ila ma jawsh n-nas.',fr:'Peut-être vingt minutes, mais nous pouvons attendre plus longtemps si les autres passagers n’arrivent pas.'},
+     {speaker:'Le voyageur',original:'وَاشْ نْقْدَرْ نْخَلَّصْ زْيَادَة بَاشْ نْخْرْجُو دَابَا؟',latin:'Wash nqder nkhlles zyada bash nkhrju daba?',fr:'Est-ce que je peux payer davantage pour que nous partions tout de suite ?'},
+     {speaker:'Le chauffeur',original:'إِلَا خْلَّصْتِي ثْمَنْ البْلَاصَاتْ اللِّي بَاقْيِينْ، نْقْدَرُو نْخْرْجُو دَابَا.',latin:'Ila khllesti taman l-blaysat lli baqyin, nqedru nkhrju daba.',fr:'Si tu paies le prix des places restantes, nous pouvons partir immédiatement.'},
+     {speaker:'Le voyageur',original:'فْهَمْتْ. وْشْحَالْ غَادِي تْوَصَّلْنِي الطَّرِيقْ؟ وَاشْ كَاتْدُوزْ مِنْ مَنْطِقَة صْعِيبَة؟',latin:'Fhemt. W shḥal ghadi twṣṣelni t-triq? Wash katdouz men menṭiqa s3iba?',fr:'Je vois. Et combien de temps le trajet va-t-il prendre ? Est-ce que la route traverse une zone difficile ?'},
+     {speaker:'Le chauffeur',original:'غَادِي تْخْدْ شِي سَاعَة وَنْصّ، وَفْشِي مَقَاطِعْ الطَّرِيقْ ضَيِّقَة، خَاصَّنَا نْسُوقُو بِالشُّوِيَّة.',latin:'Ghadi tkhed shi sa3a w nss, w f-shi maqati3 t-triq dayqa, khassna nsuqu b-shwiya.',fr:'Cela prendra environ une heure et demie. Sur certains tronçons, la route est étroite ; il faudra rouler doucement.'},
+     {speaker:'Le voyageur',original:'مَا كَايْنْ حَتَّى مُشْكِلْ. غِيرْ عَافَاكْ، وَقَّفْ لِي شْوِيَّة قْرِيبْ مِنْ المْدْخَلْ دْيَالْ الدُّوَّارْ.',latin:'Ma kayn ḥtta moshkil. Ghir 3afak, weqqef li shwiya qrib men l-mdkhel dyal d-dwwar.',fr:'Pas de problème. Mais s’il vous plaît, déposez-moi près de l’entrée du village.'},
+     {speaker:'Le chauffeur',original:'مْتَّافْقِينْ. نْقُولْ لِيكْ مْلِّي نْقَرْبُو، وَتْقَدْرْ تْعْطِينِي الفْلُوسْ قْبَلْ مَا نْوْصْلُو.',latin:'Mttafqin. Ngul lik mlli nqerbu, w tqder t3ṭini l-flus qbel ma nweslu.',fr:'Entendu. Je te préviendrai quand nous approcherons, et tu pourras me donner l’argent avant notre arrivée.'}
+    ],
+    grammar:[
+     {title:'Exprimer le but avec باش',example:'نخلص زيادة باش نخرجو دابا',explanation:'باش signifie « pour / afin de ». Il introduit ici le résultat recherché : payer davantage afin de partir immédiatement.'},
+     {title:'Exprimer une possibilité avec ممكن',example:'ممكن عشرين دقيقة',explanation:'ممكن signifie « possible / peut-être ». Il peut être suivi directement d’une durée ou d’une proposition.'},
+     {title:'Parler d’une condition avec إلا',example:'إلا خلصتي ثمن البلايص',explanation:'إلا introduit une condition. خلصتي correspond ici à « tu paies » dans une condition tournée vers l’avenir.'},
+     {title:'Décrire une obligation collective avec خاصنا',example:'خاصنا نسوقو بشوية',explanation:'خاصنا signifie « il faut que nous ». Il est suivi d’un verbe à l’inaccompli : نسوقو (« nous conduisions »).'},
+     {title:'Situer un moment avec ملي',example:'ملي نقربو',explanation:'ملي signifie « quand / au moment où ». Il introduit une proposition temporelle : ملي نقربو (« quand nous approcherons »).'}
+    ],
+    vocabulary:[
+     {term:'طَاكْسِي كْبِير',latin:'taxi kbir',meaning:'grand taxi, taxi collectif',kind:'Nom masculin'},
+     {term:'الرُّكَّاب',latin:'r-rkkab',meaning:'les passagers',kind:'Nom masculin pluriel'},
+     {term:'البْلَاصَة',latin:'l-blasa',meaning:'la place, le siège',kind:'Nom féminin'},
+     {term:'الدَّقِيقَة',latin:'d-dqiqa',meaning:'la minute',kind:'Nom féminin'},
+     {term:'المَقَاطِع',latin:'l-maqati3',meaning:'les tronçons',kind:'Nom masculin pluriel'},
+     {term:'ضَيِّق',latin:'dayyeq',meaning:'étroit',kind:'Adjectif masculin'},
+     {term:'المَدْخَل',latin:'l-mdkhel',meaning:'l’entrée',kind:'Nom masculin'},
+     {term:'يْكَمَّل',latin:'ykemmel',meaning:'compléter, finir',kind:'Verbe',forms:'Présent : كيكمل · Passé : كمّل · Futur : غادي يكمل'},
+     {term:'يْسُوق',latin:'ysuq',meaning:'conduire',kind:'Verbe',forms:'Présent : كيسوق · Passé : ساق · Futur : غادي يسوق'},
+     {term:'يْقَرَّب',latin:'yqerreb',meaning:'approcher',kind:'Verbe',forms:'Présent : كيقرب · Passé : قرب · Futur : غادي يقرب'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression introduit le but ?',options:['باش','ملي','شحال'],accepted:['باش'],explanation:'باش signifie « pour / afin de ».'},
+     {type:'text',question:'Complétez : « Il faut que nous conduisions doucement. »',prompt:'خاصنا ___ بشوية.',accepted:['نسوقو'],solution:'نسوقو',explanation:'خاصنا est suivi du verbe à l’inaccompli : نسوقو.'},
+     {type:'text',question:'Traduisez : « Quand nous approcherons… »',prompt:'___ نقربو',accepted:['ملي'],solution:'ملي',explanation:'ملي introduit une proposition temporelle.'},
+     {type:'text',question:'Complétez : « Si tu paies le prix des places restantes… »',prompt:'إلا ___ ثمن البلايص اللي باقيين',accepted:['خلصتي'],solution:'خلصتي',explanation:'خلصتي est la forme de « tu as payé / tu paies » dans la condition.'}
+    ]
+   },
   }
  }
 };
