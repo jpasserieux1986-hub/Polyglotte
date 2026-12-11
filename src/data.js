@@ -19,11 +19,11 @@ export const languages = [
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն',flag:'🇦🇲'}
 ];
 export const resources = [
- {label:'Google Sheets',url:'https://docs.google.com/spreadsheets/d/1lHtY_twsBx0vIEr0q44JXYgIq4MsZYTR9d9b1tjppmI/edit?usp=drive_link'},
- {label:'I Love Languages',url:'https://ilovelanguages.org/'}
+ {label:'Langues',url:'https://docs.google.com/spreadsheets/d/1lHtY_twsBx0vIEr0q44JXYgIq4MsZYTR9d9b1tjppmI/edit?usp=drive_link'},
+ {label:'I Love Languages',url:'https://ilovelanguages.org/'},
+ {label:'Maroc & Moi',url:'https://www.marocemoi.com/login'}
 ];
 export const darijaResources = [
- {label:'Maroc & Moi',url:'https://www.marocemoi.com/login'},
  {label:'Learn Moroccan – Traducteur',url:'https://www.learnmoroccan.com/fr/translator'}
 ];
 
