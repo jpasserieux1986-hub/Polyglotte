@@ -651,7 +651,8 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « au lieu de compliquer la situation »',prompt:'___ ما نعقدو الوضع',accepted:['بلاصت'],solution:'بلاصت',explanation:'بلاصت ما signifie « au lieu de ».'}
     ]
    }
-  },
+  }
+ },
  masri: {
   A1: {
    1: {
