@@ -170,7 +170,7 @@ export const lessonContent = {
      {speaker:'Le guide',original:'إييه، كاين واحد المأوى قريب من هنا. يلا نمشيو.',latin:'Iyyeh, kayn wahed l-maawa qrib men hna. Yalla nmshiw.',fr:'Si, il y a un abri tout près d’ici. Allons-y.'}
     ],
     grammar:[
-     {title:'Rapporter un constat avec بان ليا',example:'بان ليا بلي الطريق مسدودة',explanation:'بان ليا signifie « j’ai constaté / il m’est apparu ». بلي introduit l’information constatée : « j’ai vu que… ».'},
+     {title:'Construire une relative avec اللي',example:'الطريق اللي كنا غاديين منها',explanation:'اللي est un pronom relatif invariable, qui signifie « qui », « que » ou « dont » selon la phrase. Il relie ici الطريق à la précision « que nous devions prendre ».'},
      {title:'Exprimer la capacité avec نقدر',example:'نقدروا ندوزوا',explanation:'نقدروا signifie « nous pouvons ». Il est suivi directement d’un verbe à l’inaccompli, ici ندوزوا (« passer »).'},
      {title:'Opposer deux idées avec ولكن',example:'ولكن غادي تكون طويلة',explanation:'ولكن signifie « mais ». Il relie deux propositions qui contrastent.'},
      {title:'Construire une condition négative',example:'إلا ما طاحش الشتا',explanation:'إلا signifie « si ». La négation du verbe se construit avec ما avant et ش après : ما طاحش (« il n’a pas plu »).'},
