@@ -4032,5 +4032,216 @@ export const lessonContent = {
   }
 }
 
+ ,
+ sudanese: {
+  A0: {
+   1: {
+    title: 'Faire connaissance et saluer',
+    setting: 'Deux personnes se rencontrent dans une maison à Khartoum',
+    dialogue: [
+     {speaker:'Mona',original:'السَّلَامُ عَلَيْكُمْ، كَيْفَكْ؟',latin:'As-salāmu ʿalaykum, kēfak?',fr:'Bonjour, comment vas-tu ?'},
+     {speaker:'Adam',original:'وَعَلَيْكُمُ السَّلَام، تَمَامْ، الحَمْدُ لِلّٰهِ. وَإِنْتِ؟',latin:'Wa ʿalaykum as-salām, tamām, al-ḥamdu lillāh. W inti?',fr:'Bonjour ! Très bien, Dieu merci. Et toi ?'},
+     {speaker:'Mona',original:'أَنَا كُوَيْسَة، شُكْرًا.',latin:'Ana kuwayyisa, shukran.',fr:'Je vais bien, merci.'},
+     {speaker:'Adam',original:'إِسْمَكْ شِنُو؟',latin:'Ismik shinu?',fr:'Comment tu t’appelles ?'},
+     {speaker:'Mona',original:'إِسْمِي مُنَى. وَإِنْتَ؟',latin:'Ismi Mona. W inta?',fr:'Je m’appelle Mona. Et toi ?'},
+     {speaker:'Adam',original:'أَنَا آدَمْ. تَشَرَّفْنَا.',latin:'Ana Adam. Tasharrafna.',fr:'Moi, c’est Adam. Enchanté.'},
+     {speaker:'Mona',original:'الشَّرَفْ لِي. إِنْتَ مِنْ وَيْن؟',latin:'Ash-sharaf li. Inta min wēn?',fr:'Tout le plaisir est pour moi. Tu viens d’où ?'},
+     {speaker:'Adam',original:'أَنَا مِنْ أُمُّ دُرْمَانْ، وَإِنْتِ؟',latin:'Ana min Umm Durmān, w inti?',fr:'Je viens d’Omdourman. Et toi ?'},
+     {speaker:'Mona',original:'أَنَا مِنَ الخُرْطُومْ.',latin:'Ana min al-Khurṭūm.',fr:'Je viens de Khartoum.'},
+     {speaker:'Adam',original:'أَهْلًا وَسَهْلًا، يَا مُنَى.',latin:'Ahlan wa sahlan, yā Mona.',fr:'Bienvenue, Mona !'}
+    ],
+    grammar: [
+     {title:'Saluer avec السلام عليكم',example:'السَّلَامُ عَلَيْكُمْ',explanation:'C’est une salutation courante. La réponse traditionnelle est وعليكم السلام. Dans la conversation quotidienne, on peut aussi entendre أهلاً.'},
+     {title:'Demander comment va quelqu’un',example:'كيفك؟',explanation:'كيفك؟ signifie « comment vas-tu ? ». La forme s’adresse à un homme ou à une femme dans beaucoup d’usages soudanais ; le contexte et la prononciation aident à identifier la personne.'},
+     {title:'Former une question avec شنو',example:'إسمك شنو؟',explanation:'شنو signifie « quoi / quel ». Placé après le nom, il sert à demander « ton nom, c’est quoi ? », une tournure très naturelle au Soudan.'},
+     {title:'Dire « je m’appelle » avec اسمي',example:'اسمي منى',explanation:'اسمي signifie littéralement « mon nom ». On peut répondre simplement اسمي + prénom.'},
+     {title:'Dire son origine avec من',example:'أنا من الخرطوم',explanation:'من signifie « de / depuis ». أنا من + ville permet de dire d’où l’on vient.'}
+    ],
+    vocabulary: [
+     {term:'السَّلَام',latin:'as-salām',meaning:'la paix ; salutation',kind:'Nom masculin'},
+     {term:'كَيْفَك',latin:'kēfak',meaning:'comment vas-tu ?',kind:'Expression'},
+     {term:'تَمَام',latin:'tamām',meaning:'bien, parfait',kind:'Adjectif / réponse'},
+     {term:'كُوَيْس',latin:'kuwayyis',meaning:'bien (masculin)',kind:'Adjectif'},
+     {term:'شِنُو',latin:'shinu',meaning:'quoi, quel',kind:'Mot interrogatif'},
+     {term:'إِسْم',latin:'ism',meaning:'nom',kind:'Nom masculin'},
+     {term:'تَشَرَّفْنَا',latin:'tasharrafna',meaning:'enchanté',kind:'Expression'},
+     {term:'وَيْن',latin:'wēn',meaning:'où',kind:'Mot interrogatif'},
+     {term:'زُول',latin:'zōl',meaning:'personne, individu (usage soudanais)',kind:'Nom'},
+     {term:'أَهْلًا وَسَهْلًا',latin:'ahlan wa sahlan',meaning:'bienvenue',kind:'Expression'}
+    ],
+    exercises: [
+     {type:'choice',question:'Comment demande-t-on « comment tu t’appelles ? » en soudanais ?',options:['إسمك شنو؟','إنت من وين؟','كيفك؟'],accepted:['إسمك شنو؟'],explanation:'إسمك شنو؟ signifie littéralement « ton nom, quoi ? ».'},
+     {type:'text',question:'Complétez : « Je m’appelle Adam. »',prompt:'___ آدم.',accepted:['اسمي'],solution:'اسمي',explanation:'اسمي signifie « mon nom ».'},
+     {type:'text',question:'Complétez : « Je viens de Khartoum. »',prompt:'أنا ___ الخرطوم.',accepted:['من'],solution:'من',explanation:'من indique l’origine : « de ».'},
+     {type:'text',question:'Écrivez « Très bien, Dieu merci » en arabe.',prompt:'Écrivez la réponse soudanaise.',accepted:['تمام الحمد لله','تمام، الحمد لله'],solution:'تمام، الحمد لله',explanation:'تمام، الحمد لله est une réponse très courante.'}
+    ]
+   },
+   2: {
+    title: 'Présenter sa famille',
+    setting: 'Mona montre des photos de sa famille à Adam',
+    dialogue: [
+     {speaker:'Adam',original:'دِيلْ صُوَرْ أُسْرَتِك؟',latin:'Dēl ṣuwar usratik?',fr:'Ce sont les photos de ta famille ?'},
+     {speaker:'Mona',original:'أَيُوَهْ، دِيلْ أَهْلِي.',latin:'Aywa, dēl ahli.',fr:'Oui, ce sont les miens.'},
+     {speaker:'Adam',original:'دَا أَبُوك؟',latin:'Dā abūk?',fr:'C’est ton père ?'},
+     {speaker:'Mona',original:'أَيُوَهْ، دَا أَبُوي، وَدِي أُمِّي.',latin:'Aywa, dā abūy, wa di ummi.',fr:'Oui, c’est mon père, et voici ma mère.'},
+     {speaker:'Adam',original:'عِنْدِكْ إِخْوَان؟',latin:'ʿIndik ikhwān?',fr:'Tu as des frères et sœurs ?'},
+     {speaker:'Mona',original:'عِنْدِي أَخْتَيْنْ وَأَخْ وَاحِدْ.',latin:'ʿIndi ukhtēn wa akh wāḥid.',fr:'J’ai deux sœurs et un frère.'},
+     {speaker:'Adam',original:'أُخْتِك الكَبِيرَة سَاكْنَة مَعَاكُمْ؟',latin:'Ukhtik al-kabīra sākna maʿākum?',fr:'Ta grande sœur habite avec vous ?'},
+     {speaker:'Mona',original:'لَأْ، هِيَّ سَاكْنَة فِي مَدَنِي.',latin:'Laʾ, hiyya sākna fi Madani.',fr:'Non, elle habite à Madani.'},
+     {speaker:'Adam',original:'وَأَخُوكْ؟',latin:'W akhūk?',fr:'Et ton frère ?'},
+     {speaker:'Mona',original:'هُوَّ لِسَّهْ مَعَانَا فِي البَيْتْ.',latin:'Huw wa lissa maʿāna fi al-bēt.',fr:'Lui, il habite encore avec nous.'}
+    ],
+    grammar: [
+     {title:'Désigner « ceci / cela » avec دا et دي',example:'دا أبوي، ودي أمي',explanation:'دا désigne un nom masculin (« celui-ci ») et دي un nom féminin (« celle-ci »). Ce sont des démonstratifs très fréquents à l’oral soudanais.'},
+     {title:'Exprimer la possession avec عندي',example:'عندي أختين',explanation:'عندي signifie « j’ai ». Pour changer de personne : عندك (« tu as »), عندو (« il a »), عندها (« elle a »).'},
+     {title:'Parler de la famille avec أهل',example:'ديل أهلي',explanation:'أهل signifie « famille / proches ». أهلي signifie « ma famille ». Le pluriel démonstratif ديل signifie « ceux-ci / ce sont ».'},
+     {title:'Former un pluriel de deux avec ـين',example:'أختين',explanation:'Le suffixe ـين forme ici le duel : أختين signifie « deux sœurs ». Pour « deux frères », on peut dire أخوين.'},
+     {title:'Situer avec ساكن في',example:'هي ساكنة في مدني',explanation:'ساكن / ساكنة signifie « habiter » ou « résider » dans cette construction. في introduit le lieu : ساكن في الخرطوم (« habiter à Khartoum »).'}
+    ],
+    vocabulary: [
+     {term:'أَهْل',latin:'ahl',meaning:'famille, proches',kind:'Nom collectif'},
+     {term:'أَبُوي',latin:'abūy',meaning:'mon père',kind:'Nom'},
+     {term:'أُمِّي',latin:'ummi',meaning:'ma mère',kind:'Nom'},
+     {term:'أَخ',latin:'akh',meaning:'frère',kind:'Nom masculin'},
+     {term:'أُخْت',latin:'ukht',meaning:'sœur',kind:'Nom féminin'},
+     {term:'صُورَة',latin:'ṣūra',meaning:'photo, image',kind:'Nom féminin'},
+     {term:'كَبِير',latin:'kabīr',meaning:'grand, âgé',kind:'Adjectif'},
+     {term:'سَاكِن',latin:'sākin',meaning:'habitant, qui réside',kind:'Adjectif / participe'},
+     {term:'لِسَّه',latin:'lissa',meaning:'encore, toujours',kind:'Adverbe'},
+     {term:'البَيْت',latin:'al-bēt',meaning:'la maison',kind:'Nom masculin'}
+    ],
+    exercises: [
+     {type:'choice',question:'Quel démonstratif utilise-t-on avec un nom féminin ?',options:['دا','دي','ديل'],accepted:['دي'],explanation:'دي est la forme féminine ; دا est masculin.'},
+     {type:'text',question:'Complétez : « J’ai deux sœurs. »',prompt:'عندي ___',accepted:['أختين'],solution:'أختين',explanation:'أختين est le duel de أخت.'},
+     {type:'text',question:'Traduisez : « ma mère »',prompt:'Écrivez en arabe.',accepted:['أمي','أُمِّي'],solution:'أُمِّي',explanation:'أمي signifie « ma mère ».'},
+     {type:'text',question:'Complétez : « Elle habite à Madani. »',prompt:'هي ساكنة ___ مدني.',accepted:['في'],solution:'في',explanation:'في introduit le lieu.'}
+    ]
+   },
+   3: {
+    title: 'Commander un thé dans un café',
+    setting: 'Dans un petit café de Khartoum',
+    dialogue: [
+     {speaker:'Le serveur',original:'أَهْلًا، تَفَضَّلُوا. تَشْرَبُوا شِنُو؟',latin:'Ahlan, tafaḍḍalu. Tishrabu shinu?',fr:'Bienvenue, je vous en prie. Qu’est-ce que vous prenez à boire ?'},
+     {speaker:'Adam',original:'عَايِزْ شَايْ بِاللَّبَنْ، لَوْ سَمَحْتْ.',latin:'ʿĀyiz shāy bil-laban, law samaḥt.',fr:'Je voudrais un thé au lait, s’il vous plaît.'},
+     {speaker:'Mona',original:'وَأَنَا عَايْزَة شَايْ بِالنَّعْنَاعْ.',latin:'Wa ana ʿāyza shāy bin-naʿnāʿ.',fr:'Et moi, je voudrais un thé à la menthe.'},
+     {speaker:'Le serveur',original:'السُّكَّرْ كَتِيرْ وَلَّا شْوَيَّة؟',latin:'As-sukkar katīr walla shwayya?',fr:'Beaucoup de sucre ou un peu ?'},
+     {speaker:'Adam',original:'شْوَيَّة بَسْ، شُكْرًا.',latin:'Shwayya bas, shukran.',fr:'Un peu seulement, merci.'},
+     {speaker:'Mona',original:'أَنَا مِنْ غَيْرْ سُكَّرْ.',latin:'Ana min ghēr sukkar.',fr:'Moi, sans sucre.'},
+     {speaker:'Le serveur',original:'حَاضِرْ. عَايْزِينْ مَوَيَّة كَمَانْ؟',latin:'Ḥāḍir. ʿĀyzīn mōya kamān?',fr:'Bien sûr. Vous voulez aussi de l’eau ?'},
+     {speaker:'Adam',original:'أَيُوَهْ، جِيبْ لِينَا قِرْبَة مَوَيَّة.',latin:'Aywa, jīb līna qirba mōya.',fr:'Oui, apportez-nous une bouteille d’eau.'},
+     {speaker:'Le serveur',original:'تَمَامْ، الشَّايْ جَايْ حَالًا.',latin:'Tamām, ash-shāy jāy ḥālan.',fr:'Très bien, le thé arrive tout de suite.'},
+     {speaker:'Mona',original:'تِسْلَمْ، مَا قَصَّرْتْ.',latin:'Tislam, ma qaṣṣart.',fr:'Merci beaucoup, c’est très gentil.'}
+    ],
+    grammar: [
+     {title:'Exprimer une envie avec عايز / عايزة',example:'عايز شاي / عايزة شاي',explanation:'عايز est la forme masculine (« je veux ») et عايزة la forme féminine. Le mot s’accorde avec la personne qui parle.'},
+     {title:'Commander poliment avec لو سمحت',example:'شاي باللبن، لو سمحت',explanation:'لو سمحت signifie « s’il te plaît / s’il vous plaît ». On l’emploie couramment pour faire une demande.'},
+     {title:'Proposer une alternative avec ولّا',example:'كتير ولّا شوية؟',explanation:'ولّا signifie « ou bien ». Il permet de proposer deux choix dans une question.'},
+     {title:'Dire « sans » avec من غير',example:'من غير سكر',explanation:'من غير signifie « sans ». On peut dire شاي من غير سكر (« thé sans sucre »).'},
+     {title:'Parler au pluriel avec عايزين',example:'عايزين موية؟',explanation:'عايزين signifie « nous voulons » ou « vous voulez » selon le contexte. Ici, le serveur s’adresse aux deux clients.'}
+    ],
+    vocabulary: [
+     {term:'شَاي',latin:'shāy',meaning:'thé',kind:'Nom masculin'},
+     {term:'لَبَنْ',latin:'laban',meaning:'lait',kind:'Nom masculin'},
+     {term:'نَعْنَاع',latin:'naʿnāʿ',meaning:'menthe',kind:'Nom masculin'},
+     {term:'سُكَّر',latin:'sukkar',meaning:'sucre',kind:'Nom masculin'},
+     {term:'مَوَيَّة',latin:'mōya',meaning:'eau (forme soudanaise familière)',kind:'Nom féminin'},
+     {term:'قِرْبَة',latin:'qirba',meaning:'récipient / bouteille d’eau',kind:'Nom féminin'},
+     {term:'كَتِير',latin:'katīr',meaning:'beaucoup',kind:'Adverbe'},
+     {term:'شْوَيَّة',latin:'shwayya',meaning:'un peu',kind:'Adverbe'},
+     {term:'حَالًا',latin:'ḥālan',meaning:'tout de suite',kind:'Adverbe'},
+     {term:'تِسْلَم',latin:'tislam',meaning:'merci, que Dieu te garde',kind:'Expression'}
+    ],
+    exercises: [
+     {type:'choice',question:'Comment dit-on « sans sucre » ?',options:['باللبن','من غير سكر','شوية بس'],accepted:['من غير سكر'],explanation:'من غير signifie « sans ».'},
+     {type:'text',question:'Complétez : « Je voudrais un thé » (un homme parle).',prompt:'___ شاي.',accepted:['عايز'],solution:'عايز',explanation:'عايز est la forme masculine.'},
+     {type:'text',question:'Traduisez « un peu ».',prompt:'Écrivez en arabe.',accepted:['شوية','شْوَيَّة'],solution:'شوية',explanation:'شوية signifie « un peu ».'},
+     {type:'text',question:'Complétez : « Beaucoup ou un peu ? »',prompt:'كتير ___ شوية؟',accepted:['ولا','ولّا'],solution:'ولّا',explanation:'ولّا sert à proposer une alternative.'}
+    ]
+   },
+   4: {
+    title: 'Demander son chemin',
+    setting: 'Dans une rue, près d’un arrêt de bus à Khartoum',
+    dialogue: [
+     {speaker:'Mona',original:'عَفْوًا، مَوْقِفْ البَاصَاتْ وَيْن؟',latin:'ʿAfwan, mawqif al-bāṣāt wēn?',fr:'Excusez-moi, où se trouve l’arrêt de bus ?'},
+     {speaker:'Un passant',original:'قُدَّامْ شْوَيَّة، بَعْدْ الإِشَارَة.',latin:'Quddām shwayya, baʿd al-ishāra.',fr:'Un peu plus loin, après le feu.'},
+     {speaker:'Mona',original:'أَمْشِي عَلَى طُولْ؟',latin:'Amshi ʿala ṭūl?',fr:'Je continue tout droit ?'},
+     {speaker:'Le passant',original:'أَيُوَهْ، أَمْشِي طُوَالِي.',latin:'Aywa, amshi ṭawāli.',fr:'Oui, continuez tout droit.'},
+     {speaker:'Mona',original:'وَبَعْدِينْ أَلْفُّ يَمِينْ وَلَّا شِمَالْ؟',latin:'W baʿdēn alf yamin walla shimāl?',fr:'Et ensuite, je tourne à droite ou à gauche ?'},
+     {speaker:'Le passant',original:'أَلْفِّي شِمَالْ، حَتَلَاقِي المَوْقِفْ هُنَاكْ.',latin:'Aliffi shimāl, ḥatalāqi al-mawqif hunāk.',fr:'Tournez à gauche, vous trouverez l’arrêt là-bas.'},
+     {speaker:'Mona',original:'بَعِيدْ مِنْ هِنَا؟',latin:'Baʿīd min hinā?',fr:'C’est loin d’ici ?'},
+     {speaker:'Le passant',original:'لَأْ، خَمْسَة دَقَايِقْ مَشْي.',latin:'Laʾ, khamsa daqāyiq mashy.',fr:'Non, cinq minutes à pied.'},
+     {speaker:'Mona',original:'تَمَامْ، شُكْرًا عَلَى المُسَاعَدَة.',latin:'Tamām, shukran ʿala al-musāʿada.',fr:'Très bien, merci pour votre aide.'},
+     {speaker:'Le passant',original:'العَفْو، رِحْلَة سَعِيدَة.',latin:'Al-ʿafw, riḥla saʿīda.',fr:'Je vous en prie, bon voyage.'}
+    ],
+    grammar: [
+     {title:'Demander où avec وين',example:'موقف الباصات وين؟',explanation:'وين signifie « où ». En soudanais, il se place souvent à la fin de la question, après le lieu recherché.'},
+     {title:'Indiquer une position avec قدّام',example:'قدّام شوية',explanation:'قدّام signifie « devant / tout droit devant ». شوية atténue l’indication : « un peu plus loin ».'},
+     {title:'Donner une instruction avec أمشي',example:'أمشي على طول',explanation:'أمشي peut servir à dire « marche / continue ». À l’oral, le contexte indique s’il s’agit de « je marche » ou d’une consigne adressée à quelqu’un.'},
+     {title:'Enchaîner avec وبعدين',example:'وبعدين ألف يمين',explanation:'وبعدين signifie « et ensuite ». Il permet de donner plusieurs étapes dans un itinéraire.'},
+     {title:'Indiquer une direction avec يمين et شمال',example:'يمين / شمال',explanation:'يمين signifie « droite » et شمال « gauche ». On les emploie après un verbe de mouvement comme ألفّ (« tourner »).'}
+    ],
+    vocabulary: [
+     {term:'مَوْقِف',latin:'mawqif',meaning:'arrêt (de bus)',kind:'Nom masculin'},
+     {term:'بَاص',latin:'bāṣ',meaning:'bus',kind:'Nom masculin'},
+     {term:'إِشَارَة',latin:'ishāra',meaning:'feu de circulation, signal',kind:'Nom féminin'},
+     {term:'قُدَّام',latin:'quddām',meaning:'devant, tout droit devant',kind:'Adverbe'},
+     {term:'بَعْدِين',latin:'baʿdēn',meaning:'ensuite',kind:'Adverbe'},
+     {term:'يَمِين',latin:'yamīn',meaning:'droite',kind:'Nom / direction'},
+     {term:'شِمَال',latin:'shimāl',meaning:'gauche',kind:'Nom / direction'},
+     {term:'دَقِيقَة',latin:'daqīqa',meaning:'minute',kind:'Nom féminin'},
+     {term:'مَشْي',latin:'mashy',meaning:'à pied, marche',kind:'Nom'},
+     {term:'رِحْلَة',latin:'riḥla',meaning:'voyage, trajet',kind:'Nom féminin'}
+    ],
+    exercises: [
+     {type:'choice',question:'Quel mot signifie « où » ?',options:['وين','قدام','بعدين'],accepted:['وين'],explanation:'وين est le mot interrogatif « où ».'},
+     {type:'text',question:'Complétez : « Tournez à gauche. »',prompt:'ألفّ ___',accepted:['شمال'],solution:'شمال',explanation:'شمال signifie « à gauche ».'},
+     {type:'text',question:'Traduisez « ensuite ».',prompt:'Écrivez en arabe.',accepted:['بعدين','وبعدين'],solution:'بعدين',explanation:'بعدين signifie « ensuite ».'},
+     {type:'text',question:'Complétez : « cinq minutes à pied ».',prompt:'خمسة دقايق ___',accepted:['مشي'],solution:'مشي',explanation:'مشي signifie ici « à pied ».'}
+    ]
+   },
+   5: {
+    title: 'Acheter de l’eau et des fruits',
+    setting: 'Dans une petite épicerie de quartier',
+    dialogue: [
+     {speaker:'La cliente',original:'السَّلَامْ عَلَيْكُمْ، عِنْدَكُمْ مَوَيَّة بَارْدَة؟',latin:'As-salām ʿalaykum, ʿindakum mōya bārda?',fr:'Bonjour, vous avez de l’eau fraîche ?'},
+     {speaker:'Le commerçant',original:'أَيُوَهْ، عِنْدَنَا. عَايْزَة كَمْ قِرْبَة؟',latin:'Aywa, ʿindana. ʿĀyza kam qirba?',fr:'Oui, nous en avons. Combien de bouteilles voulez-vous ?'},
+     {speaker:'La cliente',original:'وَاحْدَة بَسْ. وَعِنْدَكْ مَوْزْ؟',latin:'Wāḥda bas. W ʿindak mōz?',fr:'Une seule. Et vous avez des bananes ?'},
+     {speaker:'Le commerçant',original:'أَيُوَهْ، المَوْزْ هُنَاكْ.',latin:'Aywa, al-mōz hunāk.',fr:'Oui, les bananes sont là-bas.'},
+     {speaker:'La cliente',original:'دِينِي نُصْ كِيلُو، لَوْ سَمَحْتْ.',latin:'Dīnī nuṣ kilo, law samaḥt.',fr:'Donnez-moi un demi-kilo, s’il vous plaît.'},
+     {speaker:'Le commerçant',original:'حَاضِرْ. عَايْزَة حَاجَة تَانِيَة؟',latin:'Ḥāḍir. ʿĀyza ḥāja tāniya?',fr:'Bien sûr. Vous voulez autre chose ?'},
+     {speaker:'La cliente',original:'لَأْ، كِدَا كِفَايَة. الحِسَابْ كَمْ؟',latin:'Laʾ, kidā kifāya. Al-ḥisāb kam?',fr:'Non, cela suffit. Combien je vous dois ?'},
+     {speaker:'Le commerçant',original:'أَلْفَيْنْ جُنَيْهْ.',latin:'Alfēn junēh.',fr:'Deux mille livres soudanaises.'},
+     {speaker:'La cliente',original:'تَفَضَّلْ، دَا المَبْلَغْ.',latin:'Tafaḍḍal, dā al-mablagh.',fr:'Tenez, voici la somme.'},
+     {speaker:'Le commerçant',original:'شُكْرًا، مَعَ السَّلَامَة.',latin:'Shukran, maʿ as-salāma.',fr:'Merci, au revoir.'}
+    ],
+    grammar: [
+     {title:'Demander si le vendeur a quelque chose avec عندك',example:'عندك موية باردة؟',explanation:'عندك signifie « tu as / vous avez ». Au pluriel ou pour s’adresser poliment à plusieurs personnes, on entend عندكم.'},
+     {title:'Demander une quantité avec كم',example:'عايزة كم قربة؟',explanation:'كم signifie « combien ». Il peut demander un nombre ou une quantité : عايزة كم؟ (« combien en voulez-vous ? »).'},
+     {title:'Donner une quantité avec نص',example:'نص كيلو',explanation:'نص signifie « moitié / demi ». نص كيلو correspond à un demi-kilo.'},
+     {title:'Dire « autre chose » avec حاجة تانية',example:'عايزة حاجة تانية؟',explanation:'حاجة signifie « chose » et تانية « autre / une autre ». Ensemble, l’expression signifie « autre chose ».'},
+     {title:'Demander le total avec الحساب كم',example:'الحساب كم؟',explanation:'الحساب signifie « l’addition / le compte ». الحساب كم؟ est une façon directe et naturelle de demander le montant à payer.'}
+    ],
+    vocabulary: [
+     {term:'مَوَيَّة',latin:'mōya',meaning:'eau',kind:'Nom féminin'},
+     {term:'بَارْد',latin:'bārid',meaning:'frais, froid (masculin)',kind:'Adjectif'},
+     {term:'قِرْبَة',latin:'qirba',meaning:'bouteille / récipient',kind:'Nom féminin'},
+     {term:'مَوْز',latin:'mōz',meaning:'bananes',kind:'Nom masculin collectif'},
+     {term:'نُص',latin:'nuṣ',meaning:'moitié, demi',kind:'Nom / quantité'},
+     {term:'حَاجَة',latin:'ḥāja',meaning:'chose',kind:'Nom féminin'},
+     {term:'تَانِيَة',latin:'tāniya',meaning:'autre, une autre (féminin)',kind:'Adjectif'},
+     {term:'كِفَايَة',latin:'kifāya',meaning:'assez, cela suffit',kind:'Expression'},
+     {term:'الحِسَاب',latin:'al-ḥisāb',meaning:'l’addition, le total',kind:'Nom masculin'},
+     {term:'جُنَيْه',latin:'junēh',meaning:'livre soudanaise',kind:'Nom masculin'}
+    ],
+    exercises: [
+     {type:'choice',question:'Comment dit-on « autre chose » ?',options:['حاجة تانية','نص كيلو','الحساب كم'],accepted:['حاجة تانية'],explanation:'حاجة تانية signifie « autre chose ».'},
+     {type:'text',question:'Complétez : « un demi-kilo ».',prompt:'___ كيلو',accepted:['نص'],solution:'نص',explanation:'نص signifie « moitié / demi ».'},
+     {type:'text',question:'Traduisez « l’addition ».',prompt:'Écrivez en arabe.',accepted:['الحساب'],solution:'الحساب',explanation:'الحساب désigne le montant à payer.'},
+     {type:'text',question:'Complétez : « Vous avez de l’eau fraîche ? »',prompt:'عندكم ___ باردة؟',accepted:['موية','مويّة'],solution:'موية',explanation:'موية est le mot courant pour « eau » au Soudan.'}
+    ]
+   }
+  }
+ }
+
  }
 };
