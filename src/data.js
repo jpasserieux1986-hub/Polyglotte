@@ -4325,6 +4325,4 @@ export const lessonContent = {
    }
   }
  }
-
- }
 };
