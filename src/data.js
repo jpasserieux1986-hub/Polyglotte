@@ -860,6 +860,1023 @@ export const lessonContent = {
      {type:'text',question:'Demandez : « En espèces ou par carte ? »',prompt:'كاش ___ بالكارت؟',accepted:['ولّا','ولا'],solution:'ولّا',explanation:'ولّا introduit les deux moyens de paiement proposés.'}
     ]
    }
+  },
+  A2: {
+  "1": {
+    "title": "Acheter un billet de train pour Alexandrie",
+    "setting": "À la gare Ramsès du Caire, au guichet des billets",
+    "dialogue": [
+      {
+        "speaker": "Le voyageur",
+        "original": "بَعْدَ إِذْنَكْ، عَايِزْ تَذْكَرَة لِلإِسْكَنْدَرِيَّة بُكْرَة الصُّبْحْ.",
+        "latin": "Ba3d eznak, 3ayez tazkara lil-Iskandariyya bokra iṣ-ṣobḥ.",
+        "fr": "Excusez-moi, je voudrais un billet pour Alexandrie demain matin."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "تِحِبّ القِطَارْ السَّاعَة كَامْ؟",
+        "latin": "Tiḥebb il-qiṭar is-sa3a kam?",
+        "fr": "À quelle heure souhaitez-vous prendre le train ?"
+      },
+      {
+        "speaker": "Le voyageur",
+        "original": "فِيهْ قِطَارْ قَبْلَ التِّسْعَة؟",
+        "latin": "Fiih qiṭar abl it-tis3a?",
+        "fr": "Y a-t-il un train avant neuf heures ?"
+      },
+      {
+        "speaker": "L’employé",
+        "original": "أَيُوَهْ، فِيهْ قِطَارْ السَّاعَة تَمَانْ وَنُصّ، وَفِيهْ وَاحِدْ السَّاعَة عَشَرَة.",
+        "latin": "Aywa, fiih qiṭar is-sa3a taman w noṣṣ, w fiih waḥed is-sa3a 3ashara.",
+        "fr": "Oui, il y a un train à huit heures et demie, et un autre à dix heures."
+      },
+      {
+        "speaker": "Le voyageur",
+        "original": "هَاخُدْ تَذْكَرَة رَايِحْ جَايْ، لَوْ سَمَحْتْ.",
+        "latin": "Haakhod tazkara rayiḥ gay, law samaḥt.",
+        "fr": "Je vais prendre un aller-retour, s’il vous plaît."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "دَرَجَة أُولَى وَلَّا تَانْيَة؟",
+        "latin": "Daraga ula walla tanya?",
+        "fr": "Première ou deuxième classe ?"
+      },
+      {
+        "speaker": "Le voyageur",
+        "original": "تَانْيَة، وَيَارِيتْ مَقْعَدْ جَنْبَ الشُّبَّاكْ.",
+        "latin": "Tanya, w ya reit ma23ad ganb ish-shobbak.",
+        "fr": "Deuxième classe, et si possible une place près de la fenêtre."
+      },
+      {
+        "speaker": "L’employé",
+        "original": "تَمَامْ. هَتِرْجَعْ إِمْتَى؟",
+        "latin": "Tamam. Haterga3 emta?",
+        "fr": "Très bien. Quand reviendrez-vous ?"
+      },
+      {
+        "speaker": "Le voyageur",
+        "original": "يَوْمَ الخَمِيسْ بَعْدَ الضُّهْرْ. التَّذْكَرَة بِكَامْ؟",
+        "latin": "Yom il-khamis ba3d iḍ-ḍohr. It-tazkara بكام?",
+        "fr": "Jeudi après-midi. Combien coûte le billet ?"
+      },
+      {
+        "speaker": "L’employé",
+        "original": "تِمَانْمِيَّة جُنَيْهْ. تِدْفَعْ كَاشْ وَلَّا بِالكَارْتْ؟",
+        "latin": "Tamanmiyya geneh. Tidfa3 cash walla bil-kart?",
+        "fr": "Huit cents livres. Vous payez en espèces ou par carte ?"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Le futur avec هـ",
+        "example": "هاخد تذكرة",
+        "explanation": "Le préfixe هـ placé devant le verbe exprime le futur : هاخد (« je prendrai »), هرجع (« je reviendrai »)."
+      },
+      {
+        "title": "Demander l’heure avec الساعة كام",
+        "example": "القطار الساعة كام؟",
+        "explanation": "الساعة كام signifie « à quelle heure ? ». La réponse peut être الساعة تمانية ونصّ (« à huit heures et demie »)."
+      },
+      {
+        "title": "L’aller-retour avec رايح جاي",
+        "example": "تذكرة رايح جاي",
+        "explanation": "رايح جاي désigne un billet aller-retour."
+      },
+      {
+        "title": "Exprimer un souhait avec يا ريت",
+        "example": "ويا ريت مقعد جنب الشباك",
+        "explanation": "يا ريت permet de formuler une préférence polie : « si possible / j’aimerais bien »."
+      },
+      {
+        "title": "Demander le moment avec إمتى",
+        "example": "هترجع إمتى؟",
+        "explanation": "إمتى signifie « quand ? » et se place souvent à la fin de la question."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "تَذْكَرَة",
+        "latin": "tazkara",
+        "meaning": "un billet",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "قِطَار",
+        "latin": "qiṭar",
+        "meaning": "un train",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مَحَطَّة",
+        "latin": "maḥaṭṭa",
+        "meaning": "une gare, une station",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "دَرَجَة أُولَى",
+        "latin": "daraga ula",
+        "meaning": "première classe",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "مَقْعَد",
+        "latin": "ma2عد",
+        "meaning": "un siège, une place assise",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "شُبَّاك",
+        "latin": "shobbak",
+        "meaning": "une fenêtre",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "رَايِح جَاي",
+        "latin": "rayiḥ gay",
+        "meaning": "aller-retour",
+        "kind": "Expression"
+      },
+      {
+        "term": "يِرْجَع",
+        "latin": "yirga3",
+        "meaning": "revenir",
+        "kind": "Verbe",
+        "forms": "Présent : يرجع · Passé : رجع · Futur : هيرجع"
+      },
+      {
+        "term": "يِدْفَع",
+        "latin": "yidfa3",
+        "meaning": "payer",
+        "kind": "Verbe",
+        "forms": "Présent : يدفع · Passé : دفع · Futur : هيدفع"
+      },
+      {
+        "term": "يِخُد",
+        "latin": "yikhod",
+        "meaning": "prendre",
+        "kind": "Verbe",
+        "forms": "Présent : ياخد · Passé : خد · Futur : هياخد"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression désigne un billet aller-retour ?",
+        "options": [
+          "رايح جاي",
+          "جنب الشباك",
+          "درجة تانية"
+        ],
+        "accepted": [
+          "رايح جاي"
+        ],
+        "explanation": "رايح جاي désigne l’aller et le retour."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Je prendrai un billet. »",
+        "prompt": "___ تذكرة.",
+        "accepted": [
+          "هاخد"
+        ],
+        "solution": "هاخد",
+        "explanation": "هـ marque ici le futur."
+      },
+      {
+        "type": "text",
+        "question": "Demandez « À quelle heure ? »",
+        "prompt": "الساعة ___؟",
+        "accepted": [
+          "كام"
+        ],
+        "solution": "كام",
+        "explanation": "الساعة كام signifie « à quelle heure ? »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « si possible, près de la fenêtre ».",
+        "prompt": "يا ريت مقعد ___ الشباك.",
+        "accepted": [
+          "جنب"
+        ],
+        "solution": "جنب",
+        "explanation": "جنب signifie « à côté de / près de »."
+      }
+    ]
+  },
+  "2": {
+    "title": "Acheter une carte SIM et un forfait Internet",
+    "setting": "Dans une boutique de téléphonie au Caire",
+    "dialogue": [
+      {
+        "speaker": "La cliente",
+        "original": "مَسَا الخَيْرْ، مُحْتَاجَة خَطّ جَدِيدْ لِلْمُوبَايِلْ.",
+        "latin": "Masa l-kheir, moḥtaga khaṭṭ gedid lil-mobayel.",
+        "fr": "Bonsoir, j’ai besoin d’une nouvelle ligne pour mon téléphone."
+      },
+      {
+        "speaker": "Le vendeur",
+        "original": "عِنْدِكْ خَطّ مَصْرِيّ قَبْلَ كِدَه؟",
+        "latin": "3andik khaṭṭ maṣri abl kida?",
+        "fr": "Avez-vous déjà eu une ligne égyptienne ?"
+      },
+      {
+        "speaker": "La cliente",
+        "original": "لَأْ، دِي أَوَّلْ مَرَّة. عَايْزَة كَمَانْ بَاقَة إِنْتَرْنِتْ.",
+        "latin": "La2, di awwel marra. 3ayza kaman ba2et internet.",
+        "fr": "Non, c’est la première fois. Je voudrais aussi un forfait Internet."
+      },
+      {
+        "speaker": "Le vendeur",
+        "original": "فِيهْ بَاقَة خَمْسَة جِيجَا وَبَاقَة عَشَرَة جِيجَا.",
+        "latin": "Fiih ba2a khamsa giga w ba2a 3ashara giga.",
+        "fr": "Il y a un forfait de cinq gigas et un forfait de dix gigas."
+      },
+      {
+        "speaker": "La cliente",
+        "original": "العَشَرَة جِيجَا صَالْحَة لِمُدَّة شَهْرْ؟",
+        "latin": "Il-3ashara giga ṣalḥa lemoddet shahr?",
+        "fr": "Les dix gigas sont-ils valables pendant un mois ?"
+      },
+      {
+        "speaker": "Le vendeur",
+        "original": "أَيُوَهْ، بَسّ البَاقَة مَا فِيهَاشْ مُكَالَمَاتْ.",
+        "latin": "Aywa, bass il-ba2a mafihaash mokalemat.",
+        "fr": "Oui, mais le forfait ne comprend pas les appels."
+      },
+      {
+        "speaker": "La cliente",
+        "original": "طَيِّبْ، أَقْدَرْ أَشْحَن رَصِيدْ بَعْدَ كِدَه؟",
+        "latin": "Ṭayyeb, a2dar ashḥan raṣid ba3d kida?",
+        "fr": "D’accord. Est-ce que je pourrai recharger du crédit ensuite ?"
+      },
+      {
+        "speaker": "Le vendeur",
+        "original": "طَبْعًا، مِنْ أَيّ مَاكِينَة أَوْ مِنْ عِنْدِنَا.",
+        "latin": "Ṭab3an, men ayy makina aw men 3andena.",
+        "fr": "Bien sûr, depuis n’importe quel distributeur ou chez nous."
+      },
+      {
+        "speaker": "La cliente",
+        "original": "إِيه الوَرَقْ المَطْلُوبْ عَشَانْ أَسَجِّلْ الخَطّ؟",
+        "latin": "Eh il-wara2 il-maṭlub 3ashan asaggel il-khaṭṭ?",
+        "fr": "Quels documents faut-il pour enregistrer la ligne ?"
+      },
+      {
+        "speaker": "Le vendeur",
+        "original": "جَوَازْ السَّفَرْ بِسّ، وَهَفَعَّلْهُولِكْ فِي دَقِيقَتِينْ.",
+        "latin": "Gawaz is-safar bass, w hafa33alhulek fi da2i2tein.",
+        "fr": "Seulement le passeport, et je vais l’activer pour vous en deux minutes."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer un besoin avec محتاج / محتاجة",
+        "example": "محتاجة خط جديد",
+        "explanation": "محتاج est masculin et محتاجة féminin pour dire « avoir besoin de »."
+      },
+      {
+        "title": "La première fois avec أول مرة",
+        "example": "دي أول مرة",
+        "explanation": "أول مرة signifie « la première fois »."
+      },
+      {
+        "title": "Exprimer une durée avec لمدة",
+        "example": "لمدة شهر",
+        "explanation": "لمدة signifie « pendant / pour une durée de »."
+      },
+      {
+        "title": "Nier avec ما...ش",
+        "example": "ما فيهاش مكالمات",
+        "explanation": "L’encadrement ما...ش forme une négation fréquente en égyptien."
+      },
+      {
+        "title": "Exprimer le but avec عشان",
+        "example": "عشان أسجل الخط",
+        "explanation": "عشان signifie « pour / afin de » et introduit le but."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "خَطّ",
+        "latin": "khaṭṭ",
+        "meaning": "une ligne téléphonique",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "بَاقَة",
+        "latin": "ba2a",
+        "meaning": "un forfait",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "جِيجَا",
+        "latin": "giga",
+        "meaning": "un gigaoctet (usage courant)",
+        "kind": "Nom féminin invariable"
+      },
+      {
+        "term": "مُكَالَمَة",
+        "latin": "mokalema",
+        "meaning": "un appel téléphonique",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "رَصِيد",
+        "latin": "raṣid",
+        "meaning": "du crédit téléphonique",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "شَحْن",
+        "latin": "shaḥn",
+        "meaning": "une recharge",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "جَوَاز السَّفَر",
+        "latin": "gawaz is-safar",
+        "meaning": "un passeport",
+        "kind": "Groupe nominal masculin"
+      },
+      {
+        "term": "يِفَعَّل",
+        "latin": "yifa33el",
+        "meaning": "activer",
+        "kind": "Verbe",
+        "forms": "Présent : يفعّل · Passé : فعّل · Futur : هيفعّل"
+      },
+      {
+        "term": "يِسَجِّل",
+        "latin": "yisaggel",
+        "meaning": "enregistrer",
+        "kind": "Verbe",
+        "forms": "Présent : يسجّل · Passé : سجّل · Futur : هيسجّل"
+      },
+      {
+        "term": "يِشْحَن",
+        "latin": "yishḥan",
+        "meaning": "recharger",
+        "kind": "Verbe",
+        "forms": "Présent : يشحن · Passé : شحن · Futur : هيشحن"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « avoir besoin de » au féminin ?",
+        "options": [
+          "محتاجة",
+          "مكالمة",
+          "صالحة"
+        ],
+        "accepted": [
+          "محتاجة"
+        ],
+        "explanation": "محتاجة est la forme féminine de « avoir besoin de »."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « pendant un mois »",
+        "prompt": "لمدة ___",
+        "accepted": [
+          "شهر"
+        ],
+        "solution": "شهر",
+        "explanation": "شهر signifie « mois »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « pour enregistrer la ligne »",
+        "prompt": "عشان ___ الخط",
+        "accepted": [
+          "أسجل"
+        ],
+        "solution": "أسجل",
+        "explanation": "عشان introduit le but ; أسجل signifie « j’enregistre »."
+      },
+      {
+        "type": "text",
+        "question": "Complétez la négation : « Le forfait ne comprend pas les appels. »",
+        "prompt": "الباقة ما فيها___ مكالمات",
+        "accepted": [
+          "ش"
+        ],
+        "solution": "ش",
+        "explanation": "La négation égyptienne encadre le verbe avec ما...ش."
+      }
+    ]
+  },
+  "3": {
+    "title": "Organiser une excursion avec un guide",
+    "setting": "Dans une agence locale, la veille d’une excursion",
+    "dialogue": [
+      {
+        "speaker": "La voyageuse",
+        "original": "إِحْنَا عَايْزِينْ نِعْمِلْ رِحْلَة لِلْفَيُّومْ يَوْمَ الجُمُعَة.",
+        "latin": "Eḥna 3ayzin ni3mel reḥla lil-Fayyum yom il-gom3a.",
+        "fr": "Nous voudrions faire une excursion au Fayoum vendredi."
+      },
+      {
+        "speaker": "Le guide",
+        "original": "تِحِبُّوا تِتْحَرَّكُوا مِنَ القَاهِرَة السَّاعَة كَامْ؟",
+        "latin": "Tiḥebbu titḥarraku men il-Qahira is-sa3a kam?",
+        "fr": "À quelle heure souhaitez-vous partir du Caire ?"
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "الأَحْسَن نِخْرُجْ بَدْرِي عَشَانْ نِلْحَقْ نِزُورْ البُحَيْرَة.",
+        "latin": "Il-aḥsan nikhrog badri 3ashan nilḥa2 nizur il-buḥeira.",
+        "fr": "Le mieux serait de partir tôt pour avoir le temps de visiter le lac."
+      },
+      {
+        "speaker": "Le guide",
+        "original": "مُمْكِنْ نِخْرُجْ السَّاعَة سِتَّة وَنُصّ، وَنِوْصَلْ قَبْلَ التِّسْعَة.",
+        "latin": "Momkin nikhrog is-sa3a setta w noṣṣ, w niwṣal abl it-tis3a.",
+        "fr": "Nous pouvons partir à six heures et demie et arriver avant neuf heures."
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "هَنِقْعُدْ قَدْ إِيهْ هُنَاكْ؟",
+        "latin": "Han2o3od add eh henak?",
+        "fr": "Combien de temps resterons-nous là-bas ?"
+      },
+      {
+        "speaker": "Le guide",
+        "original": "حَوَالَي سَاعَتِينْ، وَبَعْدَهَا هَنِرُوحْ لِوَادِي الرَّيَّانْ.",
+        "latin": "Ḥawalay sa3tein, w ba3deha haneruḥ li-Wadi ir-Rayyan.",
+        "fr": "Environ deux heures, puis nous irons à Wadi El Rayan."
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "هَلْ فِيهْ وَقْتْ لِلْغَدَا فِي مَكَانْ قَرِيبْ؟",
+        "latin": "Hal fiih wa2t lil-ghada fi makan 2arib?",
+        "fr": "Y aura-t-il le temps de déjeuner dans un endroit à proximité ?"
+      },
+      {
+        "speaker": "Le guide",
+        "original": "أَيُوَهْ، فِيهْ مَطْعَمْ بَلَدِيّ بِيِقَدِّمْ أَكْلْ مَحَلِّيّ.",
+        "latin": "Aywa, fiih maṭ3am baladi biy2addem akl maḥalli.",
+        "fr": "Oui, il y a un restaurant traditionnel qui sert des plats locaux."
+      },
+      {
+        "speaker": "La voyageuse",
+        "original": "حِلْوْ. السِّعْرْ شَامِلْ المُوَاصَلَاتْ وَتَذَاكِرْ الدُّخُولْ؟",
+        "latin": "Helw. Is-se3r shamel il-mowaṣalat w tazaker id-dokhul?",
+        "fr": "Très bien. Le prix comprend-il le transport et les billets d’entrée ?"
+      },
+      {
+        "speaker": "Le guide",
+        "original": "المُوَاصَلَاتْ وَالتَّذَاكِرْ آهْ، الغَدَا لَأْ. هَبَعَتْلَكُمْ التَّفَاصِيلْ عَلَى الوَاتْسَابْ.",
+        "latin": "Il-mowaṣalat wit-tazaker ah, il-ghada la2. Hab3atlakom it-tafaṣil 3ala il-Watsab.",
+        "fr": "Le transport et les billets, oui ; le déjeuner, non. Je vous enverrai les détails sur WhatsApp."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer un souhait collectif avec عايزين",
+        "example": "إحنا عايزين نعمل رحلة",
+        "explanation": "عايزين est le pluriel de عايز ; il est suivi du verbe à l’inaccompli."
+      },
+      {
+        "title": "Faire une suggestion avec الأحسن",
+        "example": "الأحسن نخرج بدري",
+        "explanation": "الأحسن signifie « le mieux » et permet de proposer une option."
+      },
+      {
+        "title": "Exprimer le but avec عشان",
+        "example": "عشان نلحق نزور البحيرة",
+        "explanation": "عشان introduit le but ; نلحق signifie ici « avoir le temps de »."
+      },
+      {
+        "title": "Demander une durée avec قد إيه",
+        "example": "هنقعد قد إيه؟",
+        "explanation": "قد إيه signifie « combien / quelle quantité » ; avec un verbe de durée, la question porte sur le temps."
+      },
+      {
+        "title": "Dire ce qui est inclus avec شامل",
+        "example": "السعر شامل المواصلات؟",
+        "explanation": "شامل signifie « qui comprend / inclus »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "رِحْلَة",
+        "latin": "reḥla",
+        "meaning": "une excursion, un voyage",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "بُحَيْرَة",
+        "latin": "buḥeira",
+        "meaning": "un lac",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "وَادِي",
+        "latin": "wadi",
+        "meaning": "une vallée",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مُرْشِد",
+        "latin": "morشد",
+        "meaning": "un guide",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "المُوَاصَلَات",
+        "latin": "il-mowaṣalat",
+        "meaning": "les transports",
+        "kind": "Nom féminin pluriel"
+      },
+      {
+        "term": "تَذْكَرَة دُخُول",
+        "latin": "tazkarit dokhul",
+        "meaning": "un billet d’entrée",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "تَفَاصِيل",
+        "latin": "tafaṣil",
+        "meaning": "des détails",
+        "kind": "Nom pluriel"
+      },
+      {
+        "term": "يِلْحَق",
+        "latin": "yilḥa2",
+        "meaning": "avoir le temps, réussir à temps",
+        "kind": "Verbe",
+        "forms": "Présent : يلحق · Passé : لحق · Futur : هيلحق"
+      },
+      {
+        "term": "يِوْصَل",
+        "latin": "yewṣal",
+        "meaning": "arriver",
+        "kind": "Verbe",
+        "forms": "Présent : يوصل · Passé : وصل · Futur : هيوصل"
+      },
+      {
+        "term": "يِقَدِّم",
+        "latin": "yi2addem",
+        "meaning": "servir, présenter",
+        "kind": "Verbe",
+        "forms": "Présent : يقدّم · Passé : قدّم · Futur : هيقدّم"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « le mieux » ?",
+        "options": [
+          "الأحسن",
+          "قد إيه",
+          "بعدها"
+        ],
+        "accepted": [
+          "الأحسن"
+        ],
+        "explanation": "الأحسن sert à faire une suggestion."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Nous voulons faire une excursion. »",
+        "prompt": "إحنا ___ نعمل رحلة.",
+        "accepted": [
+          "عايزين"
+        ],
+        "solution": "عايزين",
+        "explanation": "عايزين est la forme plurielle de « vouloir »."
+      },
+      {
+        "type": "text",
+        "question": "Demandez « Combien de temps resterons-nous ? »",
+        "prompt": "هنقعد ___ إيه؟",
+        "accepted": [
+          "قد"
+        ],
+        "solution": "قد",
+        "explanation": "قد إيه demande une quantité ou une durée."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « Le prix comprend le transport. »",
+        "prompt": "السعر ___ المواصلات.",
+        "accepted": [
+          "شامل"
+        ],
+        "solution": "شامل",
+        "explanation": "شامل signifie « qui comprend / inclus »."
+      }
+    ]
+  },
+  "4": {
+    "title": "Signaler un problème dans une location",
+    "setting": "Dans un appartement loué pour quelques jours",
+    "dialogue": [
+      {
+        "speaker": "La locataire",
+        "original": "مَسَا الخَيْرْ، فِيهْ مُشْكِلَة صَغَيَّرَة فِي الشَّقَّة.",
+        "latin": "Masa l-kheir, fiih moshkela ṣoghayyara fish-sha22a.",
+        "fr": "Bonsoir, il y a un petit problème dans l’appartement."
+      },
+      {
+        "speaker": "Le propriétaire",
+        "original": "خَيْرْ، فِيهْ إِيه؟",
+        "latin": "Kheir, fiih eh?",
+        "fr": "Qu’y a-t-il ?"
+      },
+      {
+        "speaker": "La locataire",
+        "original": "السَّخَّانْ مَشْ شَغَّالْ، وَالمَيَّة السَّاخْنَة مَقْطُوعَة.",
+        "latin": "Is-sakhkhan mish shaghghal, wil-mayya s-sakhna ma2ṭu3a.",
+        "fr": "Le chauffe-eau ne fonctionne pas et l’eau chaude est coupée."
+      },
+      {
+        "speaker": "Le propriétaire",
+        "original": "جَرَّبْتِي تِفْصِلِي الفِيشَة وَتِرَكِّبِيهَا تَانِي؟",
+        "latin": "Garrabti tefṣili il-fisha w terakkebiha tani?",
+        "fr": "Avez-vous essayé de débrancher la prise puis de la rebrancher ?"
+      },
+      {
+        "speaker": "La locataire",
+        "original": "أَيُوَهْ، بَسّ مَفِيشْ أَيّ تَغْيِيرْ.",
+        "latin": "Aywa, bass mafish ayy taghyir.",
+        "fr": "Oui, mais cela n’a rien changé."
+      },
+      {
+        "speaker": "Le propriétaire",
+        "original": "مَعْلِشْ، هَبَعَتْلَكْ فَنِّيّ يِبُصّ عَلَيْهَا.",
+        "latin": "Ma3lesh, hab3atlek fanni yiboṣṣ 3aleha.",
+        "fr": "Désolé, je vais vous envoyer un technicien pour regarder."
+      },
+      {
+        "speaker": "La locataire",
+        "original": "مُمْكِنْ يِيْجِي قَبْلَ السَّاعَة سِتَّة؟",
+        "latin": "Momkin yigi abl is-sa3a setta?",
+        "fr": "Pourrait-il venir avant six heures ?"
+      },
+      {
+        "speaker": "Le propriétaire",
+        "original": "هَكَلِّمُهْ دِلْوَقْتِي وَأَشُوفْ. أَنْتِي مَوْجُودَة فِي البَيْتْ؟",
+        "latin": "Hakallemo delwa2ti w ashuf. Enti mawguuda fil-bet?",
+        "fr": "Je vais l’appeler tout de suite et voir. Êtes-vous à l’appartement ?"
+      },
+      {
+        "speaker": "La locataire",
+        "original": "أَيُوَهْ، هَفْضَلْ هُنَا لِحَدّ السَّاعَة سَبْعَة.",
+        "latin": "Aywa, hafḍal hina leḥadd is-sa3a sab3a.",
+        "fr": "Oui, je resterai ici jusqu’à sept heures."
+      },
+      {
+        "speaker": "Le propriétaire",
+        "original": "تَمَامْ، هَبَعَتْلَكْ رِسَالَة أَوَّلْ مَا أَأَكِّدْ المِيعَادْ.",
+        "latin": "Tamam, hab3atlek resala awwel ma a2akked il-mi3ad.",
+        "fr": "Très bien, je vous enverrai un message dès que j’aurai confirmé l’heure."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Signaler un problème avec فيه مشكلة",
+        "example": "فيه مشكلة في الشقة",
+        "explanation": "فيه signifie « il y a » et permet d’introduire un problème."
+      },
+      {
+        "title": "Nier un état avec مش",
+        "example": "السخان مش شغال",
+        "explanation": "مش placé avant un adjectif ou un participe nie un état."
+      },
+      {
+        "title": "Demander si une action a été essayée avec جرّبت",
+        "example": "جربتي تفصلي الفيشة؟",
+        "explanation": "جرّبت suivi d’un verbe permet de demander si quelqu’un a essayé de faire quelque chose."
+      },
+      {
+        "title": "Parler du futur avec هـ",
+        "example": "هبعتلك فني",
+        "explanation": "Le préfixe هـ exprime le futur : هبعتلك (« je vous enverrai »)."
+      },
+      {
+        "title": "Exprimer « dès que » avec أول ما",
+        "example": "أول ما أأكد الميعاد",
+        "explanation": "أول ما signifie « dès que / aussitôt que »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "شَقَّة",
+        "latin": "sha22a",
+        "meaning": "un appartement",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "سَخَّان",
+        "latin": "sakhkhan",
+        "meaning": "un chauffe-eau",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مَيَّة سَاخْنَة",
+        "latin": "mayya sakhna",
+        "meaning": "de l’eau chaude",
+        "kind": "Groupe nominal féminin"
+      },
+      {
+        "term": "فِيشَة",
+        "latin": "fisha",
+        "meaning": "une prise électrique",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "فَنِّيّ",
+        "latin": "fanni",
+        "meaning": "un technicien",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مُشْكِلَة",
+        "latin": "moshkela",
+        "meaning": "un problème",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "مِيعَاد",
+        "latin": "mi3ad",
+        "meaning": "un horaire, un rendez-vous",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "يِفْصِل",
+        "latin": "yifṣel",
+        "meaning": "débrancher, couper",
+        "kind": "Verbe",
+        "forms": "Présent : يفصل · Passé : فصل · Futur : هيفصل"
+      },
+      {
+        "term": "يِرَكِّب",
+        "latin": "yirakkeb",
+        "meaning": "brancher, installer",
+        "kind": "Verbe",
+        "forms": "Présent : يركّب · Passé : ركّب · Futur : هيركّب"
+      },
+      {
+        "term": "يِأَكِّد",
+        "latin": "yi2akked",
+        "meaning": "confirmer",
+        "kind": "Verbe",
+        "forms": "Présent : يأكّد · Passé : أكّد · Futur : هيأكّد"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « il y a un problème » ?",
+        "options": [
+          "فيه مشكلة",
+          "مش شغال",
+          "أول ما"
+        ],
+        "accepted": [
+          "فيه مشكلة"
+        ],
+        "explanation": "فيه مشكلة introduit un problème."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Le chauffe-eau ne fonctionne pas. »",
+        "prompt": "السخان ___ شغال.",
+        "accepted": [
+          "مش"
+        ],
+        "solution": "مش",
+        "explanation": "مش nie l’état شغال (« en marche »)."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « Je vais vous envoyer un technicien. »",
+        "prompt": "___ لك فني.",
+        "accepted": [
+          "هبعت"
+        ],
+        "solution": "هبعت",
+        "explanation": "هبعت est le futur de « envoyer » à la première personne."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « dès que je confirme l’horaire »",
+        "prompt": "أول ما ___ الميعاد",
+        "accepted": [
+          "أأكد"
+        ],
+        "solution": "أأكد",
+        "explanation": "أول ما signifie « dès que »."
+      }
+    ]
+  },
+  "5": {
+    "title": "Raconter une visite et donner son avis",
+    "setting": "Le soir, deux amies parlent d’une visite au musée",
+    "dialogue": [
+      {
+        "speaker": "Mona",
+        "original": "رُحْتِي المَتْحَفْ الجَدِيدْ اللِّي فَتَحْ؟",
+        "latin": "Roḥti il-matḥaf il-gedid illi feteḥ?",
+        "fr": "Tu es allée au nouveau musée qui a ouvert ?"
+      },
+      {
+        "speaker": "Salma",
+        "original": "أَيُوَهْ، رُحْتُهْ أَمْبَارِحْ مَعَ أُخْتِي.",
+        "latin": "Aywa, roḥto embareḥ ma3 okhti.",
+        "fr": "Oui, j’y suis allée hier avec ma sœur."
+      },
+      {
+        "speaker": "Mona",
+        "original": "عَجَبَكْ؟ كَانْ زَحْمَة؟",
+        "latin": "3agebek? Kan zaḥma?",
+        "fr": "Ça t’a plu ? Il y avait du monde ?"
+      },
+      {
+        "speaker": "Salma",
+        "original": "عَجَبْنِي جِدًّا، بَسّ كَانْ فِيهْ نَاسْ كْتِيرْ فِي الأَوَّلْ.",
+        "latin": "3agebni geddan, bass kan fiih nas كتير fil-awwel.",
+        "fr": "Ça m’a beaucoup plu, mais il y avait beaucoup de monde au début."
+      },
+      {
+        "speaker": "Mona",
+        "original": "إِيه أَكْتَرْ حَاجَة لَفَتَتْ نَظَرِكْ؟",
+        "latin": "Eh aktar ḥaga lafatet naẓarek?",
+        "fr": "Qu’est-ce qui a le plus attiré ton attention ?"
+      },
+      {
+        "speaker": "Salma",
+        "original": "القَاعَة اللِّي فِيهَا الآثَارْ القَدِيمَة. الشَّرْحْ كَانْ وَاضِحْ.",
+        "latin": "Il-2a3a illi fiha il-atar il-2adima. Ish-sharḥ kan waḍeḥ.",
+        "fr": "La salle qui présente les antiquités. Les explications étaient claires."
+      },
+      {
+        "speaker": "Mona",
+        "original": "قَعَدْتِي قَدّ إِيهْ؟",
+        "latin": "2a3adti add eh?",
+        "fr": "Combien de temps es-tu restée ?"
+      },
+      {
+        "speaker": "Salma",
+        "original": "تَقْرِيبًا تَلَاتْ سَاعَاتْ، وَمَا حَسِّيتْشْ بِالوَقْتْ.",
+        "latin": "Ta2riban talat sa3at, w ma ḥassitsh bil-wa2t.",
+        "fr": "Environ trois heures, et je n’ai pas vu le temps passer."
+      },
+      {
+        "speaker": "Mona",
+        "original": "طَيِّبْ، هَتِنْصَحِينِي أَرُوحْ؟",
+        "latin": "Ṭayyeb, hatenṣaḥini aruḥ?",
+        "fr": "Alors, me conseillerais-tu d’y aller ?"
+      },
+      {
+        "speaker": "Salma",
+        "original": "طَبْعًا، بَسّ احْجِزِي التَّذْكَرَة أُونْلَايْنْ عَشَانْ مَتِسْتَنِّيشْ فِي الطَّابُورْ.",
+        "latin": "Ṭab3an, bass eḥgezi it-tazkara online 3ashan matistannish fiṭ-ṭabur.",
+        "fr": "Bien sûr, mais réserve ton billet en ligne pour ne pas attendre dans la file."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Relier un nom avec اللي",
+        "example": "المتحف الجديد اللي فتح",
+        "explanation": "اللي est un pronom relatif courant, équivalent à « qui / que »."
+      },
+      {
+        "title": "Raconter une expérience passée avec رحت",
+        "example": "رحت المتحف امبارح",
+        "explanation": "رحت est le passé de « aller » à la première personne ; امبارح signifie « hier »."
+      },
+      {
+        "title": "Exprimer une quantité approximative avec تقريبًا",
+        "example": "تقريبًا تلات ساعات",
+        "explanation": "تقريبًا signifie « environ / à peu près » et précède la quantité."
+      },
+      {
+        "title": "Nier au passé avec ما...ش",
+        "example": "ما حسيتش بالوقت",
+        "explanation": "ما...ش encadre le verbe pour former la négation au passé."
+      },
+      {
+        "title": "Donner un conseil avec أنصحك",
+        "example": "هتنصحيني أروح؟",
+        "explanation": "نصح suivi d’un pronom signifie « conseiller à quelqu’un »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "مَتْحَف",
+        "latin": "matḥaf",
+        "meaning": "un musée",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "آثَار",
+        "latin": "atar",
+        "meaning": "des antiquités, des vestiges",
+        "kind": "Nom pluriel"
+      },
+      {
+        "term": "قَاعَة",
+        "latin": "2a3a",
+        "meaning": "une salle",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "شَرْح",
+        "latin": "sharḥ",
+        "meaning": "une explication",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "زَحْمَة",
+        "latin": "zaḥma",
+        "meaning": "la foule, l’affluence",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "طَابُور",
+        "latin": "ṭabur",
+        "meaning": "une file d’attente",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "تَقْرِيبًا",
+        "latin": "ta2riban",
+        "meaning": "environ",
+        "kind": "Adverbe"
+      },
+      {
+        "term": "يِلْفِت",
+        "latin": "yilfet",
+        "meaning": "attirer (l’attention)",
+        "kind": "Verbe",
+        "forms": "Présent : يلفت · Passé : لفت · Futur : هيلفت"
+      },
+      {
+        "term": "يِنْصَح",
+        "latin": "yinṣaḥ",
+        "meaning": "conseiller",
+        "kind": "Verbe",
+        "forms": "Présent : ينصح · Passé : نصح · Futur : هينصح"
+      },
+      {
+        "term": "يِحْجِز",
+        "latin": "yiḥgez",
+        "meaning": "réserver",
+        "kind": "Verbe",
+        "forms": "Présent : يحجز · Passé : حجز · Futur : هيحجز"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel mot signifie « qui / que » dans une proposition relative ?",
+        "options": [
+          "اللي",
+          "تقريبًا",
+          "زحمة"
+        ],
+        "accepted": [
+          "اللي"
+        ],
+        "explanation": "اللي relie le nom à une proposition relative."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « environ trois heures »",
+        "prompt": "___ تلات ساعات",
+        "accepted": [
+          "تقريبًا"
+        ],
+        "solution": "تقريبًا",
+        "explanation": "تقريبًا signifie « environ »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez : « Je n’ai pas vu le temps passer. »",
+        "prompt": "ما ___ش بالوقت",
+        "accepted": [
+          "حسيت"
+        ],
+        "solution": "حسيت",
+        "explanation": "ما حسيتش est la négation au passé de « je n’ai pas senti »."
+      },
+      {
+        "type": "text",
+        "question": "Conseiller à une amie de réserver le billet.",
+        "prompt": "أنصحك ___ التذكرة.",
+        "accepted": [
+          "تحجزي"
+        ],
+        "solution": "تحجزي",
+        "explanation": "أنصحك est suivi du verbe indiquant l’action conseillée ; تحجزي est la forme adressée à une femme."
+      }
+    ]
   }
+}
  }
 };
