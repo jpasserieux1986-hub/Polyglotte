@@ -4322,6 +4322,214 @@ export const lessonContent = {
   }
 }
 
+  B1: {
+   1: {
+    title:'Régler un problème de réservation',
+    setting:'À la réception d’un hôtel à Alexandrie',
+    dialogue:[
+     {speaker:'Le voyageur',original:'مَسَاءُ الْخَيْرْ، أَنَا عِنْدِي حَجْزْ لِلْنْهَارْدَهْ، بَسّ لَقِيتْ إِنَّ الْأُوضَة مِشْ زَيّ مَا كَانْ مَكْتُوبْ فِي الْمَوْقِعْ.',latin:'Masa l-kheir, ana 3andi ḥagz lin-naharda, bass la2eit inn il-oḍa mish zayy ma kan maktub fil-maw2e3.',fr:'Bonsoir, j’ai une réservation pour aujourd’hui, mais j’ai constaté que la chambre ne correspond pas à ce qui était indiqué sur le site.'},
+     {speaker:'La réceptionniste',original:'مُمْكِنْ تِوَضَّحْ لِي إِيهْ اللِّي مُخْتَلِفْ بِالظَّبْطْ؟',latin:'Momkin tewaḍḍaḥ li eh illi mokhtalef biz-zabṭ?',fr:'Pourriez-vous m’expliquer précisément ce qui est différent ?'},
+     {speaker:'Le voyageur',original:'أَنَا طَالِبْ أُوضَة بِتِطِلّ عَلَى الْبَحْرْ، وَالْأُوضَة اللِّي اسْتَلَمْتُهَا بَتِبُصّ عَلَى الْمَنْوَرْ.',latin:'Ana ṭaleb oḍa betṭell 3al-baḥr, wil-oḍa illi istalamtaha betboṣṣ 3al-manwar.',fr:'J’ai demandé une chambre avec vue sur la mer, mais celle qu’on m’a attribuée donne sur la cour intérieure.'},
+     {speaker:'La réceptionniste',original:'عِنْدَكَ حَقّ، الْوَصْفْ فِي الْحَجْزْ فِعْلًا فِيهْ إِطْلَالَة عَلَى الْبَحْرْ.',latin:'3andak ḥa22, il-waṣf fil-ḥagz fe3lan fih eṭlala 3al-baḥr.',fr:'Vous avez raison, la description de la réservation mentionne bien une vue sur la mer.'},
+     {speaker:'Le voyageur',original:'أَنَا مِشْ عَايِزْ أِعْمِلْ مُشْكِلَة، بَسّ يِهِمِّنِي نِلَاقِي حَلّ مُنَاسِبْ.',latin:'Ana mish 3ayez a3mel moshkela, bass yehimmeni nela2i ḥall monaseb.',fr:'Je ne cherche pas à faire d’histoires, mais j’aimerais que nous trouvions une solution adaptée.'},
+     {speaker:'La réceptionniste',original:'حَاضِرْ، هَشُوفْ إِذَا فِيهْ أُوضَة تَانْيَة فَاضْيَة فِي نَفْسِ الدَّرَجَة.',latin:'Ḥaḍer, hashuf iza fih oḍa tanya faḍya fin-nafs id-daraga.',fr:'Bien sûr, je vais vérifier s’il y a une autre chambre disponible dans la même catégorie.'},
+     {speaker:'Le voyageur',original:'وَلَوْ مَفِيشْ، مُمْكِنْ نِتَّفِقْ عَلَى تَخْفِيضْ فِي السِّعْرْ؟',latin:'W law mafish, momkin nettafe2 3ala takhfiḍ fis-se3r?',fr:'Et s’il n’y en a pas, pourrions-nous convenir d’une réduction du prix ?'},
+     {speaker:'La réceptionniste',original:'أَقْدَرْ أَعْرِضْ عَلَيْكَ تَخْفِيضْ عَشَرَة فِي الْمِيَّة، أَوْ نِنْقِلَكْ بُكْرَهْ لَمَّا تِفْضَى أُوضَة مُنَاسِبَة.',latin:'A2dar a3reḍ 3alek takhfiḍ 3ashara fil-meyya, aw nen2elak bokra lamma tefḍa oḍa monaseba.',fr:'Je peux vous proposer une réduction de dix pour cent, ou vous transférer demain lorsqu’une chambre convenable se libérera.'},
+     {speaker:'Le voyageur',original:'فَضَّلْتْ إِنِّي أِسْتَنَّى لِبُكْرَهْ، طَالَمَا هَتِكُونْ فِيهْ أُوضَة عَلَى الْبَحْرْ.',latin:'Faḍḍalt inni astanna lebokra, ṭalama hatekun fih oḍa 3al-baḥr.',fr:'Je préfère attendre demain, à condition qu’une chambre donnant sur la mer soit disponible.'},
+     {speaker:'La réceptionniste',original:'اتَّفَقْنَا. هَسَجِّلْ الْمُلَاحَظَة وَهَكَلِّمَكْ أَوَّلْ مَا الْأُوضَة تِجْهَزْ.',latin:'Etfa2na. Hasaggel il-molaḥaẓa w hakallemak awwel ma l-oḍa tegehhez.',fr:'Entendu. Je vais noter votre demande et vous appeler dès que la chambre sera prête.'}
+    ],
+    grammar:[
+     {title:'Exprimer un contraste avec بسّ',example:'الحجز كان واضح، بسّ الأوضة مختلفة',explanation:'بسّ introduit une opposition proche de « mais ». Il est très courant à l’oral et relie deux propositions sans changer leur ordre.'},
+     {title:'Rapporter une information avec إنّ',example:'لقيت إنّ الأوضة مختلفة',explanation:'إنّ introduit le contenu constaté ou rapporté : « j’ai découvert que… ». Après un verbe comme لقيت, il permet d’énoncer le fait découvert.'},
+     {title:'Parler d’une condition avec لو',example:'ولو مفيش، نتفق على حل',explanation:'لو introduit une condition envisagée : « si… ». Dans une hypothèse réelle ou possible, la proposition qui suit donne la conséquence envisagée.'},
+     {title:'Exprimer une préférence avec فضّلت إنّي',example:'فضّلت إنّي أستنى لبكره',explanation:'فضّلت إنّي + verbe exprime « j’ai préféré… ». Le verbe qui suit reste à la première personne avec أـ.'},
+     {title:'Situer une action dès qu’elle se produit avec أول ما',example:'هكلمك أول ما الأوضة تجهز',explanation:'أول ما signifie « dès que ». Il introduit le moment où l’action principale aura lieu ; le futur est souvent marqué par هـ dans la proposition principale.'}
+    ],
+    vocabulary:[
+     {term:'حَجْزْ',latin:'ḥagz',meaning:'réservation',kind:'Nom masculin'},
+     {term:'وَصْفْ',latin:'waṣf',meaning:'description',kind:'Nom masculin'},
+     {term:'مُخْتَلِفْ',latin:'mokhtalef',meaning:'différent',kind:'Adjectif'},
+     {term:'مَنْوَرْ',latin:'manwar',meaning:'cour intérieure / puits de lumière',kind:'Nom masculin'},
+     {term:'إِطْلَالَة',latin:'eṭlala',meaning:'vue, panorama',kind:'Nom féminin'},
+     {term:'حَلّ',latin:'ḥall',meaning:'solution',kind:'Nom masculin'},
+     {term:'تَخْفِيضْ',latin:'takhfiḍ',meaning:'réduction',kind:'Nom masculin'},
+     {term:'دَرَجَة',latin:'daraga',meaning:'catégorie, niveau',kind:'Nom féminin'},
+     {term:'يِنْقِل',latin:'yen2el',meaning:'transférer, déplacer',kind:'Verbe · Présent / passé / futur : ينقل / نقل / هينقل'},
+     {term:'يِسَجِّل',latin:'yesaggel',meaning:'noter, enregistrer',kind:'Verbe · Présent / passé / futur : يسجل / سجّل / هيسجل'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression introduit une condition ?',options:['أول ما','لو','بسّ'],accepted:['لو'],explanation:'لو signifie « si » et introduit une condition.'},
+     {type:'text',question:'Complétez : « J’ai découvert que la chambre est différente. »',prompt:'لقيت ___ الأوضة مختلفة',accepted:['إنّ','إن'],solution:'إنّ',explanation:'إنّ introduit le contenu de ce qui a été constaté.'},
+     {type:'text',question:'Traduisez : « dès que la chambre sera prête »',prompt:'أول ما الأوضة ___',accepted:['تجهز','تِجْهَزْ'],solution:'تجهز',explanation:'أول ما signifie « dès que ».'},
+     {type:'text',question:'Dites : « Je préfère attendre demain. »',prompt:'فضّلت إنّي ___ لبكره',accepted:['أستنى','استنى'],solution:'أستنى',explanation:'Après فضّلت إنّي, le verbe est à la première personne.'}
+    ]
+   },
+   2: {
+    title:'Organiser une excursion au Fayoum',
+    setting:'Dans une agence locale, au Caire',
+    dialogue:[
+     {speaker:'La voyageuse',original:'إِحْنَا عَايْزِينْ نِقْضِي يَوْمْ فِي الْفَيُّومْ، وَنِزُورْ بَحِيرَة قَارُونْ وَوَادِي الرَّيَّانْ.',latin:'Eḥna 3ayzin ne2ḍi yom fil-Fayyum, w nezur baḥeret Qarun w Wadi er-Rayyan.',fr:'Nous aimerions passer une journée au Fayoum et visiter le lac Qaroun ainsi que Wadi El Rayan.'},
+     {speaker:'L’agent',original:'مُمْكِنْ طَبْعًا. تِحِبُّوا تِرُوحُوا مَعَ جْرُوبْ وَلَّا تِفَضِّلُوا رِحْلَة خَاصَّة؟',latin:'Momkin ṭab3an. Teḥebbu teruḥu ma3a group walla tefaḍḍelu reḥla khaṣṣa?',fr:'Bien sûr. Préférez-vous partir avec un groupe ou organiser une excursion privée ?'},
+     {speaker:'La voyageuse',original:'نِفَضِّلْ رِحْلَة خَاصَّة، عَشَانْ نِقْدَرْ نِوَقَّفْ فِي الْأَمَاكِنْ اللِّي تِعْجِبْنَا.',latin:'Nefaḍḍel reḥla khaṣṣa, 3ashan ne2dar newa22ef fil-amaken illi te3gebna.',fr:'Nous préférons une excursion privée afin de pouvoir nous arrêter dans les endroits qui nous plaisent.'},
+     {speaker:'L’agent',original:'فِي الْحَالَة دِي، أَحْسَن نِخَلِّي الْعَرَبِيَّة مَعَاكُمْ طُولْ الْيَوْمْ.',latin:'Fil-ḥala di, aḥsan nekhalle l-3arabeyya ma3akom ṭul il-yom.',fr:'Dans ce cas, le mieux est de garder la voiture avec vous toute la journée.'},
+     {speaker:'La voyageuse',original:'هَلْ الطَّرِيقْ بِيِاخُدْ وَقْتْ طَوِيلْ مِنَ الْقَاهِرَة؟',latin:'Hal iṭ-ṭari2 biyakhod wa2t ṭawil men il-Qahera?',fr:'Le trajet prend-il beaucoup de temps depuis Le Caire ?'},
+     {speaker:'L’agent',original:'حَوَالَي سَاعَتِينْ، عَلَى حَسَبْ الزَّحْمَة. لَوْ خَرَجْتُوا بَدْرِي هَتِلْحَقُوا تِشُوفُوا أَكْتَرْ مِنْ مَكَانْ.',latin:'Ḥawalay sa3tein, 3ala ḥasab iz-zaḥma. Law kharagtou badri hatelḥa2u teshufu aktar men makan.',fr:'Environ deux heures, selon la circulation. Si vous partez tôt, vous aurez le temps de voir plusieurs endroits.'},
+     {speaker:'La voyageuse',original:'مُمْكِنْ نِخَلِّي الْغَدَا فِي مَطْعَمْ مَحَلِّي بَدَلْ مَا نِاكُلْ فِي مَكَانْ سِيَاحِي؟',latin:'Momkin nekhalle l-ghada fi maṭ3am maḥalli badal ma nakol fi makan siyaḥi?',fr:'Peut-on prévoir le déjeuner dans un restaurant local plutôt que dans un endroit touristique ?'},
+     {speaker:'L’agent',original:'طَبْعًا، وَأَنَا أَرَشَّحْ لَكُمْ مَطْعَمْ صُغَيَّرْ بِيِقَدِّمْ أَكْلْ بَلَدِي.',latin:'Ṭab3an, w ana arashaḥ lakom maṭ3am ṣoghayyar biy2addem akl baladi.',fr:'Bien sûr, et je peux vous recommander un petit restaurant qui sert des plats traditionnels.'},
+     {speaker:'La voyageuse',original:'كَوَيِّسْ. ابْعَتْلَنَا بَرْنَامَجْ وَالسِّعْرْ مُفَصَّلْ، لَوْ سَمَحْتْ.',latin:'Kowayyes. Eb3at-lena barnameg wis-se3r mof aṣṣal, law samaḥt.',fr:'Très bien. Envoyez-nous le programme et le détail du prix, s’il vous plaît.'},
+     {speaker:'L’agent',original:'حَاضِرْ، هَبْعَتْهُمْ لَكُمْ اللَّيْلَة، وَتِقْدَرُوا تِأَكِّدُوا الْحَجْزْ بَعْدْ مَا تِرَاجِعُوهْ.',latin:'Ḥaḍer, hab3athom lakom il-leila, w te2daru te2akkedu l-ḥagz ba3d ma terage3uh.',fr:'Entendu, je vous les enverrai ce soir et vous pourrez confirmer la réservation après l’avoir consulté.'}
+    ],
+    grammar:[
+     {title:'Exprimer un objectif avec عشان',example:'عشان نقدر نقف',explanation:'عشان signifie « pour / afin de / parce que » selon le contexte. Ici, il introduit le but de l’excursion.'},
+     {title:'Exprimer une préférence collective avec نفضّل',example:'نفضّل رحلة خاصة',explanation:'نفضّل est la première personne du pluriel de « préférer ». Le préfixe نـ marque ici « nous ».'},
+     {title:'Nuancer une durée avec حوالي',example:'حوالي ساعتين',explanation:'حوالي signifie « environ ». Il précède directement la quantité estimée.'},
+     {title:'Exprimer une alternative avec بدل ما',example:'بدل ما ناكل في مكان سياحي',explanation:'بدل ما signifie « au lieu de ». Il est suivi d’un verbe et permet de comparer deux choix.'},
+     {title:'Exprimer une succession avec بعد ما',example:'بعد ما تراجعوه',explanation:'بعد ما signifie « après que ». Il introduit une action qui doit être terminée avant la suivante.'}
+    ],
+    vocabulary:[
+     {term:'رِحْلَة',latin:'reḥla',meaning:'excursion, voyage',kind:'Nom féminin'},
+     {term:'خَاصَّة',latin:'khaṣṣa',meaning:'privée, particulière',kind:'Adjectif'},
+     {term:'بَحِيرَة',latin:'baḥera',meaning:'lac',kind:'Nom féminin'},
+     {term:'زَحْمَة',latin:'zaḥma',meaning:'circulation dense, foule',kind:'Nom féminin'},
+     {term:'بَدْرِي',latin:'badri',meaning:'tôt',kind:'Adverbe'},
+     {term:'مَحَلِّي',latin:'maḥalli',meaning:'local',kind:'Adjectif'},
+     {term:'بَرْنَامَج',latin:'barnameg',meaning:'programme',kind:'Nom masculin'},
+     {term:'مُفَصَّل',latin:'mofaṣṣal',meaning:'détaillé',kind:'Adjectif'},
+     {term:'يِرَشَّح',latin:'yerashaḥ',meaning:'recommander',kind:'Verbe · Présent / passé / futur : يرشح / رشّح / هيرشح'},
+     {term:'يِأَكِّد',latin:'ye2akked',meaning:'confirmer',kind:'Verbe · Présent / passé / futur : يأكد / أكّد / هيأكد'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « au lieu de » ?',options:['بعد ما','بدل ما','عشان'],accepted:['بدل ما'],explanation:'بدل ما introduit une alternative : « au lieu de ».'},
+     {type:'text',question:'Complétez : « afin que nous puissions nous arrêter »',prompt:'عشان ___ نقف',accepted:['نقدر'],solution:'نقدر',explanation:'نقدر signifie « nous pouvons ».'},
+     {type:'text',question:'Traduisez : « environ deux heures »',prompt:'___ ساعتين',accepted:['حوالي'],solution:'حوالي',explanation:'حوالي introduit une quantité approximative.'},
+     {type:'text',question:'Complétez : « après avoir consulté le programme »',prompt:'بعد ما ___ البرنامج',accepted:['تراجعوا','تراجعوه'],solution:'تراجعوه',explanation:'بعد ما introduit l’action préalable ; le pronom ـه renvoie au programme.'}
+    ]
+   },
+   3: {
+    title:'Négocier l’organisation du travail',
+    setting:'Au bureau, pendant une réunion d’équipe',
+    dialogue:[
+     {speaker:'La responsable',original:'إِحْنَا مُحْتَاجِينْ نِرَاجِعْ مَوَاعِيدْ الشُّغْلْ، عَشَانْ فِيهْ ضَغْطْ زَايِدْ الْأُسْبُوعْ دَهْ.',latin:'Eḥna meḥtagin nerage3 maw3id ish-shoghl, 3ashan fih ḍaghṭ zayed il-osbu3 dah.',fr:'Nous devons revoir les horaires de travail, car la charge est plus importante cette semaine.'},
+     {speaker:'Le collègue',original:'أَنَا مَعَاكِ، بَسّ تَغْيِيرْ الْمَوَاعِيدْ مِنْ غِيرْ مَا نِسْأَلْ الْفَرِيقْ مُمْكِنْ يِعْمِلْ مُشْكِلَة.',latin:'Ana ma3aki, bass taghyir il-mawa3id men gheir ma nes2al il-fari2 momkin ye3mel moshkela.',fr:'Je suis d’accord, mais changer les horaires sans consulter l’équipe risque de poser problème.'},
+     {speaker:'La responsable',original:'عِنْدَكْ حَقّ. طَيِّبْ، إِيهْ رَأْيَكْ نِجَمِّعْ اقْتِرَاحَاتْهُمْ قَبْلْ مَا نِقَرِّرْ؟',latin:'3andak ḥa22. Ṭayyeb, eh ra2yak negamma3 e2teraḥathom 2abl ma ne2arrer?',fr:'Tu as raison. Que dirais-tu de recueillir leurs propositions avant de décider ?'},
+     {speaker:'Le collègue',original:'دَهْ هَيِكُونْ أَفْضَلْ، خَاصَّة إِنَّ بَعْضْ النَّاسْ عِنْدَهُمْ مَسْؤُولِيَّاتْ عَائِلِيَّة.',latin:'Dah hayekun afḍal, khaṣṣa inn ba3ḍ in-nas 3andhom mas2uliyyat 3a2iliyya.',fr:'Ce serait préférable, d’autant que certaines personnes ont des responsabilités familiales.'},
+     {speaker:'La responsable',original:'مُمْكِنْ نِطَبِّقْ النِّظَامْ الْجَدِيدْ تَجْرِبَة أُسْبُوعَيْنْ، وَبَعْدَهَا نِقَيِّمْ النَّتَايِجْ.',latin:'Momkin neṭabbe2 in-niẓam il-gedid tagrebet osbu3ein, w ba3daha ne2ayem in-natayeg.',fr:'Nous pourrions tester le nouveau système pendant deux semaines, puis en évaluer les résultats.'},
+     {speaker:'Le collègue',original:'مَا عِنْدِيشْ مَانِعْ، بِشَرْطْ إِنَّ الْجَدْوَلْ يِتْبَعَتْ لِلْكُلّْ قَبْلْهَا بِوَقْتْ كَافِي.',latin:'Ma 3andish mane3, besharṭ inn il-gadwal yeteb3at lil-koll 2ablaha bewa2t kafi.',fr:'Cela me convient, à condition que le planning soit envoyé à tout le monde suffisamment à l’avance.'},
+     {speaker:'La responsable',original:'هَطْلُبْ مِنْ كُلّ وَاحِدْ يِبْعَتْ تَفْضِيلَاتُهْ قَبْلْ نِهَايَة الْيَوْمْ.',latin:'Haṭlob men koll waḥed yeb3at tafḍilato 2abl nehayet il-yom.',fr:'Je demanderai à chacun d’envoyer ses préférences avant la fin de la journée.'},
+     {speaker:'Le collègue',original:'وَمُمْكِنْ نِحُطّ أَكْتَرْ مِنْ اخْتِيَارْ، عَشَانْ نِسَهِّلْ تَوْزِيعْ الْمَهَامّ؟',latin:'W momkin neḥoṭṭ aktar men ekhtiyar, 3ashan nesahhel tawzi3 il-maham?',fr:'Et peut-on proposer plusieurs choix afin de faciliter la répartition des tâches ?'},
+     {speaker:'La responsable',original:'فِكْرَة كَوَيِّسَة. هَخَلِّي النُّمُوذَجْ يِسْمَحْ بِأَكْتَرْ مِنْ إِجَابَة.',latin:'Fekra kowayyisa. Hakhalli in-nemuzag yesmaḥ bi-aktar men egaba.',fr:'Bonne idée. Je vais faire en sorte que le formulaire autorise plusieurs réponses.'},
+     {speaker:'Le collègue',original:'كَدَهْ نِكُونْ أَخَدْنَا رَأْيْ الْفَرِيقْ وَفِي نَفْسِ الْوَقْتْ حَافَظْنَا عَلَى سَيْرْ الشُّغْلْ.',latin:'Keda nekun akhadna ra2y il-fari2 w fi nafs il-wa2t ḥafeẓna 3ala seir ish-shoghl.',fr:'Ainsi, nous aurons consulté l’équipe tout en préservant le bon fonctionnement du travail.'}
+    ],
+    grammar:[
+     {title:'Exprimer une obligation pratique avec محتاجين',example:'إحنا محتاجين نراجع المواعيد',explanation:'محتاجين + verbe exprime « nous avons besoin de / nous devons ». Le sujet pluriel est indiqué par la forme محتاجين.'},
+     {title:'Exprimer un risque avec ممكن',example:'ممكن يعمل مشكلة',explanation:'ممكن peut exprimer la possibilité ou un risque : « cela peut poser problème ». Le contexte permet de comprendre qu’il s’agit d’une conséquence possible.'},
+     {title:'Faire une proposition avec إيه رأيك',example:'إيه رأيك نجمع اقتراحاتهم؟',explanation:'إيه رأيك…؟ signifie « que penses-tu de… ? ». La proposition qui suit est formulée avec le verbe à la première personne du pluriel.'},
+     {title:'Poser une condition avec بشرط إنّ',example:'بشرط إن الجدول يتبعت',explanation:'بشرط إنّ signifie « à condition que ». Il introduit une condition nécessaire à l’accord.'},
+     {title:'Exprimer la simultanéité avec في نفس الوقت',example:'وفي نفس الوقت حافظنا على سير الشغل',explanation:'في نفس الوقت signifie « en même temps ». Cette expression permet de présenter deux objectifs ou deux effets simultanés.'}
+    ],
+    vocabulary:[
+     {term:'مَوَاعِيد',latin:'mawa3id',meaning:'horaires, rendez-vous',kind:'Nom pluriel'},
+     {term:'ضَغْط',latin:'ḍaghṭ',meaning:'pression, charge',kind:'Nom masculin'},
+     {term:'فَرِيق',latin:'fari2',meaning:'équipe',kind:'Nom masculin'},
+     {term:'مَسْؤُولِيَّة',latin:'mas2uliyya',meaning:'responsabilité',kind:'Nom féminin'},
+     {term:'تَجْرِبَة',latin:'tagreba',meaning:'essai, période de test',kind:'Nom féminin'},
+     {term:'نَتَايِج',latin:'natayeg',meaning:'résultats',kind:'Nom pluriel'},
+     {term:'جَدْوَل',latin:'gadwal',meaning:'planning, tableau',kind:'Nom masculin'},
+     {term:'تَفْضِيلَات',latin:'tafḍilat',meaning:'préférences',kind:'Nom féminin pluriel'},
+     {term:'يِوَزِّع',latin:'yewazza3',meaning:'répartir, distribuer',kind:'Verbe · Présent / passé / futur : يوزّع / وزّع / هيوزّع'},
+     {term:'يِقَيِّم',latin:'ye2ayem',meaning:'évaluer',kind:'Verbe · Présent / passé / futur : يقيّم / قيّم / هيقيّم'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle formule introduit une condition nécessaire ?',options:['في نفس الوقت','بشرط إنّ','إيه رأيك'],accepted:['بشرط إنّ'],explanation:'بشرط إنّ signifie « à condition que ».'},
+     {type:'text',question:'Proposez de recueillir les propositions de l’équipe.',prompt:'إيه رأيك ___ اقتراحاتهم؟',accepted:['نجمع'],solution:'نجمع',explanation:'نجمع signifie « nous recueillons / rassemblons ».'},
+     {type:'text',question:'Complétez : « pendant deux semaines »',prompt:'تجربة ___',accepted:['أسبوعين'],solution:'أسبوعين',explanation:'أسبوعين est la forme duelle de « deux semaines ».'},
+     {type:'text',question:'Traduisez : « évaluer les résultats »',prompt:'___ النتايج',accepted:['نقيّم'],solution:'نقيّم',explanation:'نقيّم signifie « nous évaluons ».'}
+    ]
+   },
+   4: {
+    title:'Retourner un appareil défectueux',
+    setting:'Au service après-vente d’un magasin d’électronique',
+    dialogue:[
+     {speaker:'Le client',original:'أَنَا اشْتَرَيْتْ السَّمَّاعَة دِي مِنْ أُسْبُوعْ، وَبَعْدْ يَوْمَيْنْ بَطَّلَتْ تِشْتَغَلْ.',latin:'Ana eshtareit is-samma3a di men osbu3, w ba3d yomein baṭṭalet teshtaghal.',fr:'J’ai acheté ce casque il y a une semaine et, au bout de deux jours, il a cessé de fonctionner.'},
+     {speaker:'L’employée',original:'مَعَاكْ الْفَاتُورَة أَوْ رِسَالَة تَأْكِيدْ الشِّرَا؟',latin:'Ma3ak il-fatora aw resalet ta2kid ish-shira?',fr:'Avez-vous le reçu ou le message de confirmation de l’achat ?'},
+     {speaker:'Le client',original:'أَيُوَهْ، هِيَ دِي الْفَاتُورَة، وَالسَّمَّاعَة مَعَايَا بِكُلّ مُلْحَقَاتْهَا.',latin:'Aywa, heyya di il-fatora, wis-samma3a ma3aya bekoll molaḥa2atha.',fr:'Oui, voici le reçu, et j’ai le casque avec tous ses accessoires.'},
+     {speaker:'L’employée',original:'طَيِّبْ، هَنِجَرِّبْهَا هِنَا عَشَانْ نِتَأَكِّدْ إِنَّ الْعُطْلْ مِنْهَا مِشْ مِنَ الْمَوْبَايِلْ.',latin:'Ṭayyeb, hanegarrabha hina 3ashan net2akked inn il-3oṭl minha mish men il-mobayel.',fr:'D’accord, nous allons la tester ici pour vérifier que la panne vient du casque et non du téléphone.'},
+     {speaker:'Le client',original:'جَرَّبْتُهَا عَلَى تِلِفُونْ تَانِي، وَنَفْسْ الْمُشْكِلَة حَصَلَتْ.',latin:'Garrabtha 3ala telefon tani, w nafs il-moshkela ḥaṣalet.',fr:'Je l’ai essayée sur un autre téléphone et le même problème s’est produit.'},
+     {speaker:'L’employée',original:'بَعْدَ الْفَحْصْ، وَاضِحْ إِنَّ فِيهْ عُطْلْ فِي الْبَطَّارِيَّة. نِقْدَرْ نِبَدِّلْهَا لَكْ.',latin:'Ba3d il-faḥṣ, waḍeḥ inn fih 3oṭl fil-baṭṭariyya. Ne2dar nebaddelha lak.',fr:'Après vérification, il semble qu’il y ait un défaut de batterie. Nous pouvons vous l’échanger.'},
+     {speaker:'Le client',original:'هَتِكُونْ نَفْسْ الْمَوْدِيلْ؟ عَشَانْ أَنَا مُخْتَارُهْ خُصُوصًا عَشَانْ الْمَوَاصَفَاتْ.',latin:'Hatekoun nafs il-model? 3ashan ana mokhtaro khosusan 3ashan il-mawaṣafat.',fr:'Sera-ce le même modèle ? Je l’ai choisi précisément pour ses caractéristiques.'},
+     {speaker:'L’employée',original:'أَيُوَهْ، نَفْسْ الْمَوْدِيلْ، وَهَنِدِّيكْ وَاحِدَة جَدِيدَة مُغَلَّفَة.',latin:'Aywa, nafs il-model, w haneddik waḥda gedida moghallafa.',fr:'Oui, le même modèle, et nous vous en donnerons un neuf, encore emballé.'},
+     {speaker:'Le client',original:'مُمْكِنْ أَخُدْ تَأْكِيدْ مَكْتُوبْ إِنَّ الضَّمَانْ هَيِفْضَلْ سَارِي؟',latin:'Momkin akhod ta2kid maktub inn iḍ-ḍaman hayefḍal sari?',fr:'Puis-je obtenir une confirmation écrite que la garantie restera valable ?'},
+     {speaker:'L’employée',original:'طَبْعًا، هَطْبَعْ لَكْ وَصْلْ الِاسْتِبْدَالْ وَهَيِكُونْ فِيهْ تَارِيخْ الضَّمَانْ الْأَصْلِي.',latin:'Ṭab3an, haṭba3 lak waṣl il-estebdal w hayekun fih tarikh iḍ-ḍaman il-aṣli.',fr:'Bien sûr, je vais imprimer un bon d’échange indiquant la date de la garantie initiale.'}
+    ],
+    grammar:[
+     {title:'Raconter une expérience passée avec بعد',example:'بعد يومين بطّلت تشتغل',explanation:'بعد + durée indique le moment où un événement s’est produit : « au bout de deux jours ». Le verbe au passé décrit le fait terminé.'},
+     {title:'Exprimer une cause avec من… مش من…',example:'العطل منها مش من الموبايل',explanation:'Cette opposition permet de préciser l’origine d’un problème : « cela vient de X et non de Y ».'},
+     {title:'Présenter un constat avec واضح إنّ',example:'واضح إن فيه عطل',explanation:'واضح إنّ signifie « il est clair / il semble évident que ». Cette tournure introduit une observation.'},
+     {title:'Exprimer une possibilité avec نقدر',example:'نقدر نبدّلها لك',explanation:'نقدر signifie « nous pouvons ». Il est suivi directement du verbe à l’inaccompli.'},
+     {title:'Demander une confirmation écrite avec ممكن',example:'ممكن أخد تأكيد مكتوب؟',explanation:'ممكن + verbe permet de formuler une demande polie. L’adjectif مكتوب précise ici le type de confirmation souhaité.'}
+    ],
+    vocabulary:[
+     {term:'سَمَّاعَة',latin:'samma3a',meaning:'casque, écouteur',kind:'Nom féminin'},
+     {term:'فَاتُورَة',latin:'fatora',meaning:'facture, reçu',kind:'Nom féminin'},
+     {term:'مُلْحَقَات',latin:'molaḥa2at',meaning:'accessoires',kind:'Nom pluriel'},
+     {term:'عُطْل',latin:'3oṭl',meaning:'panne, défaut',kind:'Nom masculin'},
+     {term:'بَطَّارِيَّة',latin:'baṭṭariyya',meaning:'batterie',kind:'Nom féminin'},
+     {term:'مَوْدِيل',latin:'model',meaning:'modèle',kind:'Nom masculin'},
+     {term:'مَوَاصَفَات',latin:'mawaṣafat',meaning:'caractéristiques, spécifications',kind:'Nom féminin pluriel'},
+     {term:'ضَمَان',latin:'ḍaman',meaning:'garantie',kind:'Nom masculin'},
+     {term:'يِبَدِّل',latin:'yebaddel',meaning:'échanger, remplacer',kind:'Verbe · Présent / passé / futur : يبدّل / بدّل / هيبدّل'},
+     {term:'يِطْبَع',latin:'yeṭba3',meaning:'imprimer',kind:'Verbe · Présent / passé / futur : يطبع / طبع / هيطبع'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « il semble évident que » ?',options:['واضح إنّ','بعد ما','من غير'],accepted:['واضح إنّ'],explanation:'واضح إنّ introduit un constat.'},
+     {type:'text',question:'Complétez : « au bout de deux jours »',prompt:'بعد ___',accepted:['يومين'],solution:'يومين',explanation:'يومين est la forme duelle de يوم.'},
+     {type:'text',question:'Traduisez : « nous pouvons l’échanger »',prompt:'نقدر ___',accepted:['نبدّلها'],solution:'نبدّلها',explanation:'نقدر est suivi du verbe ; ـها renvoie à la سماعة.'},
+     {type:'text',question:'Demandez une confirmation écrite.',prompt:'ممكن أخد تأكيد ___؟',accepted:['مكتوب'],solution:'مكتوب',explanation:'مكتوب signifie « écrit ».'}
+    ]
+   },
+   5: {
+    title:'Proposer une initiative dans le quartier',
+    setting:'Réunion d’habitants dans un centre de quartier au Caire',
+    dialogue:[
+     {speaker:'L’habitante',original:'إِحْنَا بَقَالْنَا فَتْرَة بِنِشْتَكِي مِنْ قِلَّة الْمَسَاحَاتْ الْخَضْرَا فِي الْحَيّ.',latin:'Eḥna ba2alna fatra beneshteki men 2ellet il-masaḥat il-khaḍra fil-ḥayy.',fr:'Cela fait un moment que nous nous plaignons du manque d’espaces verts dans le quartier.'},
+     {speaker:'Le voisin',original:'فِعْلًا، وَالْأَطْفَالْ مَا عِنْدْهُمْشْ مَكَانْ آمِنْ يِلْعَبُوا فِيهْ.',latin:'Fe3lan, wil-aṭfal ma 3andhomsh makan amen yil3abu fih.',fr:'C’est vrai, et les enfants n’ont pas d’endroit sûr où jouer.'},
+     {speaker:'L’habitante',original:'عَشَانْ كَدَهْ، فِكِّرْنَا نِطْلُبْ مِنَ الْحَيّ إِنَّهْ يِحَوِّلْ الْأَرْضْ الْفَضْيَة لِجَنِينَة صُغَيَّرَة.',latin:'3ashan keda, fakkarna neṭlob men il-ḥayy enno yeḥawwel il-arḍ il-faḍya legenena ṣoghayyara.',fr:'C’est pourquoi nous avons pensé demander à la municipalité de transformer le terrain vacant en petit jardin.'},
+     {speaker:'Le voisin',original:'الْفِكْرَة حِلْوَة، بَسّ لَازِمْ نِوَضِّحْ إِزَّايْ هَنِحَافِظْ عَلَى الْمَكَانْ بَعْدْ مَا يِتْجَهَّزْ.',latin:'Il-fekra ḥelwa, bass lazim newaḍḍeḥ izzay hanḥafeẓ 3al-makan ba3d ma yetgehhez.',fr:'L’idée est bonne, mais il faut expliquer comment nous entretiendrons le lieu une fois aménagé.'},
+     {speaker:'L’habitante',original:'مُمْكِنْ نِنَظِّمْ جَدْوَلْ مُنَاوَبَة بَيْنَ السُّكَّانْ، وَكُلّ أُسْبُوعْ فَرِيقْ يِتَابِعْ النَّظَافَة.',latin:'Momkin nenaẓẓem gadwal monawaba bein is-sokkan, w koll osbu3 fari2 yetabe3 in-naẓafa.',fr:'Nous pourrions organiser un planning de rotation entre les habitants, avec une équipe chargée de la propreté chaque semaine.'},
+     {speaker:'Le voisin',original:'وَنِحْتَاجْ كَمَانْ نِطْلُبْ مِنْ شَرِكَة قَرِيبَة تِسَاعِدْنَا بِشْتَلَاتْ أَوْ أَدَوَاتْ.',latin:'W neḥtag kaman neṭlob men sherka 2ariba tesa3edna beshtalat aw adawat.',fr:'Nous devrions aussi demander à une entreprise voisine de nous aider en fournissant des plants ou du matériel.'},
+     {speaker:'L’habitante',original:'مُمْكِنْ نِعْمِلْ خُطَّة وَاضِحَة وَنِعْرِضْهَا فِي الِاجْتِمَاعْ الْجَايْ.',latin:'Momkin ne3mel khoṭṭa waḍeḥa w ne3reḍha fil-egtema3 il-gay.',fr:'Nous pouvons préparer un plan clair et le présenter à la prochaine réunion.'},
+     {speaker:'Le voisin',original:'مِنَ الْأَفْضَلْ كَمَانْ نِجْمَعْ تَوْقِيعَاتْ مِنَ السُّكَّانْ عَشَانْ نِبَيِّنْ إِنَّ فِيهْ دَعْمْ لِلْمَشْرُوعْ.',latin:'Men il-afḍal kaman negma3 tawqi3at men is-sokkan 3ashan nebeyyen inn fih da3m lil-mashru3.',fr:'Il serait également préférable de recueillir des signatures pour montrer que le projet bénéficie du soutien des habitants.'},
+     {speaker:'L’habitante',original:'مَعَاكْ حَقّ. لَمَّا نِقَدِّمْ طَلَبْ مُشْتَرَكْ، فُرْصَة قَبُولُهْ هَتِكُونْ أَكْبَرْ.',latin:'Ma3ak ḥa22. Lamma ne2addem ṭalab moshtarak, forṣet 2abulo hatekun akbar.',fr:'Tu as raison. Si nous présentons une demande collective, elle aura davantage de chances d’être acceptée.'},
+     {speaker:'Le voisin',original:'طَيِّبْ، أَنَا هَكَلِّمْ الْجِيرَانْ، وَإِنْتِ جَهِّزِي مُسَوَّدَة الْخُطَّة.',latin:'Ṭayyeb, ana hakallem il-giran, w enti gehhezi mosawwedet il-khoṭṭa.',fr:'Très bien, je vais contacter les voisins et toi, prépare une première version du projet.'}
+    ],
+    grammar:[
+     {title:'Exprimer une durée commencée dans le passé avec بقالنا',example:'بقالنا فترة بنشتكي',explanation:'بقالنا + durée indique depuis combien de temps une situation dure. Le verbe à l’inaccompli décrit l’action qui continue.'},
+     {title:'Exprimer une conséquence avec عشان كده',example:'عشان كده فكرنا نطلب',explanation:'عشان كده signifie « c’est pourquoi ». Il introduit la conséquence logique de ce qui vient d’être dit.'},
+     {title:'Rapporter une demande avec إنّه',example:'نطلب من الحي إنه يحوّل الأرض',explanation:'إنّه introduit le contenu de la demande après نطلب من. Le verbe garde ici la forme de l’inaccompli.'},
+     {title:'Parler d’une action future achevée avec بعد ما',example:'بعد ما يتجهّز',explanation:'بعد ما signifie « après que ». Dans ce contexte, il présente l’aménagement comme une étape préalable à l’entretien.'},
+     {title:'Exprimer une hypothèse temporelle avec لمّا',example:'لما نقدم طلب مشترك',explanation:'لمّا peut signifier « quand / lorsque ». Il introduit ici la situation dans laquelle la conséquence se produira.'}
+    ],
+    vocabulary:[
+     {term:'مَسَاحَاتْ خَضْرَا',latin:'masaḥat khaḍra',meaning:'espaces verts',kind:'Groupe nominal'},
+     {term:'حَيّ',latin:'ḥayy',meaning:'quartier, arrondissement',kind:'Nom masculin'},
+     {term:'أَرْضْ فَضْيَة',latin:'arḍ faḍya',meaning:'terrain vacant',kind:'Groupe nominal'},
+     {term:'جَنِينَة',latin:'genena',meaning:'jardin',kind:'Nom féminin'},
+     {term:'مُنَاوَبَة',latin:'monawaba',meaning:'rotation, tour de rôle',kind:'Nom féminin'},
+     {term:'شَتْلَة',latin:'shetla',meaning:'plant, jeune pousse',kind:'Nom féminin'},
+     {term:'أَدَوَات',latin:'adawat',meaning:'outils, matériel',kind:'Nom féminin pluriel'},
+     {term:'تَوْقِيعَات',latin:'tawqi3at',meaning:'signatures',kind:'Nom féminin pluriel'},
+     {term:'يِتَابِع',latin:'yetabe3',meaning:'suivre, surveiller',kind:'Verbe · Présent / passé / futur : يتابع / تابع / هيتابع'},
+     {term:'يِعْرِض',latin:'ye3reḍ',meaning:'présenter, proposer',kind:'Verbe · Présent / passé / futur : يعرض / عرض / هيعرض'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « c’est pourquoi » ?',options:['عشان كده','بعد ما','بقالنا'],accepted:['عشان كده'],explanation:'عشان كده introduit une conséquence.'},
+     {type:'text',question:'Complétez : « Cela fait un moment que nous nous plaignons. »',prompt:'بقالنا فترة ___',accepted:['بنشتكي'],solution:'بنشتكي',explanation:'بقالنا exprime la durée ; بنشتكي décrit l’action en cours.'},
+     {type:'text',question:'Traduisez : « recueillir des signatures »',prompt:'نجمع ___',accepted:['توقيعات'],solution:'توقيعات',explanation:'توقيعات est le pluriel de توقيع.'},
+     {type:'text',question:'Complétez : « lorsque nous présentons une demande collective »',prompt:'لما ___ طلب مشترك',accepted:['نقدم'],solution:'نقدم',explanation:'نقدم signifie « nous présentons ».'}
+    ]
+   }
+  }
+
  ,
  },
  sudanese: {
