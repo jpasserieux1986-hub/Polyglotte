@@ -1,10 +1,10 @@
 export const languages = [
  {id:'albanian',name:'Albanais',levels:['A0','A1'],native:'Shqip'},
  {id:'german',name:'Allemand',levels:['A2','B1','B2'],native:'Deutsch'},
- {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1','B2'],native:'العامية المصرية'},
- {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1','A2'],native:'السودانية'},
+ {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1'],native:'العامية المصرية'},
+ {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1'],native:'السودانية'},
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն'},
- {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1','A2'],native:'普通话 · Pinyin'},
+ {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1'],native:'普通话 · Pinyin'},
  {id:'darija',name:'Darija marocain',levels:['A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
