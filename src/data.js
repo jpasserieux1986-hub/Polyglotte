@@ -81,7 +81,7 @@ export const lessonContent = {
      {speaker:'L’hôte',original:'تْقْرِيبًا ثْلَاثَة دْيَالْ السَّاعَاتْ، عَلَى حْسَابْ السُّرْعَة دْيَالَكْ.',latin:'Tqriban tlata dyal s-sa3at, 3la hsab s-sor3a dyalek.',fr:'Environ trois heures, selon ton rythme.'},
      {speaker:'Le voyageur',original:'وَاشْ الطَّرِيقْ صْعِيبَة؟',latin:'Wash t-triq s3iba?',fr:'Est-ce que le chemin est difficile ?'},
      {speaker:'L’hôte',original:'فْالأَوَّلْ سَاهْلَة، وْمْنْ بَعْدْ كَاتْطْلَعْ شْوِيَّة، وْخَاصَّكْ تْلْبَسْ صْبَاطْ مْرِيحْ.',latin:'F-l-awwel sahla, w men ba3d kat-tla3 shwiya, w khassak telbes sbbat mrih.',fr:'Au début, c’est facile ; ensuite, ça monte un peu, et il faut porter des chaussures confortables.'},
-     {speaker:'Le voyageur',original:'نْقْدَرْ نْمْشِي بُوحْدِي وَلَّا خَاصْنِي شِي دْلِيلْ؟',latin:'Nqder nmshi بوحدي wlla khassni shi dalil?',fr:'Est-ce que je peux y aller seul ou me faut-il un guide ?'},
+     {speaker:'Le voyageur',original:'نْقْدَرْ نْمْشِي بُوحْدِي وَلَّا خَاصْنِي شِي دْلِيلْ؟',latin:'Nqder nmshi b-waḥdi wlla khassni shi dalil?',fr:'Est-ce que je peux y aller seul ou me faut-il un guide ?'},
      {speaker:'L’hôte',original:'الأَحْسَنْ تْمْشِي مْعَ شِي دْلِيلْ، حِيتْ كَايْعْرَفْ المَنْطْقَة مْزْيَانْ.',latin:'L-ahsan tmshi m3a shi dalil, hit kay3ref l-mantaqa mzyan.',fr:'Le mieux, c’est d’y aller avec un guide, car il connaît bien la région.'},
      {speaker:'Le voyageur',original:'مْزْيَانْ. وَاشْ تْقْدَرْ تْعَيَّطْ لِيهْ لِيَّا؟',latin:'Mzyan. Wash tqder t3eyyet lih liya?',fr:'D’accord. Est-ce que tu peux l’appeler pour moi ?'},
      {speaker:'L’hôte',original:'بِكُلْ فَرْحَة. نْقُولْ لِيهْ يْجِي غْدَا مْعَ التَّمْنِيَة دْالصُّبْحْ؟',latin:'B-koll ferha. Ngol lih yji ghdda m3a t-tmenya d-s-sbah?',fr:'Avec plaisir. Je lui dis de venir demain à huit heures du matin ?'},
@@ -111,6 +111,47 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « Il y a un sentier près d’ici. »',prompt:'كاين ___ قريب من هنا.',accepted:['مسلك','واحد المسلك'],solution:'واحد المسلك',explanation:'كاين présente l’existence ; واحد المسلك signifie « un sentier ».'},
      {type:'text',question:'Traduisez : « Il faut que tu portes des chaussures confortables. »',prompt:'خاصك ___ صباط مريح.',accepted:['تلبس'],solution:'تلبس',explanation:'Après خاصّك, le verbe est à l’inaccompli : خاصك تلبس.'},
      {type:'text',question:'Demandez en darija : « Combien de temps prend ce chemin ? »',prompt:'Écrivez la question en arabe.',accepted:['شحال كياخد هاد الطريق','شحال كياخد هاد المسلك'],solution:'شحال كياخد هاد المسلك؟',explanation:'شحال كياخد sert à demander la durée. هاد المسلك signifie « ce sentier ».'}
+    ]
+   },
+   3: {
+    title: 'Acheter de quoi préparer un pique-nique',
+    setting: 'Au souk d’un village de montagne',
+    dialogue: [
+     {speaker:'La voyageuse',original:'السَّلَامْ عَلِيكْ، بْغِيتْ نْشْرِي شِي خْضْرَة وَفَاكْهَة لْغْدَا.',latin:'S-slam 3lik, bghit nshri shi khodra w fakha l-ghdda.',fr:'Bonjour, je voudrais acheter quelques légumes et des fruits pour demain.'},
+     {speaker:'Le marchand',original:'مْرَحْبَا، عَنْدِي طْمَاطِشْ، خْيَارْ، وَجْزَرْ. شْنُو بْغِيتِي بِالضَّبْطْ؟',latin:'Marhba, 3ndi tmatem, khyar, w jزر. Shنو bghiti b-ddebt?',fr:'Bienvenue ! J’ai des tomates, des concombres et des carottes. Qu’est-ce que tu voudrais exactement ?'},
+     {speaker:'La voyageuse',original:'عْطِينِي نْصّ كِيلُو دْ الطْمَاطِشْ وَرْبْعْ كِيلُو دْ الخْيَارْ، عَافَاكْ.',latin:'3tini nss kilo d-tmatem w rb3 kilo d-l-khyar, 3afak.',fr:'Donne-moi un demi-kilo de tomates et un quart de kilo de concombres, s’il te plaît.'},
+     {speaker:'Le marchand',original:'حَاضْرْ. وَالفَاكْهَة؟ عَنْدِي بْرْتْقَالْ حْلُو وَتْفَّاحْ.',latin:'Hader. W l-fakha? 3ndi bورتقال hلو w tffah.',fr:'Bien sûr. Et pour les fruits ? J’ai de bonnes oranges sucrées et des pommes.'},
+     {speaker:'La voyageuse',original:'نْخُدْ جُوجْ بْرْتْقَالَاتْ وَثْلَاثَة دْ التْفَّاحَاتْ. وَاشْ هَادْشِي كُلُّو طَازَجْ؟',latin:'Nkhod joj bortqalat w tlata d-tffahat. Wash hadshi kullu tazej?',fr:'Je vais prendre deux oranges et trois pommes. Tout cela est-il frais ?'},
+     {speaker:'Le marchand',original:'إِيِيهْ، جَابُوهْ هَادْ الصْبَاحْ مِنْ الضِّيْعَة.',latin:'Iyyeh, jabouh had s-sbah men d-dyi3a.',fr:'Oui, on les a apportés ce matin de la ferme.'},
+     {speaker:'La voyageuse',original:'شْحَالْ غَادِي يْجِي الثَّمَنْ دْهَادْشِي كُلُّو؟',latin:'Shhal ghadi yji t-taman d-hadshi kullu?',fr:'Combien est-ce que tout cela va coûter ?'},
+     {speaker:'Le marchand',original:'غَادِي يْجِي سْتِّينْ دْرْهَمْ. نْقْدَرْ نْنْقَصْ لِيكْ شْوِيَّة.',latin:'Ghadi yji sttin derhem. Nqder ننقص lik shwiya.',fr:'Cela fera soixante dirhams. Je peux te faire une petite réduction.'},
+     {speaker:'La voyageuse',original:'إِلَا دِيرْ لِي خَمْسِينْ دْرْهَمْ، نْزِيدْ نْشْرِي عَنْدَكْ شِي مَوْزْ.',latin:'Ila dir li khمسin derhem, nzid nshri 3ndek shi moz.',fr:'Si tu me fais cinquante dirhams, je prendrai aussi quelques bananes chez toi.'},
+     {speaker:'Le marchand',original:'صَافِي، مْتَّافْقِينْ. تْفَضَّلِي، وَبْالصِّحَّة وَالرَّاحَة!',latin:'Safi, mttafqin. Tfeḍḍli, w b-sseḥḥa w r-raḥa!',fr:'D’accord, marché conclu. Voilà, et bon appétit !'}
+    ],
+    grammar: [
+     {title:'Exprimer un souhait avec بغيت',example:'بغيت نشري شي خضرة',explanation:'بغيت (« je voudrais ») est suivi du verbe à l’inaccompli : نشري (« acheter »). La construction sert à formuler une demande polie dans un commerce.'},
+     {title:'Demander une quantité avec عْطيني',example:'عطيني نص كيلو',explanation:'عطيني signifie « donne-moi ». Pour les quantités, نصّ كيلو correspond à un demi-kilo et ربع كيلو à un quart de kilo. On peut ajouter عافاك (« s’il te plaît »).'},
+     {title:'Former une question avec شحال',example:'شحال غادي يجي الثمن؟',explanation:'شحال signifie « combien ». Avec غادي يجي (« cela va revenir à »), on demande le prix total ou le montant à payer.'},
+     {title:'Exprimer une condition avec إلا',example:'إلا دير ليا خمسين درهم',explanation:'إلا signifie « si ». Il introduit une condition : « Si tu me fais cinquante dirhams… ». La conséquence peut suivre directement dans la même phrase.'},
+     {title:'Parler d’une action récente avec هاد الصباح',example:'جابوه هاد الصباح',explanation:'هاد الصباح signifie « ce matin ». Le verbe جابوه est au passé : جاب (« il a apporté ») + ـوه (« les / cela », selon le contexte). Le passé permet ici de préciser quand les produits ont été apportés.'}
+    ],
+    vocabulary: [
+     {term:'خْضْرَة',latin:'khodra',meaning:'légumes',kind:'Nom féminin collectif'},
+     {term:'فَاكْهَة',latin:'fakha',meaning:'fruits',kind:'Nom féminin collectif'},
+     {term:'طْمَاطِش',latin:'tmatem',meaning:'tomates',kind:'Nom féminin pluriel / collectif'},
+     {term:'خْيَار',latin:'khyar',meaning:'concombre',kind:'Nom masculin'},
+     {term:'جَزَر',latin:'jزر',meaning:'carotte',kind:'Nom féminin collectif'},
+     {term:'بْرْتْقَال',latin:'bortqal',meaning:'orange',kind:'Nom masculin'},
+     {term:'تْفَّاح',latin:'tffah',meaning:'pomme',kind:'Nom masculin collectif'},
+     {term:'طَازَج',latin:'tazej',meaning:'frais',kind:'Adjectif masculin'},
+     {term:'يْنْقَص',latin:'ynqes',meaning:'diminuer, réduire',kind:'Verbe',forms:'Présent : كينقص · Passé : نقص · Futur : غادي ينقص'},
+     {term:'يْجِي',latin:'yji',meaning:'revenir à (un prix), venir',kind:'Verbe',forms:'Présent : كيجي · Passé : جا · Futur : غادي يجي'}
+    ],
+    exercises: [
+     {type:'choice',question:'Que signifie ربع كيلو ?',options:['Un demi-kilo','Un quart de kilo','Un kilo'],accepted:['Un quart de kilo'],explanation:'ربع signifie « un quart » ; نصّ signifie « la moitié ».'},
+     {type:'text',question:'Complétez : « Je voudrais acheter des fruits. »',prompt:'بغيت ___ فاكهة.',accepted:['نشري'],solution:'نشري',explanation:'Après بغيت, on utilise l’inaccompli : بغيت نشري.'},
+     {type:'text',question:'Traduisez : « Combien cela va-t-il coûter ? »',prompt:'شحال غادي ___ الثمن؟',accepted:['يجي'],solution:'يجي',explanation:'غادي يجي signifie ici « cela va revenir à / coûter ».'},
+     {type:'text',question:'Dites : « Si tu me fais cinquante dirhams, j’achèterai aussi des bananes. »',prompt:'إلا دير ليا خمسين درهم، ___ نشري عندك شي موز.',accepted:['غادي','غادي نزيد'],solution:'نزيد',explanation:'نزيد نشري signifie « je prendrai aussi / j’ajouterai un achat ». La phrase du dialogue emploie nzid nshri.'}
     ]
    }
   }
