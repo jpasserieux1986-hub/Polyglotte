@@ -745,7 +745,7 @@ export const lessonContent = {
      {speaker:'Le voyageur',original:'هِيَّ بَعِيدَة مِنْ هِنَا؟',latin:'Heyya ba3ida men hina?',fr:'C’est loin d’ici ?'},
      {speaker:'Le passant',original:'لَأْ، خَمْسْ دَقَايِقْ مَشْيْ بِسّ.',latin:'La2, khamas da2aye2 mashy bass.',fr:'Non, seulement cinq minutes à pied.'},
      {speaker:'Le voyageur',original:'أَنَا عَايِزْ أَرُوحْ لِلْمَتْحَفْ. أَنْزِلْ فِينْ؟',latin:'Ana 3ayez aruḥ lil-matḥaf. Anzel fein?',fr:'Je voudrais aller au musée. Où dois-je descendre ?'},
-     {speaker:'Le passant',original:'ارْكَبْ الخَطّ الأَحْمَرْ، وَانْزِلْ فِي مَحَطَّة السَّادَاتْ.',latin:'Irkab il-khaṭṭ il-aḥmar, wenzel fi maḥaṭṭet is-Sadat.',fr:'Prenez la ligne rouge et descendez à la station Sadate.'},
+     {speaker:'Le passant',original:'ارْكَبْ الخَطّ الأَوَّلْ، وَانْزِلْ فِي مَحَطَّة السَّادَاتْ.',latin:'Irkab il-khaṭṭ il-awwal, wenzel fi maḥaṭṭet is-Sadat.',fr:'Prenez la ligne rouge et descendez à la station Sadate.'},
      {speaker:'Le voyageur',original:'أَغَيِّرْ الخَطّ فِي مَحَطَّة تَانْيَة؟',latin:'Aghayyer il-khaṭṭ fi maḥaṭṭa tanya?',fr:'Est-ce que je dois changer de ligne dans une autre station ?'},
      {speaker:'Le passant',original:'لَأْ، مَشْ مُحْتَاجْ تِغَيِّرْ. هِيَّ نَفْسْ الخَطّ.',latin:'La2, mish miḥtagh tighayyer. Heyya nafs il-khaṭṭ.',fr:'Non, vous n’avez pas besoin de changer. C’est la même ligne.'},
      {speaker:'Le voyageur',original:'تَمَامْ، شُكْرًا جَزِيلًا عَلَى مُسَاعَدَتَكْ.',latin:'Tamam, shokran gazilan 3ala mosa3adtak.',fr:'Parfait, merci beaucoup pour votre aide.'},
@@ -782,7 +782,7 @@ export const lessonContent = {
     setting:'À la réception d’un hôtel en Égypte',
     dialogue:[
      {speaker:'La réceptionniste',original:'أَهْلًا وَسَهْلًا، أَقْدَرْ أَسَاعِدَكْ إِزَّايْ؟',latin:'Ahlan w sahlan, a2dar asa3dak izzay?',fr:'Bienvenue, comment puis-je vous aider ?'},
-     {speaker:'Le voyageur',original:'عِنْدِي حَجْزْ بِاسْمْ بَاسْتَانْ، لِمُدَّة لَيْلَتِينْ.',latin:'3andi ḥagz b-esm Bastan, lemoddet leiltēn.',fr:'J’ai une réservation au nom de Bastan, pour deux nuits.'},
+     {speaker:'Le voyageur',original:'عِنْدِي حَجْزْ بِاسْمْ أَحْمَدْ، لِمُدَّة لَيْلَتِينْ.',latin:'3andi ḥagz b-esm Aḥmad, lemoddet leiltēn.',fr:'J’ai une réservation au nom de Bastan, pour deux nuits.'},
      {speaker:'La réceptionniste',original:'مُمْكِنْ جَوَازْ السَّفَرْ لَوْ سَمَحْتْ؟',latin:'Momkin gawaz is-safar law samaḥt?',fr:'Votre passeport, s’il vous plaît ?'},
      {speaker:'Le voyageur',original:'أَتْفَضَّلِي، هُوَ أَهُوَ.',latin:'Itfaḍḍali, howwa aho.',fr:'Le voici, tenez.'},
      {speaker:'La réceptionniste',original:'شُكْرًا. أُوضَتَكْ فِي الدَّوْرِ التَّالِتْ، رَقْمْ تَلَاتْمِيَّة وَاتْنِينْ.',latin:'Shokran. Oḍtak fi id-dor it-talet, ra2m talatmiya w etnen.',fr:'Merci. Votre chambre est au troisième étage, numéro 302.'},
