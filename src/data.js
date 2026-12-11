@@ -651,6 +651,214 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « au lieu de compliquer la situation »',prompt:'___ ما نعقدو الوضع',accepted:['بلاصت'],solution:'بلاصت',explanation:'بلاصت ما signifie « au lieu de ».'}
     ]
    }
+  },
+ masri: {
+  A1: {
+   1: {
+    title:'Acheter des fruits et des légumes',
+    setting:'Chez un marchand de fruits et légumes au Caire',
+    dialogue:[
+     {speaker:'La cliente',original:'مَسَا الْخَيْرْ، عِنْدَكْ طَمَاطِمْ وَخِيَارْ؟',latin:'Masa l-kheir, 3andak ṭamaṭem w khiyar?',fr:'Bonsoir, vous avez des tomates et des concombres ?'},
+     {speaker:'Le marchand',original:'أَيُوَهْ، عِنْدِي طَمَاطِمْ طَازَة وَخِيَارْ كَمَانْ.',latin:'Aywa, 3andi ṭamaṭem ṭaza w khiyar kaman.',fr:'Oui, j’ai des tomates fraîches et des concombres aussi.'},
+     {speaker:'La cliente',original:'عَايْزَة نُصّ كِيلُو طَمَاطِمْ وَرُبْع كِيلُو خِيَارْ، لَوْ سَمَحْتْ.',latin:'3ayza noṣṣ kilo ṭamaṭem w rob3 kilo khiyar, law samaḥt.',fr:'Je voudrais un demi-kilo de tomates et un quart de kilo de concombres, s’il vous plaît.'},
+     {speaker:'Le marchand',original:'حَاضِرْ. تِحِبِّي بَطَاطِسْ كَمَانْ؟',latin:'Ḥaḍer. Tiḥebbi baṭaṭes kaman?',fr:'Bien sûr. Vous voulez des pommes de terre aussi ?'},
+     {speaker:'La cliente',original:'لَأْ، شُكْرًا. عَايْزَة كِيلُو مَوْزْ كَمَانْ.',latin:'La2, shokran. 3ayza kilo mawz kaman.',fr:'Non, merci. Je voudrais aussi un kilo de bananes.'},
+     {speaker:'Le marchand',original:'المَوْزْ هُنَا. الكِيلُو بِعِشْرِينْ جُنَيْهْ.',latin:'Il-mawz hina. Il-kilo bi-3ishrin geneh.',fr:'Les bananes sont ici. Le kilo coûte vingt livres.'},
+     {speaker:'La cliente',original:'مُمْكِنْ تِعْمِلْهُمْ بِخَمْسْطَاشَرْ؟',latin:'Momkin ti3melhom bi-khamasṭasher?',fr:'Vous pouvez me faire le tout à quinze ?'},
+     {speaker:'Le marchand',original:'مَاشِي، هَحْسِبْهُمْلِكْ بِخَمْسْطَاشَرْ.',latin:'Mashi, haḥseb-homlek bi-khamasṭasher.',fr:'D’accord, je vous les compte à quinze.'},
+     {speaker:'La cliente',original:'اتْفَضَّلْ، دِي الفُلُوسْ. شُكْرًا.',latin:'Itfaḍḍal, di il-flus. Shokran.',fr:'Tenez, voici l’argent. Merci.'},
+     {speaker:'Le marchand',original:'العَفْوْ، وَبِالهَنَا وَالشِّفَا!',latin:'Il-3afw, w bil-hana wish-shifa!',fr:'Je vous en prie, et bon appétit !'}
+    ],
+    grammar:[
+     {title:'Demander si un produit est disponible avec عندك',example:'عندك طماطم؟',explanation:'عندك signifie « tu as / vous avez ». On peut l’utiliser directement avant le nom : عندك مَيَّة؟ (« vous avez de l’eau ? »).'},
+     {title:'Exprimer un souhait avec عايز / عايزة',example:'عايزة نص كيلو طماطم',explanation:'عايز est la forme masculine et عايزة la forme féminine de « vouloir ». La forme dépend de la personne qui parle.'},
+     {title:'Donner une quantité avec نصّ et ربع',example:'نص كيلو، ربع كيلو',explanation:'نصّ signifie « moitié » et ربع « quart ». Ces mots sont placés avant l’unité : نص كيلو (« un demi-kilo »).'},
+     {title:'Demander poliment avec ممكن',example:'ممكن تعملهم بخمستاشر؟',explanation:'ممكن signifie « est-ce possible / pouvez-vous ». C’est une formule très courante pour demander un service ou négocier.'},
+     {title:'Parler du futur proche avec هـ',example:'هحسبهم لك',explanation:'Le préfixe هـ placé devant le verbe exprime souvent le futur en égyptien : هحسب (« je vais compter / je compterai »).'}
+    ],
+    vocabulary:[
+     {term:'طَمَاطِمْ',latin:'ṭamaṭem',meaning:'des tomates',kind:'Nom féminin pluriel'},
+     {term:'خِيَارْ',latin:'khiyar',meaning:'un concombre / des concombres',kind:'Nom masculin'},
+     {term:'بَطَاطِسْ',latin:'baṭaṭes',meaning:'des pommes de terre',kind:'Nom féminin pluriel'},
+     {term:'مَوْزْ',latin:'mawz',meaning:'des bananes',kind:'Nom masculin collectif'},
+     {term:'كِيلُو',latin:'kilo',meaning:'un kilo',kind:'Nom masculin'},
+     {term:'جُنَيْهْ',latin:'geneh',meaning:'une livre égyptienne',kind:'Nom masculin'},
+     {term:'طَازَة',latin:'ṭaza',meaning:'frais, fraîche',kind:'Adjectif'},
+     {term:'يِشْتَرِي',latin:'yishtiri',meaning:'acheter',kind:'Verbe',forms:'Présent : يشتري · Passé : اشترى · Futur : هيشتري'},
+     {term:'يِحْسِب',latin:'yiḥseb',meaning:'compter, calculer',kind:'Verbe',forms:'Présent : يحسب · Passé : حسب · Futur : هيحسب'},
+     {term:'يِعْمِل',latin:'yi3mel',meaning:'faire, préparer',kind:'Verbe',forms:'Présent : يعمل · Passé : عمل · Futur : هيعمل'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « je voudrais » pour une femme ?',options:['عايزة','عندك','ممكن'],accepted:['عايزة'],explanation:'عايزة est la forme féminine de « vouloir ».'},
+     {type:'text',question:'Complétez : « un demi-kilo »',prompt:'___ كيلو',accepted:['نص'],solution:'نص',explanation:'نصّ signifie « moitié ».'},
+     {type:'text',question:'Traduisez : « Vous avez des concombres ? »',prompt:'___ خيار؟',accepted:['عندك'],solution:'عندك',explanation:'عندك signifie « tu as / vous avez ».'},
+     {type:'text',question:'Demandez poliment : « Vous pouvez me faire quinze ? »',prompt:'ممكن ___ بخمستاشر؟',accepted:['تعملهم'],solution:'تعملهم',explanation:'ممكن introduit une demande polie ; تعملهم signifie « les faire / me les compter ».'}
+    ]
+   },
+   2: {
+    title:'Commander un petit-déjeuner dans un café',
+    setting:'Dans un café du centre-ville, le matin',
+    dialogue:[
+     {speaker:'Le serveur',original:'صَبَاحُ الخَيْرْ، اتْفَضَّلُوا. تِحِبُّوا تِطْلُبُوا إِيه؟',latin:'Ṣabaḥ il-kheir, itfaḍḍalu. Tiḥebbu tiṭlubu eh?',fr:'Bonjour, installez-vous. Qu’est-ce que vous souhaitez commander ?'},
+     {speaker:'Le client',original:'مُمْكِنْ المِينُو، لَوْ سَمَحْتْ؟',latin:'Momkin il-menu, law samaḥt?',fr:'La carte, s’il vous plaît ?'},
+     {speaker:'Le serveur',original:'طَبْعًا. عِنْدَنَا فُولْ وَطَعْمِيَّة وَجِبْنَة.',latin:'Ṭab3an. 3andena ful w ṭa3meyya w gebna.',fr:'Bien sûr. Nous avons du foul, des falafels égyptiens et du fromage.'},
+     {speaker:'Le client',original:'هَطْلُبْ فُولْ وَجِبْنَة، وَعِيشْ بَلَدِي لَوْ سَمَحْتْ.',latin:'Haṭlob ful w gebna, w 3eish baladi law samaḥt.',fr:'Je vais prendre du foul et du fromage, avec du pain baladi, s’il vous plaît.'},
+     {speaker:'Le serveur',original:'حَاضِرْ. تِحِبّ تِشْرَبْ إِيه؟ شَايْ وَلَّا قَهْوَة؟',latin:'Ḥaḍer. Tiḥebb tishrab eh? Shay walla ahwa?',fr:'Très bien. Qu’est-ce que vous voulez boire ? Du thé ou du café ?'},
+     {speaker:'Le client',original:'شَايْ بِالنَّعْنَاعْ، مِنْ غِيرْ سُكَّرْ.',latin:'Shay bin-na3na3, min gheir sokkar.',fr:'Un thé à la menthe, sans sucre.'},
+     {speaker:'Le serveur',original:'تِحِبّ حَاجَة تَانِيَة؟',latin:'Tiḥebb ḥaga tanya?',fr:'Vous voulez autre chose ?'},
+     {speaker:'Le client',original:'لَأْ، كِدَه كِفَايَة. الحِسَابْ كَامْ؟',latin:'La2, kida kifaya. Il-ḥesab kam?',fr:'Non, cela suffira. Combien est l’addition ?'},
+     {speaker:'Le serveur',original:'الحِسَابْ تَمَانِينْ جُنَيْهْ.',latin:'Il-ḥesab tamanin geneh.',fr:'L’addition est de quatre-vingts livres.'},
+     {speaker:'Le client',original:'اتْفَضَّلْ، شُكْرًا. كُلّ حَاجَة كَانَتْ حِلْوَة.',latin:'Itfaḍḍal, shokran. Kull ḥaga kanet ḥelwa.',fr:'Tenez, merci. Tout était très bon.'}
+    ],
+    grammar:[
+     {title:'Commander avec هطلب',example:'هطلب فول وجبنة',explanation:'هطلب signifie « je vais commander ». Le préfixe هـ marque le futur proche, très fréquent dans la langue parlée.'},
+     {title:'Proposer un choix avec ولّا',example:'شاي ولّا قهوة؟',explanation:'ولّا signifie « ou » dans une question proposant deux possibilités : « du thé ou du café ? ».'},
+     {title:'Dire « sans » avec من غير',example:'من غير سكر',explanation:'من غير signifie « sans ». On peut l’utiliser avec un nom : من غير سكر (« sans sucre »), من غير تلج (« sans glaçons »).'},
+     {title:'Dire « autre chose » avec حاجة تانية',example:'تحب حاجة تانية؟',explanation:'حاجة signifie « chose » et تانية « autre ». L’expression complète signifie « autre chose ».'},
+     {title:'Demander un prix avec بكام / كام',example:'الحساب كام؟',explanation:'كام signifie « combien ». Placé après le nom, il sert à demander le montant : الحساب كام؟ (« combien est l’addition ? »).'}
+    ],
+    vocabulary:[
+     {term:'فُولْ',latin:'ful',meaning:'fèves mijotées (plat égyptien)',kind:'Nom masculin'},
+     {term:'طَعْمِيَّة',latin:'ṭa3meyya',meaning:'falafel égyptien',kind:'Nom féminin'},
+     {term:'جِبْنَة',latin:'gebna',meaning:'du fromage',kind:'Nom féminin'},
+     {term:'عِيشْ بَلَدِي',latin:'3eish baladi',meaning:'pain égyptien traditionnel',kind:'Groupe nominal masculin'},
+     {term:'نَعْنَاعْ',latin:'na3na3',meaning:'menthe',kind:'Nom masculin'},
+     {term:'سُكَّرْ',latin:'sokkar',meaning:'sucre',kind:'Nom masculin'},
+     {term:'الحِسَابْ',latin:'il-ḥesab',meaning:'l’addition, le compte',kind:'Nom masculin'},
+     {term:'يِطْلُب',latin:'yiṭlob',meaning:'commander, demander',kind:'Verbe',forms:'Présent : يطلب · Passé : طلب · Futur : هيطلب'},
+     {term:'يِشْرَب',latin:'yishrab',meaning:'boire',kind:'Verbe',forms:'Présent : يشرب · Passé : شرب · Futur : هيشرب'},
+     {term:'يِحِبّ',latin:'yiḥebb',meaning:'aimer, vouloir',kind:'Verbe',forms:'Présent : يحبّ · Passé : حبّ · Futur : هيحبّ'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « sans sucre » ?',options:['من غير سكر','حاجة تانية','الحساب كام'],accepted:['من غير سكر'],explanation:'من غير signifie « sans ».'},
+     {type:'text',question:'Complétez : « Je vais commander du foul. »',prompt:'___ فول.',accepted:['هطلب'],solution:'هطلب',explanation:'Le préfixe هـ exprime le futur proche : هطلب.'},
+     {type:'text',question:'Demandez : « Du thé ou du café ? »',prompt:'شاي ___ قهوة؟',accepted:['ولّا','ولا'],solution:'ولّا',explanation:'ولّا sert à proposer une alternative.'},
+     {type:'text',question:'Demandez le montant de l’addition.',prompt:'الحساب ___؟',accepted:['كام'],solution:'كام',explanation:'كام signifie « combien ».'}
+    ]
+   },
+   3: {
+    title:'Trouver la station de métro',
+    setting:'Dans une rue du Caire, un voyageur demande son chemin',
+    dialogue:[
+     {speaker:'Le voyageur',original:'بَعْدَ إِذْنَكْ، مَحَطَّة المُتْرُو فِينْ؟',latin:'Ba3d eznak, maḥaṭṭet il-metro fein?',fr:'Excusez-moi, où est la station de métro ?'},
+     {speaker:'Le passant',original:'امْشِي عَلَى طُولْ، وَبَعْدِينْ خُشّ أَوَّلْ شَارِعْ عَلَى شِمَالَكْ.',latin:'Imshi 3ala ṭul, w ba3dein khosh awwel share3 3ala shemalak.',fr:'Allez tout droit, puis prenez la première rue à gauche.'},
+     {speaker:'Le voyageur',original:'هِيَّ بَعِيدَة مِنْ هِنَا؟',latin:'Heyya ba3ida men hina?',fr:'C’est loin d’ici ?'},
+     {speaker:'Le passant',original:'لَأْ، خَمْسْ دَقَايِقْ مَشْيْ بِسّ.',latin:'La2, khamas da2aye2 mashy bass.',fr:'Non, seulement cinq minutes à pied.'},
+     {speaker:'Le voyageur',original:'أَنَا عَايِزْ أَرُوحْ لِلْمَتْحَفْ. أَنْزِلْ فِينْ؟',latin:'Ana 3ayez aruḥ lil-matḥaf. Anzel fein?',fr:'Je voudrais aller au musée. Où dois-je descendre ?'},
+     {speaker:'Le passant',original:'ارْكَبْ الخَطّ الأَحْمَرْ، وَانْزِلْ فِي مَحَطَّة السَّادَاتْ.',latin:'Irkab il-khaṭṭ il-aḥmar, wenzel fi maḥaṭṭet is-Sadat.',fr:'Prenez la ligne rouge et descendez à la station Sadate.'},
+     {speaker:'Le voyageur',original:'أَغَيِّرْ الخَطّ فِي مَحَطَّة تَانْيَة؟',latin:'Aghayyer il-khaṭṭ fi maḥaṭṭa tanya?',fr:'Est-ce que je dois changer de ligne dans une autre station ?'},
+     {speaker:'Le passant',original:'لَأْ، مَشْ مُحْتَاجْ تِغَيِّرْ. هِيَّ نَفْسْ الخَطّ.',latin:'La2, mish miḥtagh tighayyer. Heyya nafs il-khaṭṭ.',fr:'Non, vous n’avez pas besoin de changer. C’est la même ligne.'},
+     {speaker:'Le voyageur',original:'تَمَامْ، شُكْرًا جَزِيلًا عَلَى مُسَاعَدَتَكْ.',latin:'Tamam, shokran gazilan 3ala mosa3adtak.',fr:'Parfait, merci beaucoup pour votre aide.'},
+     {speaker:'Le passant',original:'العَفْوْ، رِحْلَة سَعِيدَة!',latin:'Il-3afw, reḥla sa3ida!',fr:'Je vous en prie, bon trajet !'}
+    ],
+    grammar:[
+     {title:'Demander un lieu avec فين',example:'محطة المترو فين؟',explanation:'فين signifie « où ». Il peut être placé à la fin de la question, après le lieu recherché.'},
+     {title:'Donner une direction avec على طول',example:'امشي على طول',explanation:'على طول signifie « tout droit ». C’est une indication très fréquente pour guider quelqu’un dans la rue.'},
+     {title:'Exprimer une succession avec وبعدين',example:'وبعدين خش أول شارع',explanation:'وبعدين signifie « et ensuite / puis ». Il permet d’enchaîner simplement plusieurs indications.'},
+     {title:'Dire « à pied » avec مشي',example:'خمس دقايق مشي',explanation:'مشي signifie « marche / à pied ». Après une durée, l’expression indique le temps nécessaire pour marcher.'},
+     {title:'Donner un ordre avec le verbe à l’impératif',example:'اركب الخط الأحمر',explanation:'اركب (« prends / monte dans ») est un impératif masculin singulier. Pour une femme, on emploie اركبي.'}
+    ],
+    vocabulary:[
+     {term:'مَحَطَّة',latin:'maḥaṭṭa',meaning:'une station',kind:'Nom féminin'},
+     {term:'المُتْرُو',latin:'il-metro',meaning:'le métro',kind:'Nom masculin'},
+     {term:'شَارِع',latin:'share3',meaning:'une rue',kind:'Nom masculin'},
+     {term:'شِمَال',latin:'shemal',meaning:'la gauche, le nord',kind:'Nom masculin'},
+     {term:'دَقِيقَة',latin:'da2i2a',meaning:'une minute',kind:'Nom féminin'},
+     {term:'خَطّ',latin:'khaṭṭ',meaning:'une ligne',kind:'Nom masculin'},
+     {term:'المَتْحَف',latin:'il-matḥaf',meaning:'le musée',kind:'Nom masculin'},
+     {term:'يِرْكَب',latin:'yirkab',meaning:'prendre un transport, monter',kind:'Verbe',forms:'Présent : يركب · Passé : ركب · Futur : هيركب'},
+     {term:'يِنْزِل',latin:'yenzel',meaning:'descendre',kind:'Verbe',forms:'Présent : ينزل · Passé : نزل · Futur : هينزل'},
+     {term:'يِغَيِّر',latin:'yighayyer',meaning:'changer, modifier',kind:'Verbe',forms:'Présent : يغيّر · Passé : غيّر · Futur : هيغيّر'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quel mot signifie « où » ?',options:['فين','بعدين','شمال'],accepted:['فين'],explanation:'فين sert à demander où se trouve un lieu.'},
+     {type:'text',question:'Complétez : « Allez tout droit. »',prompt:'امشي ___ طول.',accepted:['على'],solution:'على',explanation:'على طول signifie « tout droit ».'},
+     {type:'text',question:'Traduisez : « cinq minutes à pied »',prompt:'خمس دقايق ___',accepted:['مشي'],solution:'مشي',explanation:'مشي indique que le trajet se fait à pied.'},
+     {type:'text',question:'Donnez l’ordre « prenez la ligne rouge » à un homme.',prompt:'___ الخط الأحمر.',accepted:['اركب'],solution:'اركب',explanation:'اركب est l’impératif masculin de يركب.'}
+    ]
+   },
+   4: {
+    title:'Arriver à l’hôtel et récupérer sa chambre',
+    setting:'À la réception d’un hôtel en Égypte',
+    dialogue:[
+     {speaker:'La réceptionniste',original:'أَهْلًا وَسَهْلًا، أَقْدَرْ أَسَاعِدَكْ إِزَّايْ؟',latin:'Ahlan w sahlan, a2dar asa3dak izzay?',fr:'Bienvenue, comment puis-je vous aider ?'},
+     {speaker:'Le voyageur',original:'عِنْدِي حَجْزْ بِاسْمْ بَاسْتَانْ، لِمُدَّة لَيْلَتِينْ.',latin:'3andi ḥagz b-esm Bastan, lemoddet leiltēn.',fr:'J’ai une réservation au nom de Bastan, pour deux nuits.'},
+     {speaker:'La réceptionniste',original:'مُمْكِنْ جَوَازْ السَّفَرْ لَوْ سَمَحْتْ؟',latin:'Momkin gawaz is-safar law samaḥt?',fr:'Votre passeport, s’il vous plaît ?'},
+     {speaker:'Le voyageur',original:'أَتْفَضَّلِي، هُوَ أَهُوَ.',latin:'Itfaḍḍali, howwa aho.',fr:'Le voici, tenez.'},
+     {speaker:'La réceptionniste',original:'شُكْرًا. أُوضَتَكْ فِي الدَّوْرِ التَّالِتْ، رَقْمْ تَلَاتْمِيَّة وَاتْنِينْ.',latin:'Shokran. Oḍtak fi id-dor it-talet, ra2m talatmiya w etnen.',fr:'Merci. Votre chambre est au troisième étage, numéro 302.'},
+     {speaker:'Le voyageur',original:'الفُطُورْ دَاخِلْ فِي السِّعْرْ؟',latin:'Il-fuṭur dakhel fis-se3r?',fr:'Le petit-déjeuner est-il compris dans le prix ?'},
+     {speaker:'La réceptionniste',original:'أَيُوَهْ، الفُطُورْ مِنَ السَّاعَة سَبْعَة لِحَدّ عَشَرَة.',latin:'Aywa, il-fuṭur men is-sa3a sab3a leḥadd 3ashara.',fr:'Oui, le petit-déjeuner est servi de sept heures à dix heures.'},
+     {speaker:'Le voyageur',original:'وَالوَايْ فَايْ مُتَاحْ فِي الأُوضَة؟',latin:'Wil-wifi motaḥ fil-oḍa?',fr:'Et le Wi-Fi est-il disponible dans la chambre ?'},
+     {speaker:'La réceptionniste',original:'طَبْعًا، البَاسْوِرْدْ مَكْتُوبْ عَلَى الكَارْتْ دِي.',latin:'Ṭab3an, il-password maktub 3ala il-kart di.',fr:'Bien sûr, le mot de passe est écrit sur cette carte.'},
+     {speaker:'Le voyageur',original:'تَمَامْ، شُكْرًا عَلَى مُسَاعَدَتِكْ.',latin:'Tamam, shokran 3ala mosa3adtik.',fr:'Parfait, merci pour votre aide.'}
+    ],
+    grammar:[
+     {title:'Demander comment avec إزاي',example:'أقدر أساعدك إزاي؟',explanation:'إزاي signifie « comment ». Il se place souvent à la fin d’une question sur la manière de faire quelque chose.'},
+     {title:'Exprimer une possession avec عندي',example:'عندي حجز',explanation:'عندي signifie « j’ai ». La même structure varie selon la personne : عندك (« tu as »), عنده (« il a »), عندها (« elle a »).'},
+     {title:'Exprimer une durée avec لمدة',example:'لمدة ليلتين',explanation:'لمدة signifie « pendant / pour une durée de ». Il est suivi de la durée : لمدة يومين (« pendant deux jours »).'},
+     {title:'Situer un étage avec في الدور',example:'في الدور التالت',explanation:'الدور signifie « étage ». Les ordinaux courants sont الأول (premier), التاني (deuxième), التالت (troisième).'},
+     {title:'Demander si quelque chose est inclus avec داخل في',example:'الفطور داخل في السعر؟',explanation:'داخل في signifie ici « être compris dans ». Cette expression est utile pour vérifier ce qui est inclus dans un tarif.'}
+    ],
+    vocabulary:[
+     {term:'حَجْز',latin:'ḥagz',meaning:'une réservation',kind:'Nom masculin'},
+     {term:'جَوَاز السَّفَر',latin:'gawaz is-safar',meaning:'un passeport',kind:'Groupe nominal masculin'},
+     {term:'أُوضَة',latin:'oḍa',meaning:'une chambre',kind:'Nom féminin'},
+     {term:'الدَّوْر',latin:'id-dor',meaning:'l’étage',kind:'Nom masculin'},
+     {term:'الفُطُور',latin:'il-fuṭur',meaning:'le petit-déjeuner',kind:'Nom masculin'},
+     {term:'السِّعْر',latin:'is-se3r',meaning:'le prix',kind:'Nom masculin'},
+     {term:'كَلِمَة السِّرّ',latin:'kelmet is-serr',meaning:'le mot de passe',kind:'Groupe nominal féminin'},
+     {term:'يِسَاعِد',latin:'yisa3ed',meaning:'aider',kind:'Verbe',forms:'Présent : يساعد · Passé : ساعد · Futur : هيساعد'},
+     {term:'يِكْتُب',latin:'yiktob',meaning:'écrire',kind:'Verbe',forms:'Présent : يكتب · Passé : كتب · Futur : هيكتب'},
+     {term:'يِسْتَلِم',latin:'yist alem',meaning:'recevoir, récupérer',kind:'Verbe',forms:'Présent : يستلم · Passé : استلم · Futur : هيستلم'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « j’ai une réservation » ?',options:['عندي حجز','عندك حجز','في الدور'],accepted:['عندي حجز'],explanation:'عندي signifie « j’ai ».'},
+     {type:'text',question:'Complétez : « pour deux nuits »',prompt:'لمدة ___',accepted:['ليلتين'],solution:'ليلتين',explanation:'ليلتين signifie « deux nuits ».'},
+     {type:'text',question:'Demandez si le petit-déjeuner est compris dans le prix.',prompt:'الفطور داخل ___ السعر؟',accepted:['في'],solution:'في',explanation:'داخل في signifie « compris dans ».'},
+     {type:'text',question:'Demandez : « Comment puis-je vous aider ? »',prompt:'أقدر أساعدك ___؟',accepted:['إزاي'],solution:'إزاي',explanation:'إزاي signifie « comment ».'}
+    ]
+   },
+   5: {
+    title:'Essayer et acheter un vêtement',
+    setting:'Dans une boutique de vêtements au marché',
+    dialogue:[
+     {speaker:'La cliente',original:'مَسَا الخَيْرْ، عِنْدَكُمْ قَمِيصْ زَيّ دَهْ بِمَقَاسْ أَكْبَرْ؟',latin:'Masa l-kheir, 3andokom 2amis zayy dah b-me2as akbar?',fr:'Bonsoir, avez-vous une chemise comme celle-ci dans une taille plus grande ?'},
+     {speaker:'Le vendeur',original:'أَيُوَهْ، عِنْدَنَا مِيدْيُومْ وَلَارْجْ. تِحِبِّي أَنَهِي مَقَاسْ؟',latin:'Aywa, 3andena medium w large. Tiḥebbi anhi me2as?',fr:'Oui, nous avons du M et du L. Quelle taille préférez-vous ?'},
+     {speaker:'La cliente',original:'مُمْكِنْ أَجَرَّبْ المَقَاسْ اللَّارْجْ؟',latin:'Momkin agarreb il-me2as il-large?',fr:'Est-ce que je peux essayer la taille L ?'},
+     {speaker:'Le vendeur',original:'طَبْعًا، الأُوضَة هُنَاكْ عَلَى اليَمِينْ.',latin:'Ṭab3an, il-oḍa henak 3ala il-yemin.',fr:'Bien sûr, la cabine est là-bas à droite.'},
+     {speaker:'La cliente',original:'المَقَاسْ مُنَاسِبْ، بَسّ اللَّوْنْ مِشْ عَاجِبْنِي.',latin:'Il-me2as monaseb, bass il-lawn mish 3agebni.',fr:'La taille convient, mais je n’aime pas la couleur.'},
+     {speaker:'Le vendeur',original:'عِنْدَنَا نَفْسْ القَمِيصْ بِاللَّوْنْ الأَزْرَقْ.',latin:'3andena nafs il-2amis bil-lawn il-azra2.',fr:'Nous avons la même chemise en bleu.'},
+     {speaker:'La cliente',original:'حِلْوْ. بِكَامْ القَمِيصْ دَهْ؟',latin:'Helw. B kam il-2amis dah?',fr:'Joli. Combien coûte cette chemise ?'},
+     {speaker:'Le vendeur',original:'بِمِيَّة وَخَمْسِينْ جُنَيْهْ.',latin:'Bi-miyya w khamsin geneh.',fr:'Cent cinquante livres.'},
+     {speaker:'La cliente',original:'مُمْكِنْ تِعْمِلْهُ بِمِيَّة وَتَلَاتِينْ؟',latin:'Momkin ti3melu bi-miyya w talatin?',fr:'Vous pouvez me la faire à cent trente ?'},
+     {speaker:'Le vendeur',original:'مَاشِي، عَشَانَكْ. تِحِبِّي تِدْفَعِي كَاشْ وَلَّا بِالكَارْتْ؟',latin:'Mashi, 3ashanak. Tiḥebbi tidfa3i cash walla bil-kart?',fr:'D’accord, pour vous. Vous préférez payer en espèces ou par carte ?'}
+    ],
+    grammar:[
+     {title:'Comparer avec أكبر',example:'مقاس أكبر',explanation:'أكبر signifie « plus grand ». C’est un comparatif très courant ; أصغر signifie « plus petit ».'},
+     {title:'Demander la permission avec ممكن',example:'ممكن أجرب؟',explanation:'ممكن suivi d’un verbe permet de demander si l’on peut faire quelque chose : « est-ce que je peux essayer ? ».'},
+     {title:'Exprimer un contraste avec بس',example:'المقاس مناسب، بس اللون مش عاجبني',explanation:'بس signifie « mais ». Il introduit une réserve ou une opposition dans la conversation.'},
+     {title:'Dire « combien coûte » avec بكام',example:'بكام القميص ده؟',explanation:'بكام signifie « à combien / combien coûte ». On l’emploie couramment dans les commerces.'},
+     {title:'Proposer un moyen de paiement avec ولّا',example:'كاش ولّا بالكارت؟',explanation:'ولّا signifie « ou ». Il permet de proposer deux possibilités, ici les espèces ou la carte.'}
+    ],
+    vocabulary:[
+     {term:'قَمِيص',latin:'2amis',meaning:'une chemise',kind:'Nom masculin'},
+     {term:'مَقَاس',latin:'me2as',meaning:'une taille, une pointure',kind:'Nom masculin'},
+     {term:'أُوضَة التَّجْرِيب',latin:'oḍet it-tagrib',meaning:'une cabine d’essayage',kind:'Groupe nominal féminin'},
+     {term:'اللَّوْن',latin:'il-lawn',meaning:'la couleur',kind:'Nom masculin'},
+     {term:'أَزْرَق',latin:'azra2',meaning:'bleu',kind:'Adjectif masculin'},
+     {term:'مُنَاسِب',latin:'monaseb',meaning:'adapté, qui convient',kind:'Adjectif masculin'},
+     {term:'كَاش',latin:'cash',meaning:'des espèces',kind:'Nom masculin invariable'},
+     {term:'يِجَرَّب',latin:'yigarrab',meaning:'essayer',kind:'Verbe',forms:'Présent : يجرّب · Passé : جرّب · Futur : هيجرّب'},
+     {term:'يِدْفَع',latin:'yidfa3',meaning:'payer',kind:'Verbe',forms:'Présent : يدفع · Passé : دفع · Futur : هيدفع'},
+     {term:'يِعْجَب',latin:'yi3geb',meaning:'plaire',kind:'Verbe',forms:'Présent : يعجب · Passé : عجب · Futur : هيعجب'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « combien coûte » ?',options:['بكام','ممكن','بس'],accepted:['بكام'],explanation:'بكام sert à demander le prix.'},
+     {type:'text',question:'Complétez : « une taille plus grande »',prompt:'مقاس ___',accepted:['أكبر'],solution:'أكبر',explanation:'أكبر signifie « plus grand ».'},
+     {type:'text',question:'Traduisez : « Je peux essayer ? »',prompt:'ممكن ___؟',accepted:['أجرب'],solution:'أجرب',explanation:'ممكن suivi du verbe permet de demander la permission.'},
+     {type:'text',question:'Demandez : « En espèces ou par carte ? »',prompt:'كاش ___ بالكارت؟',accepted:['ولّا','ولا'],solution:'ولّا',explanation:'ولّا introduit les deux moyens de paiement proposés.'}
+    ]
+   }
   }
  }
 };
