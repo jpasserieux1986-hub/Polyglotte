@@ -70,6 +70,48 @@ export const lessonContent = {
      {type:'text',question:'Traduisez en darija : « La chambre est libre. »',prompt:'Écrivez la phrase en arabe.',accepted:['الغرفة خاوية','الغرفة راه خاوية'],solution:'الغرفة خاوية',explanation:'غرفة est féminin ; on utilise donc l’adjectif خاوية.'},
      {type:'text',question:'Demandez si la salle de bains est dans la chambre ou partagée.',prompt:'Écrivez la question en darija.',accepted:['واش الحمام داخل الغرفة ولا مشترك','واش الحمام داخل الغرفة ولا مشترك؟','واش الحَمّام داخل الغرفة ولا مشترك'],solution:'واش الحمّام داخل الغرفة ولا مشترك؟',explanation:'La question commence par واش et oppose les deux possibilités avec ولا (« ou »).'}
     ]
+   }, 
+   2: {
+    title: 'Préparer une randonnée dans l’Atlas',
+    setting: 'Dans la maison d’hôtes, la veille d’une randonnée',
+    dialogue: [
+     {speaker:'Le voyageur',original:'بْغِيتْ نْسَوْلَكْ عَلَى شِي مَسْلَكْ دْيَالْ المْشِي قْرِيبْ مِنْ هْنَا.',latin:'Bghit nsowlek 3la shi maslak dyal l-mshi qrib men hna.',fr:'Je voudrais te demander s’il y a un sentier de randonnée près d’ici.'},
+     {speaker:'L’hôte',original:'إِيِيه، كَايْنْ وَاحْدْ المَسْلَكْ كَيْدُوزْ مِنْ وَسْطْ الغَابَة وَكَيْطْلَعْ لْوَاحْدْ القْرْيَة صْغِيرَة.',latin:'Iyyeh, kayn wahed l-maslak kaydouz men west l-ghaba w kaytla3 l-wahed l-qrya sghira.',fr:'Oui, il y a un sentier qui traverse la forêt et monte jusqu’à un petit village.'},
+     {speaker:'Le voyageur',original:'شْحَالْ كَيْخْدْ هَادْ المَسْلَكْ؟',latin:'Shhal kaykhed had l-maslak?',fr:'Combien de temps prend ce sentier ?'},
+     {speaker:'L’hôte',original:'تْقْرِيبًا ثْلَاثَة دْيَالْ السَّاعَاتْ، عَلَى حْسَابْ السُّرْعَة دْيَالَكْ.',latin:'Tqriban tlata dyal s-sa3at, 3la hsab s-sor3a dyalek.',fr:'Environ trois heures, selon ton rythme.'},
+     {speaker:'Le voyageur',original:'وَاشْ الطَّرِيقْ صْعِيبَة؟',latin:'Wash t-triq s3iba?',fr:'Est-ce que le chemin est difficile ?'},
+     {speaker:'L’hôte',original:'فْالأَوَّلْ سَاهْلَة، وْمْنْ بَعْدْ كَاتْطْلَعْ شْوِيَّة، وْخَاصَّكْ تْلْبَسْ صْبَاطْ مْرِيحْ.',latin:'F-l-awwel sahla, w men ba3d kat-tla3 shwiya, w khassak telbes sbbat mrih.',fr:'Au début, c’est facile ; ensuite, ça monte un peu, et il faut porter des chaussures confortables.'},
+     {speaker:'Le voyageur',original:'نْقْدَرْ نْمْشِي بُوحْدِي وَلَّا خَاصْنِي شِي دْلِيلْ؟',latin:'Nqder nmshi بوحدي wlla khassni shi dalil?',fr:'Est-ce que je peux y aller seul ou me faut-il un guide ?'},
+     {speaker:'L’hôte',original:'الأَحْسَنْ تْمْشِي مْعَ شِي دْلِيلْ، حِيتْ كَايْعْرَفْ المَنْطْقَة مْزْيَانْ.',latin:'L-ahsan tmshi m3a shi dalil, hit kay3ref l-mantaqa mzyan.',fr:'Le mieux, c’est d’y aller avec un guide, car il connaît bien la région.'},
+     {speaker:'Le voyageur',original:'مْزْيَانْ. وَاشْ تْقْدَرْ تْعَيَّطْ لِيهْ لِيَّا؟',latin:'Mzyan. Wash tqder t3eyyet lih liya?',fr:'D’accord. Est-ce que tu peux l’appeler pour moi ?'},
+     {speaker:'L’hôte',original:'بِكُلْ فَرْحَة. نْقُولْ لِيهْ يْجِي غْدَا مْعَ التَّمْنِيَة دْالصُّبْحْ؟',latin:'B-koll ferha. Ngol lih yji ghdda m3a t-tmenya d-s-sbah?',fr:'Avec plaisir. Je lui dis de venir demain à huit heures du matin ?'},
+     {speaker:'Le voyageur',original:'إِيِيه، وَغَادِي نْوَجَّدْ المَا وَشِي حَاجَة نَاكُلْهَا فْالطَّرِيقْ.',latin:'Iyyeh, w ghadi nwjjed l-ma w shi haja nakolha f-t-triq.',fr:'Oui, et je vais préparer de l’eau et quelque chose à manger pour le chemin.'}
+    ],
+    grammar: [
+     {title:'Exprimer une intention avec بغيت',example:'بغيت نسولك',explanation:'بغيت signifie « je voudrais » ou « j’ai envie de ». Il est suivi d’un verbe à l’inaccompli : بغيت نمشي (« je voudrais partir »), بغيت نتعلّم (« je voudrais apprendre »).'},
+     {title:'Dire « il y a » avec كاين',example:'كاين واحد المسلك',explanation:'كاين (masculin) et كاينة (féminin) servent à présenter l’existence ou la présence de quelque chose. Au pluriel, on entend notamment كاينين.'},
+     {title:'Demander une durée avec شحال كياخد',example:'شحال كياخد هاد المسلك؟',explanation:'شحال signifie « combien ». Avec كياخد (« il prend »), la question porte sur le temps nécessaire : « Combien de temps cela prend-il ? ».'},
+     {title:'Situer les étapes avec فالأول et من بعد',example:'فالأول سهلة، ومن بعد كاتطلع',explanation:'فالأول signifie « au début » et من بعد « ensuite / après ». Ces deux expressions permettent d’organiser un récit ou de décrire un itinéraire dans l’ordre.'},
+     {title:'Exprimer la nécessité avec خاصّ',example:'خاصّك تلبس صباط مريح',explanation:'خاصّك signifie « il faut que tu… » ou « tu dois… ». Il est suivi d’un verbe à l’inaccompli. La forme varie selon la personne : خاصّني (« il faut que je »), خاصّك (« il faut que tu »).'}
+    ],
+    vocabulary: [
+     {term:'مَسْلَك',latin:'maslak',meaning:'sentier, itinéraire',kind:'Nom masculin'},
+     {term:'الغَابَة',latin:'l-ghaba',meaning:'la forêt',kind:'Nom féminin'},
+     {term:'القَرْيَة',latin:'l-qrya',meaning:'le village',kind:'Nom féminin'},
+     {term:'السَّاعَة',latin:'s-sa3a',meaning:'l’heure ; une heure',kind:'Nom féminin'},
+     {term:'السُّرْعَة',latin:'s-sor3a',meaning:'la vitesse, le rythme',kind:'Nom féminin'},
+     {term:'صْعِيب',latin:'s3ib',meaning:'difficile',kind:'Adjectif masculin'},
+     {term:'دْلِيل',latin:'dalil',meaning:'guide',kind:'Nom masculin'},
+     {term:'كَايْخْد',latin:'kaykhed',meaning:'prendre (du temps)',kind:'Verbe',forms:'Présent : كياخد · Passé : خدا · Futur : غادي ياخد'},
+     {term:'كَايْعْرَف',latin:'kay3ref',meaning:'connaître, savoir',kind:'Verbe',forms:'Présent : كيعرف · Passé : عرف · Futur : غادي يعرف'},
+     {term:'كَايْوَجَّد',latin:'kaywjed',meaning:'préparer',kind:'Verbe',forms:'Présent : كيوجّد · Passé : وجد · Futur : غادي يوجّد'}
+    ],
+    exercises: [
+     {type:'choice',question:'Quelle expression signifie « ensuite » ?',options:['فالأول','من بعد','على حساب'],accepted:['من بعد'],explanation:'من بعد signifie « après », « ensuite ». فالأول signifie « au début ».'},
+     {type:'text',question:'Complétez : « Il y a un sentier près d’ici. »',prompt:'كاين ___ قريب من هنا.',accepted:['مسلك','واحد المسلك'],solution:'واحد المسلك',explanation:'كاين présente l’existence ; واحد المسلك signifie « un sentier ».'},
+     {type:'text',question:'Traduisez : « Il faut que tu portes des chaussures confortables. »',prompt:'خاصك ___ صباط مريح.',accepted:['تلبس'],solution:'تلبس',explanation:'Après خاصّك, le verbe est à l’inaccompli : خاصك تلبس.'},
+     {type:'text',question:'Demandez en darija : « Combien de temps prend ce chemin ? »',prompt:'Écrivez la question en arabe.',accepted:['شحال كياخد هاد الطريق','شحال كياخد هاد المسلك'],solution:'شحال كياخد هاد المسلك؟',explanation:'شحال كياخد sert à demander la durée. هاد المسلك signifie « ce sentier ».'}
+    ]
    }
   }
  }
