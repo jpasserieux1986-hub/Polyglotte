@@ -48,3 +48,23 @@
 
 /* Petit repère de boussole dans le décor de voyage */
 .travel-art:after{content:'N ✦';position:absolute;left:8px;top:15px;width:48px;height:48px;border:1px solid #78a7ad;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#397e91;font:700 10px 'DM Sans';letter-spacing:1px;background:#eef6f5cc;transform:rotate(-12deg)}
+
+
+/* Barre de traduction persistante */
+.translation-bar{max-width:1280px;margin:0 auto;padding:15px 5% 17px;background:#f8fbfa;border-bottom:1px solid #dce8e7}
+.translation-bar-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px;color:#477f89;font-size:9px;letter-spacing:1.6px;font-weight:700}
+.connection-status{display:inline-flex;align-items:center;gap:6px;font-size:8px;letter-spacing:1px}
+.connection-status i{width:7px;height:7px;border-radius:50%;background:#4b9b75}
+.connection-status.offline i{background:#bd8751}
+.connection-status.offline{color:#a87949}
+.translation-form{display:grid;grid-template-columns:minmax(160px,1fr) minmax(125px,170px) 18px minmax(125px,170px) auto;gap:9px;align-items:center}
+.translation-input,.translation-select-wrap select{width:100%;min-width:0;height:40px;border:1px solid #d4e2e0;border-radius:4px;background:#fff;color:#294c52;padding:0 11px;font:12px 'DM Sans';outline-color:#79a8ad}
+.translation-select-wrap{position:relative;display:block}
+.translation-select-wrap span{position:absolute;left:11px;top:4px;font-size:7px;letter-spacing:1px;color:#8aa0a0;pointer-events:none}
+.translation-select-wrap select{padding:14px 9px 3px}
+.translation-arrow{color:#7b9b9d;text-align:center}
+.translation-submit{height:40px;border:0;border-radius:4px;padding:0 17px;background:#2c7180;color:white;font:600 11px 'DM Sans';cursor:pointer;white-space:nowrap}
+.translation-submit:hover{background:#245a68}
+.translation-submit:disabled{opacity:.45;cursor:not-allowed}
+.translation-offline-note{margin:8px 0 0;color:#9a754c;font-size:10px}
+@media(max-width:760px){.translation-bar{padding:13px 5%}.translation-form{grid-template-columns:1fr 1fr;gap:8px}.translation-input{grid-column:1/-1}.translation-arrow{display:none}.translation-submit{grid-column:1/-1;width:100%}.translation-select-wrap select{height:42px}}
