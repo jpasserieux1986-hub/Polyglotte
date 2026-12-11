@@ -4321,7 +4321,7 @@ export const lessonContent = {
     ]
   }
 }
-
+,
   B1: {
    1: {
     title:'Régler un problème de réservation',
