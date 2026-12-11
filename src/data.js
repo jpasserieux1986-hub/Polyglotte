@@ -860,7 +860,6 @@ export const lessonContent = {
    }
   }
  },
- },
  masri: {
   A1: {
    1: {
