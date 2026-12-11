@@ -39,7 +39,7 @@ export const lessonContent = {
      {speaker:'Le voyageur',original:'وَاشْ مُمْكِنْ نْشُوفْ الغْرْفَة قْبَلْ مَا نْحْجَزْ؟',latin:'Wash momkin nshuf l-ghorfa qbel ma nhjez?',fr:'Est-ce que je peux voir la chambre avant de réserver ?'},
      {speaker:'La réceptionniste',original:'طْبَعًا، تْفَضَّلْ مْعَايَا، رَاهْ فَالطَّابَقْ الفُوقَانِي.',latin:'Tbe3an, tfaddel m3aya, rah f-t-tabq l-fouqani.',fr:'Bien sûr, suivez-moi, elle est à l’étage.'},
      {speaker:'Le voyageur',original:'وَاشْ الحَمَّامْ دَاخِلْ الغْرْفَة وَلَّا مُشْتَرَكْ؟',latin:'Wash l-hmmam dakhel l-ghorfa wlla moshtarak?',fr:'La salle de bains est-elle dans la chambre ou partagée ?'},
-     {speaker:'La réceptionniste',original:'الحَمَّامْ دَاخِلْ الغْرْفَة، وَكَايْنْ حَتَّى تْرَاسْ كَيْطَلَّ عَلَى الجْبَل.',latin:'L-hम्मam dakhel l-ghorfa, w kayn hetta terras kayṭell 3la l-jbel.',fr:'La salle de bains est dans la chambre, et il y a aussi une terrasse qui donne sur la montagne.'},
+     {speaker:'La réceptionniste',original:'الحَمَّامْ دَاخِلْ الغْرْفَة، وَكَايْنْ حَتَّى تْرَاسْ كَيْطَلَّ عَلَى الجْبَل.',latin:'L-hmmam dakhel l-ghorfa, w kayn hetta terras kayṭell 3la l-jbel.',fr:'La salle de bains est dans la chambre, et il y a aussi une terrasse qui donne sur la montagne.'},
      {speaker:'Le voyageur',original:'زْوِينْ بْزَّافْ. شْحَالْ ثْمَنْ اللِّيلَة؟',latin:'Zwin bzzaf. Shhal taman l-lila?',fr:'Très bien. Quel est le prix de la nuit ?'},
      {speaker:'La réceptionniste',original:'رْبْعْمِيَّة دْرْهَمْ لِلِّيلَة، وَالفْطُورْ دَاخِلْ فَالثَّمَنْ.',latin:'Rbe3miya derhem l-lila, w l-ftor dakhel f-t-taman.',fr:'Quatre cents dirhams par nuit, petit-déjeuner compris.'},
      {speaker:'Le voyageur',original:'مْزْيَانْ، غَادِي نْخُدْهَا لْجُوجْ لْيَالِي. وَاشْ نْقْدَرْ نْخَلَّصْ بِالبْطَاقَة؟',latin:'Mzyan, ghadi nkhodha l-joj lyali. Wash nqder nkhlles b-l-btaca?',fr:'Parfait, je vais la prendre pour deux nuits. Est-ce que je peux payer par carte ?'},
@@ -125,14 +125,14 @@ export const lessonContent = {
      {speaker:'Le marchand',original:'إِيِيهْ، جَابُوهْ هَادْ الصْبَاحْ مِنْ الضِّيْعَة.',latin:'Iyyeh, jabouh had s-sbah men d-dyi3a.',fr:'Oui, on les a apportés ce matin de la ferme.'},
      {speaker:'La voyageuse',original:'شْحَالْ غَادِي يْجِي الثَّمَنْ دْهَادْشِي كُلُّو؟',latin:'Shhal ghadi yji t-taman d-hadshi kullu?',fr:'Combien est-ce que tout cela va coûter ?'},
      {speaker:'Le marchand',original:'غَادِي يْجِي سْتِّينْ دْرْهَمْ. نْقْدَرْ نْنْقَصْ لِيكْ شْوِيَّة.',latin:'Ghadi yji sttin derhem. Nqder nnqes lik shwiya.',fr:'Cela fera soixante dirhams. Je peux te faire une petite réduction.'},
-     {speaker:'La voyageuse',original:'إِلَا دِيرْ لِي خَمْسِينْ دْرْهَمْ، نْزِيدْ نْشْرِي عَنْدَكْ شِي مَوْزْ.',latin:'Ila dir li khmsin derhem, nzid nshri 3ndek shi moz.',fr:'Si tu me fais cinquante dirhams, je prendrai aussi quelques bananes chez toi.'},
+     {speaker:'La voyageuse',original:'إِلَا دِرْتِي لِي خَمْسِينْ دْرْهَمْ، نْزِيدْ نْشْرِي عَنْدَكْ شِي مَوْزْ.',latin:'Ila drti li khmsin derhem, nzid nshri 3ndek shi moz.',fr:'Si tu me fais cinquante dirhams, je prendrai aussi quelques bananes chez toi.'},
      {speaker:'Le marchand',original:'صَافِي، مْتَّافْقِينْ. تْفَضَّلِي، وَبْالصِّحَّة وَالرَّاحَة!',latin:'Safi, mttafqin. Tfeḍḍli, w b-sseḥḥa w r-raḥa!',fr:'D’accord, marché conclu. Voilà, et bon appétit !'}
     ],
     grammar: [
      {title:'Exprimer un souhait avec بغيت',example:'بغيت نشري شي خضرة',explanation:'بغيت (« je voudrais ») est suivi du verbe à l’inaccompli : نشري (« acheter »). La construction sert à formuler une demande polie dans un commerce.'},
      {title:'Demander une quantité avec عْطيني',example:'عطيني نص كيلو',explanation:'عطيني signifie « donne-moi ». Pour les quantités, نصّ كيلو correspond à un demi-kilo et ربع كيلو à un quart de kilo. On peut ajouter عافاك (« s’il te plaît »).'},
      {title:'Former une question avec شحال',example:'شحال غادي يجي الثمن؟',explanation:'شحال signifie « combien ». Avec غادي يجي (« cela va revenir à »), on demande le prix total ou le montant à payer.'},
-     {title:'Exprimer une condition avec إلا',example:'إلا دير ليا خمسين درهم',explanation:'إلا signifie « si ». Il introduit une condition : « Si tu me fais cinquante dirhams… ». La conséquence peut suivre directement dans la même phrase.'},
+     {title:'Exprimer une condition avec إلا',example:'إلا درتي ليا خمسين درهم',explanation:'إلا signifie « si ». Il introduit une condition : « Si tu me fais cinquante dirhams… ». La conséquence peut suivre directement dans la même phrase.'},
      {title:'Parler d’une action récente avec هاد الصباح',example:'جابوه هاد الصباح',explanation:'هاد الصباح signifie « ce matin ». Le verbe جابوه est au passé : جاب (« il a apporté ») + ـوه (« les / cela », selon le contexte). Le passé permet ici de préciser quand les produits ont été apportés.'}
     ],
     vocabulary: [
@@ -164,7 +164,7 @@ export const lessonContent = {
      {speaker:'Le guide',original:'لا، نقدروا ندوزوا من طريق أخرى، ولكن غادي تكون طويلة شوية.',latin:'La, nqderu nduzu men triq khra, walakin ghadi tkoun twila shwiya.',fr:'Non, on peut passer par un autre chemin, mais ce sera un peu plus long.'},
      {speaker:'Le voyageur',original:'شحال غادي نزيدوا فالوقت؟',latin:'Shhal ghadi nzidu f-l-waqt?',fr:'Combien de temps allons-nous ajouter ?'},
      {speaker:'Le guide',original:'تقريبا ساعة، إلا ما طاحش الشتا كثر.',latin:'Tqriban sa3a, ila ma tahsh sh-shta kter.',fr:'Environ une heure, s’il ne pleut pas davantage.'},
-     {speaker:'Le voyageur',original:'السما ولات كحلة. ما حسنش نكملوا؟',latin:'S-sma wallat kehlla. Ma hsen-sh nkemlu?',fr:'Le ciel est devenu sombre. Ne vaudrait-il pas mieux continuer ?'},
+     {speaker:'Le voyageur',original:'السما ولات كحلة. ما حسنش نوقفو هنا؟',latin:'S-sma wallat kehlla. Ma hsen-sh nwqfu hna?',fr:'Le ciel est devenu sombre. Ne vaudrait-il pas mieux s’arrêter ici ?'},
      {speaker:'Le guide',original:'عندك الصح، الأحسن نستناو شوية حتى تفوت هاد الشتا.',latin:'3andek s-sahh, l-ahsen nstnaw shwiya hetta tfut had sh-shta.',fr:'Tu as raison, le mieux est d’attendre un peu que cette pluie passe.'},
      {speaker:'Le voyageur',original:'ما كاينش شي بلاصة نحتميو فيها؟',latin:'Ma kaynsh shi blasa nhtamyu fiha?',fr:'Il n’y a pas un endroit où nous abriter ?'},
      {speaker:'Le guide',original:'إييه، كاين واحد المأوى قريب من هنا. يلا نمشيو.',latin:'Iyyeh, kayn wahed l-maawa qrib men hna. Yalla nmshiw.',fr:'Si, il y a un abri tout près d’ici. Allons-y.'}
@@ -203,11 +203,11 @@ export const lessonContent = {
      {speaker:'L’hôtesse',original:'بالصحة والراحة. هاد الطاجين طيبناه بالخضرة ديال الجنان.',latin:'B-sseḥḥa w r-raḥa. Had t-tajin tayyebnah b-l-khodra dyal l-jnan.',fr:'Bon appétit ! Nous avons préparé ce tajine avec les légumes du jardin.'},
      {speaker:'La voyageuse',original:'بنين بزاف! شنو درتو فيه باش جا بهاد المذاق؟',latin:'Bnin bzzaf! Shnu dirtu fih bash ja b-had l-mdhaq?',fr:'C’est délicieux ! Qu’avez-vous mis dedans pour lui donner ce goût ?'},
      {speaker:'L’hôtesse',original:'زدنا ليه شوية ديال القزبر والسكنجبير والتوابل.',latin:'Zedna lih shwiya dyal l-qezbor w s-skenjbir w t-twabel.',fr:'Nous y avons ajouté un peu de coriandre, de gingembre et des épices.'},
-     {speaker:'La voyageuse',original:'عمري ما كليت طاجين بهاد البنان.',latin:'3omri ma klit tajin b-had l-bnan.',fr:'Je n’ai jamais mangé un tajine aussi délicieux.'},
+     {speaker:'La voyageuse',original:'عمري ما كليت طاجين بنين بحال هادا.',latin:'3omri ma klit tajin bnin bhal hada.',fr:'Je n’ai jamais mangé un tajine aussi délicieux.'},
      {speaker:'L’hôtesse',original:'مرحبا بيك فأي وقت. المرة الجاية نعلموك كيفاش توجديه.',latin:'Marhba bik f-ay waqt. L-marra jaya n3ellmuk kifash twjjedih.',fr:'Tu es la bienvenue quand tu veux. La prochaine fois, nous t’apprendrons à le préparer.'},
      {speaker:'La voyageuse',original:'بغيت هادشي بصح! واش كتستعملو غير مواد بلادكم؟',latin:'Bghit hadshi b-sseḥḥ! Wash katsta3mlu ghir mawad bladkom?',fr:'J’adorerais ! Est-ce que vous utilisez uniquement des produits de votre région ?'},
      {speaker:'L’hôtesse',original:'أغلبية الحوايج من هنا، وشي حوايج كنشريوهم من السوق.',latin:'Aghlabiyya l-ḥwayj men hna, w shi ḥwayj kanshriwhom men s-suq.',fr:'La plupart des choses viennent d’ici, et certains produits, nous les achetons au marché.'},
-     {speaker:'La voyageuse',original:'إلا بغيت نعاونكم فغسيل الماعن، فين نلقى الماعن؟',latin:'Ila bghit n3awenkom f-ghsil l-ma3en, fin nlqa l-ma3en?',fr:'Si je veux vous aider à faire la vaisselle, où trouverai-je de quoi la faire ?'},
+     {speaker:'La voyageuse',original:'إلا بغيت نعاونكم فغسيل الماعن، فين نقدر نغسلهم؟',latin:'Ila bghit n3awenkom f-ghsil l-ma3en, fin nqder nghselhom?',fr:'Si je veux vous aider à faire la vaisselle, où est-ce que je peux la laver ?'},
      {speaker:'L’hôtesse',original:'ما تعييش راسك، ارتاحي. ضيافنا عزاز علينا.',latin:'Ma t3iyyish rask, rtahi. Diyafna 3zaz 3lina.',fr:'Ne te donne pas cette peine, repose-toi. Nos invités nous sont chers.'}
     ],
     grammar:[
