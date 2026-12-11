@@ -236,7 +236,49 @@ export const lessonContent = {
      {type:'text',question:'Complétez : « Si je veux apprendre… »',prompt:'إلا ___ نتعلم',accepted:['بغيت'],solution:'بغيت',explanation:'إلا بغيت signifie « si je veux ».'}
     ]
    },
-  B1: {
+  },
+   B1: {
+   2: {
+    title:'Trouver un logement après une réservation annulée',
+    setting:'À l’arrivée dans une petite ville, le voyageur apprend que sa chambre n’est finalement pas disponible',
+    dialogue:[
+     {speaker:'Le voyageur',original:'سْمَحْ لِي، كُنْتْ حَاجِزْ غْرْفَة مِنْ البَارْحْ، وَلَكِنْ مْلِّي وْصَلْتْ قَالُو لِي بْلِي مَا بْقَاتْشْ خَاوْيَة.',latin:'Smeḥ li, kunt ḥajez ghorfa men l-bareḥ, walakin mlli wṣelt qalu li belli ma bqatsh khawya.',fr:'Excusez-moi, j’avais réservé une chambre hier, mais quand je suis arrivé, on m’a dit qu’elle n’était plus disponible.'},
+     {speaker:'La réceptionniste',original:'كَنْعْتَاذْرُو لِيكْ عَلَى هَادْ الخْطَأ. وَاقْعْ وَاحْدْ الخْلَلْ فْالنِّظَامْ دْيَالْ الحَجْزْ.',latin:'Kan3tadru lik 3la had l-khta. Waqe3 waḥed l-khlal f-n-niẓam dyal l-ḥjez.',fr:'Nous vous présentons nos excuses pour cette erreur. Il y a eu un problème dans le système de réservation.'},
+     {speaker:'Le voyageur',original:'فْهَمْتْ، وَلَكِنْ خَاصَّنِي نْلْقَى شِي حَلّ، حِيتْ مَا عَنْدِي فِينْ نْبَاتْ اللِّيلَة.',latin:'Fhemt, walakin khassni nlqa shi ḥell, ḥit ma 3ndi fin nbat l-lila.',fr:'Je comprends, mais il faut que je trouve une solution, car je n’ai nulle part où dormir ce soir.'},
+     {speaker:'La réceptionniste',original:'نْقْدَرُو نْقْتَرْحُو عَلِيكْ وَاحْدْ الدَّارْ لْضِّيَافَة قْرِيبَة مِنْ هْنَا، وَالثَّمَنْ دْيَالْهَا قْرِيبْ لْثَمْنْنَا.',latin:'Nqedru nqetraḥu 3lik waḥed d-dar d-dyafa qriba men hna, w t-taman dyalha qrib l-tamnna.',fr:'Nous pouvons vous proposer une maison d’hôtes tout près d’ici, dont le prix est proche du nôtre.'},
+     {speaker:'Le voyageur',original:'وَاشْ تْقَدْرِي تْعَيَّطِي لِيهُمْ وَتْتَأَكْدِي بْلِي عَنْدْهُمْ بْلَاصَة؟',latin:'Wash tqedri t3eyṭi lihom w tta2ekkdi belli 3andhom blasa?',fr:'Pourriez-vous les appeler et vérifier qu’ils ont bien une place ?'},
+     {speaker:'La réceptionniste',original:'طْبَعًا، غَادِي نْعَيَّطْ لِيهُمْ دَابَا. إِلَا كَانَتْ غْرْفَة خَاوْيَة، نْحْجَزْهَا لِيكْ.',latin:'Tbe3an, ghadi n3eyyeṭ lihom daba. Ila kanet ghorfa khawya, nḥjezha lik.',fr:'Bien sûr, je vais les appeler tout de suite. S’ils ont une chambre libre, je vous la réserverai.'},
+     {speaker:'Le voyageur',original:'مْزْيَانْ. وَمِنْ جْهَة التَّعْوِيضْ، وَاشْ غَادِي تْرَجْعُو لِي فْلُوسِي؟',latin:'Mzyan. W men jihet t-t3wiḍ, wash ghadi trj3u li flusi?',fr:'Très bien. Et concernant le dédommagement, allez-vous me rembourser ?'},
+     {speaker:'La réceptionniste',original:'إِيِيهْ، غَادِي نْرَجْعُو لِيكْ المَبْلَغْ كَامْلْ، وَنْعْطِيوكْ وَرْقَة فِيهَا التَّفَاصِيلْ.',latin:'Iyyeh, ghadi nrj3u lik l-mablagh kamel, w n3ṭiwk werqa fiha t-tafaṣil.',fr:'Oui, nous vous rembourserons la totalité et nous vous donnerons un document avec les détails.'},
+     {speaker:'Le voyageur',original:'شْكْرًا عَلَى المُسَاعَدَة. غِيرْ عَافَاكْ، بْغِيتْ نْعْرَفْ شْحَالْ غَادِي تْخْدْ هَادْ الإِجْرَاءَاتْ.',latin:'Shukran 3la l-mosa3ada. Ghir 3afak, bghit n3ref shḥal ghadi tkhed had l-ijra2at.',fr:'Merci pour votre aide. Je voudrais simplement savoir combien de temps ces démarches vont prendre.'},
+     {speaker:'La réceptionniste',original:'مَا غَادِيشْ تْطَوَّلْ، غِيرْ شْوِيَّة دْيَالْ الوَقْتْ، وَنْكُونُو سَالِينْ.',latin:'Ma ghadi-sh tṭewwel, ghir shwiya dyal l-waqt, w nkunu salin.',fr:'Cela ne prendra pas longtemps, juste un petit moment, et nous aurons terminé.'}
+    ],
+    grammar:[
+     {title:'Décrire une situation passée avec كنت',example:'كنت حاجز غرفة',explanation:'كنت حاجز signifie « j’avais réservé ». كنت présente un état ou une action antérieure. La forme varie selon la personne : كنت، كان، كنا.'},
+     {title:'Rapporter des paroles avec قالو ليا بلي',example:'قالو ليا بلي ما بقاتش خاوية',explanation:'قالو ليا signifie « ils m’ont dit » ; بلي introduit le contenu rapporté, comme « que » en français.'},
+     {title:'Exprimer une nécessité avec خاصني',example:'خاصني نلقى شي حل',explanation:'خاصني signifie « il faut que je ». Il est suivi d’un verbe à l’inaccompli. Comparez خاصك (« il faut que tu ») et خاصنا (« il faut que nous »).'},
+     {title:'Former une condition avec إلا كانت',example:'إلا كانت غرفة خاوية، نحجزها ليك',explanation:'إلا introduit une condition. كانت est la forme féminine de كان, en accord avec غرفة. La conséquence peut suivre à l’inaccompli.'},
+     {title:'Demander une durée avec شحال غادي تاخد',example:'شحال غادي تاخد هاد الإجراءات؟',explanation:'Cette question demande combien de temps une démarche va prendre. شحال signifie « combien » et غادي marque le futur.'}
+    ],
+    vocabulary:[
+     {term:'الحَجْز',latin:'l-ḥjez',meaning:'la réservation',kind:'Nom masculin'},
+     {term:'الخَلَل',latin:'l-khlal',meaning:'le problème, le dysfonctionnement',kind:'Nom masculin'},
+     {term:'حَلّ',latin:'ḥell',meaning:'une solution',kind:'Nom masculin'},
+     {term:'دَارْ الضِّيَافَة',latin:'dar d-dyafa',meaning:'maison d’hôtes',kind:'Nom féminin'},
+     {term:'التَّعْوِيض',latin:'t-t3wiḍ',meaning:'le dédommagement',kind:'Nom masculin'},
+     {term:'المَبْلَغ',latin:'l-mablagh',meaning:'la somme, le montant',kind:'Nom masculin'},
+     {term:'الإِجْرَاءَات',latin:'l-ijra2at',meaning:'les démarches',kind:'Nom féminin pluriel'},
+     {term:'يْقْتَرَح',latin:'yqteraḥ',meaning:'proposer',kind:'Verbe',forms:'Présent : كيقتارح · Passé : اقترح · Futur : غادي يقترح'},
+     {term:'يْتْأَكَّد',latin:'yt2ekked',meaning:'vérifier, s’assurer',kind:'Verbe',forms:'Présent : كيتأكد · Passé : تأكد · Futur : غادي يتأكد'},
+     {term:'يْرَجَّع',latin:'yrjje3',meaning:'rembourser, rendre',kind:'Verbe',forms:'Présent : كيرجّع · Passé : رجّع · Futur : غادي يرجّع'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « il faut que je trouve une solution » ?',options:['خاصني نلقى شي حل','قالو ليا بلي','شحال غادي تاخد'],accepted:['خاصني نلقى شي حل'],explanation:'خاصني exprime une nécessité pour « je », suivi du verbe نلقى.'},
+     {type:'text',question:'Complétez : « J’avais réservé une chambre. »',prompt:'كنت ___ غرفة.',accepted:['حاجز'],solution:'حاجز',explanation:'كنت حاجز décrit une réservation déjà effectuée dans le passé.'},
+     {type:'text',question:'Complétez : « Si une chambre est libre… »',prompt:'إلا ___ غرفة خاوية',accepted:['كانت'],solution:'كانت',explanation:'كان prend la forme féminine كانت avec غرفة.'},
+     {type:'text',question:'Traduisez : « Allez-vous me rembourser la totalité ? »',prompt:'واش غادي ___ ليا المبلغ كامل؟',accepted:['ترجعو'],solution:'ترجعو',explanation:'ترجعو signifie « vous allez rendre / rembourser ».'}
+    ]
+   },
    1: {
     title:'Modifier un itinéraire après un imprévu',
     setting:'Dans un café de montagne, un voyageur discute avec son guide de la randonnée du lendemain',
