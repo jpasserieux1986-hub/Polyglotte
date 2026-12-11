@@ -917,7 +917,7 @@ export const lessonContent = {
       {
         "speaker": "Le voyageur",
         "original": "يَوْمَ الخَمِيسْ بَعْدَ الضُّهْرْ. التَّذْكَرَة بِكَامْ؟",
-        "latin": "Yom il-khamis ba3d iḍ-ḍohr. It-tazkara بكام?",
+        "latin": "Yom il-khamis ba3d iḍ-ḍohr. It-tazkara bikam?",
         "fr": "Jeudi après-midi. Combien coûte le billet ?"
       },
       {
@@ -981,7 +981,7 @@ export const lessonContent = {
       },
       {
         "term": "مَقْعَد",
-        "latin": "ma2عد",
+        "latin": "ma2ad",
         "meaning": "un siège, une place assise",
         "kind": "Nom masculin"
       },
@@ -1381,7 +1381,7 @@ export const lessonContent = {
       },
       {
         "term": "مُرْشِد",
-        "latin": "morشد",
+        "latin": "morshed",
         "meaning": "un guide",
         "kind": "Nom masculin"
       },
@@ -1699,7 +1699,7 @@ export const lessonContent = {
       {
         "speaker": "Salma",
         "original": "عَجَبْنِي جِدًّا، بَسّ كَانْ فِيهْ نَاسْ كْتِيرْ فِي الأَوَّلْ.",
-        "latin": "3agebni geddan, bass kan fiih nas كتير fil-awwel.",
+        "latin": "3agebni geddan, bass kan fiih nas ketir fil-awwel.",
         "fr": "Ça m’a beaucoup plu, mais il y avait beaucoup de monde au début."
       },
       {
