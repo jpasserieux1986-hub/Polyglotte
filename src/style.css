@@ -85,3 +85,19 @@
 .translator-modal-footer{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 22px;border-top:1px solid #dce8e7;font-size:10px;color:#7a8c8a}
 .translator-modal-footer a{color:#2e7481;font-weight:700;text-decoration:none}
 @media(max-width:760px){.lesson-heading-actions{gap:9px;flex-direction:column-reverse;align-items:flex-end}.darija-translator-trigger{font-size:10px;padding:8px 9px}.translator-modal-backdrop{padding:8px}.translator-modal{height:96vh;border-radius:6px}.translator-modal-head{padding:13px 15px 7px}.translator-modal-note{padding:0 15px 9px}.translator-modal-footer{padding:10px 14px;align-items:flex-start;flex-direction:column;gap:5px}}
+
+
+/* Fenêtre Google Traduction : saisie et réglages dans Polyglotte */
+.google-translator-modal{height:auto;max-height:90vh;max-width:680px}
+.google-modal-content{padding:10px 22px 22px;overflow:auto}
+.google-modal-label{display:flex;flex-direction:column;gap:7px;color:#526b68;font-size:10px;font-weight:700;letter-spacing:.5px}
+.google-modal-label textarea,.google-modal-label select{width:100%;border:1px solid #d4e2e0;border-radius:4px;background:white;color:#294c52;padding:11px 12px;font:13px 'DM Sans';outline-color:#79a8ad}
+.google-modal-label textarea{min-height:130px;resize:vertical;line-height:1.6}
+.google-modal-languages{display:grid;grid-template-columns:1fr 22px 1fr;gap:10px;align-items:end;margin:15px 0}
+.google-modal-languages>span{padding-bottom:12px;text-align:center;color:#719598}
+.google-modal-label select{height:42px}
+.google-modal-launch{width:100%;border:0;border-radius:4px;background:#2c7180;color:white;padding:13px 18px;font:600 12px 'DM Sans';cursor:pointer}
+.google-modal-launch:hover{background:#245a68}
+.google-modal-launch:disabled{opacity:.45;cursor:not-allowed}
+.google-modal-footnote{font-size:10px;line-height:1.6;color:#849391;margin:12px 0 0}
+@media(max-width:600px){.google-modal-content{padding:8px 15px 16px}.google-modal-languages{gap:6px}}
