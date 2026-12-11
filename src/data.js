@@ -153,6 +153,7 @@ export const lessonContent = {
      {type:'text',question:'Traduisez : « Combien cela va-t-il coûter ? »',prompt:'شحال غادي ___ الثمن؟',accepted:['يجي'],solution:'يجي',explanation:'غادي يجي signifie ici « cela va revenir à / coûter ».'},
      {type:'text',question:'Dites : « Si tu me fais cinquante dirhams, j’achèterai aussi des bananes. »',prompt:'إلا دير ليا خمسين درهم، ___ نشري عندك شي موز.',accepted:['نزيد'],solution:'نزيد',explanation:'نزيد نشري signifie « je prendrai aussi / j’ajouterai un achat ». La phrase du dialogue emploie nzid nshri.'}
     ],
+   },
    4: {
     title:'Changer les plans en cours de route',
     setting:'Sur un sentier de montagne, après un changement de météo',
