@@ -2926,7 +2926,7 @@ export const lessonContent = {
       {
         "speaker": "Salma",
         "original": "عَشَانْ كِدَه اقْتَرَحْتْ نِسْتَخْدِمْ مُوَرِّدِينْ مَحَلِّيِّينْ فِي جُزْءْ مِنَ الشُّغْلْ.",
-        "latin": "3ashan kida e2taraḥt nestaخدم mawarridin maḥalliyyin fi goz2 min ish-shoghl",
+        "latin": "3ashan kida e2taraḥt nestakhdem mawarridin maḥalliyyin fi goz2 min ish-shoghl",
         "fr": "C’est pourquoi j’ai proposé de recourir à des fournisseurs locaux pour une partie du travail."
       },
       {
