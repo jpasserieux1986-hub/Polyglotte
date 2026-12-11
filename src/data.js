@@ -2356,9 +2356,9 @@ export const lessonContent = {
         "explanation": "Cette formule rend une demande plus douce : « je voulais vous parler »."
       },
       {
-        "title": "Exprimer un regret avec كنت مفضّل",
-        "example": "كنت مفضّلة تقولي لي",
-        "explanation": "كنت مفضّل suivi d’un verbe exprime une préférence qui n’a pas été respectée."
+        "title": "Exprimer une préférence passée avec كنت أفضل",
+        "example": "كنت أفضل إنك تقول لي",
+        "explanation": "كنت أفضل suivi d’une proposition exprime une préférence qui n’a pas été respectée."
       },
       {
         "title": "Faire une hypothèse avec لو",
@@ -2832,7 +2832,7 @@ export const lessonContent = {
         "kind": "Nom masculin"
       },
       {
-        "term": "يِنَظَّم",
+        "term": "يِنَظِّم",
         "latin": "yenaẓẓem",
         "meaning": "organiser",
         "kind": "Verbe",
