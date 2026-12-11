@@ -1692,8 +1692,8 @@ export const lessonContent = {
       },
       {
         "speaker": "Mona",
-        "original": "عَجَبَكْ؟ كَانْ زَحْمَة؟",
-        "latin": "3agebek? Kan zaḥma?",
+        "original": "عَجَبِكْ؟ كَانْ زَحْمَة؟",
+        "latin": "3agebik? Kan zaḥma?",
         "fr": "Ça t’a plu ? Il y avait du monde ?"
       },
       {
