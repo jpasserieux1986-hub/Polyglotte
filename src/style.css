@@ -101,3 +101,10 @@
 .google-modal-launch:disabled{opacity:.45;cursor:not-allowed}
 .google-modal-footnote{font-size:10px;line-height:1.6;color:#849391;margin:12px 0 0}
 @media(max-width:600px){.google-modal-content{padding:8px 15px 16px}.google-modal-languages{gap:6px}}
+
+/* Résultat du traducteur intégré */
+.translation-error{margin:12px 0 0;padding:11px 13px;border-radius:4px;background:#fff2e8;color:#98633d;font-size:11px;line-height:1.6}
+.translation-result{margin-top:16px;border:1px solid #cfe1dd;border-radius:5px;background:#edf5f2;padding:14px 15px}
+.translation-result-heading{display:flex;justify-content:space-between;align-items:center;color:#477f89;font-size:9px;letter-spacing:1.5px}
+.translation-result-heading button{border:1px solid #b9d1cc;border-radius:4px;background:#fff;color:#326d75;padding:6px 10px;font:600 10px 'DM Sans';cursor:pointer}
+.translation-result p{margin:12px 0 2px;color:#294c43;font:16px/1.7 'DM Sans';white-space:pre-wrap;overflow-wrap:anywhere}
