@@ -12104,13 +12104,13 @@ export const lessonContent = {
         {
           "speaker": "美咲",
           "original": "今週末、何をしますか。",
-          "latin": "Misaki",
+          "latin": "Konshūmatsu, nani o shimasu ka?",
           "fr": "Ce week-end, qu’est-ce que tu fais ?"
         },
         {
           "speaker": "健",
           "original": "まだ決めていません。何かいい考えがありますか。",
-          "latin": "Ken",
+          "latin": "Mada kimete imasen. Nanika ii kangae ga arimasu ka?",
           "fr": "Je n’ai pas encore décidé. Tu as une bonne idée ?"
         },
         {
