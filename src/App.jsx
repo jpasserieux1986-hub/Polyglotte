@@ -4,9 +4,10 @@ import { greekLessons } from './greek';
 import { greekB1Lessons } from './greek-b1';
 import { greekB2Lessons } from './greek-b2';
 import { japaneseLessons } from './japanese';
+import { japaneseA1Lessons } from './japanese-a1';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
-lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons };
+lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
