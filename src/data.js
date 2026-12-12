@@ -28,6 +28,216 @@ export const darijaResources = [
 ];
 
 export const lessonContent = {
+
+ german: {
+  A2: {
+   1: {
+    title:'Eine Zugreise planen',
+    setting:'Am Fahrkartenschalter im Bahnhof',
+    dialogue:[
+     {speaker:'Der Reisende',original:'Guten Tag. Ich möchte eine Fahrkarte nach Hamburg für morgen früh kaufen.',fr:'Bonjour. Je voudrais acheter un billet pour Hambourg demain matin.'},
+     {speaker:'Die Mitarbeiterin',original:'Gerne. Möchten Sie einfach oder hin und zurück fahren?',fr:'Avec plaisir. Vous souhaitez un aller simple ou un aller-retour ?'},
+     {speaker:'Der Reisende',original:'Hin und zurück, bitte. Ich möchte am Sonntagabend zurückkommen.',fr:'Un aller-retour, s’il vous plaît. Je voudrais rentrer dimanche soir.'},
+     {speaker:'Die Mitarbeiterin',original:'Es gibt einen direkten Zug um acht Uhr zwanzig oder einen schnelleren Zug mit Umstieg.',fr:'Il y a un train direct à huit heures vingt ou un train plus rapide avec correspondance.'},
+     {speaker:'Der Reisende',original:'Wie lange dauert die Fahrt mit dem direkten Zug?',fr:'Combien de temps dure le trajet avec le train direct ?'},
+     {speaker:'Die Mitarbeiterin',original:'Ungefähr drei Stunden und vierzig Minuten. Sie müssen nicht umsteigen.',fr:'Environ trois heures et quarante minutes. Vous n’avez pas besoin de changer de train.'},
+     {speaker:'Der Reisende',original:'Das klingt gut. Gibt es noch einen Fensterplatz?',fr:'Cela me convient. Reste-t-il une place près de la fenêtre ?'},
+     {speaker:'Die Mitarbeiterin',original:'Ja, im Großraumwagen sind noch einige Plätze frei. Möchten Sie einen reservieren?',fr:'Oui, il reste quelques places dans la voiture à sièges ouverts. Voulez-vous en réserver une ?'},
+     {speaker:'Der Reisende',original:'Ja, bitte. Kann ich mit Karte bezahlen?',fr:'Oui, s’il vous plaît. Puis-je payer par carte ?'},
+     {speaker:'Die Mitarbeiterin',original:'Natürlich. Hier sind Ihre Fahrkarten und die Reservierung. Gute Reise!',fr:'Bien sûr. Voici vos billets et votre réservation. Bon voyage !'}
+    ],
+    grammar:[
+     {title:'Exprimer un souhait poli avec möchten',example:'Ich möchte eine Fahrkarte kaufen.',explanation:'Möchten est le conditionnel de mögen et sert à formuler une demande polie. Le verbe principal reste à l’infinitif en fin de proposition.'},
+     {title:'Former une alternative avec oder',example:'Einfach oder hin und zurück?',explanation:'Oder relie deux possibilités. Dans une question courte sans verbe, les deux options peuvent être simplement juxtaposées.'},
+     {title:'Exprimer une durée avec dauern',example:'Wie lange dauert die Fahrt?',explanation:'Wie lange demande une durée. Dauren se conjugue comme un verbe régulier : die Fahrt dauert.'},
+     {title:'Exprimer l’obligation avec müssen',example:'Sie müssen nicht umsteigen.',explanation:'Müssen est un verbe modal ; l’infinitif umsteigen se place à la fin. À la forme négative, nicht müssen signifie « ne pas être obligé de ».'},
+     {title:'Former une question indirecte',example:'Wissen Sie, ob noch Plätze frei sind?',explanation:'Après ob (« si »), le verbe conjugué se place à la fin de la proposition subordonnée.'}
+    ],
+    vocabulary:[
+     {term:'die Fahrkarte',meaning:'le billet de transport',kind:'Nom féminin · Pluriel : die Fahrkarten'},
+     {term:'der Fahrkartenschalter',meaning:'le guichet des billets',kind:'Nom masculin · Pluriel : die Fahrkartenschalter'},
+     {term:'hin und zurück',meaning:'aller-retour',kind:'Expression'},
+     {term:'der Umstieg',meaning:'la correspondance',kind:'Nom masculin · Pluriel : die Umstiege'},
+     {term:'umsteigen',meaning:'changer de train / de transport',kind:'Verbe séparable'},
+     {term:'direkt',meaning:'direct',kind:'Adjectif / adverbe'},
+     {term:'ungefähr',meaning:'environ',kind:'Adverbe'},
+     {term:'der Fensterplatz',meaning:'la place près de la fenêtre',kind:'Nom masculin · Pluriel : die Fensterplätze'},
+     {term:'reservieren',meaning:'réserver',kind:'Verbe régulier'},
+     {term:'bezahlen',meaning:'payer',kind:'Verbe régulier'}
+    ],
+    exercises:[
+     {type:'choice',question:'Comment dit-on « un aller-retour » ?',options:['hin und zurück','einfach','der Umstieg'],accepted:['hin und zurück'],explanation:'Hin und zurück signifie « aller-retour ».'},
+     {type:'text',question:'Complétez : « Je voudrais acheter un billet. »',prompt:'Ich ___ eine Fahrkarte kaufen.',accepted:['möchte'],solution:'möchte',explanation:'Möchte exprime un souhait poli à la première personne.'},
+     {type:'text',question:'Traduisez : « Vous devez changer de train. »',prompt:'Sie müssen ___.',accepted:['umsteigen'],solution:'umsteigen',explanation:'Après müssen, le verbe reste à l’infinitif en fin de proposition.'},
+     {type:'choice',question:'Où se place le verbe après ob dans une subordonnée ?',options:['En première position','En deuxième position','À la fin'],accepted:['À la fin'],explanation:'Dans une subordonnée introduite par ob, le verbe conjugué va à la fin.'}
+    ]
+   },
+   2: {
+    title:'Eine Wohnung besichtigen',
+    setting:'Lors d’une visite d’appartement à Leipzig',
+    dialogue:[
+     {speaker:'Die Interessentin',original:'Guten Tag, ich bin wegen der Wohnung hier. Ist sie noch zu haben?',fr:'Bonjour, je viens pour l’appartement. Est-il toujours disponible ?'},
+     {speaker:'Der Vermieter',original:'Ja, natürlich. Kommen Sie bitte herein. Die Wohnung ist im zweiten Stock.',fr:'Oui, bien sûr. Entrez, je vous prie. L’appartement est au deuxième étage.'},
+     {speaker:'Die Interessentin',original:'Wie groß ist die Wohnung und wie viele Zimmer hat sie?',fr:'Quelle est la superficie de l’appartement et combien a-t-il de pièces ?'},
+     {speaker:'Der Vermieter',original:'Sie ist fünfundsechzig Quadratmeter groß und hat zwei Zimmer, eine Küche und ein Bad.',fr:'Il fait soixante-cinq mètres carrés et comprend deux pièces, une cuisine et une salle de bains.'},
+     {speaker:'Die Interessentin',original:'Sind die Heizkosten schon in der Miete enthalten?',fr:'Les charges de chauffage sont-elles déjà comprises dans le loyer ?'},
+     {speaker:'Der Vermieter',original:'Nein, die kommen noch dazu. Die Nebenkosten sind aber relativ niedrig.',fr:'Non, elles s’ajoutent. Les charges annexes sont toutefois relativement faibles.'},
+     {speaker:'Die Interessentin',original:'Gibt es auch einen Balkon? Ich arbeite oft zu Hause und brauche etwas frische Luft.',fr:'Y a-t-il aussi un balcon ? Je travaille souvent chez moi et j’ai besoin d’un peu d’air frais.'},
+     {speaker:'Der Vermieter',original:'Ja, der Balkon geht zum Innenhof. Dort ist es ziemlich ruhig.',fr:'Oui, le balcon donne sur la cour intérieure. C’est assez calme là-bas.'},
+     {speaker:'Die Interessentin',original:'Das gefällt mir. Ab wann könnte ich einziehen?',fr:'Cela me plaît. À partir de quand pourrais-je emménager ?'},
+     {speaker:'Der Vermieter',original:'Ab dem ersten nächsten Monats. Wenn Sie möchten, können wir morgen den Vertrag besprechen.',fr:'À partir du premier du mois prochain. Si vous le souhaitez, nous pouvons discuter du contrat demain.'}
+    ],
+    grammar:[
+     {title:'Demander si quelque chose est disponible avec noch',example:'Ist die Wohnung noch zu haben?',explanation:'Noch signifie ici « encore ». L’expression zu haben sein est une manière courante de demander si un logement est toujours disponible.'},
+     {title:'Exprimer une superficie avec groß sein',example:'Die Wohnung ist 65 Quadratmeter groß.',explanation:'La mesure précède l’adjectif groß. Quadratmeter reste généralement invariable après un nombre.'},
+     {title:'Parler d’un coût supplémentaire avec dazukommen',example:'Die Heizkosten kommen noch dazu.',explanation:'Dazukommen est un verbe séparable : au présent, dazu se place en fin de proposition.'},
+     {title:'Exprimer un besoin avec brauchen',example:'Ich brauche etwas frische Luft.',explanation:'Brauchen est suivi directement du complément. Devant un nom féminin à l’accusatif, l’adjectif prend ici la terminaison -e.'},
+     {title:'Exprimer une condition avec wenn',example:'Wenn Sie möchten, können wir morgen sprechen.',explanation:'Wenn introduit une subordonnée conditionnelle ; le verbe conjugué se place à la fin de cette subordonnée.'}
+    ],
+    vocabulary:[
+     {term:'die Wohnung',meaning:'l’appartement',kind:'Nom féminin · Pluriel : die Wohnungen'},
+     {term:'der Vermieter',meaning:'le propriétaire bailleur',kind:'Nom masculin · Féminin : die Vermieterin'},
+     {term:'der Stock',meaning:'l’étage',kind:'Nom masculin · Pluriel : die Stockwerke'},
+     {term:'das Quadratmeter',meaning:'le mètre carré',kind:'Nom neutre · Pluriel : die Quadratmeter'},
+     {term:'die Heizkosten',meaning:'les frais de chauffage',kind:'Nom féminin pluriel'},
+     {term:'die Nebenkosten',meaning:'les charges annexes',kind:'Nom féminin pluriel'},
+     {term:'der Innenhof',meaning:'la cour intérieure',kind:'Nom masculin · Pluriel : die Innenhöfe'},
+     {term:'einziehen',meaning:'emménager',kind:'Verbe séparable'},
+     {term:'der Vertrag',meaning:'le contrat',kind:'Nom masculin · Pluriel : die Verträge'},
+     {term:'ruhig',meaning:'calme',kind:'Adjectif'}
+    ],
+    exercises:[
+     {type:'choice',question:'Que signifie « die Nebenkosten » ?',options:['Les charges annexes','Le dépôt de garantie','Le loyer mensuel'],accepted:['Les charges annexes'],explanation:'Nebenkosten désigne les charges qui s’ajoutent au loyer.'},
+     {type:'text',question:'Complétez : « Les frais de chauffage s’ajoutent. »',prompt:'Die Heizkosten kommen noch ___.',accepted:['dazu'],solution:'dazu',explanation:'Dazukommen est séparable ; dazu se place à la fin.'},
+     {type:'text',question:'Traduisez : « Si vous le souhaitez… »',prompt:'Wenn Sie ___',accepted:['möchten'],solution:'möchten',explanation:'Möchten est le verbe conjugué placé à la fin de la subordonnée en wenn.'},
+     {type:'choice',question:'Où se place le verbe conjugué dans une subordonnée introduite par wenn ?',options:['Au début','À la fin','En deuxième position'],accepted:['À la fin'],explanation:'Le verbe conjugué se place à la fin de la proposition subordonnée.'}
+    ]
+   },
+   3: {
+    title:'Einen Arzttermin vereinbaren',
+    setting:'Au téléphone, dans un cabinet médical',
+    dialogue:[
+     {speaker:'Die Patientin',original:'Guten Morgen. Ich möchte gern einen Termin vereinbaren.',fr:'Bonjour. Je voudrais prendre rendez-vous.'},
+     {speaker:'Die Mitarbeiterin',original:'Guten Morgen. Waren Sie schon einmal bei uns?',fr:'Bonjour. Êtes-vous déjà venue chez nous ?'},
+     {speaker:'Die Patientin',original:'Nein, das ist mein erster Besuch. Ich bin vor zwei Wochen nach Dresden gezogen.',fr:'Non, c’est ma première visite. J’ai déménagé à Dresde il y a deux semaines.'},
+     {speaker:'Die Mitarbeiterin',original:'In Ordnung. Was fehlt Ihnen denn?',fr:'Très bien. Qu’est-ce qui vous arrive ?'},
+     {speaker:'Die Patientin',original:'Seit einigen Tagen habe ich Husten und fühle mich sehr müde.',fr:'Depuis quelques jours, je tousse et je me sens très fatiguée.'},
+     {speaker:'Die Mitarbeiterin',original:'Dann wäre ein Termin morgen um halb zehn möglich. Passt Ihnen das?',fr:'Dans ce cas, un rendez-vous demain à neuf heures et demie serait possible. Cela vous convient-il ?'},
+     {speaker:'Die Patientin',original:'Morgen früh kann ich leider nicht. Haben Sie am Nachmittag noch etwas frei?',fr:'Demain matin, malheureusement, je ne peux pas. Avez-vous encore une disponibilité l’après-midi ?'},
+     {speaker:'Die Mitarbeiterin',original:'Ja, um fünfzehn Uhr vierzig. Bitte bringen Sie Ihre Versicherungskarte mit.',fr:'Oui, à quinze heures quarante. Veuillez apporter votre carte d’assurance maladie.'},
+     {speaker:'Die Patientin',original:'Das passt gut. Muss ich vorher etwas ausfüllen?',fr:'Cela me convient. Dois-je remplir quelque chose avant ?'},
+     {speaker:'Die Mitarbeiterin',original:'Nein, das können Sie bei uns machen. Wir sehen uns morgen. Auf Wiederhören!',fr:'Non, vous pourrez le faire chez nous. À demain. Au revoir !'}
+    ],
+    grammar:[
+     {title:'Prendre rendez-vous avec einen Termin vereinbaren',example:'Ich möchte einen Termin vereinbaren.',explanation:'Vereinbaren est un verbe régulier. Termin est masculin et prend l’accusatif après möchten : einen Termin.'},
+     {title:'Parler d’une expérience avec schon einmal',example:'Waren Sie schon einmal bei uns?',explanation:'Schon einmal signifie « déjà, une fois ». Le parfait ou le prétérit permet de demander si une expérience a eu lieu auparavant.'},
+     {title:'Indiquer une durée qui continue avec seit',example:'Seit einigen Tagen habe ich Husten.',explanation:'Seit indique un point de départ dans le passé qui se prolonge dans le présent. Il est suivi du datif.'},
+     {title:'Exprimer une possibilité polie avec wäre',example:'Ein Termin morgen wäre möglich.',explanation:'Wäre est le Konjunktiv II de sein. Il adoucit une proposition : « serait possible ».'},
+     {title:'Demander une obligation avec müssen',example:'Muss ich etwas ausfüllen?',explanation:'À la première personne du singulier, müssen devient muss. Le verbe principal reste à l’infinitif en fin de phrase.'}
+    ],
+    vocabulary:[
+     {term:'der Termin',meaning:'le rendez-vous',kind:'Nom masculin · Pluriel : die Termine'},
+     {term:'vereinbaren',meaning:'convenir de, prendre (un rendez-vous)',kind:'Verbe régulier'},
+     {term:'der Besuch',meaning:'la visite',kind:'Nom masculin · Pluriel : die Besuche'},
+     {term:'umziehen',meaning:'déménager',kind:'Verbe séparable'},
+     {term:'der Husten',meaning:'la toux',kind:'Nom masculin'},
+     {term:'sich fühlen',meaning:'se sentir',kind:'Verbe pronominal'},
+     {term:'müde',meaning:'fatigué',kind:'Adjectif'},
+     {term:'die Versicherungskarte',meaning:'la carte d’assurance maladie',kind:'Nom féminin · Pluriel : die Versicherungskarten'},
+     {term:'ausfüllen',meaning:'remplir (un formulaire)',kind:'Verbe séparable'},
+     {term:'passen',meaning:'convenir, aller',kind:'Verbe régulier'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle préposition exprime une durée commencée dans le passé et toujours en cours ?',options:['seit','für','nach'],accepted:['seit'],explanation:'Seit indique une situation qui a commencé dans le passé et continue.'},
+     {type:'text',question:'Complétez : « Je voudrais prendre rendez-vous. »',prompt:'Ich möchte einen Termin ___.',accepted:['vereinbaren'],solution:'vereinbaren',explanation:'Vereinbaren signifie « convenir de » ou « prendre rendez-vous ».'},
+     {type:'text',question:'Traduisez : « Dois-je remplir quelque chose ? »',prompt:'Muss ich etwas ___?',accepted:['ausfüllen'],solution:'ausfüllen',explanation:'Après müssen, le verbe reste à l’infinitif.'},
+     {type:'choice',question:'Que signifie « wäre möglich » ?',options:['était obligatoire','serait possible','est déjà confirmé'],accepted:['serait possible'],explanation:'Wäre est le Konjunktiv II de sein.'}
+    ]
+   },
+   4: {
+    title:'Eine Wanderung organisieren',
+    setting:'Dans un office de tourisme en Bavière',
+    dialogue:[
+     {speaker:'Der Wanderer',original:'Guten Tag. Wir möchten morgen eine leichte Wanderung machen.',fr:'Bonjour. Nous aimerions faire une randonnée facile demain.'},
+     {speaker:'Die Mitarbeiterin',original:'Dann empfehle ich Ihnen den Weg zum See. Er ist ungefähr acht Kilometer lang.',fr:'Dans ce cas, je vous recommande le chemin qui mène au lac. Il fait environ huit kilomètres.'},
+     {speaker:'Der Wanderer',original:'Ist der Weg auch für Kinder geeignet?',fr:'Le chemin convient-il aussi aux enfants ?'},
+     {speaker:'Die Mitarbeiterin',original:'Ja, er ist nicht besonders steil und unterwegs gibt es mehrere Bänke.',fr:'Oui, il n’est pas particulièrement raide et il y a plusieurs bancs en chemin.'},
+     {speaker:'Der Wanderer',original:'Wie wird das Wetter morgen? Wir möchten lieber nicht im Regen laufen.',fr:'Quel temps fera-t-il demain ? Nous préférerions ne pas marcher sous la pluie.'},
+     {speaker:'Die Mitarbeiterin',original:'Am Vormittag soll es sonnig sein, aber am Nachmittag kann es Gewitter geben.',fr:'Le matin, le temps devrait être ensoleillé, mais l’après-midi il pourrait y avoir des orages.'},
+     {speaker:'Der Wanderer',original:'Dann sollten wir früh losgehen. Wo beginnt der Weg?',fr:'Alors nous devrions partir tôt. Où commence le chemin ?'},
+     {speaker:'Die Mitarbeiterin',original:'Direkt hinter dem Parkplatz am Sportzentrum. Dort können Sie auch eine Karte bekommen.',fr:'Juste derrière le parking du centre sportif. Vous pourrez aussi y obtenir une carte.'},
+     {speaker:'Der Wanderer',original:'Brauchen wir besondere Schuhe oder reicht normales Schuhwerk?',fr:'Avons-nous besoin de chaussures particulières ou des chaussures ordinaires suffisent-elles ?'},
+     {speaker:'Die Mitarbeiterin',original:'Feste Schuhe sind besser, besonders wenn der Weg nach dem Regen noch nass ist.',fr:'Des chaussures solides sont préférables, surtout si le chemin est encore humide après la pluie.'}
+    ],
+    grammar:[
+     {title:'Faire une recommandation avec empfehlen',example:'Ich empfehle Ihnen den Weg zum See.',explanation:'Empfehlen se construit avec un complément au datif pour la personne (Ihnen) et un complément à l’accusatif pour ce qui est recommandé (den Weg).'},
+     {title:'Exprimer l’aptitude avec geeignet sein für',example:'Ist der Weg für Kinder geeignet?',explanation:'Geeignet signifie « adapté ». La préposition für est suivie de l’accusatif.'},
+     {title:'Exprimer une possibilité avec können',example:'Am Nachmittag kann es Gewitter geben.',explanation:'Können est un modal ; le verbe principal à l’infinitif se place à la fin.'},
+     {title:'Exprimer un conseil avec sollten',example:'Wir sollten früh losgehen.',explanation:'Sollten est le Konjunktiv II de sollen et sert à donner un conseil. Le verbe principal reste à l’infinitif en fin de phrase.'},
+     {title:'Exprimer une condition temporelle avec wenn',example:'Wenn der Weg noch nass ist, ...',explanation:'Wenn peut signifier « si » ou « lorsque ». Le verbe conjugué se place à la fin de la subordonnée.'}
+    ],
+    vocabulary:[
+     {term:'die Wanderung',meaning:'la randonnée',kind:'Nom féminin · Pluriel : die Wanderungen'},
+     {term:'der Wanderweg',meaning:'le sentier de randonnée',kind:'Nom masculin · Pluriel : die Wanderwege'},
+     {term:'empfehlen',meaning:'recommander',kind:'Verbe irrégulier'},
+     {term:'geeignet',meaning:'adapté, approprié',kind:'Adjectif'},
+     {term:'steil',meaning:'raide',kind:'Adjectif'},
+     {term:'die Bank',meaning:'le banc',kind:'Nom féminin · Pluriel : die Bänke'},
+     {term:'das Gewitter',meaning:'l’orage',kind:'Nom neutre · Pluriel : die Gewitter'},
+     {term:'losgehen',meaning:'partir, se mettre en route',kind:'Verbe séparable'},
+     {term:'fest',meaning:'solide, robuste',kind:'Adjectif'},
+     {term:'nass',meaning:'mouillé, humide',kind:'Adjectif'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « donner un conseil » dans ce contexte ?',options:['Wir sollten ...','Wir müssen ...','Wir dürfen ...'],accepted:['Wir sollten ...'],explanation:'Sollten exprime ici un conseil plutôt qu’une obligation stricte.'},
+     {type:'text',question:'Complétez : « Le chemin convient aux enfants. »',prompt:'Der Weg ist für Kinder ___.',accepted:['geeignet'],solution:'geeignet',explanation:'Geeignet signifie « adapté ».'},
+     {type:'text',question:'Traduisez : « Nous devrions partir tôt. »',prompt:'Wir sollten früh ___.',accepted:['losgehen'],solution:'losgehen',explanation:'Après sollten, l’infinitif losgehen se place en fin de phrase.'},
+     {type:'choice',question:'Quelle préposition est suivie de l’accusatif dans « für Kinder » ?',options:['für','mit','bei'],accepted:['für'],explanation:'Für est toujours suivi de l’accusatif.'}
+    ]
+   },
+   5: {
+    title:'Über Arbeitszeiten sprechen',
+    setting:'Discussion avec une responsable au bureau',
+    dialogue:[
+     {speaker:'Der Mitarbeiter',original:'Hätten Sie kurz Zeit? Ich würde gern über meine Arbeitszeiten sprechen.',fr:'Auriez-vous un instant ? J’aimerais parler de mes horaires de travail.'},
+     {speaker:'Die Chefin',original:'Natürlich. Was möchten Sie ändern?',fr:'Bien sûr. Que souhaiteriez-vous changer ?'},
+     {speaker:'Der Mitarbeiter',original:'Ich würde gern zweimal pro Woche früher anfangen, damit ich am Nachmittag meine Tochter abholen kann.',fr:'J’aimerais commencer plus tôt deux fois par semaine afin de pouvoir aller chercher ma fille l’après-midi.'},
+     {speaker:'Die Chefin',original:'An welchen Tagen wäre das für Sie am besten?',fr:'Quels jours cela vous conviendrait-il le mieux ?'},
+     {speaker:'Der Mitarbeiter',original:'Am Dienstag und Donnerstag. An diesen Tagen kann ich schon um sieben Uhr anfangen.',fr:'Le mardi et le jeudi. Ces jours-là, je peux commencer dès sept heures.'},
+     {speaker:'Die Chefin',original:'Das könnte funktionieren, wenn Ihre Aufgaben trotzdem rechtzeitig erledigt werden.',fr:'Cela pourrait fonctionner si vos tâches sont tout de même terminées à temps.'},
+     {speaker:'Der Mitarbeiter',original:'Das ist kein Problem. Ich kann die Besprechungen auf den Vormittag legen.',fr:'Ce n’est pas un problème. Je peux placer les réunions le matin.'},
+     {speaker:'Die Chefin',original:'Gut. Sprechen Sie bitte auch mit Ihrem Team, bevor wir den Plan ändern.',fr:'Très bien. Parlez aussi avec votre équipe avant que nous changions le planning.'},
+     {speaker:'Der Mitarbeiter',original:'Mache ich. Können wir die neue Regelung zunächst einen Monat lang ausprobieren?',fr:'Je le ferai. Pouvons-nous essayer cette nouvelle organisation pendant un mois pour commencer ?'},
+     {speaker:'Die Chefin',original:'Einverstanden. Wenn es für alle gut klappt, behalten wir die Regelung bei.',fr:'D’accord. Si cela fonctionne bien pour tout le monde, nous conserverons cette organisation.'}
+    ],
+    grammar:[
+     {title:'Formuler une demande avec le Konjunktiv II',example:'Hätten Sie kurz Zeit?',explanation:'Hätten est le Konjunktiv II de haben. Il rend la question plus polie qu’une formulation directe.'},
+     {title:'Exprimer un souhait avec würde gern',example:'Ich würde gern früher anfangen.',explanation:'Würde + infinitif permet d’exprimer un souhait ou une préférence de façon nuancée. L’infinitif se place à la fin.'},
+     {title:'Exprimer un objectif avec damit',example:'..., damit ich meine Tochter abholen kann.',explanation:'Damit introduit une proposition de but. Le verbe conjugué se place à la fin ; avec un modal, les deux verbes sont regroupés en fin de proposition.'},
+     {title:'Parler d’une possibilité avec könnte',example:'Das könnte funktionieren.',explanation:'Könnte est le Konjunktiv II de können. Il exprime une possibilité prudente : « cela pourrait fonctionner ».'},
+     {title:'Exprimer une durée avec lang',example:'Einen Monat lang ausprobieren.',explanation:'La durée + lang indique pendant combien de temps une action se déroule. L’expression se place généralement après le complément de durée.'}
+    ],
+    vocabulary:[
+     {term:'die Arbeitszeit',meaning:'le temps de travail, les horaires',kind:'Nom féminin · Pluriel : die Arbeitszeiten'},
+     {term:'früher',meaning:'plus tôt',kind:'Adverbe comparatif de früh'},
+     {term:'abholen',meaning:'aller chercher, récupérer',kind:'Verbe séparable'},
+     {term:'die Aufgabe',meaning:'la tâche',kind:'Nom féminin · Pluriel : die Aufgaben'},
+     {term:'rechtzeitig',meaning:'à temps',kind:'Adverbe'},
+     {term:'die Besprechung',meaning:'la réunion',kind:'Nom féminin · Pluriel : die Besprechungen'},
+     {term:'das Team',meaning:'l’équipe',kind:'Nom neutre · Pluriel : die Teams'},
+     {term:'die Regelung',meaning:'la disposition, l’organisation',kind:'Nom féminin · Pluriel : die Regelungen'},
+     {term:'ausprobieren',meaning:'essayer, tester',kind:'Verbe séparable'},
+     {term:'beibehalten',meaning:'conserver, maintenir',kind:'Verbe irrégulier et séparable'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle forme rend une demande plus polie ?',options:['Hätten Sie ...?','Haben Sie ...!','Sie haben ...'],accepted:['Hätten Sie ...?'],explanation:'Le Konjunktiv II adoucit la demande.'},
+     {type:'text',question:'Complétez : « afin que je puisse aller chercher ma fille »',prompt:'damit ich meine Tochter ___ kann',accepted:['abholen'],solution:'abholen',explanation:'Avec damit, le verbe principal se place à la fin, avant le modal conjugué.'},
+     {type:'text',question:'Traduisez : « Cela pourrait fonctionner. »',prompt:'Das ___ funktionieren.',accepted:['könnte'],solution:'könnte',explanation:'Könnte est le Konjunktiv II de können.'},
+     {type:'choice',question:'Que signifie « einen Monat lang » ?',options:['dans un mois','pendant un mois','depuis un mois'],accepted:['pendant un mois'],explanation:'Une durée suivie de lang indique « pendant ».'}
+    ]
+   }
+  }
+ },
  darija: {
   A2: {
    1: {
