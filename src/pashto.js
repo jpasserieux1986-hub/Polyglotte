@@ -85,7 +85,7 @@ export const pashtoLessons = {
       dialogue:[
         {speaker:'احمد',original:'ستا کورنۍ لویه ده؟',latin:'Sta koranay loya da?',fr:'Ta famille est-elle grande ?'},
         {speaker:'لیلا',original:'نه، موږ پنځه کسان یو.',latin:'Na, mung pinza kasan yu.',fr:'Non, nous sommes cinq.'},
-        {speaker:'احمد',original:'څو وروڼه او خویندې لرې؟',latin:'Tso wruna aw khwende lरे?',fr:'Combien as-tu de frères et sœurs ?'},
+        {speaker:'احمد',original:'څو وروڼه او خویندې لرې؟',latin:'Tso wruna aw khwende lari?',fr:'Combien as-tu de frères et sœurs ?'},
         {speaker:'لیلا',original:'زه دوه وروڼه او یوه خور لرم.',latin:'Za dwa wruna aw yawa khor laram.',fr:'J’ai deux frères et une sœur.'},
         {speaker:'احمد',original:'ستا مور او پلار چېرته اوسېږي؟',latin:'Sta mor aw plar cherta osegi?',fr:'Où vivent tes parents ?'},
         {speaker:'لیلا',original:'هغوی په هرات کې اوسېږي.',latin:'Haghoy pa Herat ke osegi.',fr:'Ils vivent à Hérat.'},
