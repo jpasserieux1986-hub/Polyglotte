@@ -8217,8 +8217,7 @@ export const lessonContent = {
          }
        ]
      }
-   }
-
+   },
    B2: {
      "1": {
        "title": "Débat sur le logement en ville",
