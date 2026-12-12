@@ -10258,7 +10258,7 @@ export const lessonContent = {
    },
    C1: {
      "1": {
-       "title": "La transition énergétique",
+       "title": "Évaluer l’acceptabilité d’un projet solaire",
        "setting": "Une ingénieure présente un projet solaire à un élu local.",
        "dialogue": [
          {
@@ -10461,7 +10461,7 @@ export const lessonContent = {
        ]
      },
      "2": {
-       "title": "L’intelligence artificielle au travail",
+       "title": "Automatisation et dialogue social",
        "setting": "Une directrice RH discute de l’automatisation avec un représentant du personnel.",
        "dialogue": [
          {
@@ -11686,7 +11686,7 @@ export const lessonContent = {
     ]
   },
   "3": {
-    "title": "Mémoire collective et récits historiques",
+    "title": "Témoignages oraux et méthode historique",
     "setting": "Une historienne et un journaliste discutent d’un projet d’archives orales à Jérusalem.",
     "dialogue": [
       {
@@ -12096,7 +12096,7 @@ export const lessonContent = {
     ]
   },
   "5": {
-    "title": "Les politiques publiques et leurs effets inattendus",
+    "title": "Les effets indirects d’une réforme du logement",
     "setting": "Deux spécialistes évaluent une réforme du logement lors d’un colloque à Beer-Sheva.",
     "dialogue": [
       {
