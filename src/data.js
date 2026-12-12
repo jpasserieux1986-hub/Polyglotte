@@ -10467,7 +10467,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
            "original": "הַכְּלִים הַחֲדָשִׁים מְסֻגָּלִים לְקַצֵּר תַּהֲלִיכִים וּלְהָסִיר מְשִׂימוֹת חוֹזְרוֹת.",
-           "latin": "Ha-kelim ha-ḥadashim  le-katser tahalikhim u-lehasir mesimot ḥozrot.",
+           "latin": "Ha-kelim ha-ḥadashim mesugalim le-katser tahalikhim u-lehasir mesimot ḥozrot.",
            "fr": "Les nouveaux outils peuvent raccourcir les processus et supprimer les tâches répétitives."
          },
          {
