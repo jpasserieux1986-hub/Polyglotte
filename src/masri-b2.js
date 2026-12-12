@@ -1,8 +1,7 @@
 export const masriB2Lessons = {
   B2: {
     1: {
-      title:'النِّقاش حَوْل التَّعْليم',
-      setting:'مناقشة إصلاح التعليم في لقاء إذاعي',
+      title:'النِّقاش حَوْل التَّعْليم', setting:'مناقشة إصلاح التعليم في لقاء إذاعي', culture:"En Égypte, l’accès à l’éducation et la place des cours particuliers font régulièrement débat. Les parcours scolaires varient selon les régions et les moyens des familles.",
       dialogue:[
         {speaker:'المُذِيعَة',original:'في السَّنَوات الأَخِيرَة، بَقَى في كَلام كْتير عَن ضَرُورَة تَطْوِير المَناهِج الدِّراسِيَّة.',latin:'Fis-sanawāt il-akhīra, baʾa fī kalām kitīr ʿan ḍarūrit taṭwīr il-manāhig id-dirāsiyya.',fr:'Ces dernières années, on parle beaucoup de la nécessité de moderniser les programmes scolaires.'},
         {speaker:'الخَبِير',original:'صَحّ، لَكِنّ التَّغْيِير ما يِنْفَعْش يِبْقَى مُجَرَّد تَعْدِيل في الكُتُب.',latin:'Ṣaḥḥ, lākinn it-taghyīr ma yinfaʿsh yibʾa mugarrad taʿdīl fil-kutub.',fr:'C’est vrai, mais le changement ne peut pas se limiter à une simple modification des manuels.'},
@@ -42,8 +41,7 @@ export const masriB2Lessons = {
       ]
     },
     2: {
-      title:'السِّياحَة وَحِمايَة البِيئَة',
-      setting:'Débat entre une guide et un responsable local à Louxor',
+      title:'السِّياحَة وَحِمايَة البِيئَة', setting:'Débat entre une guide et un responsable local à Louxor', culture:"L’Égypte cherche à concilier la fréquentation de ses sites historiques et la préservation des milieux fragiles, notamment autour de la mer Rouge et des zones désertiques.",
       dialogue:[
         {speaker:'المُرْشِدَة',original:'السِّياحَة بْتِجِيب دَخْل كْبِير لِلْمِنْطَقَة، بَسّ في نَفْس الوَقْت لِيها تَأْثِير عَلَى البِيئَة.',latin:'Is-siyāḥa bitgīb dakhl kibīr lil-minṭaʾa, bass fī nafs il-waʾt līha taʾthīr ʿalal-bīʾa.',fr:'Le tourisme apporte des revenus importants à la région, mais il a aussi un impact sur l’environnement.'},
         {speaker:'المَسْؤُول',original:'عَشان كِدَه، بَقَى لازِم نِفَكِّر في طَرِيقَة تِخَلِّي السِّياحَة أَكْتَر اسْتِدامَة.',latin:'ʿAshān kida, baʾa lāzim nifakkir fī ṭarīʾa tikhallī is-siyāḥa aktar istidāma.',fr:'C’est pourquoi nous devons réfléchir à une manière de rendre le tourisme plus durable.'},
@@ -83,8 +81,7 @@ export const masriB2Lessons = {
       ]
     },
     3: {
-      title:'تَحْقِيق التَّوازُن بَيْن الشُّغْل وَالحَياة',
-      setting:'Deux collègues discutent de la surcharge professionnelle',
+      title:'تَحْقِيق التَّوازُن بَيْن الشُّغْل وَالحَياة', setting:'Deux collègues discutent de la surcharge professionnelle', culture:"Dans les grandes villes égyptiennes, les temps de trajet et les horaires de travail influencent fortement l’organisation de la vie quotidienne et familiale.",
       dialogue:[
         {speaker:'نَادِين',original:'حاسَّة إِنّ ضَغْط الشُّغْل زاد في الفَتْرَة الأَخِيرَة، وَمَبَقاش عِنْدِي وَقْت لِنَفْسِي.',latin:'Ḥāssa inn ḍaghṭ ish-shughl zād fil-fatra il-akhīra, wi-mabaʾāsh ʿandī waʾt linafsī.',fr:'J’ai l’impression que la pression au travail a augmenté récemment et que je n’ai plus de temps pour moi.'},
         {speaker:'مَحْمُود',original:'طَبْعًا، خُصُوصًا لَمَّا المَسْؤُولِيّات تِتْراكَم وَالمَواعِيد تِبْقَى ضَيِّقَة.',latin:'Ṭabʿan, khuṣūṣan lamma il-masʾūliyyāt titrākim wil-mawāʿīd tibʾa ḍayyiʾa.',fr:'C’est compréhensible, surtout lorsque les responsabilités s’accumulent et que les délais sont serrés.'},
@@ -124,8 +121,7 @@ export const masriB2Lessons = {
       ]
     },
     4: {
-      title:'التَّفَاوُض وَحَلّ الخِلافات',
-      setting:'Négocier un nouveau contrat avec un fournisseur',
+      title:'التَّفَاوُض وَحَلّ الخِلافات', setting:'Négocier un nouveau contrat avec un fournisseur', culture:"Dans les échanges professionnels en Égypte, la relation personnelle et la recherche d’un accord acceptable jouent souvent un rôle important dans la négociation.",
       dialogue:[
         {speaker:'المُدِير',original:'إِحْنا مُهْتَمِّين نِكَمِّل التَّعَامُل مَع شَرِكَتْكُم، بَسّ العَرْض الحَالِيّ مُش مُناسِب لِمِيزانِيَّتْنا.',latin:'Iḥna muhtammīn nikammil it-taʿāmul maʿ sharikitkum, bass il-ʿarḍ il-ḥālī mish munāsib limīzāniyyitna.',fr:'Nous souhaitons poursuivre notre collaboration avec votre entreprise, mais l’offre actuelle ne correspond pas à notre budget.'},
         {speaker:'المُوَظَّف',original:'مُمْكِن تِوَضِّح لِي إِيه النُّقْطَة اللِّي مُسَبِّبَة المُشْكِلَة بِالضَّبْط؟',latin:'Mumkin twaḍḍaḥ lī ēh in-nuʾṭa illī misabbiba il-mushkila biḍ-ḍabṭ?',fr:'Pouvez-vous préciser exactement quel point pose problème ?'},
@@ -165,8 +161,7 @@ export const masriB2Lessons = {
       ]
     },
     5: {
-      title:'الإِعْلام وَتَأْثِير مَوَاقِع التَّواصُل',
-      setting:'Deux amis analysent la fiabilité des informations en ligne',
+      title:'الإِعْلام وَتَأْثِير مَوَاقِع التَّواصُل', setting:'Deux amis analysent la fiabilité des informations en ligne', culture:"Les réseaux sociaux occupent une place majeure dans les usages numériques en Égypte, où ils servent à s’informer, débattre et entretenir les liens sociaux.",
       dialogue:[
         {speaker:'سَامِح',original:'بَقَيْت أَلاحِظ إِنّ الأَخْبار بْتِنْتَشِر عَلَى مَوَاقِع التَّواصُل بِسُرْعَة مَش طَبِيعِيَّة.',latin:'Baʾēt alāḥiẓ inn il-akhbār bitintishir ʿala mawāʾiʿ it-tawāṣul bisurʿa mish ṭabīʿiyya.',fr:'J’ai remarqué que les nouvelles se propagent sur les réseaux sociaux à une vitesse incroyable.'},
         {speaker:'مَرْيَم',original:'المُشْكِلَة إِنّ ناس كْتِير بْتِعْمِل مُشارَكَة لِلخَبَر مِن غَيْر ما تِتَأَكَّد مِن مَصْدَرُه.',latin:'Il-mushkila inn nās kitīr bitʿimil mushāraka lil-khabar min ghēr ma titʾakkid min maṣdaru.',fr:'Le problème, c’est que beaucoup de gens partagent une information sans vérifier sa source.'},
