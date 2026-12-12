@@ -14383,6 +14383,1025 @@ export const lessonContent = {
      }
    },
 
+  },
+ greek: {
+  "A2": {
+    "1": {
+      "title": "Organiser une excursion à Nauplie",
+      "setting": "Deux amis préparent une journée depuis Athènes.",
+      "dialogue": [
+        {
+          "speaker": "Μαρία",
+          "original": "Τι λες να πάμε αύριο στο Ναύπλιο;",
+          "latin": "Ti les na pame avrio sto Nafplio?",
+          "fr": "Que dirais-tu d’aller demain à Nauplie ?"
+        },
+        {
+          "speaker": "Νίκος",
+          "original": "Πολύ καλή ιδέα! Πώς θα πάμε, με το αυτοκίνητο ή με το λεωφορείο;",
+          "latin": "Poly kali idea! Pos tha pame, me to aftokinito i me to leoforeio?",
+          "fr": "Très bonne idée ! Comment y irons-nous, en voiture ou en bus ?"
+        },
+        {
+          "speaker": "Μαρία",
+          "original": "Καλύτερα με το λεωφορείο, γιατί δεν χρειάζεται να ψάξουμε για πάρκινγκ.",
+          "latin": "Kalytera me to leoforeio, giati den chreiazetai na psaxoume gia parking.",
+          "fr": "Plutôt en bus, car nous n’aurons pas besoin de chercher une place de stationnement."
+        },
+        {
+          "speaker": "Νίκος",
+          "original": "Συμφωνώ. Ξέρεις πόση ώρα διαρκεί το ταξίδι;",
+          "latin": "Symfono. Xereis posi ora diarkei to taxidi?",
+          "fr": "Je suis d’accord. Tu sais combien de temps dure le trajet ?"
+        },
+        {
+          "speaker": "Μαρία",
+          "original": "Περίπου δύο ώρες, αν δεν έχει πολλή κίνηση.",
+          "latin": "Peripou dyo ores, an den echei polli kinisi.",
+          "fr": "Environ deux heures, s’il n’y a pas trop de circulation."
+        },
+        {
+          "speaker": "Νίκος",
+          "original": "Τότε ας φύγουμε νωρίς για να έχουμε όλη τη μέρα μπροστά μας.",
+          "latin": "Tote as fygoume noris gia na echoume oli ti mera brosta mas.",
+          "fr": "Alors partons tôt pour avoir toute la journée devant nous."
+        },
+        {
+          "speaker": "Μαρία",
+          "original": "Το λεωφορείο φεύγει στις οκτώ και τέταρτο από τον σταθμό Κηφισού.",
+          "latin": "To leoforeio fevgei stis okto kai tetarto apo ton stathmo Kifisou.",
+          "fr": "Le bus part à huit heures et quart de la gare routière de Kifissos."
+        },
+        {
+          "speaker": "Νίκος",
+          "original": "Ωραία. Να αγοράσουμε τα εισιτήρια απόψε μέσω Διαδικτύου;",
+          "latin": "Orea. Na agorasoume ta eisitiria apopse meso Diadiktyou?",
+          "fr": "Très bien. Achetons les billets ce soir sur Internet ?"
+        },
+        {
+          "speaker": "Μαρία",
+          "original": "Ναι, έτσι θα αποφύγουμε την ουρά στο ταμείο.",
+          "latin": "Nai, etsi tha apofygoume tin oura sto tameio.",
+          "fr": "Oui, ainsi nous éviterons la file d’attente au guichet."
+        },
+        {
+          "speaker": "Νίκος",
+          "original": "Τέλεια! Θα συναντηθούμε στις επτά και μισή στην είσοδο.",
+          "latin": "Teleia! Tha synantithoume stis efta kai misi stin eisodo.",
+          "fr": "Parfait ! Nous nous retrouverons à sept heures et demie à l’entrée."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Proposer une activité avec τι λες να…;",
+          "example": "Τι λες να πάμε αύριο;",
+          "explanation": "La tournure τι λες να + subjonctif signifie « que dirais-tu de… ? ». Le verbe après να est à la forme dépendante."
+        },
+        {
+          "title": "Exprimer une préférence avec καλύτερα",
+          "example": "Καλύτερα με το λεωφορείο.",
+          "explanation": "Καλύτερα signifie « mieux / plutôt ». Il permet de recommander une option sans construire une comparaison complète."
+        },
+        {
+          "title": "Exprimer la nécessité avec χρειάζεται",
+          "example": "Δεν χρειάζεται να ψάξουμε.",
+          "explanation": "Χρειάζεται να + verbe signifie « il faut / il est nécessaire de ». À la négation, cela devient « il n’est pas nécessaire de »."
+        },
+        {
+          "title": "Exprimer une hypothèse avec αν",
+          "example": "Αν δεν έχει πολλή κίνηση.",
+          "explanation": "Αν introduit une condition (« si »). Le verbe reste à l’indicatif dans une condition réelle ou probable."
+        },
+        {
+          "title": "Exprimer le but avec για να",
+          "example": "Για να έχουμε όλη τη μέρα.",
+          "explanation": "Για να signifie « afin de / pour ». Il est suivi d’un verbe à la forme dépendante."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "η εκδρομή",
+          "latin": "i ekdromi",
+          "meaning": "l’excursion",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "το λεωφορείο",
+          "latin": "to leoforeio",
+          "meaning": "le bus",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "το αυτοκίνητο",
+          "latin": "to aftokinito",
+          "meaning": "la voiture",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "το ταξίδι",
+          "latin": "to taxidi",
+          "meaning": "le voyage, le trajet",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "διαρκώ",
+          "latin": "diarko",
+          "meaning": "durer",
+          "kind": "verbe"
+        },
+        {
+          "term": "η κίνηση",
+          "latin": "i kinisi",
+          "meaning": "la circulation",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "ο σταθμός",
+          "latin": "o stathmos",
+          "meaning": "la gare, la station",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "το εισιτήριο",
+          "latin": "to eisitirio",
+          "meaning": "le billet",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "η ουρά",
+          "latin": "i oura",
+          "meaning": "la file d’attente",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "συναντιέμαι",
+          "latin": "synantiemai",
+          "meaning": "se retrouver, se rencontrer",
+          "kind": "verbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie καλύτερα dans ce dialogue ?",
+          "options": [
+            "plus tard",
+            "plutôt / mieux",
+            "gratuitement"
+          ],
+          "accepted": [
+            "plutôt / mieux"
+          ],
+          "explanation": "Καλύτερα exprime ici une préférence."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Il n’est pas nécessaire de chercher. »",
+          "prompt": "Δεν ___ να ψάξουμε.",
+          "accepted": [
+            "χρειάζεται"
+          ],
+          "solution": "χρειάζεται",
+          "explanation": "χρειάζεται"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « afin d’avoir » avec για να.",
+          "prompt": "___ έχουμε",
+          "accepted": [
+            "για να"
+          ],
+          "solution": "για να",
+          "explanation": "για να"
+        },
+        {
+          "type": "choice",
+          "question": "Quel mot désigne une file d’attente ?",
+          "options": [
+            "το εισιτήριο",
+            "η ουρά",
+            "ο σταθμός"
+          ],
+          "accepted": [
+            "η ουρά"
+          ],
+          "explanation": "Η ουρά signifie « la file d’attente »."
+        }
+      ]
+    },
+    "2": {
+      "title": "Trouver un logement de vacances",
+      "setting": "Une voyageuse téléphone à la propriétaire d’un appartement à Thessalonique.",
+      "dialogue": [
+        {
+          "speaker": "Ελένη",
+          "original": "Καλησπέρα σας. Είδα την αγγελία σας για το διαμέρισμα κοντά στο κέντρο.",
+          "latin": "Kalispera sas. Eida tin angelia sas gia to diamerisma konta sto kentro.",
+          "fr": "Bonsoir. J’ai vu votre annonce pour l’appartement près du centre."
+        },
+        {
+          "speaker": "Ιδιοκτήτρια",
+          "original": "Καλησπέρα. Βεβαίως, είναι διαθέσιμο για την επόμενη εβδομάδα.",
+          "latin": "Kalispera. Vevaíos, einai diathesimo gia tin epomeni evdomada.",
+          "fr": "Bonsoir. Bien sûr, il est disponible pour la semaine prochaine."
+        },
+        {
+          "speaker": "Ελένη",
+          "original": "Θα ήθελα να μάθω αν έχει μπαλκόνι και κλιματισμό.",
+          "latin": "Tha ithela na matho an echei balkoni kai klimatismo.",
+          "fr": "Je voudrais savoir s’il possède un balcon et la climatisation."
+        },
+        {
+          "speaker": "Ιδιοκτήτρια",
+          "original": "Έχει μεγάλο μπαλκόνι, ενώ όλα τα δωμάτια έχουν κλιματιστικό.",
+          "latin": "Echei megalo balkoni, eno ola ta domatia echoun klimatistiko.",
+          "fr": "Il a un grand balcon et toutes les pièces sont climatisées."
+        },
+        {
+          "speaker": "Ελένη",
+          "original": "Ωραία! Πόσο απέχει από τη θάλασσα;",
+          "latin": "Orea! Poso apechei apo ti thalassa?",
+          "fr": "Très bien ! À quelle distance se trouve-t-il de la mer ?"
+        },
+        {
+          "speaker": "Ιδιοκτήτρια",
+          "original": "Μπορείτε να πάτε με τα πόδια σε περίπου δεκαπέντε λεπτά.",
+          "latin": "Boreite na pate me ta podia se peripou dekapente lepta.",
+          "fr": "Vous pouvez y aller à pied en quinze minutes environ."
+        },
+        {
+          "speaker": "Ελένη",
+          "original": "Η τιμή περιλαμβάνει και τα έξοδα καθαρισμού;",
+          "latin": "I timi perilamvanei kai ta exoda katharismou?",
+          "fr": "Le prix comprend-il aussi les frais de ménage ?"
+        },
+        {
+          "speaker": "Ιδιοκτήτρια",
+          "original": "Ναι, αλλά ζητάμε προκαταβολή τριάντα τοις εκατό για την κράτηση.",
+          "latin": "Nai, alla zitame prokatavoli trianta tois ekato gia tin kratìsi.",
+          "fr": "Oui, mais nous demandons un acompte de trente pour cent pour la réservation."
+        },
+        {
+          "speaker": "Ελένη",
+          "original": "Δεν υπάρχει πρόβλημα. Μπορώ να πληρώσω με κάρτα;",
+          "latin": "Den yparchei provlima. Boro na pliroso me karta?",
+          "fr": "Pas de problème. Puis-je payer par carte ?"
+        },
+        {
+          "speaker": "Ιδιοκτήτρια",
+          "original": "Φυσικά. Θα σας στείλω όλες τις λεπτομέρειες με ηλεκτρονικό μήνυμα.",
+          "latin": "Fysika. Tha sas steilo oles tis leptomereies me ilektroniko minima.",
+          "fr": "Bien sûr. Je vous enverrai tous les détails par courriel."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le conditionnel de politesse avec θα ήθελα",
+          "example": "Θα ήθελα να μάθω…",
+          "explanation": "Θα ήθελα est une formule polie signifiant « je voudrais ». Elle est suivie de να et du verbe à la forme dépendante."
+        },
+        {
+          "title": "La question indirecte avec αν",
+          "example": "Να μάθω αν έχει μπαλκόνι.",
+          "explanation": "Αν signifie « si » dans une interrogation indirecte. La proposition conserve l’ordre habituel sujet-verbe."
+        },
+        {
+          "title": "Exprimer la distance avec απέχω",
+          "example": "Πόσο απέχει από τη θάλασσα;",
+          "explanation": "Απέχω de + accusatif sert à demander à quelle distance se trouve un lieu."
+        },
+        {
+          "title": "Exprimer l’inclusion avec περιλαμβάνω",
+          "example": "Η τιμή περιλαμβάνει τα έξοδα.",
+          "explanation": "Περιλαμβάνω signifie « inclure / comprendre ». Le complément direct est à l’accusatif."
+        },
+        {
+          "title": "Le futur avec θα",
+          "example": "Θα σας στείλω τις λεπτομέρειες.",
+          "explanation": "θα + forme verbale du futur exprime une action à venir. Le pronom faible σας précède le verbe."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "η αγγελία",
+          "latin": "i angelia",
+          "meaning": "l’annonce",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "το διαμέρισμα",
+          "latin": "to diamerisma",
+          "meaning": "l’appartement",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "διαθέσιμος",
+          "latin": "diathesimos",
+          "meaning": "disponible",
+          "kind": "adjectif"
+        },
+        {
+          "term": "το μπαλκόνι",
+          "latin": "to balkoni",
+          "meaning": "le balcon",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "ο κλιματισμός",
+          "latin": "o klimatismos",
+          "meaning": "la climatisation",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "απέχω",
+          "latin": "apecho",
+          "meaning": "être situé à distance",
+          "kind": "verbe"
+        },
+        {
+          "term": "τα έξοδα",
+          "latin": "ta exoda",
+          "meaning": "les frais",
+          "kind": "nom neutre pluriel"
+        },
+        {
+          "term": "ο καθαρισμός",
+          "latin": "o katharismos",
+          "meaning": "le ménage, le nettoyage",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "η προκαταβολή",
+          "latin": "i prokatavoli",
+          "meaning": "l’acompte",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "η κράτηση",
+          "latin": "i kratìsi",
+          "meaning": "la réservation",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie προκαταβολή ?",
+          "options": [
+            "une caution de voiture",
+            "un acompte",
+            "un reçu"
+          ],
+          "accepted": [
+            "un acompte"
+          ],
+          "explanation": "Προκαταβολή signifie « acompte »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez la formule polie : « Je voudrais savoir… »",
+          "prompt": "Θα ___ να μάθω…",
+          "accepted": [
+            "ήθελα"
+          ],
+          "solution": "ήθελα",
+          "explanation": "ήθελα"
+        },
+        {
+          "type": "text",
+          "question": "Quel mot grec signifie « réservation » ?",
+          "prompt": "",
+          "accepted": [
+            "κράτηση"
+          ],
+          "solution": "κράτηση",
+          "explanation": "κράτηση"
+        },
+        {
+          "type": "choice",
+          "question": "Quel mot introduit ici une question indirecte (« si ») ?",
+          "options": [
+            "για",
+            "αν",
+            "από"
+          ],
+          "accepted": [
+            "αν"
+          ],
+          "explanation": "Αν introduit une interrogation indirecte."
+        }
+      ]
+    },
+    "3": {
+      "title": "Consulter un médecin",
+      "setting": "Un voyageur consulte dans un centre médical à Athènes.",
+      "dialogue": [
+        {
+          "speaker": "Γιατρός",
+          "original": "Καλημέρα. Τι σας συμβαίνει;",
+          "latin": "Kalimera. Ti sas symvainei?",
+          "fr": "Bonjour. Qu’est-ce qui vous arrive ?"
+        },
+        {
+          "speaker": "Πέτρος",
+          "original": "Εδώ και τρεις μέρες έχω πυρετό και πονόλαιμο.",
+          "latin": "Edo kai treis meres echo pyreto kai ponolaimo.",
+          "fr": "Depuis trois jours, j’ai de la fièvre et mal à la gorge."
+        },
+        {
+          "speaker": "Γιατρός",
+          "original": "Έχετε και βήχα ή δυσκολία στην αναπνοή;",
+          "latin": "Echete kai vicha i dyskolia stin anapnoi?",
+          "fr": "Avez-vous aussi de la toux ou des difficultés à respirer ?"
+        },
+        {
+          "speaker": "Πέτρος",
+          "original": "Έχω λίγο βήχα, αλλά αναπνέω κανονικά.",
+          "latin": "Echo ligo vicha, alla anapneo kanonika.",
+          "fr": "Je tousse un peu, mais je respire normalement."
+        },
+        {
+          "speaker": "Γιατρός",
+          "original": "Θα σας εξετάσω και μετά θα αποφασίσουμε τι χρειάζεται.",
+          "latin": "Tha sas exetaso kai meta tha apofasisoume ti chreiazetai.",
+          "fr": "Je vais vous examiner et ensuite nous déciderons de ce qui est nécessaire."
+        },
+        {
+          "speaker": "Πέτρος",
+          "original": "Πρέπει να κάνω κάποια εξέταση αίματος;",
+          "latin": "Prepei na kano kapoia exetasi aimatos?",
+          "fr": "Dois-je faire une analyse de sang ?"
+        },
+        {
+          "speaker": "Γιατρός",
+          "original": "Προς το παρόν όχι. Θα ήταν καλό να ξεκουραστείτε και να πίνετε πολλά υγρά.",
+          "latin": "Pros to paron ochi. Tha itan kalo na xekourasteite kai na pinete polla ygra.",
+          "fr": "Pour le moment, non. Il serait bon de vous reposer et de boire beaucoup de liquides."
+        },
+        {
+          "speaker": "Πέτρος",
+          "original": "Μπορώ να συνεχίσω να παίρνω το φάρμακο που έχω μαζί μου;",
+          "latin": "Boro na syn echo na pairno to farmako pou echo mazi mou?",
+          "fr": "Puis-je continuer à prendre le médicament que j’ai avec moi ?"
+        },
+        {
+          "speaker": "Γιατρός",
+          "original": "Πείτε μου πρώτα ποιο είναι, για να ελέγξω αν είναι κατάλληλο.",
+          "latin": "Peite mou prota poio einai, gia na elegxo an einai katallilo.",
+          "fr": "Dites-moi d’abord lequel c’est, afin que je vérifie s’il convient."
+        },
+        {
+          "speaker": "Πέτρος",
+          "original": "Βεβαίως. Ευχαριστώ πολύ για τη βοήθειά σας.",
+          "latin": "Veveos. Efcharisto poly gia ti voitheia sas.",
+          "fr": "Bien sûr. Merci beaucoup pour votre aide."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Exprimer une durée avec εδώ και",
+          "example": "Εδώ και τρεις μέρες έχω πυρετό.",
+          "explanation": "Εδώ και + durée indique depuis combien de temps une situation se prolonge jusqu’au présent."
+        },
+        {
+          "title": "Décrire un symptôme avec έχω",
+          "example": "Έχω πυρετό και πονόλαιμο.",
+          "explanation": "Έχω (« avoir ») est suivi du nom à l’accusatif. Cette structure est très courante pour les symptômes."
+        },
+        {
+          "title": "Exprimer une obligation avec πρέπει να",
+          "example": "Πρέπει να κάνω κάποια εξέταση;",
+          "explanation": "Πρέπει να signifie « devoir / il faut ». Il est suivi de να et d’un verbe à la forme dépendante."
+        },
+        {
+          "title": "Faire une suggestion avec θα ήταν καλό να",
+          "example": "Θα ήταν καλό να ξεκουραστείτε.",
+          "explanation": "Cette tournure signifie « il serait bon de ». Elle adoucit un conseil."
+        },
+        {
+          "title": "Exprimer le but avec για να",
+          "example": "Για να ελέγξω αν είναι κατάλληλο.",
+          "explanation": "Για να introduit le but (« afin de »). Il est suivi du verbe à la forme dépendante."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "ο πυρετός",
+          "latin": "o pyretos",
+          "meaning": "la fièvre",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "ο πονόλαιμος",
+          "latin": "o ponolaimos",
+          "meaning": "le mal de gorge",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "ο βήχας",
+          "latin": "o vichas",
+          "meaning": "la toux",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "η αναπνοή",
+          "latin": "i anapnoi",
+          "meaning": "la respiration",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "εξετάζω",
+          "latin": "exetazo",
+          "meaning": "examiner",
+          "kind": "verbe"
+        },
+        {
+          "term": "η εξέταση αίματος",
+          "latin": "i exetasi aimatos",
+          "meaning": "l’analyse de sang",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "ξεκουράζομαι",
+          "latin": "xekourazomai",
+          "meaning": "se reposer",
+          "kind": "verbe"
+        },
+        {
+          "term": "το υγρό",
+          "latin": "to ygro",
+          "meaning": "le liquide",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "το φάρμακο",
+          "latin": "to farmako",
+          "meaning": "le médicament",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "κατάλληλος",
+          "latin": "katallilos",
+          "meaning": "adapté, approprié",
+          "kind": "adjectif"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment dit-on « depuis trois jours » ?",
+          "options": [
+            "πριν τρεις μέρες",
+            "εδώ και τρεις μέρες",
+            "σε τρεις μέρες"
+          ],
+          "accepted": [
+            "εδώ και τρεις μέρες"
+          ],
+          "explanation": "Εδώ και indique une durée qui continue."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je dois faire… »",
+          "prompt": "Πρέπει να ___…",
+          "accepted": [
+            "κάνω"
+          ],
+          "solution": "κάνω",
+          "explanation": "κάνω"
+        },
+        {
+          "type": "text",
+          "question": "Retrouvez le mot pour « médicament ».",
+          "prompt": "",
+          "accepted": [
+            "φάρμακο"
+          ],
+          "solution": "φάρμακο",
+          "explanation": "φάρμακο"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie ξεκουράζομαι ?",
+          "options": [
+            "se reposer",
+            "examiner",
+            "respirer"
+          ],
+          "accepted": [
+            "se reposer"
+          ],
+          "explanation": "Ξεκουράζομαι signifie « se reposer »."
+        }
+      ]
+    },
+    "4": {
+      "title": "Faire face à un imprévu en voiture",
+      "setting": "Deux amis appellent un service d’assistance sur une route du Péloponnèse.",
+      "dialogue": [
+        {
+          "speaker": "Αλέξης",
+          "original": "Το αυτοκίνητο σταμάτησε ξαφνικά και δεν παίρνει μπροστά.",
+          "latin": "To aftokinito stamatise xafnika kai den pairnei brosta.",
+          "fr": "La voiture s’est arrêtée brusquement et ne démarre plus."
+        },
+        {
+          "speaker": "Ειρήνη",
+          "original": "Είσαι σε ασφαλές σημείο; Έχεις βάλει τα προειδοποιητικά φώτα;",
+          "latin": "Eisai se asfales simeio? Echeis valei ta proeidopoiitika fota?",
+          "fr": "Es-tu dans un endroit sûr ? As-tu allumé les feux de détresse ?"
+        },
+        {
+          "speaker": "Αλέξης",
+          "original": "Ναι, είμαστε στην άκρη του δρόμου, μακριά από την κυκλοφορία.",
+          "latin": "Nai, eimaste stin akri tou dromou, makria apo tin kykloforia.",
+          "fr": "Oui, nous sommes sur le bas-côté, loin de la circulation."
+        },
+        {
+          "speaker": "Ειρήνη",
+          "original": "Κάλεσε την οδική βοήθεια. Έχεις τον αριθμό της ασφάλειας;",
+          "latin": "Kalese tin odiki voitheia. Echeis ton arithmo tis asfaleias?",
+          "fr": "Appelle l’assistance dépannage. As-tu le numéro de l’assurance ?"
+        },
+        {
+          "speaker": "Αλέξης",
+          "original": "Τον βρήκα στο συμβόλαιο. Θα τους τηλεφωνήσω αμέσως.",
+          "latin": "Ton vrika sto symvolaio. Tha tous tilefoniso amesos.",
+          "fr": "Je l’ai trouvé dans le contrat. Je vais les appeler tout de suite."
+        },
+        {
+          "speaker": "Ειρήνη",
+          "original": "Πες τους ακριβώς πού βρίσκεσαι και προς ποια κατεύθυνση πηγαίνεις.",
+          "latin": "Pes tous akrivos pou vriskesai kai pros poia katefthynsi pig aineis.",
+          "fr": "Dis-leur exactement où tu te trouves et dans quelle direction tu vas."
+        },
+        {
+          "speaker": "Αλέξης",
+          "original": "Είμαστε κοντά στην έξοδο για την Τρίπολη, περίπου δύο χιλιόμετρα μετά το χωριό.",
+          "latin": "Eimaste konta stin exodo gia tin Tripoli, peripou dyo chiliometra meta to chorio.",
+          "fr": "Nous sommes près de la sortie pour Tripoli, environ deux kilomètres après le village."
+        },
+        {
+          "speaker": "Ειρήνη",
+          "original": "Μην προσπαθήσεις να επισκευάσεις το αυτοκίνητο μόνος σου.",
+          "latin": "Min prospathiseis na episkevas eis to aftokinito monos sou.",
+          "fr": "N’essaie pas de réparer la voiture toi-même."
+        },
+        {
+          "speaker": "Αλέξης",
+          "original": "Έχεις δίκιο. Μου είπαν ότι θα φτάσουν σε σαράντα λεπτά.",
+          "latin": "Echeis dikio. Mou eipan oti tha ftasoun se saranta lepta.",
+          "fr": "Tu as raison. Ils m’ont dit qu’ils arriveraient dans quarante minutes."
+        },
+        {
+          "speaker": "Ειρήνη",
+          "original": "Ωραία, μείνετε σε ασφαλές μέρος μέχρι να έρθουν.",
+          "latin": "Orea, meine te se asfales meros mechri na ert houn.",
+          "fr": "Très bien, restez dans un endroit sûr jusqu’à ce qu’ils arrivent."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Raconter un événement passé avec l’aoriste",
+          "example": "Το αυτοκίνητο σταμάτησε ξαφνικά.",
+          "explanation": "Σταμάτησε est l’aoriste de σταματώ. L’aoriste présente l’événement comme un fait ponctuel et achevé."
+        },
+        {
+          "title": "Exprimer une action en cours avec le présent",
+          "example": "Δεν παίρνει μπροστά.",
+          "explanation": "Le présent peut décrire un état actuel ou une situation qui se répète. Παίρνει μπροστά est une expression idiomatique pour « démarrer »."
+        },
+        {
+          "title": "Donner un ordre à une personne avec l’impératif",
+          "example": "Κάλεσε την οδική βοήθεια.",
+          "explanation": "Κάλεσε est l’impératif singulier de καλώ. Il sert à donner une consigne directe."
+        },
+        {
+          "title": "Rapporter des paroles avec ότι",
+          "example": "Μου είπαν ότι θα φτάσουν.",
+          "explanation": "Ότι introduit une complétive (« que »). Le futur θα φτάσουν reste dans la proposition rapportée."
+        },
+        {
+          "title": "Exprimer une limite temporelle avec μέχρι να",
+          "example": "Μέχρι να έρθουν.",
+          "explanation": "Μέχρι να signifie « jusqu’à ce que ». Il est suivi d’un verbe à la forme dépendante."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "ξαφνικά",
+          "latin": "xafnika",
+          "meaning": "soudain",
+          "kind": "adverbe"
+        },
+        {
+          "term": "παίρνω μπροστά",
+          "latin": "pairno brosta",
+          "meaning": "démarrer (moteur)",
+          "kind": "expression"
+        },
+        {
+          "term": "το προειδοποιητικό φως",
+          "latin": "to proeidopoiitiko fos",
+          "meaning": "le feu de détresse",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "η άκρη του δρόμου",
+          "latin": "i akri tou dromou",
+          "meaning": "le bas-côté",
+          "kind": "expression"
+        },
+        {
+          "term": "η οδική βοήθεια",
+          "latin": "i odiki voitheia",
+          "meaning": "l’assistance dépannage",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "το συμβόλαιο",
+          "latin": "to symvolaio",
+          "meaning": "le contrat",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "η κατεύθυνση",
+          "latin": "i katefthynsi",
+          "meaning": "la direction",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "η έξοδος",
+          "latin": "i exodos",
+          "meaning": "la sortie",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "επισκευάζω",
+          "latin": "epis kevazo",
+          "meaning": "réparer",
+          "kind": "verbe"
+        },
+        {
+          "term": "φτάνω",
+          "latin": "ftano",
+          "meaning": "arriver",
+          "kind": "verbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie οδική βοήθεια ?",
+          "options": [
+            "location de voiture",
+            "assistance dépannage",
+            "station-service"
+          ],
+          "accepted": [
+            "assistance dépannage"
+          ],
+          "explanation": "Οδική βοήθεια est le service d’assistance routière."
+        },
+        {
+          "type": "text",
+          "question": "Complétez l’ordre : « Appelle l’assistance ! »",
+          "prompt": "___ την οδική βοήθεια.",
+          "accepted": [
+            "Κάλεσε"
+          ],
+          "solution": "Κάλεσε",
+          "explanation": "Κάλεσε"
+        },
+        {
+          "type": "text",
+          "question": "Quel mot signifie « soudain » ?",
+          "prompt": "",
+          "accepted": [
+            "ξαφνικά"
+          ],
+          "solution": "ξαφνικά",
+          "explanation": "ξαφνικά"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « jusqu’à ce que » ?",
+          "options": [
+            "πριν να",
+            "μέχρι να",
+            "για να"
+          ],
+          "accepted": [
+            "μέχρι να"
+          ],
+          "explanation": "Μέχρι να exprime une limite temporelle."
+        }
+      ]
+    },
+    "5": {
+      "title": "Échanger un vêtement",
+      "setting": "Une cliente demande un échange dans un magasin à Patras.",
+      "dialogue": [
+        {
+          "speaker": "Υπάλληλος",
+          "original": "Καλημέρα σας. Μπορώ να σας βοηθήσω;",
+          "latin": "Kalimera sas. Boro na sas voithiso?",
+          "fr": "Bonjour. Puis-je vous aider ?"
+        },
+        {
+          "speaker": "Δήμητρα",
+          "original": "Ναι, αγόρασα αυτό το φόρεμα χθες, αλλά είναι λίγο μικρό.",
+          "latin": "Nai, agorasa afto to forema chthes, alla einai ligo mikro.",
+          "fr": "Oui, j’ai acheté cette robe hier, mais elle est un peu petite."
+        },
+        {
+          "speaker": "Υπάλληλος",
+          "original": "Έχετε την απόδειξη μαζί σας;",
+          "latin": "Echete tin apodeixi mazi sas?",
+          "fr": "Avez-vous le ticket de caisse avec vous ?"
+        },
+        {
+          "speaker": "Δήμητρα",
+          "original": "Βεβαίως. Θα ήθελα να το αλλάξω με ένα μεγαλύτερο μέγεθος.",
+          "latin": "Veveos. Tha ithela na to allaxo me ena megalytero megethos.",
+          "fr": "Bien sûr. Je voudrais l’échanger contre une taille plus grande."
+        },
+        {
+          "speaker": "Υπάλληλος",
+          "original": "Ποιο χρώμα προτιμάτε; Το ίδιο ή κάποιο άλλο;",
+          "latin": "Poio chroma protimate? To idio i kapoio allo?",
+          "fr": "Quelle couleur préférez-vous ? La même ou une autre ?"
+        },
+        {
+          "speaker": "Δήμητρα",
+          "original": "Το ίδιο, αν υπάρχει σε μέγεθος σαράντα.",
+          "latin": "To idio, an yparchei se megethos saranta.",
+          "fr": "La même, s’il existe en taille quarante."
+        },
+        {
+          "speaker": "Υπάλληλος",
+          "original": "Μισό λεπτό να κοιτάξω στην αποθήκη.",
+          "latin": "Miso lepto na koitaxo stin apothiki.",
+          "fr": "Un instant, je vais regarder dans la réserve."
+        },
+        {
+          "speaker": "Δήμητρα",
+          "original": "Ευχαριστώ. Αν δεν υπάρχει, μπορώ να πάρω επιστροφή χρημάτων;",
+          "latin": "Efcharisto. An den yparchei, boro na paro epistrofi ch r imaton?",
+          "fr": "Merci. S’il n’y en a pas, puis-je obtenir un remboursement ?"
+        },
+        {
+          "speaker": "Υπάλληλος",
+          "original": "Φυσικά, σύμφωνα με την πολιτική του καταστήματος. Δυστυχώς, δεν έχουμε το μέγεθος.",
+          "latin": "Fysika, symfona me tin politiki tou katastimatos. Dystychos, den echoume to megethos.",
+          "fr": "Bien sûr, selon la politique du magasin. Malheureusement, nous n’avons pas cette taille."
+        },
+        {
+          "speaker": "Δήμητρα",
+          "original": "Τότε θα προτιμούσα επιστροφή χρημάτων, παρακαλώ.",
+          "latin": "Tote tha protimousa epistrofi ch r imaton, parakalo.",
+          "fr": "Dans ce cas, je préférerais un remboursement, s’il vous plaît."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Raconter un achat passé avec l’aoriste",
+          "example": "Αγόρασα αυτό το φόρεμα χθες.",
+          "explanation": "Αγόρασα est l’aoriste de αγοράζω. Il présente l’achat comme une action terminée."
+        },
+        {
+          "title": "Exprimer un souhait poli avec θα ήθελα",
+          "example": "Θα ήθελα να το αλλάξω.",
+          "explanation": "Θα ήθελα adoucit la demande et signifie « je voudrais ». Le pronom το précède le verbe."
+        },
+        {
+          "title": "Comparer avec le comparatif en -ότερος",
+          "example": "Ένα μεγαλύτερο μέγεθος.",
+          "explanation": "Μεγαλύτερο est le comparatif de μεγάλος (« plus grand »). L’adjectif s’accorde avec le nom neutre μέγεθος."
+        },
+        {
+          "title": "Introduire une condition avec αν",
+          "example": "Αν υπάρχει σε μέγεθος σαράντα.",
+          "explanation": "Αν signifie « si ». Il introduit une condition réelle ou possible."
+        },
+        {
+          "title": "Exprimer une préférence atténuée avec θα προτιμούσα",
+          "example": "Θα προτιμούσα επιστροφή χρημάτων.",
+          "explanation": "Θα προτιμούσα est le conditionnel de προτιμώ (« préférer ») et permet de formuler une préférence avec tact."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "το φόρεμα",
+          "latin": "to forema",
+          "meaning": "la robe",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "η απόδειξη",
+          "latin": "i apodeixi",
+          "meaning": "le ticket de caisse",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "αλλάζω",
+          "latin": "allazo",
+          "meaning": "échanger, changer",
+          "kind": "verbe"
+        },
+        {
+          "term": "το μέγεθος",
+          "latin": "to megethos",
+          "meaning": "la taille",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "το χρώμα",
+          "latin": "to chroma",
+          "meaning": "la couleur",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "προτιμώ",
+          "latin": "protimo",
+          "meaning": "préférer",
+          "kind": "verbe"
+        },
+        {
+          "term": "η αποθήκη",
+          "latin": "i apothiki",
+          "meaning": "la réserve",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "η επιστροφή χρημάτων",
+          "latin": "i epistrofi ch r imaton",
+          "meaning": "le remboursement",
+          "kind": "expression"
+        },
+        {
+          "term": "η πολιτική",
+          "latin": "i politiki",
+          "meaning": "la politique, les règles",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "δυστυχώς",
+          "latin": "dystychos",
+          "meaning": "malheureusement",
+          "kind": "adverbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie απόδειξη dans un magasin ?",
+          "options": [
+            "une étiquette",
+            "un ticket de caisse",
+            "un sac"
+          ],
+          "accepted": [
+            "un ticket de caisse"
+          ],
+          "explanation": "Η απόδειξη est le ticket de caisse."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je voudrais l’échanger. »",
+          "prompt": "Θα ήθελα να το ___.",
+          "accepted": [
+            "αλλάξω"
+          ],
+          "solution": "αλλάξω",
+          "explanation": "αλλάξω"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « malheureusement ».",
+          "prompt": "",
+          "accepted": [
+            "δυστυχώς"
+          ],
+          "solution": "δυστυχώς",
+          "explanation": "δυστυχώς"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle formule exprime une préférence polie ?",
+          "options": [
+            "Θα προτιμούσα",
+            "Μισό λεπτό",
+            "Χθες"
+          ],
+          "accepted": [
+            "Θα προτιμούσα"
+          ],
+          "explanation": "Θα προτιμούσα signifie « je préférerais »."
+        }
+      ]
+    }
   }
+}
 
 };
