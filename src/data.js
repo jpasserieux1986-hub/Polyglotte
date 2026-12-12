@@ -13349,7 +13349,7 @@ export const lessonContent = {
                 {
                       "speaker": "Врач",
                       "original": "Температура была?",
-                      "latin": "Vrach: Temperatura byla?",
+                      "latin": "Temperatura byla?",
                       "fr": "Avez-vous eu de la fièvre ?"
                 },
                 {
@@ -13385,7 +13385,7 @@ export const lessonContent = {
                 {
                       "speaker": "Врач",
                       "original": "Пока рано делать выводы. Возможно, это вирусная инфекция.",
-                      "latin": "Vrach: Poka rano delat' vyvody. Vozmozhno, eto virusnaya infektsiya.",
+                      "latin": "Poka rano delat' vyvody. Vozmozhno, eto virusnaya infektsiya.",
                       "fr": "Il est trop tôt pour conclure. Il s’agit peut-être d’une infection virale."
                 },
                 {
@@ -13467,7 +13467,7 @@ export const lessonContent = {
                 },
                 {
                       "term": "лёгкие",
-                      "latin": "ly mand?",
+                      "latin": "lyogkiye",
                       "meaning": "les poumons",
                       "kind": "nom pluriel"
                 },
@@ -13869,7 +13869,7 @@ export const lessonContent = {
                 },
                 {
                       "term": "согласовать",
-                      "latin": "s согласovat'",
+                      "latin": "soglasovat'",
                       "meaning": "convenir de, coordonner",
                       "kind": "verbe perfectif"
                 },
