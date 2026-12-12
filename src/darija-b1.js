@@ -52,7 +52,7 @@ export const darijaB1Lessons = {
         {speaker:'يُوسُف',original:'إييه، حَتّى لِمَرْزُوگَة، ولكن ما خاصّناش نْدْخلو لِلرِّمال بِلا دْلِيل.',latin:'Iyeh, 7tta l-Merzouga, walakin ma khasnash ndkhlou l-r-rmal bla d-lil.',fr:'Oui, jusqu’à Merzouga, mais nous ne devons pas entrer dans les dunes sans guide.'},
         {speaker:'مَرْيَم',original:'مْتَّافْقَة مْعاك. ونْحَجْزو الرِّياضات مِن دابا باش ما نْلْقاوش كُلْشِي عامْر.',latin:'Mtafaqa m3ak. W n7ejzo r-riyadat men daba bash ma nlqawsh kulshi 3amer.',fr:'Je suis d’accord. Réservons les hébergements dès maintenant pour ne pas tout trouver complet.'},
         {speaker:'يُوسُف',original:'غادي نْقَلَّب عَلَى أَثْمان مُناسْبَة ونْصِيفْط لِيك اللِّينْكات.',latin:'Ghadi nqelleb 3la taman monasba w nsift lik l-linkat.',fr:'Je vais chercher des prix raisonnables et t’envoyer les liens.'},
-        {speaker:'مَرْيَم',original:'مْزْيان. إِلا وْجَدْنا كُلْشِي مِن قَبْل، غادي نْسْتَمْتْعو بِالرِّحْلَة.',latin:'Mzian. Ila wjедna kulshi men qbel, ghadi nstemt3o b-rri7la.',fr:'Parfait. Si nous préparons tout à l’avance, nous profiterons du voyage.'}
+        {speaker:'مَرْيَم',original:'مْزْيان. إِلا وْجَدْنا كُلْشِي مِن قَبْل، غادي نْسْتَمْتْعو بِالرِّحْلَة.',latin:'Mzian. Ila wjedna kulshi men qbel, ghadi nstemt3o b-rri7la.',fr:'Parfait. Si nous préparons tout à l’avance, nous profiterons du voyage.'}
       ],
       grammar:[
         {title:'Exprimer une préférence avec بغيت',example:'بْغِيت نْمْشِيو فاش ما يْكونْش السَّخُون.',explanation:'بغيت signifie je veux / je voudrais. Il est suivi du verbe à la forme appropriée.'},
@@ -132,7 +132,7 @@ export const darijaB1Lessons = {
         {speaker:'لَيْلَى',original:'مُمْكِن نْوَفّرو حَتّى الماكْلَة والشَّراب لِلمُشارِكِين.',latin:'Mumkin nweffro 7tta l-makla w sh-shrab l-lmsharekin.',fr:'Nous pourrions aussi fournir de la nourriture et des boissons aux participants.'},
         {speaker:'عُمَر',original:'مْزيان، ونْخَلّيو الأَطْفال يْشارْكو فالغْرْس.',latin:'Mzian, w nkhelliw l-atfal ysharko f-l-ghers.',fr:'Très bien, et laissons les enfants participer à la plantation.'},
         {speaker:'لَيْلَى',original:'هَكّا غادي يْتْعَلّمو يْحافْظو عَلَى البِيئَة.',latin:'Hakka ghadi yt3ellmo y7afdo 3la l-biʾa.',fr:'Ainsi, ils apprendront à protéger l’environnement.'},
-        {speaker:'عُمَر',original:'صَحّ، والمُهِمّ نْبْداو بِخُطْوَة صْغِيرَة ونْكَمّلو مْعا بَعْضِيّاتْنا.',latin:'Sa7, w l-mohim nebdaو b-khotwa sghira w nkemlo m3a b3diyatna.',fr:'C’est vrai. L’essentiel est de commencer par une petite étape et de continuer ensemble.'}
+        {speaker:'عُمَر',original:'صَحّ، والمُهِمّ نْبْداو بِخُطْوَة صْغِيرَة ونْكَمّلو مْعا بَعْضِيّاتْنا.',latin:'Sa7, w l-mohim nebda b-khotwa sghira w nkemlo m3a b3diyatna.',fr:'C’est vrai. L’essentiel est de commencer par une petite étape et de continuer ensemble.'}
       ],
       grammar:[
         {title:'Exprimer un but avec باش',example:'نْعَيّطو لِلسُّكّان باش يْشارْكو.',explanation:'باش signifie pour / afin que. Il introduit le but.'},
@@ -171,7 +171,7 @@ export const darijaB1Lessons = {
         {speaker:'نُور',original:'صَحّ. واش كاينَة شِي طْرِيقَة باش نْجَمْعو ما الشْتا؟',latin:'Sa7. Wash kayna shi triqa bash njem3o ma sh-shta?',fr:'C’est vrai. Existe-t-il un moyen de récupérer l’eau de pluie ?'},
         {speaker:'سَعِيد',original:'نْقَدْرو نْرَكّبو خَزّان صْغِير ونْسْتَعْمْلو الما فالسَّقْي.',latin:'Nqedro nrakbo khzzan sghir w nsta3mlo l-ma f-s-sqay.',fr:'Nous pouvons installer une petite citerne et utiliser l’eau pour l’arrosage.'},
         {speaker:'نُور',original:'إِلا تْعاوْنات العائِلات والجِيران، غادي يْكون التَّأْثير كْبِير.',latin:'Ila t3awnat l-3aʾilat w l-jiran, ghadi ykoun t-taʾtir kbir.',fr:'Si les familles et les voisins coopèrent, l’impact sera important.'},
-        {speaker:'سَعِيد',original:'خاصّنا حَتّى نْوَعّيو الوْلاد مِن صْغَرْهُم بِأَهَمِّيَّة الما.',latin:'Khasna 7tta nw3يو l-wlad men sgherhom b-ahammiyat l-ma.',fr:'Nous devons aussi sensibiliser les enfants dès leur plus jeune âge à l’importance de l’eau.'},
+        {speaker:'سَعِيد',original:'خاصّنا حَتّى نْوَعّيو الوْلاد مِن صْغَرْهُم بِأَهَمِّيَّة الما.',latin:'Khasna 7tta nw3iw l-wlad men sgherhom b-ahammiyat l-ma.',fr:'Nous devons aussi sensibiliser les enfants dès leur plus jeune âge à l’importance de l’eau.'},
         {speaker:'نُور',original:'بِالفِعْل. حِمايَة الما مَسْؤُولِيَّة ديالْنا كامْلِين.',latin:'B-lfi3l. 7imayat l-ma masʾouliya dyalna kamlin.',fr:'En effet. Protéger l’eau est notre responsabilité à tous.'}
       ],
       grammar:[
