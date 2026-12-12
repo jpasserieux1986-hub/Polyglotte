@@ -15352,6 +15352,1025 @@ export const lessonContent = {
    },
 
   },
+ portuguese: {
+  "B1": {
+    "1": {
+      "title": "Encontrar casa no Porto",
+      "setting": "Um casal visita um apartamento para arrendar no Porto.",
+      "dialogue": [
+        {
+          "speaker": "Inês",
+          "original": "Já encontraste algum apartamento que esteja dentro do nosso orçamento?",
+          "latin": "ʒa ẽkõˈtɾaʃtɨ ɐlˈɡũ ɐpɐɾtɐˈmẽtu kɨ ɨʃˈtejɐ ˈdẽtɾu du ˈnosu oɾsɐˈmẽtu",
+          "fr": "As-tu déjà trouvé un appartement qui soit dans notre budget ?"
+        },
+        {
+          "speaker": "Rui",
+          "original": "Vi um anúncio ontem, mas ainda não consegui falar com o senhorio.",
+          "latin": "vi ũ ɐˈnũsiu õˈtẽj̃, maʃ ɐˈĩdɐ nɐ̃w̃ kõsɨˈɡi faˈlaɾ kõ u sɨˈɲoɾiu",
+          "fr": "J’ai vu une annonce hier, mais je n’ai pas encore réussi à parler au propriétaire."
+        },
+        {
+          "speaker": "Inês",
+          "original": "Se o apartamento tiver varanda e transportes por perto, pode ser uma boa opção.",
+          "latin": "sɨ u ɐpɐɾtɐˈmẽtu tiˈveɾ vɐˈɾɐ̃dɐ i tɾɐ̃ʃˈpɔɾtɨʃ puɾ ˈpɛɾtu, ˈpɔdɨ seɾ ũɐ ˈboɐ ɔpˈsɐ̃w̃",
+          "fr": "Si l’appartement a un balcon et des transports à proximité, cela peut être une bonne option."
+        },
+        {
+          "speaker": "Rui",
+          "original": "Também acho. Não queria ficar dependente do carro para tudo.",
+          "latin": "tɐ̃ˈbẽ ˈaʃu. nɐ̃w̃ kɨˈɾiɐ fiˈkaɾ dɨpẽˈdẽtɨ du ˈkaʁu pɐɾɐ ˈtudu",
+          "fr": "Je suis d’accord. Je ne voudrais pas dépendre de la voiture pour tout."
+        },
+        {
+          "speaker": "Inês",
+          "original": "O anúncio diz que a estação fica a dez minutos a pé.",
+          "latin": "u ɐˈnũsiu diʃ kɨ ɐ ɨʃtɐˈsɐ̃w̃ ˈfikɐ ɐ dɛʃ miˈn utuʃ ɐ ˈpɛ",
+          "fr": "L’annonce dit que la gare se trouve à dix minutes à pied."
+        },
+        {
+          "speaker": "Rui",
+          "original": "Nesse caso, vale a pena marcar uma visita antes de tomar uma decisão.",
+          "latin": "ˈnɛsɨ ˈkazu, ˈvalɨ ɐ ˈpenɐ mɐɾˈkaɾ ˈumɐ viˈzitɐ ˈɐ̃tɨʃ dɨ tuˈmaɾ ˈumɐ dɨsiˈzɐ̃w̃",
+          "fr": "Dans ce cas, cela vaut la peine de prévoir une visite avant de prendre une décision."
+        },
+        {
+          "speaker": "Inês",
+          "original": "Concordo. Convém perguntar também se as despesas estão incluídas na renda.",
+          "latin": "kõˈkɔɾdu. kõˈvẽ pɨɾɡũˈtaɾ tɐ̃ˈbẽ sɨ ɐʃ dɨʃˈpezɐʃ ɨʃˈtɐ̃w̃ ĩkluˈidɐʃ nɐ ˈʁẽdɐ",
+          "fr": "Je suis d’accord. Il convient aussi de demander si les charges sont comprises dans le loyer."
+        },
+        {
+          "speaker": "Rui",
+          "original": "E temos de confirmar se o contrato permite animais de estimação.",
+          "latin": "i ˈtẽmuʃ dɨ kõfɨɾˈmaɾ sɨ u kõˈtɾatu pɨɾˈmitɨ ɐniˈmajʃ dɨ ɨʃtimɐˈsɐ̃w̃",
+          "fr": "Et nous devons confirmer si le contrat autorise les animaux de compagnie."
+        },
+        {
+          "speaker": "Inês",
+          "original": "Vou enviar uma mensagem ao senhorio para combinar uma hora.",
+          "latin": "vo ẽviˈaɾ ˈumɐ mɐ̃ˈsaʒẽj̃ aw sɨˈɲoɾiu pɐɾɐ kõbiˈnaɾ ˈumɐ ˈɔɾɐ",
+          "fr": "Je vais envoyer un message au propriétaire pour convenir d’une heure."
+        },
+        {
+          "speaker": "Rui",
+          "original": "Ótimo. Se gostarmos da casa, podemos avançar com a candidatura.",
+          "latin": "ˈɔtimu. sɨ ɡuʃˈtaɾmuʃ dɐ ˈkazɐ, puˈdẽmuʃ ɐvɐ̃ˈsaɾ kõ ɐ kɐ̃didɐˈtuɾɐ",
+          "fr": "Parfait. Si la maison nous plaît, nous pourrons avancer avec le dossier de candidature."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le subjonctif après un antécédent indéfini",
+          "example": "Um apartamento que esteja dentro do orçamento.",
+          "explanation": "Quand on cherche quelque chose dont l’existence n’est pas encore confirmée, le portugais emploie souvent le subjonctif après que : que esteja."
+        },
+        {
+          "title": "Le futur du subjonctif après se",
+          "example": "Se o apartamento tiver varanda…",
+          "explanation": "Après se pour une condition future, on emploie le futur du subjonctif : tiver (ter)."
+        },
+        {
+          "title": "Exprimer une préférence avec não queria",
+          "example": "Não queria ficar dependente do carro.",
+          "explanation": "L’imparfait de querer peut adoucir une préférence ou un souhait : « je ne voudrais pas »."
+        },
+        {
+          "title": "Exprimer la nécessité avec convém",
+          "example": "Convém perguntar também…",
+          "explanation": "Convém + infinitif signifie « il convient de / il vaut mieux ». C’est une tournure impersonnelle fréquente."
+        },
+        {
+          "title": "Le futur proche avec ir + infinitif",
+          "example": "Vou enviar uma mensagem.",
+          "explanation": "Ir au présent + infinitif exprime une intention ou une action prochaine."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "o anúncio",
+          "latin": "",
+          "meaning": "l’annonce",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "o senhorio",
+          "latin": "",
+          "meaning": "le propriétaire bailleur",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "a varanda",
+          "latin": "",
+          "meaning": "le balcon",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "a estação",
+          "latin": "",
+          "meaning": "la gare, la station",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "a pé",
+          "latin": "",
+          "meaning": "à pied",
+          "kind": "expression"
+        },
+        {
+          "term": "as despesas",
+          "latin": "",
+          "meaning": "les charges, les frais",
+          "kind": "nom féminin pluriel"
+        },
+        {
+          "term": "a renda",
+          "latin": "",
+          "meaning": "le loyer",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "o contrato",
+          "latin": "",
+          "meaning": "le contrat",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "os animais de estimação",
+          "latin": "",
+          "meaning": "les animaux de compagnie",
+          "kind": "expression"
+        },
+        {
+          "term": "a candidatura",
+          "latin": "",
+          "meaning": "le dossier de candidature",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle forme complète « un appartement qui soit… » ?",
+          "options": [
+            "que está",
+            "que esteja",
+            "que esteve"
+          ],
+          "accepted": [
+            "que esteja"
+          ],
+          "explanation": "Dans une recherche non spécifique, le subjonctif esteja est naturel."
+        },
+        {
+          "type": "text",
+          "question": "Complétez la condition future : « Se o apartamento ___ varanda… » (ter).",
+          "prompt": "",
+          "accepted": [
+            "tiver"
+          ],
+          "solution": "tiver",
+          "explanation": "tiver"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le loyer » en portugais européen.",
+          "prompt": "",
+          "accepted": [
+            "a renda"
+          ],
+          "solution": "a renda",
+          "explanation": "a renda"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie convém perguntar ?",
+          "options": [
+            "il faut déménager",
+            "il convient de demander",
+            "il est interdit de demander"
+          ],
+          "accepted": [
+            "il convient de demander"
+          ],
+          "explanation": "Convém + infinitif exprime une recommandation."
+        }
+      ]
+    },
+    "2": {
+      "title": "Passer un entretien d’embauche",
+      "setting": "Uma candidata conversa com a responsável dos recursos humanos em Lisboa.",
+      "dialogue": [
+        {
+          "speaker": "Recrutadora",
+          "original": "Pode falar-me um pouco da sua experiência profissional?",
+          "latin": "ˈpɔdɨ fɐˈlaɾmɨ ũ ˈpoku dɐ ˈsuɐ ɨʃpɨɾiˈẽsjɐ pɾufisiuˈnal",
+          "fr": "Pouvez-vous me parler un peu de votre expérience professionnelle ?"
+        },
+        {
+          "speaker": "Candidata",
+          "original": "Trabalhei durante cinco anos numa empresa de comunicação, onde coordenava uma pequena equipa.",
+          "latin": "tɾɐbɐˈʎej duˈɾɐ̃tɨ ˈsĩku ˈɐnuʃ ˈnumɐ ẽˈpɾezɐ dɨ kumunikɐˈsɐ̃w̃, õdɨ kuɔɾdɨˈnavɐ ˈumɐ pɨˈkenɐ ɨˈkipɐ",
+          "fr": "J’ai travaillé pendant cinq ans dans une entreprise de communication, où je coordonnais une petite équipe."
+        },
+        {
+          "speaker": "Recrutadora",
+          "original": "E porque decidiu procurar uma nova oportunidade?",
+          "latin": "i puɾˈke dɨsiˈdiw pɾukuˈɾaɾ ˈumɐ ˈnɔvɐ ɔpuɾtuniˈdadɨ",
+          "fr": "Et pourquoi avez-vous décidé de chercher une nouvelle opportunité ?"
+        },
+        {
+          "speaker": "Candidata",
+          "original": "Gostava de assumir mais responsabilidades e de participar em projetos internacionais.",
+          "latin": "ɡuʃˈtavɐ dɨ ɐsuˈmiɾ majʃ ʁɨʃpõsɐbiliˈdadɨʃ i dɨ pɐɾtisiˈpaɾ ẽ pɾuˈʒɛtuʃ ĩtɨɾnɐsiuˈnajʃ",
+          "fr": "J’aimerais assumer davantage de responsabilités et participer à des projets internationaux."
+        },
+        {
+          "speaker": "Recrutadora",
+          "original": "É importante que a pessoa escolhida saiba trabalhar em equipa.",
+          "latin": "ɛ ĩpuɾˈtɐ̃tɨ kɨ ɐ pɨˈsoɐ ɨʃkuˈʎidɐ ˈsajbɐ tɾɐbɐˈʎaɾ ẽ ɨˈkipɐ",
+          "fr": "Il est important que la personne choisie sache travailler en équipe."
+        },
+        {
+          "speaker": "Candidata",
+          "original": "É uma das minhas principais qualidades. Também me adapto facilmente a novas situações.",
+          "latin": "ɛ ˈumɐ dɐʃ ˈmiɲɐʃ pɾĩsiˈpajʃ kwɐliˈdadɨʃ. tɐ̃ˈbẽ mɨ ɐˈdaptu fɐsiˈlmẽtɨ ɐ ˈnɔvɐʃ sitwɐˈsõj̃ʃ",
+          "fr": "C’est l’une de mes principales qualités. Je m’adapte aussi facilement aux nouvelles situations."
+        },
+        {
+          "speaker": "Recrutadora",
+          "original": "Consegue dar-me um exemplo de um problema que tenha resolvido?",
+          "latin": "kõˈsɛɡɨ ˈdaɾmɨ ũ ẽˈzẽplu dɨ ũ pɾuˈblemɐ kɨ ˈtɐ̃jɐ ʁɨzuɫˈvidu",
+          "fr": "Pouvez-vous me donner un exemple de problème que vous ayez résolu ?"
+        },
+        {
+          "speaker": "Candidata",
+          "original": "Claro. Um cliente estava insatisfeito com o prazo, por isso reorganizei as tarefas e conseguimos entregar a tempo.",
+          "latin": "ˈklaɾu. ũ kliˈẽtɨ ɨʃˈtavɐ ĩsɐtiʃˈfejtu kõ u ˈpɾazu, puɾ ˈisu ʁɨɔɾɡɐniˈzej ɐʃ ˈtaɾɨfɐʃ i kõsɨˈɡimuʃ ẽtɾɨˈɡaɾ ɐ ˈtẽpu",
+          "fr": "Bien sûr. Un client était mécontent du délai, alors j’ai réorganisé les tâches et nous avons réussi à livrer à temps."
+        },
+        {
+          "speaker": "Recrutadora",
+          "original": "Muito bem. Caso avance para a próxima fase, entraremos em contacto na próxima semana.",
+          "latin": "ˈmũjtu ˈbẽ. ˈkazu ɐˈvɐ̃sɨ pɐɾɐ ɐ ˈpɾɔsimɐ ˈfazɨ, ẽtɾɐˈɾẽmuʃ ẽ kõˈtaktu nɐ ˈpɾɔsimɐ ʃɨˈmɐnɐ",
+          "fr": "Très bien. Si vous passez à l’étape suivante, nous vous contacterons la semaine prochaine."
+        },
+        {
+          "speaker": "Candidata",
+          "original": "Agradeço a oportunidade e fico a aguardar o vosso contacto.",
+          "latin": "ɐɡɾɐˈdɛsu ɐ ɔpuɾtuniˈdadɨ i ˈfiku ɐ ɐɡwɐɾˈdaɾ u ˈvosu kõˈtaktu",
+          "fr": "Je vous remercie pour cette opportunité et reste dans l’attente de votre réponse."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "L’imparfait pour décrire une fonction passée",
+          "example": "Coordenava uma pequena equipa.",
+          "explanation": "L’imparfait (coordenava) décrit une activité habituelle ou une fonction exercée pendant une période passée."
+        },
+        {
+          "title": "Exprimer un souhait avec gostava de",
+          "example": "Gostava de assumir mais responsabilidades.",
+          "explanation": "Gostava de + infinitif permet d’exprimer un souhait de façon modérée et professionnelle."
+        },
+        {
+          "title": "Le subjonctif après une appréciation",
+          "example": "É importante que… saiba trabalhar.",
+          "explanation": "Une expression d’évaluation comme é importante que appelle le subjonctif : saiba (saber)."
+        },
+        {
+          "title": "La relative avec un antécédent indéfini",
+          "example": "Um problema que tenha resolvido.",
+          "explanation": "Après un antécédent non spécifique, le subjonctif composé tenha resolvido est fréquent."
+        },
+        {
+          "title": "La condition avec caso",
+          "example": "Caso avance para a próxima fase…",
+          "explanation": "Caso signifie « au cas où / si » et est suivi du subjonctif présent : avance."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "a experiência profissional",
+          "latin": "",
+          "meaning": "l’expérience professionnelle",
+          "kind": "expression"
+        },
+        {
+          "term": "a equipa",
+          "latin": "",
+          "meaning": "l’équipe",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "assumir",
+          "latin": "",
+          "meaning": "assumer, prendre en charge",
+          "kind": "verbe"
+        },
+        {
+          "term": "a responsabilidade",
+          "latin": "",
+          "meaning": "la responsabilité",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "adaptar-se",
+          "latin": "",
+          "meaning": "s’adapter",
+          "kind": "verbe pronominal"
+        },
+        {
+          "term": "insatisfeito",
+          "latin": "",
+          "meaning": "mécontent",
+          "kind": "adjectif"
+        },
+        {
+          "term": "o prazo",
+          "latin": "",
+          "meaning": "le délai",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "a tarefa",
+          "latin": "",
+          "meaning": "la tâche",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "entregar a tempo",
+          "latin": "",
+          "meaning": "livrer à temps",
+          "kind": "expression"
+        },
+        {
+          "term": "aguardar",
+          "latin": "",
+          "meaning": "attendre",
+          "kind": "verbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle forme décrit une activité habituelle dans le passé ?",
+          "options": [
+            "coordenei",
+            "coordenava",
+            "coordenarei"
+          ],
+          "accepted": [
+            "coordenava"
+          ],
+          "explanation": "L’imparfait décrit une fonction exercée dans la durée."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Il est important que la personne sache… » : É importante que a pessoa ___.",
+          "prompt": "",
+          "accepted": [
+            "saiba"
+          ],
+          "solution": "saiba",
+          "explanation": "saiba"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le délai » en portugais.",
+          "prompt": "",
+          "accepted": [
+            "o prazo"
+          ],
+          "solution": "o prazo",
+          "explanation": "o prazo"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle conjonction introduit une condition et demande le subjonctif ?",
+          "options": [
+            "porque",
+            "caso",
+            "embora"
+          ],
+          "accepted": [
+            "caso"
+          ],
+          "explanation": "Caso est suivi du subjonctif."
+        }
+      ]
+    },
+    "3": {
+      "title": "Marcar uma consulta médica",
+      "setting": "Um paciente telefona para uma clínica em Coimbra.",
+      "dialogue": [
+        {
+          "speaker": "Rececionista",
+          "original": "Clínica de São Miguel, bom dia. Em que posso ajudar?",
+          "latin": "ˈklinikɐ dɨ sɐ̃w miˈɡɛɫ, bõ ˈdiɐ. ẽ kɨ ˈpɔsu ɐʒuˈdaɾ",
+          "fr": "Clinique São Miguel, bonjour. Que puis-je faire pour vous ?"
+        },
+        {
+          "speaker": "Paciente",
+          "original": "Gostaria de marcar uma consulta porque tenho tido dores de cabeça com frequência.",
+          "latin": "ɡuʃtɐˈɾiɐ dɨ mɐɾˈkaɾ ˈumɐ kõˈsultɐ puɾˈke ˈtẽɲu ˈtidu ˈdoɾɨʃ dɨ kɐˈbɛsɐ kõ fɾɨˈkwẽsjɐ",
+          "fr": "Je voudrais prendre rendez-vous parce que j’ai souvent des maux de tête."
+        },
+        {
+          "speaker": "Rececionista",
+          "original": "Tem preferência por algum médico ou por um determinado horário?",
+          "latin": "tẽ pɾɨfɨˈɾẽsjɐ puɾ ɐɫˈɡũ ˈmɛdiku u puɾ ũ dɨtɨɾmiˈnadu ɔˈɾaɾiu",
+          "fr": "Avez-vous une préférence pour un médecin ou un horaire particulier ?"
+        },
+        {
+          "speaker": "Paciente",
+          "original": "Se possível, preferia uma consulta ao fim da tarde, depois do trabalho.",
+          "latin": "sɨ puˈsivɨɫ, pɾɨfɨˈɾiɐ ˈumɐ kõˈsultɐ aw fĩ dɐ ˈtaɾdɨ, dɨˈpojʃ du tɾɐˈbaʎu",
+          "fr": "Si possible, je préférerais un rendez-vous en fin d’après-midi, après le travail."
+        },
+        {
+          "speaker": "Rececionista",
+          "original": "Temos uma vaga na quinta-feira às dezassete e trinta.",
+          "latin": "ˈtẽmuʃ ˈumɐ ˈvaɡɐ nɐ ˈkĩtɐ ˈfejɾɐ ɐʃ dɨzɐˈsɛtɨ i ˈtɾĩtɐ",
+          "fr": "Nous avons un créneau jeudi à dix-sept heures trente."
+        },
+        {
+          "speaker": "Paciente",
+          "original": "Nesse dia não consigo. Haveria alguma possibilidade na sexta-feira?",
+          "latin": "ˈnɛsɨ ˈdiɐ nɐ̃w̃ kõˈsiɡu. ɐvɨˈɾiɐ ɐɫˈɡumɐ pusibɨliˈdadɨ nɐ ˈsɛʃtɐ ˈfejɾɐ",
+          "fr": "Ce jour-là, je ne peux pas. Y aurait-il une possibilité vendredi ?"
+        },
+        {
+          "speaker": "Rececionista",
+          "original": "Vou verificar. Há uma desistência às dezoito horas.",
+          "latin": "vo vɨɾɨfiˈkaɾ. a ˈumɐ dɨziʃˈtẽsjɐ ɐʃ dɨˈzojtu ˈɔɾɐʃ",
+          "fr": "Je vais vérifier. Il y a un désistement à dix-huit heures."
+        },
+        {
+          "speaker": "Paciente",
+          "original": "Ótimo. Devo levar os resultados das análises que fiz no mês passado?",
+          "latin": "ˈɔtimu. ˈdɛvu lɨˈvaɾ uʃ ʁɨzɨɫˈtaduʃ dɐʃ ɐˈnalizɨʃ kɨ ˈfiʃ nu ˈmeʃ pɐˈsadu",
+          "fr": "Parfait. Dois-je apporter les résultats des analyses que j’ai faites le mois dernier ?"
+        },
+        {
+          "speaker": "Rececionista",
+          "original": "Sim, é melhor que traga tudo o que tiver, incluindo a lista dos medicamentos que toma.",
+          "latin": "sĩ, ɛ mɨˈʎɔɾ kɨ ˈtɾaɡɐ ˈtudu u kɨ tiˈveɾ, ĩkluˈĩdu ɐ ˈliʃtɐ duʃ mɨdikɐˈmẽtuʃ kɨ ˈtomɐ",
+          "fr": "Oui, il vaut mieux que vous apportiez tout ce que vous avez, y compris la liste des médicaments que vous prenez."
+        },
+        {
+          "speaker": "Paciente",
+          "original": "Muito obrigado. Até sexta-feira, então.",
+          "latin": "ˈmũjtu oˈbɾiɡadu. ɐˈtɛ ˈsɛʃtɐ ˈfejɾɐ, ẽˈtɐ̃w̃",
+          "fr": "Merci beaucoup. À vendredi, alors."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le passé composé avec ter + participe",
+          "example": "Tenho tido dores de cabeça.",
+          "explanation": "Tenho tido est le pretérito perfeito composto : il exprime une répétition ou une situation qui se prolonge jusqu’au présent."
+        },
+        {
+          "title": "Exprimer une préférence avec preferia",
+          "example": "Preferia uma consulta ao fim da tarde.",
+          "explanation": "L’imparfait de preferir adoucit une préférence : « je préférerais »."
+        },
+        {
+          "title": "Le conditionnel pour une demande polie",
+          "example": "Haveria alguma possibilidade…?",
+          "explanation": "Haveria est le conditionnel de haver. Il rend la question plus courtoise."
+        },
+        {
+          "title": "Le subjonctif après é melhor que",
+          "example": "É melhor que traga tudo…",
+          "explanation": "Une recommandation introduite par é melhor que est suivie du subjonctif : traga."
+        },
+        {
+          "title": "Le relatif neutre o que",
+          "example": "Tudo o que tiver.",
+          "explanation": "O que signifie « ce que ». Il reprend une idée générale et peut être suivi du subjonctif selon le contexte."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "marcar uma consulta",
+          "latin": "",
+          "meaning": "prendre rendez-vous",
+          "kind": "expression"
+        },
+        {
+          "term": "a dor de cabeça",
+          "latin": "",
+          "meaning": "le mal de tête",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "com frequência",
+          "latin": "",
+          "meaning": "fréquemment",
+          "kind": "expression"
+        },
+        {
+          "term": "o horário",
+          "latin": "",
+          "meaning": "l’horaire",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "ao fim da tarde",
+          "latin": "",
+          "meaning": "en fin d’après-midi",
+          "kind": "expression"
+        },
+        {
+          "term": "a vaga",
+          "latin": "",
+          "meaning": "le créneau disponible",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "a desistência",
+          "latin": "",
+          "meaning": "le désistement",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "os resultados",
+          "latin": "",
+          "meaning": "les résultats",
+          "kind": "nom masculin pluriel"
+        },
+        {
+          "term": "as análises",
+          "latin": "",
+          "meaning": "les analyses",
+          "kind": "nom féminin pluriel"
+        },
+        {
+          "term": "trazer",
+          "latin": "",
+          "meaning": "apporter",
+          "kind": "verbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle forme exprime une préférence atténuée ?",
+          "options": [
+            "prefiro",
+            "preferia",
+            "preferirei"
+          ],
+          "accepted": [
+            "preferia"
+          ],
+          "explanation": "Preferia adoucit la demande."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Il vaut mieux que vous apportiez… » : É melhor que ___ tudo.",
+          "prompt": "",
+          "accepted": [
+            "traga"
+          ],
+          "solution": "traga",
+          "explanation": "traga"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « prendre rendez-vous ».",
+          "prompt": "",
+          "accepted": [
+            "marcar uma consulta"
+          ],
+          "solution": "marcar uma consulta",
+          "explanation": "marcar uma consulta"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle forme est le conditionnel de haver ?",
+          "options": [
+            "houve",
+            "haveria",
+            "haverá"
+          ],
+          "accepted": [
+            "haveria"
+          ],
+          "explanation": "Haveria est le conditionnel de haver."
+        }
+      ]
+    },
+    "4": {
+      "title": "Resolver um problema durante a viagem",
+      "setting": "Uma passageira pede ajuda na estação de comboios de Faro.",
+      "dialogue": [
+        {
+          "speaker": "Passageira",
+          "original": "Desculpe, o comboio para Lisboa foi suprimido e não sei como continuar a viagem.",
+          "latin": "dɨʃˈkuɫpɨ, u kõˈboj̃u pɐɾɐ liʒˈboɐ foj supɾiˈmidu i nɐ̃w̃ ˈsej ˈkɔmu kõtinuˈaɾ ɐ viˈaʒẽj̃",
+          "fr": "Excusez-moi, le train pour Lisbonne a été supprimé et je ne sais pas comment poursuivre le voyage."
+        },
+        {
+          "speaker": "Funcionário",
+          "original": "Lamento o incómodo. Houve uma avaria na linha perto de Tunes.",
+          "latin": "lɐˈmẽtu u ĩˈkõmudu. ˈovɨ ˈumɐ ɐˈvaɾiɐ nɐ ˈliɲɐ ˈpɛɾtu dɨ ˈtunɨʃ",
+          "fr": "Je suis désolé pour le désagrément. Il y a eu une panne sur la ligne près de Tunes."
+        },
+        {
+          "speaker": "Passageira",
+          "original": "Há algum autocarro de substituição ou tenho de esperar pelo próximo comboio?",
+          "latin": "a ɐɫˈɡũ awtukˈkaɾu dɨ sɐ̃bʃtituˈisɐ̃w̃ u ˈtẽɲu dɨ ɨʃpɨˈɾaɾ pɨlu ˈpɾɔsimu kõˈboj̃u",
+          "fr": "Y a-t-il un car de remplacement ou dois-je attendre le prochain train ?"
+        },
+        {
+          "speaker": "Funcionário",
+          "original": "Está previsto um autocarro dentro de vinte minutos, mas ainda estamos à espera de confirmação.",
+          "latin": "ɨʃˈta pɾɨˈviʃtu ũ awtukˈkaɾu ˈdẽtɾu dɨ ˈvĩtɨ miˈn utuʃ, maʃ ɐˈĩdɐ ɨʃˈtɐ̃muʃ ɐ ɨʃˈpɛɾɐ dɨ kõfiɾmɐˈsɐ̃w̃",
+          "fr": "Un car est prévu dans vingt minutes, mais nous attendons encore une confirmation."
+        },
+        {
+          "speaker": "Passageira",
+          "original": "Se eu apanhar esse autocarro, chego a Lisboa a tempo de apanhar o voo?",
+          "latin": "sɨ ew ɐpɐˈɲaɾ ˈɛsɨ awtukˈkaɾu, ˈʃeɡu ɐ liʒˈboɐ ɐ ˈtẽpu dɨ ɐpɐˈɲaɾ u ˈvo",
+          "fr": "Si je prends ce car, arriverai-je à Lisbonne à temps pour prendre mon vol ?"
+        },
+        {
+          "speaker": "Funcionário",
+          "original": "É difícil garantir, porque o trânsito pode estar condicionado à entrada da cidade.",
+          "latin": "ɛ diˈfisɨɫ ɡɐɾɐ̃ˈtiɾ, puɾˈke u ˈtɾɐ̃zitu ˈpɔdɨ ɨʃˈtaɾ kõdisjuˈnadu ɐ ẽˈtɾadɐ dɐ siˈdadɨ",
+          "fr": "C’est difficile à garantir, car la circulation peut être perturbée à l’entrée de la ville."
+        },
+        {
+          "speaker": "Passageira",
+          "original": "Nesse caso, gostaria de receber uma declaração do atraso para apresentar à companhia aérea.",
+          "latin": "ˈnɛsɨ ˈkazu, ɡuʃtɐˈɾiɐ dɨ ʁɨsɨˈbeɾ ˈumɐ dɨklɐɾɐˈsɐ̃w̃ du ɐˈtɾazu pɐɾɐ ɐpɾɨzẽˈtaɾ ɐ kõpɐˈɲiɐ ɐˈɛɾɐ",
+          "fr": "Dans ce cas, je voudrais recevoir une attestation de retard à présenter à la compagnie aérienne."
+        },
+        {
+          "speaker": "Funcionário",
+          "original": "Claro. Posso emitir o documento assim que o atraso estiver confirmado.",
+          "latin": "ˈklaɾu. ˈpɔsu ɨmiˈtiɾ u dokuˈmẽtu ɐˈsĩ kɨ u ɐˈtɾazu ɨʃtiˈveɾ kõfiɾˈmadu",
+          "fr": "Bien sûr. Je peux émettre le document dès que le retard sera confirmé."
+        },
+        {
+          "speaker": "Passageira",
+          "original": "Agradeço. Pode também dizer-me onde devo apanhar o autocarro?",
+          "latin": "ɐɡɾɐˈdɛsu. ˈpɔdɨ tɐ̃ˈbẽ dɨˈzeɾmɨ ˈõdɨ ˈdɛvu ɐpɐˈɲaɾ u awtukˈkaɾu",
+          "fr": "Merci. Pouvez-vous aussi me dire où je dois prendre le car ?"
+        },
+        {
+          "speaker": "Funcionário",
+          "original": "Na saída principal, junto à praça de táxis. Vou indicar-lhe o caminho no mapa.",
+          "latin": "nɐ sɐˈidɐ pɾĩsiˈpaɫ, ˈʒũtu ɐ ˈpɾasɐ dɨ ˈtaksis. vo ĩdikɐɾʎɨ u kɐˈmiɲu nu ˈmapɐ",
+          "fr": "À la sortie principale, près de la station de taxis. Je vais vous indiquer le chemin sur le plan."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le passif avec ser + participe passé",
+          "example": "O comboio foi suprimido.",
+          "explanation": "Le passif se forme avec ser conjugué + participe passé. Foi suprimido signifie « a été supprimé »."
+        },
+        {
+          "title": "Exprimer une existence avec há",
+          "example": "Há algum autocarro de substituição?",
+          "explanation": "Há est la forme impersonnelle de haver au présent et signifie « il y a »."
+        },
+        {
+          "title": "La condition future avec se",
+          "example": "Se eu apanhar esse autocarro…",
+          "explanation": "Après se dans une hypothèse future, on emploie le futur du subjonctif : apanhar."
+        },
+        {
+          "title": "Exprimer une demande polie avec gostaria de",
+          "example": "Gostaria de receber uma declaração.",
+          "explanation": "Gostaria de + infinitif est une formule polie signifiant « je souhaiterais »."
+        },
+        {
+          "title": "Le futur du subjonctif avec assim que",
+          "example": "Assim que o atraso estiver confirmado.",
+          "explanation": "Assim que (« dès que ») suivi d’un événement futur appelle le futur du subjonctif : estiver."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "o comboio",
+          "latin": "",
+          "meaning": "le train",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "ser suprimido",
+          "latin": "",
+          "meaning": "être supprimé",
+          "kind": "expression"
+        },
+        {
+          "term": "a avaria",
+          "latin": "",
+          "meaning": "la panne",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "o autocarro de substituição",
+          "latin": "",
+          "meaning": "le car de remplacement",
+          "kind": "expression"
+        },
+        {
+          "term": "a confirmação",
+          "latin": "",
+          "meaning": "la confirmation",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "o trânsito",
+          "latin": "",
+          "meaning": "la circulation",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "condicionado",
+          "latin": "",
+          "meaning": "perturbé, soumis à des restrictions",
+          "kind": "adjectif"
+        },
+        {
+          "term": "a declaração",
+          "latin": "",
+          "meaning": "l’attestation, la déclaration",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "o atraso",
+          "latin": "",
+          "meaning": "le retard",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "a praça de táxis",
+          "latin": "",
+          "meaning": "la station de taxis",
+          "kind": "expression"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle forme signifie « a été supprimé » ?",
+          "options": [
+            "foi suprimido",
+            "está a suprimir",
+            "será suprimido"
+          ],
+          "accepted": [
+            "foi suprimido"
+          ],
+          "explanation": "Foi suprimido est le passif au passé."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « dès que le retard sera confirmé » : assim que o atraso ___ confirmado.",
+          "prompt": "",
+          "accepted": [
+            "estiver"
+          ],
+          "solution": "estiver",
+          "explanation": "estiver"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le car de remplacement ».",
+          "prompt": "",
+          "accepted": [
+            "o autocarro de substituição"
+          ],
+          "solution": "o autocarro de substituição",
+          "explanation": "o autocarro de substituição"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle formule exprime une demande polie ?",
+          "options": [
+            "Quero já!",
+            "Gostaria de receber…",
+            "Dá-me…"
+          ],
+          "accepted": [
+            "Gostaria de receber…"
+          ],
+          "explanation": "Gostaria de est une formule courtoise."
+        }
+      ]
+    },
+    "5": {
+      "title": "Discutir hábitos mais sustentáveis",
+      "setting": "Dois colegas conversam sobre mudanças no dia a dia.",
+      "dialogue": [
+        {
+          "speaker": "Marta",
+          "original": "Tenho tentado reduzir o desperdício, mas nem sempre é fácil.",
+          "latin": "tẽɲu tẽˈtadu ʁɨduˈziɾ u dɨʃpɨɾˈdisju, maʃ nẽj̃ ˈsẽpɾɨ ɛ ˈfasil",
+          "fr": "J’essaie de réduire le gaspillage, mais ce n’est pas toujours facile."
+        },
+        {
+          "speaker": "Tiago",
+          "original": "O que é que tens feito para produzir menos lixo?",
+          "latin": "u kɨ ɛ kɨ tẽʃ ˈfejtu pɐɾɐ pɾuduˈziɾ ˈmẽnuʃ ˈliʃu",
+          "fr": "Qu’as-tu fait pour produire moins de déchets ?"
+        },
+        {
+          "speaker": "Marta",
+          "original": "Levo sacos reutilizáveis e compro produtos a granel sempre que posso.",
+          "latin": "ˈlɛvu ˈsakuʃ ʁɨutɨliˈzavɨjʃ i ˈkõpɾu pɾuˈdutuʃ ɐ ɡɾɐˈnɛɫ ˈsẽpɾɨ kɨ ˈpɔsu",
+          "fr": "J’emporte des sacs réutilisables et j’achète des produits en vrac dès que je peux."
+        },
+        {
+          "speaker": "Tiago",
+          "original": "Também comecei a ir trabalhar de bicicleta, embora demore um pouco mais.",
+          "latin": "tɐ̃ˈbẽ kuˈmɛsej ɐ iɾ tɾɐbɐˈʎaɾ dɨ bisɨˈklɛtɐ, ẽˈboɾɐ dɨˈmɔɾɨ ũ ˈpoku majʃ",
+          "fr": "J’ai aussi commencé à aller travailler à vélo, même si cela prend un peu plus de temps."
+        },
+        {
+          "speaker": "Marta",
+          "original": "É importante que as empresas facilitem as escolhas sustentáveis.",
+          "latin": "ɛ ĩpuɾˈtɐ̃tɨ kɨ ɐʃ ẽˈpɾezɐʃ fɐsiˈlitẽj̃ ɐʃ ɨʃˈkɔʎɐʃ ʃuʃtẽˈtavɨjʃ",
+          "fr": "Il est important que les entreprises facilitent les choix durables."
+        },
+        {
+          "speaker": "Tiago",
+          "original": "Sem dúvida. Se houvesse mais transportes públicos à noite, deixava o carro em casa.",
+          "latin": "sẽ ˈduvidɐ. sɨ oˈvɛsɨ majʃ tɾɐ̃ʃˈpɔɾtɨʃ ˈpublikuʃ ɐ ˈnojtɨ, dɨˈʃavɐ u ˈkaʁu ẽ ˈkazɐ",
+          "fr": "Sans aucun doute. S’il y avait davantage de transports publics la nuit, je laisserais la voiture à la maison."
+        },
+        {
+          "speaker": "Marta",
+          "original": "Acho que as pequenas mudanças também fazem diferença, desde que sejam mantidas ao longo do tempo.",
+          "latin": "ˈaʃu kɨ ɐʃ pɨˈkenɐʃ muˈdɐ̃sɐʃ tɐ̃ˈbẽ ˈfazẽj̃ dɨfɨˈɾẽsɐ, ˈdẽʒdɨ kɨ ˈsɛʒɐ̃w̃ mɐ̃ˈtidɐʃ aw ˈlõɡu du ˈtẽpu",
+          "fr": "Je pense que les petits changements font aussi la différence, à condition d’être maintenus dans la durée."
+        },
+        {
+          "speaker": "Tiago",
+          "original": "Tens razão. Não adianta mudar tudo durante uma semana e depois voltar aos velhos hábitos.",
+          "latin": "tẽʃ ʁɐˈzɐ̃w̃. nɐ̃w̃ ɐdiˈɐ̃tɐ muˈdaɾ ˈtudu duˈɾɐ̃tɨ ˈumɐ ʃɨˈmɐnɐ i dɨˈpojʃ vulˈtaɾ awʃ ˈvɛʎuʃ ˈabituʃ",
+          "fr": "Tu as raison. Cela ne sert à rien de tout changer pendant une semaine puis de revenir aux vieilles habitudes."
+        },
+        {
+          "speaker": "Marta",
+          "original": "Podíamos organizar uma troca de roupa no bairro para dar uma segunda vida às peças.",
+          "latin": "puˈdiɐmuʃ ɔɾɡɐniˈzaɾ ˈumɐ ˈtɾɔkɐ dɨ ˈʁowpɐ nu ˈbajʁu pɐɾɐ daɾ ˈumɐ sɨˈɡũdɐ ˈvidɐ ɐʃ ˈpɛsɐʃ",
+          "fr": "Nous pourrions organiser un échange de vêtements dans le quartier pour donner une seconde vie aux pièces."
+        },
+        {
+          "speaker": "Tiago",
+          "original": "Gosto da ideia. Vou falar com a associação de moradores para ver se querem participar.",
+          "latin": "ˈɡɔʃtu dɐ iˈdɛjɐ. vo fɐˈlaɾ kõ ɐ ɐsɔsjɐˈsɐ̃w̃ dɨ muɾɐˈdoɾɨʃ pɐɾɐ veɾ sɨ ˈkɛɾẽj̃ pɐɾtisiˈpaɾ",
+          "fr": "J’aime bien l’idée. Je vais parler avec l’association des habitants pour voir si elle souhaite participer."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le pretérito perfeito composto",
+          "example": "Tenho tentado reduzir o desperdício.",
+          "explanation": "Ter au présent + participe passé exprime une action répétée ou une tendance commencée dans le passé et encore actuelle."
+        },
+        {
+          "title": "La concession avec embora + subjonctif",
+          "example": "Embora demore um pouco mais.",
+          "explanation": "Embora signifie « bien que / même si » et est suivi du subjonctif : demore."
+        },
+        {
+          "title": "L’hypothèse irréelle avec se + imparfait du subjonctif",
+          "example": "Se houvesse mais transportes…",
+          "explanation": "Pour une hypothèse peu probable ou imaginaire, se est suivi de l’imparfait du subjonctif : houvesse."
+        },
+        {
+          "title": "La conséquence avec le conditionnel",
+          "example": "Deixava o carro em casa.",
+          "explanation": "Dans cette structure hypothétique, le conditionnel (deixaria) exprime la conséquence. Deixava est ici une variante familière ; la forme plus explicite est deixaria."
+        },
+        {
+          "title": "La condition avec desde que",
+          "example": "Desde que sejam mantidas…",
+          "explanation": "Desde que signifie « à condition que ». Il est suivi du subjonctif : sejam."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "o desperdício",
+          "latin": "",
+          "meaning": "le gaspillage",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "reutilizável",
+          "latin": "",
+          "meaning": "réutilisable",
+          "kind": "adjectif"
+        },
+        {
+          "term": "a granel",
+          "latin": "",
+          "meaning": "en vrac",
+          "kind": "expression"
+        },
+        {
+          "term": "sustentável",
+          "latin": "",
+          "meaning": "durable",
+          "kind": "adjectif"
+        },
+        {
+          "term": "o transporte público",
+          "latin": "",
+          "meaning": "le transport en commun",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "fazer diferença",
+          "latin": "",
+          "meaning": "faire la différence",
+          "kind": "expression"
+        },
+        {
+          "term": "não adianta",
+          "latin": "",
+          "meaning": "cela ne sert à rien",
+          "kind": "expression"
+        },
+        {
+          "term": "a troca de roupa",
+          "latin": "",
+          "meaning": "l’échange de vêtements",
+          "kind": "expression"
+        },
+        {
+          "term": "a associação de moradores",
+          "latin": "",
+          "meaning": "l’association des habitants",
+          "kind": "expression"
+        },
+        {
+          "term": "o hábito",
+          "latin": "",
+          "meaning": "l’habitude",
+          "kind": "nom masculin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle conjonction introduit une concession et demande le subjonctif ?",
+          "options": [
+            "embora",
+            "porque",
+            "quando"
+          ],
+          "accepted": [
+            "embora"
+          ],
+          "explanation": "Embora est suivi du subjonctif."
+        },
+        {
+          "type": "text",
+          "question": "Complétez l’hypothèse : « S’il y avait davantage de transports… » : Se ___ mais transportes…",
+          "prompt": "",
+          "accepted": [
+            "houvesse"
+          ],
+          "solution": "houvesse",
+          "explanation": "houvesse"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « en vrac ».",
+          "prompt": "",
+          "accepted": [
+            "a granel"
+          ],
+          "solution": "a granel",
+          "explanation": "a granel"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie não adianta ?",
+          "options": [
+            "cela ne sert à rien",
+            "cela coûte cher",
+            "cela dépend"
+          ],
+          "accepted": [
+            "cela ne sert à rien"
+          ],
+          "explanation": "Não adianta exprime l’absence d’utilité."
+        }
+      ]
+    }
+  }
+},
  greek: {
   "A2": {
     "1": {
