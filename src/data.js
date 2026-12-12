@@ -8,7 +8,7 @@ export const languages = [
  {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
- {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
+ {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2','C1'],native:'עברית'},
  {id:'italian',name:'Italien',levels:['A2','B1','B2','C1'],native:'Italiano'},
  {id:'japanese',name:'Japonais',levels:['A0','A1'],native:'日本語'},
  {id:'dutch',name:'Néerlandais',levels:['A1','A2','B1','B2'],native:'Nederlands'},
@@ -10255,8 +10255,1024 @@ export const lessonContent = {
          }
        ]
      }
+   },
+   C1: {
+     "1": {
+       "title": "La transition énergétique",
+       "setting": "Une ingénieure présente un projet solaire à un élu local.",
+       "dialogue": [
+         {
+           "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
+           "original": "כְּדֵי לְהַפְחִית אֶת הַתְּלוּת בְּדֶלֶקִים מְאוּבָּנִים, אֲנַחְנוּ מַצִּיעִים לְהַרְחִיב אֶת הַשִּׁמּוּשׁ בְּאֶנֶרְגְּיָה סוֹלָרִית.",
+           "latin": "Kedei le-hafḥit et ha-tlut be-dlakim me'ubanim, anaḥnu matsiyim le-harḥiv et ha-sh be-energia solarit.",
+           "fr": "Pour réduire la dépendance aux combustibles fossiles, nous proposons d’élargir le recours à l’énergie solaire."
+         },
+         {
+           "speaker": "חָבֵר הַמּוֹעָצָה",
+           "original": "הַכִּוּוּן חָשׁוּב, אֲבָל מֵאֵיפֹה יַגִּיעַ הַמִּימוּן לַתַּשְׁתִּית?",
+           "latin": "Ha-kivun ḥashuv, aval me-eifo yagia ha-mimun la-tashtit?",
+           "fr": "L’orientation est importante, mais d’où viendra le financement des infrastructures ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
+           "original": "אִם נְשַׁלֵּב הַשְׁקָעָה צִבּוּרִית וְהוֹן פְּרָטִי, נוּכַל לְהַתְחִיל בְּמִבְנֵי הַצִּיבּוּר.",
+           "latin": "Im neshalev hashka'a tsiburit ve-hon prati, nukhal lehatḥil be-mivnei ha-tsibur.",
+           "fr": "Si nous combinons investissement public et capitaux privés, nous pourrons commencer par les bâtiments publics."
+         },
+         {
+           "speaker": "חָבֵר הַמּוֹעָצָה",
+           "original": "וּמָה יִקְרֶה בְּיָמִים מְעוּנָנִים, כְּשֶׁהַתְּפוּקָה יוֹרֶדֶת?",
+           "latin": "U-ma yikre be-yamim me'unanim, kshe-ha-tfuka yoredet?",
+           "fr": "Et que se passera-t-il les jours nuageux, lorsque la production baisse ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
+           "original": "הַמַּעֲרֶכֶת תְּחֻבַּר לָרֶשֶׁת, וְנִבְחַן גַּם אֶפְשָׁרוּת לַאֲגִירַת חַשְׁמַל.",
+           "latin": "Ha-ma'arekhet teḥubar la-reshet, ve-nivḥan gam efsharut le-agirat ḥashmal.",
+           "fr": "Le système sera relié au réseau et nous étudierons aussi le stockage de l’électricité."
+         },
+         {
+           "speaker": "חָבֵר הַמּוֹעָצָה",
+           "original": "אֲנִי מְבַקֵּשׁ שֶׁתִּכְלְלוּ בַּתַּכְנִית גַּם אֶת הַשְׁפָּעָתָהּ עַל הַנּוֹף.",
+           "latin": "Ani mevakesh she-tikhlelu ba-takhит gam et hashpa'ata al ha-nof.",
+           "fr": "Je demande que vous incluiez aussi son impact sur le paysage."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
+           "original": "כְּמוּבָן. לְפִי הַסֶּקֶר הָרִאשׁוֹנִי, רוֹב הַתּוֹשָׁבִים תּוֹמְכִים בַּמַּעֲבָר.",
+           "latin": "Kemuvan. Le-fi ha-seker ha-rishoni, rov ha-toshavim tomkhim ba-ma'avar.",
+           "fr": "Bien sûr. Selon l’enquête préliminaire, la majorité des habitants soutient la transition."
+         },
+         {
+           "speaker": "חָבֵר הַמּוֹעָצָה",
+           "original": "הַאִם הַתְּמִיכָה הַזֹּאת נִשְׁמֶרֶת גַּם כְּשֶׁמְּדַבְּרִים עַל הַמְּחִיר?",
+           "latin": "Ha-im ha-tmikha ha-zot nishmeret gam kshe-medabrim al ha-meḥir?",
+           "fr": "Ce soutien se maintient-il aussi lorsqu’on parle du coût ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
+           "original": "הִיא פוֹחֶתֶת מְעַט, לָכֵן נְפַרְסֵם אֶת הַנְּתוּנִים בְּשׁוֹקֵף.",
+           "latin": "Hi poḥetet me'at, lakhen nefarsem et ha-netunim be-shokef.",
+           "fr": "Il diminue un peu ; nous publierons donc les données en toute transparence."
+         },
+         {
+           "speaker": "חָבֵר הַמּוֹעָצָה",
+           "original": "אִם כָּךְ, אֲנִי מוּכָן לִתְמוֹךְ בְּפִיילוֹט מְדֻרָג וּבְבְדִיקָה שְׁנָתִית.",
+           "latin": "Im kakh, ani mukhan litmokh be-pilot medurag u-ve-vdika shnatit.",
+           "fr": "Dans ce cas, je suis prêt à soutenir un projet pilote progressif et une évaluation annuelle."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "כְּדֵי לְ + infinitif",
+           "example": "כְּדֵי לְהַפְחִית",
+           "explanation": "Exprime le but : « afin de réduire »."
+         },
+         {
+           "title": "אִם + futur",
+           "example": "אִם נְשַׁלֵּב… נוּכַל…",
+           "explanation": "Dans une condition réelle tournée vers l’avenir, les verbes sont au futur."
+         },
+         {
+           "title": "מִצַּדֵּנוּ",
+           "example": "מִצַּדֵּנוּ",
+           "explanation": "Locution de structuration du débat : « de notre côté »."
+         },
+         {
+           "title": "כְּשֶׁ + proposition",
+           "example": "כְּשֶׁהַתְּפוּקָה יוֹרֶדֶת",
+           "explanation": "Introduit une circonstance temporelle : « lorsque »."
+         },
+         {
+           "title": "אִם כָּךְ",
+           "example": "אִם כָּךְ",
+           "explanation": "Marque la conclusion : « dans ce cas »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "תְּלוּת",
+           "latin": "tlut",
+           "meaning": "dépendance",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "דֶּלֶק מְאוּבָּן",
+           "latin": "delek me'uban",
+           "meaning": "combustible fossile",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מִימוּן",
+           "latin": "mimun",
+           "meaning": "financement",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תַּשְׁתִּית",
+           "latin": "tashtit",
+           "meaning": "infrastructure",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תְּפוּקָה",
+           "latin": "tfuka",
+           "meaning": "production",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "אֲגִירָה",
+           "latin": "agira",
+           "meaning": "stockage",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "סֶקֶר",
+           "latin": "seker",
+           "meaning": "enquête",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תּוֹמֵךְ",
+           "latin": "tomekh",
+           "meaning": "qui soutient",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "שׁוֹקֵף",
+           "latin": "shokef",
+           "meaning": "transparent",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְדֻרָג",
+           "latin": "medurag",
+           "meaning": "progressif",
+           "kind": "vocabulaire"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « dépendance » ?",
+           "options": [
+             "תְּלוּת",
+             "דֶּלֶק מְאוּבָּן",
+             "מִימוּן"
+           ],
+           "accepted": [
+             "תְּלוּת"
+           ],
+           "explanation": "תְּלוּת signifie « dépendance »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « combustible fossile ». ",
+           "prompt": "Écrivez le terme en hébreu.",
+           "accepted": [
+             "דֶּלֶק מְאוּבָּן"
+           ],
+           "solution": "דֶּלֶק מְאוּבָּן",
+           "explanation": "דֶּלֶק מְאוּבָּן signifie « combustible fossile »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle construction exprime exprime le but : « afin de réduire ».",
+           "options": [
+             "כְּדֵי לְ + infinitif",
+             "אִם + futur",
+             "La négation au passé"
+           ],
+           "accepted": [
+             "כְּדֵי לְ + infinitif"
+           ],
+           "explanation": "Exprime le but : « afin de réduire »."
+         },
+         {
+           "type": "text",
+           "question": "Recopiez la structure hébraïque étudiée.",
+           "prompt": "כְּדֵי לְהַפְחִית",
+           "accepted": [
+             "כְּדֵי לְהַפְחִית"
+           ],
+           "solution": "כְּדֵי לְהַפְחִית",
+           "explanation": "Cette structure apparaît dans le dialogue et permet de formuler cette relation."
+         }
+       ]
+     },
+     "2": {
+       "title": "L’intelligence artificielle au travail",
+       "setting": "Une directrice RH discute de l’automatisation avec un représentant du personnel.",
+       "dialogue": [
+         {
+           "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
+           "original": "הַכְּלִים הַחֲדָשִׁים מְסֻגָּלִים לְקַצֵּר תַּהֲלִיכִים וּלְהָסִיר מְשִׂימוֹת חוֹזְרוֹת.",
+           "latin": "Ha-kelim ha-ḥadashim  le-katser tahalikhim u-lehasir mesimot ḥozrot.",
+           "fr": "Les nouveaux outils peuvent raccourcir les processus et supprimer les tâches répétitives."
+         },
+         {
+           "speaker": "נְצִיג הָעוֹבְדִים",
+           "original": "אֲנַחְנוּ חוֹשְׁשִׁים שֶׁהַיְּעִילוּת תָּבוֹא עַל חֶשְׁבּוֹן הַתַּעֲסוּקָה.",
+           "latin": "Anaḥnu ḥoshshim she-ha-ye'ilut tavo al ḥeshbon ha-ta'asuka.",
+           "fr": "Nous craignons que l’efficacité se fasse au détriment de l’emploi."
+         },
+         {
+           "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
+           "original": "אֵין כַּוָּנָה לְהַחְלִיף אֶת הָעוֹבְדִים, אֶלָּא לְשַׁנּוֹת אֶת אֹפִי הָעֲבוֹדָה.",
+           "latin": "Ein kavana le-haḥlif et ha-ovdim, ela le-shanot et ofi ha-avoda.",
+           "fr": "Il n’est pas question de remplacer les salariés, mais de transformer la nature du travail."
+         },
+         {
+           "speaker": "נְצִיג הָעוֹבְדִים",
+           "original": "כְּדֵי שֶׁנַּאֲמִין לָזֶה, אָנוּ זְקוּקִים לְהִתְחַיְּבוּת מְפֹרֶשֶׁת.",
+           "latin": "Kedei she-na'amin la-ze, anu z kukim le-hitḥayvut meforeshet.",
+           "fr": "Pour y croire, nous avons besoin d’un engagement explicite."
+         },
+         {
+           "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
+           "original": "אֲנִי מוּכָנָה לְהִתְחַיֵּב שֶׁכָּל שִׁנּוּי יִלְוֶה בְּהַכְשָׁרָה מַתְאִימָה.",
+           "latin": "Ani mukhana le-hitḥayev she-kol shinui yilave be-hakhshara mat'ima.",
+           "fr": "Je suis prête à m’engager à ce que tout changement soit accompagné d’une formation adaptée."
+         },
+         {
+           "speaker": "נְצִיג הָעוֹבְדִים",
+           "original": "מִי יִקְבַּע אֵילוּ מְשִׂימוֹת מֻתָּרוֹת לְהַעֲבָרָה לַמַּעֲרֶכֶת?",
+           "latin": "Mi yikba eilu mesimot mutarot le-ha'avara la-ma'arekhet?",
+           "fr": "Qui déterminera quelles tâches peuvent être confiées au système ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
+           "original": "נָקִים צֶוֶת מְשֻׁתָּף שֶׁיִּבְחַן כָּל מִקְרֶה לְגוּפוֹ.",
+           "latin": "Nakim  meshutaf she-yivḥan kol mikre le-gufo.",
+           "fr": "Nous mettrons en place un comité commun qui examinera chaque cas individuellement."
+         },
+         {
+           "speaker": "נְצִיג הָעוֹבְדִים",
+           "original": "וּמָה לְגַבֵּי הַמֵּידָע הָאִישִׁי שֶׁהַכְּלִי אוֹסֵף?",
+           "latin": "U-ma le-gabei ha-meida ha-ishi she-ha-kli osef?",
+           "fr": "Et qu’en est-il des données personnelles collectées par l’outil ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
+           "original": "הַשִּׁמּוּשׁ יִהְיֶה מֻגְבָּל, וְהַנְּתוּנִים יִשָּׁמְרוּ בְּסְבִיבָה מְאוּבְטַחַת.",
+           "latin": "Ha-sh yihye mugbal, ve-ha-netunim yishameru be-sviva me'uvtaḥat.",
+           "fr": "L’utilisation sera limitée et les données seront conservées dans un environnement sécurisé."
+         },
+         {
+           "speaker": "נְצִיג הָעוֹבְדִים",
+           "original": "אֲנִי מַצִּיעַ לְהַתְחִיל בְּנִסּוּי מְצֻמְצָם וּלְהַעֲרִיךְ אֶת הַתּוֹצָאוֹת יַחַד.",
+           "latin": "Ani matsia lehatḥil be-nisui metsumtsam u-leha'arikh et ha-totsa'ot yaḥad.",
+           "fr": "Je propose de commencer par une expérimentation limitée et d’en évaluer ensemble les résultats."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "מְסֻגָּל לְ + infinitif",
+           "example": "מְסֻגָּלִים לְקַצֵּר",
+           "explanation": "Exprime la capacité."
+         },
+         {
+           "title": "שֶׁ + futur",
+           "example": "שֶׁהַיְּעִילוּת תָּבוֹא",
+           "explanation": "Après une crainte ou un souhait, la proposition introduite par שֶׁ peut être au futur."
+         },
+         {
+           "title": "אֶלָּא",
+           "example": "אֶלָּא לְשַׁנּוֹת",
+           "explanation": "Corrige une formulation : « non pas…, mais… »."
+         },
+         {
+           "title": "כְּדֵי שֶׁ + proposition",
+           "example": "כְּדֵי שֶׁנַּאֲמִין",
+           "explanation": "Exprime le but : « pour que nous… »."
+         },
+         {
+           "title": "בִּתְנַאי שֶׁ",
+           "example": "בִּתְנַאי שֶׁתִּמְסְרוּ",
+           "explanation": "Signifie « à condition que »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "יְעִילוּת",
+           "latin": "ye'ilut",
+           "meaning": "efficacité",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תַּעֲסוּקָה",
+           "latin": "ta'asuka",
+           "meaning": "emploi",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְשִׂימָה",
+           "latin": "mesima",
+           "meaning": "tâche",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "הַכְשָׁרָה",
+           "latin": "hakhshara",
+           "meaning": "formation",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְחֻיָּבוּת",
+           "latin": "meḥuyavut",
+           "meaning": "engagement",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְשֻׁתָּף",
+           "latin": "meshutaf",
+           "meaning": "commun",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מִקְרֶה",
+           "latin": "mikre",
+           "meaning": "cas",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מֵידָע אִישִׁי",
+           "latin": "meida ishi",
+           "meaning": "donnée personnelle",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מֻגְבָּל",
+           "latin": "mugbal",
+           "meaning": "limité",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "נִסּוּי",
+           "latin": "nisui",
+           "meaning": "expérimentation",
+           "kind": "vocabulaire"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « efficacité » ?",
+           "options": [
+             "יְעִילוּת",
+             "תַּעֲסוּקָה",
+             "מְשִׂימָה"
+           ],
+           "accepted": [
+             "יְעִילוּת"
+           ],
+           "explanation": "יְעִילוּת signifie « efficacité »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « emploi ». ",
+           "prompt": "Écrivez le terme en hébreu.",
+           "accepted": [
+             "תַּעֲסוּקָה"
+           ],
+           "solution": "תַּעֲסוּקָה",
+           "explanation": "תַּעֲסוּקָה signifie « emploi »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle construction exprime exprime la capacité.",
+           "options": [
+             "מְסֻגָּל לְ + infinitif",
+             "שֶׁ + futur",
+             "La négation au passé"
+           ],
+           "accepted": [
+             "מְסֻגָּל לְ + infinitif"
+           ],
+           "explanation": "Exprime la capacité."
+         },
+         {
+           "type": "text",
+           "question": "Recopiez la structure hébraïque étudiée.",
+           "prompt": "מְסֻגָּלִים לְקַצֵּר",
+           "accepted": [
+             "מְסֻגָּלִים לְקַצֵּר"
+           ],
+           "solution": "מְסֻגָּלִים לְקַצֵּר",
+           "explanation": "Cette structure apparaît dans le dialogue et permet de formuler cette relation."
+         }
+       ]
+     },
+     "3": {
+       "title": "La mémoire collective",
+       "setting": "Deux historiens préparent une exposition sur une période controversée.",
+       "dialogue": [
+         {
+           "speaker": "הִיסְטוֹרִיוֹן",
+           "original": "הַתַּעֲרוּכָה צְרִיכָה לְהַצִּיג אֶת הָעָבָר מִבְּלִי לְהַפְּכוֹ לְסִפּוּר פָּשׁוּט.",
+           "latin": "Historion, ha-ta'arukha tsrikha le-hatsig et ha-avar mib-li le-hafkho le-sipur pashut.",
+           "fr": "L’exposition doit présenter le passé sans le transformer en récit simpliste."
+         },
+         {
+           "speaker": "אוֹצֶרֶת",
+           "original": "בִּמְיוּחָד כְּשֶׁהַזִּכָּרוֹן הַצִּיבּוּרִי מְפֻלָּג וְכָלוּל בּוֹ וִכּוּחַ.",
+           "latin": "Bimyuḥad kshe-ha-zikaron ha-tsiburi mefulag ve-khalul bo viku'aḥ.",
+           "fr": "Surtout lorsque la mémoire collective est divisée et controversée."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹן",
+           "original": "לָכֵן נַצִּיג מִקְבָּץ שֶׁל עֵדוּיוֹת, גַּם אֵלֶּה שֶׁסוֹתְרוֹת זוֹ אֶת זוֹ.",
+           "latin": "Lakhen natsig mikbats shel eduyot, gam ele she-sotrot zo et zo.",
+           "fr": "Nous présenterons donc un ensemble de témoignages, y compris ceux qui se contredisent."
+         },
+         {
+           "speaker": "אוֹצֶרֶת",
+           "original": "אֵיךְ נַבְחִין בֵּין עֵדוּת אִישִׁית לְבֵין עוּבְדָּה מְתֻעֶדֶת?",
+           "latin": "Eikh navḥin bein edut ishit le-vein  metu'edet?",
+           "fr": "Comment distinguer un témoignage personnel d’un fait documenté ?"
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹן",
+           "original": "נְצַיֵּן אֶת מְקוֹר הַמֵּידָע וְאֶת הַנְּסִיבּוֹת שֶׁבָּהֶן נִמְסַר.",
+           "latin": "Netzayen et mekor ha-meida ve-et ha-nesibot she-ba-hen nim'sar.",
+           "fr": "Nous indiquerons la source de l’information et les circonstances de sa transmission."
+         },
+         {
+           "speaker": "אוֹצֶרֶת",
+           "original": "אֲנִי רוֹצָה שֶׁהַמְּבַקֵּר יָבִין גַּם מָה לֹא נִשְׁמַר בָּאַרְכִיוֹן.",
+           "latin": "Ani rotsa she-ha-mevaker yavin gam ma lo nishmar ba-arkhiyon.",
+           "fr": "Je veux aussi que le visiteur comprenne ce qui n’a pas été conservé dans les archives."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹן",
+           "original": "הַחֲסָרִים אֵינָם פְּרָט שׁוּלִי; הֵם מַשְׁפִּיעִים עַל הַתְּמוּנָה כֻּלָּהּ.",
+           "latin": "Ha-ḥasarim einam prat shuli; hem mashpi'im al ha-tmuna kula.",
+           "fr": "Les lacunes ne sont pas un détail secondaire ; elles influencent l’ensemble du tableau."
+         },
+         {
+           "speaker": "אוֹצֶרֶת",
+           "original": "הַאִם נוּכַל לְהַצִּיג אֶת הַמַּחְלוֹקֶת בְּלִי לְהַכְרִיעַ בֵּין הַצְּדָדִים?",
+           "latin": "Ha-im nukhal le-hatsig et ha-maḥloket bli le-hakhri'a bein ha-tsdadim?",
+           "fr": "Pourrons-nous exposer le désaccord sans départager les parties ?"
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹן",
+           "original": "כֵּן, אִם נַקְפִּיד עַל הֶקְשֵׁר וְנִמָּנַע מִכְּתִיבָה מַאֲשִׁימָה.",
+           "latin": "Ken, im nakpid al heksher ve-nimana mi-ktiva ma'ashima.",
+           "fr": "Oui, si nous veillons au contexte et évitons une écriture accusatrice."
+         },
+         {
+           "speaker": "אוֹצֶרֶת",
+           "original": "אָז נַעֲרֹךְ סִיּוּר מֻדְרָךְ שֶׁמַּזְמִין אֶת הַקָּהָל לִשְׁאֹל שְׁאֵלוֹת.",
+           "latin": "Az na'arokh siyur mudrakh she-mazmin et ha-kahal lish'ol she'elot.",
+           "fr": "Nous organiserons une visite guidée qui invite le public à poser des questions."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "מִבְּלִי לְ + infinitif",
+           "example": "מִבְּלִי לְהַפְּכוֹ",
+           "explanation": "Exprime « sans faire… »."
+         },
+         {
+           "title": "מִקְבָּץ שֶׁל",
+           "example": "מִקְבָּץ שֶׁל עֵדוּיוֹת",
+           "explanation": "Construction signifiant « un ensemble de… »."
+         },
+         {
+           "title": "זוֹ אֶת זוֹ",
+           "example": "סוֹתְרוֹת זוֹ אֶת זוֹ",
+           "explanation": "Construction réciproque : « l’une l’autre »."
+         },
+         {
+           "title": "אֵינָם",
+           "example": "הַחֲסָרִים אֵינָם פְּרָט",
+           "explanation": "Négation soutenue au présent, masculin pluriel."
+         },
+         {
+           "title": "לְגוּפוֹ",
+           "example": "לְגוּפוֹ",
+           "explanation": "Signifie « individuellement / en soi » selon le contexte."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "זִכָּרוֹן",
+           "latin": "zikaron",
+           "meaning": "mémoire",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "עֵדוּת",
+           "latin": "edut",
+           "meaning": "témoignage",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְתוּעָד",
+           "latin": "metu'ad",
+           "meaning": "documenté",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "אַרְכִיוֹן",
+           "latin": "arkhiyon",
+           "meaning": "archives",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "חֶסֶר",
+           "latin": "ḥeser",
+           "meaning": "lacune",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מַחְלוֹקֶת",
+           "latin": "maḥloket",
+           "meaning": "controverse",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "הֶקְשֵׁר",
+           "latin": "heksher",
+           "meaning": "contexte",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "לְהַכְרִיעַ",
+           "latin": "le-hakhri'a",
+           "meaning": "départager",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְאַשֵּׁם",
+           "latin": "me'ashem",
+           "meaning": "accusateur",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "קָהָל",
+           "latin": "kahal",
+           "meaning": "public",
+           "kind": "vocabulaire"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « mémoire » ?",
+           "options": [
+             "זִכָּרוֹן",
+             "עֵדוּת",
+             "מְתוּעָד"
+           ],
+           "accepted": [
+             "זִכָּרוֹן"
+           ],
+           "explanation": "זִכָּרוֹן signifie « mémoire »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « témoignage ». ",
+           "prompt": "Écrivez le terme en hébreu.",
+           "accepted": [
+             "עֵדוּת"
+           ],
+           "solution": "עֵדוּת",
+           "explanation": "עֵדוּת signifie « témoignage »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle construction exprime exprime « sans faire… ».",
+           "options": [
+             "מִבְּלִי לְ + infinitif",
+             "מִקְבָּץ שֶׁל",
+             "La négation au passé"
+           ],
+           "accepted": [
+             "מִבְּלִי לְ + infinitif"
+           ],
+           "explanation": "Exprime « sans faire… »."
+         },
+         {
+           "type": "text",
+           "question": "Recopiez la structure hébraïque étudiée.",
+           "prompt": "מִבְּלִי לְהַפְּכוֹ",
+           "accepted": [
+             "מִבְּלִי לְהַפְּכוֹ"
+           ],
+           "solution": "מִבְּלִי לְהַפְּכוֹ",
+           "explanation": "Cette structure apparaît dans le dialogue et permet de formuler cette relation."
+         }
+       ]
+     },
+     "4": {
+       "title": "Négocier un accord",
+       "setting": "Une acheteuse négocie un contrat avec un fournisseur.",
+       "dialogue": [
+         {
+           "speaker": "נְצִיג הַסַּפָּק",
+           "original": "הַהַצָּעָה הַנּוֹכְחִית אֵינָהּ מְשַׁקֶּפֶת אֶת עֲלוּת הַיְּצוּר הָאֲמִתִּית.",
+           "latin": "Netzig ha-sapak, ha-hatsa'a ha-nokhḥit eina meshakefet et alut ha-yitsur ha-amitit.",
+           "fr": "L’offre actuelle ne reflète pas le coût réel de production."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
+           "original": "מִצַּדֵּנוּ, הַמְּחִיר חַיָּב לִכְלוֹל גַּם אֶת עֲלוּת הַהוֹבָלָה.",
+           "latin": "Mi-tsadenu, ha-meḥir ḥayav likhlol gam et alut ha-hovala.",
+           "fr": "De notre côté, le prix doit aussi inclure les frais de transport."
+         },
+         {
+           "speaker": "נְצִיג הַסַּפָּק",
+           "original": "אִם תַּאֲרִיכוּ אֶת תְּקוּפַת הַהֶסְכֵּם, אוּכַל לָבוֹא לִקְרַאתְכֶם.",
+           "latin": "Im ta'arikhu et tkufat ha-heskem, ukhal lavo likratkhem.",
+           "fr": "Si vous prolongez la durée du contrat, je pourrai faire un geste."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
+           "original": "אֵין לָנוּ אֶפְשָׁרוּת לְהִתְחַיֵּב לְאַרְבַּע שָׁנִים בְּלִי סְעִיף יְצִיאָה.",
+           "latin": "Ein lanu efsharut le-hitḥayev le-arba shanim bli se'if yetzia.",
+           "fr": "Nous ne pouvons pas nous engager pour quatre ans sans clause de sortie."
+         },
+         {
+           "speaker": "נְצִיג הַסַּפָּק",
+           "original": "אֶפְשָׁר לְהַכְנִיס סְעִיף כָּזֶה, בִּתְנַאי שֶׁתִּמְסְרוּ הוֹדָעָה מֻקְדֶּמֶת.",
+           "latin": "Efshar le-hakhnis se'if kaze, bi-tnai she-timseru hoda'a mukdemet.",
+           "fr": "On peut inclure une telle clause, à condition que vous donniez un préavis."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
+           "original": "זֶה מְקֻבָּל, אֲבָל אֲנִי מְבַקֶּשֶׁת לְהַגְבִּיל אֶת עֲלִיַּת הַמְּחִיר הַשְּׁנָתִית.",
+           "latin": "Ze mekubal, aval ani mevakeshet le-hagbil et aliyat ha-meḥir ha-shnatit.",
+           "fr": "C’est acceptable, mais je demande de plafonner l’augmentation annuelle."
+         },
+         {
+           "speaker": "נְצִיג הַסַּפָּק",
+           "original": "נִקְבַּע שֶׁהָעֲלִיָּה לֹא תַּעֲלֶה עַל שְׁנֵי אָחוּזִים.",
+           "latin": "Nikba she-ha-aliya lo ta'ale al shnei aḥuzim.",
+           "fr": "Convenons que l’augmentation ne dépassera pas deux pour cent."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
+           "original": "וּבְמִקְרֶה שֶׁהָאֲסְפָּקָה מִתְעַכֶּבֶת, מָה יִהְיֶה הַפִּיצּוּי?",
+           "latin": "U-ve-mikre she-ha-as paka mit'akевet, ma yihye ha-pitsui?",
+           "fr": "Et si la livraison est retardée, quelle sera la compensation ?"
+         },
+         {
+           "speaker": "נְצִיג הַסַּפָּק",
+           "original": "נַסְכִּים לְהַפְחִית אֶת הַתַּשְׁלוּם בְּהֶתְאֵם לְמֶשֶׁךְ הָעִכּוּב.",
+           "latin": "Naskim le-hafḥit et ha-tashlum be-hetem le-meshekh ha-ikuv.",
+           "fr": "Nous accepterons de réduire le paiement proportionnellement à la durée du retard."
+         },
+         {
+           "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
+           "original": "אִם נְעַגֵּן אֶת כָּל הַסְּעִיפִים בִּכְתָב, נוּכַל לְהִתְקַדֵּם.",
+           "latin": "Im ne'agen et kol ha-se'ifim bikhtav, nukhal le-hitkadem.",
+           "fr": "Si nous consignons toutes les clauses par écrit, nous pourrons avancer."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "אֵינָהּ",
+           "example": "הַהַצָּעָה אֵינָהּ מְשַׁקֶּפֶת",
+           "explanation": "Négation soutenue au présent, féminin singulier."
+         },
+         {
+           "title": "בִּתְנַאי שֶׁ",
+           "example": "בִּתְנַאי שֶׁתִּמְסְרוּ",
+           "explanation": "« À condition que », généralement suivi du futur."
+         },
+         {
+           "title": "לִכְלוֹל",
+           "example": "חַיָּב לִכְלוֹל",
+           "explanation": "Infinitif : « inclure »."
+         },
+         {
+           "title": "בְּהֶתְאֵם לְ",
+           "example": "בְּהֶתְאֵם לְמֶשֶׁךְ",
+           "explanation": "Locution : « conformément à / proportionnellement à »."
+         },
+         {
+           "title": "אִם… נוּכַל…",
+           "example": "אִם נְעַגֵּן… נוּכַל…",
+           "explanation": "Condition et conséquence au futur."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "סַפָּק",
+           "latin": "sapak",
+           "meaning": "fournisseur",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "רֶכֶשׁ",
+           "latin": "rekhesh",
+           "meaning": "approvisionnement",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "הֶסְכֵּם",
+           "latin": "heskem",
+           "meaning": "contrat",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "סְעִיף",
+           "latin": "se'if",
+           "meaning": "clause",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תְּקוּפָה",
+           "latin": "tkufa",
+           "meaning": "période",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "הוֹדָעָה מֻקְדֶּמֶת",
+           "latin": "hoda'a mukdemet",
+           "meaning": "préavis",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תִּקְרָה",
+           "latin": "tikra",
+           "meaning": "plafond",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "עִכּוּב",
+           "latin": "ikuv",
+           "meaning": "retard",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "פִּיצּוּי",
+           "latin": "pitsui",
+           "meaning": "compensation",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "לְעַגֵּן",
+           "latin": "le'agen",
+           "meaning": "formaliser",
+           "kind": "vocabulaire"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « fournisseur » ?",
+           "options": [
+             "סַפָּק",
+             "רֶכֶשׁ",
+             "הֶסְכֵּם"
+           ],
+           "accepted": [
+             "סַפָּק"
+           ],
+           "explanation": "סַפָּק signifie « fournisseur »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « approvisionnement ». ",
+           "prompt": "Écrivez le terme en hébreu.",
+           "accepted": [
+             "רֶכֶשׁ"
+           ],
+           "solution": "רֶכֶשׁ",
+           "explanation": "רֶכֶשׁ signifie « approvisionnement »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle construction exprime négation soutenue au présent, féminin singulier.",
+           "options": [
+             "אֵינָהּ",
+             "בִּתְנַאי שֶׁ",
+             "La négation au passé"
+           ],
+           "accepted": [
+             "אֵינָהּ"
+           ],
+           "explanation": "Négation soutenue au présent, féminin singulier."
+         },
+         {
+           "type": "text",
+           "question": "Recopiez la structure hébraïque étudiée.",
+           "prompt": "הַהַצָּעָה אֵינָהּ מְשַׁקֶּפֶת",
+           "accepted": [
+             "הַהַצָּעָה אֵינָהּ מְשַׁקֶּפֶת"
+           ],
+           "solution": "הַהַצָּעָה אֵינָהּ מְשַׁקֶּפֶת",
+           "explanation": "Cette structure apparaît dans le dialogue et permet de formuler cette relation."
+         }
+       ]
+     },
+     "5": {
+       "title": "La ville participative",
+       "setting": "Une sociologue présente les résultats d’une consultation citoyenne.",
+       "dialogue": [
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "הַמֶּמְצָאִים מַרְאִים שֶׁהַתּוֹשָׁבִים מַעֲדִיפִים מֶרְחָבִים צִיבּוּרִיִּים נְגִישִׁים.",
+           "latin": "Ha-mimtsa'im mar'im she-ha-toshavim ma'adifim merḥavim tsiburiyim negishim.",
+           "fr": "Les résultats montrent que les habitants préfèrent des espaces publics accessibles."
+         },
+         {
+           "speaker": "רֹאשׁ הָעִיר",
+           "original": "הַאִם הַדָּרִישָׁה לְעוֹד גִּנּוֹת חֲזָקָה יוֹתֵר מֵהַדָּרִישָׁה לְעוֹד חֲנָיוֹת?",
+           "latin": "Ha-im ha-drisha le-od ginot ḥazaka yoter me-ha-drisha le-od ḥanayot?",
+           "fr": "La demande de nouveaux jardins est-elle plus forte que celle de nouvelles places de stationnement ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "בְּשְׁכוּנוֹת הַצְּעִירוֹת כֵּן, אֲבָל בְּמֶרְכַּז הָעִיר הַתְּמוּנָה מְעֹרֶבֶת.",
+           "latin": "Be-shkhunot ha-tse'irot ken, aval be-merkaz ha-ir ha-tmuna me'orevet.",
+           "fr": "Dans les quartiers récents, oui, mais dans le centre-ville, la situation est plus contrastée."
+         },
+         {
+           "speaker": "רֹאשׁ הָעִיר",
+           "original": "אֵיךְ נוּכַל לְהַבְטִיחַ שֶׁגַּם קוֹלוֹת מִקְּבוּצוֹת מִיעוּט יִשָּׁמְעוּ?",
+           "latin": "Eikh nukhal le-havtiaḥ she-gam kolot mi-kvutsot mi'ut yishame'u?",
+           "fr": "Comment garantir que les voix des groupes minoritaires seront également entendues ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "נְקַיֵּם מִפְגָּשִׁים בְּשָׂפוֹת שׁוֹנוֹת וְנַגִּיעַ גַּם לְמִי שֶׁאֵינוֹ מַגִּיעַ לְאֵסֵפוֹת.",
+           "latin": "Nekayem mifgashim be-safot shonot ve-nagia gam le-mi she-eino magia le-esefot.",
+           "fr": "Nous organiserons des rencontres dans différentes langues et irons vers ceux qui ne viennent pas aux réunions."
+         },
+         {
+           "speaker": "רֹאשׁ הָעִיר",
+           "original": "אֲנִי חוֹשֵׁשׁ שֶׁהַצִּיפִּיּוֹת יִהְיוּ גְּבוֹהוֹת מִדַּי.",
+           "latin": "Ani ḥoshe she-ha-tsipiyot yihyu gevohot midai.",
+           "fr": "Je crains que les attentes ne soient trop élevées."
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "עַל הָעִיר לְהַסְבִּיר מַה אֶפְשָׁרִי וּמַה יִדְרֹשׁ תַּקְצִיב נוֹסָף.",
+           "latin": "Al ha-ir le-has ma efshari u-ma yidrosh taktsiv nosaf.",
+           "fr": "La municipalité doit expliquer ce qui est réalisable et ce qui nécessitera un budget supplémentaire."
+         },
+         {
+           "speaker": "רֹאשׁ הָעִיר",
+           "original": "הַאִם נְפַרְסֵם גַּם אֶת הַהַצָּעוֹת שֶׁלֹּא נִבְחֲרוּ?",
+           "latin": "Ha-im nefarsem gam et ha-hatsa'ot she-lo nivḥaru?",
+           "fr": "Publierons-nous également les propositions qui n’ont pas été retenues ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "כֵּן, כְּדֵי לְהַרְאוֹת אֵיךְ הִתְקַבְּלוּ הַהַחְלָטוֹת וְאֵילוּ שִׁיקּוּלִים הִשְׁפִּיעוּ עֲלֵיהֶן.",
+           "latin": "Ken, kedei le-har'ot eikh hitkablu ha-haḥlatot ve-eilu shikulim hishpi'u aleihen.",
+           "fr": "Oui, afin de montrer comment les décisions ont été prises et quels critères les ont influencées."
+         },
+         {
+           "speaker": "רֹאשׁ הָעִיר",
+           "original": "זֶה יַחֲזֵק אֶת אֱמוּן הַצִּיבּוּר, גַּם אִם לֹא כָּל אֶחָד יִהְיֶה מְרֻצֶּה.",
+           "latin": "Ze yaḥazek et emun ha-tsibur, gam im lo kol eḥad yihye merutse.",
+           "fr": "Cela renforcera la confiance du public, même si tout le monde ne sera pas satisfait."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "שֶׁ + proposition",
+           "example": "שֶׁהַתּוֹשָׁבִים מַעֲדִיפִים",
+           "explanation": "Introduit une proposition complétive."
+         },
+         {
+           "title": "יוֹתֵר מִן",
+           "example": "יוֹתֵר מֵהַדָּרִישָׁה",
+           "explanation": "Construction du comparatif : « plus… que… »."
+         },
+         {
+           "title": "מַה… וּמַה…",
+           "example": "מַה אֶפְשָׁרִי וּמַה יִדְרֹשׁ",
+           "explanation": "Structure parallèle : « ce qui… et ce qui… »."
+         },
+         {
+           "title": "כְּדֵי לְהַרְאוֹת",
+           "example": "כְּדֵי לְהַרְאוֹת",
+           "explanation": "Exprime le but avec un infinitif."
+         },
+         {
+           "title": "גַּם אִם",
+           "example": "גַּם אִם לֹא כָּל אֶחָד",
+           "explanation": "Marque la concession : « même si »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "מִמְצָא",
+           "latin": "mimtsa",
+           "meaning": "résultat",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מֶרְחָב צִיבּוּרִי",
+           "latin": "merḥav tsiburi",
+           "meaning": "espace public",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "נָגִישׁ",
+           "latin": "nagish",
+           "meaning": "accessible",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "דְּרִישָׁה",
+           "latin": "drisha",
+           "meaning": "demande",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מְעֹרָב",
+           "latin": "me'orev",
+           "meaning": "contrasté",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "מִיעוּט",
+           "latin": "mi'ut",
+           "meaning": "minorité",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "צִיפִּיָּה",
+           "latin": "tsipiya",
+           "meaning": "attente",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "תַּקְצִיב",
+           "latin": "taktsiv",
+           "meaning": "budget",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "שִׁיקּוּל",
+           "latin": "shikul",
+           "meaning": "critère",
+           "kind": "vocabulaire"
+         },
+         {
+           "term": "אֱמוּן",
+           "latin": "emun",
+           "meaning": "confiance",
+           "kind": "vocabulaire"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « résultat » ?",
+           "options": [
+             "מִמְצָא",
+             "מֶרְחָב צִיבּוּרִי",
+             "נָגִישׁ"
+           ],
+           "accepted": [
+             "מִמְצָא"
+           ],
+           "explanation": "מִמְצָא signifie « résultat »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « espace public ». ",
+           "prompt": "Écrivez le terme en hébreu.",
+           "accepted": [
+             "מֶרְחָב צִיבּוּרִי"
+           ],
+           "solution": "מֶרְחָב צִיבּוּרִי",
+           "explanation": "מֶרְחָב צִיבּוּרִי signifie « espace public »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle construction exprime introduit une proposition complétive.",
+           "options": [
+             "שֶׁ + proposition",
+             "יוֹתֵר מִן",
+             "La négation au passé"
+           ],
+           "accepted": [
+             "שֶׁ + proposition"
+           ],
+           "explanation": "Introduit une proposition complétive."
+         },
+         {
+           "type": "text",
+           "question": "Recopiez la structure hébraïque étudiée.",
+           "prompt": "שֶׁהַתּוֹשָׁבִים מַעֲדִיפִים",
+           "accepted": [
+             "שֶׁהַתּוֹשָׁבִים מַעֲדִיפִים"
+           ],
+           "solution": "שֶׁהַתּוֹשָׁבִים מַעֲדִיפִים",
+           "explanation": "Cette structure apparaît dans le dialogue et permet de formuler cette relation."
+         }
+       ]
+     }
    }
-
   },
  italian: {
   "A2": {
