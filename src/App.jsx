@@ -39,6 +39,7 @@ import { dutchLessons } from './dutch';
 import { dutchA2Lessons } from './dutch-a2';
 import { dutchB1Lessons } from './dutch-b1';
 import { dutchB2Lessons } from './dutch-b2';
+import { hebrewA1Lessons } from './hebrew-a1';
 import { hebrewA2Lessons } from './hebrew-a2';
 import { hebrewB1Lessons } from './hebrew-b1';
 import { hebrewB2Lessons } from './hebrew-b2';
@@ -59,7 +60,7 @@ lessonContent.tigrinya = { ...(lessonContent.tigrinya || {}), ...tigrinyaLessons
 lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, ...chineseA1Lessons };
 lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseLessons, ...sudaneseA1Lessons };
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
-lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
+lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
