@@ -9066,7 +9066,7 @@ export const lessonContent = {
          {
            "speaker": "רְאוּבֵן",
            "original": "הַאִם כְּדַאי לְאַרְגֵּן מִפְגָּשׁ הֶכֵּרוּת לִפְנֵי שֶׁמַּתְחִילִים?",
-           "latin": "Ha'im kedai le'argen mifgash hek erut lifnei she-matkhilim?",
+           "latin": "Ha'im kedai le'argen mifgash hekerut lifnei she-matkhilim?",
            "fr": "Serait-il utile d’organiser une rencontre de présentation avant de commencer ?"
          },
          {
