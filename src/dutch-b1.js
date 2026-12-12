@@ -132,7 +132,7 @@ export const dutchB1Lessons = {
         {speaker:'Nora',original:'Ik zou graag willen helpen, maar ik heb weinig ervaring.',latin:'Ik zou khraakh willen helpen, maar ik hep vaynik ervaring.',fr:'J’aimerais aider, mais j’ai peu d’expérience.'},
         {speaker:'Sam',original:'Dat is geen probleem. Je krijgt eerst uitleg en begeleiding.',latin:'Dat is kheen probleem. Ye khayt eerst eytlek en bekheleyding.',fr:'Ce n’est pas un problème. Tu recevras d’abord des explications et un accompagnement.'},
         {speaker:'Nora',original:'Moet ik me van tevoren aanmelden?',latin:'Moot ik me van tevoren aanmelden?',fr:'Dois-je m’inscrire à l’avance ?'},
-        {speaker:'Sam',original:'Ja, stuur me een bericht. Dan vertel ik je wanneer je kunt beginnen.',latin:'Ya, stюр me een berikht. Dan vertel ik ye wanneer ye kunt beginnen.',fr:'Oui, envoie-moi un message. Je te dirai quand tu pourras commencer.'}
+        {speaker:'Sam',original:'Ja, stuur me een bericht. Dan vertel ik je wanneer je kunt beginnen.',latin:'Ya, stuur me een berikht. Dan vertel ik ye wanneer ye kunt beginnen.',fr:'Oui, envoie-moi un message. Je te dirai quand tu pourras commencer.'}
       ],
       grammar:[
         {title:'Rapporter une information avec ik hoorde dat',example:'Ik hoorde dat je vrijwilligerswerk doet.',explanation:'Dat introduit le discours indirect. Le verbe conjugué se place à la fin de la subordonnée.'},
