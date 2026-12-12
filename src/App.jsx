@@ -24,7 +24,7 @@ const googleLanguageCodes = {
  italian:'it', japanese:'ja', dutch:'nl', pashto:'ps', portuguese:'pt-PT',
  romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', wolof:'wo'
 };
-const isArabicScript = (id) => ['darija','masri','sudanese'].includes(id);
+const isArabicScript = (id) => ['darija','masri','sudanese','hebrew'].includes(id);
 const googleTranslateUrl = (languageId, phrase) =>
  'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(phrase)+'&op=translate';
 
