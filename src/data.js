@@ -14602,7 +14602,7 @@ export const lessonContent = {
         {
           "speaker": "Ιδιοκτήτρια",
           "original": "Καλησπέρα. Βεβαίως, είναι διαθέσιμο για την επόμενη εβδομάδα.",
-          "latin": "Kalispera. Vevaíos, einai diathesimo gia tin epomeni evdomada.",
+          "latin": "Kalispera. Vevaios, einai diathesimo gia tin epomeni evdomada.",
           "fr": "Bonsoir. Bien sûr, il est disponible pour la semaine prochaine."
         },
         {
@@ -14638,7 +14638,7 @@ export const lessonContent = {
         {
           "speaker": "Ιδιοκτήτρια",
           "original": "Ναι, αλλά ζητάμε προκαταβολή τριάντα τοις εκατό για την κράτηση.",
-          "latin": "Nai, alla zitame prokatavoli trianta tois ekato gia tin kratìsi.",
+          "latin": "Nai, alla zitame prokatavoli trianta tois ekato gia tin kratisi.",
           "fr": "Oui, mais nous demandons un acompte de trente pour cent pour la réservation."
         },
         {
@@ -14841,7 +14841,7 @@ export const lessonContent = {
         {
           "speaker": "Πέτρος",
           "original": "Μπορώ να συνεχίσω να παίρνω το φάρμακο που έχω μαζί μου;",
-          "latin": "Boro na syn echo na pairno to farmako pou echo mazi mou?",
+          "latin": "Boro na synechiso na pairno to farmako pou echo mazi mou?",
           "fr": "Puis-je continuer à prendre le médicament que j’ai avec moi ?"
         },
         {
@@ -15032,7 +15032,7 @@ export const lessonContent = {
         {
           "speaker": "Ειρήνη",
           "original": "Πες τους ακριβώς πού βρίσκεσαι και προς ποια κατεύθυνση πηγαίνεις.",
-          "latin": "Pes tous akrivos pou vriskesai kai pros poia katefthynsi pig aineis.",
+          "latin": "Pes tous akrivos pou vriskesai kai pros poia katefthynsi pigaineis.",
           "fr": "Dis-leur exactement où tu te trouves et dans quelle direction tu vas."
         },
         {
@@ -15044,7 +15044,7 @@ export const lessonContent = {
         {
           "speaker": "Ειρήνη",
           "original": "Μην προσπαθήσεις να επισκευάσεις το αυτοκίνητο μόνος σου.",
-          "latin": "Min prospathiseis na episkevas eis to aftokinito monos sou.",
+          "latin": "Min prospathiseis na episkevaseis to aftokinito monos sou.",
           "fr": "N’essaie pas de réparer la voiture toi-même."
         },
         {
@@ -15056,7 +15056,7 @@ export const lessonContent = {
         {
           "speaker": "Ειρήνη",
           "original": "Ωραία, μείνετε σε ασφαλές μέρος μέχρι να έρθουν.",
-          "latin": "Orea, meine te se asfales meros mechri na ert houn.",
+          "latin": "Orea, meinete se asfales meros mechri na erthoun.",
           "fr": "Très bien, restez dans un endroit sûr jusqu’à ce qu’ils arrivent."
         }
       ],
@@ -15247,7 +15247,7 @@ export const lessonContent = {
         {
           "speaker": "Δήμητρα",
           "original": "Ευχαριστώ. Αν δεν υπάρχει, μπορώ να πάρω επιστροφή χρημάτων;",
-          "latin": "Efcharisto. An den yparchei, boro na paro epistrofi ch r imaton?",
+          "latin": "Efcharisto. An den yparchei, boro na paro epistrofi chrimaton?",
           "fr": "Merci. S’il n’y en a pas, puis-je obtenir un remboursement ?"
         },
         {
@@ -15259,7 +15259,7 @@ export const lessonContent = {
         {
           "speaker": "Δήμητρα",
           "original": "Τότε θα προτιμούσα επιστροφή χρημάτων, παρακαλώ.",
-          "latin": "Tote tha protimousa epistrofi ch r imaton, parakalo.",
+          "latin": "Tote tha protimousa epistrofi chrimaton, parakalo.",
           "fr": "Dans ce cas, je préférerais un remboursement, s’il vous plaît."
         }
       ],
@@ -15335,7 +15335,7 @@ export const lessonContent = {
         },
         {
           "term": "η επιστροφή χρημάτων",
-          "latin": "i epistrofi ch r imaton",
+          "latin": "i epistrofi chrimaton",
           "meaning": "le remboursement",
           "kind": "expression"
         },
