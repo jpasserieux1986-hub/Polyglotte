@@ -8,7 +8,7 @@ export const languages = [
  {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
- {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2','C1'],native:'עברית'},
+ {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2','C1','C2'],native:'עברית'},
  {id:'italian',name:'Italien',levels:['A2','B1','B2','C1'],native:'Italiano'},
  {id:'japanese',name:'Japonais',levels:['A0','A1'],native:'日本語'},
  {id:'dutch',name:'Néerlandais',levels:['A1','A2','B1','B2'],native:'Nederlands'},
@@ -11273,6 +11273,1034 @@ export const lessonContent = {
        ]
      }
    }
+  ,
+   C2: {
+  "1": {
+    "title": "L’intelligence artificielle et la responsabilité humaine",
+    "setting": "Un débat public à l’université de Tel-Aviv sur les limites éthiques de l’intelligence artificielle.",
+    "dialogue": [
+      {
+        "speaker": "מַנְחָה",
+        "original": "אֵיךְ נוּכַל לְהֵעָזֵר בַּבִּינָה הַמְּלָאכוּתִית מִבְּלִי לְוַתֵּר עַל אַחְרָיוּת אֱנוֹשִׁית?",
+        "latin": "Mankhe. Eikh nukhal leha'azer ba-bina ha-melakhutit mi-bli levater al akhraiyut enoshit?",
+        "fr": "Comment pouvons-nous tirer parti de l’intelligence artificielle sans renoncer à la responsabilité humaine ?"
+      },
+      {
+        "speaker": "חוֹקֶרֶת",
+        "original": "לְדַעְתִּי, הַשְּׁאֵלָה אֵינָהּ אִם לְהִשְׁתַּמֵּשׁ בָּהּ, אֶלָּא מִי נוֹשֵׂא בָּאַחְרָיוּת כְּשֶׁהִיא טוֹעָה.",
+        "latin": "Khokeret. Le-da'ati, ha-she'ela eina im lehishtamesh ba, ela mi nose ba-akhraiyut kshe-hi to'a.",
+        "fr": "À mon sens, la question n’est pas de savoir s’il faut l’utiliser, mais qui est responsable lorsqu’elle se trompe."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "יֵשׁ הַטּוֹעֲנִים שֶׁהָאַלְגוֹרִיתְם נוֹתֵן תּוֹצָאָה נֵיטְרָלִית. הַאִם הַהַנָּחָה הַזֹּאת מוּצְדֶקֶת?",
+        "latin": "Mankhe. Yesh ha-to'anin she-ha-algoritm noten totsa'a neutralit. Ha-im ha-hanakha ha-zot mutsdeket?",
+        "fr": "Certains soutiennent que l’algorithme produit un résultat neutre. Cette hypothèse est-elle justifiée ?"
+      },
+      {
+        "speaker": "חוֹקֶרֶת",
+        "original": "לֹא בְּהֶכְרֵחַ. הַמַּאֲגָרִים שֶׁעֲלֵיהֶם הוּא מִתְאַמֵּן מְשַׁקְּפִים לִפְעָמִים הֲטָיוֹת חֶבְרָתִיּוֹת קַיָּמוֹת.",
+        "latin": "Khokeret. Lo be-hekhre'akh. Ha-ma'agarim she-aleihem hu mit'amen meshakfim lif'amim hatayot khevratiyot kayamot.",
+        "fr": "Pas nécessairement. Les bases de données sur lesquelles il est entraîné reflètent parfois des biais sociaux existants."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "אִם כֵּן, הַאִם שְׁקִיפוּת מְלֵאָה תִּפְתֹּר אֶת הַבְּעָיָה?",
+        "latin": "Mankhe. Im ken, ha-im shkifut mele'a tif tor et ha-be'aya?",
+        "fr": "Dans ce cas, une transparence totale résoudrait-elle le problème ?"
+      },
+      {
+        "speaker": "חוֹקֶרֶת",
+        "original": "הִיא תְּנַאי הֶכְרֵחִי, אַךְ לֹא מַסְפִּיק. צָרִיךְ גַּם לְאַפְשֵׁר בְּדִיקָה חִיצוֹנִית וְעִרְעוּר עַל הַחְלָטוֹת.",
+        "latin": "Khokeret. Hi tnai hekhre'akhi, akh lo maspik. Tsarikh gam le'af sher bedika khitsonit ve-ir'ur al hakhlatot.",
+        "fr": "Elle est indispensable, mais insuffisante. Il faut aussi permettre un audit externe et la contestation des décisions."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "מִי צָרִיךְ לְהַחְלִיט אֵילוּ שִׁמּוּשִׁים יֵאָסְרוּ?",
+        "latin": "Mankhe. Mi tsarikh lehakhlit eilu shimushim ye'asru?",
+        "fr": "Qui devrait décider quels usages seront interdits ?"
+      },
+      {
+        "speaker": "חוֹקֶרֶת",
+        "original": "הַמְּחֹקֵקִים, בְּהִתְיַעֲצוּת עִם מַדְּעָנִים וְעִם הַצִּיבּוּר; לֹא הַחֲבָרוֹת בִּלְבַד.",
+        "latin": "Khokeret. Ha-mekhokekim, be-hitya'atsut im mad'anim ve-im ha-tsibur; lo ha-khevarot bilvad.",
+        "fr": "Les législateurs, en concertation avec les scientifiques et le public, et non les seules entreprises."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "וּמָה בִּדְבַר הַמִּשְׁתַּמְּשִׁים? הַאִם הֵם מוּדָעִים דַּיָּם לְהַעֲרִיךְ אֶת הַסִּיכּוּנִים?",
+        "latin": "Mankhe. U-ma bidvar ha-mishtamshim? Ha-im hem muda'im dayam leha'arikh et ha-sikunim?",
+        "fr": "Et les utilisateurs ? Sont-ils suffisamment informés pour évaluer les risques ?"
+      },
+      {
+        "speaker": "חוֹקֶרֶת",
+        "original": "לֹא תָּמִיד. מִשּׁוּם כָּךְ חִנּוּךְ לְאוֹרְיָנוּת דִּיגִיטָלִית חַיָּב לְהִהְיוֹת חֵלֶק מִן הַפִּתְרוֹן.",
+        "latin": "Khokeret. Lo tamid. Mishum kakh khinukh le-or yanut digitalit khayav lihyot khelek min ha-pitron.",
+        "fr": "Pas toujours. C’est pourquoi l’éducation à la littératie numérique doit faire partie de la solution."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "La question indirecte avec אֵיךְ / מִי",
+        "example": "מִי נוֹשֵׂא בָּאַחְרָיוּת?",
+        "explanation": "Les mots interrogatifs conservent leur fonction dans une proposition intégrée ; ils ne déclenchent pas d’inversion du sujet."
+      },
+      {
+        "title": "La construction מִבְּלִי + infinitif",
+        "example": "מִבְּלִי לְוַתֵּר",
+        "explanation": "מִבְּלִי signifie « sans » et est suivi de לְ + infinitif pour exprimer une action non accomplie."
+      },
+      {
+        "title": "La concession avec אַךְ",
+        "example": "תְּנַאי הֶכְרֵחִי, אַךְ לֹא מַסְפִּיק",
+        "explanation": "אַךְ introduit une opposition soutenue, plus formelle que אֲבָל."
+      },
+      {
+        "title": "Le passif réfléchi / moyen en מִתְפַּעֵל",
+        "example": "הוּא מִתְאַמֵּן",
+        "explanation": "Le binyan התפעל exprime ici le processus par lequel le système est entraîné ; le sujet subit ou participe au processus."
+      },
+      {
+        "title": "L’obligation impersonnelle avec צָרִיךְ",
+        "example": "צָרִיךְ גַּם לְאַפְשֵׁר",
+        "explanation": "צָרִיךְ + infinitif formule une nécessité générale ; l’accord varie selon le sujet explicite."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "אַחְרָיוּת",
+        "latin": "akhraiyut",
+        "meaning": "responsabilité",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "הֲטָיָה",
+        "latin": "hataya",
+        "meaning": "biais",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "מַאֲגָר",
+        "latin": "ma'agar",
+        "meaning": "base de données, collection",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "שְׁקִיפוּת",
+        "latin": "shkifut",
+        "meaning": "transparence",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "עִרְעוּר",
+        "latin": "ir'ur",
+        "meaning": "contestation, appel",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "מְחֹקֵק",
+        "latin": "mekhokek",
+        "meaning": "législateur",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "הִתְיַעֲצוּת",
+        "latin": "hitya'atsut",
+        "meaning": "concertation",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "סִיכּוּן",
+        "latin": "sikun",
+        "meaning": "risque",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "אוֹרְיָנוּת",
+        "latin": "oryanut",
+        "meaning": "littératie, maîtrise de l’information",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "לְהַעֲרִיךְ",
+        "latin": "leha'arikh",
+        "meaning": "évaluer",
+        "kind": "verbe"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel terme signifie « biais » ?",
+        "options": [
+          "אַחְרָיוּת",
+          "הֲטָיָה",
+          "שְׁקִיפוּת"
+        ],
+        "accepted": [
+          "הֲטָיָה"
+        ],
+        "solution": "הֲטָיָה",
+        "explanation": "הֲטָיָה désigne un biais."
+      },
+      {
+        "type": "text",
+        "question": "Complétez « sans renoncer » : מִבְּלִי ___",
+        "prompt": "לְוַתֵּר",
+        "accepted": [
+          "לְוַתֵּר"
+        ],
+        "solution": "לְוַתֵּר",
+        "explanation": "מִבְּלִי לְוַתֵּר = sans renoncer."
+      },
+      {
+        "type": "text",
+        "question": "Quel mot signifie « responsabilité » ?",
+        "prompt": "אַחְרָיוּת",
+        "accepted": [
+          "אַחְרָיוּת"
+        ],
+        "solution": "אַחְרָיוּת",
+        "explanation": "אַחְרָיוּת signifie responsabilité."
+      },
+      {
+        "type": "choice",
+        "question": "Quelle conjonction soutenue marque l’opposition ?",
+        "options": [
+          "כִּי",
+          "אַךְ",
+          "לְמַעַן"
+        ],
+        "accepted": [
+          "אַךְ"
+        ],
+        "solution": "אַךְ",
+        "explanation": "אַךְ introduit une opposition."
+      }
+    ]
+  },
+  "2": {
+    "title": "La ville face à la crise climatique",
+    "setting": "Une réunion citoyenne à Haïfa sur l’adaptation des quartiers aux vagues de chaleur.",
+    "dialogue": [
+      {
+        "speaker": "תּוֹשֶׁבֶת",
+        "original": "הַקַּיִץ נַעֲשֶׂה חַם יוֹתֵר מִשָּׁנָה לְשָׁנָה, וּבַשְּׁכוּנוֹת הַצְּפוּפוֹת כִּמְעַט אִי־אֶפְשָׁר לִנְשֹׁם.",
+        "latin": "Toshevet. Ha-kayits na'ase kham yoter mi-shana le-shana, u-va-shekhunot ha-tsefufot kim'at i-efshar linshom.",
+        "fr": "L’été devient plus chaud d’année en année et, dans les quartiers denses, il devient presque impossible de respirer."
+      },
+      {
+        "speaker": "מְתַכְנֵן",
+        "original": "הַמִּשְׁקָעִים הַמְּמוּצָעִים לֹא מְסַפְּרִים אֶת כָּל הַסִּיפּוּר; צָרִיךְ לִבְדֹּק גַּם אֶת עֹצֶם גַּלֵּי הַחֹם.",
+        "latin": "Metakhnen. Ha-mishka'im ha-memutsa'im lo mesaprim et kol ha-sipur; tsarikh livdok gam et otsem galei ha-khom.",
+        "fr": "Les précipitations moyennes ne racontent pas toute l’histoire ; il faut aussi mesurer l’intensité des vagues de chaleur."
+      },
+      {
+        "speaker": "תּוֹשֶׁבֶת",
+        "original": "אֲנִי מַעֲדִיפָה פִּתְרוֹנוֹת שֶׁמְּשַׁפְּרִים אֶת הַיּוֹם־יוֹם, לֹא רַק תּוֹכְנִיּוֹת עֲנָק שֶׁנִּשְׁאָרוֹת עַל הַנְּיָר.",
+        "latin": "Toshevet. Ani ma'adifa pitronot she-meshaprim et ha-yom-yom, lo rak tokhniyot anak she-nish'arot al ha-niyar.",
+        "fr": "Je préfère des solutions qui améliorent le quotidien, pas seulement de vastes plans qui restent sur le papier."
+      },
+      {
+        "speaker": "מְתַכְנֵן",
+        "original": "לָכֵן אָנוּ מְמַפִּים אֶת הָאִזּוֹרִים הַחַמִּים בְּיוֹתֵר וּמְתַעֲדְפִים שְׁתִילַת עֵצִים בָּהֶם.",
+        "latin": "Metakhnen. Lakhen anu memapim et ha-ezorim ha-khamim be-yoter u-meta'adfim shtilat etsim bahem.",
+        "fr": "Nous cartographions donc les zones les plus chaudes et y donnons la priorité à la plantation d’arbres."
+      },
+      {
+        "speaker": "תּוֹשֶׁבֶת",
+        "original": "אֲבָל עֵצִים צְעִירִים לֹא יִתְּנוּ צֵל מִיָּד. מָה נַעֲשֶׂה בְּשָׁנִים הַקְּרוֹבוֹת?",
+        "latin": "Toshevet. Aval etsim tse'irim lo yitnu tsel miyad. Ma na'ase be-shanim ha-krovot?",
+        "fr": "Mais les jeunes arbres ne donneront pas d’ombre immédiatement. Que ferons-nous dans les prochaines années ?"
+      },
+      {
+        "speaker": "מְתַכְנֵן",
+        "original": "נִצְטָרֵךְ לְהַצְלִיל מִדְרָכוֹת, לִפְתֹּחַ מֶרְכְּזֵי קֵרוּר וּלְהַתְאִים אֶת שְׁעוֹת הַפְּעִילוּת.",
+        "latin": "Metakhnen. Nits'tarekh lehatslil midrakhot, liftoakh merkazei kirur u-lehat'im et sha'ot ha-pe'ilut.",
+        "fr": "Nous devrons ombrager les trottoirs, ouvrir des centres de rafraîchissement et adapter les horaires d’activité."
+      },
+      {
+        "speaker": "תּוֹשֶׁבֶת",
+        "original": "כְּדֵי שֶׁהַמֶּרְכָּזִים יִהְיוּ נְגִישִׁים, הֵם חַיָּבִים לִהְיוֹת קְרוֹבִים לַתַּחְבּוּרָה הַצִּיבּוּרִית.",
+        "latin": "Toshevet. Kedei she-ha-merkazim yihyu negishim, hem khayavim lihyot krovim la-takhbura ha-tsiburit.",
+        "fr": "Pour que les centres soient accessibles, ils doivent être proches des transports publics."
+      },
+      {
+        "speaker": "מְתַכְנֵן",
+        "original": "נָכוֹן. וְעַל אַף הַמַּגְבָּלוֹת הַתַּקְצִיבִיּוֹת, נַצְטִרֵךְ לְהַתְחִיל בַּמְּקוֹמוֹת הַפְּגִיעִים בְּיוֹתֵר.",
+        "latin": "Metakhnen. Nakhon. Ve-al af ha-magbalot ha-taktsiviyot, nats'tarekh lehathil ba-mekomot ha-pegi'im be-yoter.",
+        "fr": "Exactement. Malgré les contraintes budgétaires, nous devrons commencer par les endroits les plus vulnérables."
+      },
+      {
+        "speaker": "תּוֹשֶׁבֶת",
+        "original": "אֵיךְ נוּכַל לְוַדֵּא שֶׁהַתּוֹשָׁבִים יִהְיוּ שֻׁתָּפִים בַּהַחְלָטוֹת וְלֹא רַק מְקַבְּלֵי הַשֵּׁרוּת?",
+        "latin": "Toshevet. Eikh nukhal levade she-ha-toshavim yihyu shutafim ba-hakhlatot ve-lo rak mekablei ha-sherut?",
+        "fr": "Comment garantir que les habitants participent aux décisions et ne soient pas seulement bénéficiaires du service ?"
+      },
+      {
+        "speaker": "מְתַכְנֵן",
+        "original": "נְקַיֵּם מִפְגָּשִׁים בְּכָל שְׁכוּנָה וְנִפְרְסֵם אֶת הַנִּימוּקִים לְכָל הַחְלָטָה.",
+        "latin": "Metakhnen. Nekayem mifgashim be-khol shekhuna ve-nifrasem et ha-nimukim le-khol hakhlata.",
+        "fr": "Nous organiserons des réunions dans chaque quartier et publierons les motifs de chaque décision."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Le comparatif progressif avec יוֹתֵר מִ־",
+        "example": "חַם יוֹתֵר מִשָּׁנָה לְשָׁנָה",
+        "explanation": "יוֹתֵר suivi de מִ־ permet une comparaison ; la répétition temporelle signifie « de plus en plus / d’année en année »."
+      },
+      {
+        "title": "La proposition relative avec שֶׁ־",
+        "example": "פִּתְרוֹנוֹת שֶׁמְּשַׁפְּרִים",
+        "explanation": "שֶׁ־ introduit une relative. Le verbe s’accorde avec l’antécédent."
+      },
+      {
+        "title": "L’infinitif de but avec כְּדֵי שֶׁ־",
+        "example": "כְּדֵי שֶׁהַמֶּרְכָּזִים יִהְיוּ נְגִישִׁים",
+        "explanation": "Quand le sujet de la subordonnée est exprimé, כְּדֵי שֶׁ־ est suivi d’un verbe conjugué."
+      },
+      {
+        "title": "La concession avec עַל אַף",
+        "example": "עַל אַף הַמַּגְבָּלוֹת",
+        "explanation": "עַל אַף + nom signifie « malgré ». La forme plus longue עַל אַף שֶׁ־ introduit une proposition."
+      },
+      {
+        "title": "Le futur à la première personne du pluriel",
+        "example": "נַצְטָרֵךְ / נְקַיֵּם",
+        "explanation": "Le futur en נ־ marque ici « nous » ; il sert à annoncer un engagement collectif."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "גַּל חֹם",
+        "latin": "gal khom",
+        "meaning": "vague de chaleur",
+        "kind": "expression"
+      },
+      {
+        "term": "צָפוּף",
+        "latin": "tsafuf",
+        "meaning": "dense, surpeuplé",
+        "kind": "adjectif"
+      },
+      {
+        "term": "מִדְרָכָה",
+        "latin": "midrakha",
+        "meaning": "trottoir",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "הַצְלָלָה",
+        "latin": "hatslala",
+        "meaning": "ombrage",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "מֶרְכָּז קֵרוּר",
+        "latin": "merkaz kirur",
+        "meaning": "centre de rafraîchissement",
+        "kind": "expression"
+      },
+      {
+        "term": "נָגִישׁ",
+        "latin": "nagish",
+        "meaning": "accessible",
+        "kind": "adjectif"
+      },
+      {
+        "term": "מַגְבָּלָה",
+        "latin": "magbala",
+        "meaning": "contrainte, limite",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "פָּגִיעַ",
+        "latin": "pagia",
+        "meaning": "vulnérable",
+        "kind": "adjectif"
+      },
+      {
+        "term": "שֻׁתָּף",
+        "latin": "shutaf",
+        "meaning": "partenaire, associé",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "נִימוּק",
+        "latin": "nimuk",
+        "meaning": "motif, justification",
+        "kind": "nom masculin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Que signifie פָּגִיעַ ?",
+        "options": [
+          "dense",
+          "vulnérable",
+          "accessible"
+        ],
+        "accepted": [
+          "vulnérable"
+        ],
+        "solution": "vulnérable",
+        "explanation": "פָּגִיעַ signifie vulnérable."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « malgré les contraintes » : עַל אַף הַ___",
+        "prompt": "מַגְבָּלוֹת",
+        "accepted": [
+          "מַגְבָּלוֹת"
+        ],
+        "solution": "מַגְבָּלוֹת",
+        "explanation": "מַגְבָּלוֹת signifie contraintes."
+      },
+      {
+        "type": "text",
+        "question": "Quel terme désigne un trottoir ?",
+        "prompt": "מִדְרָכָה",
+        "accepted": [
+          "מִדְרָכָה"
+        ],
+        "solution": "מִדְרָכָה",
+        "explanation": "מִדְרָכָה signifie trottoir."
+      },
+      {
+        "type": "choice",
+        "question": "Quelle structure introduit ici le but ?",
+        "options": [
+          "עַל אַף",
+          "כְּדֵי שֶׁ־",
+          "יוֹתֵר מִ־"
+        ],
+        "accepted": [
+          "כְּדֵי שֶׁ־"
+        ],
+        "solution": "כְּדֵי שֶׁ־",
+        "explanation": "כְּדֵי שֶׁ־ introduit le but."
+      }
+    ]
+  },
+  "3": {
+    "title": "Mémoire collective et récits historiques",
+    "setting": "Une historienne et un journaliste discutent d’un projet d’archives orales à Jérusalem.",
+    "dialogue": [
+      {
+        "speaker": "עִתּוֹנַאי",
+        "original": "הַאִם עֵדוּת אִישִׁית יְכוֹלָה לְהִיחָשֵׁב מָקוֹר הִיסְטוֹרִי מְהֵימָן?",
+        "latin": "Itonai. Ha-im edut ishit yekhola le-hikhashev makor histor'i meheyman?",
+        "fr": "Un témoignage personnel peut-il être considéré comme une source historique fiable ?"
+      },
+      {
+        "speaker": "הִיסְטוֹרְיוֹנִית",
+        "original": "הוּא חָשׁוּב מְאוֹד, אֲבָל אֵין לְקַבֵּל אוֹתוֹ כְּפָשׁוּטוֹ. הַזִּכָּרוֹן בּוֹרֵר וּמְעַצֵּב אֶת הֶעָבָר.",
+        "latin": "Historiyonit. Hu khashuv me'od, aval ein lekabel oto ke-feshuto. Ha-zikaron borer u-me'atsev et he-avar.",
+        "fr": "Il est très important, mais il ne faut pas le prendre au pied de la lettre. La mémoire sélectionne et façonne le passé."
+      },
+      {
+        "speaker": "עִתּוֹנַאי",
+        "original": "כְּלוֹמַר, גַּם מִי שֶׁמְּדַבֵּר בְּכֵנוּת עָשׂוּי לִטְעוֹת?",
+        "latin": "Itonai. Klomar, gam mi she-medaber be-khenut asui lit'ot?",
+        "fr": "Autrement dit, même une personne qui parle sincèrement peut se tromper ?"
+      },
+      {
+        "speaker": "הִיסְטוֹרְיוֹנִית",
+        "original": "בְּוַדַּאי. חוֹלֵף זְמַן רַב, וְהַפְּרָטִים מִתְעַרְבְּבִים עִם פֵּרוּשִׁים שֶׁנּוֹלְדוּ לְאַחַר מַעֲשֶׂה.",
+        "latin": "Historiyonit. Be-vaday. Kholef zman rav, ve-ha-pratim mit'arvevim im perushim she-noldu le-akhar ma'ase.",
+        "fr": "Bien sûr. Le temps passe, et les détails se mêlent aux interprétations apparues après les faits."
+      },
+      {
+        "speaker": "עִתּוֹנַאי",
+        "original": "אֵיךְ אֶפְשָׁר לְהַבְחִין בֵּין זִכָּרוֹן מְקוֹרִי לְבֵין עִצּוּב מְאֻחָר?",
+        "latin": "Itonai. Eikh efshar lehavkhin bein zikaron mekori le-vein itsuv me'ukhar?",
+        "fr": "Comment distinguer un souvenir initial d’une reconstruction ultérieure ?"
+      },
+      {
+        "speaker": "הִיסְטוֹרְיוֹנִית",
+        "original": "מַשְׁוִים בֵּין עֵדֻיּוֹת, בּוֹדְקִים מִסְמָכִים וּמְצַיְּנִים בְּמְפוֹרָשׁ אֶת מַה שֶּׁאֵינוֹ יָדוּעַ.",
+        "latin": "Historiyonit. Mashvim bein eduyot, bodkim mismakhim u-metsaynim be-meforash et ma she-eino yadu'a.",
+        "fr": "On compare les témoignages, on examine les documents et on indique explicitement ce qui demeure inconnu."
+      },
+      {
+        "speaker": "עִתּוֹנַאי",
+        "original": "הַאִם יֵשׁ סַכָּנָה שֶׁהַפְּרוֹיֶקְט יְחַזֵּק סִיפּוּר אֶחָד עַל חֶשְׁבּוֹן אֲחֵרִים?",
+        "latin": "Itonai. Ha-im yesh sakana she-ha-proyekt yekh azek sipur ekhad al kheshbon akherim?",
+        "fr": "Le projet risque-t-il de renforcer un récit au détriment des autres ?"
+      },
+      {
+        "speaker": "הִיסְטוֹרְיוֹנִית",
+        "original": "זֹאת אֶפְשָׁרוּת שֶׁאָנוּ חַיָּבִים לְהָבִיא בְּחֶשְׁבּוֹן. לָכֵן נְחַפֵּשׂ מִגְוָן קוֹלוֹת וְלֹא נִכְפֶּה מַסְגֶּרֶת אַחַת.",
+        "latin": "Historiyonit. Zot efsharut she-anu khayavim lehavi be-kheshbon. Lakhen nekhapses migvan kolot ve-lo nikhpe masgeret akhat.",
+        "fr": "C’est une possibilité que nous devons prendre en compte. Nous rechercherons donc une diversité de voix sans imposer un cadre unique."
+      },
+      {
+        "speaker": "עִתּוֹנַאי",
+        "original": "הַאִם תַּפְרִידוּ בֵּין הַדְּבָרִים שֶׁנֶּאֶמְרוּ לְבֵין הַפֵּרוּשׁ שֶׁל הַחוֹקְרִים?",
+        "latin": "Itonai. Ha-im tafridu bein ha-devarim she-ne'emru le-vein ha-perush shel ha-khokrim?",
+        "fr": "Séparerez-vous les propos rapportés de l’interprétation des chercheurs ?"
+      },
+      {
+        "speaker": "הִיסְטוֹרְיוֹנִית",
+        "original": "כֵּן. הַמַּטָּרָה אֵינָהּ לִיצֹר אֱמֶת אַחַת, אֶלָּא לְהַצִּיג מְקוֹרוֹת, סְתִירוֹת וּשְׁאֵלוֹת פְּתוּחוֹת.",
+        "latin": "Historiyonit. Ken. Ha-matara eina litsor emet akhat, ela lehatsig mekorot, stir ot u-she'elot petukhot.",
+        "fr": "Oui. Le but n’est pas de créer une vérité unique, mais de présenter les sources, les contradictions et les questions ouvertes."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "L’infinitif impersonnel avec אֵין לְ־",
+        "example": "אֵין לְקַבֵּל אוֹתוֹ",
+        "explanation": "אֵין לְ + infinitif exprime qu’il ne faut pas ou qu’il n’est pas permis de faire quelque chose."
+      },
+      {
+        "title": "La tournure כְּפָשׁוּטוֹ",
+        "example": "לְקַבֵּל אוֹתוֹ כְּפָשׁוּטוֹ",
+        "explanation": "Littéralement « comme sa simplicité » ; l’expression signifie prendre quelque chose au pied de la lettre."
+      },
+      {
+        "title": "Le participe comme vérité générale",
+        "example": "הַזִּכָּרוֹן בּוֹרֵר וּמְעַצֵּב",
+        "explanation": "Le présent hébreu exprime ici des processus généraux et non une action limitée au moment présent."
+      },
+      {
+        "title": "La relative nominale avec שֶׁ־",
+        "example": "אֶפְשָׁרוּת שֶׁאָנוּ חַיָּבִים",
+        "explanation": "La relative précise le nom précédent ; le sujet de la relative est exprimé après שֶׁ־."
+      },
+      {
+        "title": "L’opposition corrective אֵינָהּ... אֶלָּא",
+        "example": "אֵינָהּ לִיצֹר אֱמֶת אַחַת, אֶלָּא לְהַצִּיג",
+        "explanation": "Cette structure nie une interprétation et lui substitue une autre : « non pas…, mais… »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "עֵדוּת",
+        "latin": "edut",
+        "meaning": "témoignage",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "מְהֵימָן",
+        "latin": "meheyman",
+        "meaning": "fiable",
+        "kind": "adjectif"
+      },
+      {
+        "term": "זִכָּרוֹן",
+        "latin": "zikaron",
+        "meaning": "mémoire, souvenir",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "לְעַצֵּב",
+        "latin": "le'atsev",
+        "meaning": "façonner",
+        "kind": "verbe"
+      },
+      {
+        "term": "פֵּרוּשׁ",
+        "latin": "perush",
+        "meaning": "interprétation",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "לְהַבְחִין",
+        "latin": "lehavkhin",
+        "meaning": "distinguer",
+        "kind": "verbe"
+      },
+      {
+        "term": "מִסְמָךְ",
+        "latin": "mismakh",
+        "meaning": "document",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "בְּמְפוֹרָשׁ",
+        "latin": "be-meforash",
+        "meaning": "explicitement",
+        "kind": "adverbe"
+      },
+      {
+        "term": "מִגְוָן",
+        "latin": "migvan",
+        "meaning": "diversité",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "סְתִירָה",
+        "latin": "stira",
+        "meaning": "contradiction",
+        "kind": "nom féminin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel mot signifie « témoignage » ?",
+        "options": [
+          "עֵדוּת",
+          "מִגְוָן",
+          "סְתִירָה"
+        ],
+        "accepted": [
+          "עֵדוּת"
+        ],
+        "solution": "עֵדוּת",
+        "explanation": "עֵדוּת signifie témoignage."
+      },
+      {
+        "type": "text",
+        "question": "Complétez la structure « non pas…, mais… » : אֵינָהּ…, ___",
+        "prompt": "אֶלָּא",
+        "accepted": [
+          "אֶלָּא"
+        ],
+        "solution": "אֶלָּא",
+        "explanation": "אֶלָּא introduit l’alternative corrective."
+      },
+      {
+        "type": "text",
+        "question": "Quel adverbe signifie « explicitement » ?",
+        "prompt": "בְּמְפוֹרָשׁ",
+        "accepted": [
+          "בְּמְפוֹרָשׁ"
+        ],
+        "solution": "בְּמְפוֹרָשׁ",
+        "explanation": "בְּמְפוֹרָשׁ signifie explicitement."
+      },
+      {
+        "type": "choice",
+        "question": "Quelle expression signifie « au pied de la lettre » ?",
+        "options": [
+          "כְּפָשׁוּטוֹ",
+          "בְּמְפוֹרָשׁ",
+          "לְאַחַר מַעֲשֶׂה"
+        ],
+        "accepted": [
+          "כְּפָשׁוּטוֹ"
+        ],
+        "solution": "כְּפָשׁוּטוֹ",
+        "explanation": "כְּפָשׁוּטוֹ signifie au pied de la lettre."
+      }
+    ]
+  },
+  "4": {
+    "title": "La cohésion sociale et le débat démocratique",
+    "setting": "Une table ronde radiophonique sur la polarisation du débat public en Israël.",
+    "dialogue": [
+      {
+        "speaker": "מַנְחָה",
+        "original": "הַשִּׂיחַ הַצִּיבּוּרִי נַעֲשָׂה מְקֻטָּב יוֹתֵר. מָה אֶפְשָׁר לַעֲשׂוֹת כְּדֵי לְהַחְזִיר אֵמוּן?",
+        "latin": "Mankhe. Ha-siyakh ha-tsiburi na'ase mek utav yoter. Ma efshar la'asot kedei lehakhzir emun?",
+        "fr": "Le débat public devient de plus en plus polarisé. Que peut-on faire pour rétablir la confiance ?"
+      },
+      {
+        "speaker": "מַדְרִיכָה",
+        "original": "רִאשִׁית, צָרִיךְ לְהַבְדִּיל בֵּין מַחְלֹקֶת עַל עוּבְדוֹת לְבֵין מַחְלֹקֶת עַל עֶרְכִּים.",
+        "latin": "Madrikha. Rishit, tsarikh lehavdil bein makhloket al uvdot le-vein makhloket al erkhim.",
+        "fr": "Tout d’abord, il faut distinguer un désaccord sur les faits d’un désaccord sur les valeurs."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "אֲבָל כְּשֶׁכָּל צַד מַטְרִים כַּוָּנוֹת זָדוֹנוֹת לַצַּד הָאַחֵר, הַהַקְשָׁבָה נַעֲשֵׂית כִּמְעַט בִּלְתִּי אֶפְשָׁרִית.",
+        "latin": "Mankhe. Aval kshe-khol tsad matrim kavanot zedonot la-tsad ha-akher, ha-hakshava na'aset kim'at bilti efsharit.",
+        "fr": "Mais lorsque chaque camp prête des intentions malveillantes à l’autre, l’écoute devient presque impossible."
+      },
+      {
+        "speaker": "מַדְרִיכָה",
+        "original": "לָכֵן עָלֵינוּ לִיצֹר מִסְגְּרוֹת שֶׁבָּהֶן אֶפְשָׁר לְהוֹדוֹת בְּחֶסְרוֹן יְדִיעָה מִבְּלִי לְהֵחָשֵׁב חַלָּשִׁים.",
+        "latin": "Madrikha. Lakhen aleinu litsor misgerot she-ba-hen efshar lehodot be-khesron yedi'a mi-bli lehikhashev khalashim.",
+        "fr": "Nous devons donc créer des cadres où l’on peut reconnaître son manque de connaissances sans être considéré comme faible."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "הַאִם זֶה מְחַיֵּב לְוַתֵּר עַל עֶמְדּוֹת עֶקְרוֹנִיּוֹת?",
+        "latin": "Mankhe. Ha-im ze mekhayev levater al emdot ekroniyot?",
+        "fr": "Cela oblige-t-il à renoncer à des positions de principe ?"
+      },
+      {
+        "speaker": "מַדְרִיכָה",
+        "original": "לֹא. הַמַּטָּרָה אֵינָהּ לְטַשְׁטֵשׁ הֶבְדֵּלִים, אֶלָּא לְנַהֵל אוֹתָם בְּלִי לִשְׁלוֹל אֶת לֵגִיטִימִיּוּת הַזּוּלָת.",
+        "latin": "Madrikha. Lo. Ha-matara eina letashtesh hevdelim, ela lenahel otam bli lishlol et legitimiyut ha-zulat.",
+        "fr": "Non. Le but n’est pas d’effacer les différences, mais de les gérer sans nier la légitimité de l’autre."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "וּמָה תַּפְקִידָם שֶׁל הַמּוֹסָדוֹת?",
+        "latin": "Mankhe. U-ma tafkidam shel ha-mosadot?",
+        "fr": "Et quel est le rôle des institutions ?"
+      },
+      {
+        "speaker": "מַדְרִיכָה",
+        "original": "הֵן צְרִיכוֹת לִפְעֹל בְּעִקְבִיּוּת, לְהַסְבִּיר אֶת הַחְלָטוֹתֵיהֶן וּלְהַחִיל אֶת אוֹתָם כְּלָלִים עַל כֻּלָּם.",
+        "latin": "Madrikha. Hen tsrikhot lif'ol be-ikviyut, lehasbir et hakhlatoteihen u-lehakhil et otam klalim al kulam.",
+        "fr": "Elles doivent agir avec cohérence, expliquer leurs décisions et appliquer les mêmes règles à tous."
+      },
+      {
+        "speaker": "מַנְחָה",
+        "original": "אֵיךְ מוֹדְדִים הַצְלָחָה בְּתַהֲלִיךְ כָּזֶה?",
+        "latin": "Mankhe. Eikh modedim hatslakha be-tahalikh kaze?",
+        "fr": "Comment mesure-t-on la réussite d’un tel processus ?"
+      },
+      {
+        "speaker": "מַדְרִיכָה",
+        "original": "לֹא לְפִי הֶעְדֵּר מַחְלֹקֶת, אֶלָּא לְפִי הַיְכוֹלֶת לְהִתְוַכֵּחַ בְּלִי לְפָרֵק אֶת הַמִּסְגֶּרֶת הַמְּשֻׁתֶּפֶת.",
+        "latin": "Madrikha. Lo lefi he'eder makhloket, ela lefi ha-yekholet lehitvake'akh bli lefarek et ha-misgeret ha-meshutefet.",
+        "fr": "Non pas à l’absence de désaccord, mais à la capacité de débattre sans détruire le cadre commun."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "L’obligation rhétorique avec עָלֵינוּ לְ־",
+        "example": "עָלֵינוּ לִיצֹר מִסְגְּרוֹת",
+        "explanation": "עָלֵינוּ signifie « il nous incombe de » et se construit avec לְ + infinitif."
+      },
+      {
+        "title": "La tournure אֵינָהּ... אֶלָּא",
+        "example": "הַמַּטָּרָה אֵינָהּ לְטַשְׁטֵשׁ..., אֶלָּא לְנַהֵל",
+        "explanation": "Elle oppose une définition rejetée à la définition retenue."
+      },
+      {
+        "title": "Le passif adjectival avec בִּלְתִּי",
+        "example": "בִּלְתִּי אֶפְשָׁרִית",
+        "explanation": "בִּלְתִּי forme une négation soutenue devant un adjectif ou un nom : « impossible »."
+      },
+      {
+        "title": "Le gérondif / infinitif après מִבְּלִי",
+        "example": "מִבְּלִי לְהֵחָשֵׁב חַלָּשִׁים",
+        "explanation": "La préposition מִבְּלִי suivie d’un infinitif indique ce qui est évité ou non requis."
+      },
+      {
+        "title": "La concession avec לֹא לְפִי... אֶלָּא לְפִי",
+        "example": "לֹא לְפִי הֶעְדֵּר..., אֶלָּא לְפִי הַיְכוֹלֶת",
+        "explanation": "Structure contrastive qui déplace le critère d’évaluation : « non pas selon…, mais selon… »."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "מְקֻטָּב",
+        "latin": "mekutav",
+        "meaning": "polarisé",
+        "kind": "adjectif"
+      },
+      {
+        "term": "מַחְלֹקֶת",
+        "latin": "makhloket",
+        "meaning": "désaccord, controverse",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "עֶרְכִּים",
+        "latin": "erkhim",
+        "meaning": "valeurs",
+        "kind": "nom masculin pluriel"
+      },
+      {
+        "term": "כַּוָּנָה זְדוֹנִית",
+        "latin": "kavana zedonit",
+        "meaning": "intention malveillante",
+        "kind": "expression"
+      },
+      {
+        "term": "מִסְגֶּרֶת",
+        "latin": "misgeret",
+        "meaning": "cadre",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "חֶסְרוֹן יְדִיעָה",
+        "latin": "khesron yedi'a",
+        "meaning": "manque de connaissances",
+        "kind": "expression"
+      },
+      {
+        "term": "עֶמְדָּה",
+        "latin": "emda",
+        "meaning": "position, point de vue",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "לְטַשְׁטֵשׁ",
+        "latin": "letashtesh",
+        "meaning": "brouiller, estomper",
+        "kind": "verbe"
+      },
+      {
+        "term": "לֵגִיטִימִיּוּת",
+        "latin": "legitimiyut",
+        "meaning": "légitimité",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "עִקְבִיּוּת",
+        "latin": "ikviyut",
+        "meaning": "cohérence, constance",
+        "kind": "nom féminin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel adjectif signifie « polarisé » ?",
+        "options": [
+          "מְקֻטָּב",
+          "עִקְבִיּוּת",
+          "מִסְגֶּרֶת"
+        ],
+        "accepted": [
+          "מְקֻטָּב"
+        ],
+        "solution": "מְקֻטָּב",
+        "explanation": "מְקֻטָּב signifie polarisé."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « il nous incombe de créer » : עָלֵינוּ ___",
+        "prompt": "לִיצֹר",
+        "accepted": [
+          "לִיצֹר"
+        ],
+        "solution": "לִיצֹר",
+        "explanation": "עָלֵינוּ לִיצֹר signifie il nous incombe de créer."
+      },
+      {
+        "type": "text",
+        "question": "Quel nom signifie « légitimité » ?",
+        "prompt": "לֵגִיטִימִיּוּת",
+        "accepted": [
+          "לֵגִיטִימִיּוּת"
+        ],
+        "solution": "לֵגִיטִימִיּוּת",
+        "explanation": "לֵגִיטִימִיּוּת signifie légitimité."
+      },
+      {
+        "type": "choice",
+        "question": "Quelle structure signifie « non pas selon…, mais selon… » ?",
+        "options": [
+          "לֹא לְפִי... אֶלָּא לְפִי",
+          "מִבְּלִי לְ־",
+          "עַל אַף"
+        ],
+        "accepted": [
+          "לֹא לְפִי... אֶלָּא לְפִי"
+        ],
+        "solution": "לֹא לְפִי... אֶלָּא לְפִי",
+        "explanation": "Elle oppose deux critères."
+      }
+    ]
+  },
+  "5": {
+    "title": "Les politiques publiques et leurs effets inattendus",
+    "setting": "Deux spécialistes évaluent une réforme du logement lors d’un colloque à Beer-Sheva.",
+    "dialogue": [
+      {
+        "speaker": "כַּלְכָּלָנִית",
+        "original": "הָרֵפוֹרְמָה נוֹעֲדָה לְהוֹרִיד אֶת מְחִירֵי הַדִּירוֹת, אֲבָל הַתּוֹצָאוֹת בַּשֶּׁטַח מְעֹרָבוֹת.",
+        "latin": "Kalkalanit. Ha-reforma no'ada lehorid et mekhirei ha-dirot, aval ha-totsa'ot ba-shetakh me'oravot.",
+        "fr": "La réforme visait à faire baisser les prix des logements, mais les résultats sur le terrain sont mitigés."
+      },
+      {
+        "speaker": "חוֹקֵר",
+        "original": "זֶה לֹא מַפְתִּיעַ. כְּשֶׁמְּשַׁנִּים כְּלָל אֶחָד, הַשּׁוּק מִסְתַּגֵּל וְלִפְעָמִים מְפַתֵּחַ מַסְלוּלֵי עֲקִיפָה.",
+        "latin": "Khoker. Ze lo maftia. Kshe-meshanim klal ekhad, ha-shuk mistagel ve-lif'amim mefate'akh maslulei akifa.",
+        "fr": "Ce n’est pas surprenant. Lorsqu’on modifie une règle, le marché s’adapte et développe parfois des voies de contournement."
+      },
+      {
+        "speaker": "כַּלְכָּלָנִית",
+        "original": "הַאִם הַמְּדִינָה הֵבִיאָה בְּחֶשְׁבּוֹן אֶת הַהַשְׁפָּעָה עַל שׂוֹכְרִים וְלֹא רַק עַל רוֹכְשִׁים?",
+        "latin": "Kalkalanit. Ha-im ha-medina hevi'a be-kheshbon et ha-hashpa'a al sokhrim ve-lo rak al rokhsim?",
+        "fr": "L’État a-t-il pris en compte l’effet sur les locataires et pas seulement sur les acheteurs ?"
+      },
+      {
+        "speaker": "חוֹקֵר",
+        "original": "לֹא בְּמִדָּה מַסְפֶּקֶת. הַהֲטָבוֹת הִגִּיעוּ לְחֵלֶק מִן הָאֻכְלוּסִיָּה, אַךְ הַהִיצָּע נִשְׁאַר מֻגְבָּל.",
+        "latin": "Khoker. Lo be-mida maspeket. Ha-hatavot higi'u le-khelek min ha-ukhlusiya, akh ha-hits'a nish'ar mugbal.",
+        "fr": "Pas suffisamment. Les avantages ont bénéficié à une partie de la population, mais l’offre est restée limitée."
+      },
+      {
+        "speaker": "כַּלְכָּלָנִית",
+        "original": "מִכָּאן שֶׁסִּבְסוּד בִּלְבַד אֵינוֹ פּוֹתֵר אֶת הַמַּחְסוֹר.",
+        "latin": "Kalkalanit. Mi-kan she-subsid bilvad eino poter et ha-makhsor.",
+        "fr": "Il en ressort qu’une subvention à elle seule ne résout pas la pénurie."
+      },
+      {
+        "speaker": "חוֹקֵר",
+        "original": "בְּדִיּוּק. בְּלִי הַשְׁקָעָה בְּתַשְׁתִּיּוֹת וּבְתִכְנוּן אָרְטוֹנִי, הַבִּיקוּשׁ יַמְשִׁיךְ לַעֲלוֹת.",
+        "latin": "Khoker. Be-diyuk. Bli hashka'a be-tashtiyot u-ve-tikhnun artoni, ha-bikush yamshikh la'alot.",
+        "fr": "Exactement. Sans investissement dans les infrastructures et l’aménagement urbain, la demande continuera d’augmenter."
+      },
+      {
+        "speaker": "כַּלְכָּלָנִית",
+        "original": "אֵילוּ מְדָדִים יַעֲזְרוּ לָנוּ לִבְדֹּק אִם הָרֵפוֹרְמָה הִצְלִיחָה?",
+        "latin": "Kalkalanit. Eilu medadim ya'azru lanu livdok im ha-reforma hitslikha?",
+        "fr": "Quels indicateurs nous aideront à vérifier si la réforme a réussi ?"
+      },
+      {
+        "speaker": "חוֹקֵר",
+        "original": "לֹא רַק הַמְּחִיר הַמְּמוּצָע, אֶלָּא גַּם הַנְּגִישׁוּת לַתַּחְבּוּרָה, לַתַּעֲסוּקָה וְלַשֵּׁרוּתִים.",
+        "latin": "Khoker. Lo rak ha-mekhir ha-memutsa, ela gam ha-negishut la-takhbura, la-ta'asuka ve-la-sherutim.",
+        "fr": "Pas seulement le prix moyen, mais aussi l’accès aux transports, à l’emploi et aux services."
+      },
+      {
+        "speaker": "כַּלְכָּלָנִית",
+        "original": "וּמָה נַעֲשֶׂה אִם הַמְּדָדִים יַרְאוּ שֶׁהַפְּגִיעָה בַּקְּבוּצוֹת הַחַלָּשׁוֹת גָּדְלָה?",
+        "latin": "Kalkalanit. U-ma na'ase im ha-medadim yar'u she-ha-pegi'a ba-kvutsot ha-khalashot gadla?",
+        "fr": "Que ferons-nous si les indicateurs montrent que les groupes vulnérables ont été davantage touchés ?"
+      },
+      {
+        "speaker": "חוֹקֵר",
+        "original": "נִצְטָרֵךְ לְתַקֵּן אֶת הַמְּדִינִיּוּת, וּלְהַכִּיר בְּכָךְ שֶׁגַּם כַּוָּנָה טוֹבָה עֲלוּלָה לְהָנִיב תּוֹצָאָה שֶׁאֵינָהּ רְצוּיָה.",
+        "latin": "Khoker. Nits'tarekh letaken et ha-mediniyut, u-leh akir be-kakh she-gam kavana tova alula lehaniv totsa'a she-eina ret suya.",
+        "fr": "Nous devrons corriger la politique et reconnaître qu’une bonne intention peut produire un résultat indésirable."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "La finalité avec נוֹעֲדָה לְ־",
+        "example": "הָרֵפוֹרְמָה נוֹעֲדָה לְהוֹרִיד",
+        "explanation": "נוֹעַד לְ + infinitif signifie « être destiné à / viser à »."
+      },
+      {
+        "title": "La conséquence déduite avec מִכָּאן שֶׁ־",
+        "example": "מִכָּאן שֶׁסִּבְסוּד... אֵינוֹ פּוֹתֵר",
+        "explanation": "מִכָּאן שֶׁ־ introduit une conclusion logique : « il en découle que »."
+      },
+      {
+        "title": "La structure contrastive לֹא רַק... אֶלָּא גַּם",
+        "example": "לֹא רַק הַמְּחִיר..., אֶלָּא גַּם הַנְּגִישׁוּת",
+        "explanation": "Elle coordonne deux éléments en renforçant le second : « non seulement…, mais aussi… »."
+      },
+      {
+        "title": "La condition avec אִם",
+        "example": "אִם הַמְּדָדִים יַרְאוּ",
+        "explanation": "אִם introduit une condition ; le futur est naturel lorsque l’hypothèse concerne une situation à venir."
+      },
+      {
+        "title": "Le potentiel avec עָלוּל לְ־",
+        "example": "עֲלוּלָה לְהָנִיב תּוֹצָאָה",
+        "explanation": "עָלוּל לְ + infinitif exprime un risque ou une conséquence possible, souvent indésirable."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "רֵפוֹרְמָה",
+        "latin": "reforma",
+        "meaning": "réforme",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "לְהִסְתַּגֵּל",
+        "latin": "lehistagel",
+        "meaning": "s’adapter",
+        "kind": "verbe"
+      },
+      {
+        "term": "מַסְלוּל עֲקִיפָה",
+        "latin": "maslul akifa",
+        "meaning": "voie de contournement",
+        "kind": "expression"
+      },
+      {
+        "term": "שׂוֹכֵר",
+        "latin": "sokher",
+        "meaning": "locataire",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "רוֹכֵשׁ",
+        "latin": "rokhesh",
+        "meaning": "acheteur, acquéreur",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "הֲטָבָה",
+        "latin": "hatava",
+        "meaning": "avantage, bénéfice",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "הִיצָּע",
+        "latin": "hits'a",
+        "meaning": "offre",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "מַחְסוֹר",
+        "latin": "makhsor",
+        "meaning": "pénurie",
+        "kind": "nom masculin"
+      },
+      {
+        "term": "תַּשְׁתִּית",
+        "latin": "tashtit",
+        "meaning": "infrastructure",
+        "kind": "nom féminin"
+      },
+      {
+        "term": "מְדִינִיּוּת",
+        "latin": "mediniyut",
+        "meaning": "politique publique",
+        "kind": "nom féminin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Quel terme signifie « pénurie » ?",
+        "options": [
+          "הִיצָּע",
+          "מַחְסוֹר",
+          "הֲטָבָה"
+        ],
+        "accepted": [
+          "מַחְסוֹר"
+        ],
+        "solution": "מַחְסוֹר",
+        "explanation": "מַחְסוֹר signifie pénurie."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « il en découle que » : מִכָּאן ___",
+        "prompt": "שֶׁ־",
+        "accepted": [
+          "שֶׁ־"
+        ],
+        "solution": "שֶׁ־",
+        "explanation": "מִכָּאן שֶׁ־ introduit une conclusion."
+      },
+      {
+        "type": "text",
+        "question": "Quel verbe signifie « s’adapter » ?",
+        "prompt": "לְהִסְתַּגֵּל",
+        "accepted": [
+          "לְהִסְתַּגֵּל"
+        ],
+        "solution": "לְהִסְתַּגֵּל",
+        "explanation": "לְהִסְתַּגֵּל signifie s’adapter."
+      },
+      {
+        "type": "choice",
+        "question": "Quelle structure signifie « non seulement…, mais aussi… » ?",
+        "options": [
+          "לֹא רַק... אֶלָּא גַּם",
+          "עַל אַף",
+          "מִבְּלִי"
+        ],
+        "accepted": [
+          "לֹא רַק... אֶלָּא גַּם"
+        ],
+        "solution": "לֹא רַק... אֶלָּא גַּם",
+        "explanation": "Cette structure ajoute un second élément."
+      }
+    ]
+  }
+}
   },
  italian: {
   "A2": {
