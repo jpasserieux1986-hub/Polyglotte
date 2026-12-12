@@ -1,6 +1,6 @@
 export const swahiliA2Lessons = {
  A2: {
-  1:{title:'Kupanga safari ya kikazi',setting:'Organiser un déplacement professionnel',dialogue:[
+  1:{title:'Kupanga safari ya kikazi', setting:'Organiser un déplacement professionnel', culture:"En Tanzanie et au Kenya, l’heure est souvent exprimée selon un système swahili où le décompte commence au lever du soleil. Dans les échanges de voyage, il est utile de confirmer le système utilisé.",dialogue:[
    {speaker:'Amina',original:'Je, umeweka nafasi ya tiketi ya treni?',latin:'Je, umeweka nafasi ya tiketi ya treni?',fr:'As-tu réservé le billet de train ?'},
    {speaker:'Juma',original:'Bado, nilikuwa nasubiri uthibitisho wa mkutano.',latin:'Bado, nilikuwa nasubiri uthibitisho wa mkutano.',fr:'Pas encore, j’attendais la confirmation de la réunion.'},
    {speaker:'Amina',original:'Mkutano utaanza saa ngapi?',latin:'Mkutano utaanza saa ngapi?',fr:'À quelle heure la réunion commencera-t-elle ?'},
@@ -34,7 +34,7 @@ export const swahiliA2Lessons = {
    {type:'text',question:'Complétez « à pied » : kwa ___.',prompt:'kwa ___',accepted:['miguu'],solution:'miguu',explanation:'Kwa miguu signifie à pied.'},
    {type:'choice',question:'Que signifie mapema ?',options:['Tôt','Demain','En retard'],accepted:['Tôt'],explanation:'Mapema signifie tôt.'}
   ]},
-  2:{title:'Kutatua tatizo la nyumba',setting:'Signaler un problème au propriétaire',dialogue:[
+  2:{title:'Kutatua tatizo la nyumba', setting:'Signaler un problème au propriétaire', culture:"Dans les villes d’Afrique de l’Est, les relations avec le propriétaire et les arrangements pratiques autour du logement passent souvent par des échanges directs et la clarification des responsabilités.",dialogue:[
    {speaker:'Neema',original:'Samahani, ningependa kuzungumza kuhusu bomba la maji jikoni.',latin:'Samahani, ningependa kuzungumza kuhusu bomba la maji jikoni.',fr:'Excusez-moi, j’aimerais parler du robinet de la cuisine.'},
    {speaker:'Mmiliki',original:'Kuna tatizo gani hasa?',latin:'Kuna tatizo gani hasa?',fr:'Quel est exactement le problème ?'},
    {speaker:'Neema',original:'Maji yanavuja tangu jana jioni, na sakafu inakuwa na maji.',latin:'Maji yanavuja tangu jana jioni, na sakafu inakuwa na maji.',fr:'L’eau fuit depuis hier soir et le sol se retrouve mouillé.'},
@@ -68,7 +68,7 @@ export const swahiliA2Lessons = {
    {type:'text',question:'Complétez « pour le moment » : kwa ___.',prompt:'kwa ___',accepted:['sasa'],solution:'sasa',explanation:'Kwa sasa signifie pour le moment.'},
    {type:'choice',question:'Que signifie ningependa ?',options:['J’aimerais','J’ai fermé','Je viendrai'],accepted:['J’aimerais'],explanation:'Ningependa est une formule polie de souhait.'}
   ]},
-  3:{title:'Kujifunza kupika chakula cha kienyeji',setting:'Apprendre une recette traditionnelle',dialogue:[
+  3:{title:'Kujifunza kupika chakula cha kienyeji', setting:'Apprendre une recette traditionnelle', culture:"La cuisine swahilie varie selon les régions et les influences côtières. Le riz pilau, les épices et le lait de coco sont présents dans de nombreuses traditions culinaires de la côte.",dialogue:[
    {speaker:'Zawadi',original:'Leo nataka kujifunza kupika wali wa nazi.',latin:'Leo nataka kujifunza kupika wali wa nazi.',fr:'Aujourd’hui, je veux apprendre à préparer du riz au lait de coco.'},
    {speaker:'Mama',original:'Kwanza, osha mchele vizuri kabla ya kuupika.',latin:'Kwanza, osha mchele vizuri kabla ya kuupika.',fr:'D’abord, lave bien le riz avant de le faire cuire.'},
    {speaker:'Zawadi',original:'Nitumie maji kiasi gani?',latin:'Nitumie maji kiasi gani?',fr:'Quelle quantité d’eau dois-je utiliser ?'},
@@ -102,7 +102,7 @@ export const swahiliA2Lessons = {
    {type:'text',question:'Complétez « casserole ».',prompt:'___',accepted:['sufuria'],solution:'sufuria',explanation:'Sufuria signifie casserole.'},
    {type:'choice',question:'Que signifie kisha ?',options:['Ensuite','Avant','Beaucoup'],accepted:['Ensuite'],explanation:'Kisha marque la succession.'}
   ]},
-  4:{title:'Kutatua tofauti za maoni',setting:'Deux amis règlent un désaccord',dialogue:[
+  4:{title:'Kutatua tofauti za maoni', setting:'Deux amis règlent un désaccord', culture:"Dans les échanges en swahili, les formules de respect et les salutations contribuent à installer un climat de confiance avant d’aborder un désaccord.",dialogue:[
    {speaker:'Hassan',original:'Sikufurahishwa na jinsi ulivyoamua bila kuniuliza.',latin:'Sikufurahishwa na jinsi ulivyoamua bila kuniuliza.',fr:'Je n’ai pas apprécié la façon dont tu as décidé sans me demander.'},
    {speaker:'Rehema',original:'Samahani, sikujua kwamba jambo hilo lilikuwa muhimu kwako.',latin:'Samahani, sikujua kwamba jambo hilo lilikuwa muhimu kwako.',fr:'Pardon, je ne savais pas que cette question était importante pour toi.'},
    {speaker:'Hassan',original:'Ningependa tuzungumze kabla ya kufanya uamuzi mwingine.',latin:'Ningependa tuzungumze kabla ya kufanya uamuzi mwingine.',fr:'J’aimerais que nous parlions avant de prendre une autre décision.'},
@@ -136,7 +136,7 @@ export const swahiliA2Lessons = {
    {type:'text',question:'Complétez « calmement » : kwa ___.',prompt:'kwa ___',accepted:['utulivu'],solution:'utulivu',explanation:'Kwa utulivu signifie calmement.'},
    {type:'choice',question:'Que signifie urafiki ?',options:['Amitié','Décision','Erreur'],accepted:['Amitié'],explanation:'Urafiki signifie amitié.'}
   ]},
-  5:{title:'Kutunza mazingira',setting:'Lancer une initiative écologique dans le quartier',dialogue:[
+  5:{title:'Kutunza mazingira', setting:'Lancer une initiative écologique dans le quartier', culture:"Les écosystèmes d’Afrique de l’Est comprennent récifs coralliens, forêts et savanes. Les initiatives locales de protection associent souvent communautés, tourisme et gestion durable des ressources.",dialogue:[
    {speaker:'Asha',original:'Tunapaswa kufanya jambo kuhusu taka zinazozagaa karibu na soko.',latin:'Tunapaswa kufanya jambo kuhusu taka zinazozagaa karibu na soko.',fr:'Nous devrions agir au sujet des déchets qui traînent près du marché.'},
    {speaker:'Bakari',original:'Nakubaliana nawe. Tunaweza kuandaa siku ya kusafisha eneo letu.',latin:'Nakubaliana nawe. Tunaweza kuandaa siku ya kusafisha eneo letu.',fr:'Je suis d’accord avec toi. Nous pouvons organiser une journée de nettoyage de notre quartier.'},
    {speaker:'Asha',original:'Ni wazo zuri, lakini tunahitaji vifaa na watu wa kujitolea.',latin:'Ni wazo zuri, lakini tunahitaji vifaa na watu wa kujitolea.',fr:'C’est une bonne idée, mais nous avons besoin de matériel et de bénévoles.'},
