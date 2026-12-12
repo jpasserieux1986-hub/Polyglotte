@@ -5,7 +5,7 @@ export const languages = [
  {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1'],native:'السودانية'},
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն'},
  {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1'],native:'普通话 · Pinyin'},
- {id:'darija',name:'Darija marocain',levels:['A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
+ {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
  {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
@@ -657,6 +657,824 @@ export const lessonContent = {
 
  },
  darija: {
+  A1: {
+  "1": {
+    "title": "Faire connaissance et se présenter",
+    "setting": "Deux voyageurs se rencontrent dans un café à Rabat",
+    "dialogue": [
+      {
+        "speaker": "Nadia",
+        "original": "السَّلَامْ، وَاشْ هَادْ البْلَاصَةْ خَاوْيَة؟",
+        "latin": "S-slam, wash had l-blasa khawya?",
+        "fr": "Bonjour, est-ce que cette place est libre ?"
+      },
+      {
+        "speaker": "Youssef",
+        "original": "إِيِيهْ، تْفَضَّلِي. جْلْسِي.",
+        "latin": "Iyyeh, tfaddli. Jlsi.",
+        "fr": "Oui, bien sûr. Assieds-toi."
+      },
+      {
+        "speaker": "Nadia",
+        "original": "شُكْرًا. سْمِّيتي نَادْيَة، وَنْتَ؟",
+        "latin": "Shukran. Smiyti Nadia, w nta?",
+        "fr": "Merci. Je m’appelle Nadia, et toi ?"
+      },
+      {
+        "speaker": "Youssef",
+        "original": "أَنَا يُوسْفْ. فْرَحَانْ بْالتَّعَارُفْ.",
+        "latin": "Ana Youssef. Ferḥan b-t-ta3arof.",
+        "fr": "Moi, c’est Youssef. Ravi de faire ta connaissance."
+      },
+      {
+        "speaker": "Nadia",
+        "original": "حْتَّى أَنَا. وَاشْ نْتَ مِنْ هْنَا؟",
+        "latin": "Ḥtta ana. Wash nta men hna?",
+        "fr": "Moi aussi. Tu es d’ici ?"
+      },
+      {
+        "speaker": "Youssef",
+        "original": "لَا، أَنَا مِنْ فَاسْ، وْدَابَا سَاكْنْ فْالرِّبَاطْ.",
+        "latin": "La, ana men Fas, w daba saken f-Rbat.",
+        "fr": "Non, je viens de Fès et maintenant j’habite à Rabat."
+      },
+      {
+        "speaker": "Nadia",
+        "original": "زْوِينْ! أَنَا مِنْ فْرَنْسَا، وْهَادِي أَوَّلْ مَرَّة لِيَّا فْالمَغْرِبْ.",
+        "latin": "Zwin! Ana men Fransa, w hadi awal merra liya f-l-Mghrib.",
+        "fr": "Super ! Je viens de France et c’est ma première fois au Maroc."
+      },
+      {
+        "speaker": "Youssef",
+        "original": "مَرْحْبَا بِيكْ. شْحَالْ هَادِي وَنْتِي هْنَا؟",
+        "latin": "Marḥba bik. Shḥal hadi w nti hna?",
+        "fr": "Bienvenue ! Depuis combien de temps es-tu ici ?"
+      },
+      {
+        "speaker": "Nadia",
+        "original": "غِيرْ جُوجْ يَامَاتْ. بَاقِي لِيَّا أُسْبُوعْ.",
+        "latin": "Ghir joj yamat. Baqi liya usbou3.",
+        "fr": "Seulement deux jours. Il me reste une semaine."
+      },
+      {
+        "speaker": "Youssef",
+        "original": "إِلَا بْغِيتِي، نْقْدَرْ نْوَرِّيكْ شْوِيَّة دْالمَدِينَة.",
+        "latin": "Ila bghiti, nqder nwerrik shwiya d-l-mdina.",
+        "fr": "Si tu veux, je peux te faire découvrir un peu la ville."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Demander si quelque chose est libre avec واش",
+        "example": "واش هاد البلاصة خاوية؟",
+        "explanation": "واش introduit une question fermée. هاد البلاصة signifie « cette place » et خاوية « libre / vide »."
+      },
+      {
+        "title": "Dire son prénom avec سميتي",
+        "example": "سميتي نادية",
+        "explanation": "سميتي signifie littéralement « mon nom est ». Pour demander le prénom : شنو سميتك؟"
+      },
+      {
+        "title": "Exprimer l’origine avec من",
+        "example": "أنا من فاس",
+        "explanation": "من signifie « de / depuis ». Il sert à indiquer la ville ou le pays d’origine."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "البْلَاصَة",
+        "latin": "l-blasa",
+        "meaning": "la place, l’endroit",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "سْمِيَّة",
+        "latin": "smiyya",
+        "meaning": "le prénom, le nom",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "فْرَحَان",
+        "latin": "ferḥan",
+        "meaning": "content, ravi",
+        "kind": "Adjectif"
+      },
+      {
+        "term": "سَاكْن",
+        "latin": "saken",
+        "meaning": "habitant, qui réside",
+        "kind": "Participe"
+      },
+      {
+        "term": "بَاقِي",
+        "latin": "baqi",
+        "meaning": "il reste, encore",
+        "kind": "Adverbe / adjectif"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Comment demander « Tu es d’ici ? »",
+        "options": [
+          "واش نتا من هنا؟",
+          "شحال هادي؟",
+          "شنو سميتك؟"
+        ],
+        "accepted": [
+          "واش نتا من هنا؟"
+        ],
+        "explanation": "واش نتا من هنا؟ signifie « Tu es d’ici ? »."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « Je m’appelle Nadia. »",
+        "prompt": "___ نادية",
+        "accepted": [
+          "سميتي"
+        ],
+        "solution": "سميتي",
+        "explanation": "سميتي signifie « je m’appelle »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « Je viens de Fès. »",
+        "prompt": "أنا ___ فاس",
+        "accepted": [
+          "من"
+        ],
+        "solution": "من",
+        "explanation": "من introduit l’origine."
+      },
+      {
+        "type": "choice",
+        "question": "Que signifie بَاقِي لِيَّا أُسْبُوعْ ?",
+        "options": [
+          "Il me reste une semaine",
+          "Je suis ici depuis une semaine",
+          "Je pars dans une semaine"
+        ],
+        "accepted": [
+          "Il me reste une semaine"
+        ],
+        "explanation": "باقي ليا signifie « il me reste »."
+      }
+    ]
+  },
+  "2": {
+    "title": "Commander un café et un petit-déjeuner",
+    "setting": "Dans un petit café de quartier à Marrakech",
+    "dialogue": [
+      {
+        "speaker": "Le client",
+        "original": "صْبَاحْ الخِيرْ، عَافَاكْ، بْغِيتْ قَهْوَة حْلِيبْ.",
+        "latin": "Sbaḥ l-khir, 3afak, bghit qhwa ḥlib.",
+        "fr": "Bonjour, s’il vous plaît, je voudrais un café au lait."
+      },
+      {
+        "speaker": "La serveuse",
+        "original": "مَرْحْبَا، بْغِيتِيهَا كْبِيرَة وَلَّا صْغِيرَة؟",
+        "latin": "Marḥba, bghitiha kbira wlla sghira?",
+        "fr": "Bonjour, tu la veux grande ou petite ?"
+      },
+      {
+        "speaker": "Le client",
+        "original": "صْغِيرَة، وَزِيدِي مْعَاهَا مْسَمَّنْ.",
+        "latin": "Sghira, w zidi m3aha msemen.",
+        "fr": "Petite, et ajoute un msemen avec."
+      },
+      {
+        "speaker": "La serveuse",
+        "original": "وَاشْ بْغِيتْ شِي عْسَلْ وَلَّا جْبْنْ؟",
+        "latin": "Wash bghit shi 3sel wlla jben?",
+        "fr": "Tu veux du miel ou du fromage avec ?"
+      },
+      {
+        "speaker": "Le client",
+        "original": "شْوِيَّة دْالعْسَلْ، عَافَاكْ.",
+        "latin": "Shwiya d-l-3sel, 3afak.",
+        "fr": "Un peu de miel, s’il te plaît."
+      },
+      {
+        "speaker": "La serveuse",
+        "original": "وَاشْ نْجِيبْ لِيكْ حَتَّى المَاءْ؟",
+        "latin": "Wash njib lik ḥtta l-ma?",
+        "fr": "Est-ce que je t’apporte aussi de l’eau ?"
+      },
+      {
+        "speaker": "Le client",
+        "original": "إِيِيهْ، قَارُورَة صْغِيرَة.",
+        "latin": "Iyyeh, qarura sghira.",
+        "fr": "Oui, une petite bouteille."
+      },
+      {
+        "speaker": "La serveuse",
+        "original": "حَاضْرْ. شِي حَاجَة خْرَى؟",
+        "latin": "Ḥader. Shi ḥaja khra?",
+        "fr": "D’accord. Autre chose ?"
+      },
+      {
+        "speaker": "Le client",
+        "original": "لَا، هَادْشِي كَافِي. شْحَالْ غَادِي يْجِي؟",
+        "latin": "La, hadshi kafi. Shḥal ghadi yji?",
+        "fr": "Non, ça suffit. Combien ça fera ?"
+      },
+      {
+        "speaker": "La serveuse",
+        "original": "خْمْسَة وْعْشْرِينْ دْرْهَمْ. بِالصِّحَّة وْالرَّاحَة.",
+        "latin": "Khmsa w 3shrin derhem. B-sseḥḥa w r-raḥa.",
+        "fr": "Vingt-cinq dirhams. Bon appétit et bonne dégustation."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer une demande avec بْغِيت",
+        "example": "بغيت قهوة",
+        "explanation": "بغيت signifie « je voudrais / je veux ». C’est une formule courante pour commander ou demander quelque chose."
+      },
+      {
+        "title": "Proposer un choix avec وَلَّا",
+        "example": "كبيرة ولا صغيرة؟",
+        "explanation": "وَلَّا signifie « ou bien » dans une question proposant deux options."
+      },
+      {
+        "title": "Quantifier avec شوية ديال",
+        "example": "شوية ديال العسل",
+        "explanation": "شوية signifie « un peu ». ديال introduit ce dont on veut une petite quantité."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "قَهْوَة",
+        "latin": "qhwa",
+        "meaning": "café",
+        "kind": "Nom féminin"
+      },
+      {
+        "term": "حْلِيب",
+        "latin": "ḥlib",
+        "meaning": "lait",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "مْسَمَّن",
+        "latin": "msemen",
+        "meaning": "crêpe feuilletée marocaine",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "عْسَل",
+        "latin": "3sel",
+        "meaning": "miel",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "قَارُورَة",
+        "latin": "qarura",
+        "meaning": "bouteille",
+        "kind": "Nom féminin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Que signifie بْغِيتْ قَهْوَة حْلِيبْ ?",
+        "options": [
+          "Je voudrais un café au lait",
+          "Je voudrais du thé",
+          "Je n’aime pas le café"
+        ],
+        "accepted": [
+          "Je voudrais un café au lait"
+        ],
+        "explanation": "بغيت signifie « je voudrais » et قهوة حليب « café au lait »."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « un peu de miel »",
+        "prompt": "___ دالعسل",
+        "accepted": [
+          "شوية"
+        ],
+        "solution": "شوية",
+        "explanation": "شوية signifie « un peu »."
+      },
+      {
+        "type": "choice",
+        "question": "Quel mot propose une alternative ?",
+        "options": [
+          "ولا",
+          "معاه",
+          "كافي"
+        ],
+        "accepted": [
+          "ولا"
+        ],
+        "explanation": "ولا signifie « ou bien »."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « bouteille ».",
+        "prompt": "Écrivez en arabe.",
+        "accepted": [
+          "قارورة",
+          "قَارُورَة"
+        ],
+        "solution": "قارورة",
+        "explanation": "قارورة signifie bouteille."
+      }
+    ]
+  },
+  "3": {
+    "title": "Demander son chemin dans la médina",
+    "setting": "Un visiteur cherche la place principale dans la médina de Fès",
+    "dialogue": [
+      {
+        "speaker": "Le visiteur",
+        "original": "سْمَحْ لِي، فِينْ كَايْنَة جَامْعْ القَرَوِيِّينْ؟",
+        "latin": "Smeḥ li, fin kayna Jame3 l-Qarawiyyin?",
+        "fr": "Excusez-moi, où se trouve la mosquée Al Quaraouiyine ?"
+      },
+      {
+        "speaker": "Le passant",
+        "original": "رَاهَا قْرِيبَة مِنْ هْنَا.",
+        "latin": "Raha qriba men hna.",
+        "fr": "Elle est près d’ici."
+      },
+      {
+        "speaker": "Le visiteur",
+        "original": "نْمْشِي نِيشَانْ وَلَّا نْدُورْ مِنْ اليَمِينْ؟",
+        "latin": "Nmshi nishan wlla ndur men l-ymin?",
+        "fr": "Je vais tout droit ou je tourne à droite ?"
+      },
+      {
+        "speaker": "Le passant",
+        "original": "سِيرْ نِيشَانْ حَتَّى لْلبَابْ الكْبِيرْ.",
+        "latin": "Sir nishan ḥtta l-lbab l-kbir.",
+        "fr": "Va tout droit jusqu’à la grande porte."
+      },
+      {
+        "speaker": "Le visiteur",
+        "original": "وَمِنْ تَمَّا؟",
+        "latin": "W men temma?",
+        "fr": "Et de là ?"
+      },
+      {
+        "speaker": "Le passant",
+        "original": "دُورْ عَلَى اليَمِينْ، غَادِي تْلْقَاهَا قُدَّامَكْ.",
+        "latin": "Dur 3la l-ymin, ghadi tlqaha qddamek.",
+        "fr": "Tourne à droite, tu la trouveras devant toi."
+      },
+      {
+        "speaker": "Le visiteur",
+        "original": "وَاشْ بَعِيدَة عَلَى رْجْلِي؟",
+        "latin": "Wash b3ida 3la rjli?",
+        "fr": "Est-ce loin à pied ?"
+      },
+      {
+        "speaker": "Le passant",
+        "original": "لَا، غِيرْ عَشْرَة دْقَايْقْ تَقْرِيبًا.",
+        "latin": "La, ghir 3shra dqayeq taqriban.",
+        "fr": "Non, seulement dix minutes environ."
+      },
+      {
+        "speaker": "Le visiteur",
+        "original": "بَارَكَ الله فِيكْ، شُكْرًا بْزَّافْ.",
+        "latin": "Baraka llah fik, shukran bzzaf.",
+        "fr": "Merci beaucoup, que Dieu te bénisse."
+      },
+      {
+        "speaker": "Le passant",
+        "original": "بْلَا جْمِيلْ، مَرْحْبَا. تْفَرَّجْ فْالمَدِينَة!",
+        "latin": "Bla jmil, marḥba. Tferrej f-l-mdina!",
+        "fr": "Avec plaisir, bienvenue. Profite de la médina !"
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Demander un lieu avec فِين كاينة",
+        "example": "فين كاينة المحطة؟",
+        "explanation": "فين signifie « où ». كاينة s’emploie avec un nom féminin ; كاين avec un nom masculin."
+      },
+      {
+        "title": "Donner une direction avec نيشان",
+        "example": "سير نيشان",
+        "explanation": "نيشان signifie « tout droit ». سير est l’impératif de « aller » adressé à une personne."
+      },
+      {
+        "title": "Exprimer la proximité avec قريبة من",
+        "example": "قريبة من هنا",
+        "explanation": "قريبة من signifie « proche de ». L’adjectif s’accorde avec le nom féminin."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "فِين",
+        "latin": "fin",
+        "meaning": "où",
+        "kind": "Adverbe interrogatif"
+      },
+      {
+        "term": "قْرِيب",
+        "latin": "qrib",
+        "meaning": "proche",
+        "kind": "Adjectif"
+      },
+      {
+        "term": "نِيشَان",
+        "latin": "nishan",
+        "meaning": "tout droit",
+        "kind": "Adverbe"
+      },
+      {
+        "term": "اليَمِين",
+        "latin": "l-ymin",
+        "meaning": "la droite",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "قُدَّام",
+        "latin": "qddam",
+        "meaning": "devant",
+        "kind": "Préposition"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Comment demander « Où se trouve la gare ? »",
+        "options": [
+          "فين كاينة المحطة؟",
+          "شحال الثمن؟",
+          "واش بعيدة؟"
+        ],
+        "accepted": [
+          "فين كاينة المحطة؟"
+        ],
+        "explanation": "فين كاينة demande où se trouve un lieu féminin."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « tout droit »",
+        "prompt": "سير ___",
+        "accepted": [
+          "نيشان"
+        ],
+        "solution": "نيشان",
+        "explanation": "نيشان signifie tout droit."
+      },
+      {
+        "type": "choice",
+        "question": "Que signifie قريبة من هنا ?",
+        "options": [
+          "Près d’ici",
+          "Loin d’ici",
+          "À gauche"
+        ],
+        "accepted": [
+          "Près d’ici"
+        ],
+        "explanation": "قريبة من هنا signifie près d’ici."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « à droite ».",
+        "prompt": "Écrivez en arabe.",
+        "accepted": [
+          "اليمين"
+        ],
+        "solution": "اليمين",
+        "explanation": "اليمين signifie la droite."
+      }
+    ]
+  },
+  "4": {
+    "title": "Parler de sa famille",
+    "setting": "Deux collègues discutent pendant une pause",
+    "dialogue": [
+      {
+        "speaker": "Salma",
+        "original": "وَاشْ عَنْدَكْ خُوتْ؟",
+        "latin": "Wash 3andek khوت?",
+        "fr": "Est-ce que tu as des frères et sœurs ?"
+      },
+      {
+        "speaker": "Amine",
+        "original": "إِيِيهْ، عَنْدِي خُتّْ وَجُوجْ خْوَاتَاتْ.",
+        "latin": "Iyyeh, 3andi kht w joj khwatat.",
+        "fr": "Oui, j’ai un frère et deux sœurs."
+      },
+      {
+        "speaker": "Salma",
+        "original": "وَاشْ كَيْسْكْنُو مْعَاكْ؟",
+        "latin": "Wash kaysknu m3ak?",
+        "fr": "Est-ce qu’ils habitent avec toi ?"
+      },
+      {
+        "speaker": "Amine",
+        "original": "خُتِّي كَاتْسْكَنْ فْفَاسْ، وْخْوَاتَاتِي فْالقْنِيطْرَة.",
+        "latin": "Khti katsken f-Fas, w khwatati f-l-Qnitra.",
+        "fr": "Mon frère habite à Fès et mes sœurs à Kénitra."
+      },
+      {
+        "speaker": "Salma",
+        "original": "وَاشْ كَاتْشُوفْهُمْ كُلّ أُسْبُوعْ؟",
+        "latin": "Wash katshufhum kull usbou3?",
+        "fr": "Est-ce que tu les vois chaque semaine ?"
+      },
+      {
+        "speaker": "Amine",
+        "original": "مَا شِي دَايْمًا، حِيتْ كُلّ وَاحْدْ عَنْدُو خْدْمْتُو.",
+        "latin": "Ma shi dayman, ḥit kull waḥed 3andu khedmto.",
+        "fr": "Pas toujours, parce que chacun a son travail."
+      },
+      {
+        "speaker": "Salma",
+        "original": "وَالْوَالِيدِينْ دْيَالَكْ، فِينْ سَاكْنِينْ؟",
+        "latin": "W l-walidin dyalek, fin sakenin?",
+        "fr": "Et tes parents, où habitent-ils ?"
+      },
+      {
+        "speaker": "Amine",
+        "original": "سَاكْنِينْ فْقَرْيَة قْرِيبَة مِنْ فَاسْ.",
+        "latin": "Sakenin f-qarya qriba men Fas.",
+        "fr": "Ils habitent dans un village près de Fès."
+      },
+      {
+        "speaker": "Salma",
+        "original": "مْزْيَانْ، خَاصَّكْ تْمْشِي تْزُورْهُمْ قْرِيبْ.",
+        "latin": "Mzyan, khassak tmshi tzurhum qrib.",
+        "fr": "C’est bien, il faut que tu ailles leur rendre visite bientôt."
+      },
+      {
+        "speaker": "Amine",
+        "original": "عَنْدَكْ الصَّحّ، غَادِي نْمْشِي عْنْدْهُمْ هَادْ الوِيكَانْدْ.",
+        "latin": "3andek ṣ-ṣaḥḥ, ghadi nmshi 3ndhum had l-weekend.",
+        "fr": "Tu as raison, je vais aller les voir ce week-end."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer la possession avec عندي",
+        "example": "عندي جوج خواتات",
+        "explanation": "عندي signifie « j’ai ». La personne change le suffixe : عندك « tu as », عندو « il a », عندها « elle a »."
+      },
+      {
+        "title": "Parler d’une habitude avec كـ",
+        "example": "كاتشوفهم كل أسبوع",
+        "explanation": "Le préfixe كـ marque souvent une action habituelle au présent. Il s’ajoute à la forme verbale."
+      },
+      {
+        "title": "Donner une raison avec حيت",
+        "example": "ماشي ديما حيت خدام",
+        "explanation": "حيت signifie « parce que ». Il introduit la raison d’une situation."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "خُوت",
+        "latin": "khut",
+        "meaning": "frères et sœurs",
+        "kind": "Nom pluriel"
+      },
+      {
+        "term": "خُتّ",
+        "latin": "kht",
+        "meaning": "frère",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "خْوَاتَات",
+        "latin": "khwatat",
+        "meaning": "sœurs",
+        "kind": "Nom féminin pluriel"
+      },
+      {
+        "term": "الوَالِيدِين",
+        "latin": "l-walidin",
+        "meaning": "les parents",
+        "kind": "Nom pluriel"
+      },
+      {
+        "term": "يْزُور",
+        "latin": "yzur",
+        "meaning": "rendre visite",
+        "kind": "Verbe"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Comment dit-on « J’ai deux sœurs » ?",
+        "options": [
+          "عندي جوج خواتات",
+          "عندك خوت",
+          "كنشوفهم"
+        ],
+        "accepted": [
+          "عندي جوج خواتات"
+        ],
+        "explanation": "عندي signifie « j’ai » et جوج خواتات « deux sœurs »."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « parce que »",
+        "prompt": "___",
+        "accepted": [
+          "حيت"
+        ],
+        "solution": "حيت",
+        "explanation": "حيت introduit une cause."
+      },
+      {
+        "type": "choice",
+        "question": "Que signifie كل أسبوع ?",
+        "options": [
+          "Chaque semaine",
+          "Chaque jour",
+          "L’année prochaine"
+        ],
+        "accepted": [
+          "Chaque semaine"
+        ],
+        "explanation": "كل أسبوع signifie chaque semaine."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « les parents ».",
+        "prompt": "Écrivez en arabe.",
+        "accepted": [
+          "الوالدين"
+        ],
+        "solution": "الوالدين",
+        "explanation": "الوالدين signifie les parents."
+      }
+    ]
+  },
+  "5": {
+    "title": "Acheter des fruits au marché",
+    "setting": "Au marché, devant un étal de fruits",
+    "dialogue": [
+      {
+        "speaker": "La cliente",
+        "original": "السَّلَامْ، شْحَالْ هَادْ التُّفَّاحْ؟",
+        "latin": "S-slam, shḥal had t-tuffaḥ?",
+        "fr": "Bonjour, combien coûtent ces pommes ?"
+      },
+      {
+        "speaker": "Le marchand",
+        "original": "خَمْسَة عْشَرْ دْرْهَمْ لِلكِيلُو.",
+        "latin": "Khamsṭash derhem l-kilo.",
+        "fr": "Quinze dirhams le kilo."
+      },
+      {
+        "speaker": "La cliente",
+        "original": "عْطِينِي نُصّ كِيلُو، عَافَاكْ.",
+        "latin": "3ṭini noṣṣ kilo, 3afak.",
+        "fr": "Donnez-moi un demi-kilo, s’il vous plaît."
+      },
+      {
+        "speaker": "Le marchand",
+        "original": "بْغِيتِي شِي بَانَانْ وَلَّا بْرْتْقَالْ؟",
+        "latin": "Bghiti shi banan wlla bṛṭqal?",
+        "fr": "Tu veux des bananes ou des oranges ?"
+      },
+      {
+        "speaker": "La cliente",
+        "original": "إِيِيهْ، زِيدْ لِي جُوجْ بَانَانَاتْ.",
+        "latin": "Iyyeh, zid li joj bananat.",
+        "fr": "Oui, ajoute-moi deux bananes."
+      },
+      {
+        "speaker": "Le marchand",
+        "original": "هَاهُمَا. وَاشْ بْغِيتِي شِي حَاجَة خْرَى؟",
+        "latin": "Hahuma. Wash bghiti shi ḥaja khra?",
+        "fr": "Les voilà. Tu veux autre chose ?"
+      },
+      {
+        "speaker": "La cliente",
+        "original": "لَا، صَافِي. شْحَالْ المْجْمُوعْ؟",
+        "latin": "La, ṣafi. Shḥal l-majmu3?",
+        "fr": "Non, c’est tout. Combien cela fait-il au total ?"
+      },
+      {
+        "speaker": "Le marchand",
+        "original": "خَمْسَة وْعْشْرِينْ دْرْهَمْ.",
+        "latin": "Khmsa w 3shrin derhem.",
+        "fr": "Vingt-cinq dirhams."
+      },
+      {
+        "speaker": "La cliente",
+        "original": "هَاكْ ثَلَاثِينْ. رَدّْ لِي خَمْسَة.",
+        "latin": "Hak tlathin. Redd li khmsa.",
+        "fr": "Voilà trente. Rendez-moi cinq."
+      },
+      {
+        "speaker": "Le marchand",
+        "original": "تْفَضَّلِي، وَشُكْرًا. نْهَارْكْ مُبَارَكْ.",
+        "latin": "Tfaddli, w shukran. Nharak mbarek.",
+        "fr": "Voilà, merci. Bonne journée."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Demander un prix avec شحال",
+        "example": "شحال هاد التفاح؟",
+        "explanation": "شحال signifie « combien ». Il sert à demander le prix ou une quantité."
+      },
+      {
+        "title": "Demander une quantité avec عْطيني",
+        "example": "عطيني نص كيلو",
+        "explanation": "عطيني signifie « donne-moi ». C’est l’impératif de عطى avec le pronom « moi »."
+      },
+      {
+        "title": "Demander le total avec شحال المجموع",
+        "example": "شحال المجموع؟",
+        "explanation": "المجموع signifie « le total ». Cette question permet de demander la somme à payer."
+      }
+    ],
+    "vocabulary": [
+      {
+        "term": "التُّفَّاح",
+        "latin": "t-tuffaḥ",
+        "meaning": "les pommes",
+        "kind": "Nom masculin collectif"
+      },
+      {
+        "term": "بَانَان",
+        "latin": "banan",
+        "meaning": "banane",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "بْرْتْقَال",
+        "latin": "bṛṭqal",
+        "meaning": "orange",
+        "kind": "Nom masculin"
+      },
+      {
+        "term": "نُصّ",
+        "latin": "noṣṣ",
+        "meaning": "demi, moitié",
+        "kind": "Nom / quantificateur"
+      },
+      {
+        "term": "المْجْمُوع",
+        "latin": "l-majmu3",
+        "meaning": "le total",
+        "kind": "Nom masculin"
+      }
+    ],
+    "exercises": [
+      {
+        "type": "choice",
+        "question": "Comment demander « Combien coûtent ces pommes ? »",
+        "options": [
+          "شحال هاد التفاح؟",
+          "عطيني نص كيلو",
+          "واش بغيتي؟"
+        ],
+        "accepted": [
+          "شحال هاد التفاح؟"
+        ],
+        "explanation": "شحال introduit une question sur le prix."
+      },
+      {
+        "type": "text",
+        "question": "Complétez : « un demi-kilo »",
+        "prompt": "___ كيلو",
+        "accepted": [
+          "نص"
+        ],
+        "solution": "نص",
+        "explanation": "نص signifie demi ou moitié."
+      },
+      {
+        "type": "choice",
+        "question": "Que signifie المجموع ?",
+        "options": [
+          "Le total",
+          "Le marché",
+          "La monnaie"
+        ],
+        "accepted": [
+          "Le total"
+        ],
+        "explanation": "المجموع signifie le total."
+      },
+      {
+        "type": "text",
+        "question": "Traduisez « Donne-moi ». ",
+        "prompt": "Écrivez en arabe.",
+        "accepted": [
+          "عطيني"
+        ],
+        "solution": "عطيني",
+        "explanation": "عطيني est une demande directe et courante."
+      }
+    ]
+  }
+},
   A2: {
    1: {
     title: 'Arriver dans une maison d’hôtes',
