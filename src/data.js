@@ -10807,7 +10807,7 @@ export const lessonContent = {
           "explanation": "Sarebbe est le conditionnel de essere. Il permet de formuler une demande polie."
         },
         {
-          "title": "Le subjonctif après appena",
+          "title": "La subordonnée temporelle avec appena",
           "example": "Appena avrò una conferma.",
           "explanation": "Dans une proposition temporelle qui renvoie à une action future, appena peut être suivi du futur simple ; avrò est ici le futur de avere."
         }
@@ -10970,7 +10970,7 @@ export const lessonContent = {
       ],
       "grammar": [
         {
-          "title": "Le passé composé impersonnel avec c’è stato",
+          "title": "La forme passée de esserci : c’è stato",
           "example": "C’è stato un guasto sulla linea.",
           "explanation": "C’è stato est la forme au passé composé de esserci au singulier ; c’è stata s’accorde avec un nom féminin."
         },
