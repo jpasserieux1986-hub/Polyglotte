@@ -10,12 +10,13 @@ import { russianA1Lessons } from './russian-a1';
 import { wolofLessons } from './wolof';
 import { wolofA1Lessons } from './wolof-a1';
 import { swahiliLessons } from './swahili';
+import { swahiliA1Lessons } from './swahili-a1';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
 lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons };
 lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons, ...wolofA1Lessons };
-lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons };
+lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons, ...swahiliA1Lessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
