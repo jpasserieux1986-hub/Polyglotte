@@ -200,7 +200,7 @@ export const japaneseLessons = {
         {type:'choice',question:'Que signifie 橋を渡ったら ?',options:['Après avoir traversé le pont','Avant le pont','À côté du pont'],accepted:['Après avoir traversé le pont'],explanation:'渡ったら exprime une action achevée avant la suivante.'}
       ]
     }
-  }
+  },
   A2: {
     "1": {
       "title": "旅館にチェックインする",
