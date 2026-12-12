@@ -534,7 +534,7 @@ export const lessonContent = {
     title:'Eine energetische Sanierung planen',
     setting:'Assemblée d’une copropriété dans un immeuble ancien',
     dialogue:[
-     {speaker:'Der Verwalter',original:'Wir müssen entscheiden, ob die Fassade gedämmt und die alte Heizungsanlage ersetzt werden soll.',fr:'Nous devons décider si la façade doit être isolée et si l’ancienne installation de chauffage doit être remplacée.'},
+     {speaker:'Der Verwalter',original:'Wir müssen entscheiden, ob die Fassade gedämmt und die alte Heizungsanlage ersetzt werden sollen.',fr:'Nous devons décider si la façade doit être isolée et si l’ancienne installation de chauffage doit être remplacée.'},
      {speaker:'Die Eigentümerin',original:'Grundsätzlich bin ich dafür, vorausgesetzt, dass die Kosten transparent aufgeschlüsselt werden.',fr:'Dans l’ensemble, j’y suis favorable, à condition que les coûts soient détaillés de manière transparente.'},
      {speaker:'Der Verwalter',original:'Ein Gutachten liegt bereits vor. Demnach könnten wir den Energieverbrauch deutlich senken.',fr:'Une expertise est déjà disponible. Selon celle-ci, nous pourrions réduire sensiblement la consommation d’énergie.'},
      {speaker:'Der Eigentümer',original:'Wie hoch wäre die Belastung für jede Partei, und gäbe es Fördermittel, die wir beantragen könnten?',fr:'Quel serait le coût pour chaque copropriétaire, et existe-t-il des aides que nous pourrions demander ?'},
