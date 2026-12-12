@@ -6828,8 +6828,8 @@ export const lessonContent = {
          },
          {
            "speaker": "פְּקִידָה",
-           "original": "תּוֹדָה. הַחֶדֶר שֶׁלְּךָ בְּקוֹמָה שְׁלִישִׁית.",
-           "latin": "Toda. Ha-kheder shelkha be-koma shlishit.",
+           "original": "תּוֹדָה. הַחֶדֶר שֶׁלְּךָ בַּקּוֹמָה הַשְּׁלִישִׁית.",
+           "latin": "Toda. Ha-kheder shelkha ba-koma ha-shelishit.",
            "fr": "Merci. Votre chambre est au troisième étage."
          },
          {
@@ -7463,8 +7463,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מוֹכֶרֶת",
-           "original": "כֵּן, אֲבִיא לְךָ מִדָּה אַחַת פָּחוֹת.",
-           "latin": "Ken, avi lekha mida akhat pakhot.",
+           "original": "כֵּן, אֲבִיא לְךָ מִדָּה אַחַת קְטַנָּה יוֹתֵר.",
+           "latin": "Ken, avi lekha mida akhat ktana yoter.",
            "fr": "Oui, je vais vous apporter une taille en dessous."
          },
          {
@@ -7857,8 +7857,8 @@ export const lessonContent = {
          },
          {
            "speaker": "דָּנִי",
-           "original": "כַּמָּה זְמַן נִסַּע עַד הַמָּקוֹם?",
-           "latin": "Kama zman nisa ad ha-makom?",
+           "original": "כַּמָּה זְמַן יִקַּח לָנוּ לְהַגִּיעַ לַמָּקוֹם?",
+           "latin": "Kama zman yikakh lanu lehagia la-makom?",
            "fr": "Combien de temps roulerons-nous jusqu’à l’endroit ?"
          },
          {
@@ -7875,8 +7875,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מַיָּה",
-           "original": "מַסְכִּימָה. אֲנִי אֶכִין אֶת הַמִּטְעָן הַיּוֹם.",
-           "latin": "Maskima. Ani akhin et ha-mita'an ha-yom.",
+           "original": "מַסְכִּימָה. אֲנִי אֲאַרְגֵּן אֶת הַמִּזוּוָדוֹת הַיּוֹם.",
+           "latin": "Maskima. Ani a'argen et ha-mizvadot ha-yom.",
            "fr": "D’accord. Je préparerai les bagages aujourd’hui."
          }
        ],
