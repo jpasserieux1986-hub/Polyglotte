@@ -15449,61 +15449,61 @@ export const lessonContent = {
       "vocabulary": [
         {
           "term": "o anúncio",
-          "latin": "",
+          "latin": "u ɐˈnũsiu",
           "meaning": "l’annonce",
           "kind": "nom masculin"
         },
         {
           "term": "o senhorio",
-          "latin": "",
+          "latin": "u sɨˈɲoɾiu",
           "meaning": "le propriétaire bailleur",
           "kind": "nom masculin"
         },
         {
           "term": "a varanda",
-          "latin": "",
+          "latin": "ɐ vɐˈɾɐ̃dɐ",
           "meaning": "le balcon",
           "kind": "nom féminin"
         },
         {
           "term": "a estação",
-          "latin": "",
+          "latin": "ɐ ɨʃtɐˈsɐ̃w̃",
           "meaning": "la gare, la station",
           "kind": "nom féminin"
         },
         {
           "term": "a pé",
-          "latin": "",
+          "latin": "ɐ ˈpɛ",
           "meaning": "à pied",
           "kind": "expression"
         },
         {
           "term": "as despesas",
-          "latin": "",
+          "latin": "ɐʃ dɨʃˈpezɐʃ",
           "meaning": "les charges, les frais",
           "kind": "nom féminin pluriel"
         },
         {
           "term": "a renda",
-          "latin": "",
+          "latin": "ɐ ˈʁẽdɐ",
           "meaning": "le loyer",
           "kind": "nom féminin"
         },
         {
           "term": "o contrato",
-          "latin": "",
+          "latin": "u kõˈtɾatu",
           "meaning": "le contrat",
           "kind": "nom masculin"
         },
         {
           "term": "os animais de estimação",
-          "latin": "",
+          "latin": "uʒ ɐniˈmajʃ dɨ ɨʃtimɐˈsɐ̃w̃",
           "meaning": "les animaux de compagnie",
           "kind": "expression"
         },
         {
           "term": "a candidatura",
-          "latin": "",
+          "latin": "ɐ kɐ̃didɐˈtuɾɐ",
           "meaning": "le dossier de candidature",
           "kind": "nom féminin"
         }
@@ -15652,61 +15652,61 @@ export const lessonContent = {
       "vocabulary": [
         {
           "term": "a experiência profissional",
-          "latin": "",
+          "latin": "ɐ ɨʃpɨɾiˈẽsjɐ pɾufisiuˈnaɫ",
           "meaning": "l’expérience professionnelle",
           "kind": "expression"
         },
         {
           "term": "a equipa",
-          "latin": "",
+          "latin": "ɐ ɨˈkipɐ",
           "meaning": "l’équipe",
           "kind": "nom féminin"
         },
         {
           "term": "assumir",
-          "latin": "",
+          "latin": "ɐsuˈmiɾ",
           "meaning": "assumer, prendre en charge",
           "kind": "verbe"
         },
         {
           "term": "a responsabilidade",
-          "latin": "",
+          "latin": "ɐ ʁɨʃpõsɐbiliˈdadɨ",
           "meaning": "la responsabilité",
           "kind": "nom féminin"
         },
         {
           "term": "adaptar-se",
-          "latin": "",
+          "latin": "ɐdɐpˈtaɾ sɨ",
           "meaning": "s’adapter",
           "kind": "verbe pronominal"
         },
         {
           "term": "insatisfeito",
-          "latin": "",
+          "latin": "ĩsɐtiʃˈfejtu",
           "meaning": "mécontent",
           "kind": "adjectif"
         },
         {
           "term": "o prazo",
-          "latin": "",
+          "latin": "u ˈpɾazu",
           "meaning": "le délai",
           "kind": "nom masculin"
         },
         {
           "term": "a tarefa",
-          "latin": "",
+          "latin": "ɐ tɐˈɾɛfɐ",
           "meaning": "la tâche",
           "kind": "nom féminin"
         },
         {
           "term": "entregar a tempo",
-          "latin": "",
+          "latin": "ẽtɾɨˈɡaɾ ɐ ˈtẽpu",
           "meaning": "livrer à temps",
           "kind": "expression"
         },
         {
           "term": "aguardar",
-          "latin": "",
+          "latin": "ɐɡwɐɾˈdaɾ",
           "meaning": "attendre",
           "kind": "verbe"
         }
@@ -15855,61 +15855,61 @@ export const lessonContent = {
       "vocabulary": [
         {
           "term": "marcar uma consulta",
-          "latin": "",
+          "latin": "mɐɾˈkaɾ ˈumɐ kõˈsultɐ",
           "meaning": "prendre rendez-vous",
           "kind": "expression"
         },
         {
           "term": "a dor de cabeça",
-          "latin": "",
+          "latin": "ɐ ˈdoɾ dɨ kɐˈbɛsɐ",
           "meaning": "le mal de tête",
           "kind": "nom féminin"
         },
         {
           "term": "com frequência",
-          "latin": "",
+          "latin": "kõ fɾɨˈkwẽsjɐ",
           "meaning": "fréquemment",
           "kind": "expression"
         },
         {
           "term": "o horário",
-          "latin": "",
+          "latin": "u ɔˈɾaɾiu",
           "meaning": "l’horaire",
           "kind": "nom masculin"
         },
         {
           "term": "ao fim da tarde",
-          "latin": "",
+          "latin": "aw fĩ dɐ ˈtaɾdɨ",
           "meaning": "en fin d’après-midi",
           "kind": "expression"
         },
         {
           "term": "a vaga",
-          "latin": "",
+          "latin": "ɐ ˈvaɡɐ",
           "meaning": "le créneau disponible",
           "kind": "nom féminin"
         },
         {
           "term": "a desistência",
-          "latin": "",
+          "latin": "ɐ dɨziʃˈtẽsjɐ",
           "meaning": "le désistement",
           "kind": "nom féminin"
         },
         {
           "term": "os resultados",
-          "latin": "",
+          "latin": "uʃ ʁɨzɨɫˈtaduʃ",
           "meaning": "les résultats",
           "kind": "nom masculin pluriel"
         },
         {
           "term": "as análises",
-          "latin": "",
+          "latin": "ɐz ɐˈnalizɨʃ",
           "meaning": "les analyses",
           "kind": "nom féminin pluriel"
         },
         {
           "term": "trazer",
-          "latin": "",
+          "latin": "tɾɐˈzeɾ",
           "meaning": "apporter",
           "kind": "verbe"
         }
@@ -16058,61 +16058,61 @@ export const lessonContent = {
       "vocabulary": [
         {
           "term": "o comboio",
-          "latin": "",
+          "latin": "u kõˈboj̃u",
           "meaning": "le train",
           "kind": "nom masculin"
         },
         {
           "term": "ser suprimido",
-          "latin": "",
+          "latin": "seɾ supɾiˈmidu",
           "meaning": "être supprimé",
           "kind": "expression"
         },
         {
           "term": "a avaria",
-          "latin": "",
+          "latin": "ɐ ɐˈvaɾiɐ",
           "meaning": "la panne",
           "kind": "nom féminin"
         },
         {
           "term": "o autocarro de substituição",
-          "latin": "",
+          "latin": "u awtukˈkaɾu dɨ sɐ̃bʃtituˈisɐ̃w̃",
           "meaning": "le car de remplacement",
           "kind": "expression"
         },
         {
           "term": "a confirmação",
-          "latin": "",
+          "latin": "ɐ kõfiɾmɐˈsɐ̃w̃",
           "meaning": "la confirmation",
           "kind": "nom féminin"
         },
         {
           "term": "o trânsito",
-          "latin": "",
+          "latin": "u ˈtɾɐ̃zitu",
           "meaning": "la circulation",
           "kind": "nom masculin"
         },
         {
           "term": "condicionado",
-          "latin": "",
+          "latin": "kõdisjuˈnadu",
           "meaning": "perturbé, soumis à des restrictions",
           "kind": "adjectif"
         },
         {
           "term": "a declaração",
-          "latin": "",
+          "latin": "ɐ dɨklɐɾɐˈsɐ̃w̃",
           "meaning": "l’attestation, la déclaration",
           "kind": "nom féminin"
         },
         {
           "term": "o atraso",
-          "latin": "",
+          "latin": "u ɐˈtɾazu",
           "meaning": "le retard",
           "kind": "nom masculin"
         },
         {
           "term": "a praça de táxis",
-          "latin": "",
+          "latin": "ɐ ˈpɾasɐ dɨ ˈtaksis",
           "meaning": "la station de taxis",
           "kind": "expression"
         }
@@ -16202,8 +16202,8 @@ export const lessonContent = {
         },
         {
           "speaker": "Tiago",
-          "original": "Sem dúvida. Se houvesse mais transportes públicos à noite, deixava o carro em casa.",
-          "latin": "sẽ ˈduvidɐ. sɨ oˈvɛsɨ majʃ tɾɐ̃ʃˈpɔɾtɨʃ ˈpublikuʃ ɐ ˈnojtɨ, dɨˈʃavɐ u ˈkaʁu ẽ ˈkazɐ",
+          "original": "Sem dúvida. Se houvesse mais transportes públicos à noite, deixaria o carro em casa.",
+          "latin": "sẽ ˈduvidɐ. sɨ oˈvɛsɨ majʃ tɾɐ̃ʃˈpɔɾtɨʃ ˈpublikuʃ ɐ ˈnojtɨ, dɨʃɐˈɾiɐ u ˈkaʁu ẽ ˈkazɐ",
           "fr": "Sans aucun doute. S’il y avait davantage de transports publics la nuit, je laisserais la voiture à la maison."
         },
         {
@@ -16250,7 +16250,7 @@ export const lessonContent = {
         {
           "title": "La conséquence avec le conditionnel",
           "example": "Deixava o carro em casa.",
-          "explanation": "Dans cette structure hypothétique, le conditionnel (deixaria) exprime la conséquence. Deixava est ici une variante familière ; la forme plus explicite est deixaria."
+          "explanation": "Dans cette hypothèse imaginaire, le conditionnel deixaria exprime la conséquence de la condition introduite par se + imparfait du subjonctif houvesse."
         },
         {
           "title": "La condition avec desde que",
@@ -16261,61 +16261,61 @@ export const lessonContent = {
       "vocabulary": [
         {
           "term": "o desperdício",
-          "latin": "",
+          "latin": "u dɨʃpɨɾˈdisju",
           "meaning": "le gaspillage",
           "kind": "nom masculin"
         },
         {
           "term": "reutilizável",
-          "latin": "",
+          "latin": "ʁɨutɨliˈzavɨɫ",
           "meaning": "réutilisable",
           "kind": "adjectif"
         },
         {
           "term": "a granel",
-          "latin": "",
+          "latin": "ɐ ɡɾɐˈnɛɫ",
           "meaning": "en vrac",
           "kind": "expression"
         },
         {
           "term": "sustentável",
-          "latin": "",
+          "latin": "suʃtẽˈtavɨɫ",
           "meaning": "durable",
           "kind": "adjectif"
         },
         {
           "term": "o transporte público",
-          "latin": "",
+          "latin": "u tɾɐ̃ʃˈpɔɾtɨ ˈpubliku",
           "meaning": "le transport en commun",
           "kind": "nom masculin"
         },
         {
           "term": "fazer diferença",
-          "latin": "",
+          "latin": "fɐˈzeɾ dɨfɨˈɾẽsɐ",
           "meaning": "faire la différence",
           "kind": "expression"
         },
         {
           "term": "não adianta",
-          "latin": "",
+          "latin": "nɐ̃w̃ ɐdiˈɐ̃tɐ",
           "meaning": "cela ne sert à rien",
           "kind": "expression"
         },
         {
           "term": "a troca de roupa",
-          "latin": "",
+          "latin": "ɐ ˈtɾɔkɐ dɨ ˈʁowpɐ",
           "meaning": "l’échange de vêtements",
           "kind": "expression"
         },
         {
           "term": "a associação de moradores",
-          "latin": "",
+          "latin": "ɐ ɐsɔsjɐˈsɐ̃w̃ dɨ muɾɐˈdoɾɨʃ",
           "meaning": "l’association des habitants",
           "kind": "expression"
         },
         {
           "term": "o hábito",
-          "latin": "",
+          "latin": "u ˈabitu",
           "meaning": "l’habitude",
           "kind": "nom masculin"
         }
