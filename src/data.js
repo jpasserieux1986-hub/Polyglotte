@@ -1,24 +1,25 @@
 export const languages = [
  {id:'albanian',name:'Albanais',levels:['A0','A1'],native:'Shqip'},
  {id:'german',name:'Allemand',levels:['A2','B1','B2'],native:'Deutsch'},
- {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1'],native:'العامية المصرية'},
+ {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1','B2'],native:'العامية المصرية'},
  {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1'],native:'السودانية'},
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն'},
  {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1'],native:'普通话 · Pinyin'},
- {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
+ {id:'darija',name:'Darija marocain',levels:['A2','B1','B2'],native:'الدارجة المغربية'},
+ {id:'farsi',name:'Farsi (persan)',levels:['A0','A1','A2'],native:'فارسی'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
  {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
  {id:'italian',name:'Italien',levels:['A2','B1','B2','C1'],native:'Italiano'},
- {id:'japanese',name:'Japonais',levels:['A0','A1'],native:'日本語'},
+ {id:'japanese',name:'Japonais',levels:['A0','A1','A2'],native:'日本語'},
  {id:'dutch',name:'Néerlandais',levels:['A1','A2','B1','B2'],native:'Nederlands'},
  {id:'pashto',name:'Pachto',levels:['A0','A1'],native:'پښتو'},
- {id:'portuguese',name:'Portugais européen',levels:['A2','B1','B2'],native:'Português'},
- {id:'romanian',name:'Roumain',levels:['A1','A2'],native:'Română'},
- {id:'russian',name:'Russe',levels:['A0','A1'],native:'Русский'},
- {id:'swahili',name:'Swahili',levels:['A0','A1'],native:'Kiswahili'},
+ {id:'portuguese',name:'Portugais européen',levels:['A2','B1','B2','C1'],native:'Português'},
+ {id:'romanian',name:'Roumain',levels:['A1','A2','B1'],native:'Română'},
+ {id:'russian',name:'Russe',levels:['A0','A1','A2'],native:'Русский'},
+ {id:'swahili',name:'Swahili',levels:['A0','A1','A2'],native:'Kiswahili'},
  {id:'tigrinya',name:'Tigrigna',levels:['A0','A1'],native:'ትግርኛ'},
- {id:'wolof',name:'Wolof',levels:['A0','A1'],native:'Wolof'}
+ {id:'wolof',name:'Wolof',levels:['A0','A1','A2'],native:'Wolof'}
 ];
 export const resources = [
  {label:'I Love Languages',url:'https://ilovelanguages.org/'},
