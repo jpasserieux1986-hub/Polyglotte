@@ -1155,13 +1155,13 @@ export const lessonContent = {
       {
         "speaker": "Salma",
         "original": "وَاشْ عَنْدَكْ خُوتْ؟",
-        "latin": "Wash 3andek khوت?",
+        "latin": "Wash 3andek khut?",
         "fr": "Est-ce que tu as des frères et sœurs ?"
       },
       {
         "speaker": "Amine",
-        "original": "إِيِيهْ، عَنْدِي خُتّْ وَجُوجْ خْوَاتَاتْ.",
-        "latin": "Iyyeh, 3andi kht w joj khwatat.",
+        "original": "إِيِيهْ، عَنْدِي خُو وَجُوجْ خْوَاتَاتْ.",
+        "latin": "Iyyeh, 3andi khu w joj khwatat.",
         "fr": "Oui, j’ai un frère et deux sœurs."
       },
       {
