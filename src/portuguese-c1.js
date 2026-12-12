@@ -1,8 +1,7 @@
 export const portugueseC1Lessons = {
   C1: {
     1: {
-      title:'A inteligência artificial e a decisão humana',
-      setting:'Mesa-redonda sobre tecnologia e responsabilidade',
+      title:'A inteligência artificial e a decisão humana', setting:'Mesa-redonda sobre tecnologia e responsabilidade', culture:"Au Portugal, le débat sur l’intelligence artificielle rejoint des questions concrètes de protection des données, de transparence administrative et d’évolution du travail.",
       dialogue:[
         {speaker:'Moderadora',original:'A inteligência artificial deixou de ser uma ferramenta experimental para passar a integrar decisões com consequências concretas.',latin:'ɐ ĩtɨliʒẽsjɐ ɐrtifiˈsjal dɨˈʃoʊ dɨ ˈsɛr ũɐ fɨrɐˈmẽtɐ ɨʃpɨrimẽˈtal pɐrɐ pɐˈsar ɐ ĩtɨˈɣrar dɨsiˈzõĩʃ kõ kõsɨˈkwẽsjɐʃ kõˈkrɛtɐʃ.',fr:'L’intelligence artificielle a cessé d’être un outil expérimental pour s’intégrer à des décisions aux conséquences concrètes.'},
         {speaker:'Investigador',original:'Precisamente por isso, importa perceber em que medida os sistemas são capazes de justificar as recomendações que produzem.',latin:'pɾɨsizɐˈmẽtɨ pur ˈisu, ĩˈpɔɾtɐ pɨɾsɨˈbɛr ẽ kɨ mɨˈdidɐ uʃ siʃˈtɛmɐʃ sɐ̃w kɐˈpazɨʃ dɨ ʒuʃtifiˈkar ɐʃ ʁɨkumẽdɐˈsõĩʃ kɨ pɾuˈduzẽĩ.',fr:'C’est précisément pourquoi il importe de comprendre dans quelle mesure les systèmes peuvent justifier les recommandations qu’ils produisent.'},
@@ -42,8 +41,7 @@ export const portugueseC1Lessons = {
       ]
     },
     2: {
-      title:'A transição energética e as escolhas coletivas',
-      setting:'Entrevista a uma especialista em políticas públicas',
+      title:'A transição energética e as escolhas coletivas', setting:'Entrevista a uma especialista em políticas públicas', culture:"Le Portugal a fortement développé l’électricité renouvelable, notamment l’éolien et l’hydraulique. La gestion de l’eau et l’intermittence de certaines sources restent des enjeux importants.",
       dialogue:[
         {speaker:'Jornalista',original:'A transição energética é frequentemente apresentada como uma questão tecnológica, embora tenha uma dimensão profundamente social.',latin:'ɐ tɾɐ̃ziˈsɐ̃w ɨnɨɾˈʒɛtikɐ ɛ fɾɨkwẽtɨˈmẽtɨ ɐpɾɨzẽˈtadɐ ˈkomu ũɐ kɨʃˈtɐ̃w tɛknuˈlɔʒikɐ, ẽˈboɾɐ ˈtẽɲɐ ũɐ dĩmẽˈsɐ̃w pɾufũdɐˈmẽtɨ suˈsjaɫ.',fr:'La transition énergétique est souvent présentée comme une question technologique, alors qu’elle comporte une dimension profondément sociale.'},
         {speaker:'Especialista',original:'Sem dúvida. Se os custos forem distribuídos de forma desigual, as medidas poderão agravar vulnerabilidades já existentes.',latin:'sẽĩ ˈduvidɐ. sɨ uʃ ˈkɔʃtuʃ ˈfoɾẽĩ diʃtɾibuˈiduʃ dɨ ˈfɔɾmɐ dɨziˈɣwaɫ, ɐʃ mɨˈdidɐʃ pudɨˈɾɐ̃w ɐɣɾɐˈvar vulnɨɾɐbiliˈdadɨʃ ʒa ɨziʃˈtẽtɨʃ.',fr:'Sans aucun doute. Si les coûts sont répartis de manière inégale, les mesures risquent d’aggraver des vulnérabilités déjà existantes.'},
@@ -83,8 +81,7 @@ export const portugueseC1Lessons = {
       ]
     },
     3: {
-      title:'A memória, o património e a identidade',
-      setting:'Conversa entre uma historiadora e um jornalista',
+      title:'A memória, o património e a identidade', setting:'Conversa entre uma historiadora e um jornalista', culture:"Le patrimoine portugais ne se limite pas aux monuments : azulejos, traditions musicales, récits maritimes et paysages ruraux participent aussi à la mémoire collective.",
       dialogue:[
         {speaker:'Jornalista',original:'Há quem considere que preservar o património significa, acima de tudo, conservar os edifícios tal como chegaram até nós.',latin:'a kẽĩ kõsidɨˈɾɐ kɨ pɾɨzɨɾˈvar u pɐtɾiˈmɔnju siɣniˈfikɐ, ˈabɾɨ dɨ ˈtudu, kõsɨɾˈvar uʃ ɨdiˈfisjuʃ taɫ ˈkomu ʒɨˈɣaɾɐ̃w ɐˈtɛ nɔʃ.',fr:'Certains considèrent que préserver le patrimoine signifie avant tout conserver les bâtiments tels qu’ils nous sont parvenus.'},
         {speaker:'Historiadora',original:'Essa perspetiva é compreensível, mas corre o risco de transformar a memória num objeto imóvel.',latin:'ˈɛsɐ pɨɾʃpɨˈtivɐ ɛ kõpɾɨẽˈsivɨɫ, maʃ ˈkɔʁɨ u ˈʁiʃku dɨ tɾɐ̃ʃfuɾˈmar ɐ mɨˈmɔɾjɐ nũ uˈbʒɛtu iˈmɔvɨɫ.',fr:'Cette perspective se comprend, mais elle risque de transformer la mémoire en objet immobile.'},
@@ -124,8 +121,7 @@ export const portugueseC1Lessons = {
       ]
     },
     4: {
-      title:'A ciência, a incerteza e o debate público',
-      setting:'Debate sobre a comunicação científica',
+      title:'A ciência, a incerteza e o debate público', setting:'Debate sobre a comunicação científica', culture:"Les universités et centres de recherche portugais participent aux réseaux scientifiques européens. Le débat public porte aussi sur la manière de communiquer l’incertitude scientifique.",
       dialogue:[
         {speaker:'Jornalista',original:'Quando os resultados científicos são apresentados ao público, a margem de incerteza tende a desaparecer da discussão.',latin:'ˈkwɐ̃du uʃ ʁɨzuɫˈtaduʃ sĩẽˈtifikʊʃ sɐ̃w ɐpɾɨzẽˈtaduʃ ɐu ˈpubliku, ɐ ˈmaɾʒẽĩ dɨ ĩsɨɾˈtɛzɐ ˈtẽĩdɨ ɐ dɨzɐpɐˈɾɛsɛr dɐ diʃkuˈsɐ̃w.',fr:'Lorsque les résultats scientifiques sont présentés au public, la marge d’incertitude tend à disparaître du débat.'},
         {speaker:'Cientista',original:'É um problema recorrente: comunicar a incerteza é mais difícil do que apresentar uma conclusão aparentemente definitiva.',latin:'ɛ ũ pɾuˈblɛmɐ ʁɨkuˈʁẽtɨ: kumuniˈkar ɐ ĩsɨɾˈtɛzɐ ɛ maiʃ diˈfisɨɫ du kɨ ɐpɾɨzẽˈtar ũɐ kõkluˈzɐ̃w ɐpɐɾẽtɨˈmẽtɨ dɨfiniˈtivɐ.',fr:'C’est un problème récurrent : communiquer l’incertitude est plus difficile que présenter une conclusion apparemment définitive.'},
@@ -165,8 +161,7 @@ export const portugueseC1Lessons = {
       ]
     },
     5: {
-      title:'O envelhecimento demográfico e a solidariedade',
-      setting:'Conferência sobre políticas sociais e demografia',
+      title:'O envelhecimento demográfico e a solidariedade', setting:'Conferência sobre políticas sociais e demografia', culture:"Comme plusieurs pays européens, le Portugal doit adapter ses services de santé, ses retraites et les solidarités locales au vieillissement de sa population.",
       dialogue:[
         {speaker:'Moderadora',original:'O envelhecimento demográfico é frequentemente descrito como um desafio financeiro, mas essa leitura é manifestamente redutora.',latin:'u ẽvɨʎɨsiˈmẽtu dɨmuˈɣɾafiku ɛ fɾɨkwẽtɨˈmẽtɨ dɨʃˈkɾitu ˈkomu ũ dɨˈzafju finɐ̃ˈsɛɾu, maʃ ˈɛsɐ lɨˈituɾɐ ɛ mɐnifɨʃtɐˈmẽtɨ ʁɨduˈtoɾɐ.',fr:'Le vieillissement démographique est souvent décrit comme un défi financier, mais cette lecture est manifestement réductrice.'},
         {speaker:'Socióloga',original:'Com efeito, importa questionar de que modo as instituições reconhecem o contributo das pessoas mais velhas.',latin:'kõ ɨˈfɛitu, ĩˈpɔɾtɐ kɨʃtjuˈnar dɨ kɨ ˈmodu ɐʃ ĩʃtituˈisõĩʃ ʁɨkuˈɲɛsẽĩ u kõtɾiˈbutu dɐʃ pɨˈsoɐʃ maiʃ ˈvɛʎɐʃ.',fr:'En effet, il importe de s’interroger sur la manière dont les institutions reconnaissent la contribution des personnes âgées.'},
