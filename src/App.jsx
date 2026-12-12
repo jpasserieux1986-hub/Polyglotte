@@ -100,7 +100,7 @@ export default function App(){
     <div className="side-heading"><span>VOTRE PARCOURS</span><span className="tiny-compass">✥</span></div>
     <label htmlFor="language">Langue</label>
     <select id="language" value={languageId} onChange={e=>changeLanguage(e.target.value)}>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select>
-    <div className="native-name">{language.native}{languageId==='wolof'?' 🇸🇳':''}</div>
+    <div className="native-name">{language.native}</div>
     <label htmlFor="level">Niveau</label>
     <select id="level" value={level} onChange={e=>{setLevel(e.target.value);setLesson(1);resetExercises()}}>{language.levels.map(l=><option key={l}>{l}</option>)}</select>
     <label htmlFor="lesson">Leçon</label>
