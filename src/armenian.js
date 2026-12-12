@@ -172,7 +172,7 @@ export const armenianLessons = {
         {speaker:'Զբոսաշրջիկ',original:'Պետք է անցնե՞մ փողոցը։',latin:'Petk e antsnem poghotsy?',fr:'Dois-je traverser la rue ?'},
         {speaker:'Անցորդ',original:'Այո, հետո կտեսնեք գլխավոր հրապարակը։',latin:'Ayo, heto ktesnek glavvor hraparaky.',fr:'Oui, ensuite vous verrez la place principale.'},
         {speaker:'Զբոսաշրջիկ',original:'Շատ շնորհակալ եմ օգնության համար։',latin:'Shat shnorhakal em ognutyan hamar.',fr:'Merci beaucoup pour votre aide.'},
-        {speaker:'Անցորդ',original:'Խնդրեմ։ Հաջողություն։',latin:'Khndrem. Hաջoghutyun.',fr:'Je vous en prie. Bonne chance !'}
+        {speaker:'Անցորդ',original:'Խնդրեմ։ Հաջողություն։',latin:'Khndrem. Hajoghutyun.',fr:'Je vous en prie. Bonne chance !'}
       ],
       grammar:[
         {title:'Demander un itinéraire avec ինչպես հասնել',example:'Ինչպե՞ս հասնել կենտրոն։',explanation:'Ինչպես հասնել signifie « comment parvenir à ». Հասնել est l’infinitif de atteindre.'},
