@@ -42,6 +42,7 @@ import { hebrewA2Lessons } from './hebrew-a2';
 import { hebrewB1Lessons } from './hebrew-b1';
 import { hebrewB2Lessons } from './hebrew-b2';
 import { sudaneseA1Lessons } from './sudanese-a1';
+import { farsiLessons } from './farsi';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
@@ -60,6 +61,7 @@ lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, .
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseA1Lessons };
+lessonContent.farsi = { ...(lessonContent.farsi || {}), ...farsiLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -85,11 +87,11 @@ const languageVideoResources = {
 };
 const googleLanguageCodes = {
  albanian:'sq', german:'de', masri:'ar', sudanese:'ar', armenian:'hy',
- chinese:'zh-CN', darija:'ar', georgian:'ka', greek:'el', hebrew:'he',
+ chinese:'zh-CN', darija:'ar', farsi:'fa', georgian:'ka', greek:'el', hebrew:'he',
  italian:'it', japanese:'ja', dutch:'nl', pashto:'ps', portuguese:'pt-PT',
  romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', wolof:'wo'
 };
-const isArabicScript = (id) => ['darija','masri','sudanese','hebrew'].includes(id);
+const isArabicScript = (id) => ['darija','masri','sudanese','hebrew','farsi'].includes(id);
 const googleTranslateUrl = (languageId, phrase) =>
  'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(phrase)+'&op=translate';
 
