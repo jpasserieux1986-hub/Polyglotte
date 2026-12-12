@@ -8271,7 +8271,7 @@ export const lessonContent = {
          },
          {
            "speaker": "אוֹרֶן",
-           "original": "אֲנִי מוּכָן לִתְמוֹךְ בַּתָּכְנִית, בִּתְנַאי שֶׁתִּהְיֶה בְּדִיקָה שֶׁל הַתּוֹצָאוֹת.",
+           "original": "אֲנִי מוּכָן לִתְמוֹךְ בַּתָּכְנִית, לְהִתְחַיֵּב שֶׁ + futurתִּהְיֶה בְּדִיקָה שֶׁל הַתּוֹצָאוֹת.",
            "latin": "Ani mukhan litmokh ba-tokhnit, bi-tnai she-tihye bedika shel ha-totsa'ot.",
            "fr": "Je suis prêt à soutenir le projet, à condition que ses résultats soient évalués."
          },
@@ -10294,7 +10294,7 @@ export const lessonContent = {
          {
            "speaker": "חָבֵר הַמּוֹעָצָה",
            "original": "אֲנִי מְבַקֵּשׁ שֶׁתִּכְלְלוּ בַּתַּכְנִית גַּם אֶת הַשְׁפָּעָתָהּ עַל הַנּוֹף.",
-           "latin": "Ani mevakesh she-tikhlelu ba-takh nit gam et hashpa'ata al ha-nof.",
+           "latin": "Ani mevakesh she-tikhlelu ba-takhnit gam et hashpa'ata al ha-nof.",
            "fr": "Je demande que vous incluiez aussi son impact sur le paysage."
          },
          {
@@ -10311,14 +10311,14 @@ export const lessonContent = {
          },
          {
            "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
-           "original": "הִיא פוֹחֶתֶת מְעַט, לָכֵן נְפַרְסֵם אֶת הַנְּתוּנִים בְּשׁוֹקֵף.",
+           "original": "הִיא פוֹחֶתֶת מְעַט, לָכֵן נְפַרְסֵם אֶת הַנְּתוּנִים בְּשְׁקִיפוּת.",
            "latin": "Hi poḥetet me'at, lakhen nefarsem et ha-netunim be-shokef.",
            "fr": "Il diminue un peu ; nous publierons donc les données en toute transparence."
          },
          {
            "speaker": "חָבֵר הַמּוֹעָצָה",
-           "original": "אִם כָּךְ, אֲנִי מוּכָן לִתְמוֹךְ בְּפִיילוֹט מְדֻרָג וּבְבְדִיקָה שְׁנָתִית.",
-           "latin": "Im kakh, ani mukhan litmokh be-pilot medurag u-ve-vdika shnatit.",
+           "original": "אִם כָּךְ, אֲנִי מוּכָן לִתְמוֹךְ בְּפִיילוֹט מְדֻרָג וּבְדִיקָה שְׁנָתִית.",
+           "latin": "Im kakh, ani mukhan litmokh be-pilot medurag u-vdika shnatit.",
            "fr": "Dans ce cas, je suis prêt à soutenir un projet pilote progressif et une évaluation annuelle."
          }
        ],
@@ -10334,9 +10334,9 @@ export const lessonContent = {
            "explanation": "Dans une condition réelle tournée vers l’avenir, les verbes sont au futur."
          },
          {
-           "title": "מִצַּדֵּנוּ",
+           "title": "הַמַּעֲרֶכֶת תְּחֻבַּר לָרֶשֶׁת",
            "example": "מִצַּדֵּנוּ",
-           "explanation": "Locution de structuration du débat : « de notre côté »."
+           "explanation": "La forme passive au futur du binyan pu'al s’accorde ici au féminin singulier avec מַעֲרֶכֶת : le système sera connecté."
          },
          {
            "title": "כְּשֶׁ + proposition",
@@ -10548,8 +10548,8 @@ export const lessonContent = {
          },
          {
            "title": "בִּתְנַאי שֶׁ",
-           "example": "בִּתְנַאי שֶׁתִּמְסְרוּ",
-           "explanation": "Signifie « à condition que »."
+           "example": "לְהִתְחַיֵּב שֶׁכָּל שִׁנּוּי יִלְוֶה",
+           "explanation": "Introduit un engagement portant sur une proposition ; le futur exprime ici une mesure à venir."
          }
        ],
        "vocabulary": [
@@ -10670,7 +10670,7 @@ export const lessonContent = {
          {
            "speaker": "הִיסְטוֹרִיוֹן",
            "original": "הַתַּעֲרוּכָה צְרִיכָה לְהַצִּיג אֶת הָעָבָר מִבְּלִי לְהַפְּכוֹ לְסִפּוּר פָּשׁוּט.",
-           "latin": "Historion, ha-ta'arukha tsrikha le-hatsig et ha-avar mib-li le-hafkho le-sipur pashut.",
+           "latin": "Ha-ta'arukha tsrikha le-hatsig et ha-avar mib-li le-hafkho le-sipur pashut.",
            "fr": "L’exposition doit présenter le passé sans le transformer en récit simpliste."
          },
          {
@@ -10688,7 +10688,7 @@ export const lessonContent = {
          {
            "speaker": "אוֹצֶרֶת",
            "original": "אֵיךְ נַבְחִין בֵּין עֵדוּת אִישִׁית לְבֵין עוּבְדָּה מְתֻעֶדֶת?",
-           "latin": "Eikh navḥin bein edut ishit le-vein  metu'edet?",
+           "latin": "Eikh navḥin bein edut ishit le-vein metu'edet?",
            "fr": "Comment distinguer un témoignage personnel d’un fait documenté ?"
          },
          {
@@ -10873,7 +10873,7 @@ export const lessonContent = {
          {
            "speaker": "נְצִיג הַסַּפָּק",
            "original": "הַהַצָּעָה הַנּוֹכְחִית אֵינָהּ מְשַׁקֶּפֶת אֶת עֲלוּת הַיְּצוּר הָאֲמִתִּית.",
-           "latin": "Netzig ha-sapak, ha-hatsa'a ha-nokhḥit eina meshakefet et alut ha-yitsur ha-amitit.",
+           "latin": "Ha-hatsa'a ha-nokhkhit eina meshakefet et alut ha-yitsur ha-amitit.",
            "fr": "L’offre actuelle ne reflète pas le coût réel de production."
          },
          {
@@ -10915,7 +10915,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
            "original": "וּבְמִקְרֶה שֶׁהָאֲסְפָּקָה מִתְעַכֶּבֶת, מָה יִהְיֶה הַפִּיצּוּי?",
-           "latin": "U-ve-mikre she-ha-as paka mit'ak evet, ma yihye ha-pitsui?",
+           "latin": "U-ve-mikre she-ha-aspaka mit'akevet, ma yihye ha-pitsui?",
            "fr": "Et si la livraison est retardée, quelle sera la compensation ?"
          },
          {
@@ -11106,7 +11106,7 @@ export const lessonContent = {
          {
            "speaker": "רֹאשׁ הָעִיר",
            "original": "אֲנִי חוֹשֵׁשׁ שֶׁהַצִּיפִּיּוֹת יִהְיוּ גְּבוֹהוֹת מִדַּי.",
-           "latin": "Ani ḥosheshet she-ha-tsipiyot yihyu gevohot midai.",
+           "latin": "Ani khosesh she-ha-tsipiyot yihyu gevohot midai.",
            "fr": "Je crains que les attentes ne soient trop élevées."
          },
          {
