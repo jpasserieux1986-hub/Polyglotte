@@ -11281,6 +11281,1027 @@ export const lessonContent = {
     }
   }
 },
+  japanese: {
+  "A0": {
+    "1": {
+      "title": "ホテルでチェックインする",
+      "setting": "東京のホテルのフロントで。",
+      "dialogue": [
+        {
+          "speaker": "客",
+          "original": "こんにちは。予約しています。",
+          "latin": "Konnichiwa. Yoyaku shite imasu.",
+          "fr": "Bonjour. J’ai une réservation."
+        },
+        {
+          "speaker": "スタッフ",
+          "original": "いらっしゃいませ。お名前をお願いします。",
+          "latin": "Irasshaimase. Onamae o onegaishimasu.",
+          "fr": "Bienvenue. Votre nom, s’il vous plaît."
+        },
+        {
+          "speaker": "客",
+          "original": "マルタンです。",
+          "latin": "Marutan desu.",
+          "fr": "Je m’appelle Martin."
+        },
+        {
+          "speaker": "スタッフ",
+          "original": "はい、マルタン様ですね。パスポートを見せてください。",
+          "latin": "Hai, Marutan-sama desu ne. Pasupōto o misete kudasai.",
+          "fr": "Oui, monsieur Martin. Pourriez-vous me montrer votre passeport ?"
+        },
+        {
+          "speaker": "客",
+          "original": "はい、どうぞ。",
+          "latin": "Hai, dōzo.",
+          "fr": "Oui, le voici."
+        },
+        {
+          "speaker": "スタッフ",
+          "original": "ありがとうございます。二泊ですね。",
+          "latin": "Arigatō gozaimasu. Nihaku desu ne.",
+          "fr": "Merci. Vous restez deux nuits, c’est bien cela ?"
+        },
+        {
+          "speaker": "客",
+          "original": "はい。朝ごはんは何時ですか。",
+          "latin": "Hai. Asagohan wa nanji desu ka.",
+          "fr": "Oui. À quelle heure est le petit-déjeuner ?"
+        },
+        {
+          "speaker": "スタッフ",
+          "original": "朝七時から十時までです。",
+          "latin": "Asa shichi-ji kara jū-ji made desu.",
+          "fr": "Il est servi de sept heures à dix heures."
+        },
+        {
+          "speaker": "客",
+          "original": "ありがとうございます。部屋は何階ですか。",
+          "latin": "Arigatō gozaimasu. Heya wa nankai desu ka.",
+          "fr": "Merci. À quel étage se trouve ma chambre ?"
+        },
+        {
+          "speaker": "スタッフ",
+          "original": "三階です。こちらが鍵です。",
+          "latin": "San-gai desu. Kochira ga kagi desu.",
+          "fr": "Au troisième étage. Voici votre clé."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "La phrase polie avec です",
+          "example": "マルタンです。",
+          "explanation": "です (desu) termine une phrase polie et correspond souvent à « être » au présent."
+        },
+        {
+          "title": "La particule は pour le thème",
+          "example": "朝ごはんは何時ですか。",
+          "explanation": "は (wa) indique le thème de la phrase : « en ce qui concerne le petit-déjeuner… »."
+        },
+        {
+          "title": "La question avec 何時",
+          "example": "何時ですか。",
+          "explanation": "何時 (nanji) signifie « quelle heure ». か (ka) marque une question polie."
+        },
+        {
+          "title": "La durée avec 泊",
+          "example": "二泊です。",
+          "explanation": "泊 (haku) sert à compter les nuits passées dans un hébergement : 二泊 (nihaku), deux nuits."
+        },
+        {
+          "title": "Demander poliment avec ください",
+          "example": "見せてください。",
+          "explanation": "Le verbe en forme て suivi de ください sert à demander poliment une action : « veuillez montrer »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "こんにちは",
+          "latin": "konnichiwa",
+          "meaning": "bonjour",
+          "kind": "formule"
+        },
+        {
+          "term": "予約",
+          "latin": "yoyaku",
+          "meaning": "réservation",
+          "kind": "nom"
+        },
+        {
+          "term": "名前",
+          "latin": "namae",
+          "meaning": "nom, prénom",
+          "kind": "nom"
+        },
+        {
+          "term": "お願いします",
+          "latin": "onegaishimasu",
+          "meaning": "s’il vous plaît",
+          "kind": "formule"
+        },
+        {
+          "term": "パスポート",
+          "latin": "pasupōto",
+          "meaning": "passeport",
+          "kind": "nom"
+        },
+        {
+          "term": "二泊",
+          "latin": "nihaku",
+          "meaning": "deux nuits",
+          "kind": "expression"
+        },
+        {
+          "term": "朝ごはん",
+          "latin": "asagohan",
+          "meaning": "petit-déjeuner",
+          "kind": "nom"
+        },
+        {
+          "term": "何時",
+          "latin": "nanji",
+          "meaning": "quelle heure",
+          "kind": "mot interrogatif"
+        },
+        {
+          "term": "部屋",
+          "latin": "heya",
+          "meaning": "chambre",
+          "kind": "nom"
+        },
+        {
+          "term": "鍵",
+          "latin": "kagi",
+          "meaning": "clé",
+          "kind": "nom"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quel mot signifie « passeport » ?",
+          "options": [
+            "名前",
+            "パスポート",
+            "鍵"
+          ],
+          "accepted": [
+            "パスポート"
+          ],
+          "explanation": "パスポート (pasupōto) signifie « passeport »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je m’appelle Martin. » マルタン___。",
+          "prompt": "",
+          "accepted": [
+            "です"
+          ],
+          "solution": "です",
+          "explanation": "です"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « chambre » en japonais.",
+          "prompt": "",
+          "accepted": [
+            "部屋"
+          ],
+          "solution": "部屋",
+          "explanation": "部屋"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle particule marque une question polie ?",
+          "options": [
+            "を",
+            "は",
+            "か"
+          ],
+          "accepted": [
+            "か"
+          ],
+          "explanation": "か (ka) se place à la fin d’une question."
+        }
+      ]
+    },
+    "2": {
+      "title": "カフェで注文する",
+      "setting": "京都のカフェで飲み物を注文します。",
+      "dialogue": [
+        {
+          "speaker": "店員",
+          "original": "いらっしゃいませ。何にしますか。",
+          "latin": "Irasshaimase. Nani ni shimasu ka.",
+          "fr": "Bienvenue. Que désirez-vous ?"
+        },
+        {
+          "speaker": "客",
+          "original": "コーヒーを一つお願いします。",
+          "latin": "Kōhī o hitotsu onegaishimasu.",
+          "fr": "Un café, s’il vous plaît."
+        },
+        {
+          "speaker": "店員",
+          "original": "ホットですか、アイスですか。",
+          "latin": "Hotto desu ka, aisu desu ka.",
+          "fr": "Chaud ou glacé ?"
+        },
+        {
+          "speaker": "客",
+          "original": "ホットでお願いします。",
+          "latin": "Hotto de onegaishimasu.",
+          "fr": "Chaud, s’il vous plaît."
+        },
+        {
+          "speaker": "店員",
+          "original": "サイズはいかがですか。",
+          "latin": "Saizu wa ikaga desu ka.",
+          "fr": "Quelle taille souhaitez-vous ?"
+        },
+        {
+          "speaker": "客",
+          "original": "小さいサイズでいいです。",
+          "latin": "Chiisai saizu de ii desu.",
+          "fr": "Une petite taille me convient."
+        },
+        {
+          "speaker": "店員",
+          "original": "ケーキもいかがですか。",
+          "latin": "Kēki mo ikaga desu ka.",
+          "fr": "Désirez-vous aussi un gâteau ?"
+        },
+        {
+          "speaker": "客",
+          "original": "はい、チョコレートケーキをください。",
+          "latin": "Hai, chokorēto kēki o kudasai.",
+          "fr": "Oui, un gâteau au chocolat, s’il vous plaît."
+        },
+        {
+          "speaker": "店員",
+          "original": "店内でお召し上がりですか。",
+          "latin": "Tennai de omeshiagari desu ka.",
+          "fr": "Vous consommez sur place ?"
+        },
+        {
+          "speaker": "客",
+          "original": "はい、窓の近くに座ります。",
+          "latin": "Hai, mado no chikaku ni suwarimasu.",
+          "fr": "Oui, je vais m’asseoir près de la fenêtre."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le complément d’objet avec を",
+          "example": "コーヒーを一つお願いします。",
+          "explanation": "を (o) marque le complément direct du verbe : コーヒーを, « un café »."
+        },
+        {
+          "title": "Demander un choix avec ですか",
+          "example": "ホットですか、アイスですか。",
+          "explanation": "ですか transforme une affirmation polie en question. Ici, deux possibilités sont proposées."
+        },
+        {
+          "title": "Exprimer une préférence avec で",
+          "example": "ホットでお願いします。",
+          "explanation": "Dans une commande, で indique l’option choisie : « chaud, s’il vous plaît »."
+        },
+        {
+          "title": "Ajouter avec も",
+          "example": "ケーキもいかがですか。",
+          "explanation": "も (mo) signifie « aussi ». Il remplace souvent は ou が après le nom."
+        },
+        {
+          "title": "La position avec の近く",
+          "example": "窓の近くに座ります。",
+          "explanation": "の (no) relie deux noms. 窓の近く signifie « près de la fenêtre »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "店員",
+          "latin": "ten'in",
+          "meaning": "employé, serveur",
+          "kind": "nom"
+        },
+        {
+          "term": "何",
+          "latin": "nani",
+          "meaning": "quoi",
+          "kind": "mot interrogatif"
+        },
+        {
+          "term": "一つ",
+          "latin": "hitotsu",
+          "meaning": "un (objet)",
+          "kind": "compteur"
+        },
+        {
+          "term": "コーヒー",
+          "latin": "kōhī",
+          "meaning": "café",
+          "kind": "nom"
+        },
+        {
+          "term": "ホット",
+          "latin": "hotto",
+          "meaning": "chaud",
+          "kind": "adjectif"
+        },
+        {
+          "term": "アイス",
+          "latin": "aisu",
+          "meaning": "glacé",
+          "kind": "adjectif"
+        },
+        {
+          "term": "小さい",
+          "latin": "chiisai",
+          "meaning": "petit",
+          "kind": "adjectif"
+        },
+        {
+          "term": "ケーキ",
+          "latin": "kēki",
+          "meaning": "gâteau",
+          "kind": "nom"
+        },
+        {
+          "term": "店内",
+          "latin": "tennai",
+          "meaning": "à l’intérieur du magasin",
+          "kind": "nom"
+        },
+        {
+          "term": "窓",
+          "latin": "mado",
+          "meaning": "fenêtre",
+          "kind": "nom"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie 小さい ?",
+          "options": [
+            "grand",
+            "petit",
+            "chaud"
+          ],
+          "accepted": [
+            "petit"
+          ],
+          "explanation": "小さい (chiisai) signifie « petit »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je voudrais un café. » コーヒー___お願いします。",
+          "prompt": "",
+          "accepted": [
+            "を"
+          ],
+          "solution": "を",
+          "explanation": "を"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « fenêtre ».",
+          "prompt": "",
+          "accepted": [
+            "窓"
+          ],
+          "solution": "窓",
+          "explanation": "窓"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle particule signifie « aussi » ?",
+          "options": [
+            "も",
+            "の",
+            "に"
+          ],
+          "accepted": [
+            "も"
+          ],
+          "explanation": "も (mo) signifie « aussi »."
+        }
+      ]
+    },
+    "3": {
+      "title": "道をたずねる",
+      "setting": "大阪の駅の近くで道を聞きます。",
+      "dialogue": [
+        {
+          "speaker": "旅行者",
+          "original": "すみません。駅はどこですか。",
+          "latin": "Sumimasen. Eki wa doko desu ka.",
+          "fr": "Excusez-moi. Où se trouve la gare ?"
+        },
+        {
+          "speaker": "通行人",
+          "original": "この道をまっすぐ行ってください。",
+          "latin": "Kono michi o massugu itte kudasai.",
+          "fr": "Allez tout droit dans cette rue, s’il vous plaît."
+        },
+        {
+          "speaker": "旅行者",
+          "original": "どのくらい歩きますか。",
+          "latin": "Dono kurai arukimasu ka.",
+          "fr": "Combien de temps faut-il marcher ?"
+        },
+        {
+          "speaker": "通行人",
+          "original": "五分ぐらいです。",
+          "latin": "Go-fun gurai desu.",
+          "fr": "Environ cinq minutes."
+        },
+        {
+          "speaker": "旅行者",
+          "original": "信号がありますか。",
+          "latin": "Shingō ga arimasu ka.",
+          "fr": "Y a-t-il un feu de circulation ?"
+        },
+        {
+          "speaker": "通行人",
+          "original": "はい。信号を右に曲がってください。",
+          "latin": "Hai. Shingō o migi ni magatte kudasai.",
+          "fr": "Oui. Tournez à droite au feu."
+        },
+        {
+          "speaker": "旅行者",
+          "original": "駅は右側ですか。",
+          "latin": "Eki wa migigawa desu ka.",
+          "fr": "La gare est sur la droite ?"
+        },
+        {
+          "speaker": "通行人",
+          "original": "いいえ、左側にあります。",
+          "latin": "Iie, hidarigawa ni arimasu.",
+          "fr": "Non, elle se trouve sur la gauche."
+        },
+        {
+          "speaker": "旅行者",
+          "original": "分かりました。ありがとうございます。",
+          "latin": "Wakarimashita. Arigatō gozaimasu.",
+          "fr": "J’ai compris. Merci beaucoup."
+        },
+        {
+          "speaker": "通行人",
+          "original": "どういたしまして。気をつけて。",
+          "latin": "Dō itashimashite. Ki o tsukete.",
+          "fr": "Je vous en prie. Faites attention."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Demander un lieu avec どこ",
+          "example": "駅はどこですか。",
+          "explanation": "どこ (doko) signifie « où ». は présente le lieu dont on demande l’emplacement."
+        },
+        {
+          "title": "Indiquer un chemin avec まっすぐ",
+          "example": "まっすぐ行ってください。",
+          "explanation": "まっすぐ signifie « tout droit ». Il précède le verbe de déplacement."
+        },
+        {
+          "title": "La forme en て pour une consigne",
+          "example": "行ってください。",
+          "explanation": "La forme en て + ください permet de demander poliment une action."
+        },
+        {
+          "title": "La durée approximative avec ぐらい",
+          "example": "五分ぐらいです。",
+          "explanation": "ぐらい (gurai) signifie « environ » et se place après une quantité ou une durée."
+        },
+        {
+          "title": "Indiquer une direction avec に",
+          "example": "左側にあります。",
+          "explanation": "に marque ici l’emplacement où se trouve quelque chose : 左側に, « sur la gauche »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "すみません",
+          "latin": "sumimasen",
+          "meaning": "excusez-moi",
+          "kind": "formule"
+        },
+        {
+          "term": "駅",
+          "latin": "eki",
+          "meaning": "gare",
+          "kind": "nom"
+        },
+        {
+          "term": "道",
+          "latin": "michi",
+          "meaning": "rue, chemin",
+          "kind": "nom"
+        },
+        {
+          "term": "まっすぐ",
+          "latin": "massugu",
+          "meaning": "tout droit",
+          "kind": "adverbe"
+        },
+        {
+          "term": "歩く",
+          "latin": "aruku",
+          "meaning": "marcher",
+          "kind": "verbe"
+        },
+        {
+          "term": "五分",
+          "latin": "gofun",
+          "meaning": "cinq minutes",
+          "kind": "durée"
+        },
+        {
+          "term": "信号",
+          "latin": "shingō",
+          "meaning": "feu de circulation",
+          "kind": "nom"
+        },
+        {
+          "term": "右",
+          "latin": "migi",
+          "meaning": "droite",
+          "kind": "nom"
+        },
+        {
+          "term": "左",
+          "latin": "hidari",
+          "meaning": "gauche",
+          "kind": "nom"
+        },
+        {
+          "term": "気をつけて",
+          "latin": "ki o tsukete",
+          "meaning": "faites attention",
+          "kind": "expression"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quel mot signifie « gare » ?",
+          "options": [
+            "道",
+            "駅",
+            "信号"
+          ],
+          "accepted": [
+            "駅"
+          ],
+          "explanation": "駅 (eki) signifie « gare »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Où est la gare ? » 駅は___ですか。",
+          "prompt": "",
+          "accepted": [
+            "どこ"
+          ],
+          "solution": "どこ",
+          "explanation": "どこ"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « à gauche ».",
+          "prompt": "",
+          "accepted": [
+            "左",
+            "ひだり"
+          ],
+          "solution": "左",
+          "explanation": "左"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie まっすぐ ?",
+          "options": [
+            "à droite",
+            "tout droit",
+            "à gauche"
+          ],
+          "accepted": [
+            "tout droit"
+          ],
+          "explanation": "まっすぐ signifie « tout droit »."
+        }
+      ]
+    },
+    "4": {
+      "title": "くだものを買う",
+      "setting": "東京の市場で果物を買います。",
+      "dialogue": [
+        {
+          "speaker": "客",
+          "original": "すみません。りんごはいくらですか。",
+          "latin": "Sumimasen. Ringo wa ikura desu ka.",
+          "fr": "Excusez-moi. Combien coûtent les pommes ?"
+        },
+        {
+          "speaker": "店員",
+          "original": "一つ百五十円です。",
+          "latin": "Hitotsu hyaku-gojū en desu.",
+          "fr": "Cent cinquante yens pièce."
+        },
+        {
+          "speaker": "客",
+          "original": "三つください。",
+          "latin": "Mittsu kudasai.",
+          "fr": "Trois, s’il vous plaît."
+        },
+        {
+          "speaker": "店員",
+          "original": "ほかに何かいりますか。",
+          "latin": "Hoka ni nanika irimasu ka.",
+          "fr": "Désirez-vous autre chose ?"
+        },
+        {
+          "speaker": "客",
+          "original": "バナナもありますか。",
+          "latin": "Banana mo arimasu ka.",
+          "fr": "Avez-vous aussi des bananes ?"
+        },
+        {
+          "speaker": "店員",
+          "original": "はい。一房二百円です。",
+          "latin": "Hai. Hitofusa nihyaku en desu.",
+          "fr": "Oui. Une grappe coûte deux cents yens."
+        },
+        {
+          "speaker": "客",
+          "original": "では、バナナを一房お願いします。",
+          "latin": "Dewa, banana o hitofusa onegaishimasu.",
+          "fr": "Alors, une grappe de bananes, s’il vous plaît."
+        },
+        {
+          "speaker": "店員",
+          "original": "りんごとバナナですね。袋は必要ですか。",
+          "latin": "Ringo to banana desu ne. Fukuro wa hitsuyō desu ka.",
+          "fr": "Donc des pommes et des bananes. Avez-vous besoin d’un sac ?"
+        },
+        {
+          "speaker": "客",
+          "original": "いいえ、袋を持っています。",
+          "latin": "Iie, fukuro o motte imasu.",
+          "fr": "Non, j’ai un sac avec moi."
+        },
+        {
+          "speaker": "店員",
+          "original": "全部で六百五十円です。",
+          "latin": "Zenbu de roppyaku-gojū en desu.",
+          "fr": "Cela fait six cent cinquante yens en tout."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Demander un prix avec いくら",
+          "example": "りんごはいくらですか。",
+          "explanation": "いくら (ikura) signifie « combien ». は introduit l’objet dont on demande le prix."
+        },
+        {
+          "title": "Compter les objets avec つ",
+          "example": "三つください。",
+          "explanation": "Le compteur général つ sert à compter de nombreux objets : ひとつ, ふたつ, みっつ…"
+        },
+        {
+          "title": "Ajouter un élément avec も",
+          "example": "バナナもありますか。",
+          "explanation": "も signifie « aussi » et s’ajoute directement au nom."
+        },
+        {
+          "title": "Relier deux noms avec と",
+          "example": "りんごとバナナですね。",
+          "explanation": "と (to) signifie « et » lorsqu’il relie une liste complète d’éléments."
+        },
+        {
+          "title": "Exprimer la possession avec 持っています",
+          "example": "袋を持っています。",
+          "explanation": "持っています (motte imasu) signifie « avoir sur soi / être en possession de »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "りんご",
+          "latin": "ringo",
+          "meaning": "pomme",
+          "kind": "nom"
+        },
+        {
+          "term": "いくら",
+          "latin": "ikura",
+          "meaning": "combien",
+          "kind": "mot interrogatif"
+        },
+        {
+          "term": "百五十円",
+          "latin": "hyaku-gojū en",
+          "meaning": "150 yens",
+          "kind": "prix"
+        },
+        {
+          "term": "三つ",
+          "latin": "mittsu",
+          "meaning": "trois objets",
+          "kind": "compteur"
+        },
+        {
+          "term": "ほかに",
+          "latin": "hoka ni",
+          "meaning": "autre, en plus",
+          "kind": "adverbe"
+        },
+        {
+          "term": "バナナ",
+          "latin": "banana",
+          "meaning": "banane",
+          "kind": "nom"
+        },
+        {
+          "term": "一房",
+          "latin": "hitofusa",
+          "meaning": "une grappe",
+          "kind": "compteur"
+        },
+        {
+          "term": "袋",
+          "latin": "fukuro",
+          "meaning": "sac",
+          "kind": "nom"
+        },
+        {
+          "term": "必要",
+          "latin": "hitsuyō",
+          "meaning": "nécessaire",
+          "kind": "adjectif nominal"
+        },
+        {
+          "term": "全部で",
+          "latin": "zenbu de",
+          "meaning": "en tout",
+          "kind": "expression"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie いくら ?",
+          "options": [
+            "où",
+            "combien",
+            "quand"
+          ],
+          "accepted": [
+            "combien"
+          ],
+          "explanation": "いくら sert à demander un prix ou une quantité."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Trois, s’il vous plaît. » ___ください。",
+          "prompt": "",
+          "accepted": [
+            "三つ",
+            "みっつ"
+          ],
+          "solution": "三つ",
+          "explanation": "三つ"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « sac ».",
+          "prompt": "",
+          "accepted": [
+            "袋"
+          ],
+          "solution": "袋",
+          "explanation": "袋"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle particule signifie « et » dans une liste ?",
+          "options": [
+            "と",
+            "も",
+            "は"
+          ],
+          "accepted": [
+            "と"
+          ],
+          "explanation": "と relie des noms dans une liste."
+        }
+      ]
+    },
+    "5": {
+      "title": "友達と週末の予定を決める",
+      "setting": "二人の友達が週末の予定を相談します。",
+      "dialogue": [
+        {
+          "speaker": "美咲",
+          "original": "今週末、何をしますか。",
+          "latin": "Misaki",
+          "fr": "Ce week-end, qu’est-ce que tu fais ?"
+        },
+        {
+          "speaker": "健",
+          "original": "まだ決めていません。何かいい考えがありますか。",
+          "latin": "Ken",
+          "fr": "Je n’ai pas encore décidé. Tu as une bonne idée ?"
+        },
+        {
+          "speaker": "美咲",
+          "original": "天気がよければ、公園でピクニックをしませんか。",
+          "latin": "Misaki",
+          "fr": "S’il fait beau, on pourrait faire un pique-nique au parc ?"
+        },
+        {
+          "speaker": "健",
+          "original": "いいですね。でも、土曜日は仕事があります。",
+          "latin": "Ken",
+          "fr": "Bonne idée. Mais samedi, je travaille."
+        },
+        {
+          "speaker": "美咲",
+          "original": "では、日曜日はどうですか。",
+          "latin": "Misaki",
+          "fr": "Alors, que dirais-tu de dimanche ?"
+        },
+        {
+          "speaker": "健",
+          "original": "日曜日なら大丈夫です。何時に会いますか。",
+          "latin": "Ken",
+          "fr": "Dimanche, ça me va. À quelle heure nous retrouvons-nous ?"
+        },
+        {
+          "speaker": "美咲",
+          "original": "午前十一時に駅の前で会いましょう。",
+          "latin": "Misaki",
+          "fr": "Retrouvons-nous devant la gare à onze heures du matin."
+        },
+        {
+          "speaker": "健",
+          "original": "分かりました。飲み物を持って行きます。",
+          "latin": "Ken",
+          "fr": "D’accord. J’apporterai des boissons."
+        },
+        {
+          "speaker": "美咲",
+          "original": "私はサンドイッチを作ります。",
+          "latin": "Misaki",
+          "fr": "Je préparerai des sandwichs."
+        },
+        {
+          "speaker": "健",
+          "original": "楽しみです。それでは、日曜日に！",
+          "latin": "Ken",
+          "fr": "J’ai hâte. Alors, à dimanche !"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Parler d’un projet avec まだ",
+          "example": "まだ決めていません。",
+          "explanation": "まだ signifie « pas encore » dans une phrase négative. 決めていません indique que la décision n’est pas prise."
+        },
+        {
+          "title": "La condition avec ば",
+          "example": "天気がよければ…",
+          "explanation": "よければ est la forme conditionnelle de いい : « s’il fait beau / si le temps est bon »."
+        },
+        {
+          "title": "Proposer une activité avec ませんか",
+          "example": "ピクニックをしませんか。",
+          "explanation": "La forme négative interrogative ませんか sert à proposer une activité de manière polie."
+        },
+        {
+          "title": "Faire une suggestion avec ましょう",
+          "example": "会いましょう。",
+          "explanation": "ましょう ajouté à la base en ます signifie « faisons… / retrouvons-nous… »."
+        },
+        {
+          "title": "Indiquer le moment avec に",
+          "example": "十一時に駅の前で会いましょう。",
+          "explanation": "に marque l’heure précise ; で indique le lieu où se déroule l’action."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "今週末",
+          "latin": "konshūmatsu",
+          "meaning": "ce week-end",
+          "kind": "expression"
+        },
+        {
+          "term": "決める",
+          "latin": "kimeru",
+          "meaning": "décider",
+          "kind": "verbe"
+        },
+        {
+          "term": "考え",
+          "latin": "kangae",
+          "meaning": "idée",
+          "kind": "nom"
+        },
+        {
+          "term": "天気",
+          "latin": "tenki",
+          "meaning": "temps, météo",
+          "kind": "nom"
+        },
+        {
+          "term": "公園",
+          "latin": "kōen",
+          "meaning": "parc",
+          "kind": "nom"
+        },
+        {
+          "term": "ピクニック",
+          "latin": "pikunikku",
+          "meaning": "pique-nique",
+          "kind": "nom"
+        },
+        {
+          "term": "日曜日",
+          "latin": "nichiyōbi",
+          "meaning": "dimanche",
+          "kind": "nom"
+        },
+        {
+          "term": "午前",
+          "latin": "gozen",
+          "meaning": "matin, avant midi",
+          "kind": "nom"
+        },
+        {
+          "term": "駅の前",
+          "latin": "eki no mae",
+          "meaning": "devant la gare",
+          "kind": "expression"
+        },
+        {
+          "term": "楽しみ",
+          "latin": "tanoshimi",
+          "meaning": "impatience joyeuse",
+          "kind": "nom"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie まだ dans une phrase négative ?",
+          "options": [
+            "déjà",
+            "pas encore",
+            "toujours"
+          ],
+          "accepted": [
+            "pas encore"
+          ],
+          "explanation": "まだ + négation signifie « pas encore »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Retrouvons-nous ! » 会い___。",
+          "prompt": "",
+          "accepted": [
+            "ましょう"
+          ],
+          "solution": "ましょう",
+          "explanation": "ましょう"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « dimanche ».",
+          "prompt": "",
+          "accepted": [
+            "日曜日"
+          ],
+          "solution": "日曜日",
+          "explanation": "日曜日"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle particule indique l’heure précise ?",
+          "options": [
+            "で",
+            "に",
+            "を"
+          ],
+          "accepted": [
+            "に"
+          ],
+          "explanation": "に marque le moment précis d’une action."
+        }
+      ]
+    }
+  }
+},
   dutch: {
    A1: {
      "1": {
