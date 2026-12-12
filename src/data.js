@@ -9455,8 +9455,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מְהַנְדֶּסֶת",
-           "original": "נָכוֹן. הַקּוֹשִׁי הוּא לְהַבְטִיחַ אֲסָפָּה סְדִירָה שֶׁל אֶנֶרְגְּיָה גַּם כְּשֶׁאֵין שֶׁמֶשׁ אוֹ רוּחַ.",
-           "latin": "Nakhon. Ha-koshi hu le-havtiakh asapa sdirá shel energia gam kshe-ein shemesh o ruakh.",
+           "original": "נָכוֹן. הַקּוֹשִׁי הוּא לְהַבְטִיחַ אַסְפָּקָה סְדִירָה שֶׁל אֶנֶרְגְּיָה גַּם כְּשֶׁאֵין שֶׁמֶשׁ אוֹ רוּחַ.",
+           "latin": "Nakhon. Ha-koshi hu le-havtiakh aspaka sdirá shel energia gam kshe-ein shemesh o ruakh.",
            "fr": "C’est vrai. La difficulté consiste à garantir un approvisionnement régulier même lorsqu’il n’y a ni soleil ni vent."
          },
          {
@@ -9503,8 +9503,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מְהַנְדֶּסֶת",
-           "original": "אִם נִתְכַּנֵּן לְטוֹוֵחַ אָרוֹךְ, נוּכַל לְהַפְחִית אֶת הַתְּלוּת בִּדְלָקִים מְאֻבָּנִים.",
-           "latin": "Im nitkh anen le-tvaḥ arukh, nukhal lehafkhit et ha-tlут be-dlakim me'ubanim.",
+           "original": "אִם נְתַכְנֵּן לְטווח אָרוֹךְ, נוּכַל לְהַפְחִית אֶת הַתְּלוּת בִּדְלָקִים מְאֻבָּנִים.",
+           "latin": "Im netakhnen le-tvaḥ arukh, nukhal lehafkhit et ha-tlut be-dlakim me'ubanim.",
            "fr": "Si nous planifions à long terme, nous pourrons réduire la dépendance aux combustibles fossiles."
          }
        ],
@@ -9555,8 +9555,8 @@ export const lessonContent = {
            "kind": "verbe"
          },
          {
-           "term": "אֲסָפָּה",
-           "latin": "asapa",
+           "term": "אַסְפָּקָה",
+           "latin": "aspaka",
            "meaning": "approvisionnement",
            "kind": "nom"
          },
@@ -9659,7 +9659,7 @@ export const lessonContent = {
          {
            "speaker": "עוֹרֶכֶת דִּין",
            "original": "הַשְּׁאֵלָה הִיא אֵילוּ פְּרָטִים נֶאֱסָפִים וּלְאֵיזֶה צֹרֶךְ.",
-           "latin": "Ha-she'ela hi eilu פרטים ne'esafim u-le'eize tsorekh.",
+           "latin": "Ha-she'ela hi eilu pratim ne'esafim u-le'eize tsorekh.",
            "fr": "La question est de savoir quelles données sont collectées et dans quel but."
          },
          {
@@ -10189,7 +10189,7 @@ export const lessonContent = {
          },
          {
            "term": "יַעַד מָדִיד",
-           "latin": "ya'ad מדיד",
+           "latin": "ya'ad madid",
            "meaning": "objectif mesurable",
            "kind": "nom"
          },
