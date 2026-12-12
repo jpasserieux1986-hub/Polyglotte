@@ -24,6 +24,7 @@ import { italianB2Lessons } from './italian-b2';
 import { italianC1Lessons } from './italian-c1';
 import { romanianLessons } from './romanian';
 import { romanianA2Lessons } from './romanian-a2';
+import { romanianB1Lessons } from './romanian-b1';
 import { albanianLessons } from './albanian';
 import { albanianA1Lessons } from './albanian-a1';
 import { armenianLessons } from './armenian';
@@ -55,7 +56,7 @@ lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons, ...wolo
 lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons, ...swahiliA1Lessons };
 lessonContent.portuguese = { ...(lessonContent.portuguese || {}), ...portugueseLessons, ...portugueseB1Lessons, ...portugueseB2Lessons, ...portugueseC1Lessons };
 lessonContent.italian = { ...(lessonContent.italian || {}), ...italianLessons, ...italianB1Lessons, ...italianB2Lessons, ...italianC1Lessons };
-lessonContent.romanian = { ...(lessonContent.romanian || {}), ...romanianLessons, ...romanianA2Lessons };
+lessonContent.romanian = { ...(lessonContent.romanian || {}), ...romanianLessons, ...romanianA2Lessons, ...romanianB1Lessons };
 lessonContent.albanian = { ...(lessonContent.albanian || {}), ...albanianLessons, ...albanianA1Lessons };
 lessonContent.armenian = { ...(lessonContent.armenian || {}), ...armenianLessons, ...armenianA1Lessons };
 lessonContent.georgian = { ...(lessonContent.georgian || {}), ...georgianLessons, ...georgianA1Lessons };
