@@ -11905,7 +11905,7 @@ export const lessonContent = {
         {
           "speaker": "Кассир",
           "original": "На сегодня или на завтра?",
-          "latin": "Kassir",
+          "latin": "Na segodnya ili na zavtra?",
           "fr": "Pour aujourd’hui ou demain ?"
         },
         {
@@ -12023,7 +12023,7 @@ export const lessonContent = {
         },
         {
           "term": "поездка",
-          "latin": "poездka",
+          "latin": "poyezdka",
           "meaning": "trajet, voyage",
           "kind": "nom féminin"
         },
@@ -12108,7 +12108,7 @@ export const lessonContent = {
         {
           "speaker": "Фармацевт",
           "original": "У вас есть температура?",
-          "latin": "Farmatsevt",
+          "latin": "U vas yest temperatura?",
           "fr": "Avez-vous de la fièvre ?"
         },
         {
