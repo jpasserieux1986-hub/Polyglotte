@@ -12101,9 +12101,9 @@ export const lessonContent = {
       "dialogue": [
         {
           "speaker": "Покупательница",
-          "original": "Здравствуйте. У меня болит горло и немного кашель.",
-          "latin": "Zdravstvuyte. U menya bolit gorlo i nemnogo kashel.",
-          "fr": "Bonjour. J’ai mal à la gorge et je tousse un peu."
+          "original": "Здравствуйте. У меня болит горло и есть небольшой кашель.",
+          "latin": "Zdravstvuyte. U menya bolit gorlo i yest nebolshoy kashel.",
+          "fr": "Bonjour. J’ai mal à la gorge et une légère toux."
         },
         {
           "speaker": "Фармацевт",
