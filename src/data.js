@@ -8254,7 +8254,7 @@ export const lessonContent = {
          {
            "speaker": "מִיכָל",
            "original": "נָכוֹן. לָכֵן אֲנִי מַצִּיעָה לְהוֹסִיף שֵׁרוּת שָׁאטְלִים מֵהַחֲנָיוֹת.",
-           "latin": "Nakhon. Lakhen ani metsi'a lehosif sherut shuttle-im me-ha-kh ಅನayot.",
+           "latin": "Nakhon. Lakhen ani metsi'a lehosif sherut shuttle-im me-ha-khanayot.",
            "fr": "C’est vrai. C’est pourquoi je propose d’ajouter un service de navettes depuis les parkings."
          },
          {
@@ -8284,7 +8284,7 @@ export const lessonContent = {
          {
            "speaker": "אוֹרֶן",
            "original": "מְצֻיָּן. כָּךְ נוּכַל לְהַחְלִיט עַל הֶמְשֵׁךְ הַתָּכְנִית עַל בָּסִיס עוּבְדָּתִי.",
-           "latin": "Metsuyan. Kakh nukhal lehakhlit al hemshekh ha-tokhnit al basis uv dati.",
+           "latin": "Metsuyan. Kakh nukhal lehakhlit al hemshekh ha-tokhnit al basis uvdati.",
            "fr": "Excellent. Ainsi, nous pourrons décider de la suite du projet sur une base factuelle."
          }
        ],
@@ -8660,7 +8660,7 @@ export const lessonContent = {
          {
            "speaker": "רָאוּבֵן",
            "original": "אֶפְשָׁר לְשַׁלֵּב בֵּין הַשְּׁתַּיִם: לְהַזְמִין טִיסוֹת וּמְלוֹנוֹת מֵרֹאשׁ וּלְהַשְׁאִיר זְמַן חָפְשִׁי.",
-           "latin": "Efshar leshalев bein ha-shtayim: lehazmin tisot u-melonot me-rosh u-lehash'ir zman khofshi.",
+           "latin": "Efshar leshalev bein ha-shtayim: lehazmin tisot u-melonot me-rosh u-lehash'ir zman khofshi.",
            "fr": "On peut combiner les deux : réserver les vols et les hôtels à l’avance et garder du temps libre."
          },
          {
@@ -8760,7 +8760,7 @@ export const lessonContent = {
          },
          {
            "term": "לְשַׁלֵּב",
-           "latin": "leshalев",
+           "latin": "leshalev",
            "meaning": "combiner",
            "kind": "verbe"
          },
@@ -9276,8 +9276,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מְתַכְנֶנֶת",
-           "original": "אֶפְשָׁר לְעוֹדֵד בְּנִיָּה שֶׁל דִּיּוּר בְּהֶשְׂג יָד וְלְנַצֵּל מִבְנִים קַיָּמִים.",
-           "latin": "Efshar le'oded bniya shel diur be-heseg yad u-lenat selv?",
+           "original": "אֶפְשָׁר לְעוֹדֵד בְּנִיָּה שֶׁל דִּיּוּר בְּהֶשֵּׂג יָד וְלְנַצֵּל מִבְנִים קַיָּמִים.",
+           "latin": "Efshar le'oded bniya shel diur be-heseg yad u-lenatsel mivnim kayamim.",
            "fr": "On peut encourager la construction de logements abordables et réutiliser les bâtiments existants."
          },
          {
@@ -9289,13 +9289,13 @@ export const lessonContent = {
          {
            "speaker": "מְתַכְנֶנֶת",
            "original": "צָרִיךְ לְשַׁתֵּף אֶת הַתּוֹשָׁבִים וְלִבְדֹּק אֶת הַהַשְׁפָּעָה עַל הַתַּחְבּוּרָה וְעַל הַשֵּׁרוּתִים.",
-           "latin": "Tsarikh leshat ef et ha-toshavim ve-livdok et ha-hashpa'a al ha-takhbura ve-al ha-sherutim.",
+           "latin": "Tsarikh leshatef et ha-toshavim ve-livdok et ha-hashpa'a al ha-takhbura ve-al ha-sherutim.",
            "fr": "Il faut associer les habitants et évaluer l’impact sur les transports et les services."
          },
          {
            "speaker": "עִתּוֹנַאי",
            "original": "כְּלוֹמַר, לֹא מַסְפִּיק לְהוֹסִיף דִּירוֹת; צָרִיךְ לִבְנוֹת שְׁכוּנוֹת שֶׁאֶפְשָׁר לִחְיוֹת בָּהֶן.",
-           "latin": "Khlomar, lo maspik lehosif dirot; tsarikh livnot shekhunot she-efshar likhyot bahen.",
+           "latin": "Klomar, lo maspik lehosif dirot; tsarikh livnot shekhunot she-efshar likhyot bahen.",
            "fr": "Autrement dit, il ne suffit pas d’ajouter des logements ; il faut construire des quartiers où il est possible de vivre."
          },
          {
@@ -9665,7 +9665,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת",
            "original": "הַמֵּידָע נִשְׁמָר בְּמַאֲגָר מְאוּבְטָח וְלֹא נִמְסָר לְגוֹרֵם אַחֵר.",
-           "latin": "Ha-meida nishmar be-ma'agar me'uvtakh ve-lo nim sar le-gorem akher.",
+           "latin": "Ha-meida nishmar be-ma'agar me'uvtakh ve-lo nimsar le-gorem akher.",
            "fr": "Les informations sont conservées dans une base sécurisée et ne sont pas transmises à un tiers."
          },
          {
@@ -9706,7 +9706,7 @@ export const lessonContent = {
          },
          {
            "speaker": "עוֹרֶכֶת דִּין",
-           "original": "זֶה צַעַד חָשׁוּב, אֲבָל גַּם צָרִיךְ לְהַדְרִיךְ אֶת הָעובְדִים.",
+           "original": "זֶה צַעַד חָשׁוּב, אֲבָל גַּם צָרִיךְ לְהַדְרִיךְ אֶת הָעוֹבְדִים.",
            "latin": "Ze tsa'ad khashuv, aval gam tsarikh lehadrikh et ha-ovdim.",
            "fr": "C’est une étape importante, mais il faut aussi former les employés."
          }
@@ -9898,7 +9898,7 @@ export const lessonContent = {
          {
            "speaker": "מִתְנַדֵּב",
            "original": "וּמִי שֶׁלֹּא רוֹצֶה לְהִצָּלֵם יוּכַל לְהִשָּׁאֵר אַנְוֹנִימִי.",
-           "latin": "U-mi she-lo rotse le-hitsalem yukhal le-hisha'er anonim i.",
+           "latin": "U-mi she-lo rotse le-hitsalem yukhal le-hisha'er anonimi.",
            "fr": "Et celui qui ne souhaite pas être filmé pourra rester anonyme."
          },
          {
@@ -10101,7 +10101,7 @@ export const lessonContent = {
          {
            "speaker": "חוֹקֶרֶת",
            "original": "מֻמְלָץ לִקְבֹּעַ יַעֲדִים מְדִידִים וּלְפַרְסֵם דִּוּוּחַ תְּקוּפָתִי.",
-           "latin": "Mumlatz likboa ya'adim medidim u-lef arsem divuakh tkufati.",
+           "latin": "Mumlatz likboa ya'adim medidim u-lefarsem divuakh tkufati.",
            "fr": "Il est recommandé de fixer des objectifs mesurables et de publier un rapport périodique."
          },
          {
@@ -10113,7 +10113,7 @@ export const lessonContent = {
          {
            "speaker": "חוֹקֶרֶת",
            "original": "בְּדִיּוּק. בְּלִי מְדִידָה עֲקֵבָה, קָשֶׁה לָדַעַת אִם הַשִּׁנּוּי מַחֲזִיק מַעֲמָד.",
-           "latin": "Be-diyuk. Bli medida ak eva, kashe lada'at im ha-shinui makhazik ma'amad.",
+           "latin": "Be-diyuk. Bli medida akiva, kashe lada'at im ha-shinui makhazik ma'amad.",
            "fr": "Exactement. Sans mesure régulière, il est difficile de savoir si le changement tient dans la durée."
          }
        ],
