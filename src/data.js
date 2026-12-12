@@ -446,6 +446,215 @@ export const lessonContent = {
    }
   }
 
+  ,
+  B2: {
+   1: {
+    title:'Über die Verkehrswende diskutieren',
+    setting:'Réunion publique sur la mobilité dans une ville moyenne',
+    dialogue:[
+     {speaker:'Die Moderatorin',original:'Wir möchten heute darüber sprechen, wie sich der Verkehr in unserer Innenstadt langfristig verändern lässt.',fr:'Nous souhaitons discuter aujourd’hui de la manière dont la circulation dans notre centre-ville pourrait évoluer à long terme.'},
+     {speaker:'Der Anwohner',original:'Grundsätzlich unterstütze ich mehr Radwege, allerdings dürfen die Bedürfnisse der Menschen, die auf das Auto angewiesen sind, nicht außer Acht gelassen werden.',fr:'Dans l’ensemble, je soutiens le développement des pistes cyclables ; toutefois, il ne faut pas négliger les besoins des personnes qui dépendent de la voiture.'},
+     {speaker:'Die Stadträtin',original:'Das sehe ich ähnlich. Entscheidend wäre, dass Busse häufiger fahren und die Verbindungen zwischen den Stadtteilen verbessert werden.',fr:'Je vois les choses de façon similaire. L’essentiel serait que les bus circulent plus souvent et que les liaisons entre les quartiers soient améliorées.'},
+     {speaker:'Der Anwohner',original:'Solange der öffentliche Nahverkehr unzuverlässig bleibt, wird es vielen schwerfallen, auf das eigene Fahrzeug zu verzichten.',fr:'Tant que les transports publics resteront peu fiables, beaucoup auront du mal à renoncer à leur véhicule personnel.'},
+     {speaker:'Die Moderatorin',original:'Welche Maßnahmen könnten Ihrer Meinung nach kurzfristig umgesetzt werden, ohne den Einzelhandel zu benachteiligen?',fr:'Quelles mesures pourraient, selon vous, être mises en œuvre à court terme sans pénaliser les commerces ?'},
+     {speaker:'Die Stadträtin',original:'Man könnte zunächst Lieferzonen einrichten und gleichzeitig die Parkdauer in besonders stark frequentierten Straßen begrenzen.',fr:'On pourrait commencer par aménager des zones de livraison et limiter parallèlement la durée du stationnement dans les rues les plus fréquentées.'},
+     {speaker:'Der Anwohner',original:'Damit das funktioniert, müssten die Kontrollen allerdings konsequent durchgeführt werden.',fr:'Pour que cela fonctionne, les contrôles devraient toutefois être effectués de manière cohérente.'},
+     {speaker:'Die Moderatorin',original:'Wäre es denkbar, die neuen Regelungen zunächst in einem begrenzten Gebiet zu erproben und anschließend auszuwerten?',fr:'Serait-il envisageable de tester d’abord les nouvelles règles dans un périmètre limité, puis d’en évaluer les effets ?'},
+     {speaker:'Die Stadträtin',original:'Das halte ich für sinnvoll. Anhand der Ergebnisse ließe sich feststellen, welche Anpassungen tatsächlich notwendig sind.',fr:'Cela me paraît judicieux. Les résultats permettraient de déterminer quels ajustements sont réellement nécessaires.'},
+     {speaker:'Der Anwohner',original:'Wenn die Betroffenen frühzeitig beteiligt werden, steigt auch die Bereitschaft, Veränderungen mitzutragen.',fr:'Si les personnes concernées sont associées suffisamment tôt, leur volonté d’accompagner les changements augmente également.'}
+    ],
+    grammar:[
+     {title:'Exprimer une concession avec allerdings',example:'Ich unterstütze den Vorschlag, allerdings gibt es Bedingungen.',explanation:'Allerdings nuance ou limite ce qui précède : « toutefois / néanmoins ». En tête de proposition, il occupe la première position et le verbe conjugué vient immédiatement après.'},
+     {title:'Exprimer une condition durable avec solange',example:'Solange der Bus unzuverlässig bleibt, ...',explanation:'Solange signifie « tant que ». Il introduit une subordonnée dont le verbe conjugué se place à la fin.'},
+     {title:'Exprimer une possibilité hypothétique avec ließe sich',example:'Anhand der Ergebnisse ließe sich das feststellen.',explanation:'Ließe sich + infinitif est une construction au Konjunktiv II qui signifie « cela pourrait être… / il serait possible de… ».'},
+     {title:'Exprimer le but avec damit',example:'Damit das funktioniert, ...',explanation:'Damit introduit une proposition de but ou de résultat recherché. Le verbe conjugué se place à la fin.'},
+     {title:'Construire une proposition passive avec müssten',example:'Die Kontrollen müssten durchgeführt werden.',explanation:'Le passif avec modal se construit : modal conjugué + participe passé + werden à l’infinitif en fin de proposition.'}
+    ],
+    vocabulary:[
+     {term:'die Verkehrswende',meaning:'la transition des mobilités',kind:'Nom féminin'},
+     {term:'auf etwas angewiesen sein',meaning:'dépendre de quelque chose',kind:'Expression + auf et accusatif'},
+     {term:'außer Acht lassen',meaning:'négliger, ne pas tenir compte de',kind:'Expression verbale'},
+     {term:'der Nahverkehr',meaning:'les transports de proximité',kind:'Nom masculin'},
+     {term:'zuverlässig',meaning:'fiable',kind:'Adjectif'},
+     {term:'der Einzelhandel',meaning:'le commerce de détail',kind:'Nom masculin'},
+     {term:'die Lieferzone',meaning:'la zone de livraison',kind:'Nom féminin · Pluriel : die Lieferzonen'},
+     {term:'frequentiert',meaning:'fréquenté',kind:'Adjectif / participe'},
+     {term:'die Maßnahme',meaning:'la mesure',kind:'Nom féminin · Pluriel : die Maßnahmen'},
+     {term:'mittragen',meaning:'soutenir, accompagner une décision',kind:'Verbe irrégulier et séparable'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle conjonction signifie « tant que » ?',options:['solange','obwohl','sobald'],accepted:['solange'],explanation:'Solange introduit une condition ou une durée qui se prolonge.'},
+     {type:'text',question:'Complétez le passif avec un modal : « Les contrôles devraient être effectués. »',prompt:'Die Kontrollen müssten durchgeführt ___.',accepted:['werden'],solution:'werden',explanation:'Au passif avec un modal, werden reste à l’infinitif en fin de phrase.'},
+     {type:'text',question:'Reformulez : « On pourrait le constater à partir des résultats. »',prompt:'Anhand der Ergebnisse ___ sich das feststellen.',accepted:['ließe'],solution:'ließe',explanation:'Ließe sich + infinitif exprime une possibilité au Konjunktiv II.'},
+     {type:'choice',question:'Que signifie « auf etwas angewiesen sein » ?',options:['être dépendant de','être opposé à','être responsable de'],accepted:['être dépendant de'],explanation:'Cette expression indique une dépendance ou un besoin indispensable.'}
+    ]
+   },
+   2: {
+    title:'Konstruktiv mit Kritik umgehen',
+    setting:'Entretien entre une cheffe de projet et un membre de son équipe',
+    dialogue:[
+     {speaker:'Die Projektleiterin',original:'Ich würde gern über die letzte Präsentation sprechen. Inhaltlich war sie überzeugend, dennoch gab es einige Punkte, die wir verbessern sollten.',fr:'J’aimerais parler de la dernière présentation. Sur le fond, elle était convaincante ; néanmoins, il y a quelques points que nous devrions améliorer.'},
+     {speaker:'Der Mitarbeiter',original:'Danke für die Rückmeldung. Könnten Sie mir genauer sagen, worauf Sie sich beziehen?',fr:'Merci pour ce retour. Pourriez-vous me préciser à quoi vous faites référence ?'},
+     {speaker:'Die Projektleiterin',original:'Vor allem fehlte eine klare Struktur, sodass die wichtigsten Ergebnisse erst gegen Ende deutlich wurden.',fr:'Il manquait surtout une structure claire, si bien que les résultats les plus importants ne sont apparus qu’à la fin.'},
+     {speaker:'Der Mitarbeiter',original:'Das kann ich nachvollziehen. Ich hatte versucht, möglichst viele Informationen unterzubringen, wodurch der rote Faden etwas verloren ging.',fr:'Je peux le comprendre. J’avais essayé d’intégrer autant d’informations que possible, ce qui a quelque peu fait perdre le fil conducteur.'},
+     {speaker:'Die Projektleiterin',original:'Es wäre hilfreicher, wenn Sie die Kernaussagen stärker gewichten und Einzelheiten in den Anhang verschieben würden.',fr:'Il serait plus utile que vous hiérarchisiez davantage les idées essentielles et déplaciez les détails dans les annexes.'},
+     {speaker:'Der Mitarbeiter',original:'Einverstanden. Gleichzeitig wäre mir wichtig, dass wir die Erwartungen vor dem nächsten Termin gemeinsam abstimmen.',fr:'D’accord. En même temps, il serait important pour moi que nous harmonisions ensemble les attentes avant le prochain rendez-vous.'},
+     {speaker:'Die Projektleiterin',original:'Das halte ich für sinnvoll. Ich hätte außerdem gern einen kurzen Zwischenstand, bevor die Unterlagen endgültig fertiggestellt werden.',fr:'Cela me paraît judicieux. J’aimerais également avoir un bref point d’étape avant que les documents soient définitivement finalisés.'},
+     {speaker:'Der Mitarbeiter',original:'Kein Problem. Ich schicke Ihnen am Mittwoch eine überarbeitete Fassung, damit noch genügend Zeit für Rückfragen bleibt.',fr:'Pas de problème. Je vous enverrai une version révisée mercredi afin qu’il reste suffisamment de temps pour les questions.'},
+     {speaker:'Die Projektleiterin',original:'Gut. Mir geht es nicht darum, jeden Satz zu kontrollieren, sondern darum, dass die Botschaft beim Publikum ankommt.',fr:'Très bien. Mon objectif n’est pas de contrôler chaque phrase, mais de faire en sorte que le message passe auprès du public.'},
+     {speaker:'Der Mitarbeiter',original:'Das ist nachvollziehbar. Mit klareren Prioritäten kann ich die Präsentation gezielter vorbereiten.',fr:'C’est compréhensible. Avec des priorités plus claires, je pourrai préparer la présentation de manière plus ciblée.'}
+    ],
+    grammar:[
+     {title:'Exprimer une conséquence avec sodass',example:'Die Struktur fehlte, sodass die Aussage unklar blieb.',explanation:'Sodass introduit une conséquence. Le verbe conjugué se place à la fin de la subordonnée.'},
+     {title:'Exprimer une conséquence par wodurch',example:'..., wodurch der rote Faden verloren ging.',explanation:'Wodurch signifie « ce qui a eu pour effet de ». Il renvoie à toute la proposition précédente et introduit une conséquence.'},
+     {title:'Formuler un souhait avec wäre es wichtig, dass',example:'Mir wäre wichtig, dass wir die Erwartungen abstimmen.',explanation:'Cette construction exprime une attente avec nuance. Dans la proposition en dass, le verbe conjugué se place à la fin.'},
+     {title:'Exprimer une finalité avec damit',example:'..., damit genügend Zeit bleibt.',explanation:'Damit introduit le but recherché ; le verbe conjugué est placé à la fin.'},
+     {title:'Employer le passif avec werden',example:'Die Unterlagen werden fertiggestellt.',explanation:'Le passif au présent met l’accent sur l’action et non sur la personne qui l’effectue : werden + participe passé.'}
+    ],
+    vocabulary:[
+     {term:'die Rückmeldung',meaning:'le retour, le feedback',kind:'Nom féminin · Pluriel : die Rückmeldungen'},
+     {term:'sich auf etwas beziehen',meaning:'faire référence à quelque chose',kind:'Verbe pronominal + auf et accusatif'},
+     {term:'die Kernaussage',meaning:'l’idée essentielle',kind:'Nom féminin · Pluriel : die Kernaussagen'},
+     {term:'der Anhang',meaning:'l’annexe',kind:'Nom masculin · Pluriel : die Anhänge'},
+     {term:'der rote Faden',meaning:'le fil conducteur',kind:'Expression nominale'},
+     {term:'gewichten',meaning:'hiérarchiser, pondérer',kind:'Verbe régulier'},
+     {term:'der Zwischenstand',meaning:'le point d’étape',kind:'Nom masculin · Pluriel : die Zwischenstände'},
+     {term:'überarbeiten',meaning:'réviser, remanier',kind:'Verbe régulier'},
+     {term:'die Rückfrage',meaning:'la question complémentaire',kind:'Nom féminin · Pluriel : die Rückfragen'},
+     {term:'gezielt',meaning:'ciblé, de manière ciblée',kind:'Adjectif / adverbe'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle conjonction introduit une conséquence ?',options:['sodass','während','ob'],accepted:['sodass'],explanation:'Sodass signifie « si bien que ».'},
+     {type:'text',question:'Complétez : « ce qui a fait perdre le fil conducteur »',prompt:'..., wodurch der rote Faden verloren ___.',accepted:['ging'],solution:'ging',explanation:'Wodurch introduit une conséquence ; ging est le prétérit de gehen.'},
+     {type:'text',question:'Traduisez : « une version révisée »',prompt:'eine ___ Fassung',accepted:['überarbeitete'],solution:'überarbeitete',explanation:'Überarbeitet est le participe adjectival de überarbeiten.'},
+     {type:'choice',question:'Que signifie « der rote Faden » ?',options:['le fil conducteur','la ligne rouge','le résumé'],accepted:['le fil conducteur'],explanation:'Der rote Faden désigne la cohérence ou le fil conducteur d’un exposé.'}
+    ]
+   },
+   3: {
+    title:'Eine energetische Sanierung planen',
+    setting:'Assemblée d’une copropriété dans un immeuble ancien',
+    dialogue:[
+     {speaker:'Der Verwalter',original:'Wir müssen entscheiden, ob die Fassade gedämmt und die alte Heizungsanlage ersetzt werden soll.',fr:'Nous devons décider si la façade doit être isolée et si l’ancienne installation de chauffage doit être remplacée.'},
+     {speaker:'Die Eigentümerin',original:'Grundsätzlich bin ich dafür, vorausgesetzt, dass die Kosten transparent aufgeschlüsselt werden.',fr:'Dans l’ensemble, j’y suis favorable, à condition que les coûts soient détaillés de manière transparente.'},
+     {speaker:'Der Verwalter',original:'Ein Gutachten liegt bereits vor. Demnach könnten wir den Energieverbrauch deutlich senken.',fr:'Une expertise est déjà disponible. Selon celle-ci, nous pourrions réduire sensiblement la consommation d’énergie.'},
+     {speaker:'Der Eigentümer',original:'Wie hoch wäre die Belastung für jede Partei, und gäbe es Fördermittel, die wir beantragen könnten?',fr:'Quel serait le coût pour chaque copropriétaire, et existe-t-il des aides que nous pourrions demander ?'},
+     {speaker:'Der Verwalter',original:'Es kommen mehrere Förderprogramme infrage, sofern die technischen Voraussetzungen erfüllt sind.',fr:'Plusieurs programmes d’aide peuvent être envisagés, à condition que les conditions techniques soient remplies.'},
+     {speaker:'Die Eigentümerin',original:'Bevor wir einen Beschluss fassen, sollten wir allerdings mindestens zwei weitere Angebote einholen.',fr:'Avant de prendre une décision, nous devrions toutefois demander au moins deux autres devis.'},
+     {speaker:'Der Eigentümer',original:'Das sehe ich genauso. Außerdem sollte geprüft werden, ob die Arbeiten abschnittsweise durchgeführt werden können.',fr:'Je suis du même avis. Il faudrait également vérifier si les travaux peuvent être réalisés par étapes.'},
+     {speaker:'Der Verwalter',original:'Ich werde die Firmen darum bitten, sowohl einen Gesamtpreis als auch eine Aufteilung nach Bauabschnitten vorzulegen.',fr:'Je demanderai aux entreprises de présenter à la fois un prix global et une répartition par phases de travaux.'},
+     {speaker:'Die Eigentümerin',original:'Wenn wir die Maßnahmen langfristig betrachten, könnten sich die höheren Anfangskosten durchaus lohnen.',fr:'Si nous considérons ces mesures à long terme, les coûts initiaux plus élevés pourraient tout à fait en valoir la peine.'},
+     {speaker:'Der Verwalter',original:'Dann vertagen wir die endgültige Entscheidung und setzen das Thema mit den neuen Angeboten auf die Tagesordnung.',fr:'Nous reportons donc la décision définitive et inscrivons le sujet à l’ordre du jour avec les nouveaux devis.'}
+    ],
+    grammar:[
+     {title:'Exprimer une condition avec vorausgesetzt, dass',example:'Vorausgesetzt, dass die Kosten klar sind, ...',explanation:'Vorausgesetzt, dass signifie « à condition que ». Il introduit une subordonnée avec le verbe conjugué en fin de proposition.'},
+     {title:'Rapporter une conclusion avec demnach',example:'Demnach könnten wir Energie sparen.',explanation:'Demnach signifie « selon cela / par conséquent ». Cet adverbe occupe la première position et entraîne l’inversion sujet-verbe.'},
+     {title:'Exprimer une possibilité avec infrage kommen',example:'Mehrere Förderprogramme kommen infrage.',explanation:'Infrage kommen signifie « être envisageable ». Le verbe kommen se conjugue en deuxième position et infrage reste en fin de proposition.'},
+     {title:'Exprimer une double alternative avec sowohl ... als auch',example:'Sowohl einen Gesamtpreis als auch eine Aufteilung.',explanation:'Sowohl ... als auch signifie « à la fois ... et ». Les deux éléments coordonnés ont la même fonction grammaticale.'},
+     {title:'Exprimer une possibilité passive avec können',example:'Die Arbeiten können abschnittsweise durchgeführt werden.',explanation:'Au passif avec un modal, on place le modal conjugué en deuxième position, puis le participe passé et werden à la fin.'}
+    ],
+    vocabulary:[
+     {term:'die Sanierung',meaning:'la rénovation',kind:'Nom féminin · Pluriel : die Sanierungen'},
+     {term:'die Fassade',meaning:'la façade',kind:'Nom féminin · Pluriel : die Fassaden'},
+     {term:'dämmen',meaning:'isoler (thermiquement)',kind:'Verbe régulier'},
+     {term:'die Heizungsanlage',meaning:'l’installation de chauffage',kind:'Nom féminin · Pluriel : die Heizungsanlagen'},
+     {term:'das Gutachten',meaning:'l’expertise, le rapport',kind:'Nom neutre · Pluriel : die Gutachten'},
+     {term:'die Belastung',meaning:'la charge financière',kind:'Nom féminin · Pluriel : die Belastungen'},
+     {term:'das Fördermittel',meaning:'l’aide financière, la subvention',kind:'Nom neutre · Pluriel : die Fördermittel'},
+     {term:'die Voraussetzung',meaning:'la condition préalable',kind:'Nom féminin · Pluriel : die Voraussetzungen'},
+     {term:'abschnittsweise',meaning:'par étapes, par sections',kind:'Adverbe'},
+     {term:'die Tagesordnung',meaning:'l’ordre du jour',kind:'Nom féminin · Pluriel : die Tagesordnungen'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle expression signifie « à condition que » ?',options:['vorausgesetzt, dass','demnach','sowohl ... als auch'],accepted:['vorausgesetzt, dass'],explanation:'Vorausgesetzt, dass introduit une condition.'},
+     {type:'text',question:'Complétez : « plusieurs programmes d’aide peuvent être envisagés »',prompt:'Mehrere Förderprogramme kommen ___.',accepted:['infrage'],solution:'infrage',explanation:'Infrage kommen signifie « être envisageable ».'},
+     {type:'text',question:'Complétez le passif avec un modal : « Les travaux peuvent être réalisés. »',prompt:'Die Arbeiten können durchgeführt ___ .',accepted:['werden'],solution:'werden',explanation:'Le passif avec modal se termine par le participe et werden à l’infinitif.'},
+     {type:'choice',question:'Que signifie « sowohl ... als auch » ?',options:['ni ... ni','à la fois ... et','soit ... soit'],accepted:['à la fois ... et'],explanation:'Sowohl ... als auch coordonne deux éléments de même fonction.'}
+    ]
+   },
+   4: {
+    title:'Ein Kulturprojekt finanzieren',
+    setting:'Réunion d’une association qui collecte des archives locales',
+    dialogue:[
+     {speaker:'Die Vereinsvorsitzende',original:'Unser Ziel ist es, alte Fotografien und persönliche Erinnerungen aus dem Stadtteil zu sammeln, bevor sie verloren gehen.',fr:'Notre objectif est de recueillir de vieilles photographies et des souvenirs personnels du quartier avant qu’ils ne disparaissent.'},
+     {speaker:'Der Archivar',original:'Dafür brauchen wir ein Konzept, in dem erklärt wird, wie die Materialien erfasst, digitalisiert und langfristig gesichert werden.',fr:'Pour cela, nous avons besoin d’un projet qui explique comment les documents seront inventoriés, numérisés et conservés à long terme.'},
+     {speaker:'Die Vorsitzende',original:'Ich habe bereits einen Entwurf vorbereitet, allerdings fehlen noch Angaben zu den Kosten und zum Zeitplan.',fr:'J’ai déjà préparé une ébauche ; toutefois, il manque encore des informations sur les coûts et le calendrier.'},
+     {speaker:'Die Freiwillige',original:'Wäre es sinnvoll, zunächst mit einem begrenzten Bestand zu beginnen, um den Arbeitsaufwand besser einschätzen zu können?',fr:'Serait-il judicieux de commencer par un fonds limité afin de mieux évaluer la charge de travail ?'},
+     {speaker:'Der Archivar',original:'Auf jeden Fall. Indem wir ein überschaubares Pilotprojekt durchführen, können wir das Verfahren testen und mögliche Fehler früh erkennen.',fr:'Absolument. En menant un projet pilote de taille raisonnable, nous pouvons tester la procédure et repérer tôt les erreurs possibles.'},
+     {speaker:'Die Vorsitzende',original:'Außerdem sollten wir die Bewohner einbeziehen, damit sie selbst entscheiden können, welche Erinnerungen veröffentlicht werden dürfen.',fr:'Nous devrions également associer les habitants afin qu’ils puissent décider eux-mêmes quels souvenirs peuvent être publiés.'},
+     {speaker:'Die Freiwillige',original:'Manche werden vermutlich Bedenken haben, insbesondere wenn persönliche Daten oder Familiengeschichten betroffen sind.',fr:'Certains auront probablement des réserves, notamment si des données personnelles ou des histoires familiales sont concernées.'},
+     {speaker:'Der Archivar',original:'Deshalb müssen wir klare Einwilligungen einholen und festlegen, wer später auf die digitalen Bestände zugreifen darf.',fr:'C’est pourquoi nous devons recueillir des consentements clairs et définir qui pourra accéder ultérieurement aux fonds numériques.'},
+     {speaker:'Die Vorsitzende',original:'Ich werde prüfen, welche Fördermittel für kulturelle Bildungsarbeit zur Verfügung stehen und welche Fristen gelten.',fr:'Je vais vérifier quelles aides sont disponibles pour les actions d’éducation culturelle et quels délais s’appliquent.'},
+     {speaker:'Die Freiwillige',original:'Wenn wir die Aufgaben gut verteilen, lässt sich das Vorhaben auch mit wenigen Ehrenamtlichen verwirklichen.',fr:'Si nous répartissons bien les tâches, le projet pourra être réalisé même avec peu de bénévoles.'}
+    ],
+    grammar:[
+     {title:'Exprimer le but avec um ... zu',example:'..., um den Aufwand besser einschätzen zu können.',explanation:'Um ... zu + infinitif exprime un objectif lorsque le sujet de la principale et celui de l’infinitif sont identiques.'},
+     {title:'Exprimer la manière avec indem',example:'Indem wir ein Pilotprojekt durchführen, ...',explanation:'Indem signifie « en faisant / par le fait de ». Il introduit le moyen utilisé pour atteindre un résultat ; le verbe est à la fin.'},
+     {title:'Exprimer une permission au passif avec dürfen',example:'Welche Erinnerungen veröffentlicht werden dürfen.',explanation:'Dürfen exprime l’autorisation. Dans une subordonnée passive avec modal, la séquence finale est participe passé + werden + dürfen.'},
+     {title:'Exprimer une réserve avec insbesondere wenn',example:'Insbesondere wenn persönliche Daten betroffen sind.',explanation:'Insbesondere renforce un exemple ou une condition : « notamment lorsque ». Le verbe est à la fin après wenn.'},
+     {title:'Employer le passif avec werden',example:'Die Materialien werden digitalisiert.',explanation:'Le passif présent se forme avec werden conjugué et le participe passé en fin de proposition.'}
+    ],
+    vocabulary:[
+     {term:'die Erinnerung',meaning:'le souvenir',kind:'Nom féminin · Pluriel : die Erinnerungen'},
+     {term:'das Archiv',meaning:'les archives',kind:'Nom neutre · Pluriel : die Archive'},
+     {term:'erfassen',meaning:'recenser, enregistrer',kind:'Verbe régulier'},
+     {term:'digitalisieren',meaning:'numériser',kind:'Verbe régulier'},
+     {term:'der Bestand',meaning:'le fonds, le stock documentaire',kind:'Nom masculin · Pluriel : die Bestände'},
+     {term:'der Arbeitsaufwand',meaning:'la charge de travail',kind:'Nom masculin'},
+     {term:'die Einwilligung',meaning:'le consentement',kind:'Nom féminin · Pluriel : die Einwilligungen'},
+     {term:'zugreifen auf',meaning:'accéder à',kind:'Verbe + auf et accusatif'},
+     {term:'das Fördermittel',meaning:'la subvention, l’aide financière',kind:'Nom neutre · Pluriel : die Fördermittel'},
+     {term:'der Ehrenamtliche',meaning:'le bénévole',kind:'Nom masculin · Féminin : die Ehrenamtliche'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle structure exprime le moyen utilisé ?',options:['indem','obwohl','sobald'],accepted:['indem'],explanation:'Indem signifie « en faisant / par le fait de ».'},
+     {type:'text',question:'Complétez : « afin de mieux évaluer la charge de travail »',prompt:'um den Arbeitsaufwand besser einschätzen ___',accepted:['zu können'],solution:'zu können',explanation:'Um ... zu exprime le but ; avec un modal, zu se place devant l’infinitif modal.'},
+     {type:'text',question:'Complétez : « les documents sont numérisés »',prompt:'Die Materialien ___ digitalisiert.',accepted:['werden'],solution:'werden',explanation:'Le passif présent utilise werden conjugué.'},
+     {type:'choice',question:'Quelle préposition accompagne « zugreifen » ?',options:['auf + accusatif','mit + datif','von + datif'],accepted:['auf + accusatif'],explanation:'La construction est auf etwas zugreifen.'}
+    ]
+   },
+   5: {
+    title:'Datenschutz im Unternehmen gewährleisten',
+    setting:'Discussion entre une responsable informatique et la direction',
+    dialogue:[
+     {speaker:'Die Geschäftsführerin',original:'Wir möchten unseren digitalen Kundenservice erweitern, ohne dabei den Schutz persönlicher Daten zu gefährden.',fr:'Nous souhaitons développer notre service client numérique sans mettre en danger la protection des données personnelles.'},
+     {speaker:'Der Datenschutzbeauftragte',original:'Das ist möglich, sofern wir von Anfang an festlegen, welche Informationen tatsächlich benötigt werden.',fr:'C’est possible, à condition que nous définissions dès le départ quelles informations sont réellement nécessaires.'},
+     {speaker:'Die Geschäftsführerin',original:'Könnten wir die Daten nicht anonymisieren, bevor sie für statistische Auswertungen verwendet werden?',fr:'Ne pourrions-nous pas anonymiser les données avant de les utiliser pour des analyses statistiques ?'},
+     {speaker:'Der Datenschutzbeauftragte',original:'Ja, dadurch ließe sich das Risiko erheblich verringern. Allerdings muss geprüft werden, ob eine vollständige Anonymisierung technisch möglich ist.',fr:'Oui, cela permettrait de réduire considérablement le risque. Il faut toutefois vérifier si une anonymisation complète est techniquement possible.'},
+     {speaker:'Die Geschäftsführerin',original:'Wie stellen wir sicher, dass nur befugte Mitarbeitende Zugriff auf die Daten erhalten?',fr:'Comment nous assurer que seuls les employés autorisés aient accès aux données ?'},
+     {speaker:'Der Datenschutzbeauftragte',original:'Indem wir rollenbasierte Zugriffsrechte einrichten und sämtliche Zugriffe protokollieren.',fr:'En mettant en place des droits d’accès selon les rôles et en enregistrant tous les accès.'},
+     {speaker:'Die Geschäftsführerin',original:'Was geschieht, falls ein Sicherheitsvorfall festgestellt wird?',fr:'Que se passe-t-il si un incident de sécurité est détecté ?'},
+     {speaker:'Der Datenschutzbeauftragte',original:'Dann muss der Vorfall unverzüglich gemeldet und dokumentiert werden. Je früher wir reagieren, desto geringer ist meist der Schaden.',fr:'L’incident doit alors être signalé et documenté sans délai. Plus nous réagissons tôt, plus les dégâts sont généralement limités.'},
+     {speaker:'Die Geschäftsführerin',original:'Ich möchte, dass alle Teams geschult werden, bevor das neue System eingeführt wird.',fr:'Je souhaite que toutes les équipes soient formées avant la mise en place du nouveau système.'},
+     {speaker:'Der Datenschutzbeauftragte',original:'Das ist entscheidend. Technik allein reicht nicht aus; die Mitarbeitenden müssen auch wissen, wie sie im Alltag verantwortungsvoll mit Daten umgehen.',fr:'C’est essentiel. La technologie ne suffit pas à elle seule ; les employés doivent également savoir comment traiter les données de manière responsable au quotidien.'}
+    ],
+    grammar:[
+     {title:'Exprimer une condition formelle avec sofern',example:'Sofern wir die Daten anonymisieren, ...',explanation:'Sofern signifie « dans la mesure où / à condition que ». Il introduit une subordonnée dont le verbe conjugué se place à la fin.'},
+     {title:'Exprimer une conséquence potentielle avec ließe sich',example:'Dadurch ließe sich das Risiko verringern.',explanation:'Ließe sich + infinitif présente une possibilité ou une solution envisageable au Konjunktiv II.'},
+     {title:'Exprimer un moyen avec indem',example:'Indem wir Zugriffsrechte einrichten, ...',explanation:'Indem introduit la manière concrète de réaliser une action ; le verbe conjugué est placé à la fin.'},
+     {title:'Construire une corrélation avec je ... desto',example:'Je früher wir reagieren, desto geringer ist der Schaden.',explanation:'Je ... desto signifie « plus ... plus ». Le comparatif suit je et la conséquence suit desto ; le verbe reste en deuxième position dans la proposition en desto.'},
+     {title:'Exprimer une antériorité avec bevor',example:'Bevor das System eingeführt wird, ...',explanation:'Bevor signifie « avant que ». Il introduit une subordonnée avec le verbe conjugué à la fin.'}
+    ],
+    vocabulary:[
+     {term:'der Datenschutz',meaning:'la protection des données',kind:'Nom masculin'},
+     {term:'gefährden',meaning:'mettre en danger',kind:'Verbe régulier'},
+     {term:'anonymisieren',meaning:'anonymiser',kind:'Verbe régulier'},
+     {term:'die Auswertung',meaning:'l’analyse, l’exploitation des données',kind:'Nom féminin · Pluriel : die Auswertungen'},
+     {term:'befugt',meaning:'autorisé, habilité',kind:'Adjectif'},
+     {term:'das Zugriffsrecht',meaning:'le droit d’accès',kind:'Nom neutre · Pluriel : die Zugriffsrechte'},
+     {term:'protokollieren',meaning:'consigner, enregistrer dans un journal',kind:'Verbe régulier'},
+     {term:'der Sicherheitsvorfall',meaning:'l’incident de sécurité',kind:'Nom masculin · Pluriel : die Sicherheitsvorfälle'},
+     {term:'unverzüglich',meaning:'sans délai, immédiatement',kind:'Adverbe'},
+     {term:'verantwortungsvoll',meaning:'de manière responsable',kind:'Adjectif / adverbe'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle conjonction signifie « à condition que » ?',options:['sofern','bevor','während'],accepted:['sofern'],explanation:'Sofern exprime une condition.'},
+     {type:'text',question:'Complétez : « Plus tôt nous réagissons, plus les dégâts sont faibles. »',prompt:'Je früher wir reagieren, desto ___ ist der Schaden.',accepted:['geringer'],solution:'geringer',explanation:'La structure je ... desto utilise des comparatifs.'},
+     {type:'text',question:'Complétez : « avant que le système soit mis en place »',prompt:'bevor das System ___ wird',accepted:['eingeführt'],solution:'eingeführt',explanation:'Le passif présent associe werden conjugué et participe passé.'},
+     {type:'choice',question:'Que signifie « unverzüglich » ?',options:['sans délai','de temps en temps','à l’avance'],accepted:['sans délai'],explanation:'Unverzüglich signifie immédiatement ou sans délai.'}
+    ]
+   }
+  }
+
  },
  darija: {
   A2: {
