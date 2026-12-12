@@ -96,7 +96,7 @@ export const farsiLessons = {
     {speaker:'مهمان',original:'دقیقاً. آیا صبحانه در قیمت اتاق حساب شده است؟',latin:'Daqiqan. Âyâ sobhâne dar gheymat-e otâq hesâb shode ast?',fr:'Exactement. Le petit-déjeuner est-il compris dans le prix de la chambre ?'},
     {speaker:'پذیرش',original:'بله، صبحانه از ساعت هفت تا ده سرو می‌شود.',latin:'Bale, sobhâne az sâat-e haft tâ dah serv mishavad.',fr:'Oui, le petit-déjeuner est servi de sept heures à dix heures.'},
     {speaker:'مهمان',original:'عالی است. امکان دارد اتاقی در طبقه بالاتر داشته باشیم؟',latin:'Âli ast. Emkân dârad otâqi dar tabaqe-ye bâlâtar dâshte bâshim?',fr:'Parfait. Serait-il possible d’avoir une chambre à un étage plus élevé ?'},
-    {speaker:'پذیرش',original:'البته، اگر اتاق آماده باشد، با کمال میل.',latin:'Albatte, agar otâq âmâde bâshad, bâ kamâl-e میل.',fr:'Bien sûr, si une chambre est prête, ce sera avec plaisir.'},
+    {speaker:'پذیرش',original:'البته، اگر اتاق آماده باشد، با کمال میل.',latin:'Albatte, agar otâq âmâde bâshad, bâ kamâl-e mil.',fr:'Bien sûr, si une chambre est prête, ce sera avec plaisir.'},
     {speaker:'مهمان',original:'ممنون. ساعت تحویل اتاق چه زمانی است؟',latin:'Mamnun. Sâat-e tahvil-e otâq che zamâni ast?',fr:'Merci. À quelle heure peut-on prendre possession de la chambre ?'},
     {speaker:'پذیرش',original:'از ساعت دو بعدازظهر. تا آن زمان می‌توانید چمدان‌هایتان را اینجا بگذارید.',latin:'Az sâat-e do ba’d-az-zohr. Tâ ân zamân mitavânid chamadân-hâyetân râ injâ bogzârid.',fr:'À partir de quatorze heures. D’ici là, vous pouvez laisser vos valises ici.'}
    ],
