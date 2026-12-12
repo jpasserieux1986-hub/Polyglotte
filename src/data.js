@@ -8,7 +8,7 @@ export const languages = [
  {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
- {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2','C1','C2'],native:'עברית'},
+ {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
  {id:'italian',name:'Italien',levels:['A2','B1','B2','C1'],native:'Italiano'},
  {id:'japanese',name:'Japonais',levels:['A0','A1'],native:'日本語'},
  {id:'dutch',name:'Néerlandais',levels:['A1','A2','B1','B2'],native:'Nederlands'},
