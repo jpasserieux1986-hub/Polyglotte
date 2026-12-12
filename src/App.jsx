@@ -33,8 +33,6 @@ import { tigrinyaLessons } from './tigrinya';
 import { tigrinyaA1Lessons } from './tigrinya-a1';
 import { chineseLessons } from './chinese';
 import { chineseA1Lessons } from './chinese-a1';
-import { sudaneseLessons } from './sudanese';
-import { sudaneseA1Lessons } from './sudanese-a1';
 import { dutchLessons } from './dutch';
 import { dutchA2Lessons } from './dutch-a2';
 import { dutchB1Lessons } from './dutch-b1';
@@ -58,7 +56,6 @@ lessonContent.georgian = { ...(lessonContent.georgian || {}), ...georgianLessons
 lessonContent.pashto = { ...(lessonContent.pashto || {}), ...pashtoLessons, ...pashtoA1Lessons };
 lessonContent.tigrinya = { ...(lessonContent.tigrinya || {}), ...tigrinyaLessons, ...tigrinyaA1Lessons };
 lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, ...chineseA1Lessons };
-lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseLessons, ...sudaneseA1Lessons };
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 
