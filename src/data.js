@@ -21274,6 +21274,1026 @@ export const lessonContent = {
   }
 },
  greek: {
+    {
+    "A1": {
+      "1": {
+        "title": "Se présenter et faire connaissance",
+        "setting": "Deux participants se rencontrent à un cours de grec à Athènes.",
+        "dialogue": [
+          {
+            "speaker": "Άννα",
+            "original": "Γεια σου! Με λένε Άννα. Πώς σε λένε;",
+            "latin": "Yia sou! Me lene Anna. Pos se lene?",
+            "fr": "Salut ! Je m’appelle Anna. Comment t’appelles-tu ?"
+          },
+          {
+            "speaker": "Νίκος",
+            "original": "Με λένε Νίκο. Χάρηκα πολύ.",
+            "latin": "Me lene Niko. Harika poly.",
+            "fr": "Je m’appelle Nikos. Enchanté."
+          },
+          {
+            "speaker": "Άννα",
+            "original": "Κι εγώ χάρηκα. Από πού είσαι;",
+            "latin": "Ki ego harika. Apo pou eisai?",
+            "fr": "Moi aussi, enchantée. D’où viens-tu ?"
+          },
+          {
+            "speaker": "Νίκος",
+            "original": "Είμαι από τη Θεσσαλονίκη, αλλά μένω στην Αθήνα.",
+            "latin": "Eimai apo ti Thessaloniki, alla meno stin Athina.",
+            "fr": "Je viens de Thessalonique, mais j’habite à Athènes."
+          },
+          {
+            "speaker": "Άννα",
+            "original": "Μιλάς αγγλικά;",
+            "latin": "Milas agglika?",
+            "fr": "Parles-tu anglais ?"
+          },
+          {
+            "speaker": "Νίκος",
+            "original": "Ναι, λίγο. Μαθαίνω επίσης γαλλικά.",
+            "latin": "Nai, ligo. Mathaino episis gallika.",
+            "fr": "Oui, un peu. J’apprends aussi le français."
+          },
+          {
+            "speaker": "Άννα",
+            "original": "Πολύ ωραία! Εγώ μαθαίνω ισπανικά.",
+            "latin": "Poly oraia! Ego mathaino ispanika.",
+            "fr": "Très bien ! Moi, j’apprends l’espagnol."
+          },
+          {
+            "speaker": "Νίκος",
+            "original": "Είναι το πρώτο σου μάθημα εδώ;",
+            "latin": "Einai to proto sou mathima edo?",
+            "fr": "C’est ton premier cours ici ?"
+          },
+          {
+            "speaker": "Άννα",
+            "original": "Ναι, και είμαι λίγο αγχωμένη.",
+            "latin": "Nai, kai eimai ligo agchomeni.",
+            "fr": "Oui, et je suis un peu stressée."
+          },
+          {
+            "speaker": "Νίκος",
+            "original": "Μην ανησυχείς. Η καθηγήτρια είναι πολύ καλή.",
+            "latin": "Min anisychis. I kathigitria einai poly kali.",
+            "fr": "Ne t’inquiète pas. La professeure est très bien."
+          }
+        ],
+        "grammar": [
+          {
+            "title": "Se présenter avec με λένε",
+            "example": "Με λένε Άννα.",
+            "explanation": "Με λένε + prénom signifie « je m’appelle ». Le prénom est à l’accusatif."
+          },
+          {
+            "title": "Demander l’origine avec από πού",
+            "example": "Από πού είσαι;",
+            "explanation": "Από πού signifie « d’où ». On répond souvent avec είμαι από + lieu."
+          },
+          {
+            "title": "Dire où l’on habite",
+            "example": "Μένω στην Αθήνα.",
+            "explanation": "Μένω signifie habiter. Σε + την se contracte en στην devant un nom féminin."
+          },
+          {
+            "title": "Former une question simple",
+            "example": "Μιλάς αγγλικά;",
+            "explanation": "À l’oral, la question peut conserver l’ordre sujet-verbe ; l’intonation indique l’interrogation."
+          },
+          {
+            "title": "Employer κι εγώ",
+            "example": "Κι εγώ χάρηκα.",
+            "explanation": "Κι est la forme élidée de και devant une voyelle ; κι εγώ signifie « moi aussi »."
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "η γνωριμία",
+            "latin": "i gnorimia",
+            "meaning": "la rencontre",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "μένω",
+            "latin": "meno",
+            "meaning": "habiter, rester",
+            "kind": "verbe"
+          },
+          {
+            "term": "μαθαίνω",
+            "latin": "mathaino",
+            "meaning": "apprendre",
+            "kind": "verbe"
+          },
+          {
+            "term": "λίγο",
+            "latin": "ligo",
+            "meaning": "un peu",
+            "kind": "adverbe"
+          },
+          {
+            "term": "επίσης",
+            "latin": "episis",
+            "meaning": "aussi, également",
+            "kind": "adverbe"
+          },
+          {
+            "term": "το μάθημα",
+            "latin": "to mathima",
+            "meaning": "le cours",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "η καθηγήτρια",
+            "latin": "i kathigitria",
+            "meaning": "la professeure",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "αγχωμένος / αγχωμένη",
+            "latin": "angchomenos / angchomeni",
+            "meaning": "stressé / stressée",
+            "kind": "adjectif"
+          },
+          {
+            "term": "χάρηκα",
+            "latin": "harika",
+            "meaning": "enchanté(e)",
+            "kind": "formule"
+          },
+          {
+            "term": "μην ανησυχείς",
+            "latin": "min anisychis",
+            "meaning": "ne t’inquiète pas",
+            "kind": "expression"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "text",
+            "question": "Complète : « Je m’appelle Nikos. »",
+            "prompt": "Με ___ Νίκο.",
+            "accepted": [
+              "λένε"
+            ],
+            "solution": "λένε",
+            "explanation": "Με λένε + prénom est la formule usuelle."
+          },
+          {
+            "type": "choice",
+            "question": "Que signifie Από πού είσαι;",
+            "options": [
+              "Où habites-tu ?",
+              "D’où viens-tu ?",
+              "Quel âge as-tu ?"
+            ],
+            "accepted": [
+              "D’où viens-tu ?"
+            ],
+            "explanation": "Από πού demande l’origine."
+          },
+          {
+            "type": "text",
+            "question": "Complète : « J’habite à Athènes. »",
+            "prompt": "Μένω ___ Αθήνα.",
+            "accepted": [
+              "στην"
+            ],
+            "solution": "στην",
+            "explanation": "Σε + την se contracte en στην."
+          },
+          {
+            "type": "choice",
+            "question": "Comment dit-on « moi aussi » ?",
+            "options": [
+              "Κι εγώ",
+              "Από πού",
+              "Λίγο"
+            ],
+            "accepted": [
+              "Κι εγώ"
+            ],
+            "explanation": "Κι εγώ signifie « moi aussi »."
+          }
+        ]
+      },
+      "2": {
+        "title": "Commander dans un café",
+        "setting": "Un client commande un petit-déjeuner dans un café d’Athènes.",
+        "dialogue": [
+          {
+            "speaker": "Πελάτης",
+            "original": "Καλημέρα! Έχετε τραπέζι για ένα άτομο;",
+            "latin": "Kalimera! Echete trapezi gia ena atomo?",
+            "fr": "Bonjour ! Avez-vous une table pour une personne ?"
+          },
+          {
+            "speaker": "Σερβιτόρα",
+            "original": "Βεβαίως. Καθίστε εδώ, παρακαλώ.",
+            "latin": "Veveos. Kathiste edo, parakalo.",
+            "fr": "Bien sûr. Asseyez-vous ici, s’il vous plaît."
+          },
+          {
+            "speaker": "Πελάτης",
+            "original": "Θα ήθελα έναν καφέ και ένα ποτήρι νερό.",
+            "latin": "Tha ithela enan kafe kai ena potiri nero.",
+            "fr": "Je voudrais un café et un verre d’eau."
+          },
+          {
+            "speaker": "Σερβιτόρα",
+            "original": "Με ζάχαρη ή χωρίς;",
+            "latin": "Me zachari i choris?",
+            "fr": "Avec du sucre ou sans ?"
+          },
+          {
+            "speaker": "Πελάτης",
+            "original": "Χωρίς ζάχαρη, ευχαριστώ.",
+            "latin": "Choris zachari, efcharisto.",
+            "fr": "Sans sucre, merci."
+          },
+          {
+            "speaker": "Σερβιτόρα",
+            "original": "Θέλετε και κάτι να φάτε;",
+            "latin": "Thelete kai kati na fate?",
+            "fr": "Voulez-vous aussi quelque chose à manger ?"
+          },
+          {
+            "speaker": "Πελάτης",
+            "original": "Ναι, ένα τοστ με τυρί, παρακαλώ.",
+            "latin": "Nai, ena tost me tyri, parakalo.",
+            "fr": "Oui, un croque au fromage, s’il vous plaît."
+          },
+          {
+            "speaker": "Σερβιτόρα",
+            "original": "Ωραία. Θα τα φέρω αμέσως.",
+            "latin": "Orea. Tha ta fero amesos.",
+            "fr": "Très bien. Je vous apporte tout de suite."
+          },
+          {
+            "speaker": "Πελάτης",
+            "original": "Μπορώ να πληρώσω με κάρτα;",
+            "latin": "Boro na pliroso me karta?",
+            "fr": "Puis-je payer par carte ?"
+          },
+          {
+            "speaker": "Σερβιτόρα",
+            "original": "Φυσικά. Ο λογαριασμός είναι στο τραπέζι.",
+            "latin": "Fysika. O logariasmos einai sto trapezi.",
+            "fr": "Bien sûr. L’addition est sur la table."
+          }
+        ],
+        "grammar": [
+          {
+            "title": "Demander poliment avec θα ήθελα",
+            "example": "Θα ήθελα έναν καφέ.",
+            "explanation": "Θα ήθελα signifie « je voudrais » et convient aux commandes polies."
+          },
+          {
+            "title": "L’accusatif du complément direct",
+            "example": "Έχετε τραπέζι;",
+            "explanation": "Le complément direct se met à l’accusatif ; l’article et le nom prennent la forme correspondante."
+          },
+          {
+            "title": "Proposer une alternative avec ή",
+            "example": "Με ζάχαρη ή χωρίς;",
+            "explanation": "Ή signifie « ou » et relie deux possibilités."
+          },
+          {
+            "title": "Demander une permission avec μπορώ να",
+            "example": "Μπορώ να πληρώσω με κάρτα;",
+            "explanation": "Μπορώ να + verbe signifie « puis-je ». Le verbe après να prend la forme dépendante."
+          },
+          {
+            "title": "Former le futur avec θα",
+            "example": "Θα τα φέρω αμέσως.",
+            "explanation": "Θα placé devant la forme verbale exprime une action future ; τα est le pronom complément pluriel neutre."
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "το τραπέζι",
+            "latin": "to trapezi",
+            "meaning": "la table",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "το άτομο",
+            "latin": "to atomo",
+            "meaning": "la personne",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "ο καφές",
+            "latin": "o kafes",
+            "meaning": "le café",
+            "kind": "nom masculin"
+          },
+          {
+            "term": "η ζάχαρη",
+            "latin": "i zachari",
+            "meaning": "le sucre",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "χωρίς",
+            "latin": "choris",
+            "meaning": "sans",
+            "kind": "préposition"
+          },
+          {
+            "term": "το ποτήρι",
+            "latin": "to potiri",
+            "meaning": "le verre",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "το τυρί",
+            "latin": "to tyri",
+            "meaning": "le fromage",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "ο λογαριασμός",
+            "latin": "o logariasmos",
+            "meaning": "l’addition",
+            "kind": "nom masculin"
+          },
+          {
+            "term": "πληρώνω",
+            "latin": "plirono",
+            "meaning": "payer",
+            "kind": "verbe"
+          },
+          {
+            "term": "αμέσως",
+            "latin": "amesos",
+            "meaning": "tout de suite",
+            "kind": "adverbe"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "text",
+            "question": "Complète : « Je voudrais un café. »",
+            "prompt": "___ έναν καφέ.",
+            "accepted": [
+              "Θα ήθελα",
+              "θα ήθελα"
+            ],
+            "solution": "Θα ήθελα",
+            "explanation": "Θα ήθελα est la formule polie."
+          },
+          {
+            "type": "choice",
+            "question": "Que signifie χωρίς ?",
+            "options": [
+              "Avec",
+              "Sans",
+              "Encore"
+            ],
+            "accepted": [
+              "Sans"
+            ],
+            "explanation": "Χωρίς signifie « sans »."
+          },
+          {
+            "type": "text",
+            "question": "Complète : « Puis-je payer ? »",
+            "prompt": "___ να πληρώσω;",
+            "accepted": [
+              "Μπορώ"
+            ],
+            "solution": "Μπορώ",
+            "explanation": "Μπορώ να sert à demander si l’on peut faire quelque chose."
+          },
+          {
+            "type": "choice",
+            "question": "Quel mot désigne l’addition ?",
+            "options": [
+              "το ποτήρι",
+              "ο λογαριασμός",
+              "το τραπέζι"
+            ],
+            "accepted": [
+              "ο λογαριασμός"
+            ],
+            "explanation": "Ο λογαριασμός est l’addition."
+          }
+        ]
+      },
+      "3": {
+        "title": "Demander son chemin",
+        "setting": "Une touriste cherche le musée archéologique dans les rues d’Athènes.",
+        "dialogue": [
+          {
+            "speaker": "Τουρίστρια",
+            "original": "Συγγνώμη, πού είναι το αρχαιολογικό μουσείο;",
+            "latin": "Syngnomi, pou einai to archaiologiko mouseio?",
+            "fr": "Excusez-moi, où se trouve le musée archéologique ?"
+          },
+          {
+            "speaker": "Περαστικός",
+            "original": "Είναι κοντά, στην οδό Πατησίων.",
+            "latin": "Einai konta, stin odo Patision.",
+            "fr": "Il est tout près, rue Patission."
+          },
+          {
+            "speaker": "Τουρίστρια",
+            "original": "Πώς μπορώ να πάω εκεί με τα πόδια;",
+            "latin": "Pos boro na pao ekei me ta podia?",
+            "fr": "Comment puis-je m’y rendre à pied ?"
+          },
+          {
+            "speaker": "Περαστικός",
+            "original": "Πηγαίνετε ευθεία και μετά στρίβετε δεξιά.",
+            "latin": "Pigenete eftheia kai meta strivete dexia.",
+            "fr": "Allez tout droit puis tournez à droite."
+          },
+          {
+            "speaker": "Τουρίστρια",
+            "original": "Είναι μακριά από αυτή την πλατεία;",
+            "latin": "Einai makria apo afti tin plateia?",
+            "fr": "Est-ce loin de cette place ?"
+          },
+          {
+            "speaker": "Περαστικός",
+            "original": "Όχι, είναι μόνο πέντε λεπτά.",
+            "latin": "Ochi, einai mono pente lepta.",
+            "fr": "Non, c’est à seulement cinq minutes."
+          },
+          {
+            "speaker": "Τουρίστρια",
+            "original": "Πρέπει να περάσω απέναντι;",
+            "latin": "Prepei na peraso apenanti?",
+            "fr": "Dois-je traverser de l’autre côté ?"
+          },
+          {
+            "speaker": "Περαστικός",
+            "original": "Ναι, στο φανάρι. Προσέξτε τα αυτοκίνητα.",
+            "latin": "Nai, sto fanari. Prosechte ta aftokinita.",
+            "fr": "Oui, au feu. Faites attention aux voitures."
+          },
+          {
+            "speaker": "Τουρίστρια",
+            "original": "Ευχαριστώ πολύ για τη βοήθεια!",
+            "latin": "Efcharisto poly gia ti voitheia!",
+            "fr": "Merci beaucoup pour votre aide !"
+          },
+          {
+            "speaker": "Περαστικός",
+            "original": "Παρακαλώ. Καλή επίσκεψη!",
+            "latin": "Parakalo. Kali episkepsi!",
+            "fr": "Je vous en prie. Bonne visite !"
+          }
+        ],
+        "grammar": [
+          {
+            "title": "Localiser avec πού είναι",
+            "example": "Πού είναι το μουσείο;",
+            "explanation": "Πού signifie « où » ; πού είναι + nom permet de demander la localisation."
+          },
+          {
+            "title": "Exprimer la possibilité avec μπορώ να",
+            "example": "Πώς μπορώ να πάω εκεί;",
+            "explanation": "Μπορώ να est suivi de la forme dépendante du verbe."
+          },
+          {
+            "title": "Donner une instruction polie",
+            "example": "Πηγαίνετε ευθεία.",
+            "explanation": "La terminaison -ετε correspond ici à l’impératif poli à la deuxième personne du pluriel."
+          },
+          {
+            "title": "Exprimer l’obligation avec πρέπει να",
+            "example": "Πρέπει να περάσω απέναντι;",
+            "explanation": "Πρέπει να + verbe signifie « il faut / je dois »."
+          },
+          {
+            "title": "Situer avec κοντά et απέναντι",
+            "example": "Είναι κοντά. Περάστε απέναντι.",
+            "explanation": "Κοντά signifie « près » ; απέναντι signifie « en face / de l’autre côté »."
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "το μουσείο",
+            "latin": "to mouseio",
+            "meaning": "le musée",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "η οδός",
+            "latin": "i odos",
+            "meaning": "la rue",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "ευθεία",
+            "latin": "eftheia",
+            "meaning": "tout droit",
+            "kind": "adverbe"
+          },
+          {
+            "term": "στρίβω",
+            "latin": "strivo",
+            "meaning": "tourner",
+            "kind": "verbe"
+          },
+          {
+            "term": "δεξιά",
+            "latin": "dexia",
+            "meaning": "à droite",
+            "kind": "adverbe"
+          },
+          {
+            "term": "η πλατεία",
+            "latin": "i plateia",
+            "meaning": "la place",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "μακριά",
+            "latin": "makria",
+            "meaning": "loin",
+            "kind": "adverbe"
+          },
+          {
+            "term": "το φανάρι",
+            "latin": "to fanari",
+            "meaning": "le feu de circulation",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "απέναντι",
+            "latin": "apenanti",
+            "meaning": "en face, de l’autre côté",
+            "kind": "adverbe"
+          },
+          {
+            "term": "η βοήθεια",
+            "latin": "i voitheia",
+            "meaning": "l’aide",
+            "kind": "nom féminin"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "question": "Comment demander « Où est le musée ? »",
+            "options": [
+              "Πού είναι το μουσείο;",
+              "Πόσο κάνει;",
+              "Τι ώρα είναι;"
+            ],
+            "accepted": [
+              "Πού είναι το μουσείο;"
+            ],
+            "explanation": "Πού είναι…? demande où se trouve un lieu."
+          },
+          {
+            "type": "text",
+            "question": "Complète : « Allez tout droit. »",
+            "prompt": "Πηγαίνετε ___.",
+            "accepted": [
+              "ευθεία"
+            ],
+            "solution": "ευθεία",
+            "explanation": "Ευθεία signifie « tout droit »."
+          },
+          {
+            "type": "text",
+            "question": "Traduis « Je dois traverser. »",
+            "prompt": "Πρέπει να ___.",
+            "accepted": [
+              "περάσω"
+            ],
+            "solution": "περάσω",
+            "explanation": "Πρέπει να est suivi de la forme dépendante."
+          },
+          {
+            "type": "choice",
+            "question": "Que signifie απέναντι ?",
+            "options": [
+              "À gauche",
+              "De l’autre côté / en face",
+              "Tout près"
+            ],
+            "accepted": [
+              "De l’autre côté / en face"
+            ],
+            "explanation": "Απέναντι indique le côté opposé."
+          }
+        ]
+      },
+      "4": {
+        "title": "Parler de sa famille",
+        "setting": "Deux collègues discutent de leur famille pendant une pause.",
+        "dialogue": [
+          {
+            "speaker": "Μαρία",
+            "original": "Έχεις μεγάλη οικογένεια;",
+            "latin": "Echeis megali oikogeneia?",
+            "fr": "Tu as une grande famille ?"
+          },
+          {
+            "speaker": "Πέτρος",
+            "original": "Όχι πολύ μεγάλη. Έχω έναν αδελφό και μία αδελφή.",
+            "latin": "Ochi poly megali. Echo enan adel fo kai mia adelfi.",
+            "fr": "Pas très grande. J’ai un frère et une sœur."
+          },
+          {
+            "speaker": "Μαρία",
+            "original": "Μένουν κι αυτοί στην Αθήνα;",
+            "latin": "Menoun ki aftoi stin Athina?",
+            "fr": "Est-ce qu’eux aussi habitent à Athènes ?"
+          },
+          {
+            "speaker": "Πέτρος",
+            "original": "Ο αδελφός μου μένει εδώ, αλλά η αδελφή μου ζει στην Πάτρα.",
+            "latin": "O adel fos mou meni edo, alla i adelfi mou zei stin Patra.",
+            "fr": "Mon frère habite ici, mais ma sœur vit à Patras."
+          },
+          {
+            "speaker": "Μαρία",
+            "original": "Έχεις παιδιά;",
+            "latin": "Echeis paidia?",
+            "fr": "Tu as des enfants ?"
+          },
+          {
+            "speaker": "Πέτρος",
+            "original": "Ναι, έχω δύο κόρες. Είναι έξι και εννέα χρονών.",
+            "latin": "Nai, echo dyo kores. Einai exi kai ennea chronon.",
+            "fr": "Oui, j’ai deux filles. Elles ont six et neuf ans."
+          },
+          {
+            "speaker": "Μαρία",
+            "original": "Τι ωραία! Πηγαίνουν σχολείο;",
+            "latin": "Ti oraia! Pigainoun scholeio?",
+            "fr": "Comme c’est chouette ! Elles vont à l’école ?"
+          },
+          {
+            "speaker": "Πέτρος",
+            "original": "Ναι, και τους αρέσει πολύ η μουσική.",
+            "latin": "Nai, kai tous aresei poly i mousiki.",
+            "fr": "Oui, et elles aiment beaucoup la musique."
+          },
+          {
+            "speaker": "Μαρία",
+            "original": "Οι γονείς σου μένουν επίσης εδώ;",
+            "latin": "Oi goneis sou menoun episis edo?",
+            "fr": "Tes parents habitent aussi ici ?"
+          },
+          {
+            "speaker": "Πέτρος",
+            "original": "Όχι, μένουν σε ένα χωριό κοντά στη θάλασσα.",
+            "latin": "Ochi, menoun se ena chorio konta sti thalassa.",
+            "fr": "Non, ils habitent dans un village près de la mer."
+          }
+        ],
+        "grammar": [
+          {
+            "title": "Dire ce que l’on possède avec έχω",
+            "example": "Έχω έναν αδελφό.",
+            "explanation": "Έχω signifie « j’ai ». Le nom masculin animé est ici à l’accusatif : έναν αδελφό."
+          },
+          {
+            "title": "Placer le possessif après le nom",
+            "example": "Ο αδελφός μου, οι γονείς σου.",
+            "explanation": "Le possessif μου ou σου suit généralement le nom."
+          },
+          {
+            "title": "Exprimer l’âge avec χρονών",
+            "example": "Είναι έξι χρονών.",
+            "explanation": "Pour donner l’âge, on emploie le nombre suivi de χρονών."
+          },
+          {
+            "title": "Parler des goûts avec αρέσει",
+            "example": "Τους αρέσει η μουσική.",
+            "explanation": "Αρέσει s’accorde avec la chose appréciée ; τους indique à qui elle plaît."
+          },
+          {
+            "title": "Distinguer μένω et ζω",
+            "example": "Μένουν σε ένα χωριό. Ζει στην Πάτρα.",
+            "explanation": "Μένω signifie habiter ou rester ; ζω signifie vivre."
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "η οικογένεια",
+            "latin": "i oikogeneia",
+            "meaning": "la famille",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "ο αδελφός",
+            "latin": "o adelphos",
+            "meaning": "le frère",
+            "kind": "nom masculin"
+          },
+          {
+            "term": "η αδελφή",
+            "latin": "i adelfi",
+            "meaning": "la sœur",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "τα παιδιά",
+            "latin": "ta paidia",
+            "meaning": "les enfants",
+            "kind": "nom neutre pluriel"
+          },
+          {
+            "term": "η κόρη",
+            "latin": "i kori",
+            "meaning": "la fille",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "οι γονείς",
+            "latin": "i goneis",
+            "meaning": "les parents",
+            "kind": "nom pluriel"
+          },
+          {
+            "term": "το σχολείο",
+            "latin": "to scholeio",
+            "meaning": "l’école",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "το χωριό",
+            "latin": "to chorio",
+            "meaning": "le village",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "η μουσική",
+            "latin": "i mousiki",
+            "meaning": "la musique",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "κοντά",
+            "latin": "konta",
+            "meaning": "près de",
+            "kind": "adverbe"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "text",
+            "question": "Complète : « J’ai un frère. »",
+            "prompt": "Έχω ___ αδελφό.",
+            "accepted": [
+              "έναν"
+            ],
+            "solution": "έναν",
+            "explanation": "Έναν est l’article masculin à l’accusatif."
+          },
+          {
+            "type": "choice",
+            "question": "Que signifie οι γονείς ?",
+            "options": [
+              "Les enfants",
+              "Les parents",
+              "Les grands-parents"
+            ],
+            "accepted": [
+              "Les parents"
+            ],
+            "explanation": "Οι γονείς signifie « les parents »."
+          },
+          {
+            "type": "text",
+            "question": "Complète : « Ils habitent ici. »",
+            "prompt": "___ εδώ.",
+            "accepted": [
+              "Μένουν"
+            ],
+            "solution": "Μένουν",
+            "explanation": "Μένουν est la troisième personne du pluriel de μένω."
+          },
+          {
+            "type": "choice",
+            "question": "Dans τους αρέσει, que signifie τους ?",
+            "options": [
+              "À eux / à elles",
+              "Leur musique",
+              "Ils aiment"
+            ],
+            "accepted": [
+              "À eux / à elles"
+            ],
+            "explanation": "Τους indique les personnes à qui quelque chose plaît."
+          }
+        ]
+      },
+      "5": {
+        "title": "Faire des achats au marché",
+        "setting": "Une cliente achète des produits frais sur un marché de quartier.",
+        "dialogue": [
+          {
+            "speaker": "Πελάτισσα",
+            "original": "Καλημέρα. Πόσο κάνουν οι ντομάτες;",
+            "latin": "Kalimera. Poso kanoun i tomates?",
+            "fr": "Bonjour. Combien coûtent les tomates ?"
+          },
+          {
+            "speaker": "Πωλητής",
+            "original": "Δύο ευρώ το κιλό.",
+            "latin": "Dyo evro to kilo.",
+            "fr": "Deux euros le kilo."
+          },
+          {
+            "speaker": "Πελάτισσα",
+            "original": "Θα πάρω ένα κιλό, παρακαλώ.",
+            "latin": "Tha paro ena kilo, parakalo.",
+            "fr": "Je vais en prendre un kilo, s’il vous plaît."
+          },
+          {
+            "speaker": "Πωλητής",
+            "original": "Θέλετε και αγγούρια; Είναι πολύ φρέσκα.",
+            "latin": "Thelete kai angouria? Einai poly freska.",
+            "fr": "Vous voulez aussi des concombres ? Ils sont très frais."
+          },
+          {
+            "speaker": "Πελάτισσα",
+            "original": "Ναι, βάλτε μου μισό κιλό.",
+            "latin": "Nai, valte mou miso kilo.",
+            "fr": "Oui, mettez-m’en un demi-kilo."
+          },
+          {
+            "speaker": "Πωλητής",
+            "original": "Κάτι άλλο; Έχουμε και πορτοκάλια.",
+            "latin": "Kati allo? Echoume kai portokalia.",
+            "fr": "Autre chose ? Nous avons aussi des oranges."
+          },
+          {
+            "speaker": "Πελάτισσα",
+            "original": "Πόσο κοστίζουν τα πορτοκάλια;",
+            "latin": "Poso kostizoun ta portokalia?",
+            "fr": "Combien coûtent les oranges ?"
+          },
+          {
+            "speaker": "Πωλητής",
+            "original": "Ένα ευρώ και πενήντα λεπτά το κιλό.",
+            "latin": "Ena evro kai peninta lepta to kilo.",
+            "fr": "Un euro cinquante le kilo."
+          },
+          {
+            "speaker": "Πελάτισσα",
+            "original": "Ωραία, θα πάρω τέσσερα. Πόσο είναι όλα μαζί;",
+            "latin": "Orea, tha paro tessera. Poso einai ola mazi?",
+            "fr": "Très bien, j’en prends quatre. Combien cela fait-il en tout ?"
+          },
+          {
+            "speaker": "Πωλητής",
+            "original": "Πέντε ευρώ και πενήντα λεπτά. Ευχαριστώ!",
+            "latin": "Pente evro kai peninta lepta. Efcharisto!",
+            "fr": "Cinq euros cinquante. Merci !"
+          }
+        ],
+        "grammar": [
+          {
+            "title": "Demander un prix avec πόσο κάνει / κάνουν",
+            "example": "Πόσο κάνουν οι ντομάτες;",
+            "explanation": "Κάνει s’emploie avec un sujet singulier et κάνουν avec un sujet pluriel."
+          },
+          {
+            "title": "Exprimer une quantité avec κιλό",
+            "example": "Ένα κιλό ντομάτες.",
+            "explanation": "Les unités de quantité sont suivies directement du produit."
+          },
+          {
+            "title": "Commander avec θα πάρω",
+            "example": "Θα πάρω ένα κιλό.",
+            "explanation": "Θα + forme verbale exprime ici une décision ou une commande : « je vais prendre »."
+          },
+          {
+            "title": "Employer l’impératif poli",
+            "example": "Βάλτε μου μισό κιλό.",
+            "explanation": "Βάλτε est l’impératif poli de βάζω ; μου signifie « pour moi »."
+          },
+          {
+            "title": "Demander le total avec όλα μαζί",
+            "example": "Πόσο είναι όλα μαζί;",
+            "explanation": "Όλα μαζί signifie « le tout ensemble » et sert à demander le montant total."
+          }
+        ],
+        "vocabulary": [
+          {
+            "term": "η ντομάτα",
+            "latin": "i tomata",
+            "meaning": "la tomate",
+            "kind": "nom féminin"
+          },
+          {
+            "term": "το αγγούρι",
+            "latin": "to angouri",
+            "meaning": "le concombre",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "το πορτοκάλι",
+            "latin": "to portokali",
+            "meaning": "l’orange",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "το κιλό",
+            "latin": "to kilo",
+            "meaning": "le kilo",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "μισό",
+            "latin": "miso",
+            "meaning": "un demi, une moitié",
+            "kind": "adjectif numéral"
+          },
+          {
+            "term": "φρέσκος / φρέσκια",
+            "latin": "freskos / freskia",
+            "meaning": "frais / fraîche",
+            "kind": "adjectif"
+          },
+          {
+            "term": "κοστίζω",
+            "latin": "kostizo",
+            "meaning": "coûter",
+            "kind": "verbe"
+          },
+          {
+            "term": "ο πωλητής",
+            "latin": "o politis",
+            "meaning": "le vendeur",
+            "kind": "nom masculin"
+          },
+          {
+            "term": "το λεπτό",
+            "latin": "to lepto",
+            "meaning": "le centime, la minute",
+            "kind": "nom neutre"
+          },
+          {
+            "term": "όλα μαζί",
+            "latin": "ola mazi",
+            "meaning": "tout ensemble, en tout",
+            "kind": "expression"
+          }
+        ],
+        "exercises": [
+          {
+            "type": "choice",
+            "question": "Comment demander le prix de plusieurs produits ?",
+            "options": [
+              "Πόσο κάνουν;",
+              "Πού μένεις;",
+              "Τι ώρα είναι;"
+            ],
+            "accepted": [
+              "Πόσο κάνουν;"
+            ],
+            "explanation": "Πόσο κάνουν s’emploie avec un sujet pluriel."
+          },
+          {
+            "type": "text",
+            "question": "Complète : « Je vais prendre un kilo. »",
+            "prompt": "Θα ___ ένα κιλό.",
+            "accepted": [
+              "πάρω"
+            ],
+            "solution": "πάρω",
+            "explanation": "Θα πάρω est la forme future de παίρνω."
+          },
+          {
+            "type": "text",
+            "question": "Traduis « un demi-kilo ».",
+            "prompt": "___ κιλό",
+            "accepted": [
+              "μισό"
+            ],
+            "solution": "μισό",
+            "explanation": "Μισό signifie « la moitié / un demi »."
+          },
+          {
+            "type": "choice",
+            "question": "Que signifie όλα μαζί ?",
+            "options": [
+              "Très frais",
+              "En tout",
+              "Autre chose"
+            ],
+            "accepted": [
+              "En tout"
+            ],
+            "explanation": "Όλα μαζί signifie « tout ensemble »."
+          }
+        ]
+      }
+    }
+  },
   "A2": {
     "1": {
       "title": "Organiser une excursion à Nauplie",
