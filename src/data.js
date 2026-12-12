@@ -7278,9 +7278,9 @@ export const lessonContent = {
            "explanation": "רוֹצֶה / רוֹצָה + infinitif signifie « vouloir faire ». Le genre du locuteur modifie la forme."
          },
          {
-           "title": "Le futur avec אם",
+           "title": "Exprimer une condition avec אם",
            "example": "אִם אֶפְשָׁר",
-           "explanation": "אִם signifie « si ». La forme אֶפְשָׁר exprime la possibilité : « si c’est possible »."
+           "explanation": "אִם signifie « si » et introduit une condition. Dans אִם אֶפְשָׁר, la formule exprime une demande atténuée : « si c’est possible »."
          },
          {
            "title": "Les heures",
@@ -7618,8 +7618,8 @@ export const lessonContent = {
        "dialogue": [
          {
            "speaker": "אֶלִי",
-           "original": "אֵיךְ הָיָה הַסּוֹף שָׁבוּעַ שֶׁלְּךָ?",
-           "latin": "Ekh haya ha-sof shavua shelkha?",
+           "original": "אֵיךְ הָיָה סוֹף הַשָּׁבוּעַ שֶׁלְּךָ?",
+           "latin": "Ekh haya sof ha-shavua shelkha?",
            "fr": "Comment s’est passé ton week-end ?"
          },
          {
@@ -7827,8 +7827,8 @@ export const lessonContent = {
          },
          {
            "speaker": "מַיָּה",
-           "original": "עֲדַיִן לֹא. אֲנִי מַשְׁוָאָה מְחִירִים בֵּין כַּמָּה מְלוֹנוֹת.",
-           "latin": "Adayin lo. Ani mashva'a mekhirim bein kama melonot.",
+           "original": "עֲדַיִן לֹא. אֲנִי מַשְׁוָה מְחִירִים בֵּין כַּמָּה מְלוֹנוֹת.",
+           "latin": "Adayin lo. Ani mashva mekhirim bein kama melonot.",
            "fr": "Pas encore. Je compare les prix de plusieurs hôtels."
          },
          {
@@ -7852,7 +7852,7 @@ export const lessonContent = {
          {
            "speaker": "מַיָּה",
            "original": "אֲנִי אֶתְקַשֵּׁר מָחָר בַּבֹּקֶר.",
-           "latin": "Ani etk asher makhar ba-boker.",
+           "latin": "Ani etkasher makhar ba-boker.",
            "fr": "J’appellerai demain matin."
          },
          {
@@ -7882,13 +7882,13 @@ export const lessonContent = {
        ],
        "grammar": [
          {
-           "title": "Le passé composé courant",
+           "title": "Exprimer une action achevée au passé",
            "example": "כְּבָר הִזְמַנְתָּ?",
            "explanation": "En hébreu, le passé simple sert souvent à exprimer une action achevée : הִזְמַנְתָּ = tu as réservé (masculin)."
          },
          {
            "title": "La comparaison",
-           "example": "מַשְׁוָאָה מְחִירִים",
+           "example": "מַשְׁוָה מְחִירִים",
            "explanation": "לְהַשְׁווֹת (lehashvot) signifie comparer ; בֵּין… לְ… ou בֵּין… וּבֵין… sert à comparer des éléments."
          },
          {
