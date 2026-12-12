@@ -13133,7 +13133,212 @@ export const lessonContent = {
         }
       ]
     }
-  }
+  },
+  "A2": {
+    "1": {
+        "title": "Trouver un appartement à louer",
+        "setting": "Deux amis visitent un appartement à Saint-Pétersbourg et discutent avec la propriétaire.",
+        "dialogue": [
+            {
+                "speaker": "Ирина",
+                "original": "Квартира вам понравилась?",
+                "latin": "Kvartira vam ponravilas'?",
+                "fr": "L’appartement vous a plu ?"
+            },
+            {
+                "speaker": "Павел",
+                "original": "Да, особенно большая кухня и вид из окна.",
+                "latin": "Da, osobenno bol'shaya kukhnya i vid iz okna.",
+                "fr": "Oui, surtout la grande cuisine et la vue depuis la fenêtre."
+            },
+            {
+                "speaker": "Ирина",
+                "original": "А сколько составляет ежемесячная арендная плата?",
+                "latin": "A skol'ko sostavlyaet ezhemesyachnaya arენდnaya plata?",
+                "fr": "Et à combien s’élève le loyer mensuel ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Пятьдесят тысяч рублей, коммунальные услуги оплачиваются отдельно.",
+                "latin": "Pyat'desyat tysyach rubley, kommunal'nye uslugi oplachivayutsya otdel'no.",
+                "fr": "Cinquante mille roubles ; les charges sont payées séparément."
+            },
+            {
+                "speaker": "Павел",
+                "original": "Понятно. Залог нужно внести сразу?",
+                "latin": "Pon yatno. Zalog nuzhno vnesti srazu?",
+                "fr": "Je comprends. Faut-il verser la caution tout de suite ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Да, в размере месячной платы. Его вернут после выезда, если всё будет в порядке.",
+                "latin": "Da, v razmere mesyachnoy platy. Yego vernut posle vyezda, yesli vsyo budet v poryadke.",
+                "fr": "Oui, à hauteur d’un mois de loyer. Elle sera rendue après votre départ si tout est en ordre."
+            },
+            {
+                "speaker": "Ирина",
+                "original": "А можно заключить договор на год с возможностью продления?",
+                "latin": "A mozhno zaklyuchit' dogovor na god s vozmozhnost'yu prodleniya?",
+                "fr": "Peut-on signer un contrat d’un an avec possibilité de renouvellement ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Конечно. В договоре будут указаны все условия и срок предупреждения.",
+                "latin": "Konechno. V dogovore budut ukazany vse usloviya i srok preduprezhdeniya.",
+                "fr": "Bien sûr. Toutes les conditions et le délai de préavis seront indiqués dans le contrat."
+            },
+            {
+                "speaker": "Павел",
+                "original": "Отлично. Мы могли бы подписать его в пятницу, если вы свободны.",
+                "latin": "Otlichno. My mogli by podpisat' yego v pyatnitsu, yesli vy svobodny.",
+                "fr": "Parfait. Nous pourrions le signer vendredi, si vous êtes disponible."
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Договорились. Я пришлю вам проект договора сегодня вечером.",
+                "latin": "Dogovorilis'. Ya prishlyu vam proyekt dogovora segodnya vecherom.",
+                "fr": "Entendu. Je vous enverrai le projet de contrat ce soir."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Exprimer un montant avec составлять",
+                "example": "Сколько составляет арендная плата?",
+                "explanation": "Составлять signifie ici « s’élever à ». La question porte sur le montant total ou régulier."
+            },
+            {
+                "title": "Exprimer l’obligation avec нужно + infinitif",
+                "example": "Залог нужно внести сразу.",
+                "explanation": "Нужно est suivi de l’infinitif : нужно внести (« il faut verser »). La personne concernée peut être précisée au datif."
+            },
+            {
+                "title": "Construire une condition avec если",
+                "example": "Если всё будет в порядке…",
+                "explanation": "Если introduit une condition. Pour parler d’une situation future, le russe emploie ici будет + adjectif ou nom au locatif selon la construction."
+            },
+            {
+                "title": "Exprimer une possibilité polie avec мог бы",
+                "example": "Мы могли бы подписать его в пятницу.",
+                "explanation": "Могли бы + infinitif correspond à « nous pourrions ». Бы rend la proposition hypothétique ou plus diplomatique."
+            },
+            {
+                "title": "Employer le passif en -ся",
+                "example": "Коммунальные услуги оплачиваются отдельно.",
+                "explanation": "Оплачиваются est une forme en -ся qui exprime ici une règle générale : les charges sont payées séparément."
+            }
+        ],
+        "vocabulary": [
+            {
+                "term": "арендная плата",
+                "latin": "arендnaya plata",
+                "meaning": "le loyer",
+                "kind": "expression"
+            },
+            {
+                "term": "коммунальные услуги",
+                "latin": "kommunal'nye uslugi",
+                "meaning": "les charges (eau, chauffage, etc.)",
+                "kind": "expression"
+            },
+            {
+                "term": "залог",
+                "latin": "zalog",
+                "meaning": "la caution",
+                "kind": "nom masculin"
+            },
+            {
+                "term": "внести",
+                "latin": "vnesti",
+                "meaning": "verser, déposer",
+                "kind": "verbe perfectif"
+            },
+            {
+                "term": "договор",
+                "latin": "dogovor",
+                "meaning": "le contrat",
+                "kind": "nom masculin"
+            },
+            {
+                "term": "продление",
+                "latin": "prodleniye",
+                "meaning": "le renouvellement, la prolongation",
+                "kind": "nom neutre"
+            },
+            {
+                "term": "условие",
+                "latin": "usloviye",
+                "meaning": "la condition",
+                "kind": "nom neutre"
+            },
+            {
+                "term": "срок предупреждения",
+                "latin": "srok preduprezhdeniya",
+                "meaning": "le délai de préavis",
+                "kind": "expression"
+            },
+            {
+                "term": "проект договора",
+                "latin": "proyekt dogovora",
+                "meaning": "le projet de contrat",
+                "kind": "expression"
+            },
+            {
+                "term": "выезд",
+                "latin": "vyezd",
+                "meaning": "le départ (d’un logement)",
+                "kind": "nom masculin"
+            }
+        ],
+        "exercises": [
+            {
+                "type": "choice",
+                "question": "Que signifie коммунальные услуги ?",
+                "options": [
+                    "les charges",
+                    "les meubles",
+                    "les frais d’agence"
+                ],
+                "accepted": [
+                    "les charges"
+                ],
+                "explanation": "Коммунальные услуги désigne les services et charges du logement."
+            },
+            {
+                "type": "text",
+                "question": "Complétez : « Il faut verser la caution. »",
+                "prompt": "Залог нужно ___.",
+                "accepted": [
+                    "внести"
+                ],
+                "solution": "внести",
+                "explanation": "Нужно est suivi de l’infinitif."
+            },
+            {
+                "type": "text",
+                "question": "Retrouvez le mot russe pour « contrat ».",
+                "prompt": "",
+                "accepted": [
+                    "договор"
+                ],
+                "solution": "договор",
+                "explanation": "Договор signifie « contrat »."
+            },
+            {
+                "type": "choice",
+                "question": "Quelle forme signifie « nous pourrions signer » ?",
+                "options": [
+                    "мы подписали",
+                    "мы могли бы подписать",
+                    "мы подписываем"
+                ],
+                "accepted": [
+                    "мы могли бы подписать"
+                ],
+                "explanation": "Могли бы + infinitif exprime une possibilité ou une proposition polie."
+            }
+        ]
+    }
+}
 },
   japanese: {
   "A0": {
