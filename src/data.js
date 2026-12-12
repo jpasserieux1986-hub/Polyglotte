@@ -8216,7 +8216,212 @@ export const lessonContent = {
            "explanation": "לְהִתְכּוֹנֵן לְ signifie « se préparer à »."
          }
        ]
+     },
+{
+     "5": {
+       "title": "S’engager dans une association",
+       "setting": "Une bénévole explique comment développer les activités d’une association de quartier.",
+       "dialogue": [
+         {
+           "speaker": "רְאוּבֵן",
+           "original": "אֵיךְ אֶפְשָׁר לְשַׁכְנֵעַ יוֹתֵר תּוֹשָׁבִים לְהִצְטָרֵף לַפְּעִילוּת?",
+           "latin": "Ekh efshar leshakhnea yoter toshavim lehitstaref la-pe'ilut?",
+           "fr": "Comment convaincre davantage d’habitants de rejoindre l’activité ?"
+         },
+         {
+           "speaker": "תָּמָר",
+           "original": "כְּדַאי לְהַסְבִּיר לָהֶם מַה הַתּוֹעֶלֶת שֶׁיֵּשׁ לַקְּהִלָּה מֵהַפְּרוֹיֶקְט.",
+           "latin": "Kedai lehasbir lahem ma ha-to'elet she-yesh la-kehila me-ha-proyekt.",
+           "fr": "Il faudrait leur expliquer quel bénéfice le projet apporte à la communauté."
+         },
+         {
+           "speaker": "רְאוּבֵן",
+           "original": "אֲנָשִׁים רוֹצִים לָדַעַת שֶׁהַזְּמַן שֶׁלָּהֶם בֶּאֱמֶת מַשְׁפִּיעַ.",
+           "latin": "Anashim rotsim lada'at she-ha-zman shelahem be'emet mashpia.",
+           "fr": "Les gens veulent savoir que leur temps a réellement un impact."
+         },
+         {
+           "speaker": "תָּמָר",
+           "original": "נָכוֹן. לָכֵן נַצִּיג דֻּגְמָאוֹת מֵהַשָּׁנָה הָאַחֲרוֹנָה.",
+           "latin": "Nakhon. Lakhen natsig dugma'ot me-ha-shana ha-akharona.",
+           "fr": "C’est vrai. C’est pourquoi nous présenterons des exemples de l’année écoulée."
+         },
+         {
+           "speaker": "רְאוּבֵן",
+           "original": "הַאִם כְּדַאי לְאַרְגֵּן מִפְגָּשׁ הֶכֵּרוּת לִפְנֵי שֶׁמַּתְחִילִים?",
+           "latin": "Ha'im kedai le'argen mifgash hek erut lifnei she-matkhilim?",
+           "fr": "Serait-il utile d’organiser une rencontre de présentation avant de commencer ?"
+         },
+         {
+           "speaker": "תָּמָר",
+           "original": "בְּהֶחְלֵט. כָּךְ אֶפְשָׁר לְהַכִּיר אֶת הַצֶּוֶת וְלִשְׁאֹל שְׁאֵלוֹת.",
+           "latin": "Be-hekhlet. Kakh efshar lehakir et ha-tsevet ve-lish'ol she'elot.",
+           "fr": "Absolument. Ainsi, on peut rencontrer l’équipe et poser des questions."
+         },
+         {
+           "speaker": "רְאוּבֵן",
+           "original": "אֲנִי יָכוֹל לְהָכִין הוֹדָעָה קְצָרָה לַרְּשָׁתוֹת הַחֶבְרָתִיּוֹת.",
+           "latin": "Ani yakhol lehakhin hoda'a ktsara la-reshtot ha-khevratiyot.",
+           "fr": "Je peux préparer un court message pour les réseaux sociaux."
+         },
+         {
+           "speaker": "תָּמָר",
+           "original": "תּוֹדָה. רַק נִדְאַג שֶׁהַמֵּידָע יִהְיֶה מְדוּיָּק וְלֹא מַגְזִים.",
+           "latin": "Toda. Rak nid'ag she-ha-meida yihye meduyak ve-lo magzim.",
+           "fr": "Merci. Veillons simplement à ce que les informations soient exactes et sans exagération."
+         },
+         {
+           "speaker": "רְאוּבֵן",
+           "original": "נִכְתֹּב גַּם מָה הַמְּחוּיָּבוּת הַנִּדְרֶשֶׁת מִכָּל מִתְנַדֵּב.",
+           "latin": "Nikhtov gam ma ha-mekhuyavut ha-nidreshet mi-kol mitnadev.",
+           "fr": "Nous préciserons aussi l’engagement demandé à chaque bénévole."
+         },
+         {
+           "speaker": "תָּמָר",
+           "original": "רַעְיוֹן טוֹב. כְּשֶׁהַצִּפִּיּוֹת בְּרוּרוֹת, קַל יוֹתֵר לְהַתְמִיד.",
+           "latin": "Ra'ayon tov. Kshe-ha-tsיפiyot brurot, kal yoter lehatmid.",
+           "fr": "Bonne idée. Lorsque les attentes sont claires, il est plus facile de persévérer."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le but avec כדי",
+           "example": "כְּדַאי לְהַסְבִּיר",
+           "explanation": "כְּדַאי + infinitif exprime une recommandation : « il serait bon de »."
+         },
+         {
+           "title": "La relative avec ש־",
+           "example": "הַתּוֹעֶלֶת שֶׁיֵּשׁ לַקְּהִלָּה",
+           "explanation": "שֶׁ introduit une proposition relative ou complétive : « le bénéfice que la communauté en tire »."
+         },
+         {
+           "title": "Le futur au pluriel",
+           "example": "נַצִּיג / נִכְתֹּב",
+           "explanation": "Le préfixe נ־ indique ici la première personne du pluriel : nous présenterons, nous écrirons."
+         },
+         {
+           "title": "La construction veiller à",
+           "example": "נִדְאַג שֶׁ…",
+           "explanation": "לִדְאֹג שֶׁ signifie « veiller à ce que ». Le verbe de la subordonnée est souvent au futur."
+         },
+         {
+           "title": "La proposition temporelle",
+           "example": "כְּשֶׁהַצִּפִּיּוֹת בְּרוּרוֹת",
+           "explanation": "כְּשֶׁ signifie « lorsque ». La phrase décrit une condition temporelle générale."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "לְשַׁכְנֵעַ",
+           "latin": "leshakhnea",
+           "meaning": "convaincre",
+           "kind": "verbe"
+         },
+         {
+           "term": "תּוֹעֶלֶת",
+           "latin": "to'elet",
+           "meaning": "bénéfice, utilité",
+           "kind": "nom"
+         },
+         {
+           "term": "קְהִלָּה",
+           "latin": "kehila",
+           "meaning": "communauté",
+           "kind": "nom"
+         },
+         {
+           "term": "דֻּגְמָה",
+           "latin": "dugma",
+           "meaning": "exemple",
+           "kind": "nom"
+         },
+         {
+           "term": "מִפְגָּשׁ הֶכֵּרוּת",
+           "latin": "mifgash hekerut",
+           "meaning": "rencontre de présentation",
+           "kind": "nom"
+         },
+         {
+           "term": "רֶשֶׁת חֶבְרָתִית",
+           "latin": "reshet khevratit",
+           "meaning": "réseau social",
+           "kind": "nom"
+         },
+         {
+           "term": "מְדוּיָּק",
+           "latin": "meduyak",
+           "meaning": "exact",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְהַגְזִים",
+           "latin": "lehagzim",
+           "meaning": "exagérer",
+           "kind": "verbe"
+         },
+         {
+           "term": "מְחוּיָּבוּת",
+           "latin": "mekhuyavut",
+           "meaning": "engagement",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַתְמִיד",
+           "latin": "lehatmid",
+           "meaning": "persévérer",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "לְשַׁכְנֵעַ",
+             "תּוֹעֶלֶת",
+             "קְהִלָּה"
+           ],
+           "accepted": [
+             "לְשַׁכְנֵעַ"
+           ],
+           "explanation": "לְשַׁכְנֵעַ (leshakhnea) signifie « convaincre »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « exemple ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "דֻּגְמָה"
+           ],
+           "solution": "דֻּגְמָה",
+           "explanation": "דֻּגְמָה signifie « exemple »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le terme hébreu.",
+           "prompt": "exact",
+           "accepted": [
+             "מְדוּיָּק"
+           ],
+           "solution": "מְדוּיָּק",
+           "explanation": "מְדוּיָּק signifie « exact »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « persévérer » ?",
+           "options": [
+             "לְהַגְזִים",
+             "מְחוּיָּבוּת",
+             "לְהַתְמִיד"
+           ],
+           "accepted": [
+             "לְהַתְמִיד"
+           ],
+           "explanation": "לְהַתְמִיד signifie « persévérer »."
+         }
+       ]
      }
+   }
    },
    B2: {
      "1": {
@@ -9030,7 +9235,218 @@ export const lessonContent = {
            "explanation": "לְעוֹרֵר עִנְיָן signifie « susciter l’intérêt »."
          }
        ]
+     },
+{
+     "5": {
+       "title": "Évaluer une politique publique",
+       "setting": "Une chercheuse présente les résultats d’une réforme et ses limites.",
+       "dialogue": [
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "הַדּוּ״חַ מַרְאֶה שֶׁהָרֵפוֹרְמָה שִׁפְּרָה אֶת הַנְּגִישׁוּת לַשֵּׁרוּתִים.",
+           "latin": "Ha-duakh mar'e she-ha-reforma shipra et ha-negishut la-sherutim.",
+           "fr": "Le rapport montre que la réforme a amélioré l’accès aux services."
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "עִם זֹאת, הַשִּׁפּוּר אֵינוֹ אָחִיד בְּכָל הָאֲזוֹרִים.",
+           "latin": "Im zot, ha-shipur eino akhid be-khol ha-ezorim.",
+           "fr": "Cependant, l’amélioration n’est pas uniforme dans toutes les régions."
+         },
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "הַאִם הַהֶבְדֵּל נוֹבֵעַ מֵהֶעְדֵּר תַּשְׁתִּית אוֹ מֵחֹסֶר כֹּחַ אָדָם?",
+           "latin": "Ha'im ha-hevdel novea me-he'eder tashtit o me-khoser koakh adam?",
+           "fr": "La différence provient-elle d’un manque d’infrastructures ou de personnel ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "נִרְאֶה שֶׁשְּׁנֵי הַגּוֹרְמִים מַשְׁפִּיעִים, אֲבָל בְּמִדּוֹת שׁוֹנוֹת.",
+           "latin": "Nir'e she-shnei ha-gormim mashpi'im, aval be-midot shonot.",
+           "fr": "Il semble que les deux facteurs jouent, mais à des degrés différents."
+         },
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "אֵיךְ אַתְּ מַמְלִיצָה לְהִתְמוֹדֵד עִם הַפְּעָרִים?",
+           "latin": "Ekh at mamlitsa lehitmoded im ha-pe'arim?",
+           "fr": "Comment recommandez-vous de faire face à ces écarts ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "רֵאשִׁית, יֵשׁ לְהַקְצוֹת מַשְׁאֶבִים לָאֲזוֹרִים שֶׁנִּשְׁאַרוּ מֵאָחוֹר.",
+           "latin": "Reshit, yesh lehaktsot mash'abim la-ezorim she-nish'aru me-akhor.",
+           "fr": "Premièrement, il faut allouer des ressources aux régions restées à la traîne."
+         },
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "וּמַה בְּנוֹגֵעַ לְבַקָּרָה עַל הַבִּיצּוּעַ?",
+           "latin": "U-ma be-nogea le-vakara al ha-bitsua?",
+           "fr": "Et qu’en est-il du contrôle de la mise en œuvre ?"
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "מֻמְלָץ לִקְבֹּעַ יַעֲדִים מְדִידִים וּלְפַרְסֵם דִּוּוּחַ תְּקוּפָתִי.",
+           "latin": "Mumlatz likboa ya'adim medidim u-lef arsem divuakh tkufati.",
+           "fr": "Il est recommandé de fixer des objectifs mesurables et de publier un rapport périodique."
+         },
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "כָּךְ נוּכַל לְהַבְחִין בֵּין תּוֹצָאוֹת מִיָּדִיּוֹת לְבֵין הַשְׁפָּעָה אֲרֻכַּת טְוָח.",
+           "latin": "Kakh nukhal lehavkhin bein totsa'ot miyadiyot le-vein hashpa'a arukat tvakh.",
+           "fr": "Ainsi, nous pourrons distinguer les résultats immédiats de l’impact à long terme."
+         },
+         {
+           "speaker": "חוֹקֶרֶת",
+           "original": "בְּדִיּוּק. בְּלִי מְדִידָה עֲקֵבָה, קָשֶׁה לָדַעַת אִם הַשִּׁנּוּי מַחֲזִיק מַעֲמָד.",
+           "latin": "Be-diyuk. Bli medida ak eva, kashe lada'at im ha-shinui makhazik ma'amad.",
+           "fr": "Exactement. Sans mesure régulière, il est difficile de savoir si le changement tient dans la durée."
+         },
+         {
+           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
+           "original": "אֲנִי מַצִּיעָה לְהָבִיא אֶת הַמַּמְצָאִים לִפְנֵי הַמֶּמְשָׁלָה הַמְּקוֹמִית.",
+           "latin": "Ani metsi'a lehavi et ha-mimtsa'im lifnei ha-memshala ha-mekomit.",
+           "fr": "Je propose de présenter les conclusions aux autorités locales."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le connecteur de concession",
+           "example": "עִם זֹאת",
+           "explanation": "עִם זֹאת signifie « cependant / malgré cela » et introduit une réserve."
+         },
+         {
+           "title": "La cause avec נובע מ־",
+           "example": "נוֹבֵעַ מֵהֶעְדֵּר…",
+           "explanation": "נוֹבֵעַ מִ־ signifie « découler de / provenir de »."
+         },
+         {
+           "title": "L’obligation impersonnelle",
+           "example": "יֵשׁ לְהַקְצוֹת",
+           "explanation": "יֵשׁ לְ + infinitif signifie « il faut / il est nécessaire de »."
+         },
+         {
+           "title": "Le passif et les objectifs",
+           "example": "יַעֲדִים מְדִידִים",
+           "explanation": "מְדִידִים signifie « mesurables ». La formulation nominale est fréquente dans les rapports."
+         },
+         {
+           "title": "La distinction entre",
+           "example": "לְהַבְחִין בֵּין… לְבֵין…",
+           "explanation": "לְהַבְחִין בֵּין… לְבֵין… signifie « distinguer entre… et… »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "דּוּ״חַ",
+           "latin": "duakh",
+           "meaning": "rapport",
+           "kind": "nom"
+         },
+         {
+           "term": "רֵפוֹרְמָה",
+           "latin": "reforma",
+           "meaning": "réforme",
+           "kind": "nom"
+         },
+         {
+           "term": "נְגִישׁוּת",
+           "latin": "negishut",
+           "meaning": "accessibilité",
+           "kind": "nom"
+         },
+         {
+           "term": "אָחִיד",
+           "latin": "akhid",
+           "meaning": "uniforme",
+           "kind": "adjectif"
+         },
+         {
+           "term": "תַּשְׁתִּית",
+           "latin": "tashtit",
+           "meaning": "infrastructure",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהִתְמוֹדֵד עִם",
+           "latin": "lehitmoded im",
+           "meaning": "faire face à",
+           "kind": "verbe"
+         },
+         {
+           "term": "לְהַקְצוֹת",
+           "latin": "lehaktsot",
+           "meaning": "allouer",
+           "kind": "verbe"
+         },
+         {
+           "term": "יַעַד מָדִיד",
+           "latin": "ya'ad מדיד",
+           "meaning": "objectif mesurable",
+           "kind": "nom"
+         },
+         {
+           "term": "תְּקוּפָתִי",
+           "latin": "tkufati",
+           "meaning": "périodique",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְהַחֲזִיק מַעֲמָד",
+           "latin": "lehak hiz ma'amad",
+           "meaning": "tenir dans la durée",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "דּוּ״חַ",
+             "רֵפוֹרְמָה",
+             "נְגִישׁוּת"
+           ],
+           "accepted": [
+             "דּוּ״חַ"
+           ],
+           "explanation": "דּוּ״חַ (duakh) signifie « rapport »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « uniforme ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "אָחִיד"
+           ],
+           "solution": "אָחִיד",
+           "explanation": "אָחִיד signifie « uniforme »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le terme hébreu.",
+           "prompt": "allouer",
+           "accepted": [
+             "לְהַקְצוֹת"
+           ],
+           "solution": "לְהַקְצוֹת",
+           "explanation": "לְהַקְצוֹת signifie « allouer »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « tenir dans la durée » ?",
+           "options": [
+             "יַעַד מָדִיד",
+             "תְּקוּפָתִי",
+             "לְהַחֲזִיק מַעֲמָד"
+           ],
+           "accepted": [
+             "לְהַחֲזִיק מַעֲמָד"
+           ],
+           "explanation": "לְהַחֲזִיק מַעֲמָד signifie « tenir dans la durée »."
+         }
+       ]
      }
+   }
    }
 
   },
