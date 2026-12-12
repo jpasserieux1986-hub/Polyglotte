@@ -11280,7 +11280,7 @@ export const lessonContent = {
       ]
     }
   }
-}
+},
   dutch: {
    A1: {
      "1": {
