@@ -130,7 +130,7 @@ export const albanianLessons = {
         {speaker:'Mysafir',original:'A ka banjo private?',latin:'A ka banyo private?',fr:'Y a-t-il une salle de bains privée ?'},
         {speaker:'Recepsionist',original:'Po, dhe dhoma ka edhe një ballkon të vogël.',latin:'Po, dhe dhoma ka edhe një ballkon të vogël.',fr:'Oui, et la chambre a aussi un petit balcon.'},
         {speaker:'Mysafir',original:'Shumë mirë. A mund të paguaj me kartë?',latin:'Shumë mirë. A mound të pagouay me kartë?',fr:'Très bien. Puis-je payer par carte ?'},
-        {speaker:'Recepsionist',original:'Sigurisht. Më duhet vetëm pasaporta juaj.',latin:'Sigourisht. Më dоуhet vetëm pasaporta youay.',fr:'Bien sûr. J’ai seulement besoin de votre passeport.'},
+        {speaker:'Recepsionist',original:'Sigurisht. Më duhet vetëm pasaporta juaj.',latin:'Sigourisht. Më duhet vetëm pasaporta juaj.',fr:'Bien sûr. J’ai seulement besoin de votre passeport.'},
         {speaker:'Mysafir',original:'Ja ku është. Faleminderit.',latin:'Ya kou është. Faleminderit.',fr:'Le voici. Merci.'},
         {speaker:'Recepsionist',original:'Faleminderit. Kjo është çelësi i dhomës suaj.',latin:'Faleminderit. Kyo është tchelësi i dhomës souay.',fr:'Merci. Voici la clé de votre chambre.'}
       ],
