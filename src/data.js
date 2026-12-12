@@ -6387,6 +6387,1023 @@ export const lessonContent = {
        ]
      }
    }
+   A2: {
+     "1": {
+       "title": "Chercher un appartement",
+       "setting": "Une locataire visite un appartement et discute des conditions avec la propriétaire.",
+       "dialogue": [
+         {
+           "speaker": "Mila",
+           "original": "Ik heb uw advertentie op internet gezien.",
+           "latin": "Ikh hep u adverténtsiə op intərnet khəzin.",
+           "fr": "J’ai vu votre annonce sur Internet."
+         },
+         {
+           "speaker": "Propriétaire",
+           "original": "Fijn. Bent u op zoek naar een appartement voor uzelf?",
+           "latin": "Faïn. Bent u op zukh naar ən appartəmènt for uzelf?",
+           "fr": "Très bien. Cherchez-vous un appartement pour vous-même ?"
+         },
+         {
+           "speaker": "Mila",
+           "original": "Ja, ik wil graag dichter bij mijn werk wonen.",
+           "latin": "Ya, ikh vil khraakh dikhtər baï maïn verk vônən.",
+           "fr": "Oui, j’aimerais habiter plus près de mon travail."
+         },
+         {
+           "speaker": "Propriétaire",
+           "original": "Deze woning heeft twee slaapkamers en een balkon.",
+           "latin": "Dézə vôninkh héïft tvéï slaapkamərs en ən balkon.",
+           "fr": "Ce logement a deux chambres et un balcon."
+         },
+         {
+           "speaker": "Mila",
+           "original": "Hoe hoog is de huur, inclusief de kosten?",
+           "latin": "Hou hôkh is də hyr, inklusif də kostən?",
+           "fr": "À combien s’élève le loyer, charges comprises ?"
+         },
+         {
+           "speaker": "Propriétaire",
+           "original": "De huur is negenhonderd euro per maand. Gas en elektriciteit betaalt u apart.",
+           "latin": "Də hyr is néïkhənhondərt œïro per maand. Khas en elektrisitéït betaalt u apart.",
+           "fr": "Le loyer est de neuf cents euros par mois. Le gaz et l’électricité se paient séparément."
+         },
+         {
+           "speaker": "Mila",
+           "original": "Is er ook een fietsenstalling?",
+           "latin": "Is èr okh ən fitsənstalling?",
+           "fr": "Y a-t-il aussi un local à vélos ?"
+         },
+         {
+           "speaker": "Propriétaire",
+           "original": "Ja, achter het gebouw. U kunt de fiets daar veilig neerzetten.",
+           "latin": "Ya, akhtər et khəbâu. U kunt də fits daar véïlikh néïrzettən.",
+           "fr": "Oui, derrière l’immeuble. Vous pouvez y déposer votre vélo en sécurité."
+         },
+         {
+           "speaker": "Mila",
+           "original": "Wanneer kan ik eventueel verhuizen?",
+           "latin": "Vanér kan ikh éventuél verhouzən?",
+           "fr": "Quand pourrais-je éventuellement emménager ?"
+         },
+         {
+           "speaker": "Propriétaire",
+           "original": "Vanaf de eerste van volgende maand, als het contract getekend is.",
+           "latin": "Vanaf də éïrstə fan folkhəndə maand, als et kontrakt khətékənd is.",
+           "fr": "À partir du premier du mois prochain, si le contrat est signé."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passé composé avec hebben",
+           "example": "Ik heb uw advertentie gezien.",
+           "explanation": "Le passé composé se forme avec hebben + participe passé pour de nombreux verbes : gezien, betaald, gewerkt."
+         },
+         {
+           "title": "La recherche avec op zoek zijn naar",
+           "example": "Bent u op zoek naar…?",
+           "explanation": "Expression figée pour dire « être à la recherche de ». Elle est suivie de naar + nom."
+         },
+         {
+           "title": "Le comparatif avec dichter bij",
+           "example": "Dichter bij mijn werk",
+           "explanation": "Dichter est le comparatif de dichtbij / dicht : plus près. Le comparatif se construit souvent avec -er."
+         },
+         {
+           "title": "Les nombres composés",
+           "example": "negenhonderd euro",
+           "explanation": "En néerlandais, les nombres composés s’écrivent généralement en un seul mot : negenhonderd, tweehonderdvijftig."
+         },
+         {
+           "title": "La condition avec als",
+           "example": "Als het contract getekend is",
+           "explanation": "Als introduit une condition. Dans la subordonnée, le verbe conjugué se place à la fin."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de advertentie",
+           "latin": "də adverténtsiə",
+           "meaning": "l’annonce",
+           "kind": "nom"
+         },
+         {
+           "term": "op zoek zijn naar",
+           "latin": "op zukh zaïn naar",
+           "meaning": "être à la recherche de",
+           "kind": "expression"
+         },
+         {
+           "term": "de woning",
+           "latin": "də vôninkh",
+           "meaning": "le logement",
+           "kind": "nom"
+         },
+         {
+           "term": "de slaapkamer",
+           "latin": "də slaapkamər",
+           "meaning": "la chambre à coucher",
+           "kind": "nom"
+         },
+         {
+           "term": "de huur",
+           "latin": "də hyr",
+           "meaning": "le loyer",
+           "kind": "nom"
+         },
+         {
+           "term": "inclusief",
+           "latin": "inkluzif",
+           "meaning": "compris, inclus",
+           "kind": "préposition"
+         },
+         {
+           "term": "apart",
+           "latin": "apart",
+           "meaning": "séparément",
+           "kind": "adverbe"
+         },
+         {
+           "term": "de fietsenstalling",
+           "latin": "də fitsənstalling",
+           "meaning": "le local à vélos",
+           "kind": "nom"
+         },
+         {
+           "term": "veilig",
+           "latin": "féïlikh",
+           "meaning": "en sécurité",
+           "kind": "adjectif"
+         },
+         {
+           "term": "verhuizen",
+           "latin": "verhouzən",
+           "meaning": "déménager",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot néerlandais correspondant.",
+           "options": [
+             "de advertentie",
+             "op zoek zijn naar",
+             "de woning"
+           ],
+           "accepted": [
+             "de advertentie"
+           ],
+           "explanation": "de advertentie signifie « l’annonce »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « la chambre à coucher ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de slaapkamer"
+           ],
+           "solution": "de slaapkamer",
+           "explanation": "de slaapkamer signifie « la chambre à coucher »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant.",
+           "prompt": "séparément",
+           "accepted": [
+             "apart"
+           ],
+           "solution": "apart",
+           "explanation": "apart signifie « séparément »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression du dialogue signifie « déménager » ?",
+           "options": [
+             "de fietsenstalling",
+             "veilig",
+             "verhuizen"
+           ],
+           "accepted": [
+             "verhuizen"
+           ],
+           "explanation": "verhuizen signifie « déménager »."
+         }
+       ]
+     },
+     "2": {
+       "title": "Chez le médecin",
+       "setting": "Un patient explique ses symptômes à son médecin généraliste.",
+       "dialogue": [
+         {
+           "speaker": "Médecin",
+           "original": "Goedemorgen. Wat is er aan de hand?",
+           "latin": "Khoudəmorkhən. Vat is èr aan də hand?",
+           "fr": "Bonjour. Qu’est-ce qui vous arrive ?"
+         },
+         {
+           "speaker": "Patient",
+           "original": "Ik heb sinds gisteren flinke keelpijn en ik hoest veel.",
+           "latin": "Ikh hep sint khistərən flinkə kéïlpaïn en ikh houst fél.",
+           "fr": "Depuis hier, j’ai très mal à la gorge et je tousse beaucoup."
+         },
+         {
+           "speaker": "Médecin",
+           "original": "Heeft u ook koorts gehad?",
+           "latin": "Héïft u okh korst khəhat?",
+           "fr": "Avez-vous aussi eu de la fièvre ?"
+         },
+         {
+           "speaker": "Patient",
+           "original": "Ja, vannacht had ik bijna achtendertig graden.",
+           "latin": "Ya, vannakht hat ikh baïna akhtən-dèrtikh khraadən.",
+           "fr": "Oui, cette nuit, j’avais presque trente-huit degrés."
+         },
+         {
+           "speaker": "Médecin",
+           "original": "Kunt u goed slikken?",
+           "latin": "Kunt u khout slikən?",
+           "fr": "Pouvez-vous avaler correctement ?"
+         },
+         {
+           "speaker": "Patient",
+           "original": "Niet echt. Vooral als ik iets warms drink.",
+           "latin": "Nit èkht. For-al als ikh its varms drink.",
+           "fr": "Pas vraiment. Surtout quand je bois quelque chose de chaud."
+         },
+         {
+           "speaker": "Médecin",
+           "original": "Ik zal even naar uw keel kijken.",
+           "latin": "Ikh zal évən naar u kéïl kaïkən.",
+           "fr": "Je vais regarder votre gorge."
+         },
+         {
+           "speaker": "Patient",
+           "original": "Denkt u dat het een infectie is?",
+           "latin": "Dènkt u dat et ən infèksie is?",
+           "fr": "Pensez-vous que ce soit une infection ?"
+         },
+         {
+           "speaker": "Médecin",
+           "original": "Waarschijnlijk een virus. Neem voldoende rust en drink regelmatig water.",
+           "latin": "Vaarskhaïn-lək ən virus. Néïm foldondə rust en drink rékhəlmatikh vatər.",
+           "fr": "Probablement un virus. Reposez-vous suffisamment et buvez régulièrement de l’eau."
+         },
+         {
+           "speaker": "Patient",
+           "original": "Moet ik terugkomen als het niet beter wordt?",
+           "latin": "Mout ikh teroukhkomən als et nit béter vort?",
+           "fr": "Dois-je revenir si cela ne s’améliore pas ?"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Depuis avec sinds",
+           "example": "Sinds gisteren",
+           "explanation": "Sinds indique le point de départ d’une situation qui continue : sinds maandag, sinds twee jaar."
+         },
+         {
+           "title": "Le passé de hebben",
+           "example": "Had ik bijna achtendertig graden",
+           "explanation": "Had est l’imparfait de hebben. Il sert ici à rapporter un état passé."
+         },
+         {
+           "title": "La subordonnée avec als",
+           "example": "Als ik iets warms drink",
+           "explanation": "Après als, le verbe conjugué se place en fin de proposition."
+         },
+         {
+           "title": "Le futur avec zullen",
+           "example": "Ik zal even kijken",
+           "explanation": "Zullen + infinitif peut exprimer une décision immédiate ou une proposition : « je vais regarder »."
+         },
+         {
+           "title": "Le modal moeten",
+           "example": "Moet ik terugkomen?",
+           "explanation": "Moeten exprime l’obligation ou la nécessité. À l’infinitif, il se place après le verbe conjugué."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de keelpijn",
+           "latin": "də kéïlpaïn",
+           "meaning": "le mal de gorge",
+           "kind": "nom"
+         },
+         {
+           "term": "hoesten",
+           "latin": "houstən",
+           "meaning": "tousser",
+           "kind": "verbe"
+         },
+         {
+           "term": "de koorts",
+           "latin": "də korst",
+           "meaning": "la fièvre",
+           "kind": "nom"
+         },
+         {
+           "term": "vannacht",
+           "latin": "vannakht",
+           "meaning": "cette nuit",
+           "kind": "adverbe"
+         },
+         {
+           "term": "slikken",
+           "latin": "slikən",
+           "meaning": "avaler",
+           "kind": "verbe"
+         },
+         {
+           "term": "warm",
+           "latin": "varm",
+           "meaning": "chaud",
+           "kind": "adjectif"
+         },
+         {
+           "term": "de keel",
+           "latin": "də kéïl",
+           "meaning": "la gorge",
+           "kind": "nom"
+         },
+         {
+           "term": "waarschijnlijk",
+           "latin": "vaarskhaïn-lək",
+           "meaning": "probablement",
+           "kind": "adverbe"
+         },
+         {
+           "term": "voldoende",
+           "latin": "foldondə",
+           "meaning": "suffisamment",
+           "kind": "adverbe"
+         },
+         {
+           "term": "terugkomen",
+           "latin": "teroukhkomən",
+           "meaning": "revenir",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot néerlandais correspondant.",
+           "options": [
+             "de keelpijn",
+             "hoesten",
+             "de koorts"
+           ],
+           "accepted": [
+             "de keelpijn"
+           ],
+           "explanation": "de keelpijn signifie « le mal de gorge »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « cette nuit ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "vannacht"
+           ],
+           "solution": "vannacht",
+           "explanation": "vannacht signifie « cette nuit »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant.",
+           "prompt": "la gorge",
+           "accepted": [
+             "de keel"
+           ],
+           "solution": "de keel",
+           "explanation": "de keel signifie « la gorge »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression du dialogue signifie « revenir » ?",
+           "options": [
+             "waarschijnlijk",
+             "voldoende",
+             "terugkomen"
+           ],
+           "accepted": [
+             "terugkomen"
+           ],
+           "explanation": "terugkomen signifie « revenir »."
+         }
+       ]
+     },
+     "3": {
+       "title": "Un problème de transport",
+       "setting": "À la gare, une voyageuse cherche une solution après l’annulation de son train.",
+       "dialogue": [
+         {
+           "speaker": "Voyageuse",
+           "original": "Excuseer, mijn trein naar Den Haag is geannuleerd.",
+           "latin": "Ekskyzér, maïn tréïn naar Den Haakh is khéannulérd.",
+           "fr": "Excusez-moi, mon train pour La Haye a été annulé."
+         },
+         {
+           "speaker": "Employé",
+           "original": "Dat klopt. Er is een storing op het spoor.",
+           "latin": "Dat klopt. Èr is ən storing op et spor.",
+           "fr": "C’est exact. Il y a un incident sur la voie."
+         },
+         {
+           "speaker": "Voyageuse",
+           "original": "Weet u wanneer de treinen weer rijden?",
+           "latin": "Véït u vanér də tréïnən vér raïdən?",
+           "fr": "Savez-vous quand les trains circuleront de nouveau ?"
+         },
+         {
+           "speaker": "Employé",
+           "original": "Volgens de laatste informatie duurt het minstens een uur.",
+           "latin": "Folkhəns də laatstə informatsiə dyrt et minstəns ən ur.",
+           "fr": "Selon les dernières informations, cela prendra au moins une heure."
+         },
+         {
+           "speaker": "Voyageuse",
+           "original": "Kan ik misschien een andere route nemen?",
+           "latin": "Kan ikh misskhin ən anderə routə néïmən?",
+           "fr": "Puis-je éventuellement prendre un autre itinéraire ?"
+         },
+         {
+           "speaker": "Employé",
+           "original": "U kunt via Leiden reizen. Daar stapt u over.",
+           "latin": "U kunt via Léïdən réïzən. Daar stapt u over.",
+           "fr": "Vous pouvez passer par Leyde. Vous y changerez de train."
+         },
+         {
+           "speaker": "Voyageuse",
+           "original": "Moet ik daarvoor een nieuw kaartje kopen?",
+           "latin": "Mout ikh daarfor ən niw kaart-yə kopən?",
+           "fr": "Dois-je acheter un nouveau billet pour cela ?"
+         },
+         {
+           "speaker": "Employé",
+           "original": "Nee, uw huidige kaartje blijft geldig.",
+           "latin": "Néï, u hyidikhə kaart-yə blaïft khaldikh.",
+           "fr": "Non, votre billet actuel reste valable."
+         },
+         {
+           "speaker": "Voyageuse",
+           "original": "Waar kan ik zien op welk perron de trein vertrekt?",
+           "latin": "Var kan ikh zin op vélk perron də tréïn vertrekt?",
+           "fr": "Où puis-je voir de quel quai part le train ?"
+         },
+         {
+           "speaker": "Employé",
+           "original": "Op de schermen bij de ingang. Fijne reis verder!",
+           "latin": "Op də skhèrmən baï də inkhankh. Faïné réïs verder!",
+           "fr": "Sur les écrans près de l’entrée. Bonne continuation !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passif au parfait",
+           "example": "Mijn trein is geannuleerd.",
+           "explanation": "Le passif se forme avec worden + participe passé ; au parfait, zijn + participe passé de worden : is geannuleerd."
+         },
+         {
+           "title": "La durée avec duren",
+           "example": "Het duurt minstens een uur",
+           "explanation": "Duren signifie « durer / prendre du temps ». Minstens signifie « au moins »."
+         },
+         {
+           "title": "La question indirecte",
+           "example": "Weet u wanneer de treinen weer rijden?",
+           "explanation": "Dans une question indirecte, le verbe conjugué se place à la fin de la proposition subordonnée."
+         },
+         {
+           "title": "La préposition via",
+           "example": "Via Leiden reizen",
+           "explanation": "Via signifie « en passant par ». Elle introduit une étape ou un itinéraire."
+         },
+         {
+           "title": "La proposition relative avec op welk",
+           "example": "Op welk perron de trein vertrekt",
+           "explanation": "Dans une interrogative indirecte introduite par welk, le verbe se place à la fin."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "annuleren",
+           "latin": "annulérən",
+           "meaning": "annuler",
+           "kind": "verbe"
+         },
+         {
+           "term": "de storing",
+           "latin": "də storing",
+           "meaning": "la perturbation, la panne",
+           "kind": "nom"
+         },
+         {
+           "term": "het spoor",
+           "latin": "et spor",
+           "meaning": "la voie ferrée",
+           "kind": "nom"
+         },
+         {
+           "term": "volgens",
+           "latin": "folkhəns",
+           "meaning": "selon",
+           "kind": "préposition"
+         },
+         {
+           "term": "minstens",
+           "latin": "minstəns",
+           "meaning": "au moins",
+           "kind": "adverbe"
+         },
+         {
+           "term": "de route",
+           "latin": "də routə",
+           "meaning": "l’itinéraire",
+           "kind": "nom"
+         },
+         {
+           "term": "overstappen",
+           "latin": "overstappən",
+           "meaning": "changer (de train)",
+           "kind": "verbe"
+         },
+         {
+           "term": "het kaartje",
+           "latin": "et kaart-yə",
+           "meaning": "le billet",
+           "kind": "nom"
+         },
+         {
+           "term": "geldig",
+           "latin": "khældikh",
+           "meaning": "valable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "het perron",
+           "latin": "et perron",
+           "meaning": "le quai",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot néerlandais correspondant.",
+           "options": [
+             "annuleren",
+             "de storing",
+             "het spoor"
+           ],
+           "accepted": [
+             "annuleren"
+           ],
+           "explanation": "annuleren signifie « annuler »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « selon ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "volgens"
+           ],
+           "solution": "volgens",
+           "explanation": "volgens signifie « selon »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant.",
+           "prompt": "changer (de train)",
+           "accepted": [
+             "overstappen"
+           ],
+           "solution": "overstappen",
+           "explanation": "overstappen signifie « changer (de train) »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression du dialogue signifie « le quai » ?",
+           "options": [
+             "het kaartje",
+             "geldig",
+             "het perron"
+           ],
+           "accepted": [
+             "het perron"
+           ],
+           "explanation": "het perron signifie « le quai »."
+         }
+       ]
+     },
+     "4": {
+       "title": "Au travail : répartir les tâches",
+       "setting": "Deux collègues organisent un projet et se répartissent les responsabilités.",
+       "dialogue": [
+         {
+           "speaker": "Lotte",
+           "original": "Heb je het verslag voor de vergadering al gelezen?",
+           "latin": "Hep ye et verslag for də fèrkhadéring al khélézən?",
+           "fr": "As-tu déjà lu le rapport pour la réunion ?"
+         },
+         {
+           "speaker": "Amir",
+           "original": "Ja, maar ik heb nog een paar opmerkingen.",
+           "latin": "Ya, maar ikh hep nokh ən paar opmerkingən.",
+           "fr": "Oui, mais j’ai encore quelques remarques."
+         },
+         {
+           "speaker": "Lotte",
+           "original": "Welke onderdelen moeten we aanpassen?",
+           "latin": "Vélkə onderdélən moutən və aanpassən?",
+           "fr": "Quelles parties devons-nous modifier ?"
+         },
+         {
+           "speaker": "Amir",
+           "original": "Vooral de planning, omdat de deadline is vervroegd.",
+           "latin": "For-al də planning, om-dat də dédlaïn is vervroukht.",
+           "fr": "Surtout le calendrier, parce que la date limite a été avancée."
+         },
+         {
+           "speaker": "Lotte",
+           "original": "Dan zal ik de nieuwe planning opstellen.",
+           "latin": "Dan zal ikh də niwə planning opstèllən.",
+           "fr": "Dans ce cas, je vais établir le nouveau calendrier."
+         },
+         {
+           "speaker": "Amir",
+           "original": "Prima. Ik neem ondertussen contact op met de leverancier.",
+           "latin": "Prima. Ikh néïm ondertussən kontakt op met də léveransir.",
+           "fr": "Parfait. Pendant ce temps, je contacte le fournisseur."
+         },
+         {
+           "speaker": "Lotte",
+           "original": "Kun je hem vragen of hij vrijdag kan leveren?",
+           "latin": "Kun ye hem vraakhən of haï vraïdakh kan léverən?",
+           "fr": "Peux-tu lui demander s’il peut livrer vendredi ?"
+         },
+         {
+           "speaker": "Amir",
+           "original": "Dat doe ik. Als hij niet kan, zoeken we een alternatief.",
+           "latin": "Dat dou ikh. Als haï nit kan, zoukən və ən alternatíf.",
+           "fr": "Je m’en occupe. S’il ne peut pas, nous chercherons une solution de remplacement."
+         },
+         {
+           "speaker": "Lotte",
+           "original": "Laten we morgenmiddag alles samen controleren.",
+           "latin": "Laatən və morxənmidakh alles saamən kontrolérən.",
+           "fr": "Contrôlons tout ensemble demain après-midi."
+         },
+         {
+           "speaker": "Amir",
+           "original": "Goed idee. Dan weten we zeker dat we op tijd klaar zijn.",
+           "latin": "Khout idéï. Dan vétən və zéïker dat və op taït klaar zaïn.",
+           "fr": "Bonne idée. Ainsi, nous saurons avec certitude que nous serons prêts à temps."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le parfait et les participes",
+           "example": "Ik heb het verslag gelezen",
+           "explanation": "Le participe passé de lezen est gelezen. De nombreux verbes forts ont un participe irrégulier."
+         },
+         {
+           "title": "L’obligation avec moeten",
+           "example": "Welke onderdelen moeten we aanpassen?",
+           "explanation": "Moeten exprime ici une tâche nécessaire. Le verbe à l’infinitif se place en fin de proposition."
+         },
+         {
+           "title": "La cause avec omdat",
+           "example": "Omdat de deadline is vervroegd",
+           "explanation": "Omdat introduit une subordonnée : le groupe verbal se place à la fin."
+         },
+         {
+           "title": "Le verbe séparable contact opnemen",
+           "example": "Ik neem contact op",
+           "explanation": "Au présent, le verbe se sépare : neem … op. À l’infinitif, on écrit contact opnemen."
+         },
+         {
+           "title": "La condition et le futur",
+           "example": "Als hij niet kan, zoeken we…",
+           "explanation": "Après als, le verbe va à la fin. Dans la principale, le verbe conjugué reste en deuxième position."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "het verslag",
+           "latin": "et verslag",
+           "meaning": "le rapport",
+           "kind": "nom"
+         },
+         {
+           "term": "de vergadering",
+           "latin": "də fèrkhadéring",
+           "meaning": "la réunion",
+           "kind": "nom"
+         },
+         {
+           "term": "de opmerking",
+           "latin": "də opmerking",
+           "meaning": "la remarque",
+           "kind": "nom"
+         },
+         {
+           "term": "aanpassen",
+           "latin": "aanpassən",
+           "meaning": "modifier, adapter",
+           "kind": "verbe"
+         },
+         {
+           "term": "de planning",
+           "latin": "də planning",
+           "meaning": "le planning",
+           "kind": "nom"
+         },
+         {
+           "term": "de deadline",
+           "latin": "də dédlaïn",
+           "meaning": "la date limite",
+           "kind": "nom"
+         },
+         {
+           "term": "vervroegen",
+           "latin": "vervroukhən",
+           "meaning": "avancer (une date)",
+           "kind": "verbe"
+         },
+         {
+           "term": "opstellen",
+           "latin": "opstèllən",
+           "meaning": "établir, rédiger",
+           "kind": "verbe"
+         },
+         {
+           "term": "de leverancier",
+           "latin": "də léveransir",
+           "meaning": "le fournisseur",
+           "kind": "nom"
+         },
+         {
+           "term": "op tijd",
+           "latin": "op taït",
+           "meaning": "à temps",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot néerlandais correspondant.",
+           "options": [
+             "het verslag",
+             "de vergadering",
+             "de opmerking"
+           ],
+           "accepted": [
+             "het verslag"
+           ],
+           "explanation": "het verslag signifie « le rapport »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « modifier, adapter ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "aanpassen"
+           ],
+           "solution": "aanpassen",
+           "explanation": "aanpassen signifie « modifier, adapter »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant.",
+           "prompt": "avancer (une date)",
+           "accepted": [
+             "vervroegen"
+           ],
+           "solution": "vervroegen",
+           "explanation": "vervroegen signifie « avancer (une date) »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression du dialogue signifie « à temps » ?",
+           "options": [
+             "opstellen",
+             "de leverancier",
+             "op tijd"
+           ],
+           "accepted": [
+             "op tijd"
+           ],
+           "explanation": "op tijd signifie « à temps »."
+         }
+       ]
+     },
+     "5": {
+       "title": "Préparer un week-end",
+       "setting": "Un couple choisit une destination et organise un séjour de deux jours.",
+       "dialogue": [
+         {
+           "speaker": "Eva",
+           "original": "Zullen we volgend weekend naar de kust gaan?",
+           "latin": "Zalən və folkhənd véïkend naar də kust khan?",
+           "fr": "Et si nous allions à la côte le week-end prochain ?"
+         },
+         {
+           "speaker": "Mark",
+           "original": "Dat lijkt me leuk. Heb je al een plaats in gedachten?",
+           "latin": "Dat laïkt mə leouk. Hep ye al ən plaats in khədakhtən?",
+           "fr": "Cela me plaît. As-tu déjà un endroit en tête ?"
+         },
+         {
+           "speaker": "Eva",
+           "original": "Ik dacht aan Zandvoort, omdat we daar met de trein kunnen komen.",
+           "latin": "Ikh dakht aan Zandfort, om-dat və daar met də tréïn kunnən komən.",
+           "fr": "Je pensais à Zandvoort, parce que nous pouvons y aller en train."
+         },
+         {
+           "speaker": "Mark",
+           "original": "Goed idee. Is het daar in deze tijd van het jaar niet te druk?",
+           "latin": "Khout idéï. Is et daar in dézə taït fan et jaar nit tə druk?",
+           "fr": "Bonne idée. N’y a-t-il pas trop de monde à cette période de l’année ?"
+         },
+         {
+           "speaker": "Eva",
+           "original": "Misschien, maar we kunnen vroeg vertrekken en langs het strand wandelen.",
+           "latin": "Misskhin, maar və kunnən froekh vertrekkən en lankhs et strand wandelən.",
+           "fr": "Peut-être, mais nous pouvons partir tôt et marcher le long de la plage."
+         },
+         {
+           "speaker": "Mark",
+           "original": "Zullen we ook een kamer voor één nacht reserveren?",
+           "latin": "Zalən və okh ən kamər for éïn nakht rézervérən?",
+           "fr": "Réserverons-nous aussi une chambre pour une nuit ?"
+         },
+         {
+           "speaker": "Eva",
+           "original": "Ja. Ik heb een klein hotel gevonden dat vlak bij het station ligt.",
+           "latin": "Ya. Ikh hep ən klaïn hotel khəfondən dat vlak baï et statsyon likht.",
+           "fr": "Oui. J’ai trouvé un petit hôtel situé tout près de la gare."
+         },
+         {
+           "speaker": "Mark",
+           "original": "Wat kost het per nacht?",
+           "latin": "Vat kost et per nakht?",
+           "fr": "Combien coûte-t-il par nuit ?"
+         },
+         {
+           "speaker": "Eva",
+           "original": "Zestig euro, inclusief ontbijt. Dat vind ik redelijk.",
+           "latin": "Zèstikh œïro, inklusif ontbéït. Dat vint ikh rédələk.",
+           "fr": "Soixante euros, petit-déjeuner compris. Je trouve cela raisonnable."
+         },
+         {
+           "speaker": "Mark",
+           "original": "Laten we boeken voordat de kamers vol zijn.",
+           "latin": "Laatən və boukən for-dat də kamərs fol zaïn.",
+           "fr": "Réservons avant que les chambres soient complètes."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La proposition avec zullen",
+           "example": "Zullen we… gaan?",
+           "explanation": "Zullen + sujet + infinitif permet de faire une proposition : « Et si nous… ? »."
+         },
+         {
+           "title": "L’imparfait de denken",
+           "example": "Ik dacht aan Zandvoort",
+           "explanation": "Dacht est l’imparfait de denken. Il sert ici à présenter une idée envisagée."
+         },
+         {
+           "title": "La subordonnée avec omdat",
+           "example": "Omdat we daar met de trein kunnen komen",
+           "explanation": "Après omdat, le groupe verbal se place à la fin ; les verbes modaux accompagnent l’infinitif final."
+         },
+         {
+           "title": "La relative avec dat",
+           "example": "Een hotel dat vlak bij het station ligt",
+           "explanation": "Dat reprend un nom neutre singulier (het hotel). Dans la relative, le verbe conjugué est à la fin."
+         },
+         {
+           "title": "Avant que avec voordat",
+           "example": "Voordat de kamers vol zijn",
+           "explanation": "Voordat signifie « avant que ». Dans la subordonnée, le verbe conjugué vient à la fin."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de kust",
+           "latin": "də kust",
+           "meaning": "la côte",
+           "kind": "nom"
+         },
+         {
+           "term": "in gedachten",
+           "latin": "in khədakhtən",
+           "meaning": "à l’esprit",
+           "kind": "expression"
+         },
+         {
+           "term": "deze tijd van het jaar",
+           "latin": "dézə taït fan et jaar",
+           "meaning": "cette période de l’année",
+           "kind": "expression"
+         },
+         {
+           "term": "druk",
+           "latin": "druk",
+           "meaning": "bondé, animé",
+           "kind": "adjectif"
+         },
+         {
+           "term": "het strand",
+           "latin": "et strand",
+           "meaning": "la plage",
+           "kind": "nom"
+         },
+         {
+           "term": "reserveren",
+           "latin": "rézervérən",
+           "meaning": "réserver",
+           "kind": "verbe"
+         },
+         {
+           "term": "vlak bij",
+           "latin": "vlak baï",
+           "meaning": "tout près de",
+           "kind": "préposition"
+         },
+         {
+           "term": "het station",
+           "latin": "et statsyon",
+           "meaning": "la gare",
+           "kind": "nom"
+         },
+         {
+           "term": "redelijk",
+           "latin": "rédələk",
+           "meaning": "raisonnable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "voordat",
+           "latin": "fordat",
+           "meaning": "avant que",
+           "kind": "conjonction"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot néerlandais correspondant.",
+           "options": [
+             "de kust",
+             "in gedachten",
+             "deze tijd van het jaar"
+           ],
+           "accepted": [
+             "de kust"
+           ],
+           "explanation": "de kust signifie « la côte »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « bondé, animé ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "druk"
+           ],
+           "solution": "druk",
+           "explanation": "druk signifie « bondé, animé »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant.",
+           "prompt": "tout près de",
+           "accepted": [
+             "vlak bij"
+           ],
+           "solution": "vlak bij",
+           "explanation": "vlak bij signifie « tout près de »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression du dialogue signifie « avant que » ?",
+           "options": [
+             "het station",
+             "redelijk",
+             "voordat"
+           ],
+           "accepted": [
+             "voordat"
+           ],
+           "explanation": "voordat signifie « avant que »."
+         }
+       ]
+     }
+   },
   }
 
 };
