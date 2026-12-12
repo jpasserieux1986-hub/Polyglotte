@@ -24,6 +24,7 @@ import { romanianA2Lessons } from './romanian-a2';
 import { albanianLessons } from './albanian';
 import { albanianA1Lessons } from './albanian-a1';
 import { armenianLessons } from './armenian';
+import { armenianA1Lessons } from './armenian-a1';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
@@ -34,7 +35,7 @@ lessonContent.portuguese = { ...(lessonContent.portuguese || {}), ...portugueseL
 lessonContent.italian = { ...(lessonContent.italian || {}), ...italianLessons, ...italianB1Lessons, ...italianB2Lessons, ...italianC1Lessons };
 lessonContent.romanian = { ...(lessonContent.romanian || {}), ...romanianLessons, ...romanianA2Lessons };
 lessonContent.albanian = { ...(lessonContent.albanian || {}), ...albanianLessons, ...albanianA1Lessons };
-lessonContent.armenian = { ...(lessonContent.armenian || {}), ...armenianLessons };
+lessonContent.armenian = { ...(lessonContent.armenian || {}), ...armenianLessons, ...armenianA1Lessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
