@@ -9446,125 +9446,135 @@ export const lessonContent = {
       "title": "Acheter un billet de train",
       "setting": "À la gare de Bologne, une voyageuse demande un billet pour Florence.",
       "dialogue": [
-        [
-          "Impiegata",
-          "Buongiorno, dove desidera andare?",
-          "Bonjour, où souhaitez-vous aller ?"
-        ],
-        [
-          "Claire",
-          "Vorrei un biglietto per Firenze, per favore.",
-          "Je voudrais un billet pour Florence, s’il vous plaît."
-        ],
-        [
-          "Impiegata",
-          "Solo andata o andata e ritorno?",
-          "Aller simple ou aller-retour ?"
-        ],
-        [
-          "Claire",
-          "Andata e ritorno. Quanto costa?",
-          "Aller-retour. Combien cela coûte-t-il ?"
-        ],
-        [
-          "Impiegata",
-          "Sono trentadue euro con il regionale veloce.",
-          "Cela fait trente-deux euros avec le train régional rapide."
-        ],
-        [
-          "Claire",
-          "C’è un treno dopo le dieci?",
-          "Y a-t-il un train après dix heures ?"
-        ],
-        [
-          "Impiegata",
-          "Sì, parte alle dieci e venti dal binario quattro.",
-          "Oui, il part à dix heures vingt du quai quatre."
-        ],
-        [
-          "Claire",
-          "Devo cambiare a Prato?",
-          "Dois-je changer à Prato ?"
-        ],
-        [
-          "Impiegata",
-          "No, è diretto e arriva alle undici e mezza.",
-          "Non, il est direct et arrive à onze heures et demie."
-        ],
-        [
-          "Claire",
-          "Perfetto. Posso pagare con la carta?",
-          "Parfait. Puis-je payer par carte ?"
-        ]
+        {
+          "speaker": "Impiegata",
+          "original": "Buongiorno, dove desidera andare?",
+          "fr": "Bonjour, où souhaitez-vous aller ?"
+        },
+        {
+          "speaker": "Claire",
+          "original": "Vorrei un biglietto per Firenze, per favore.",
+          "fr": "Je voudrais un billet pour Florence, s’il vous plaît."
+        },
+        {
+          "speaker": "Impiegata",
+          "original": "Solo andata o andata e ritorno?",
+          "fr": "Aller simple ou aller-retour ?"
+        },
+        {
+          "speaker": "Claire",
+          "original": "Andata e ritorno. Quanto costa?",
+          "fr": "Aller-retour. Combien cela coûte-t-il ?"
+        },
+        {
+          "speaker": "Impiegata",
+          "original": "Sono trentadue euro con il regionale veloce.",
+          "fr": "Cela fait trente-deux euros avec le train régional rapide."
+        },
+        {
+          "speaker": "Claire",
+          "original": "C’è un treno dopo le dieci?",
+          "fr": "Y a-t-il un train après dix heures ?"
+        },
+        {
+          "speaker": "Impiegata",
+          "original": "Sì, parte alle dieci e venti dal binario quattro.",
+          "fr": "Oui, il part à dix heures vingt du quai quatre."
+        },
+        {
+          "speaker": "Claire",
+          "original": "Devo cambiare a Prato?",
+          "fr": "Dois-je changer à Prato ?"
+        },
+        {
+          "speaker": "Impiegata",
+          "original": "No, è diretto e arriva alle undici e mezza.",
+          "fr": "Non, il est direct et arrive à onze heures et demie."
+        },
+        {
+          "speaker": "Claire",
+          "original": "Perfetto. Posso pagare con la carta?",
+          "fr": "Parfait. Puis-je payer par carte ?"
+        }
       ],
       "grammar": [
-        [
-          "Vorrei + nom / infinitif",
-          "Vorrei un biglietto.",
-          "Vorrei est le conditionnel de volere. Il permet de formuler une demande polie : « je voudrais ». Il peut être suivi d’un nom ou d’un infinitif."
-        ],
-        [
-          "Solo andata / andata e ritorno",
-          "Solo andata o andata e ritorno?",
-          "Solo andata signifie « aller simple » ; andata e ritorno signifie « aller-retour ». Ce sont des expressions toutes faites utiles pour les transports."
-        ],
-        [
-          "La préposition per",
-          "Un biglietto per Firenze.",
-          "Per introduit ici la destination. On l’emploie aussi pour indiquer le destinataire ou le but."
-        ],
-        [
-          "Dovere pour exprimer une nécessité",
-          "Devo cambiare?",
-          "Dovere + infinitif signifie « devoir ». Il se conjugue : devo, devi, deve, dobbiamo, dovete, devono."
-        ],
-        [
-          "L’heure avec alle",
-          "Alle dieci e venti.",
-          "Pour donner une heure précise, on utilise a + article : alle dieci, all’una, alle undici e mezza."
-        ]
+        {
+          "title": "Vorrei + nom / infinitif",
+          "example": "Vorrei un biglietto.",
+          "explanation": "Vorrei est le conditionnel de volere. Il permet de formuler une demande polie : « je voudrais ». Il peut être suivi d’un nom ou d’un infinitif."
+        },
+        {
+          "title": "Solo andata / andata e ritorno",
+          "example": "Solo andata o andata e ritorno?",
+          "explanation": "Solo andata signifie « aller simple » ; andata e ritorno signifie « aller-retour ». Ce sont des expressions toutes faites utiles pour les transports."
+        },
+        {
+          "title": "La préposition per",
+          "example": "Un biglietto per Firenze.",
+          "explanation": "Per introduit ici la destination. On l’emploie aussi pour indiquer le destinataire ou le but."
+        },
+        {
+          "title": "Dovere pour exprimer une nécessité",
+          "example": "Devo cambiare?",
+          "explanation": "Dovere + infinitif signifie « devoir ». Il se conjugue : devo, devi, deve, dobbiamo, dovete, devono."
+        },
+        {
+          "title": "L’heure avec alle",
+          "example": "Alle dieci e venti.",
+          "explanation": "Pour donner une heure précise, on utilise a + article : alle dieci, all’una, alle undici e mezza."
+        }
       ],
       "vocabulary": [
-        [
-          "il biglietto",
-          "billet"
-        ],
-        [
-          "la stazione",
-          "gare"
-        ],
-        [
-          "solo andata",
-          "aller simple"
-        ],
-        [
-          "andata e ritorno",
-          "aller-retour"
-        ],
-        [
-          "il regionale",
-          "train régional"
-        ],
-        [
-          "il binario",
-          "quai"
-        ],
-        [
-          "partire",
-          "partir"
-        ],
-        [
-          "arrivare",
-          "arriver"
-        ],
-        [
-          "diretto",
-          "direct"
-        ],
-        [
-          "cambiare",
-          "changer / faire une correspondance"
-        ]
+        {
+          "term": "il biglietto",
+          "meaning": "billet",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la stazione",
+          "meaning": "gare",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "solo andata",
+          "meaning": "aller simple",
+          "kind": "expression"
+        },
+        {
+          "term": "andata e ritorno",
+          "meaning": "aller-retour",
+          "kind": "expression"
+        },
+        {
+          "term": "il regionale",
+          "meaning": "train régional",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il binario",
+          "meaning": "quai",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "partire",
+          "meaning": "partir",
+          "kind": "verbe"
+        },
+        {
+          "term": "arrivare",
+          "meaning": "arriver",
+          "kind": "verbe"
+        },
+        {
+          "term": "diretto",
+          "meaning": "direct",
+          "kind": "adjectif"
+        },
+        {
+          "term": "cambiare",
+          "meaning": "changer / faire une correspondance",
+          "kind": "verbe"
+        }
       ],
       "exercises": [
         {
@@ -9619,125 +9629,135 @@ export const lessonContent = {
       "title": "Signaler un problème dans son logement",
       "setting": "Dans un appartement de location à Turin, un voyageur contacte la propriétaire.",
       "dialogue": [
-        [
-          "Marco",
-          "Buonasera, la chiamo per l’appartamento.",
-          "Bonsoir, je vous appelle au sujet de l’appartement."
-        ],
-        [
-          "Proprietaria",
-          "Certo, mi dica. C’è qualche problema?",
-          "Bien sûr, dites-moi. Y a-t-il un problème ?"
-        ],
-        [
-          "Marco",
-          "Sì, il riscaldamento non funziona.",
-          "Oui, le chauffage ne fonctionne pas."
-        ],
-        [
-          "Proprietaria",
-          "Da quanto tempo?",
-          "Depuis combien de temps ?"
-        ],
-        [
-          "Marco",
-          "Da ieri sera. Inoltre, in bagno non c’è acqua calda.",
-          "Depuis hier soir. De plus, il n’y a pas d’eau chaude dans la salle de bains."
-        ],
-        [
-          "Proprietaria",
-          "Mi dispiace. Mando subito un tecnico.",
-          "Je suis désolée. J’envoie tout de suite un technicien."
-        ],
-        [
-          "Marco",
-          "Sa quando potrebbe venire?",
-          "Savez-vous quand il pourrait venir ?"
-        ],
-        [
-          "Proprietaria",
-          "Probabilmente domani mattina, verso le nove.",
-          "Probablement demain matin, vers neuf heures."
-        ],
-        [
-          "Marco",
-          "Va bene, ma potrebbe avvisarmi prima di arrivare?",
-          "D’accord, mais pourriez-vous me prévenir avant d’arriver ?"
-        ],
-        [
-          "Proprietaria",
-          "Certamente. La terrò informata.",
-          "Certainement. Je vous tiendrai au courant."
-        ]
+        {
+          "speaker": "Marco",
+          "original": "Buonasera, la chiamo per l’appartamento.",
+          "fr": "Bonsoir, je vous appelle au sujet de l’appartement."
+        },
+        {
+          "speaker": "Proprietaria",
+          "original": "Certo, mi dica. C’è qualche problema?",
+          "fr": "Bien sûr, dites-moi. Y a-t-il un problème ?"
+        },
+        {
+          "speaker": "Marco",
+          "original": "Sì, il riscaldamento non funziona.",
+          "fr": "Oui, le chauffage ne fonctionne pas."
+        },
+        {
+          "speaker": "Proprietaria",
+          "original": "Da quanto tempo?",
+          "fr": "Depuis combien de temps ?"
+        },
+        {
+          "speaker": "Marco",
+          "original": "Da ieri sera. Inoltre, in bagno non c’è acqua calda.",
+          "fr": "Depuis hier soir. De plus, il n’y a pas d’eau chaude dans la salle de bains."
+        },
+        {
+          "speaker": "Proprietaria",
+          "original": "Mi dispiace. Mando subito un tecnico.",
+          "fr": "Je suis désolée. J’envoie tout de suite un technicien."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Sa quando potrebbe venire?",
+          "fr": "Savez-vous quand il pourrait venir ?"
+        },
+        {
+          "speaker": "Proprietaria",
+          "original": "Probabilmente domani mattina, verso le nove.",
+          "fr": "Probablement demain matin, vers neuf heures."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Va bene, ma potrebbe avvisarmi prima di arrivare?",
+          "fr": "D’accord, mais pourriez-vous me prévenir avant d’arriver ?"
+        },
+        {
+          "speaker": "Proprietaria",
+          "original": "Certamente. La terrò informata.",
+          "fr": "Certainement. Je vous tiendrai au courant."
+        }
       ],
       "grammar": [
-        [
-          "Da + durée pour une situation qui continue",
-          "Da ieri sera.",
-          "Da indique le point de départ d’une situation toujours valable : da due giorni, da stamattina. En français, on traduit souvent par « depuis »."
-        ],
-        [
-          "Le verbe funzionare",
-          "Il riscaldamento non funziona.",
-          "Funzionare signifie « fonctionner ». Comme les verbes réguliers en -are, il donne funziona à la troisième personne du singulier."
-        ],
-        [
-          "Non c’è / non ci sono",
-          "Non c’è acqua calda.",
-          "C’è s’emploie au singulier (« il y a ») et ci sono au pluriel. Avec non, on exprime l’absence : non c’è, non ci sono."
-        ],
-        [
-          "Potere au conditionnel pour une demande polie",
-          "Potrebbe avvisarmi?",
-          "Potrebbe est le conditionnel de potere à la troisième personne. Il adoucit une demande : « pourriez-vous… ? »."
-        ],
-        [
-          "Prima di + infinitif",
-          "Prima di arrivare.",
-          "Prima di est suivi d’un infinitif lorsque le sujet reste le même ou que l’action est présentée de façon générale : prima di partire, prima di entrare."
-        ]
+        {
+          "title": "Da + durée pour une situation qui continue",
+          "example": "Da ieri sera.",
+          "explanation": "Da indique le point de départ d’une situation toujours valable : da due giorni, da stamattina. En français, on traduit souvent par « depuis »."
+        },
+        {
+          "title": "Le verbe funzionare",
+          "example": "Il riscaldamento non funziona.",
+          "explanation": "Funzionare signifie « fonctionner ». Comme les verbes réguliers en -are, il donne funziona à la troisième personne du singulier."
+        },
+        {
+          "title": "Non c’è / non ci sono",
+          "example": "Non c’è acqua calda.",
+          "explanation": "C’è s’emploie au singulier (« il y a ») et ci sono au pluriel. Avec non, on exprime l’absence : non c’è, non ci sono."
+        },
+        {
+          "title": "Potere au conditionnel pour une demande polie",
+          "example": "Potrebbe avvisarmi?",
+          "explanation": "Potrebbe est le conditionnel de potere à la troisième personne. Il adoucit une demande : « pourriez-vous… ? »."
+        },
+        {
+          "title": "Prima di + infinitif",
+          "example": "Prima di arrivare.",
+          "explanation": "Prima di est suivi d’un infinitif lorsque le sujet reste le même ou que l’action est présentée de façon générale : prima di partire, prima di entrare."
+        }
       ],
       "vocabulary": [
-        [
-          "il riscaldamento",
-          "chauffage"
-        ],
-        [
-          "funzionare",
-          "fonctionner"
-        ],
-        [
-          "l’acqua calda",
-          "eau chaude"
-        ],
-        [
-          "il bagno",
-          "salle de bains"
-        ],
-        [
-          "inoltre",
-          "de plus"
-        ],
-        [
-          "il tecnico",
-          "technicien"
-        ],
-        [
-          "subito",
-          "tout de suite"
-        ],
-        [
-          "probabilmente",
-          "probablement"
-        ],
-        [
-          "avvisare",
-          "prévenir"
-        ],
-        [
-          "tenere informato",
-          "tenir au courant"
-        ]
+        {
+          "term": "il riscaldamento",
+          "meaning": "chauffage",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "funzionare",
+          "meaning": "fonctionner",
+          "kind": "verbe"
+        },
+        {
+          "term": "l’acqua calda",
+          "meaning": "eau chaude",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "il bagno",
+          "meaning": "salle de bains",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "inoltre",
+          "meaning": "de plus",
+          "kind": "adverbe"
+        },
+        {
+          "term": "il tecnico",
+          "meaning": "technicien",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "subito",
+          "meaning": "tout de suite",
+          "kind": "adverbe"
+        },
+        {
+          "term": "probabilmente",
+          "meaning": "probablement",
+          "kind": "adverbe"
+        },
+        {
+          "term": "avvisare",
+          "meaning": "prévenir",
+          "kind": "verbe"
+        },
+        {
+          "term": "tenere informato",
+          "meaning": "tenir au courant",
+          "kind": "expression"
+        }
       ],
       "exercises": [
         {
@@ -9794,125 +9814,135 @@ export const lessonContent = {
       "title": "À la pharmacie",
       "setting": "Une personne demande conseil à un pharmacien pour un rhume.",
       "dialogue": [
-        [
-          "Farmacista",
-          "Buongiorno, come posso aiutarla?",
-          "Bonjour, comment puis-je vous aider ?"
-        ],
-        [
-          "Elena",
-          "Da tre giorni ho il raffreddore e mal di gola.",
-          "Depuis trois jours, j’ai un rhume et mal à la gorge."
-        ],
-        [
-          "Farmacista",
-          "Ha anche la febbre o la tosse?",
-          "Avez-vous aussi de la fièvre ou de la toux ?"
-        ],
-        [
-          "Elena",
-          "Non ho la febbre, però tossisco soprattutto di notte.",
-          "Je n’ai pas de fièvre, mais je tousse surtout la nuit."
-        ],
-        [
-          "Farmacista",
-          "Le consiglierei uno sciroppo per la tosse.",
-          "Je vous conseillerais un sirop contre la toux."
-        ],
-        [
-          "Elena",
-          "Quante volte al giorno devo prenderlo?",
-          "Combien de fois par jour dois-je le prendre ?"
-        ],
-        [
-          "Farmacista",
-          "Due volte al giorno, dopo i pasti.",
-          "Deux fois par jour, après les repas."
-        ],
-        [
-          "Elena",
-          "Ci sono effetti collaterali?",
-          "Y a-t-il des effets secondaires ?"
-        ],
-        [
-          "Farmacista",
-          "Può causare sonnolenza. Legga attentamente il foglietto illustrativo.",
-          "Il peut provoquer de la somnolence. Lisez attentivement la notice."
-        ],
-        [
-          "Elena",
-          "Va bene, grazie. Se non miglioro, consulterò il medico.",
-          "D’accord, merci. Si je ne vais pas mieux, je consulterai le médecin."
-        ]
+        {
+          "speaker": "Farmacista",
+          "original": "Buongiorno, come posso aiutarla?",
+          "fr": "Bonjour, comment puis-je vous aider ?"
+        },
+        {
+          "speaker": "Elena",
+          "original": "Da tre giorni ho il raffreddore e mal di gola.",
+          "fr": "Depuis trois jours, j’ai un rhume et mal à la gorge."
+        },
+        {
+          "speaker": "Farmacista",
+          "original": "Ha anche la febbre o la tosse?",
+          "fr": "Avez-vous aussi de la fièvre ou de la toux ?"
+        },
+        {
+          "speaker": "Elena",
+          "original": "Non ho la febbre, però tossisco soprattutto di notte.",
+          "fr": "Je n’ai pas de fièvre, mais je tousse surtout la nuit."
+        },
+        {
+          "speaker": "Farmacista",
+          "original": "Le consiglierei uno sciroppo per la tosse.",
+          "fr": "Je vous conseillerais un sirop contre la toux."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Quante volte al giorno devo prenderlo?",
+          "fr": "Combien de fois par jour dois-je le prendre ?"
+        },
+        {
+          "speaker": "Farmacista",
+          "original": "Due volte al giorno, dopo i pasti.",
+          "fr": "Deux fois par jour, après les repas."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Ci sono effetti collaterali?",
+          "fr": "Y a-t-il des effets secondaires ?"
+        },
+        {
+          "speaker": "Farmacista",
+          "original": "Può causare sonnolenza. Legga attentamente il foglietto illustrativo.",
+          "fr": "Il peut provoquer de la somnolence. Lisez attentivement la notice."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Va bene, grazie. Se non miglioro, consulterò il medico.",
+          "fr": "D’accord, merci. Si je ne vais pas mieux, je consulterai le médecin."
+        }
       ],
       "grammar": [
-        [
-          "Avoir mal à : avere + nom",
-          "Ho mal di gola.",
-          "En italien, on dit avere mal di + partie du corps : mal di testa, mal di schiena, mal di gola. L’article ne s’intercale généralement pas."
-        ],
-        [
-          "Da + durée",
-          "Da tre giorni ho il raffreddore.",
-          "Da + durée exprime une situation commencée dans le passé et qui continue au présent."
-        ],
-        [
-          "Le conditionnel pour conseiller",
-          "Le consiglierei uno sciroppo.",
-          "Consiglierei est le conditionnel de consigliare. Il permet de donner un conseil avec tact : « je vous conseillerais »."
-        ],
-        [
-          "Les verbes pronominaux et l’impératif de politesse",
-          "Legga attentamente.",
-          "Legga est l’impératif de politesse (Lei) de leggere. Dans une consigne adressée poliment, on utilise la forme de la troisième personne du singulier."
-        ],
-        [
-          "La condition avec se",
-          "Se non miglioro, consulterò il medico.",
-          "Se introduit une condition. Pour une situation réelle à venir, l’italien utilise souvent le présent après se et le futur dans la principale."
-        ]
+        {
+          "title": "Avoir mal à : avere + nom",
+          "example": "Ho mal di gola.",
+          "explanation": "En italien, on dit avere mal di + partie du corps : mal di testa, mal di schiena, mal di gola. L’article ne s’intercale généralement pas."
+        },
+        {
+          "title": "Da + durée",
+          "example": "Da tre giorni ho il raffreddore.",
+          "explanation": "Da + durée exprime une situation commencée dans le passé et qui continue au présent."
+        },
+        {
+          "title": "Le conditionnel pour conseiller",
+          "example": "Le consiglierei uno sciroppo.",
+          "explanation": "Consiglierei est le conditionnel de consigliare. Il permet de donner un conseil avec tact : « je vous conseillerais »."
+        },
+        {
+          "title": "Les verbes pronominaux et l’impératif de politesse",
+          "example": "Legga attentamente.",
+          "explanation": "Legga est l’impératif de politesse (Lei) de leggere. Dans une consigne adressée poliment, on utilise la forme de la troisième personne du singulier."
+        },
+        {
+          "title": "La condition avec se",
+          "example": "Se non miglioro, consulterò il medico.",
+          "explanation": "Se introduit une condition. Pour une situation réelle à venir, l’italien utilise souvent le présent après se et le futur dans la principale."
+        }
       ],
       "vocabulary": [
-        [
-          "il raffreddore",
-          "rhume"
-        ],
-        [
-          "il mal di gola",
-          "mal de gorge"
-        ],
-        [
-          "la febbre",
-          "fièvre"
-        ],
-        [
-          "la tosse",
-          "toux"
-        ],
-        [
-          "lo sciroppo",
-          "sirop"
-        ],
-        [
-          "prendere",
-          "prendre"
-        ],
-        [
-          "i pasti",
-          "repas"
-        ],
-        [
-          "gli effetti collaterali",
-          "effets secondaires"
-        ],
-        [
-          "la sonnolenza",
-          "somnolence"
-        ],
-        [
-          "il foglietto illustrativo",
-          "notice"
-        ]
+        {
+          "term": "il raffreddore",
+          "meaning": "rhume",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il mal di gola",
+          "meaning": "mal de gorge",
+          "kind": "expression"
+        },
+        {
+          "term": "la febbre",
+          "meaning": "fièvre",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "la tosse",
+          "meaning": "toux",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "lo sciroppo",
+          "meaning": "sirop",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "prendere",
+          "meaning": "prendre",
+          "kind": "verbe"
+        },
+        {
+          "term": "i pasti",
+          "meaning": "repas",
+          "kind": "nom masculin pluriel"
+        },
+        {
+          "term": "gli effetti collaterali",
+          "meaning": "effets secondaires",
+          "kind": "nom masculin pluriel"
+        },
+        {
+          "term": "la sonnolenza",
+          "meaning": "somnolence",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "il foglietto illustrativo",
+          "meaning": "notice",
+          "kind": "nom masculin"
+        }
       ],
       "exercises": [
         {
@@ -9968,125 +9998,135 @@ export const lessonContent = {
       "title": "Organiser un week-end entre amis",
       "setting": "Deux amis choisissent une destination pour partir le week-end.",
       "dialogue": [
-        [
-          "Giulia",
-          "Hai già deciso dove andare questo fine settimana?",
-          "As-tu déjà décidé où aller ce week-end ?"
-        ],
-        [
-          "Paolo",
-          "Non ancora. Mi piacerebbe visitare una città sul mare.",
-          "Pas encore. J’aimerais visiter une ville au bord de la mer."
-        ],
-        [
-          "Giulia",
-          "Che ne dici di Genova? Non ci siamo mai stati insieme.",
-          "Que dirais-tu de Gênes ? Nous n’y sommes jamais allés ensemble."
-        ],
-        [
-          "Paolo",
-          "Bella idea! Ho letto che il centro storico è molto interessante.",
-          "Bonne idée ! J’ai lu que le centre historique est très intéressant."
-        ],
-        [
-          "Giulia",
-          "Potremmo partire sabato mattina e tornare domenica sera.",
-          "Nous pourrions partir samedi matin et rentrer dimanche soir."
-        ],
-        [
-          "Paolo",
-          "Preferirei andare in treno, così non dobbiamo cercare parcheggio.",
-          "Je préférerais y aller en train, ainsi nous n’avons pas besoin de chercher un parking."
-        ],
-        [
-          "Giulia",
-          "D’accordo. Prenoto i biglietti stasera.",
-          "D’accord. Je réserve les billets ce soir."
-        ],
-        [
-          "Paolo",
-          "E per dormire? Hai trovato un albergo?",
-          "Et pour dormir ? As-tu trouvé un hôtel ?"
-        ],
-        [
-          "Giulia",
-          "Sì, ce n’è uno vicino al porto, ma costa un po’ di più.",
-          "Oui, il y en a un près du port, mais il coûte un peu plus cher."
-        ],
-        [
-          "Paolo",
-          "Va bene, la posizione è comoda e risparmiamo tempo.",
-          "Ça me va, l’emplacement est pratique et nous gagnons du temps."
-        ]
+        {
+          "speaker": "Giulia",
+          "original": "Hai già deciso dove andare questo fine settimana?",
+          "fr": "As-tu déjà décidé où aller ce week-end ?"
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Non ancora. Mi piacerebbe visitare una città sul mare.",
+          "fr": "Pas encore. J’aimerais visiter une ville au bord de la mer."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Che ne dici di Genova? Non ci siamo mai stati insieme.",
+          "fr": "Que dirais-tu de Gênes ? Nous n’y sommes jamais allés ensemble."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Bella idea! Ho letto che il centro storico è molto interessante.",
+          "fr": "Bonne idée ! J’ai lu que le centre historique est très intéressant."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Potremmo partire sabato mattina e tornare domenica sera.",
+          "fr": "Nous pourrions partir samedi matin et rentrer dimanche soir."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Preferirei andare in treno, così non dobbiamo cercare parcheggio.",
+          "fr": "Je préférerais y aller en train, ainsi nous n’avons pas besoin de chercher un parking."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "D’accordo. Prenoto i biglietti stasera.",
+          "fr": "D’accord. Je réserve les billets ce soir."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "E per dormire? Hai trovato un albergo?",
+          "fr": "Et pour dormir ? As-tu trouvé un hôtel ?"
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Sì, ce n’è uno vicino al porto, ma costa un po’ di più.",
+          "fr": "Oui, il y en a un près du port, mais il coûte un peu plus cher."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Va bene, la posizione è comoda e risparmiamo tempo.",
+          "fr": "Ça me va, l’emplacement est pratique et nous gagnons du temps."
+        }
       ],
       "grammar": [
-        [
-          "Mi piacerebbe + infinitif",
-          "Mi piacerebbe visitare Genova.",
-          "Mi piacerebbe signifie « j’aimerais ». C’est le conditionnel de piacere avec mi ; il est suivi d’un infinitif ou d’un nom."
-        ],
-        [
-          "Che ne dici di…?",
-          "Che ne dici di Genova?",
-          "Expression familière pour proposer une idée : « que dirais-tu de… ? ». Elle est suivie d’un nom ou de l’infinitif."
-        ],
-        [
-          "Potremmo pour faire une proposition",
-          "Potremmo partire sabato.",
-          "Potremmo est le conditionnel de potere à la première personne du pluriel : « nous pourrions »."
-        ],
-        [
-          "Non… mai au passé composé",
-          "Non ci siamo mai stati.",
-          "Mai signifie « jamais » et se place généralement après l’auxiliaire. Le verbe andare se conjugue ici avec essere : siamo stati."
-        ],
-        [
-          "Ainsi : così",
-          "Così non dobbiamo cercare parcheggio.",
-          "Così signifie « ainsi / comme ça » et introduit ici la conséquence ou le moyen permettant d’atteindre un résultat."
-        ]
+        {
+          "title": "Mi piacerebbe + infinitif",
+          "example": "Mi piacerebbe visitare Genova.",
+          "explanation": "Mi piacerebbe signifie « j’aimerais ». C’est le conditionnel de piacere avec mi ; il est suivi d’un infinitif ou d’un nom."
+        },
+        {
+          "title": "Che ne dici di…?",
+          "example": "Che ne dici di Genova?",
+          "explanation": "Expression familière pour proposer une idée : « que dirais-tu de… ? ». Elle est suivie d’un nom ou de l’infinitif."
+        },
+        {
+          "title": "Potremmo pour faire une proposition",
+          "example": "Potremmo partire sabato.",
+          "explanation": "Potremmo est le conditionnel de potere à la première personne du pluriel : « nous pourrions »."
+        },
+        {
+          "title": "Non… mai au passé composé",
+          "example": "Non ci siamo mai stati.",
+          "explanation": "Mai signifie « jamais » et se place généralement après l’auxiliaire. Le verbe andare se conjugue ici avec essere : siamo stati."
+        },
+        {
+          "title": "Ainsi : così",
+          "example": "Così non dobbiamo cercare parcheggio.",
+          "explanation": "Così signifie « ainsi / comme ça » et introduit ici la conséquence ou le moyen permettant d’atteindre un résultat."
+        }
       ],
       "vocabulary": [
-        [
-          "il fine settimana",
-          "week-end"
-        ],
-        [
-          "mi piacerebbe",
-          "j’aimerais"
-        ],
-        [
-          "la città sul mare",
-          "ville en bord de mer"
-        ],
-        [
-          "il centro storico",
-          "centre historique"
-        ],
-        [
-          "insieme",
-          "ensemble"
-        ],
-        [
-          "prenotare",
-          "réserver"
-        ],
-        [
-          "l’albergo",
-          "hôtel"
-        ],
-        [
-          "il porto",
-          "port"
-        ],
-        [
-          "la posizione",
-          "emplacement"
-        ],
-        [
-          "risparmiare tempo",
-          "gagner du temps"
-        ]
+        {
+          "term": "il fine settimana",
+          "meaning": "week-end",
+          "kind": "expression"
+        },
+        {
+          "term": "mi piacerebbe",
+          "meaning": "j’aimerais",
+          "kind": "expression"
+        },
+        {
+          "term": "la città sul mare",
+          "meaning": "ville en bord de mer",
+          "kind": "expression"
+        },
+        {
+          "term": "il centro storico",
+          "meaning": "centre historique",
+          "kind": "expression"
+        },
+        {
+          "term": "insieme",
+          "meaning": "ensemble",
+          "kind": "adverbe"
+        },
+        {
+          "term": "prenotare",
+          "meaning": "réserver",
+          "kind": "verbe"
+        },
+        {
+          "term": "l’albergo",
+          "meaning": "hôtel",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il porto",
+          "meaning": "port",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la posizione",
+          "meaning": "emplacement",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "risparmiare tempo",
+          "meaning": "gagner du temps",
+          "kind": "expression"
+        }
       ],
       "exercises": [
         {
@@ -10141,125 +10181,135 @@ export const lessonContent = {
       "title": "Échanger un article dans un magasin",
       "setting": "Une cliente revient dans une boutique pour échanger une veste.",
       "dialogue": [
-        [
-          "Commessa",
-          "Buongiorno, posso esserle utile?",
-          "Bonjour, puis-je vous aider ?"
-        ],
-        [
-          "Sophie",
-          "Sì, ho comprato questa giacca qui ieri, ma è troppo piccola.",
-          "Oui, j’ai acheté cette veste ici hier, mais elle est trop petite."
-        ],
-        [
-          "Commessa",
-          "Ha ancora lo scontrino?",
-          "Avez-vous encore le ticket de caisse ?"
-        ],
-        [
-          "Sophie",
-          "Sì, eccolo. Vorrei cambiarla con una taglia più grande.",
-          "Oui, le voici. Je voudrais l’échanger contre une taille plus grande."
-        ],
-        [
-          "Commessa",
-          "Che taglia porta di solito?",
-          "Quelle taille faites-vous habituellement ?"
-        ],
-        [
-          "Sophie",
-          "Di solito porto la quaranta, ma questa veste veste piccola.",
-          "D’habitude je fais du 40, mais cette veste taille petit."
-        ],
-        [
-          "Commessa",
-          "Provi questa. È una quarantadue.",
-          "Essayez celle-ci. C’est un 42."
-        ],
-        [
-          "Sophie",
-          "Posso provarla?",
-          "Puis-je l’essayer ?"
-        ],
-        [
-          "Commessa",
-          "Certamente, i camerini sono in fondo a destra.",
-          "Bien sûr, les cabines sont tout au fond à droite."
-        ],
-        [
-          "Sophie",
-          "Perfetta, questa va bene. Grazie per l’aiuto!",
-          "Parfaite, celle-ci me va bien. Merci pour votre aide !"
-        ]
+        {
+          "speaker": "Commessa",
+          "original": "Buongiorno, posso esserle utile?",
+          "fr": "Bonjour, puis-je vous aider ?"
+        },
+        {
+          "speaker": "Sophie",
+          "original": "Sì, ho comprato questa giacca qui ieri, ma è troppo piccola.",
+          "fr": "Oui, j’ai acheté cette veste ici hier, mais elle est trop petite."
+        },
+        {
+          "speaker": "Commessa",
+          "original": "Ha ancora lo scontrino?",
+          "fr": "Avez-vous encore le ticket de caisse ?"
+        },
+        {
+          "speaker": "Sophie",
+          "original": "Sì, eccolo. Vorrei cambiarla con una taglia più grande.",
+          "fr": "Oui, le voici. Je voudrais l’échanger contre une taille plus grande."
+        },
+        {
+          "speaker": "Commessa",
+          "original": "Che taglia porta di solito?",
+          "fr": "Quelle taille faites-vous habituellement ?"
+        },
+        {
+          "speaker": "Sophie",
+          "original": "Di solito porto la quaranta, ma questa veste veste piccola.",
+          "fr": "D’habitude je fais du 40, mais cette veste taille petit."
+        },
+        {
+          "speaker": "Commessa",
+          "original": "Provi questa. È una quarantadue.",
+          "fr": "Essayez celle-ci. C’est un 42."
+        },
+        {
+          "speaker": "Sophie",
+          "original": "Posso provarla?",
+          "fr": "Puis-je l’essayer ?"
+        },
+        {
+          "speaker": "Commessa",
+          "original": "Certamente, i camerini sono in fondo a destra.",
+          "fr": "Bien sûr, les cabines sont tout au fond à droite."
+        },
+        {
+          "speaker": "Sophie",
+          "original": "Perfetta, questa va bene. Grazie per l’aiuto!",
+          "fr": "Parfaite, celle-ci me va bien. Merci pour votre aide !"
+        }
       ],
       "grammar": [
-        [
-          "Passato prossimo avec avere",
-          "Ho comprato questa giacca.",
-          "Le passé composé italien se forme avec avere ou essere + participe passé. Comprare prend avere : ho comprato."
-        ],
-        [
-          "Le pronom direct la",
-          "Vorrei cambiarla.",
-          "La remplace un nom féminin singulier (la giacca). Le pronom se place avant le verbe conjugué ou s’attache à l’infinitif : la vorrei cambiare / vorrei cambiarla."
-        ],
-        [
-          "Volere au conditionnel",
-          "Vorrei cambiarla.",
-          "Vorrei est une formule polie très fréquente pour exprimer un souhait ou une demande : « je voudrais »."
-        ],
-        [
-          "Le comparatif avec più",
-          "Una taglia più grande.",
-          "Più + adjectif signifie « plus… ». Le contraire se forme avec meno : meno caro, meno grande."
-        ],
-        [
-          "Les démonstratifs questo / questa",
-          "Provi questa.",
-          "Questa reprend un nom féminin singulier ; questo s’emploie au masculin singulier. Ils s’accordent avec le nom remplacé."
-        ]
+        {
+          "title": "Passato prossimo avec avere",
+          "example": "Ho comprato questa giacca.",
+          "explanation": "Le passé composé italien se forme avec avere ou essere + participe passé. Comprare prend avere : ho comprato."
+        },
+        {
+          "title": "Le pronom direct la",
+          "example": "Vorrei cambiarla.",
+          "explanation": "La remplace un nom féminin singulier (la giacca). Le pronom se place avant le verbe conjugué ou s’attache à l’infinitif : la vorrei cambiare / vorrei cambiarla."
+        },
+        {
+          "title": "Volere au conditionnel",
+          "example": "Vorrei cambiarla.",
+          "explanation": "Vorrei est une formule polie très fréquente pour exprimer un souhait ou une demande : « je voudrais »."
+        },
+        {
+          "title": "Le comparatif avec più",
+          "example": "Una taglia più grande.",
+          "explanation": "Più + adjectif signifie « plus… ». Le contraire se forme avec meno : meno caro, meno grande."
+        },
+        {
+          "title": "Les démonstratifs questo / questa",
+          "example": "Provi questa.",
+          "explanation": "Questa reprend un nom féminin singulier ; questo s’emploie au masculin singulier. Ils s’accordent avec le nom remplacé."
+        }
       ],
       "vocabulary": [
-        [
-          "la giacca",
-          "veste"
-        ],
-        [
-          "lo scontrino",
-          "ticket de caisse"
-        ],
-        [
-          "cambiare",
-          "échanger / changer"
-        ],
-        [
-          "la taglia",
-          "taille (vêtement)"
-        ],
-        [
-          "più grande",
-          "plus grand"
-        ],
-        [
-          "di solito",
-          "d’habitude"
-        ],
-        [
-          "vestire piccolo",
-          "tailler petit"
-        ],
-        [
-          "provare",
-          "essayer"
-        ],
-        [
-          "il camerino",
-          "cabine d’essayage"
-        ],
-        [
-          "in fondo a destra",
-          "tout au fond à droite"
-        ]
+        {
+          "term": "la giacca",
+          "meaning": "veste",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "lo scontrino",
+          "meaning": "ticket de caisse",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "cambiare",
+          "meaning": "échanger / changer",
+          "kind": "verbe"
+        },
+        {
+          "term": "la taglia",
+          "meaning": "taille (vêtement)",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "più grande",
+          "meaning": "plus grand",
+          "kind": "adjectif"
+        },
+        {
+          "term": "di solito",
+          "meaning": "d’habitude",
+          "kind": "expression"
+        },
+        {
+          "term": "vestire piccolo",
+          "meaning": "tailler petit",
+          "kind": "expression"
+        },
+        {
+          "term": "provare",
+          "meaning": "essayer",
+          "kind": "verbe"
+        },
+        {
+          "term": "il camerino",
+          "meaning": "cabine d’essayage",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "in fondo a destra",
+          "meaning": "tout au fond à droite",
+          "kind": "expression"
+        }
       ],
       "exercises": [
         {
@@ -10312,924 +10362,924 @@ export const lessonContent = {
       ]
     }
   },
-  B1: {
-  "1": {
-    "title": "Parlare del turismo nella propria città",
-    "setting": "Due amici discutono del turismo a Venezia.",
-    "dialogue": [
-      {
-        "speaker": "Giulia",
-        "original": "Hai visto quanta gente c’era ieri in centro? Non riuscivo nemmeno a camminare.",
-        "fr": "Tu as vué combien de monde il y avait hier dans le centre ? Je n’arrivais même pas à marcher."
-      },
-      {
-        "speaker": "Marco",
-        "original": "Sì, ormai nei fine settimana la città è piena di visitatori, soprattutto vicino a San Marco.",
-        "fr": "Oui, désormais, le week-end, la ville est pleine de visiteurs, surtout près de Saint-Marc."
-      },
-      {
-        "speaker": "Giulia",
-        "original": "Il turismo porta lavoro, ma secondo me bisogna trovare un equilibrio.",
-        "fr": "Le tourisme apporte du travail, mais à mon avis il faut trouver un équilibre."
-      },
-      {
-        "speaker": "Marco",
-        "original": "Sono d’accordo. Molti residenti se ne vanno perché gli affitti sono diventati troppo cari.",
-        "fr": "Je suis d’accord. Beaucoup d’habitants s’en vont parce que les loyers sont devenus trop chers."
-      },
-      {
-        "speaker": "Giulia",
-        "original": "Inoltre, alcuni negozi di quartiere hanno lasciato il posto a negozi di souvenir.",
-        "fr": "En outre, certains commerces de quartier ont laissé la place à des boutiques de souvenirs."
-      },
-      {
-        "speaker": "Marco",
-        "original": "Il comune sta cercando di limitare i gruppi troppo numerosi e di promuovere itinerari meno conosciuti.",
-        "fr": "La municipalité essaie de limiter les groupes trop nombreux et de promouvoir des itinéraires moins connus."
-      },
-      {
-        "speaker": "Giulia",
-        "original": "È una buona idea, purché i visitatori rispettino anche la vita quotidiana degli abitanti.",
-        "fr": "C’est une bonne idée, à condition que les visiteurs respectent aussi la vie quotidienne des habitants."
-      },
-      {
-        "speaker": "Marco",
-        "original": "Certo. Viaggiare dovrebbe significare conoscere un luogo, non soltanto fotografarlo.",
-        "fr": "Bien sûr. Voyager devrait signifier découvrir un lieu, pas seulement le photographier."
-      },
-      {
-        "speaker": "Giulia",
-        "original": "Potremmo consigliare ai nostri amici di visitare Cannaregio la mattina presto.",
-        "fr": "Nous pourrions conseiller à nos amis de visiter Cannaregio tôt le matin."
-      },
-      {
-        "speaker": "Marco",
-        "original": "Ottimo! Così scopriranno una Venezia più tranquilla e autentica.",
-        "fr": "Excellente idée ! Ainsi, ils découvriront une Venise plus calme et authentique."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "L’imperfetto per descrivere una situazione passata",
-        "example": "Non riuscivo nemmeno a camminare.",
-        "explanation": "L’imperfetto décrit une situation en cours ou un arrière-plan dans le passé. Riuscivo exprime ici une difficulté qui durait."
-      },
-      {
-        "title": "Le présent avec ormai",
-        "example": "Ormai la città è piena di visitatori.",
-        "explanation": "Ormai signifie « désormais / à présent » et souligne un changement devenu habituel ou irréversible."
-      },
-      {
-        "title": "Exprimer une opinion avec secondo me",
-        "example": "Secondo me bisogna trovare un equilibrio.",
-        "explanation": "Secondo me introduit un avis personnel. Bisogna + infinitif exprime une nécessité générale."
-      },
-      {
-        "title": "La condition avec purché + subjonctif",
-        "example": "Purché i visitatori rispettino la vita quotidiana.",
-        "explanation": "Purché signifie « à condition que » et exige le subjonctif présent : rispettino."
-      },
-      {
-        "title": "Le conditionnel pour suggérer",
-        "example": "Potremmo consigliare ai nostri amici…",
-        "explanation": "Potremmo est le conditionnel de potere. Il permet de faire une proposition avec tact."
-      }
-    ],
-    "vocabulary": [
-      {
-        "term": "il fine settimana",
-        "meaning": "le week-end",
-        "kind": "expression"
-      },
-      {
-        "term": "il visitatore",
-        "meaning": "le visiteur",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il residente",
-        "meaning": "l’habitant, le résident",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "l’affitto",
-        "meaning": "le loyer",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il negozio di quartiere",
-        "meaning": "le commerce de quartier",
-        "kind": "expression"
-      },
-      {
-        "term": "lasciare il posto a",
-        "meaning": "laisser la place à",
-        "kind": "expression"
-      },
-      {
-        "term": "il comune",
-        "meaning": "la municipalité",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "promuovere",
-        "meaning": "promouvoir",
-        "kind": "verbe"
-      },
-      {
-        "term": "purché",
-        "meaning": "à condition que",
-        "kind": "conjonction"
-      },
-      {
-        "term": "autentico",
-        "meaning": "authentique",
-        "kind": "adjectif"
-      }
-    ],
-    "exercises": [
-      {
-        "type": "choice",
-        "question": "Quelle expression introduit une opinion personnelle ?",
-        "options": [
-          "a causa di",
-          "secondo me",
-          "purché"
-        ],
-        "accepted": [
-          "secondo me"
-        ],
-        "explanation": "Secondo me signifie « selon moi »."
-      },
-      {
-        "type": "text",
-        "question": "Complétez : « à condition que les visiteurs respectent » : purché i visitatori ___.",
-        "prompt": "",
-        "accepted": [
-          "rispettino"
-        ],
-        "solution": "rispettino",
-        "explanation": "rispettino"
-      },
-      {
-        "type": "text",
-        "question": "Traduisez « le loyer » en italien.",
-        "prompt": "",
-        "accepted": [
-          "l'affitto",
-          "l’affitto"
-        ],
-        "solution": "l'affitto",
-        "explanation": "l'affitto"
-      },
-      {
-        "type": "choice",
-        "question": "Quel verbe signifie « promouvoir » ?",
-        "options": [
-          "promuovere",
-          "consigliare",
-          "lasciare"
-        ],
-        "accepted": [
-          "promuovere"
-        ],
-        "explanation": "Promuovere signifie « promouvoir »."
-      }
-    ]
-  },
-  "2": {
-    "title": "Préparer une réunion de travail",
-    "setting": "Une équipe prépare la présentation d’un projet à Bologne.",
-    "dialogue": [
-      {
-        "speaker": "Elena",
-        "original": "Abbiamo ricevuto tutti i dati dal cliente oppure manca ancora qualcosa?",
-        "fr": "Avons-nous reçu toutes les données du client ou manque-t-il encore quelque chose ?"
-      },
-      {
-        "speaker": "Luca",
-        "original": "Manca il rapporto sulle vendite dell’ultimo trimestre. Ho già scritto al responsabile.",
-        "fr": "Il manque le rapport sur les ventes du dernier trimestre. J’ai déjà écrit au responsable."
-      },
-      {
-        "speaker": "Elena",
-        "original": "Speriamo che ce lo mandi entro domani, altrimenti dovremo modificare alcune diapositive.",
-        "fr": "Espérons qu’il nous l’envoie d’ici demain, sinon nous devrons modifier quelques diapositives."
-      },
-      {
-        "speaker": "Luca",
-        "original": "Gli ho spiegato che la riunione con la direzione è stata anticipata a venerdì.",
-        "fr": "Je lui ai expliqué que la réunion avec la direction avait été avancée à vendredi."
-      },
-      {
-        "speaker": "Elena",
-        "original": "Allora conviene dividere il lavoro. Io posso occuparmi della parte finanziaria.",
-        "fr": "Alors, mieux vaut répartir le travail. Je peux m’occuper de la partie financière."
-      },
-      {
-        "speaker": "Luca",
-        "original": "Perfetto. Mi occuperò io dei risultati e preparerò anche una breve introduzione.",
-        "fr": "Parfait. Je m’occuperai des résultats et je préparerai aussi une courte introduction."
-      },
-      {
-        "speaker": "Elena",
-        "original": "Prima di inviare la versione definitiva, dovremmo controllare insieme le cifre.",
-        "fr": "Avant d’envoyer la version définitive, nous devrions vérifier les chiffres ensemble."
-      },
-      {
-        "speaker": "Luca",
-        "original": "Hai ragione. Non vorrei che ci fosse qualche errore proprio nella presentazione finale.",
-        "fr": "Tu as raison. Je ne voudrais pas qu’il y ait une erreur justement dans la présentation finale."
-      },
-      {
-        "speaker": "Elena",
-        "original": "Possiamo incontrarci domani pomeriggio per fare una prova generale?",
-        "fr": "Pouvons-nous nous retrouver demain après-midi pour faire une répétition générale ?"
-      },
-      {
-        "speaker": "Luca",
-        "original": "Certo, fissiamo alle quindici. Se il rapporto arriva prima, avremo anche il tempo di integrarlo.",
-        "fr": "Bien sûr, fixons quinze heures. Si le rapport arrive avant, nous aurons aussi le temps de l’intégrer."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "Le passé composé avec avere",
-        "example": "Abbiamo ricevuto tutti i dati.",
-        "explanation": "Le passato prossimo se forme avec avere ou essere au présent et le participe passé. Ricevere donne ricevuto."
-      },
-      {
-        "title": "Le subjonctif après sperare che",
-        "example": "Speriamo che ce lo mandi entro domani.",
-        "explanation": "Sperare che exprime un souhait ou une attente et appelle le subjonctif : mandi."
-      },
-      {
-        "title": "Le futur simple pour une conséquence",
-        "example": "Dovremo modificare alcune diapositive.",
-        "explanation": "Dovremo est le futur de dovere. Il exprime ici une conséquence probable si les données n’arrivent pas."
-      },
-      {
-        "title": "Le conditionnel pour un conseil",
-        "example": "Dovremmo controllare insieme le cifre.",
-        "explanation": "Dovremmo est le conditionnel de dovere et rend le conseil moins catégorique."
-      },
-      {
-        "title": "Le pronom combiné ce lo",
-        "example": "Speriamo che ce lo mandi.",
-        "explanation": "Ce lo remplace « cela à nous ». Les pronoms combinés se placent avant le verbe conjugué."
-      }
-    ],
-    "vocabulary": [
-      {
-        "term": "il rapporto",
-        "meaning": "le rapport",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "le vendite",
-        "meaning": "les ventes",
-        "kind": "nom féminin pluriel"
-      },
-      {
-        "term": "il trimestre",
-        "meaning": "le trimestre",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il responsabile",
-        "meaning": "le responsable",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "la diapositiva",
-        "meaning": "la diapositive",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "la direzione",
-        "meaning": "la direction",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "occuparsi di",
-        "meaning": "s’occuper de",
-        "kind": "verbe pronominal"
-      },
-      {
-        "term": "la versione definitiva",
-        "meaning": "la version définitive",
-        "kind": "expression"
-      },
-      {
-        "term": "la prova generale",
-        "meaning": "la répétition générale",
-        "kind": "expression"
-      },
-      {
-        "term": "integrare",
-        "meaning": "intégrer",
-        "kind": "verbe"
-      }
-    ],
-    "exercises": [
-      {
-        "type": "choice",
-        "question": "Quelle forme exprime un conseil atténué ?",
-        "options": [
-          "dobbiamo",
-          "dovremmo",
-          "dovremo"
-        ],
-        "accepted": [
-          "dovremmo"
-        ],
-        "explanation": "Dovremmo est le conditionnel de dovere."
-      },
-      {
-        "type": "text",
-        "question": "Complétez : « Nous espérons qu’il nous l’envoie » : Speriamo che ce lo ___.",
-        "prompt": "",
-        "accepted": [
-          "mandi"
-        ],
-        "solution": "mandi",
-        "explanation": "mandi"
-      },
-      {
-        "type": "text",
-        "question": "Traduisez « le rapport » en italien.",
-        "prompt": "",
-        "accepted": [
-          "il rapporto"
-        ],
-        "solution": "il rapporto",
-        "explanation": "il rapporto"
-      },
-      {
-        "type": "choice",
-        "question": "Que signifie occuparsi di ?",
-        "options": [
-          "s’occuper de",
-          "se dépêcher",
-          "se souvenir de"
-        ],
-        "accepted": [
-          "s’occuper de"
-        ],
-        "explanation": "Occuparsi di signifie « s’occuper de »."
-      }
-    ]
-  },
-  "3": {
-    "title": "Résoudre un problème de location",
-    "setting": "Un locataire appelle l’agence immobilière à Florence.",
-    "dialogue": [
-      {
-        "speaker": "Andrea",
-        "original": "Buongiorno, chiamo per segnalare un problema nell’appartamento che ho affittato.",
-        "fr": "Bonjour, j’appelle pour signaler un problème dans l’appartement que j’ai loué."
-      },
-      {
-        "speaker": "Agente",
-        "original": "Mi dica pure. Di che cosa si tratta?",
-        "fr": "Je vous écoute. De quoi s’agit-il ?"
-      },
-      {
-        "speaker": "Andrea",
-        "original": "Da ieri sera il riscaldamento non funziona e in casa fa piuttosto freddo.",
-        "fr": "Depuis hier soir, le chauffage ne fonctionne pas et il fait plutôt froid dans l’appartement."
-      },
-      {
-        "speaker": "Agente",
-        "original": "Mi dispiace. Ha già controllato il termostato e l’interruttore generale?",
-        "fr": "Je suis désolée. Avez-vous déjà vérifié le thermostat et l’interrupteur général ?"
-      },
-      {
-        "speaker": "Andrea",
-        "original": "Sì, ho seguito le istruzioni, ma il problema non si è risolto.",
-        "fr": "Oui, j’ai suivi les instructions, mais le problème ne s’est pas résolu."
-      },
-      {
-        "speaker": "Agente",
-        "original": "In tal caso contatteremo il tecnico e le faremo sapere quando potrà passare.",
-        "fr": "Dans ce cas, nous contacterons le technicien et nous vous ferons savoir quand il pourra passer."
-      },
-      {
-        "speaker": "Andrea",
-        "original": "Sarebbe possibile fissare un appuntamento per domani mattina?",
-        "fr": "Serait-il possible de fixer un rendez-vous pour demain matin ?"
-      },
-      {
-        "speaker": "Agente",
-        "original": "Verifico subito la disponibilità. Il tecnico dovrebbe essere libero verso le dieci.",
-        "fr": "Je vérifie tout de suite les disponibilités. Le technicien devrait être libre vers dix heures."
-      },
-      {
-        "speaker": "Andrea",
-        "original": "Va bene. Le chiedo soltanto di avvisarmi se dovesse esserci un ritardo.",
-        "fr": "Très bien. Je vous demande simplement de me prévenir s’il devait y avoir du retard."
-      },
-      {
-        "speaker": "Agente",
-        "original": "Certamente. Le invierò un messaggio appena avrò una conferma.",
-        "fr": "Certainement. Je vous enverrai un message dès que j’aurai une confirmation."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "La proposition relative avec che",
-        "example": "L’appartamento che ho affittato.",
-        "explanation": "Che est un pronom relatif invariable qui reprend un nom et introduit une proposition relative."
-      },
-      {
-        "title": "Exprimer une durée avec da",
-        "example": "Da ieri sera il riscaldamento non funziona.",
-        "explanation": "Da + repère temporel indique depuis quand une situation a commencé et continue dans le présent."
-      },
-      {
-        "title": "Le passé composé pronominal",
-        "example": "Il problema non si è risolto.",
-        "explanation": "Les verbes pronominaux au passato prossimo se conjuguent avec essere ; le participe s’accorde avec le sujet."
-      },
-      {
-        "title": "Le conditionnel de politesse",
-        "example": "Sarebbe possibile fissare un appuntamento?",
-        "explanation": "Sarebbe est le conditionnel de essere. Il permet de formuler une demande polie."
-      },
-      {
-        "title": "Le subjonctif après appena",
-        "example": "Appena avrò una conferma.",
-        "explanation": "Dans une proposition temporelle qui renvoie à une action future, appena peut être suivi du futur simple ; avrò est ici le futur de avere."
-      }
-    ],
-    "vocabulary": [
-      {
-        "term": "segnalare",
-        "meaning": "signaler",
-        "kind": "verbe"
-      },
-      {
-        "term": "l’appartamento",
-        "meaning": "l’appartement",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il riscaldamento",
-        "meaning": "le chauffage",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il termostato",
-        "meaning": "le thermostat",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "l’interruttore",
-        "meaning": "l’interrupteur",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "seguire le istruzioni",
-        "meaning": "suivre les instructions",
-        "kind": "expression"
-      },
-      {
-        "term": "risolversi",
-        "meaning": "se résoudre",
-        "kind": "verbe pronominal"
-      },
-      {
-        "term": "il tecnico",
-        "meaning": "le technicien",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "la disponibilità",
-        "meaning": "la disponibilité",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "un ritardo",
-        "meaning": "un retard",
-        "kind": "nom masculin"
-      }
-    ],
-    "exercises": [
-      {
-        "type": "choice",
-        "question": "Quelle préposition indique depuis quand le chauffage ne fonctionne pas ?",
-        "options": [
-          "da",
-          "per",
-          "fra"
-        ],
-        "accepted": [
-          "da"
-        ],
-        "explanation": "Da indique le point de départ d’une situation toujours en cours."
-      },
-      {
-        "type": "text",
-        "question": "Complétez : « Il problème ne s’est pas résolu » : Il problema non si è ___.",
-        "prompt": "",
-        "accepted": [
-          "risolto"
-        ],
-        "solution": "risolto",
-        "explanation": "risolto"
-      },
-      {
-        "type": "text",
-        "question": "Traduisez « le chauffage » en italien.",
-        "prompt": "",
-        "accepted": [
-          "il riscaldamento"
-        ],
-        "solution": "il riscaldamento",
-        "explanation": "il riscaldamento"
-      },
-      {
-        "type": "choice",
-        "question": "Quelle formule est la plus polie pour demander un rendez-vous ?",
-        "options": [
-          "Fissa un appuntamento!",
-          "Sarebbe possibile fissare un appuntamento?",
-          "Devi fissare un appuntamento."
-        ],
-        "accepted": [
-          "Sarebbe possibile fissare un appuntamento?"
-        ],
-        "explanation": "Le conditionnel rend la demande plus courtoise."
-      }
-    ]
-  },
-  "4": {
-    "title": "Réagir à un retard de train",
-    "setting": "Une voyageuse demande des informations à la gare de Milan.",
-    "dialogue": [
-      {
-        "speaker": "Passeggera",
-        "original": "Scusi, il treno per Torino è in ritardo di quasi un’ora. Sa dirmi perché?",
-        "fr": "Excusez-moi, le train pour Turin a presque une heure de retard. Pouvez-vous me dire pourquoi ?"
-      },
-      {
-        "speaker": "Addetto",
-        "original": "C’è stato un guasto sulla linea e stiamo aspettando l’autorizzazione a ripartire.",
-        "fr": "Il y a eu une panne sur la ligne et nous attendons l’autorisation de repartir."
-      },
-      {
-        "speaker": "Passeggera",
-        "original": "Ho una coincidenza a Torino per Aosta. Temo di perderla.",
-        "fr": "J’ai une correspondance à Turin pour Aoste. J’ai peur de la manquer."
-      },
-      {
-        "speaker": "Addetto",
-        "original": "Capisco. Se perde la coincidenza, potrà prendere il treno successivo senza pagare un altro biglietto.",
-        "fr": "Je comprends. Si vous manquez la correspondance, vous pourrez prendre le train suivant sans payer un autre billet."
-      },
-      {
-        "speaker": "Passeggera",
-        "original": "E se arrivassi a destinazione con più di un’ora di ritardo, avrei diritto a un rimborso?",
-        "fr": "Et si j’arrivais à destination avec plus d’une heure de retard, aurais-je droit à un remboursement ?"
-      },
-      {
-        "speaker": "Addetto",
-        "original": "Dipende dalla durata effettiva del ritardo e dalle condizioni della compagnia ferroviaria.",
-        "fr": "Cela dépend de la durée réelle du retard et des conditions de la compagnie ferroviaire."
-      },
-      {
-        "speaker": "Passeggera",
-        "original": "Dove posso trovare queste informazioni? Sul sito non sono riuscita a capirlo bene.",
-        "fr": "Où puis-je trouver ces informations ? Sur le site, je n’ai pas réussi à bien comprendre."
-      },
-      {
-        "speaker": "Addetto",
-        "original": "Può consultare la sezione dedicata ai rimborsi oppure rivolgersi all’ufficio assistenza.",
-        "fr": "Vous pouvez consulter la rubrique consacrée aux remboursements ou vous adresser au service d’assistance."
-      },
-      {
-        "speaker": "Passeggera",
-        "original": "Grazie. Almeno adesso so come comportarmi se perdo la coincidenza.",
-        "fr": "Merci. Au moins, maintenant je sais comment réagir si je manque la correspondance."
-      },
-      {
-        "speaker": "Addetto",
-        "original": "Mi dispiace per il disagio. Le auguro comunque buon viaggio.",
-        "fr": "Je suis désolé pour ce désagrément. Je vous souhaite malgré tout bon voyage."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "Le passé composé impersonnel avec c’è stato",
-        "example": "C’è stato un guasto sulla linea.",
-        "explanation": "C’è stato est la forme au passé composé de esserci au singulier ; c’è stata s’accorde avec un nom féminin."
-      },
-      {
-        "title": "La condition réelle avec se + présent",
-        "example": "Se perde la coincidenza, potrà prendere il treno successivo.",
-        "explanation": "Dans une condition possible, se est suivi du présent ; la conséquence peut être au futur."
-      },
-      {
-        "title": "L’hypothèse avec le conditionnel",
-        "example": "Avrei diritto a un rimborso?",
-        "explanation": "Avrei est le conditionnel de avere. Il sert à évoquer une situation hypothétique ou à poser une question avec prudence."
-      },
-      {
-        "title": "Exprimer une dépendance avec dipendere da",
-        "example": "Dipende dalla durata effettiva.",
-        "explanation": "Dipendere da signifie « dépendre de ». La préposition da se contracte avec l’article : da + la = dalla."
-      },
-      {
-        "title": "Le passé composé avec riuscire a",
-        "example": "Non sono riuscita a capirlo bene.",
-        "explanation": "Riuscire a signifie « parvenir à ». Au passé composé, il se conjugue avec essere et le participe s’accorde avec le sujet."
-      }
-    ],
-    "vocabulary": [
-      {
-        "term": "il ritardo",
-        "meaning": "le retard",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "il guasto",
-        "meaning": "la panne",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "la linea",
-        "meaning": "la ligne",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "la coincidenza",
-        "meaning": "la correspondance",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "perdere",
-        "meaning": "manquer, perdre",
-        "kind": "verbe"
-      },
-      {
-        "term": "la destinazione",
-        "meaning": "la destination",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "il rimborso",
-        "meaning": "le remboursement",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "la compagnia ferroviaria",
-        "meaning": "la compagnie ferroviaire",
-        "kind": "expression"
-      },
-      {
-        "term": "l’ufficio assistenza",
-        "meaning": "le service d’assistance",
-        "kind": "expression"
-      },
-      {
-        "term": "il disagio",
-        "meaning": "le désagrément",
-        "kind": "nom masculin"
-      }
-    ],
-    "exercises": [
-      {
-        "type": "choice",
-        "question": "Comment dit-on « une correspondance » ?",
-        "options": [
-          "la coincidenza",
-          "il guasto",
-          "il rimborso"
-        ],
-        "accepted": [
-          "la coincidenza"
-        ],
-        "explanation": "La coincidenza est une correspondance."
-      },
-      {
-        "type": "text",
-        "question": "Complétez : « Si vous manquez la correspondance, vous pourrez… » : Se perde la coincidenza, ___ prendere…",
-        "prompt": "",
-        "accepted": [
-          "potrà"
-        ],
-        "solution": "potrà",
-        "explanation": "potrà"
-      },
-      {
-        "type": "text",
-        "question": "Traduisez « le désagrément » en italien.",
-        "prompt": "",
-        "accepted": [
-          "il disagio"
-        ],
-        "solution": "il disagio",
-        "explanation": "il disagio"
-      },
-      {
-        "type": "choice",
-        "question": "Quelle contraction correspond à da + la ?",
-        "options": [
-          "della",
-          "dalla",
-          "alla"
-        ],
-        "accepted": [
-          "dalla"
-        ],
-        "explanation": "Da + la donne dalla."
-      }
-    ]
-  },
-  "5": {
-    "title": "Débattre d’un livre",
-    "setting": "Un club de lecture échange ses impressions après avoir lu un roman italien.",
-    "dialogue": [
-      {
-        "speaker": "Sara",
-        "original": "Hai finito il romanzo di cui parlavamo la settimana scorsa?",
-        "fr": "As-tu terminé le roman dont nous parlions la semaine dernière ?"
-      },
-      {
-        "speaker": "Paolo",
-        "original": "Sì, l’ho letto tutto d’un fiato. All’inizio mi sembrava un po’ lento, ma poi mi ha coinvolto.",
-        "fr": "Oui, je l’ai lu d’une traite. Au début, il me semblait un peu lent, mais ensuite il m’a captivé."
-      },
-      {
-        "speaker": "Sara",
-        "original": "A me è piaciuto soprattutto il modo in cui l’autrice descrive i rapporti familiari.",
-        "fr": "J’ai surtout aimé la manière dont l’autrice décrit les relations familiales."
-      },
-      {
-        "speaker": "Paolo",
-        "original": "Anch’io. I personaggi sono credibili, anche se a volte prendono decisioni difficili da capire.",
-        "fr": "Moi aussi. Les personnages sont crédibles, même s’ils prennent parfois des décisions difficiles à comprendre."
-      },
-      {
-        "speaker": "Sara",
-        "original": "Secondo te il finale è coerente con il resto della storia?",
-        "fr": "Selon toi, la fin est-elle cohérente avec le reste de l’histoire ?"
-      },
-      {
-        "speaker": "Paolo",
-        "original": "Direi di sì, anche se avrei preferito che alcuni aspetti fossero sviluppati meglio.",
-        "fr": "Je dirais que oui, même si j’aurais préféré que certains aspects soient davantage développés."
-      },
-      {
-        "speaker": "Sara",
-        "original": "Forse l’autrice voleva lasciare spazio all’interpretazione del lettore.",
-        "fr": "Peut-être que l’autrice voulait laisser de la place à l’interprétation du lecteur."
-      },
-      {
-        "speaker": "Paolo",
-        "original": "È possibile. In ogni caso, il libro mi ha fatto riflettere su quanto il passato influenzi le nostre scelte.",
-        "fr": "C’est possible. En tout cas, le livre m’a fait réfléchir à quel point le passé influence nos choix."
-      },
-      {
-        "speaker": "Sara",
-        "original": "Dovremmo proporlo anche agli altri membri del gruppo per il prossimo incontro.",
-        "fr": "Nous devrions aussi le proposer aux autres membres du groupe pour la prochaine rencontre."
-      },
-      {
-        "speaker": "Paolo",
-        "original": "Volentieri. Potremmo prepararci qualche domanda per rendere la discussione più interessante.",
-        "fr": "Avec plaisir. Nous pourrions préparer quelques questions pour rendre la discussion plus intéressante."
-      }
-    ],
-    "grammar": [
-      {
-        "title": "Le pronom relatif cui avec une préposition",
-        "example": "Il romanzo di cui parlavamo.",
-        "explanation": "Cui s’emploie après une préposition pour reprendre un antécédent : di cui = « dont / au sujet duquel »."
-      },
-      {
-        "title": "Le passé composé avec le pronom l’",
-        "example": "L’ho letto tutto d’un fiato.",
-        "explanation": "Le pronom direct lo devient l’ devant ho. Le participe passé peut s’accorder avec le COD placé avant : l’ho letta pour un nom féminin."
-      },
-      {
-        "title": "Le subjonctif après préférer que",
-        "example": "Avrei preferito che alcuni aspetti fossero sviluppati meglio.",
-        "explanation": "Preferire che appelle le subjonctif. Fossero est l’imparfait du subjonctif de essere."
-      },
-      {
-        "title": "Exprimer une concession avec anche se",
-        "example": "Anche se a volte prendono decisioni difficili.",
-        "explanation": "Anche se signifie « même si ». Il peut être suivi de l’indicatif pour présenter un fait."
-      },
-      {
-        "title": "Exprimer une conséquence avec far riflettere",
-        "example": "Il libro mi ha fatto riflettere.",
-        "explanation": "Fare + infinitif signifie « faire faire ». Le pronom mi indique la personne qui réfléchit."
-      }
-    ],
-    "vocabulary": [
-      {
-        "term": "il romanzo",
-        "meaning": "le roman",
-        "kind": "nom masculin"
-      },
-      {
-        "term": "tutto d’un fiato",
-        "meaning": "d’une traite",
-        "kind": "expression"
-      },
-      {
-        "term": "coinvolgere",
-        "meaning": "captiver, impliquer",
-        "kind": "verbe"
-      },
-      {
-        "term": "l’autrice",
-        "meaning": "l’autrice",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "il rapporto familiare",
-        "meaning": "la relation familiale",
-        "kind": "expression"
-      },
-      {
-        "term": "credibile",
-        "meaning": "crédible",
-        "kind": "adjectif"
-      },
-      {
-        "term": "coerente",
-        "meaning": "cohérent",
-        "kind": "adjectif"
-      },
-      {
-        "term": "l’interpretazione",
-        "meaning": "l’interprétation",
-        "kind": "nom féminin"
-      },
-      {
-        "term": "riflettere su",
-        "meaning": "réfléchir à",
-        "kind": "verbe"
-      },
-      {
-        "term": "la discussione",
-        "meaning": "la discussion",
-        "kind": "nom féminin"
-      }
-    ],
-    "exercises": [
-      {
-        "type": "choice",
-        "question": "Quelle expression signifie « d’une traite » ?",
-        "options": [
-          "tutto d’un fiato",
-          "a poco a poco",
-          "in ogni caso"
-        ],
-        "accepted": [
-          "tutto d’un fiato"
-        ],
-        "explanation": "Tutto d’un fiato signifie « d’une traite »."
-      },
-      {
-        "type": "text",
-        "question": "Complétez : « le roman dont nous parlions » : il romanzo ___ parlavamo.",
-        "prompt": "",
-        "accepted": [
-          "di cui"
-        ],
-        "solution": "di cui",
-        "explanation": "di cui"
-      },
-      {
-        "type": "text",
-        "question": "Traduisez « crédible » en italien.",
-        "prompt": "",
-        "accepted": [
-          "credibile"
-        ],
-        "solution": "credibile",
-        "explanation": "credibile"
-      },
-      {
-        "type": "choice",
-        "question": "Quelle forme est le subjonctif imparfait de essere à la troisième personne du pluriel ?",
-        "options": [
-          "sono",
-          "fossero",
-          "sarebbero"
-        ],
-        "accepted": [
-          "fossero"
-        ],
-        "explanation": "Fossero est l’imparfait du subjonctif de essere."
-      }
-    ]
+  "B1": {
+    "1": {
+      "title": "Parlare del turismo nella propria città",
+      "setting": "Due amici discutono del turismo a Venezia.",
+      "dialogue": [
+        {
+          "speaker": "Giulia",
+          "original": "Hai visto quanta gente c’era ieri in centro? Non riuscivo nemmeno a camminare.",
+          "fr": "Tu as vu combien de monde il y avait hier dans le centre ? Je n’arrivais même pas à marcher."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Sì, ormai nei fine settimana la città è piena di visitatori, soprattutto vicino a San Marco.",
+          "fr": "Oui, désormais, le week-end, la ville est pleine de visiteurs, surtout près de Saint-Marc."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Il turismo porta lavoro, ma secondo me bisogna trovare un equilibrio.",
+          "fr": "Le tourisme apporte du travail, mais à mon avis il faut trouver un équilibre."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Sono d’accordo. Molti residenti se ne vanno perché gli affitti sono diventati troppo cari.",
+          "fr": "Je suis d’accord. Beaucoup d’habitants s’en vont parce que les loyers sont devenus trop chers."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Inoltre, alcuni negozi di quartiere hanno lasciato il posto a negozi di souvenir.",
+          "fr": "En outre, certains commerces de quartier ont laissé la place à des boutiques de souvenirs."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Il comune sta cercando di limitare i gruppi troppo numerosi e di promuovere itinerari meno conosciuti.",
+          "fr": "La municipalité essaie de limiter les groupes trop nombreux et de promouvoir des itinéraires moins connus."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "È una buona idea, purché i visitatori rispettino anche la vita quotidiana degli abitanti.",
+          "fr": "C’est une bonne idée, à condition que les visiteurs respectent aussi la vie quotidienne des habitants."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Certo. Viaggiare dovrebbe significare conoscere un luogo, non soltanto fotografarlo.",
+          "fr": "Bien sûr. Voyager devrait signifier découvrir un lieu, pas seulement le photographier."
+        },
+        {
+          "speaker": "Giulia",
+          "original": "Potremmo consigliare ai nostri amici di visitare Cannaregio la mattina presto.",
+          "fr": "Nous pourrions conseiller à nos amis de visiter Cannaregio tôt le matin."
+        },
+        {
+          "speaker": "Marco",
+          "original": "Ottimo! Così scopriranno una Venezia più tranquilla e autentica.",
+          "fr": "Excellente idée ! Ainsi, ils découvriront une Venise plus calme et authentique."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "L’imperfetto per descrivere una situazione passata",
+          "example": "Non riuscivo nemmeno a camminare.",
+          "explanation": "L’imperfetto décrit une situation en cours ou un arrière-plan dans le passé. Riuscivo exprime ici une difficulté qui durait."
+        },
+        {
+          "title": "Le présent avec ormai",
+          "example": "Ormai la città è piena di visitatori.",
+          "explanation": "Ormai signifie « désormais / à présent » et souligne un changement devenu habituel ou irréversible."
+        },
+        {
+          "title": "Exprimer une opinion avec secondo me",
+          "example": "Secondo me bisogna trovare un equilibrio.",
+          "explanation": "Secondo me introduit un avis personnel. Bisogna + infinitif exprime une nécessité générale."
+        },
+        {
+          "title": "La condition avec purché + subjonctif",
+          "example": "Purché i visitatori rispettino la vita quotidiana.",
+          "explanation": "Purché signifie « à condition que » et exige le subjonctif présent : rispettino."
+        },
+        {
+          "title": "Le conditionnel pour suggérer",
+          "example": "Potremmo consigliare ai nostri amici…",
+          "explanation": "Potremmo est le conditionnel de potere. Il permet de faire une proposition avec tact."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "il fine settimana",
+          "meaning": "le week-end",
+          "kind": "expression"
+        },
+        {
+          "term": "il visitatore",
+          "meaning": "le visiteur",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il residente",
+          "meaning": "l’habitant, le résident",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "l’affitto",
+          "meaning": "le loyer",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il negozio di quartiere",
+          "meaning": "le commerce de quartier",
+          "kind": "expression"
+        },
+        {
+          "term": "lasciare il posto a",
+          "meaning": "laisser la place à",
+          "kind": "expression"
+        },
+        {
+          "term": "il comune",
+          "meaning": "la municipalité",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "promuovere",
+          "meaning": "promouvoir",
+          "kind": "verbe"
+        },
+        {
+          "term": "purché",
+          "meaning": "à condition que",
+          "kind": "conjonction"
+        },
+        {
+          "term": "autentico",
+          "meaning": "authentique",
+          "kind": "adjectif"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle expression introduit une opinion personnelle ?",
+          "options": [
+            "a causa di",
+            "secondo me",
+            "purché"
+          ],
+          "accepted": [
+            "secondo me"
+          ],
+          "explanation": "Secondo me signifie « selon moi »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « à condition que les visiteurs respectent » : purché i visitatori ___.",
+          "prompt": "",
+          "accepted": [
+            "rispettino"
+          ],
+          "solution": "rispettino",
+          "explanation": "rispettino"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le loyer » en italien.",
+          "prompt": "",
+          "accepted": [
+            "l'affitto",
+            "l’affitto"
+          ],
+          "solution": "l'affitto",
+          "explanation": "l'affitto"
+        },
+        {
+          "type": "choice",
+          "question": "Quel verbe signifie « promouvoir » ?",
+          "options": [
+            "promuovere",
+            "consigliare",
+            "lasciare"
+          ],
+          "accepted": [
+            "promuovere"
+          ],
+          "explanation": "Promuovere signifie « promouvoir »."
+        }
+      ]
+    },
+    "2": {
+      "title": "Préparer une réunion de travail",
+      "setting": "Une équipe prépare la présentation d’un projet à Bologne.",
+      "dialogue": [
+        {
+          "speaker": "Elena",
+          "original": "Abbiamo ricevuto tutti i dati dal cliente oppure manca ancora qualcosa?",
+          "fr": "Avons-nous reçu toutes les données du client ou manque-t-il encore quelque chose ?"
+        },
+        {
+          "speaker": "Luca",
+          "original": "Manca il rapporto sulle vendite dell’ultimo trimestre. Ho già scritto al responsabile.",
+          "fr": "Il manque le rapport sur les ventes du dernier trimestre. J’ai déjà écrit au responsable."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Speriamo che ce lo mandi entro domani, altrimenti dovremo modificare alcune diapositive.",
+          "fr": "Espérons qu’il nous l’envoie d’ici demain, sinon nous devrons modifier quelques diapositives."
+        },
+        {
+          "speaker": "Luca",
+          "original": "Gli ho spiegato che la riunione con la direzione è stata anticipata a venerdì.",
+          "fr": "Je lui ai expliqué que la réunion avec la direction avait été avancée à vendredi."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Allora conviene dividere il lavoro. Io posso occuparmi della parte finanziaria.",
+          "fr": "Alors, mieux vaut répartir le travail. Je peux m’occuper de la partie financière."
+        },
+        {
+          "speaker": "Luca",
+          "original": "Perfetto. Mi occuperò io dei risultati e preparerò anche una breve introduzione.",
+          "fr": "Parfait. Je m’occuperai des résultats et je préparerai aussi une courte introduction."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Prima di inviare la versione definitiva, dovremmo controllare insieme le cifre.",
+          "fr": "Avant d’envoyer la version définitive, nous devrions vérifier les chiffres ensemble."
+        },
+        {
+          "speaker": "Luca",
+          "original": "Hai ragione. Non vorrei che ci fosse qualche errore proprio nella presentazione finale.",
+          "fr": "Tu as raison. Je ne voudrais pas qu’il y ait une erreur justement dans la présentation finale."
+        },
+        {
+          "speaker": "Elena",
+          "original": "Possiamo incontrarci domani pomeriggio per fare una prova generale?",
+          "fr": "Pouvons-nous nous retrouver demain après-midi pour faire une répétition générale ?"
+        },
+        {
+          "speaker": "Luca",
+          "original": "Certo, fissiamo alle quindici. Se il rapporto arriva prima, avremo anche il tempo di integrarlo.",
+          "fr": "Bien sûr, fixons quinze heures. Si le rapport arrive avant, nous aurons aussi le temps de l’intégrer."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le passé composé avec avere",
+          "example": "Abbiamo ricevuto tutti i dati.",
+          "explanation": "Le passato prossimo se forme avec avere ou essere au présent et le participe passé. Ricevere donne ricevuto."
+        },
+        {
+          "title": "Le subjonctif après sperare che",
+          "example": "Speriamo che ce lo mandi entro domani.",
+          "explanation": "Sperare che exprime un souhait ou une attente et appelle le subjonctif : mandi."
+        },
+        {
+          "title": "Le futur simple pour une conséquence",
+          "example": "Dovremo modificare alcune diapositive.",
+          "explanation": "Dovremo est le futur de dovere. Il exprime ici une conséquence probable si les données n’arrivent pas."
+        },
+        {
+          "title": "Le conditionnel pour un conseil",
+          "example": "Dovremmo controllare insieme le cifre.",
+          "explanation": "Dovremmo est le conditionnel de dovere et rend le conseil moins catégorique."
+        },
+        {
+          "title": "Le pronom combiné ce lo",
+          "example": "Speriamo che ce lo mandi.",
+          "explanation": "Ce lo remplace « cela à nous ». Les pronoms combinés se placent avant le verbe conjugué."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "il rapporto",
+          "meaning": "le rapport",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "le vendite",
+          "meaning": "les ventes",
+          "kind": "nom féminin pluriel"
+        },
+        {
+          "term": "il trimestre",
+          "meaning": "le trimestre",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il responsabile",
+          "meaning": "le responsable",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la diapositiva",
+          "meaning": "la diapositive",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "la direzione",
+          "meaning": "la direction",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "occuparsi di",
+          "meaning": "s’occuper de",
+          "kind": "verbe pronominal"
+        },
+        {
+          "term": "la versione definitiva",
+          "meaning": "la version définitive",
+          "kind": "expression"
+        },
+        {
+          "term": "la prova generale",
+          "meaning": "la répétition générale",
+          "kind": "expression"
+        },
+        {
+          "term": "integrare",
+          "meaning": "intégrer",
+          "kind": "verbe"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle forme exprime un conseil atténué ?",
+          "options": [
+            "dobbiamo",
+            "dovremmo",
+            "dovremo"
+          ],
+          "accepted": [
+            "dovremmo"
+          ],
+          "explanation": "Dovremmo est le conditionnel de dovere."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Nous espérons qu’il nous l’envoie » : Speriamo che ce lo ___.",
+          "prompt": "",
+          "accepted": [
+            "mandi"
+          ],
+          "solution": "mandi",
+          "explanation": "mandi"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le rapport » en italien.",
+          "prompt": "",
+          "accepted": [
+            "il rapporto"
+          ],
+          "solution": "il rapporto",
+          "explanation": "il rapporto"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie occuparsi di ?",
+          "options": [
+            "s’occuper de",
+            "se dépêcher",
+            "se souvenir de"
+          ],
+          "accepted": [
+            "s’occuper de"
+          ],
+          "explanation": "Occuparsi di signifie « s’occuper de »."
+        }
+      ]
+    },
+    "3": {
+      "title": "Résoudre un problème de location",
+      "setting": "Un locataire appelle l’agence immobilière à Florence.",
+      "dialogue": [
+        {
+          "speaker": "Andrea",
+          "original": "Buongiorno, chiamo per segnalare un problema nell’appartamento che ho affittato.",
+          "fr": "Bonjour, j’appelle pour signaler un problème dans l’appartement que j’ai loué."
+        },
+        {
+          "speaker": "Agente",
+          "original": "Mi dica pure. Di che cosa si tratta?",
+          "fr": "Je vous écoute. De quoi s’agit-il ?"
+        },
+        {
+          "speaker": "Andrea",
+          "original": "Da ieri sera il riscaldamento non funziona e in casa fa piuttosto freddo.",
+          "fr": "Depuis hier soir, le chauffage ne fonctionne pas et il fait plutôt froid dans l’appartement."
+        },
+        {
+          "speaker": "Agente",
+          "original": "Mi dispiace. Ha già controllato il termostato e l’interruttore generale?",
+          "fr": "Je suis désolée. Avez-vous déjà vérifié le thermostat et l’interrupteur général ?"
+        },
+        {
+          "speaker": "Andrea",
+          "original": "Sì, ho seguito le istruzioni, ma il problema non si è risolto.",
+          "fr": "Oui, j’ai suivi les instructions, mais le problème ne s’est pas résolu."
+        },
+        {
+          "speaker": "Agente",
+          "original": "In tal caso contatteremo il tecnico e le faremo sapere quando potrà passare.",
+          "fr": "Dans ce cas, nous contacterons le technicien et nous vous ferons savoir quand il pourra passer."
+        },
+        {
+          "speaker": "Andrea",
+          "original": "Sarebbe possibile fissare un appuntamento per domani mattina?",
+          "fr": "Serait-il possible de fixer un rendez-vous pour demain matin ?"
+        },
+        {
+          "speaker": "Agente",
+          "original": "Verifico subito la disponibilità. Il tecnico dovrebbe essere libero verso le dieci.",
+          "fr": "Je vérifie tout de suite les disponibilités. Le technicien devrait être libre vers dix heures."
+        },
+        {
+          "speaker": "Andrea",
+          "original": "Va bene. Le chiedo soltanto di avvisarmi se dovesse esserci un ritardo.",
+          "fr": "Très bien. Je vous demande simplement de me prévenir s’il devait y avoir du retard."
+        },
+        {
+          "speaker": "Agente",
+          "original": "Certamente. Le invierò un messaggio appena avrò una conferma.",
+          "fr": "Certainement. Je vous enverrai un message dès que j’aurai une confirmation."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "La proposition relative avec che",
+          "example": "L’appartamento che ho affittato.",
+          "explanation": "Che est un pronom relatif invariable qui reprend un nom et introduit une proposition relative."
+        },
+        {
+          "title": "Exprimer une durée avec da",
+          "example": "Da ieri sera il riscaldamento non funziona.",
+          "explanation": "Da + repère temporel indique depuis quand une situation a commencé et continue dans le présent."
+        },
+        {
+          "title": "Le passé composé pronominal",
+          "example": "Il problema non si è risolto.",
+          "explanation": "Les verbes pronominaux au passato prossimo se conjuguent avec essere ; le participe s’accorde avec le sujet."
+        },
+        {
+          "title": "Le conditionnel de politesse",
+          "example": "Sarebbe possibile fissare un appuntamento?",
+          "explanation": "Sarebbe est le conditionnel de essere. Il permet de formuler une demande polie."
+        },
+        {
+          "title": "Le subjonctif après appena",
+          "example": "Appena avrò una conferma.",
+          "explanation": "Dans une proposition temporelle qui renvoie à une action future, appena peut être suivi du futur simple ; avrò est ici le futur de avere."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "segnalare",
+          "meaning": "signaler",
+          "kind": "verbe"
+        },
+        {
+          "term": "l’appartamento",
+          "meaning": "l’appartement",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il riscaldamento",
+          "meaning": "le chauffage",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il termostato",
+          "meaning": "le thermostat",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "l’interruttore",
+          "meaning": "l’interrupteur",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "seguire le istruzioni",
+          "meaning": "suivre les instructions",
+          "kind": "expression"
+        },
+        {
+          "term": "risolversi",
+          "meaning": "se résoudre",
+          "kind": "verbe pronominal"
+        },
+        {
+          "term": "il tecnico",
+          "meaning": "le technicien",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la disponibilità",
+          "meaning": "la disponibilité",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "un ritardo",
+          "meaning": "un retard",
+          "kind": "nom masculin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle préposition indique depuis quand le chauffage ne fonctionne pas ?",
+          "options": [
+            "da",
+            "per",
+            "fra"
+          ],
+          "accepted": [
+            "da"
+          ],
+          "explanation": "Da indique le point de départ d’une situation toujours en cours."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Il problème ne s’est pas résolu » : Il problema non si è ___.",
+          "prompt": "",
+          "accepted": [
+            "risolto"
+          ],
+          "solution": "risolto",
+          "explanation": "risolto"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le chauffage » en italien.",
+          "prompt": "",
+          "accepted": [
+            "il riscaldamento"
+          ],
+          "solution": "il riscaldamento",
+          "explanation": "il riscaldamento"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle formule est la plus polie pour demander un rendez-vous ?",
+          "options": [
+            "Fissa un appuntamento!",
+            "Sarebbe possibile fissare un appuntamento?",
+            "Devi fissare un appuntamento."
+          ],
+          "accepted": [
+            "Sarebbe possibile fissare un appuntamento?"
+          ],
+          "explanation": "Le conditionnel rend la demande plus courtoise."
+        }
+      ]
+    },
+    "4": {
+      "title": "Réagir à un retard de train",
+      "setting": "Une voyageuse demande des informations à la gare de Milan.",
+      "dialogue": [
+        {
+          "speaker": "Passeggera",
+          "original": "Scusi, il treno per Torino è in ritardo di quasi un’ora. Sa dirmi perché?",
+          "fr": "Excusez-moi, le train pour Turin a presque une heure de retard. Pouvez-vous me dire pourquoi ?"
+        },
+        {
+          "speaker": "Addetto",
+          "original": "C’è stato un guasto sulla linea e stiamo aspettando l’autorizzazione a ripartire.",
+          "fr": "Il y a eu une panne sur la ligne et nous attendons l’autorisation de repartir."
+        },
+        {
+          "speaker": "Passeggera",
+          "original": "Ho una coincidenza a Torino per Aosta. Temo di perderla.",
+          "fr": "J’ai une correspondance à Turin pour Aoste. J’ai peur de la manquer."
+        },
+        {
+          "speaker": "Addetto",
+          "original": "Capisco. Se perde la coincidenza, potrà prendere il treno successivo senza pagare un altro biglietto.",
+          "fr": "Je comprends. Si vous manquez la correspondance, vous pourrez prendre le train suivant sans payer un autre billet."
+        },
+        {
+          "speaker": "Passeggera",
+          "original": "E se arrivassi a destinazione con più di un’ora di ritardo, avrei diritto a un rimborso?",
+          "fr": "Et si j’arrivais à destination avec plus d’une heure de retard, aurais-je droit à un remboursement ?"
+        },
+        {
+          "speaker": "Addetto",
+          "original": "Dipende dalla durata effettiva del ritardo e dalle condizioni della compagnia ferroviaria.",
+          "fr": "Cela dépend de la durée réelle du retard et des conditions de la compagnie ferroviaire."
+        },
+        {
+          "speaker": "Passeggera",
+          "original": "Dove posso trovare queste informazioni? Sul sito non sono riuscita a capirlo bene.",
+          "fr": "Où puis-je trouver ces informations ? Sur le site, je n’ai pas réussi à bien comprendre."
+        },
+        {
+          "speaker": "Addetto",
+          "original": "Può consultare la sezione dedicata ai rimborsi oppure rivolgersi all’ufficio assistenza.",
+          "fr": "Vous pouvez consulter la rubrique consacrée aux remboursements ou vous adresser au service d’assistance."
+        },
+        {
+          "speaker": "Passeggera",
+          "original": "Grazie. Almeno adesso so come comportarmi se perdo la coincidenza.",
+          "fr": "Merci. Au moins, maintenant je sais comment réagir si je manque la correspondance."
+        },
+        {
+          "speaker": "Addetto",
+          "original": "Mi dispiace per il disagio. Le auguro comunque buon viaggio.",
+          "fr": "Je suis désolé pour ce désagrément. Je vous souhaite malgré tout bon voyage."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le passé composé impersonnel avec c’è stato",
+          "example": "C’è stato un guasto sulla linea.",
+          "explanation": "C’è stato est la forme au passé composé de esserci au singulier ; c’è stata s’accorde avec un nom féminin."
+        },
+        {
+          "title": "La condition réelle avec se + présent",
+          "example": "Se perde la coincidenza, potrà prendere il treno successivo.",
+          "explanation": "Dans une condition possible, se est suivi du présent ; la conséquence peut être au futur."
+        },
+        {
+          "title": "L’hypothèse avec le conditionnel",
+          "example": "Avrei diritto a un rimborso?",
+          "explanation": "Avrei est le conditionnel de avere. Il sert à évoquer une situation hypothétique ou à poser une question avec prudence."
+        },
+        {
+          "title": "Exprimer une dépendance avec dipendere da",
+          "example": "Dipende dalla durata effettiva.",
+          "explanation": "Dipendere da signifie « dépendre de ». La préposition da se contracte avec l’article : da + la = dalla."
+        },
+        {
+          "title": "Le passé composé avec riuscire a",
+          "example": "Non sono riuscita a capirlo bene.",
+          "explanation": "Riuscire a signifie « parvenir à ». Au passé composé, il se conjugue avec essere et le participe s’accorde avec le sujet."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "il ritardo",
+          "meaning": "le retard",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "il guasto",
+          "meaning": "la panne",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la linea",
+          "meaning": "la ligne",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "la coincidenza",
+          "meaning": "la correspondance",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "perdere",
+          "meaning": "manquer, perdre",
+          "kind": "verbe"
+        },
+        {
+          "term": "la destinazione",
+          "meaning": "la destination",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "il rimborso",
+          "meaning": "le remboursement",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "la compagnia ferroviaria",
+          "meaning": "la compagnie ferroviaire",
+          "kind": "expression"
+        },
+        {
+          "term": "l’ufficio assistenza",
+          "meaning": "le service d’assistance",
+          "kind": "expression"
+        },
+        {
+          "term": "il disagio",
+          "meaning": "le désagrément",
+          "kind": "nom masculin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment dit-on « une correspondance » ?",
+          "options": [
+            "la coincidenza",
+            "il guasto",
+            "il rimborso"
+          ],
+          "accepted": [
+            "la coincidenza"
+          ],
+          "explanation": "La coincidenza est une correspondance."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Si vous manquez la correspondance, vous pourrez… » : Se perde la coincidenza, ___ prendere…",
+          "prompt": "",
+          "accepted": [
+            "potrà"
+          ],
+          "solution": "potrà",
+          "explanation": "potrà"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « le désagrément » en italien.",
+          "prompt": "",
+          "accepted": [
+            "il disagio"
+          ],
+          "solution": "il disagio",
+          "explanation": "il disagio"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle contraction correspond à da + la ?",
+          "options": [
+            "della",
+            "dalla",
+            "alla"
+          ],
+          "accepted": [
+            "dalla"
+          ],
+          "explanation": "Da + la donne dalla."
+        }
+      ]
+    },
+    "5": {
+      "title": "Débattre d’un livre",
+      "setting": "Un club de lecture échange ses impressions après avoir lu un roman italien.",
+      "dialogue": [
+        {
+          "speaker": "Sara",
+          "original": "Hai finito il romanzo di cui parlavamo la settimana scorsa?",
+          "fr": "As-tu terminé le roman dont nous parlions la semaine dernière ?"
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Sì, l’ho letto tutto d’un fiato. All’inizio mi sembrava un po’ lento, ma poi mi ha coinvolto.",
+          "fr": "Oui, je l’ai lu d’une traite. Au début, il me semblait un peu lent, mais ensuite il m’a captivé."
+        },
+        {
+          "speaker": "Sara",
+          "original": "A me è piaciuto soprattutto il modo in cui l’autrice descrive i rapporti familiari.",
+          "fr": "J’ai surtout aimé la manière dont l’autrice décrit les relations familiales."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Anch’io. I personaggi sono credibili, anche se a volte prendono decisioni difficili da capire.",
+          "fr": "Moi aussi. Les personnages sont crédibles, même s’ils prennent parfois des décisions difficiles à comprendre."
+        },
+        {
+          "speaker": "Sara",
+          "original": "Secondo te il finale è coerente con il resto della storia?",
+          "fr": "Selon toi, la fin est-elle cohérente avec le reste de l’histoire ?"
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Direi di sì, anche se avrei preferito che alcuni aspetti fossero sviluppati meglio.",
+          "fr": "Je dirais que oui, même si j’aurais préféré que certains aspects soient davantage développés."
+        },
+        {
+          "speaker": "Sara",
+          "original": "Forse l’autrice voleva lasciare spazio all’interpretazione del lettore.",
+          "fr": "Peut-être que l’autrice voulait laisser de la place à l’interprétation du lecteur."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "È possibile. In ogni caso, il libro mi ha fatto riflettere su quanto il passato influenzi le nostre scelte.",
+          "fr": "C’est possible. En tout cas, le livre m’a fait réfléchir à quel point le passé influence nos choix."
+        },
+        {
+          "speaker": "Sara",
+          "original": "Dovremmo proporlo anche agli altri membri del gruppo per il prossimo incontro.",
+          "fr": "Nous devrions aussi le proposer aux autres membres du groupe pour la prochaine rencontre."
+        },
+        {
+          "speaker": "Paolo",
+          "original": "Volentieri. Potremmo prepararci qualche domanda per rendere la discussione più interessante.",
+          "fr": "Avec plaisir. Nous pourrions préparer quelques questions pour rendre la discussion plus intéressante."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Le pronom relatif cui avec une préposition",
+          "example": "Il romanzo di cui parlavamo.",
+          "explanation": "Cui s’emploie après une préposition pour reprendre un antécédent : di cui = « dont / au sujet duquel »."
+        },
+        {
+          "title": "Le passé composé avec le pronom l’",
+          "example": "L’ho letto tutto d’un fiato.",
+          "explanation": "Le pronom direct lo devient l’ devant ho. Le participe passé peut s’accorder avec le COD placé avant : l’ho letta pour un nom féminin."
+        },
+        {
+          "title": "Le subjonctif après préférer que",
+          "example": "Avrei preferito che alcuni aspetti fossero sviluppati meglio.",
+          "explanation": "Preferire che appelle le subjonctif. Fossero est l’imparfait du subjonctif de essere."
+        },
+        {
+          "title": "Exprimer une concession avec anche se",
+          "example": "Anche se a volte prendono decisioni difficili.",
+          "explanation": "Anche se signifie « même si ». Il peut être suivi de l’indicatif pour présenter un fait."
+        },
+        {
+          "title": "Exprimer une conséquence avec far riflettere",
+          "example": "Il libro mi ha fatto riflettere.",
+          "explanation": "Fare + infinitif signifie « faire faire ». Le pronom mi indique la personne qui réfléchit."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "il romanzo",
+          "meaning": "le roman",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "tutto d’un fiato",
+          "meaning": "d’une traite",
+          "kind": "expression"
+        },
+        {
+          "term": "coinvolgere",
+          "meaning": "captiver, impliquer",
+          "kind": "verbe"
+        },
+        {
+          "term": "l’autrice",
+          "meaning": "l’autrice",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "il rapporto familiare",
+          "meaning": "la relation familiale",
+          "kind": "expression"
+        },
+        {
+          "term": "credibile",
+          "meaning": "crédible",
+          "kind": "adjectif"
+        },
+        {
+          "term": "coerente",
+          "meaning": "cohérent",
+          "kind": "adjectif"
+        },
+        {
+          "term": "l’interpretazione",
+          "meaning": "l’interprétation",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "riflettere su",
+          "meaning": "réfléchir à",
+          "kind": "verbe"
+        },
+        {
+          "term": "la discussione",
+          "meaning": "la discussion",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « d’une traite » ?",
+          "options": [
+            "tutto d’un fiato",
+            "a poco a poco",
+            "in ogni caso"
+          ],
+          "accepted": [
+            "tutto d’un fiato"
+          ],
+          "explanation": "Tutto d’un fiato signifie « d’une traite »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « le roman dont nous parlions » : il romanzo ___ parlavamo.",
+          "prompt": "Il romanzo ___ parlavamo.",
+          "accepted": [
+            "di cui"
+          ],
+          "solution": "di cui",
+          "explanation": "di cui"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « crédible » en italien.",
+          "prompt": "",
+          "accepted": [
+            "credibile"
+          ],
+          "solution": "credibile",
+          "explanation": "credibile"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle forme est le subjonctif imparfait de essere à la troisième personne du pluriel ?",
+          "options": [
+            "sono",
+            "fossero",
+            "sarebbero"
+          ],
+          "accepted": [
+            "fossero"
+          ],
+          "explanation": "Fossero est l’imparfait du subjonctif de essere."
+        }
+      ]
+    }
   }
-}
 }
   dutch: {
    A1: {
