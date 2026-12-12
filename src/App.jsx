@@ -16,6 +16,7 @@ const languageVideoResources = {
  chinese:{label:'Cours de chinois · YouTube',url:'https://www.youtube.com/watch?v=bsxrsBs1Y3U'},
  armenian:{label:'Rafael Yan · YouTube',url:'https://www.youtube.com/@RafaelYanYoutube/videos'},
  hebrew:{label:'Hébreu avec Dan · YouTube',url:'https://www.youtube.com/@HebreuavecDan/featured'},
+ italian:{label:'Easy Italian · YouTube',url:'https://www.youtube.com/@EasyItalian'},
  pashto:{label:'Apprendre le pachto · YouTube',url:'https://www.youtube.com/@Apprendrelefran%C3%A7aisavecKhan'}
 };
 const googleLanguageCodes = {
