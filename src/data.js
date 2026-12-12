@@ -9300,13 +9300,7 @@ export const lessonContent = {
            "original": "בְּדִיּוּק. בְּלִי מְדִידָה עֲקֵבָה, קָשֶׁה לָדַעַת אִם הַשִּׁנּוּי מַחֲזִיק מַעֲמָד.",
            "latin": "Be-diyuk. Bli medida ak eva, kashe lada'at im ha-shinui makhazik ma'amad.",
            "fr": "Exactement. Sans mesure régulière, il est difficile de savoir si le changement tient dans la durée."
-         },
-         {
-           "speaker": "חֲבֶרֶת הַוַּעֲדָה",
-           "original": "אֲנִי מַצִּיעָה לְהָבִיא אֶת הַמַּמְצָאִים לִפְנֵי הַמֶּמְשָׁלָה הַמְּקוֹמִית.",
-           "latin": "Ani metsi'a lehavi et ha-mimtsa'im lifnei ha-memshala ha-mekomit.",
-           "fr": "Je propose de présenter les conclusions aux autorités locales."
-         }
+         },}
        ],
        "grammar": [
          {
