@@ -7,10 +7,12 @@ import { japaneseLessons } from './japanese';
 import { japaneseA1Lessons } from './japanese-a1';
 import { russianLessons } from './russian';
 import { russianA1Lessons } from './russian-a1';
+import { wolofLessons } from './wolof';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
 lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons };
+lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -85,7 +87,7 @@ export default function App(){
     <div className="side-heading"><span>VOTRE PARCOURS</span><span className="tiny-compass">✥</span></div>
     <label htmlFor="language">Langue</label>
     <select id="language" value={languageId} onChange={e=>changeLanguage(e.target.value)}>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select>
-    <div className="native-name">{language.native}</div>
+    <div className="native-name">{language.native}{languageId==='wolof'?' 🇸🇳':''}</div>
     <label htmlFor="level">Niveau</label>
     <select id="level" value={level} onChange={e=>{setLevel(e.target.value);setLesson(1);resetExercises()}}>{language.levels.map(l=><option key={l}>{l}</option>)}</select>
     <label htmlFor="lesson">Leçon</label>
