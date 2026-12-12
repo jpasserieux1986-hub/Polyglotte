@@ -237,6 +237,215 @@ export const lessonContent = {
     ]
    }
   }
+  ,
+  B1: {
+   1: {
+    title:'Ein Vorstellungsgespräch führen',
+    setting:'Entretien pour un poste dans une entreprise de services à Cologne',
+    dialogue:[
+     {speaker:'Die Personalverantwortliche',original:'Schön, dass Sie heute Zeit für das Gespräch gefunden haben. Können Sie kurz etwas über Ihren beruflichen Werdegang erzählen?',fr:'Nous sommes ravis que vous ayez trouvé le temps de venir aujourd’hui. Pouvez-vous nous parler brièvement de votre parcours professionnel ?'},
+     {speaker:'Der Bewerber',original:'Gerne. Nach meiner Ausbildung habe ich drei Jahre im Kundenservice gearbeitet und danach ein kleines Team geleitet.',fr:'Avec plaisir. Après ma formation, j’ai travaillé trois ans au service clientèle, puis j’ai dirigé une petite équipe.'},
+     {speaker:'Die Personalverantwortliche',original:'Was hat Sie dazu bewogen, sich gerade bei unserem Unternehmen zu bewerben?',fr:'Qu’est-ce qui vous a poussé à postuler précisément dans notre entreprise ?'},
+     {speaker:'Der Bewerber',original:'Mich interessiert besonders, dass Sie Weiterbildung fördern und Ihren Mitarbeitenden Verantwortung übertragen.',fr:'Ce qui m’intéresse particulièrement, c’est que vous encouragez la formation continue et confiez des responsabilités à vos employés.'},
+     {speaker:'Die Personalverantwortliche',original:'Wie gehen Sie damit um, wenn mehrere Aufgaben gleichzeitig erledigt werden müssen?',fr:'Comment gérez-vous les situations où plusieurs tâches doivent être effectuées en même temps ?'},
+     {speaker:'Der Bewerber',original:'Zuerst kläre ich, was dringend ist. Falls nötig, bespreche ich die Prioritäten mit meiner Vorgesetzten.',fr:'Je commence par déterminer ce qui est urgent. Si nécessaire, je discute des priorités avec ma supérieure.'},
+     {speaker:'Die Personalverantwortliche',original:'Können Sie auch ein Beispiel für eine schwierige Situation nennen, die Sie gelöst haben?',fr:'Pouvez-vous également donner un exemple de situation difficile que vous avez résolue ?'},
+     {speaker:'Der Bewerber',original:'Ein Kunde war unzufrieden, obwohl wir die vereinbarte Leistung erbracht hatten. Ich habe mir seine Kritik angehört und eine zusätzliche Lösung vorgeschlagen.',fr:'Un client était mécontent alors que nous avions fourni la prestation convenue. J’ai écouté ses critiques et proposé une solution complémentaire.'},
+     {speaker:'Die Personalverantwortliche',original:'Das klingt interessant. Haben Sie noch Fragen zu der Stelle oder zum Team?',fr:'C’est intéressant. Avez-vous encore des questions sur le poste ou sur l’équipe ?'},
+     {speaker:'Der Bewerber',original:'Ja, mich würde interessieren, wie die Einarbeitung organisiert ist und wann Sie eine Entscheidung treffen möchten.',fr:'Oui, j’aimerais savoir comment est organisée la période d’intégration et quand vous souhaiteriez prendre une décision.'}
+    ],
+    grammar:[
+     {title:'Exprimer une concession avec obwohl',example:'Obwohl der Kunde unzufrieden war, blieb ich ruhig.',explanation:'Obwohl introduit une subordonnée concessive. Le verbe conjugué se place à la fin de cette subordonnée.'},
+     {title:'Exprimer une hypothèse avec falls',example:'Falls nötig, bespreche ich die Prioritäten.',explanation:'Falls signifie « au cas où / si ». La subordonnée peut être placée en tête ; le verbe conjugué vient alors à la fin.'},
+     {title:'Construire une proposition relative au nominatif',example:'Ein Team, das gut zusammenarbeitet, ...',explanation:'Das reprend un nom neutre et introduit une relative. Le verbe conjugué de la relative se place à la fin.'},
+     {title:'Exprimer une action antérieure au passé composé',example:'Ich habe drei Jahre gearbeitet.',explanation:'Le Perfekt se forme avec haben ou sein + participe passé. Le participe se place à la fin de la proposition.'},
+     {title:'Demander poliment avec würde gern',example:'Mich würde interessieren, ...',explanation:'Le Konjunktiv II de werden (würde) permet de formuler une question ou un intérêt avec davantage de distance et de politesse.'}
+    ],
+    vocabulary:[
+     {term:'der Werdegang',meaning:'le parcours professionnel',kind:'Nom masculin · Pluriel : die Werdegänge'},
+     {term:'die Ausbildung',meaning:'la formation professionnelle',kind:'Nom féminin · Pluriel : die Ausbildungen'},
+     {term:'der Kundenservice',meaning:'le service clientèle',kind:'Nom masculin'},
+     {term:'die Verantwortung',meaning:'la responsabilité',kind:'Nom féminin'},
+     {term:'die Weiterbildung',meaning:'la formation continue',kind:'Nom féminin · Pluriel : die Weiterbildungen'},
+     {term:'die Aufgabe',meaning:'la tâche',kind:'Nom féminin · Pluriel : die Aufgaben'},
+     {term:'die Priorität',meaning:'la priorité',kind:'Nom féminin · Pluriel : die Prioritäten'},
+     {term:'die Vorgesetzte',meaning:'la supérieure hiérarchique',kind:'Nom féminin'},
+     {term:'die Kritik',meaning:'la critique',kind:'Nom féminin'},
+     {term:'die Einarbeitung',meaning:'la période d’intégration',kind:'Nom féminin'}
+    ],
+    exercises:[
+     {type:'choice',question:'Où se place le verbe conjugué après obwohl ?',options:['Au début','À la fin de la subordonnée','En deuxième position'],accepted:['À la fin de la subordonnée'],explanation:'Obwohl introduit une subordonnée, dont le verbe conjugué va à la fin.'},
+     {type:'text',question:'Complétez : « Au cas où ce serait nécessaire… »',prompt:'Falls ___, bespreche ich es.',accepted:['nötig'],solution:'nötig',explanation:'Falls nötig est une formule elliptique courante : « si nécessaire ».'},
+     {type:'text',question:'Transformez en relative : « ein Team; es arbeitet gut zusammen »',prompt:'Ein Team, ___ gut zusammenarbeitet, ...',accepted:['das'],solution:'das',explanation:'Das reprend Team, nom neutre singulier.'},
+     {type:'choice',question:'Quel auxiliaire est utilisé dans « Ich habe gearbeitet » ?',options:['sein','haben','werden'],accepted:['haben'],explanation:'Arbeiten forme le Perfekt avec haben.'}
+    ]
+   },
+   2: {
+    title:'Eine Reparatur in der Wohnung verlangen',
+    setting:'Échange avec le propriétaire après une fuite d’eau',
+    dialogue:[
+     {speaker:'Die Mieterin',original:'Guten Tag, ich rufe an, weil es seit gestern unter der Küchenspüle tropft.',fr:'Bonjour, je vous appelle parce que cela fuit sous l’évier de la cuisine depuis hier.'},
+     {speaker:'Der Vermieter',original:'Haben Sie schon versucht, das Wasser abzustellen?',fr:'Avez-vous déjà essayé de couper l’eau ?'},
+     {speaker:'Die Mieterin',original:'Ja, ich habe das Ventil zugedreht, aber die Stelle ist immer noch feucht.',fr:'Oui, j’ai fermé la vanne, mais l’endroit est toujours humide.'},
+     {speaker:'Der Vermieter',original:'Dann muss sich das wahrscheinlich ein Installateur ansehen.',fr:'Dans ce cas, un plombier doit probablement venir examiner cela.'},
+     {speaker:'Die Mieterin',original:'Könnten Sie bitte jemanden beauftragen? Ich möchte vermeiden, dass der Schaden größer wird.',fr:'Pourriez-vous faire intervenir quelqu’un, s’il vous plaît ? Je voudrais éviter que les dégâts s’aggravent.'},
+     {speaker:'Der Vermieter',original:'Natürlich. Ich werde heute noch bei einer Sanitärfirma anrufen.',fr:'Bien sûr. Je vais appeler une entreprise de plomberie aujourd’hui même.'},
+     {speaker:'Die Mieterin',original:'Wissen Sie schon, wann der Handwerker kommen kann? Ich muss meine Arbeitszeit planen.',fr:'Savez-vous déjà quand l’artisan pourra venir ? Je dois organiser mes horaires de travail.'},
+     {speaker:'Der Vermieter',original:'Er hat morgen Vormittag Zeit. Wäre zwischen neun und elf Uhr für Sie möglich?',fr:'Il est disponible demain matin. Serait-ce possible pour vous entre neuf et onze heures ?'},
+     {speaker:'Die Mieterin',original:'Ja, das passt. Bitte sagen Sie ihm, dass er vorher kurz klingeln soll.',fr:'Oui, cela me convient. Dites-lui, s’il vous plaît, de sonner brièvement avant.'},
+     {speaker:'Der Vermieter',original:'Mache ich. Danke, dass Sie mich sofort informiert haben.',fr:'Je le ferai. Merci de m’avoir informé immédiatement.'}
+    ],
+    grammar:[
+     {title:'Justifier avec weil',example:'Ich rufe an, weil es tropft.',explanation:'Weil introduit une cause. Le verbe conjugué se place à la fin de la subordonnée.'},
+     {title:'Exprimer une action commencée dans le passé avec seit',example:'Es tropft seit gestern.',explanation:'Seit indique le point de départ d’une situation qui continue. Il peut être suivi d’un repère temporel au datif.'},
+     {title:'Formuler une demande atténuée avec könnten',example:'Könnten Sie bitte jemanden beauftragen?',explanation:'Könnten est le Konjunktiv II de können. Il transforme une demande directe en requête polie.'},
+     {title:'Exprimer une conséquence redoutée avec dass',example:'..., dass der Schaden größer wird.',explanation:'Dass introduit une complétive. Le verbe conjugué se place à la fin.'},
+     {title:'Rapporter une consigne avec sollen',example:'Er soll vorher klingeln.',explanation:'Sollen peut rapporter une consigne ou une demande. L’infinitif se place à la fin de la proposition.'}
+    ],
+    vocabulary:[
+     {term:'die Küchenspüle',meaning:'l’évier de cuisine',kind:'Nom féminin · Pluriel : die Küchenspülen'},
+     {term:'tropfen',meaning:'goutter, fuir goutte à goutte',kind:'Verbe régulier'},
+     {term:'das Ventil',meaning:'la vanne',kind:'Nom neutre · Pluriel : die Ventile'},
+     {term:'feucht',meaning:'humide',kind:'Adjectif'},
+     {term:'der Installateur',meaning:'le plombier / installateur',kind:'Nom masculin · Féminin : die Installateurin'},
+     {term:'beauftragen',meaning:'charger quelqu’un d’une mission',kind:'Verbe régulier'},
+     {term:'der Schaden',meaning:'le dégât, le dommage',kind:'Nom masculin · Pluriel : die Schäden'},
+     {term:'die Sanitärfirma',meaning:'l’entreprise de plomberie',kind:'Nom féminin · Pluriel : die Sanitärfirmen'},
+     {term:'der Handwerker',meaning:'l’artisan',kind:'Nom masculin · Féminin : die Handwerkerin'},
+     {term:'klingeln',meaning:'sonner (à la porte)',kind:'Verbe régulier'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle conjonction introduit une cause ?',options:['obwohl','weil','damit'],accepted:['weil'],explanation:'Weil signifie « parce que ».'},
+     {type:'text',question:'Complétez : « parce que cela fuit »',prompt:'..., weil es ___.',accepted:['tropft'],solution:'tropft',explanation:'Après weil, le verbe conjugué se place à la fin.'},
+     {type:'text',question:'Formulez une demande polie : « Pourriez-vous appeler quelqu’un ? »',prompt:'___ Sie jemanden anrufen?',accepted:['Könnten'],solution:'Könnten',explanation:'Könnten est le Konjunktiv II de können.'},
+     {type:'choice',question:'Que signifie « beauftragen » ?',options:['réparer soi-même','charger quelqu’un d’une mission','annuler un rendez-vous'],accepted:['charger quelqu’un d’une mission'],explanation:'Beauftragen signifie confier une tâche ou une intervention à quelqu’un.'}
+    ]
+   },
+   3: {
+    title:'Nachhaltiger reisen',
+    setting:'Conversation entre amis avant un séjour en train',
+    dialogue:[
+     {speaker:'Anna',original:'Ich würde dieses Jahr gern ohne Flugzeug verreisen. Wir könnten mit dem Zug nach Österreich fahren.',fr:'Cette année, j’aimerais voyager sans prendre l’avion. Nous pourrions aller en Autriche en train.'},
+     {speaker:'Jonas',original:'Das klingt gut, obwohl die Fahrt natürlich länger dauert.',fr:'Cela me paraît bien, même si le trajet dure naturellement plus longtemps.'},
+     {speaker:'Anna',original:'Dafür können wir unterwegs lesen und müssen uns nicht um einen Mietwagen kümmern.',fr:'En revanche, nous pouvons lire pendant le trajet et nous n’avons pas à nous occuper d’une voiture de location.'},
+     {speaker:'Jonas',original:'Stimmt. Außerdem könnten wir in kleineren Orten übernachten, statt jeden Tag den Standort zu wechseln.',fr:'C’est vrai. En plus, nous pourrions dormir dans de petites localités au lieu de changer de lieu chaque jour.'},
+     {speaker:'Anna',original:'Ich habe eine Unterkunft gefunden, die ihre Energie zum Teil aus Solarzellen gewinnt.',fr:'J’ai trouvé un hébergement qui tire une partie de son énergie de panneaux solaires.'},
+     {speaker:'Jonas',original:'Das ist interessant. Achten sie auch darauf, Lebensmittel aus der Region zu kaufen?',fr:'C’est intéressant. Veillent-ils aussi à acheter des produits alimentaires de la région ?'},
+     {speaker:'Anna',original:'Ja, laut ihrer Webseite arbeiten sie mit mehreren Bauernhöfen in der Umgebung zusammen.',fr:'Oui, selon leur site internet, ils travaillent avec plusieurs fermes des environs.'},
+     {speaker:'Jonas',original:'Dann sollten wir trotzdem prüfen, ob die Unterkunft gut mit öffentlichen Verkehrsmitteln erreichbar ist.',fr:'Nous devrions tout de même vérifier si l’hébergement est facilement accessible en transports publics.'},
+     {speaker:'Anna',original:'Ich sehe nach. Wenn es eine Busverbindung gibt, brauchen wir vor Ort kein Auto.',fr:'Je vais regarder. S’il existe une liaison en bus, nous n’aurons pas besoin de voiture sur place.'},
+     {speaker:'Jonas',original:'Einverstanden. Mir ist wichtig, dass die Reise erholsam ist und wir die Region bewusst erleben.',fr:'D’accord. Il est important pour moi que le voyage soit reposant et que nous découvrions la région en pleine conscience.'}
+    ],
+    grammar:[
+     {title:'Exprimer une concession avec obwohl',example:'Obwohl die Fahrt länger dauert, ...',explanation:'Obwohl introduit une opposition qui ne bloque pas la proposition principale. Le verbe conjugué est placé à la fin de la subordonnée.'},
+     {title:'Exprimer une alternative avec statt ... zu',example:'Statt jeden Tag den Standort zu wechseln, ...',explanation:'Statt ... zu + infinitif signifie « au lieu de ». Le sujet de l’infinitif est généralement le même que celui de la proposition principale.'},
+     {title:'Construire une relative avec die',example:'Eine Unterkunft, die Solarenergie nutzt, ...',explanation:'Die reprend Unterkunft, féminin singulier. Le verbe de la relative se place à la fin.'},
+     {title:'Rapporter une source avec laut',example:'Laut ihrer Webseite arbeiten sie regional.',explanation:'Laut signifie « selon ». Il introduit une source d’information et précède généralement le groupe nominal.'},
+     {title:'Exprimer un souhait avec wichtig sein, dass',example:'Mir ist wichtig, dass die Reise erholsam ist.',explanation:'Dass introduit le contenu de ce qui est important. Le verbe conjugué se place à la fin de la subordonnée.'}
+    ],
+    vocabulary:[
+     {term:'verreisen',meaning:'partir en voyage',kind:'Verbe régulier'},
+     {term:'der Mietwagen',meaning:'la voiture de location',kind:'Nom masculin · Pluriel : die Mietwagen'},
+     {term:'die Unterkunft',meaning:'l’hébergement',kind:'Nom féminin · Pluriel : die Unterkünfte'},
+     {term:'die Solarzelle',meaning:'le panneau / la cellule solaire',kind:'Nom féminin · Pluriel : die Solarzellen'},
+     {term:'gewinnen',meaning:'produire, obtenir',kind:'Verbe irrégulier'},
+     {term:'der Bauernhof',meaning:'la ferme',kind:'Nom masculin · Pluriel : die Bauernhöfe'},
+     {term:'die Umgebung',meaning:'les environs',kind:'Nom féminin'},
+     {term:'erreichbar',meaning:'accessible',kind:'Adjectif'},
+     {term:'die Verbindung',meaning:'la liaison, la correspondance',kind:'Nom féminin · Pluriel : die Verbindungen'},
+     {term:'bewusst',meaning:'en pleine conscience, de manière réfléchie',kind:'Adjectif / adverbe'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quelle structure signifie « au lieu de » ?',options:['obwohl','statt ... zu','laut'],accepted:['statt ... zu'],explanation:'Statt ... zu introduit une alternative.'},
+     {type:'text',question:'Complétez : « un hébergement qui utilise l’énergie solaire »',prompt:'Eine Unterkunft, ___ Solarenergie nutzt, ...',accepted:['die'],solution:'die',explanation:'Die reprend Unterkunft, féminin singulier.'},
+     {type:'text',question:'Traduisez : « selon leur site internet »',prompt:'___ ihrer Webseite',accepted:['Laut'],solution:'Laut',explanation:'Laut introduit la source d’information.'},
+     {type:'choice',question:'Où se place le verbe après obwohl ?',options:['À la fin de la subordonnée','Au début','En deuxième position'],accepted:['À la fin de la subordonnée'],explanation:'La conjonction obwohl impose l’ordre d’une subordonnée.'}
+    ]
+   },
+   4: {
+    title:'Ein Projekt im Team vorstellen',
+    setting:'Réunion de travail pour préparer un nouvel outil numérique',
+    dialogue:[
+     {speaker:'Miriam',original:'Ich möchte euch heute den Entwurf für unser neues Kundenportal vorstellen.',fr:'Je voudrais vous présenter aujourd’hui le projet de notre nouveau portail client.'},
+     {speaker:'David',original:'Was soll sich dadurch für die Kundinnen und Kunden verbessern?',fr:'Qu’est-ce que cela doit améliorer pour les clientes et les clients ?'},
+     {speaker:'Miriam',original:'Sie sollen ihre Anfragen künftig selbst verfolgen können, ohne jedes Mal beim Service anzurufen.',fr:'À l’avenir, ils pourront suivre eux-mêmes leurs demandes sans devoir appeler le service à chaque fois.'},
+     {speaker:'David',original:'Das wäre hilfreich. Wie stellen wir sicher, dass auch weniger erfahrene Nutzer damit zurechtkommen?',fr:'Ce serait utile. Comment nous assurer que les utilisateurs moins expérimentés puissent également s’en servir ?'},
+     {speaker:'Miriam',original:'Wir planen einen kurzen Test mit einer kleinen Gruppe, bevor das Portal für alle freigeschaltet wird.',fr:'Nous prévoyons un court test avec un petit groupe avant que le portail soit activé pour tout le monde.'},
+     {speaker:'David',original:'Werden die Rückmeldungen anschließend ausgewertet?',fr:'Les retours seront-ils ensuite analysés ?'},
+     {speaker:'Miriam',original:'Ja. Die Ergebnisse werden dokumentiert und mit den wichtigsten Problemen an das Entwicklungsteam weitergegeben.',fr:'Oui. Les résultats seront documentés et transmis à l’équipe de développement avec les principaux problèmes.'},
+     {speaker:'David',original:'Ich würde außerdem vorschlagen, eine verständliche Anleitung bereitzustellen.',fr:'Je proposerais également de mettre à disposition un guide facile à comprendre.'},
+     {speaker:'Miriam',original:'Gute Idee. Wenn wir die Anleitung früh vorbereiten, können wir sie direkt beim Test einsetzen.',fr:'Bonne idée. Si nous préparons le guide tôt, nous pourrons l’utiliser directement pendant le test.'},
+     {speaker:'David',original:'Dann übernehme ich den ersten Entwurf. Wir sollten uns nächste Woche noch einmal abstimmen.',fr:'Je vais donc m’occuper de la première version. Nous devrions refaire le point la semaine prochaine.'}
+    ],
+    grammar:[
+     {title:'Exprimer un objectif avec sollen',example:'Die Kunden sollen ihre Anfragen verfolgen können.',explanation:'Sollen exprime ici l’objectif ou la fonction attendue. Avec deux verbes, le modal conjugué occupe la deuxième position et les infinitifs se placent à la fin.'},
+     {title:'Exprimer une hypothèse avec wäre',example:'Das wäre hilfreich.',explanation:'Wäre est le Konjunktiv II de sein et présente une appréciation de manière hypothétique ou atténuée.'},
+     {title:'Construire le passif au présent',example:'Die Rückmeldungen werden ausgewertet.',explanation:'Le passif au présent se forme avec werden conjugué + participe passé en fin de proposition.'},
+     {title:'Exprimer une proposition avec würde vorschlagen',example:'Ich würde vorschlagen, ...',explanation:'Le Konjunktiv II rend la suggestion moins catégorique. La proposition infinitive peut suivre après une virgule.'},
+     {title:'Exprimer une condition avec wenn',example:'Wenn wir früh beginnen, können wir testen.',explanation:'Wenn introduit une condition ; le verbe est à la fin de la subordonnée, puis le verbe de la principale vient immédiatement après la virgule si la subordonnée est en tête.'}
+    ],
+    vocabulary:[
+     {term:'der Entwurf',meaning:'le projet, l’ébauche',kind:'Nom masculin · Pluriel : die Entwürfe'},
+     {term:'das Kundenportal',meaning:'le portail client',kind:'Nom neutre · Pluriel : die Kundenportale'},
+     {term:'die Anfrage',meaning:'la demande, la requête',kind:'Nom féminin · Pluriel : die Anfragen'},
+     {term:'verfolgen',meaning:'suivre',kind:'Verbe régulier'},
+     {term:'zurechtkommen',meaning:'s’en sortir, se débrouiller',kind:'Verbe irrégulier et séparable'},
+     {term:'freischalten',meaning:'activer, rendre accessible',kind:'Verbe séparable'},
+     {term:'die Rückmeldung',meaning:'le retour, le commentaire',kind:'Nom féminin · Pluriel : die Rückmeldungen'},
+     {term:'auswerten',meaning:'analyser, évaluer',kind:'Verbe séparable'},
+     {term:'die Anleitung',meaning:'le guide, le mode d’emploi',kind:'Nom féminin · Pluriel : die Anleitungen'},
+     {term:'sich abstimmen',meaning:'se coordonner, se concerter',kind:'Verbe pronominal'}
+    ],
+    exercises:[
+     {type:'choice',question:'Comment forme-t-on le passif au présent ?',options:['sein + participe passé','werden + participe passé','haben + infinitif'],accepted:['werden + participe passé'],explanation:'Le passif présent se forme avec werden conjugué et le participe passé.'},
+     {type:'text',question:'Mettez au passif : « On analyse les retours. »',prompt:'Die Rückmeldungen ___ ausgewertet.',accepted:['werden'],solution:'werden',explanation:'Rückmeldungen est pluriel : werden.'},
+     {type:'text',question:'Complétez : « Nous devrions nous concerter. »',prompt:'Wir sollten uns ___ .',accepted:['abstimmen'],solution:'abstimmen',explanation:'Sich abstimmen signifie se concerter.'},
+     {type:'choice',question:'Que signifie « zurechtkommen » ?',options:['se débrouiller','se connecter','être en retard'],accepted:['se débrouiller'],explanation:'Zurechtkommen signifie parvenir à s’en sortir dans une situation.'}
+    ]
+   },
+   5: {
+    title:'Eine Online-Bestellung reklamieren',
+    setting:'Conversation avec le service clientèle après une livraison incomplète',
+    dialogue:[
+     {speaker:'Der Kunde',original:'Guten Tag. Ich rufe wegen meiner Bestellung vom letzten Montag an.',fr:'Bonjour. Je vous appelle au sujet de ma commande de lundi dernier.'},
+     {speaker:'Die Mitarbeiterin',original:'Gerne. Können Sie mir bitte die Bestellnummer nennen?',fr:'Bien sûr. Pouvez-vous me donner le numéro de commande ?'},
+     {speaker:'Der Kunde',original:'Ja, sie lautet 58371. Das Paket ist gestern angekommen, aber ein Teil fehlt.',fr:'Oui, c’est le 58371. Le colis est arrivé hier, mais il manque un article.'},
+     {speaker:'Die Mitarbeiterin',original:'Einen Moment bitte. Ich sehe gerade, dass der zweite Artikel separat verschickt wurde.',fr:'Un instant, s’il vous plaît. Je vois que le deuxième article a été expédié séparément.'},
+     {speaker:'Der Kunde',original:'Davon habe ich keine Nachricht bekommen. Können Sie mir sagen, wann die zweite Lieferung ankommt?',fr:'Je n’ai reçu aucune information à ce sujet. Pouvez-vous me dire quand arrivera la deuxième livraison ?'},
+     {speaker:'Die Mitarbeiterin',original:'Laut Sendungsverfolgung wurde das Paket heute Morgen im Verteilzentrum bearbeitet.',fr:'Selon le suivi, le colis a été traité ce matin au centre de distribution.'},
+     {speaker:'Der Kunde',original:'Das ist gut, trotzdem hätte ich gern eine schriftliche Bestätigung.',fr:'C’est bien, néanmoins j’aimerais recevoir une confirmation écrite.'},
+     {speaker:'Die Mitarbeiterin',original:'Selbstverständlich. Ich schicke Ihnen gleich eine E-Mail mit der Sendungsnummer.',fr:'Bien sûr. Je vous envoie tout de suite un courriel avec le numéro de suivi.'},
+     {speaker:'Der Kunde',original:'Vielen Dank. Falls das Paket bis Freitag nicht da ist, an wen kann ich mich wenden?',fr:'Merci beaucoup. Si le colis n’est pas arrivé d’ici vendredi, à qui puis-je m’adresser ?'},
+     {speaker:'Die Mitarbeiterin',original:'Dann antworten Sie einfach auf diese E-Mail. Wir kümmern uns darum und finden eine Lösung.',fr:'Dans ce cas, répondez simplement à ce courriel. Nous nous en occuperons et trouverons une solution.'}
+    ],
+    grammar:[
+     {title:'Parler d’un sujet avec wegen',example:'Ich rufe wegen meiner Bestellung an.',explanation:'Wegen signifie « au sujet de / à cause de ». Dans la langue standard, il est généralement suivi du génitif, même si le datif est fréquent à l’oral.'},
+     {title:'Exprimer un constat avec dass',example:'Ich sehe, dass der Artikel separat verschickt wurde.',explanation:'Dass introduit une complétive et place le verbe conjugué à la fin.'},
+     {title:'Former le passif au Perfekt',example:'Das Paket ist verschickt worden.',explanation:'Le passif au Perfekt se forme avec sein + participe passé + worden. Il met l’accent sur l’action subie.'},
+     {title:'Exprimer une concession avec trotzdem',example:'Trotzdem hätte ich gern eine Bestätigung.',explanation:'Trotzdem signifie « malgré cela / néanmoins ». C’est un adverbe de liaison ; le verbe conjugué reste en deuxième position.'},
+     {title:'Exprimer une condition avec falls',example:'Falls das Paket nicht ankommt, ...',explanation:'Falls introduit une condition. Le verbe conjugué se place à la fin de la subordonnée.'}
+    ],
+    vocabulary:[
+     {term:'die Bestellung',meaning:'la commande',kind:'Nom féminin · Pluriel : die Bestellungen'},
+     {term:'die Bestellnummer',meaning:'le numéro de commande',kind:'Nom féminin · Pluriel : die Bestellnummern'},
+     {term:'das Paket',meaning:'le colis',kind:'Nom neutre · Pluriel : die Pakete'},
+     {term:'fehlen',meaning:'manquer',kind:'Verbe régulier'},
+     {term:'separat',meaning:'séparément',kind:'Adverbe / adjectif'},
+     {term:'die Lieferung',meaning:'la livraison',kind:'Nom féminin · Pluriel : die Lieferungen'},
+     {term:'die Sendungsverfolgung',meaning:'le suivi de colis',kind:'Nom féminin'},
+     {term:'das Verteilzentrum',meaning:'le centre de distribution',kind:'Nom neutre · Pluriel : die Verteilzentren'},
+     {term:'die Bestätigung',meaning:'la confirmation',kind:'Nom féminin · Pluriel : die Bestätigungen'},
+     {term:'sich wenden an',meaning:'s’adresser à',kind:'Verbe pronominal + accusatif'}
+    ],
+    exercises:[
+     {type:'choice',question:'Quel adverbe signifie « néanmoins » ?',options:['trotzdem','deshalb','zuerst'],accepted:['trotzdem'],explanation:'Trotzdem introduit une opposition : « malgré cela ».'},
+     {type:'text',question:'Complétez : « Le colis a été expédié. »',prompt:'Das Paket ist verschickt ___.',accepted:['worden'],solution:'worden',explanation:'Le passif au Perfekt se construit avec sein et worden.'},
+     {type:'text',question:'Traduisez : « Si le colis n’arrive pas… »',prompt:'Falls das Paket nicht ___.',accepted:['ankommt'],solution:'ankommt',explanation:'Après falls, le verbe conjugué se place à la fin.'},
+     {type:'choice',question:'Quelle expression signifie « s’adresser à quelqu’un » ?',options:['sich wenden an','sich kümmern um','warten auf'],accepted:['sich wenden an'],explanation:'Sich wenden an signifie contacter ou s’adresser à une personne ou un service.'}
+    ]
+   }
+  }
+
  },
  darija: {
   A2: {
