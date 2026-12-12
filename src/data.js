@@ -8271,7 +8271,7 @@ export const lessonContent = {
          },
          {
            "speaker": "אוֹרֶן",
-           "original": "אֲנִי מוּכָן לִתְמוֹךְ בַּתָּכְנִית, לְהִתְחַיֵּב שֶׁ + futurתִּהְיֶה בְּדִיקָה שֶׁל הַתּוֹצָאוֹת.",
+           "original": "אֲנִי מוּכָן לִתְמוֹךְ בַּתָּכְנִית, בִּתְנַאי שֶׁתִּהְיֶה בְּדִיקָה שֶׁל הַתּוֹצָאוֹת.",
            "latin": "Ani mukhan litmokh ba-tokhnit, bi-tnai she-tihye bedika shel ha-totsa'ot.",
            "fr": "Je suis prêt à soutenir le projet, à condition que ses résultats soient évalués."
          },
@@ -9276,7 +9276,7 @@ export const lessonContent = {
          },
          {
            "speaker": "מְתַכְנֶנֶת",
-           "original": "אֶפְשָׁר לְעוֹדֵד בְּנִיָּה שֶׁל דִּיּוּר בְּהֶשֵּׂג יָד וְלְנַצֵּל מִבְנִים קַיָּמִים.",
+           "original": "אֶפְשָׁר לְעוֹדֵד בְּנִיָּה שֶׁל דִּיּוּר בְּהֶשֵּׂג יָד וּלְנַצֵּל מִבְנִים קַיָּמִים.",
            "latin": "Efshar le'oded bniya shel diur be-heseg yad u-lenatsel mivnim kayamim.",
            "fr": "On peut encourager la construction de logements abordables et réutiliser les bâtiments existants."
          },
@@ -10334,8 +10334,8 @@ export const lessonContent = {
            "explanation": "Dans une condition réelle tournée vers l’avenir, les verbes sont au futur."
          },
          {
-           "title": "הַמַּעֲרֶכֶת תְּחֻבַּר לָרֶשֶׁת",
-           "example": "מִצַּדֵּנוּ",
+           "title": "Le passif au futur au binyan pu'al",
+           "example": "הַמַּעֲרֶכֶת תְּחֻבַּר לָרֶשֶׁת",
            "explanation": "La forme passive au futur du binyan pu'al s’accorde ici au féminin singulier avec מַעֲרֶכֶת : le système sera connecté."
          },
          {
@@ -10547,7 +10547,7 @@ export const lessonContent = {
            "explanation": "Exprime le but : « pour que nous… »."
          },
          {
-           "title": "בִּתְנַאי שֶׁ",
+           "title": "S’engager à ce que : לְהִתְחַיֵּב שֶׁ",
            "example": "לְהִתְחַיֵּב שֶׁכָּל שִׁנּוּי יִלְוֶה",
            "explanation": "Introduit un engagement portant sur une proposition ; le futur exprime ici une mesure à venir."
          }
