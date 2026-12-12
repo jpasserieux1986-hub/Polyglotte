@@ -7405,6 +7405,821 @@ export const lessonContent = {
      }
    }
 
+   B1: {
+     "1": {
+       "title": "Défendre une idée en réunion",
+       "setting": "Une équipe discute de l’organisation d’une journée sans voiture.",
+       "dialogue": [
+         {
+           "speaker": "מִיכָל",
+           "original": "לְדַעְתִּי, כְּדַאי לְנַסּוֹת לְקַיֵּם יוֹם אֶחָד בְּלִי מְכוֹנִיוֹת בָּעִיר.",
+           "latin": "Le-da'ati, kedai lenasot lekayem yom ekhad bli mekhoniyot ba-ir.",
+           "fr": "À mon avis, il vaudrait la peine d’essayer d’organiser une journée sans voitures en ville."
+         },
+         {
+           "speaker": "אוֹרֶן",
+           "original": "אֲנִי מַסְכִּים עִם הָרַעְיוֹן, אֲבָל צָרִיךְ לַחְשֹׁב עַל מִי שֶׁתָּלוּי בָּרֶכֶב.",
+           "latin": "Ani maskim im ha-ra'ayon, aval tsarikh lakhshov al mi she-taluy ba-rekhev.",
+           "fr": "Je suis d’accord avec l’idée, mais il faut penser à ceux qui dépendent de la voiture."
+         },
+         {
+           "speaker": "מִיכָל",
+           "original": "אֶפְשָׁר לְהַשְׁאִיר מַסְלוּלִים מְיֻחָדִים לְתַחְבּוּרָה צִבּוּרִית.",
+           "latin": "Efshar lehash'ir maslulim meyukhadim le-takhbura tsiburit.",
+           "fr": "On peut laisser des voies spéciales aux transports publics."
+         },
+         {
+           "speaker": "אוֹרֶן",
+           "original": "זֶה פּוֹתֵר חֵלֶק מֵהַבְּעָיָה, אַךְ לֹא אֶת כֻּלָּהּ.",
+           "latin": "Ze poter khelek me-ha-be'aya, akh lo et kula.",
+           "fr": "Cela résout une partie du problème, mais pas sa totalité."
+         },
+         {
+           "speaker": "מִיכָל",
+           "original": "נָכוֹן. לָכֵן אֲנִי מַצִּיעָה לְהוֹסִיף שֵׁרוּת שָׁאטְלִים מֵהַחֲנָיוֹת.",
+           "latin": "Nakhon. Lakhen ani metsi'a lehosif sherut shuttle-im me-ha-kh ಅನayot.",
+           "fr": "C’est vrai. C’est pourquoi je propose d’ajouter un service de navettes depuis les parkings."
+         },
+         {
+           "speaker": "אוֹרֶן",
+           "original": "אִם הַשֵּׁרוּת יִהְיֶה תָּכוּף וְזוֹל, יוֹתֵר אֲנָשִׁים יִשְׁתַּמְּשׁוּ בּוֹ.",
+           "latin": "Im ha-sherut yihye takhuf ve-zol, yoter anashim yishtamshu bo.",
+           "fr": "Si le service est fréquent et peu coûteux, davantage de personnes l’utiliseront."
+         },
+         {
+           "speaker": "מִיכָל",
+           "original": "כְּדֵי לִמְנוֹעַ עוֹמְסִים, נִצְטָרֵךְ גַּם לְתַגְבֵּר אֶת הָאוֹטוֹבּוּסִים.",
+           "latin": "Kedei limnoa omasim, nits'tarekh gam letagber et ha-otobusim.",
+           "fr": "Pour éviter les encombrements, nous devrons aussi renforcer les bus."
+         },
+         {
+           "speaker": "אוֹרֶן",
+           "original": "אֲנִי מוּכָן לִתְמוֹךְ בַּתָּכְנִית, בִּתְנַאי שֶׁתִּהְיֶה בְּדִיקָה שֶׁל הַתּוֹצָאוֹת.",
+           "latin": "Ani mukhan litmokh ba-tokhnit, bi-tnai she-tihye bedika shel ha-totsa'ot.",
+           "fr": "Je suis prêt à soutenir le projet, à condition que ses résultats soient évalués."
+         },
+         {
+           "speaker": "מִיכָל",
+           "original": "נִקְבַּע מֵרֹאשׁ מַה נִרְצֶה לִמְדֹּד: תְּנוּעָה, זְמַן נְסִיעָה וְזִיהוּם.",
+           "latin": "Nikba me-rosh ma nirtsé limdod: tnu'a, zman nesi'a ve-zihum.",
+           "fr": "Définissons à l’avance ce que nous voulons mesurer : trafic, temps de trajet et pollution."
+         },
+         {
+           "speaker": "אוֹרֶן",
+           "original": "מְצֻיָּן. כָּךְ נוּכַל לְהַחְלִיט עַל הֶמְשֵׁךְ הַתָּכְנִית עַל בָּסִיס עוּבְדָּתִי.",
+           "latin": "Metsuyan. Kakh nukhal lehakhlit al hemshekh ha-tokhnit al basis uv dati.",
+           "fr": "Excellent. Ainsi, nous pourrons décider de la suite du projet sur une base factuelle."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Exprimer une opinion",
+           "example": "לְדַעְתִּי",
+           "explanation": "לְדַעְתִּי signifie « à mon avis ». On peut aussi dire בְּעֵינַי, « à mes yeux »."
+         },
+         {
+           "title": "L’obligation et la nécessité",
+           "example": "צָרִיךְ לַחְשֹׁב",
+           "explanation": "צָרִיךְ + infinitif exprime « il faut ». La forme féminine est צְרִיכָה."
+         },
+         {
+           "title": "La condition avec בתנאי ש־",
+           "example": "בִּתְנַאי שֶׁתִּהְיֶה בְּדִיקָה",
+           "explanation": "בִּתְנַאי שֶׁ signifie « à condition que ». Le verbe qui suit est souvent au futur ou au subjonctif."
+         },
+         {
+           "title": "Le but avec כדי",
+           "example": "כְּדֵי לִמְנוֹעַ עוֹמְסִים",
+           "explanation": "כְּדֵי לְ + infinitif exprime le but : afin de prévenir les embouteillages."
+         },
+         {
+           "title": "Le futur au pluriel",
+           "example": "נִצְטָרֵךְ / נוּכַל",
+           "explanation": "נִצְטָרֵךְ = nous devrons ; נוּכַל = nous pourrons. Le préfixe נ־ marque ici « nous »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "לְדַעְתִּי",
+           "latin": "le-da'ati",
+           "meaning": "à mon avis",
+           "kind": "expression"
+         },
+         {
+           "term": "לְקַיֵּם",
+           "latin": "lekayem",
+           "meaning": "organiser, mettre en place",
+           "kind": "verbe"
+         },
+         {
+           "term": "לִהְיוֹת תָּלוּי בְּ",
+           "latin": "lihyot taluy be-",
+           "meaning": "dépendre de",
+           "kind": "expression"
+         },
+         {
+           "term": "תַּחְבּוּרָה צִבּוּרִית",
+           "latin": "takhbura tsiburit",
+           "meaning": "transports publics",
+           "kind": "nom"
+         },
+         {
+           "term": "לִפְתֹּר",
+           "latin": "liftor",
+           "meaning": "résoudre",
+           "kind": "verbe"
+         },
+         {
+           "term": "שָׁאטְל",
+           "latin": "shuttle",
+           "meaning": "navette",
+           "kind": "nom"
+         },
+         {
+           "term": "תָּכוּף",
+           "latin": "takhuf",
+           "meaning": "fréquent",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְתַגְבֵּר",
+           "latin": "letagber",
+           "meaning": "renforcer",
+           "kind": "verbe"
+         },
+         {
+           "term": "בִּתְנַאי שֶׁ",
+           "latin": "bi-tnai she-",
+           "meaning": "à condition que",
+           "kind": "expression"
+         },
+         {
+           "term": "עַל בָּסִיס עוּבְדָּתִי",
+           "latin": "al basis uv dati",
+           "meaning": "sur une base factuelle",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "לְדַעְתִּי",
+             "לְקַיֵּם",
+             "לִהְיוֹת תָּלוּי בְּ"
+           ],
+           "accepted": [
+             "לְדַעְתִּי"
+           ],
+           "explanation": "לְדַעְתִּי (le-da'ati) signifie « à mon avis »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « transports publics ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "תַּחְבּוּרָה צִבּוּרִית"
+           ],
+           "solution": "תַּחְבּוּרָה צִבּוּרִית",
+           "explanation": "תַּחְבּוּרָה צִבּוּרִית signifie « transports publics »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot ou l’expression hébraïque.",
+           "prompt": "fréquent",
+           "accepted": [
+             "תָּכוּף"
+           ],
+           "solution": "תָּכוּף",
+           "explanation": "תָּכוּף signifie « fréquent »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « sur une base factuelle » ?",
+           "options": [
+             "לְתַגְבֵּר",
+             "בִּתְנַאי שֶׁ",
+             "עַל בָּסִיס עוּבְדָּתִי"
+           ],
+           "accepted": [
+             "עַל בָּסִיס עוּבְדָּתִי"
+           ],
+           "explanation": "עַל בָּסִיס עוּבְדָּתִי signifie « sur une base factuelle »."
+         }
+       ]
+     },
+     "2": {
+       "title": "Un conflit au travail",
+       "setting": "Deux collègues clarifient un malentendu au sujet d’un projet.",
+       "dialogue": [
+         {
+           "speaker": "דָּנָה",
+           "original": "רָצִיתִי לְדַבֵּר אִתְּךָ עַל הַהוֹדָעָה שֶׁשָּׁלַחְתָּ אֶתְמוֹל.",
+           "latin": "Ratsiti ledaber itkha al ha-hoda'a she-shalakhta etmol.",
+           "fr": "Je voulais te parler du message que tu as envoyé hier."
+         },
+         {
+           "speaker": "יוֹסִי",
+           "original": "אִם הוּא נִשְׁמַע בּוֹטֶה, זוֹ לֹא הָיְתָה הַכַּוָּנָה שֶׁלִּי.",
+           "latin": "Im hu nishma bote, zo lo hayta ha-kavana sheli.",
+           "fr": "S’il semblait agressif, ce n’était pas mon intention."
+         },
+         {
+           "speaker": "דָּנָה",
+           "original": "הֵבַנְתִּי שֶׁהָיִיתָ תַּחַת לַחַץ, אֲבָל הָיִיתִי מַעֲדִיפָה שֶׁתִּתְקַשֵּׁר אֵלַי.",
+           "latin": "Hevanti she-hayita takhat lakhats, aval hayiti ma'adifa she-titkasher elai.",
+           "fr": "J’ai compris que tu étais sous pression, mais j’aurais préféré que tu m’appelles."
+         },
+         {
+           "speaker": "יוֹסִי",
+           "original": "אַתְּ צוֹדֶקֶת. הָיִיתִי צָרִיךְ לְבָרֵר אִתְּךָ לִפְנֵי שֶׁעָנִיתִי לַצֶּוֶת.",
+           "latin": "At tsodeket. Hayiti tsarikh levarer itkha lifnei she-aniti la-tsevet.",
+           "fr": "Tu as raison. J’aurais dû vérifier avec toi avant de répondre à l’équipe."
+         },
+         {
+           "speaker": "דָּנָה",
+           "original": "מִצִּדִּי, אֲנִי מוּכָנָה לְהַתְחִיל מֵחָדָשׁ וּלְהַסְכִּים עַל תַּפְקִידִים בְּרוּרִים.",
+           "latin": "Mi-tsidi, ani mukhana lehathil me-khadash u-lehaskim al tafkidim brurim.",
+           "fr": "De mon côté, je suis prête à repartir à zéro et à convenir de rôles clairs."
+         },
+         {
+           "speaker": "יוֹסִי",
+           "original": "זֶה יַעֲזוֹר לָנוּ לִמְנוֹעַ אִי־הֲבָנוֹת בְּהֶמְשֵׁךְ.",
+           "latin": "Ze ya'azor lanu limnoa i-havanot be-hemshekh.",
+           "fr": "Cela nous aidera à éviter les malentendus à l’avenir."
+         },
+         {
+           "speaker": "דָּנָה",
+           "original": "כְּדַאי שֶׁנַּעֲבֹר עַל הַמְּשִׂימוֹת בְּיַחַד.",
+           "latin": "Kedai she-na'avor al ha-mesimot be-yakhad.",
+           "fr": "Il serait bon que nous revoyions les tâches ensemble."
+         },
+         {
+           "speaker": "יוֹסִי",
+           "original": "אֶפְשָׁר לְקַיֵּם פְּגִישָׁה קְצָרָה מָחָר בַּבֹּקֶר.",
+           "latin": "Efshar lekayem pgisha ktsara makhar ba-boker.",
+           "fr": "On peut organiser une courte réunion demain matin."
+         },
+         {
+           "speaker": "דָּנָה",
+           "original": "מַתְאִים לִי. אֲכִין רְשִׁימָה שֶׁל הַנּוֹשְׂאִים שֶׁצְּרִיכִים לְהַחְלִיט עֲלֵיהֶם.",
+           "latin": "Mat'im li. Akhin reshima shel ha-nos'im she-tsrikhim lehakhlit aleihem.",
+           "fr": "Cela me convient. Je préparerai une liste des sujets sur lesquels nous devons décider."
+         },
+         {
+           "speaker": "יוֹסִי",
+           "original": "תּוֹדָה שֶׁהֶעֱלֵית אֶת הַנּוֹשֵׂא בְּצוּרָה יְשִׁירָה וְעִנְיָנִית.",
+           "latin": "Toda she-he'el et ha-nose be-tsura yeshira ve-inyanit.",
+           "fr": "Merci d’avoir abordé le sujet de manière directe et constructive."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "L’intention passée",
+           "example": "רָצִיתִי לְדַבֵּר",
+           "explanation": "רָצִיתִי signifie « je voulais ». La terminaison ־תִּי marque la première personne du passé."
+         },
+         {
+           "title": "La condition avec אם",
+           "example": "אִם הוּא נִשְׁמַע בּוֹטֶה",
+           "explanation": "אִם introduit une condition ou une hypothèse : « si cela semblait… »."
+         },
+         {
+           "title": "Le regret au passé",
+           "example": "הָיִיתִי צָרִיךְ לְבָרֵר",
+           "explanation": "הָיִיתִי צָרִיךְ + infinitif exprime « j’aurais dû » pour un locuteur masculin."
+         },
+         {
+           "title": "La recommandation avec כדאי ש־",
+           "example": "כְּדַאי שֶׁנַּעֲבֹר",
+           "explanation": "כְּדַאי שֶׁ signifie « il serait souhaitable que ». Le verbe qui suit est souvent au futur."
+         },
+         {
+           "title": "La relative avec שֶׁ",
+           "example": "הַהוֹדָעָה שֶׁשָּׁלַחְתָּ",
+           "explanation": "שֶׁ introduit une relative : « le message que tu as envoyé »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "הוֹדָעָה",
+           "latin": "hoda'a",
+           "meaning": "message, notification",
+           "kind": "nom"
+         },
+         {
+           "term": "בּוֹטֶה",
+           "latin": "bote",
+           "meaning": "agressif, abrupt",
+           "kind": "adjectif"
+         },
+         {
+           "term": "כַּוָּנָה",
+           "latin": "kavana",
+           "meaning": "intention",
+           "kind": "nom"
+         },
+         {
+           "term": "תַּחַת לַחַץ",
+           "latin": "takhat lakhats",
+           "meaning": "sous pression",
+           "kind": "expression"
+         },
+         {
+           "term": "לְבָרֵר",
+           "latin": "levarer",
+           "meaning": "vérifier, clarifier",
+           "kind": "verbe"
+         },
+         {
+           "term": "לְהַתְחִיל מֵחָדָשׁ",
+           "latin": "lehathil me-khadash",
+           "meaning": "recommencer",
+           "kind": "expression"
+         },
+         {
+           "term": "אִי־הֲבָנָה",
+           "latin": "i-havana",
+           "meaning": "malentendu",
+           "kind": "nom"
+         },
+         {
+           "term": "מְשִׂימָה",
+           "latin": "mesima",
+           "meaning": "tâche",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַחְלִיט עַל",
+           "latin": "lehakhlit al",
+           "meaning": "décider de",
+           "kind": "verbe"
+         },
+         {
+           "term": "עִנְיָנִי",
+           "latin": "inyani",
+           "meaning": "constructif, pertinent",
+           "kind": "adjectif"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "הוֹדָעָה",
+             "בּוֹטֶה",
+             "כַּוָּנָה"
+           ],
+           "accepted": [
+             "הוֹדָעָה"
+           ],
+           "explanation": "הוֹדָעָה (hoda'a) signifie « message, notification »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « sous pression ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "תַּחַת לַחַץ"
+           ],
+           "solution": "תַּחַת לַחַץ",
+           "explanation": "תַּחַת לַחַץ signifie « sous pression »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot ou l’expression hébraïque.",
+           "prompt": "malentendu",
+           "accepted": [
+             "אִי־הֲבָנָה"
+           ],
+           "solution": "אִי־הֲבָנָה",
+           "explanation": "אִי־הֲבָנָה signifie « malentendu »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « constructif, pertinent » ?",
+           "options": [
+             "מְשִׂימָה",
+             "לְהַחְלִיט עַל",
+             "עִנְיָנִי"
+           ],
+           "accepted": [
+             "עִנְיָנִי"
+           ],
+           "explanation": "עִנְיָנִי signifie « constructif, pertinent »."
+         }
+       ]
+     },
+     "3": {
+       "title": "Comparer des options de voyage",
+       "setting": "Deux amis hésitent entre un séjour organisé et un voyage indépendant.",
+       "dialogue": [
+         {
+           "speaker": "רָאוּבֵן",
+           "original": "אֲנִי מִתְלַבֵּט אִם לִבְחֹר בְּטִיּוּל מְאֻרְגָּן אוֹ לְתַכְנֵן הַכֹּל לְבַד.",
+           "latin": "Ani mitלבט im livkhor be-tiyul me'urgan o letakhnen ha-kol levad.",
+           "fr": "J’hésite entre choisir un voyage organisé ou tout planifier moi-même."
+         },
+         {
+           "speaker": "לִיאָה",
+           "original": "לְטִיּוּל מְאֻרְגָּן יֵשׁ יִתְרוֹן שֶׁל נוֹחוּת, אֲבָל הוּא פָּחוֹת גָּמִישׁ.",
+           "latin": "Le-tiyul me'urgan yesh yitron shel nokhut, aval hu pakhot gamish.",
+           "fr": "Un voyage organisé a l’avantage d’être pratique, mais il est moins flexible."
+         },
+         {
+           "speaker": "רָאוּבֵן",
+           "original": "נָכוֹן, וְלִפְעָמִים הַלּוּ״ז צָפוּף מִדַּי.",
+           "latin": "Nakhon, ve-lif'amim ha-lu'z tsafuf midai.",
+           "fr": "C’est vrai, et parfois le programme est trop chargé."
+         },
+         {
+           "speaker": "לִיאָה",
+           "original": "מִצַּד שֵׁנִי, תִּכְנוּן עַצְמָאִי דוֹרֵשׁ הַרְבֵּה זְמַן וְהֲכָנָה.",
+           "latin": "Mi-tsad sheni, tikhnun atsma'i doresh harbe zman ve-hakhana.",
+           "fr": "D’un autre côté, organiser soi-même demande beaucoup de temps et de préparation."
+         },
+         {
+           "speaker": "רָאוּבֵן",
+           "original": "אֶפְשָׁר לְשַׁלֵּב בֵּין הַשְּׁתַּיִם: לְהַזְמִין טִיסוֹת וּמְלוֹנוֹת מֵרֹאשׁ וּלְהַשְׁאִיר זְמַן חָפְשִׁי.",
+           "latin": "Efshar leshalев bein ha-shtayim: lehazmin tisot u-melonot me-rosh u-lehash'ir zman khofshi.",
+           "fr": "On peut combiner les deux : réserver les vols et les hôtels à l’avance et garder du temps libre."
+         },
+         {
+           "speaker": "לִיאָה",
+           "original": "זֶה נִשְׁמָע לִי כְּפִתְרוֹן מְאֻזָּן.",
+           "latin": "Ze nishma li ke-fitron me'uzan.",
+           "fr": "Cela me semble être une solution équilibrée."
+         },
+         {
+           "speaker": "רָאוּבֵן",
+           "original": "כָּךְ נוּכַל לְשַׁנּוֹת אֶת הַתָּכְנִית אִם נִמְצָא מָקוֹם מְעַנְיֵן בַּדֶּרֶךְ.",
+           "latin": "Kakh nukhal leshanot et ha-tokhnit im nimtsa makom me'anyen ba-derekh.",
+           "fr": "Ainsi, nous pourrons modifier le programme si nous trouvons un endroit intéressant en chemin."
+         },
+         {
+           "speaker": "לִיאָה",
+           "original": "רַק צָרִיךְ לְהַקְפִּיד עַל תַּקְצִיב מֵרֹאשׁ.",
+           "latin": "Rak tsarikh lehakpid al taktsiv me-rosh.",
+           "fr": "Il faudra simplement veiller à fixer un budget à l’avance."
+         },
+         {
+           "speaker": "רָאוּבֵן",
+           "original": "אֲנִי אֶכִין טַבְלָה שֶׁתַּשְׁוֶה בֵּין הַמְּחִירִים וְהָאֶפְשָׁרֻיּוֹת.",
+           "latin": "Ani akhin tavla she-tashve bein ha-mekhirim ve-ha-efsharuyot.",
+           "fr": "Je préparerai un tableau qui comparera les prix et les possibilités."
+         },
+         {
+           "speaker": "לִיאָה",
+           "original": "מְצֻיָּן. נַחְלִיט אַחֲרֵי שֶׁנִּרְאֶה אֶת כָּל הַנְּתוּנִים.",
+           "latin": "Metsuyan. Nakhlit akharei she-nir'e et kol ha-netunim.",
+           "fr": "Parfait. Nous déciderons après avoir vu toutes les données."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Exprimer une hésitation",
+           "example": "אֲנִי מִתְלַבֵּט אִם…",
+           "explanation": "מִתְלַבֵּט signifie « j’hésite ». Il est suivi de אִם pour introduire les possibilités."
+         },
+         {
+           "title": "La concession",
+           "example": "אֲבָל / מִצַּד שֵׁנִי",
+           "explanation": "אֲבָל signifie « mais » ; מִצַּד שֵׁנִי signifie « d’un autre côté »."
+         },
+         {
+           "title": "La comparaison",
+           "example": "פָּחוֹת גָּמִישׁ",
+           "explanation": "פָּחוֹת + adjectif signifie « moins… ». יוֹתֵר + adjectif signifie « plus… »."
+         },
+         {
+           "title": "Le but et l’organisation",
+           "example": "לְהַזְמִין… וּלְהַשְׁאִיר",
+           "explanation": "Deux infinitifs peuvent être coordonnés par וְ־, ici « réserver et laisser »."
+         },
+         {
+           "title": "La relative au futur",
+           "example": "טַבְלָה שֶׁתַּשְׁוֶה",
+           "explanation": "שֶׁ introduit une relative ; תַּשְׁוֶה est le futur féminin singulier, accordé avec טַבְלָה."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "לְהִתְלַבֵּט",
+           "latin": "lehitלבet",
+           "meaning": "hésiter",
+           "kind": "verbe"
+         },
+         {
+           "term": "מְאֻרְגָּן",
+           "latin": "me'urgan",
+           "meaning": "organisé",
+           "kind": "adjectif"
+         },
+         {
+           "term": "יִתְרוֹן",
+           "latin": "yitron",
+           "meaning": "avantage",
+           "kind": "nom"
+         },
+         {
+           "term": "גָּמִישׁ",
+           "latin": "gamish",
+           "meaning": "flexible",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לוּ״ז",
+           "latin": "lu'z",
+           "meaning": "programme, calendrier",
+           "kind": "nom"
+         },
+         {
+           "term": "עַצְמָאִי",
+           "latin": "atsma'i",
+           "meaning": "indépendant",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְשַׁלֵּב",
+           "latin": "leshalев",
+           "meaning": "combiner",
+           "kind": "verbe"
+         },
+         {
+           "term": "מְאֻזָּן",
+           "latin": "me'uzan",
+           "meaning": "équilibré",
+           "kind": "adjectif"
+         },
+         {
+           "term": "תַּקְצִיב",
+           "latin": "taktsiv",
+           "meaning": "budget",
+           "kind": "nom"
+         },
+         {
+           "term": "נְתוּנִים",
+           "latin": "netunim",
+           "meaning": "données",
+           "kind": "nom pluriel"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "לְהִתְלַבֵּט",
+             "מְאֻרְגָּן",
+             "יִתְרוֹן"
+           ],
+           "accepted": [
+             "לְהִתְלַבֵּט"
+           ],
+           "explanation": "לְהִתְלַבֵּט (lehitלבet) signifie « hésiter »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « flexible ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "גָּמִישׁ"
+           ],
+           "solution": "גָּמִישׁ",
+           "explanation": "גָּמִישׁ signifie « flexible »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot ou l’expression hébraïque.",
+           "prompt": "combiner",
+           "accepted": [
+             "לְשַׁלֵּב"
+           ],
+           "solution": "לְשַׁלֵּב",
+           "explanation": "לְשַׁלֵּב signifie « combiner »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « données » ?",
+           "options": [
+             "מְאֻזָּן",
+             "תַּקְצִיב",
+             "נְתוּנִים"
+           ],
+           "accepted": [
+             "נְתוּנִים"
+           ],
+           "explanation": "נְתוּנִים signifie « données »."
+         }
+       ]
+     },
+     "4": {
+       "title": "Réagir à un changement",
+       "setting": "Une responsable annonce un changement d’horaires à son équipe.",
+       "dialogue": [
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "הֶחְלַטְנוּ לְשַׁנּוֹת אֶת שְׁעוֹת הַפְּעִילוּת הַחֲל מֵהַחֹדֶשׁ הַבָּא.",
+           "latin": "Hekhlatnu leshanot et sha'ot ha-pe'ilut ha-khal me-ha-khodesh ha-ba.",
+           "fr": "Nous avons décidé de modifier les horaires d’activité à partir du mois prochain."
+         },
+         {
+           "speaker": "עוֹבֵד",
+           "original": "הַאִם הַשִּׁנּוּי יִשְׁפִּיעַ גַּם עַל מִשְׁמָרוֹת סוֹף הַשָּׁבוּעַ?",
+           "latin": "Ha'im ha-shinui yashpia gam al mishmarot sof ha-shavua?",
+           "fr": "Le changement aura-t-il également un impact sur les gardes du week-end ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "כֵּן, אֲבָל נִסִּינוּ לְהִתְחַשֵּׁב בְּצָרְכֵי הַצֶּוֶת.",
+           "latin": "Ken, aval nisinu lehitkhashev be-tsorkhei ha-tsevet.",
+           "fr": "Oui, mais nous avons essayé de tenir compte des besoins de l’équipe."
+         },
+         {
+           "speaker": "עוֹבֵד",
+           "original": "הָיִיתִי שָׂמֵחַ לְקַבֵּל אֶת הַטַּבְלָה הַמְּעוּדְכֶּנֶת לִפְנֵי שֶׁהַשִּׁנּוּי נִכְנָס לְתוֹקֶף.",
+           "latin": "Hayiti sameakh lekabel et ha-tavla ha-me'udkenet lifnei she-ha-shinui nikhnas le-tokef.",
+           "fr": "J’aimerais recevoir le tableau actualisé avant l’entrée en vigueur du changement."
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "כַּמּוּבָן. נִשְׁלַח אֶת הַפֵּרְטִים בְּמֶשֶׁךְ הַיּוֹם.",
+           "latin": "Kamuvan. Nishlakh et ha-peratim be-meshekh ha-yom.",
+           "fr": "Bien sûr. Nous enverrons les détails dans la journée."
+         },
+         {
+           "speaker": "עוֹבֵד",
+           "original": "הַאִם תִּהְיֶה אֶפְשָׁרוּת לְהַעֲלוֹת הַעָרוֹת לִפְנֵי הַהַחְלָטָה הַסּוֹפִית?",
+           "latin": "Ha'im tihye efsharut leha'alot he'arot lifnei ha-hakhlata ha-sofit?",
+           "fr": "Aura-t-on la possibilité de faire des remarques avant la décision définitive ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "בְּוַדַּאי. אֲנַחְנוּ רוֹצִים לִשְׁמֹעַ אֶת הַצֶּוֶת וְלֹא רַק לְהוֹדִיעַ עַל הַשִּׁנּוּי.",
+           "latin": "Bevadai. Anakhnu rotsim lishmoa et ha-tsevet ve-lo rak lehodia al ha-shinui.",
+           "fr": "Bien sûr. Nous voulons écouter l’équipe et pas seulement annoncer le changement."
+         },
+         {
+           "speaker": "עוֹבֵד",
+           "original": "זֶה חָשׁוּב, כִּי לִפְעָמִים פְּרָט קָטָן יָכוֹל לִיצֹר קֹשִׁי גָּדוֹל.",
+           "latin": "Ze khashuv, ki lif'amim prat katan yakhol litsor koshi gadol.",
+           "fr": "C’est important, car parfois un petit détail peut créer une grande difficulté."
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "אֲנִי מַסְכִּימָה. נְקַבֵּעַ פְּגִישָׁה לְיוֹם רְבִיעִי וְנַעֲבֹר עַל הַהַצָּעוֹת.",
+           "latin": "Ani maskima. Nekabe'a pgisha le-yom revi'i ve-na'avor al ha-hatsa'ot.",
+           "fr": "Je suis d’accord. Fixons une réunion mercredi et examinons les propositions."
+         },
+         {
+           "speaker": "עוֹבֵד",
+           "original": "תּוֹדָה. כָּךְ נוּכַל לְהִתְכּוֹנֵן לַשִּׁנּוּי בְּצוּרָה טוֹבָה יוֹתֵר.",
+           "latin": "Toda. Kakh nukhal lehitkonen la-shinui be-tsura tova yoter.",
+           "fr": "Merci. Ainsi, nous pourrons mieux nous préparer au changement."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passé accompli",
+           "example": "הֶחְלַטְנוּ / נִסִּינוּ",
+           "explanation": "La terminaison ־נוּ marque la première personne du pluriel au passé : nous avons décidé, nous avons essayé."
+         },
+         {
+           "title": "Le futur et l’influence",
+           "example": "יִשְׁפִּיעַ",
+           "explanation": "יִשְׁפִּיעַ (yashpia) est le futur de להשפיע, « influencer / avoir un impact »."
+         },
+         {
+           "title": "La forme passive",
+           "example": "נִכְנָס לְתוֹקֶף",
+           "explanation": "L’expression נִכְנָס לְתוֹקֶף signifie « entrer en vigueur »."
+         },
+         {
+           "title": "L’expression de la possibilité",
+           "example": "תִּהְיֶה אֶפְשָׁרוּת",
+           "explanation": "תִּהְיֶה (tihye) est le futur féminin de « être », en accord avec אֶפְשָׁרוּת."
+         },
+         {
+           "title": "La négation restrictive",
+           "example": "וְלֹא רַק",
+           "explanation": "לֹא רַק… signifie « pas seulement… ». Elle introduit souvent une idée complémentaire."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "לְשַׁנּוֹת",
+           "latin": "leshanot",
+           "meaning": "changer, modifier",
+           "kind": "verbe"
+         },
+         {
+           "term": "פְּעִילוּת",
+           "latin": "pe'ilut",
+           "meaning": "activité",
+           "kind": "nom"
+         },
+         {
+           "term": "מִשְׁמֶרֶת",
+           "latin": "mishmeret",
+           "meaning": "garde, service",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהִתְחַשֵּׁב בְּ",
+           "latin": "lehitkhashev be-",
+           "meaning": "tenir compte de",
+           "kind": "expression"
+         },
+         {
+           "term": "מְעוּדְכָּן",
+           "latin": "me'udkan",
+           "meaning": "actualisé, mis à jour",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְהִכָּנֵס לְתוֹקֶף",
+           "latin": "le-hikanes le-tokef",
+           "meaning": "entrer en vigueur",
+           "kind": "expression"
+         },
+         {
+           "term": "הֶעָרָה",
+           "latin": "he'ara",
+           "meaning": "remarque",
+           "kind": "nom"
+         },
+         {
+           "term": "סוֹפִי",
+           "latin": "sofi",
+           "meaning": "définitif",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לִיצֹר",
+           "latin": "litsor",
+           "meaning": "créer",
+           "kind": "verbe"
+         },
+         {
+           "term": "לְהִתְכּוֹנֵן לְ",
+           "latin": "lehitkonen le-",
+           "meaning": "se préparer à",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "לְשַׁנּוֹת",
+             "פְּעִילוּת",
+             "מִשְׁמֶרֶת"
+           ],
+           "accepted": [
+             "לְשַׁנּוֹת"
+           ],
+           "explanation": "לְשַׁנּוֹת (leshanot) signifie « changer, modifier »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « tenir compte de ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "לְהִתְחַשֵּׁב בְּ"
+           ],
+           "solution": "לְהִתְחַשֵּׁב בְּ",
+           "explanation": "לְהִתְחַשֵּׁב בְּ signifie « tenir compte de »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot ou l’expression hébraïque.",
+           "prompt": "remarque",
+           "accepted": [
+             "הֶעָרָה"
+           ],
+           "solution": "הֶעָרָה",
+           "explanation": "הֶעָרָה signifie « remarque »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « se préparer à » ?",
+           "options": [
+             "סוֹפִי",
+             "לִיצֹר",
+             "לְהִתְכּוֹנֵן לְ"
+           ],
+           "accepted": [
+             "לְהִתְכּוֹנֵן לְ"
+           ],
+           "explanation": "לְהִתְכּוֹנֵן לְ signifie « se préparer à »."
+         }
+       ]
+     }
+   }
+
   },
   dutch: {
    A1: {
