@@ -11299,8 +11299,8 @@ export const lessonContent = {
       },
       {
         "speaker": "חוֹקֶרֶת",
-        "original": "לֹא בְּהֶכְרֵחַ. הַמַּאֲגָרִים שֶׁעֲלֵיהֶם הוּא מִתְאַמֵּן מְשַׁקְּפִים לִפְעָמִים הֲטָיוֹת חֶבְרָתִיּוֹת קַיָּמוֹת.",
-        "latin": "Khokeret. Lo be-hekhre'akh. Ha-ma'agarim she-aleihem hu mit'amen meshakfim lif'amim hatayot khevratiyot kayamot.",
+        "original": "לֹא בְּהֶכְרֵחַ. הַמַּאֲגָרִים שֶׁעֲלֵיהֶם מְאַמְּנִים אֶת הַמּוֹדֵל מְשַׁקְּפִים לִפְעָמִים הֲטָיוֹת חֶבְרָתִיּוֹת קַיָּמוֹת.",
+        "latin": "Khokeret. Lo be-hekhre'akh. Ha-ma'agarim she-aleihem me'amnim et ha-model meshakfim lif'amim hatayot khevratiyot kayamot.",
         "fr": "Pas nécessairement. Les bases de données sur lesquelles il est entraîné reflètent parfois des biais sociaux existants."
       },
       {
@@ -11357,9 +11357,9 @@ export const lessonContent = {
         "explanation": "אַךְ introduit une opposition soutenue, plus formelle que אֲבָל."
       },
       {
-        "title": "Le passif réfléchi / moyen en מִתְפַּעֵל",
-        "example": "הוּא מִתְאַמֵּן",
-        "explanation": "Le binyan התפעל exprime ici le processus par lequel le système est entraîné ; le sujet subit ou participe au processus."
+        "title": "La forme active au pi'el pour décrire l’entraînement",
+        "example": "מְאַמְּנִים אֶת הַמּוֹדֵל",
+        "explanation": "מְאַמְּנִים est ici un verbe actif au pi'el : le sujet implicite (« ils ») entraîne le modèle, introduit par אֶת."
       },
       {
         "title": "L’obligation impersonnelle avec צָרִיךְ",
@@ -11516,8 +11516,8 @@ export const lessonContent = {
       },
       {
         "speaker": "מְתַכְנֵן",
-        "original": "נִצְטָרֵךְ לְהַצְלִיל מִדְרָכוֹת, לִפְתֹּחַ מֶרְכְּזֵי קֵרוּר וּלְהַתְאִים אֶת שְׁעוֹת הַפְּעִילוּת.",
-        "latin": "Metakhnen. Nits'tarekh lehatslil midrakhot, liftoakh merkazei kirur u-lehat'im et sha'ot ha-pe'ilut.",
+        "original": "נִצְטָרֵךְ לְסַפֵּק צֵל לַמִּדְרָכוֹת, לִפְתֹּחַ מֶרְכְּזֵי קֵרוּר וּלְהַתְאִים אֶת שְׁעוֹת הַפְּעִילוּת.",
+        "latin": "Metakhnen. Nits'tarekh lesapek tsel la-mid rak hot, liftoakh merkazei kirur u-lehat'im et sha'ot ha-pe'ilut.",
         "fr": "Nous devrons ombrager les trottoirs, ouvrir des centres de rafraîchissement et adapter les horaires d’activité."
       },
       {
@@ -12156,7 +12156,7 @@ export const lessonContent = {
       {
         "speaker": "חוֹקֵר",
         "original": "נִצְטָרֵךְ לְתַקֵּן אֶת הַמְּדִינִיּוּת, וּלְהַכִּיר בְּכָךְ שֶׁגַּם כַּוָּנָה טוֹבָה עֲלוּלָה לְהָנִיב תּוֹצָאָה שֶׁאֵינָהּ רְצוּיָה.",
-        "latin": "Khoker. Nits'tarekh letaken et ha-mediniyut, u-leh akir be-kakh she-gam kavana tova alula lehaniv totsa'a she-eina ret suya.",
+        "latin": "Khoker. Nits'tarekh letaken et ha-mediniyut, u-leh akir be-kakh she-gam kavana tova alula lehaniv totsa'a she-eina retzuya.",
         "fr": "Nous devrons corriger la politique et reconnaître qu’une bonne intention peut produire un résultat indésirable."
       }
     ],
