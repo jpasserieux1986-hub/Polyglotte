@@ -5369,6 +5369,1025 @@ export const lessonContent = {
    }
   }
  },
+  hebrew: {
+   A1: {
+     "1": {
+       "title": "Faire connaissance",
+       "setting": "Deux élèves se rencontrent à l’oulpan.",
+       "dialogue": [
+         {
+           "speaker": "נועה",
+           "original": "שָׁלוֹם! אֲנִי נוֹעָה. מָה שִׁמְךָ?",
+           "latin": "Shalom! Ani Noa. Ma shimkha?",
+           "fr": "Bonjour ! Je suis Noa. Comment t’appelles-tu ?"
+         },
+         {
+           "speaker": "דָּנִי",
+           "original": "אֲנִי דָּנִי. נָעִים מְאֹד!",
+           "latin": "Ani Dani. Na'im me'od!",
+           "fr": "Je suis Dani. Enchanté !"
+         },
+         {
+           "speaker": "נועה",
+           "original": "אַתָּה מִתֵּל אָבִיב?",
+           "latin": "Ata mi-Tel Aviv?",
+           "fr": "Tu es de Tel-Aviv ?"
+         },
+         {
+           "speaker": "דָּנִי",
+           "original": "לֹא, אֲנִי מֵחֵיפָה. וְאַתְּ?",
+           "latin": "Lo, ani me-Kheifa. Ve'at?",
+           "fr": "Non, je suis de Haïfa. Et toi ?"
+         },
+         {
+           "speaker": "נועה",
+           "original": "אֲנִי מִירוּשָׁלַיִם, אֲבָל עַכְשָׁיו אֲנִי גָּרָה כָּאן.",
+           "latin": "Ani mi-Yerushalayim, aval akhshav ani gara kan.",
+           "fr": "Je suis de Jérusalem, mais maintenant j’habite ici."
+         },
+         {
+           "speaker": "דָּנִי",
+           "original": "אַתְּ לוֹמֶדֶת עִבְרִית בָּאוּלְפָּן?",
+           "latin": "At lomedet ivrit ba-ulpan?",
+           "fr": "Tu apprends l’hébreu à l’oulpan ?"
+         },
+         {
+           "speaker": "נועה",
+           "original": "כֵּן, אֲנִי לוֹמֶדֶת פַּעֲמַיִם בַּשָּׁבוּעַ.",
+           "latin": "Ken, ani lomedet pa'amayim ba-shavua.",
+           "fr": "Oui, j’étudie deux fois par semaine."
+         },
+         {
+           "speaker": "דָּנִי",
+           "original": "אֲנִי לוֹמֵד פַּעַם אַחַת בַּשָּׁבוּעַ.",
+           "latin": "Ani lomed pa'am akhat ba-shavua.",
+           "fr": "Moi, j’étudie une fois par semaine."
+         },
+         {
+           "speaker": "נועה",
+           "original": "יָפֶה! אֲנִי שְׂמֵחָה לְהַכִּיר אוֹתְךָ.",
+           "latin": "Yafe! Ani smeḥa lehakir otkha.",
+           "fr": "Super ! Je suis contente de faire ta connaissance."
+         },
+         {
+           "speaker": "דָּנִי",
+           "original": "גַּם אֲנִי. נִפָּגֵשׁ בַּשִּׁיעוּר!",
+           "latin": "Gam ani. Nippagesh ba-shi'ur!",
+           "fr": "Moi aussi. On se voit en cours !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le verbe être au présent",
+           "example": "אֲנִי נוֹעָה",
+           "explanation": "En hébreu moderne, le verbe « être » est généralement omis au présent."
+         },
+         {
+           "title": "Tu masculin / féminin",
+           "example": "מָה שִׁמְךָ? / וְאַתְּ?",
+           "explanation": "אַתָּה (ata) s’adresse à un homme ; אַתְּ (at) à une femme."
+         },
+         {
+           "title": "La provenance",
+           "example": "אֲנִי מֵחֵיפָה",
+           "explanation": "מִן (min) signifie « de » ; il devient מֵ־ (me-) devant certains mots."
+         },
+         {
+           "title": "Le féminin au présent",
+           "example": "אֲנִי גָּרָה / לוֹמֶדֶת",
+           "explanation": "Le féminin singulier de nombreux verbes se termine en ־ת : lomedet ; le masculin : lomed."
+         },
+         {
+           "title": "La fréquence",
+           "example": "פַּעֲמַיִם בַּשָּׁבוּעַ",
+           "explanation": "פַּעַם אַחַת = une fois ; פַּעֲמַיִם = deux fois."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "שָׁלוֹם",
+           "latin": "shalom",
+           "meaning": "bonjour, paix",
+           "kind": "nom"
+         },
+         {
+           "term": "שֵׁם",
+           "latin": "shem",
+           "meaning": "nom, prénom",
+           "kind": "nom"
+         },
+         {
+           "term": "נָעִים מְאֹד",
+           "latin": "na'im me'od",
+           "meaning": "enchanté",
+           "kind": "expression"
+         },
+         {
+           "term": "מֵ־",
+           "latin": "me-",
+           "meaning": "de, depuis",
+           "kind": "préposition"
+         },
+         {
+           "term": "עַכְשָׁיו",
+           "latin": "akhshav",
+           "meaning": "maintenant",
+           "kind": "adverbe"
+         },
+         {
+           "term": "לָגוּר",
+           "latin": "lagur",
+           "meaning": "habiter",
+           "kind": "verbe"
+         },
+         {
+           "term": "לִלְמוֹד",
+           "latin": "lilmod",
+           "meaning": "étudier",
+           "kind": "verbe"
+         },
+         {
+           "term": "פַּעַם",
+           "latin": "pa'am",
+           "meaning": "fois",
+           "kind": "nom"
+         },
+         {
+           "term": "שָׁבוּעַ",
+           "latin": "shavua",
+           "meaning": "semaine",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַכִּיר",
+           "latin": "lehakir",
+           "meaning": "faire connaissance",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "שָׁלוֹם",
+             "שֵׁם",
+             "נָעִים מְאֹד"
+           ],
+           "accepted": [
+             "שָׁלוֹם"
+           ],
+           "explanation": "שָׁלוֹם (shalom) signifie « bonjour, paix »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « de, depuis ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "מֵ־"
+           ],
+           "solution": "מֵ־",
+           "explanation": "מֵ־ signifie « de, depuis »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot hébreu correspondant.",
+           "prompt": "étudier",
+           "accepted": [
+             "לִלְמוֹד"
+           ],
+           "solution": "לִלְמוֹד",
+           "explanation": "לִלְמוֹד signifie « étudier »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « faire connaissance » ?",
+           "options": [
+             "פַּעַם",
+             "שָׁבוּעַ",
+             "לְהַכִּיר"
+           ],
+           "accepted": [
+             "לְהַכִּיר"
+           ],
+           "explanation": "לְהַכִּיר signifie « faire connaissance »."
+         }
+       ]
+     },
+     "2": {
+       "title": "Commander au café",
+       "setting": "Une cliente commande une boisson et un sandwich.",
+       "dialogue": [
+         {
+           "speaker": "מַלְצָר",
+           "original": "בּוֹקֶר טוֹב! מָה תִּרְצִי לִשְׁתּוֹת?",
+           "latin": "Boker tov! Ma tirtzi lishtot?",
+           "fr": "Bonjour ! Que voudrais-tu boire ?"
+         },
+         {
+           "speaker": "מִיכַל",
+           "original": "אֶסְפְּרֶסוֹ אֶחָד, בְּבַקָּשָׁה.",
+           "latin": "Espresso ekhad, bevakasha.",
+           "fr": "Un espresso, s’il vous plaît."
+         },
+         {
+           "speaker": "מַלְצָר",
+           "original": "אַתְּ רוֹצָה גַּם מַשֶּׁהוּ לֶאֱכוֹל?",
+           "latin": "At rotza gam mashehu le'ekhol?",
+           "fr": "Tu veux aussi quelque chose à manger ?"
+         },
+         {
+           "speaker": "מִיכַל",
+           "original": "כֵּן, יֵשׁ לָכֶם סֶנְדְּוִיץ׳ עִם גְּבִינָה?",
+           "latin": "Ken, yesh lakhem sandwich im gevina?",
+           "fr": "Oui, avez-vous un sandwich au fromage ?"
+         },
+         {
+           "speaker": "מַלְצָר",
+           "original": "כֵּן. אַתְּ רוֹצָה עִם עַגְבָנִיָּה?",
+           "latin": "Ken. At rotza im agvaniya?",
+           "fr": "Oui. Tu le veux avec de la tomate ?"
+         },
+         {
+           "speaker": "מִיכַל",
+           "original": "לֹא, בְּלִי עַגְבָנִיָּה, אֲבָל עִם מְלָפְפוֹן.",
+           "latin": "Lo, bli agvaniya, aval im melafefon.",
+           "fr": "Non, sans tomate, mais avec du concombre."
+         },
+         {
+           "speaker": "מַלְצָר",
+           "original": "וּלְהָבִיא לָךְ גַּם מַיִם?",
+           "latin": "Ulehavi lakh gam mayim?",
+           "fr": "Et t’apporter aussi de l’eau ?"
+         },
+         {
+           "speaker": "מִיכַל",
+           "original": "כֵּן, מַיִם קָרִים, תּוֹדָה.",
+           "latin": "Ken, mayim karim, toda.",
+           "fr": "Oui, de l’eau fraîche, merci."
+         },
+         {
+           "speaker": "מַלְצָר",
+           "original": "זֶה יִהְיֶה מוּכָן בְּעוֹד חָמֵשׁ דַּקּוֹת.",
+           "latin": "Ze yihye mukhan be'od khamesh dakot.",
+           "fr": "Ce sera prêt dans cinq minutes."
+         },
+         {
+           "speaker": "מִיכַל",
+           "original": "מְעוּלֶה, אֲנִי יוֹשֶׁבֶת בַּחוּץ.",
+           "latin": "Me'ule, ani yoshevet ba-khutz.",
+           "fr": "Parfait, je m’installe dehors."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Vouloir au présent",
+           "example": "מָה תִּרְצִי?",
+           "explanation": "תִּרְצִי (tirtzi) est « tu veux » au féminin ; תִּרְצֶה (tirtse) au masculin."
+         },
+         {
+           "title": "L’existence avec יֵשׁ",
+           "example": "יֵשׁ לָכֶם סֶנְדְּוִיץ׳?",
+           "explanation": "יֵשׁ (yesh) signifie « il y a / avoir » : yesh lakhem = vous avez."
+         },
+         {
+           "title": "La négation בְּלִי",
+           "example": "בְּלִי עַגְבָנִיָּה",
+           "explanation": "בְּלִי (bli) signifie « sans » et précède le nom."
+         },
+         {
+           "title": "La préposition עִם",
+           "example": "עִם גְּבִינָה",
+           "explanation": "עִם (im) signifie « avec »."
+         },
+         {
+           "title": "Le futur de être",
+           "example": "זֶה יִהְיֶה מוּכָן",
+           "explanation": "יִהְיֶה (yihye) est le futur masculin singulier de « être »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "בּוֹקֶר טוֹב",
+           "latin": "boker tov",
+           "meaning": "bonjour (matin)",
+           "kind": "formule"
+         },
+         {
+           "term": "לִשְׁתּוֹת",
+           "latin": "lishtot",
+           "meaning": "boire",
+           "kind": "verbe"
+         },
+         {
+           "term": "לֶאֱכוֹל",
+           "latin": "le'ekhol",
+           "meaning": "manger",
+           "kind": "verbe"
+         },
+         {
+           "term": "גְּבִינָה",
+           "latin": "gevina",
+           "meaning": "fromage",
+           "kind": "nom"
+         },
+         {
+           "term": "עַגְבָנִיָּה",
+           "latin": "agvaniya",
+           "meaning": "tomate",
+           "kind": "nom"
+         },
+         {
+           "term": "מְלָפְפוֹן",
+           "latin": "melafefon",
+           "meaning": "concombre",
+           "kind": "nom"
+         },
+         {
+           "term": "בְּלִי",
+           "latin": "bli",
+           "meaning": "sans",
+           "kind": "préposition"
+         },
+         {
+           "term": "מַיִם",
+           "latin": "mayim",
+           "meaning": "eau",
+           "kind": "nom"
+         },
+         {
+           "term": "קָרִים",
+           "latin": "karim",
+           "meaning": "frais, froids",
+           "kind": "adjectif"
+         },
+         {
+           "term": "דַּקָּה",
+           "latin": "daka",
+           "meaning": "minute",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "בּוֹקֶר טוֹב",
+             "לִשְׁתּוֹת",
+             "לֶאֱכוֹל"
+           ],
+           "accepted": [
+             "בּוֹקֶר טוֹב"
+           ],
+           "explanation": "בּוֹקֶר טוֹב (boker tov) signifie « bonjour (matin) »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « fromage ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "גְּבִינָה"
+           ],
+           "solution": "גְּבִינָה",
+           "explanation": "גְּבִינָה signifie « fromage »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot hébreu correspondant.",
+           "prompt": "sans",
+           "accepted": [
+             "בְּלִי"
+           ],
+           "solution": "בְּלִי",
+           "explanation": "בְּלִי signifie « sans »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « minute » ?",
+           "options": [
+             "מַיִם",
+             "קָרִים",
+             "דַּקָּה"
+           ],
+           "accepted": [
+             "דַּקָּה"
+           ],
+           "explanation": "דַּקָּה signifie « minute »."
+         }
+       ]
+     },
+     "3": {
+       "title": "Demander son chemin",
+       "setting": "Un touriste cherche un musée dans le centre de Jérusalem.",
+       "dialogue": [
+         {
+           "speaker": "תַּיָּר",
+           "original": "סְלִיחָה, אֵיפֹה הַמּוּזֵאוֹן?",
+           "latin": "Slikha, eifo ha-muze'on?",
+           "fr": "Excusez-moi, où est le musée ?"
+         },
+         {
+           "speaker": "עוֹבֶרֶת אוֹרַח",
+           "original": "הוּא לֹא רָחוֹק. תַּמְשִׁיךְ יָשָׁר.",
+           "latin": "Hu lo rakhokh. Tamshikh yashar.",
+           "fr": "Il n’est pas loin. Continuez tout droit."
+         },
+         {
+           "speaker": "תַּיָּר",
+           "original": "וְאַחֲרֵי הָרֶמְזוֹר?",
+           "latin": "Ve'akharei ha-remzor?",
+           "fr": "Et après le feu ?"
+         },
+         {
+           "speaker": "עוֹבֶרֶת אוֹרַח",
+           "original": "תִּפְנֶה שְׂמֹאל בָּרְחוֹב הַשֵּׁנִי.",
+           "latin": "Tifne smol ba-rekhov ha-sheni.",
+           "fr": "Tournez à gauche dans la deuxième rue."
+         },
+         {
+           "speaker": "תַּיָּר",
+           "original": "כַּמָּה זְמַן זֶה לוֹקֵחַ בְּרֶגֶל?",
+           "latin": "Kama zman ze loke'akh be-regel?",
+           "fr": "Combien de temps cela prend-il à pied ?"
+         },
+         {
+           "speaker": "עוֹבֶרֶת אוֹרַח",
+           "original": "עֶשֶׂר דַּקּוֹת, אוּלַי קְצָת פָּחוֹת.",
+           "latin": "Eser dakot, ulai ktzat pakhot.",
+           "fr": "Dix minutes, peut-être un peu moins."
+         },
+         {
+           "speaker": "תַּיָּר",
+           "original": "יֵשׁ תַּחֲנַת אוֹטוֹבּוּס קְרוֹבָה?",
+           "latin": "Yesh takhanat autobus krova?",
+           "fr": "Y a-t-il un arrêt de bus à proximité ?"
+         },
+         {
+           "speaker": "עוֹבֶרֶת אוֹרַח",
+           "original": "כֵּן, מוּל הַבַּנְק, מִצַּד יָמִין.",
+           "latin": "Ken, mul ha-bank, mi-tsad yamin.",
+           "fr": "Oui, en face de la banque, sur la droite."
+         },
+         {
+           "speaker": "תַּיָּר",
+           "original": "תּוֹדָה רַבָּה עַל הָעֶזְרָה.",
+           "latin": "Toda raba al ha-ezra.",
+           "fr": "Merci beaucoup pour votre aide."
+         },
+         {
+           "speaker": "עוֹבֶרֶת אוֹרַח",
+           "original": "בְּכֵיף! תְּהַנֶּה מֵהַבִּיקוּר.",
+           "latin": "Be-kef! Tehane me-ha-bikur.",
+           "fr": "Avec plaisir ! Profitez de votre visite."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le mot interrogatif אֵיפֹה",
+           "example": "אֵיפֹה הַמּוּזֵאוֹן?",
+           "explanation": "אֵיפֹה (eifo) signifie « où »."
+         },
+         {
+           "title": "L’impératif",
+           "example": "תַּמְשִׁיךְ יָשָׁר",
+           "explanation": "תַּמְשִׁיךְ (tamshikh) donne une instruction à un homme : continuez."
+         },
+         {
+           "title": "Les directions",
+           "example": "שְׂמֹאל / יָמִין",
+           "explanation": "שְׂמֹאל (smol) = gauche ; יָמִין (yamin) = droite."
+         },
+         {
+           "title": "La durée avec לוקח",
+           "example": "כַּמָּה זְמַן זֶה לוֹקֵחַ?",
+           "explanation": "זֶה לוֹקֵחַ signifie « cela prend »."
+         },
+         {
+           "title": "L’accord de l’adjectif",
+           "example": "תַּחֲנָה קְרוֹבָה",
+           "explanation": "קָרוֹב (karov) devient קְרוֹבָה (krova) au féminin."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "סְלִיחָה",
+           "latin": "slikha",
+           "meaning": "excusez-moi",
+           "kind": "formule"
+         },
+         {
+           "term": "אֵיפֹה",
+           "latin": "eifo",
+           "meaning": "où",
+           "kind": "mot interrogatif"
+         },
+         {
+           "term": "מוּזֵאוֹן",
+           "latin": "muze'on",
+           "meaning": "musée",
+           "kind": "nom"
+         },
+         {
+           "term": "יָשָׁר",
+           "latin": "yashar",
+           "meaning": "tout droit",
+           "kind": "adverbe"
+         },
+         {
+           "term": "לִפְנוֹת",
+           "latin": "lifnot",
+           "meaning": "tourner",
+           "kind": "verbe"
+         },
+         {
+           "term": "שְׂמֹאל",
+           "latin": "smol",
+           "meaning": "gauche",
+           "kind": "nom"
+         },
+         {
+           "term": "יָמִין",
+           "latin": "yamin",
+           "meaning": "droite",
+           "kind": "nom"
+         },
+         {
+           "term": "בְּרֶגֶל",
+           "latin": "be-regel",
+           "meaning": "à pied",
+           "kind": "expression"
+         },
+         {
+           "term": "תַּחֲנָה",
+           "latin": "takhaná",
+           "meaning": "arrêt, station",
+           "kind": "nom"
+         },
+         {
+           "term": "עֶזְרָה",
+           "latin": "ezra",
+           "meaning": "aide",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "סְלִיחָה",
+             "אֵיפֹה",
+             "מוּזֵאוֹן"
+           ],
+           "accepted": [
+             "סְלִיחָה"
+           ],
+           "explanation": "סְלִיחָה (slikha) signifie « excusez-moi »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « tout droit ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "יָשָׁר"
+           ],
+           "solution": "יָשָׁר",
+           "explanation": "יָשָׁר signifie « tout droit »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot hébreu correspondant.",
+           "prompt": "droite",
+           "accepted": [
+             "יָמִין"
+           ],
+           "solution": "יָמִין",
+           "explanation": "יָמִין signifie « droite »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « aide » ?",
+           "options": [
+             "בְּרֶגֶל",
+             "תַּחֲנָה",
+             "עֶזְרָה"
+           ],
+           "accepted": [
+             "עֶזְרָה"
+           ],
+           "explanation": "עֶזְרָה signifie « aide »."
+         }
+       ]
+     },
+     "4": {
+       "title": "À l’hôtel",
+       "setting": "Un voyageur arrive à la réception d’un hôtel à Haïfa.",
+       "dialogue": [
+         {
+           "speaker": "פְּקִידָה",
+           "original": "עֶרֶב טוֹב, אֵיךְ אֶפְשָׁר לַעֲזוֹר?",
+           "latin": "Erev tov, ekh efshar la'azor?",
+           "fr": "Bonsoir, comment puis-je vous aider ?"
+         },
+         {
+           "speaker": "אוֹרֵחַ",
+           "original": "יֵשׁ לִי הַזְמָנָה עַל שֵׁם כֹּהֵן.",
+           "latin": "Yesh li hazmana al shem Cohen.",
+           "fr": "J’ai une réservation au nom de Cohen."
+         },
+         {
+           "speaker": "פְּקִידָה",
+           "original": "בְּוַדַּאי. אֶפְשָׁר לִרְאוֹת תְּעוּדָה מְזַהָה?",
+           "latin": "Bevadai. Efshar lir'ot te'uda mezaha?",
+           "fr": "Bien sûr. Puis-je voir une pièce d’identité ?"
+         },
+         {
+           "speaker": "אוֹרֵחַ",
+           "original": "כֵּן, הִנֵּה הַדַּרְכּוֹן שֶׁלִּי.",
+           "latin": "Ken, hine ha-darkon sheli.",
+           "fr": "Oui, voici mon passeport."
+         },
+         {
+           "speaker": "פְּקִידָה",
+           "original": "תּוֹדָה. הַחֶדֶר שֶׁלְּךָ בְּקוֹמָה שְׁלִישִׁית.",
+           "latin": "Toda. Ha-kheder shelkha be-koma shlishit.",
+           "fr": "Merci. Votre chambre est au troisième étage."
+         },
+         {
+           "speaker": "אוֹרֵחַ",
+           "original": "יֵשׁ מַעֲלִית בַּמִּלּוּן?",
+           "latin": "Yesh ma'alit ba-malon?",
+           "fr": "Y a-t-il un ascenseur dans l’hôtel ?"
+         },
+         {
+           "speaker": "פְּקִידָה",
+           "original": "כֵּן, לְיַד הַמַּדְרֵגוֹת.",
+           "latin": "Ken, leyad ha-madregot.",
+           "fr": "Oui, à côté des escaliers."
+         },
+         {
+           "speaker": "אוֹרֵחַ",
+           "original": "מָתַי מַגִּישִׁים אֶת אֲרוּחַת הַבֹּקֶר?",
+           "latin": "Matai magishim et arukhat ha-boker?",
+           "fr": "À quelle heure sert-on le petit-déjeuner ?"
+         },
+         {
+           "speaker": "פְּקִידָה",
+           "original": "מִשֶּׁבַע עַד עֶשֶׂר, בַּחֶדֶר לְיַד הַלּוֹבִּי.",
+           "latin": "Mi-sheva ad eser, ba-kheder leyad ha-lobi.",
+           "fr": "De sept à dix heures, dans la salle près du hall."
+         },
+         {
+           "speaker": "אוֹרֵחַ",
+           "original": "מְעוּלֶה, תּוֹדָה עַל הַכֹּל.",
+           "latin": "Me'ule, toda al ha-kol.",
+           "fr": "Parfait, merci pour tout."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Avoir avec יש",
+           "example": "יֵשׁ לִי הַזְמָנָה",
+           "explanation": "יֵשׁ לִי signifie « j’ai »."
+         },
+         {
+           "title": "La demande polie",
+           "example": "אֶפְשָׁר לִרְאוֹת…?",
+           "explanation": "אֶפְשָׁר (efshar) signifie « peut-on ». Il est suivi de לְ + infinitif."
+         },
+         {
+           "title": "Les possessifs",
+           "example": "הַדַּרְכּוֹן שֶׁלִּי",
+           "explanation": "שֶׁלִּי = à moi ; שֶׁלְּךָ = à toi (masculin)."
+         },
+         {
+           "title": "Les ordinaux",
+           "example": "קוֹמָה שְׁלִישִׁית",
+           "explanation": "שְׁלִישִׁית signifie troisième au féminin, en accord avec קוֹמָה."
+         },
+         {
+           "title": "De… à…",
+           "example": "מִשֶּׁבַע עַד עֶשֶׂר",
+           "explanation": "מִן… עַד… exprime un intervalle : de… à…"
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "עֶרֶב טוֹב",
+           "latin": "erev tov",
+           "meaning": "bonsoir",
+           "kind": "formule"
+         },
+         {
+           "term": "הַזְמָנָה",
+           "latin": "hazmana",
+           "meaning": "réservation",
+           "kind": "nom"
+         },
+         {
+           "term": "עַל שֵׁם",
+           "latin": "al shem",
+           "meaning": "au nom de",
+           "kind": "expression"
+         },
+         {
+           "term": "תְּעוּדָה מְזַהָה",
+           "latin": "te'uda mezaha",
+           "meaning": "pièce d’identité",
+           "kind": "nom"
+         },
+         {
+           "term": "דַּרְכּוֹן",
+           "latin": "darkon",
+           "meaning": "passeport",
+           "kind": "nom"
+         },
+         {
+           "term": "חֶדֶר",
+           "latin": "kheder",
+           "meaning": "chambre",
+           "kind": "nom"
+         },
+         {
+           "term": "קוֹמָה",
+           "latin": "koma",
+           "meaning": "étage",
+           "kind": "nom"
+         },
+         {
+           "term": "מַעֲלִית",
+           "latin": "ma'alit",
+           "meaning": "ascenseur",
+           "kind": "nom"
+         },
+         {
+           "term": "מַדְרֵגוֹת",
+           "latin": "madregot",
+           "meaning": "escaliers",
+           "kind": "nom"
+         },
+         {
+           "term": "אֲרוּחַת הַבֹּקֶר",
+           "latin": "arukhat ha-boker",
+           "meaning": "petit-déjeuner",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "עֶרֶב טוֹב",
+             "הַזְמָנָה",
+             "עַל שֵׁם"
+           ],
+           "accepted": [
+             "עֶרֶב טוֹב"
+           ],
+           "explanation": "עֶרֶב טוֹב (erev tov) signifie « bonsoir »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « pièce d’identité ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "תְּעוּדָה מְזַהָה"
+           ],
+           "solution": "תְּעוּדָה מְזַהָה",
+           "explanation": "תְּעוּדָה מְזַהָה signifie « pièce d’identité »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot hébreu correspondant.",
+           "prompt": "étage",
+           "accepted": [
+             "קוֹמָה"
+           ],
+           "solution": "קוֹמָה",
+           "explanation": "קוֹמָה signifie « étage »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « petit-déjeuner » ?",
+           "options": [
+             "מַעֲלִית",
+             "מַדְרֵגוֹת",
+             "אֲרוּחַת הַבֹּקֶר"
+           ],
+           "accepted": [
+             "אֲרוּחַת הַבֹּקֶר"
+           ],
+           "explanation": "אֲרוּחַת הַבֹּקֶר signifie « petit-déjeuner »."
+         }
+       ]
+     },
+     "5": {
+       "title": "Organiser une sortie",
+       "setting": "Deux amis organisent une journée à la plage.",
+       "dialogue": [
+         {
+           "speaker": "אֲבִי",
+           "original": "מָה אַתְּ אוֹמֶרֶת עַל לָלֶכֶת לַיָּם בְּשַׁבָּת?",
+           "latin": "Ma at omeret al lalekhet la-yam be-shabat?",
+           "fr": "Que dirais-tu d’aller à la mer samedi ?"
+         },
+         {
+           "speaker": "מַיָּה",
+           "original": "רַעְיוֹן מְעוּלֶה! בְּאֵיזוֹ שָׁעָה נֵצֵא?",
+           "latin": "Ra'ayon me'ule! Be'eizo sha'a netse?",
+           "fr": "Excellente idée ! À quelle heure partirons-nous ?"
+         },
+         {
+           "speaker": "אֲבִי",
+           "original": "אִם נֵצֵא מֻקְדָּם, נִמְצָא מָקוֹם טוֹב לָשֶׁבֶת.",
+           "latin": "Im netse mukdam, nimtsa makom tov lashevet.",
+           "fr": "Si nous partons tôt, nous trouverons un bon endroit où nous asseoir."
+         },
+         {
+           "speaker": "מַיָּה",
+           "original": "אֲנִי צְרִיכָה לִקְנוֹת מַשֶּׁהוּ לֶאֱכוֹל בַּדֶּרֶךְ.",
+           "latin": "Ani tsrikha liknot mashehu le'ekhol ba-derekh.",
+           "fr": "Je dois acheter quelque chose à manger pour la route."
+         },
+         {
+           "speaker": "אֲבִי",
+           "original": "אֶפְשָׁר לַעֲצֹר בַּסוּפֶּרְמַרְקֶט לִפְנֵי הַיָּם.",
+           "latin": "Efshar la'atsor ba-supermarket lifnei ha-yam.",
+           "fr": "On peut s’arrêter au supermarché avant la mer."
+         },
+         {
+           "speaker": "מַיָּה",
+           "original": "טוֹב. אֲנִי אָבִיא פֵּרוֹת וּמַיִם.",
+           "latin": "Tov. Ani avi perot u-mayim.",
+           "fr": "D’accord. J’apporterai des fruits et de l’eau."
+         },
+         {
+           "speaker": "אֲבִי",
+           "original": "אֲנִי אָקַח מַגֶּבֶת וְכַדּוּר.",
+           "latin": "Ani ekakh magevet ve-kadur.",
+           "fr": "Je prendrai une serviette et un ballon."
+         },
+         {
+           "speaker": "מַיָּה",
+           "original": "מָה נַעֲשֶׂה אִם יִהְיֶה קַר?",
+           "latin": "Ma na'ase im yihye kar?",
+           "fr": "Que ferons-nous s’il fait froid ?"
+         },
+         {
+           "speaker": "אֲבִי",
+           "original": "נִמְצָא בֵּית קָפֶה קָרוֹב וְנִשְׁתֶּה מַשֶּׁהוּ חַם.",
+           "latin": "Nimtsa beit kafe karov ve-nishte mashehu kham.",
+           "fr": "Nous trouverons un café à proximité et boirons quelque chose de chaud."
+         },
+         {
+           "speaker": "מַיָּה",
+           "original": "סִכַּמְנוּ! אֲנִי מְחַכָּה לְשַׁבָּת.",
+           "latin": "Sikhámnu! Ani mekhaka le-shabat.",
+           "fr": "C’est entendu ! J’ai hâte d’être à samedi."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Proposer une activité",
+           "example": "מָה אַתְּ אוֹמֶרֶת עַל…?",
+           "explanation": "Expression courante pour demander « que dirais-tu de… ? »."
+         },
+         {
+           "title": "Le futur au pluriel",
+           "example": "נֵצֵא / נִמְצָא",
+           "explanation": "Le préfixe נ־ marque souvent la première personne du pluriel au futur."
+         },
+         {
+           "title": "La condition avec אם",
+           "example": "אִם נֵצֵא מֻקְדָּם…",
+           "explanation": "אִם signifie « si »."
+         },
+         {
+           "title": "L’obligation",
+           "example": "אֲנִי צְרִיכָה לִקְנוֹת",
+           "explanation": "צָרִיךְ au masculin, צְרִיכָה au féminin, suivi de לְ + infinitif."
+         },
+         {
+           "title": "Le futur pour les projets",
+           "example": "אָבִיא / אָקַח",
+           "explanation": "אָבִיא = j’apporterai ; אָקַח = je prendrai."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "לָלֶכֶת",
+           "latin": "lalekhet",
+           "meaning": "aller, marcher",
+           "kind": "verbe"
+         },
+         {
+           "term": "הַיָּם",
+           "latin": "ha-yam",
+           "meaning": "la mer",
+           "kind": "nom"
+         },
+         {
+           "term": "רַעְיוֹן",
+           "latin": "ra'ayon",
+           "meaning": "idée",
+           "kind": "nom"
+         },
+         {
+           "term": "מֻקְדָּם",
+           "latin": "mukdam",
+           "meaning": "tôt",
+           "kind": "adverbe"
+         },
+         {
+           "term": "לִמְצֹא",
+           "latin": "limtso",
+           "meaning": "trouver",
+           "kind": "verbe"
+         },
+         {
+           "term": "לִקְנוֹת",
+           "latin": "liknot",
+           "meaning": "acheter",
+           "kind": "verbe"
+         },
+         {
+           "term": "בַּדֶּרֶךְ",
+           "latin": "ba-derekh",
+           "meaning": "en chemin",
+           "kind": "expression"
+         },
+         {
+           "term": "פֵּרוֹת",
+           "latin": "perot",
+           "meaning": "fruits",
+           "kind": "nom"
+         },
+         {
+           "term": "מַגֶּבֶת",
+           "latin": "magevet",
+           "meaning": "serviette",
+           "kind": "nom"
+         },
+         {
+           "term": "לְחַכּוֹת לְ",
+           "latin": "lekhakot le-",
+           "meaning": "attendre, avoir hâte de",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le mot hébreu correspondant.",
+           "options": [
+             "לָלֶכֶת",
+             "הַיָּם",
+             "רַעְיוֹן"
+           ],
+           "accepted": [
+             "לָלֶכֶת"
+           ],
+           "explanation": "לָלֶכֶת (lalekhet) signifie « aller, marcher »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « tôt ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "מֻקְדָּם"
+           ],
+           "solution": "מֻקְדָּם",
+           "explanation": "מֻקְדָּם signifie « tôt »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot hébreu correspondant.",
+           "prompt": "en chemin",
+           "accepted": [
+             "בַּדֶּרֶךְ"
+           ],
+           "solution": "בַּדֶּרֶךְ",
+           "explanation": "בַּדֶּרֶךְ signifie « en chemin »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « attendre, avoir hâte de » ?",
+           "options": [
+             "פֵּרוֹת",
+             "מַגֶּבֶת",
+             "לְחַכּוֹת לְ"
+           ],
+           "accepted": [
+             "לְחַכּוֹת לְ"
+           ],
+           "explanation": "לְחַכּוֹת לְ signifie « attendre, avoir hâte de »."
+         }
+       ]
+     }
+   }
+  },
   dutch: {
    A1: {
      "1": {
