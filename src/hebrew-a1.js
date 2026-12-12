@@ -166,7 +166,7 @@ export const hebrewA1Lessons = {
         {speaker:'לִיאוֹר',original:'מָה אַתָּה עוֹשֶׂה בַּבֹּקֶר?',latin:'Mah atah ose ba-boker?',fr:'Que fais-tu le matin ?'},
         {speaker:'דָּנָה',original:'אֲנִי קָם בְּשֶׁבַע וְשׁוֹתֶה קָפֶה.',latin:'Ani kam be-sheva ve-shoté kafe.',fr:'Je me lève à sept heures et je bois un café.'},
         {speaker:'לִיאוֹר',original:'אַתְּ אוֹכֶלֶת אֲרוּחַת בֹּקֶר בַּבַּיִת?',latin:'At okhelet arukhat boker ba-bayit?',fr:'Tu prends ton petit-déjeuner à la maison ?'},
-        {speaker:'דָּנָה',original:'לִפְעָמִים. אִם אֲנִי מְמַהֶרֶת, אֲנִי אוֹכֶלֶת בַּעֲבוֹדָה.',latin:'Lifʿamim. Im ani memaherет, ani okhelet ba-avodah.',fr:'Parfois. Si je suis pressée, je mange au travail.'},
+        {speaker:'דָּנָה',original:'לִפְעָמִים. אִם אֲנִי מְמַהֶרֶת, אֲנִי אוֹכֶלֶת בַּעֲבוֹדָה.',latin:'Lifʿamim. Im ani memaheret, ani okhelet ba-avodah.',fr:'Parfois. Si je suis pressée, je mange au travail.'},
         {speaker:'לִיאוֹר',original:'בְּאֵיזוֹ שָׁעָה אַתְּ מַתְחִילָה לַעֲבוֹד?',latin:'Be-eizo shaʿah at matkhilah laʿavod?',fr:'À quelle heure commences-tu à travailler ?'},
         {speaker:'דָּנָה',original:'בְּתֵשַׁע. אֲנִי נוֹסַעַת לָעֲבוֹדָה בָּאוֹטוֹבּוּס.',latin:'Be-tesha. Ani nosaʿat la-avodah ba-otobus.',fr:'À neuf heures. Je vais au travail en bus.'},
         {speaker:'לִיאוֹר',original:'מָה אַתְּ עוֹשָׂה אַחֲרֵי הָעֲבוֹדָה?',latin:'Mah at osah akharei ha-avodah?',fr:'Que fais-tu après le travail ?'},
