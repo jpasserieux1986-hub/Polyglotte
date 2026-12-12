@@ -10,7 +10,7 @@ export const hebrewB1Lessons = {
         {speaker:'עָמִית',original:'גַּם הָעִירִיָּה צְרִיכָה לְהַצִּיב יוֹתֵר פַּחִים לְמִחְזוּר.',latin:'Gam ha-iriya tsrikha lehatsiv yoter pakhim le-mikhzur.',fr:'La municipalité devrait aussi installer davantage de poubelles de recyclage.'},
         {speaker:'לִיאוֹר',original:'אֲנִי מַסְכִּים. אִם הַפַּחִים יִהְיוּ קְרוֹבִים, יוֹתֵר אֲנָשִׁים יִשְׁתַּמְּשׁוּ בָּהֶם.',latin:'Ani maskim. Im ha-pakhim yihyu krovim, yoter anashim yishtamshu bahem.',fr:'Je suis d’accord. Si les poubelles sont proches, davantage de personnes les utiliseront.'},
         {speaker:'עָמִית',original:'מָה אַתָּה עוֹשֶׂה כְּדֵי לְחַסֵּךְ מַיִם?',latin:'Mah atah ose kedei lekhasekh mayim?',fr:'Que fais-tu pour économiser l’eau ?'},
-        {speaker:'לִיאוֹר',original:'אֲנִי מְקַצֵּר אֶת הַמִּקְלַחַת וְלֹא מַשְׁאִיר אֶת הַבֶּרֶז פָּתוּחַ.',latin:'Ani mekatser et ha-miklakhat ve-lo mashir et ha-berז patuakh.',fr:'Je prends des douches plus courtes et je ne laisse pas le robinet ouvert.'},
+        {speaker:'לִיאוֹר',original:'אֲנִי מְקַצֵּר אֶת הַמִּקְלַחַת וְלֹא מַשְׁאִיר אֶת הַבֶּרֶז פָּתוּחַ.',latin:'Ani mekatser et ha-miklakhat ve-lo mashir et ha-berez patuakh.',fr:'Je prends des douches plus courtes et je ne laisse pas le robinet ouvert.'},
         {speaker:'עָמִית',original:'אִם כֻּלָּנוּ נַעֲשֶׂה שִׁנּוּיִים קְטַנִּים, נוּכַל לְהַשְׁפִּיעַ.',latin:'Im khulanu naʿase shinuyim ktanim, nukhal lehashpiʿa.',fr:'Si nous faisons tous de petits changements, nous pourrons avoir un impact.'},
         {speaker:'לִיאוֹר',original:'נָכוֹן. הַדָּבָר הַחָשׁוּב הוּא לְהַתְמִיד.',latin:'Nakhon. Ha-davar ha-khashuv hu lehatmid.',fr:'Exactement. L’important est de persévérer.'}
       ],
@@ -44,15 +44,15 @@ export const hebrewB1Lessons = {
       title:'לִלְמוֹד בְּמֶשֶׁךְ כָּל הַחַיִּים', setting:'לדבר על לימודים והכשרה',
       dialogue:[
         {speaker:'מִיכָל',original:'אַתָּה חוֹשֵׁב לִלְמוֹד מִשֶּׁהוּ חָדָשׁ בַּשָּׁנָה הַבָּאָה?',latin:'Atah khoshev lilmod mashehu khadash ba-shanah ha-baʾah?',fr:'Penses-tu apprendre quelque chose de nouveau l’année prochaine ?'},
-        {speaker:'אֶרֶז',original:'כֵּן, אֲנִי רוֹצֶה לְהִרְשֵׁם לְקוּרְס בְּתִכְנוּת.',latin:'Ken, ani rotseh lehirashem le-kורס be-tikhnut.',fr:'Oui, je veux m’inscrire à un cours de programmation.'},
+        {speaker:'אֶרֶז',original:'כֵּן, אֲנִי רוֹצֶה לְהִרְשֵׁם לְקוּרְס בְּתִכְנוּת.',latin:'Ken, ani rotseh lehirashem le-kurs be-tikhnut.',fr:'Oui, je veux m’inscrire à un cours de programmation.'},
         {speaker:'מִיכָל',original:'לָמָּה בָּחַרְתָּ בַּתְּחוּם הַזֶּה?',latin:'Lamah bakharta ba-tkhum ha-zeh?',fr:'Pourquoi as-tu choisi ce domaine ?'},
         {speaker:'אֶרֶז',original:'כִּי הוּא מְעַנְיֵן וְיָכוֹל לַעֲזוֹר לִי בָּעֲבוֹדָה.',latin:'Ki hu meʿanyen ve-yakhol laʿazor li ba-avodah.',fr:'Parce qu’il est intéressant et qu’il peut m’aider dans mon travail.'},
-        {speaker:'מִיכָל',original:'הַאִם הַקּוּרְס מִתְקַיֵּם בָּעֶרֶב?',latin:'Ha-im ha-kורס mitkayem ba-erev?',fr:'Le cours a-t-il lieu le soir ?'},
+        {speaker:'מִיכָל',original:'הַאִם הַקּוּרְס מִתְקַיֵּם בָּעֶרֶב?',latin:'Ha-im ha-kurs mitkayem ba-erev?',fr:'Le cours a-t-il lieu le soir ?'},
         {speaker:'אֶרֶז',original:'כֵּן, פַּעֲמַיִם בַּשָּׁבוּעַ, אַחֲרֵי הָעֲבוֹדָה.',latin:'Ken, paʿamayim ba-shavua, akharei ha-avodah.',fr:'Oui, deux fois par semaine, après le travail.'},
         {speaker:'מִיכָל',original:'זֶה דּוֹרֵשׁ הַרְבֵּה זְמַן וְהַשְׁקָעָה.',latin:'Ze doresh harbeh zman ve-hashkaʿah.',fr:'Cela demande beaucoup de temps et d’investissement.'},
         {speaker:'אֶרֶז',original:'נָכוֹן, אֲבָל אֲנִי מַאֲמִין שֶׁכְּדַאי לְהַמְשִׁיךְ לִלְמוֹד.',latin:'Nakhon, aval ani maʾamin she-kedai lehamshikh lilmod.',fr:'C’est vrai, mais je crois qu’il vaut la peine de continuer à apprendre.'},
         {speaker:'מִיכָל',original:'אֲנִי מַסְכִּימָה. לְמִידָה עוֹזֶרֶת לָנוּ לְהִתְפַּתֵּחַ.',latin:'Ani maskimah. Lemidah ozeret lanu lehitpateakh.',fr:'Je suis d’accord. L’apprentissage nous aide à évoluer.'},
-        {speaker:'אֶרֶז',original:'אִם תִּרְצִי, אוּכַל לְסַפֵּר לָךְ עַל הַקּוּרְס אַחֲרֵי שֶׁאֶתְחִיל.',latin:'Im titsri, ukhal lesaper lakh ʿal ha-kורס akharei she-etkhil.',fr:'Si tu veux, je pourrai te parler du cours après avoir commencé.'}
+        {speaker:'אֶרֶז',original:'אִם תִּרְצִי, אוּכַל לְסַפֵּר לָךְ עַל הַקּוּרְס אַחֲרֵי שֶׁאֶתְחִיל.',latin:'Im titsri, ukhal lesaper lakh ʿal ha-kurs akharei she-etkhil.',fr:'Si tu veux, je pourrai te parler du cours après avoir commencé.'}
       ],
       grammar:[
         {title:'Exprimer une intention avec רוצה ל־',example:'אֲנִי רוֹצֶה לְהִרְשֵׁם.',explanation:'רוצה + infinitif signifie vouloir faire quelque chose.'},
