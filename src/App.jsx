@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { languages, resources, lessonContent } from './data';
+import { farsiLessons } from './farsi';
 import { greekLessons } from './greek';
 import { greekA1Lessons } from './greek-a1';
 import { greekB1Lessons } from './greek-b1';
@@ -60,6 +61,7 @@ lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, .
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseA1Lessons };
+lessonContent.farsi = { ...(lessonContent.farsi || {}), ...farsiLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -87,9 +89,9 @@ const googleLanguageCodes = {
  albanian:'sq', german:'de', masri:'ar', sudanese:'ar', armenian:'hy',
  chinese:'zh-CN', darija:'ar', georgian:'ka', greek:'el', hebrew:'he',
  italian:'it', japanese:'ja', dutch:'nl', pashto:'ps', portuguese:'pt-PT',
- romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', wolof:'wo'
+ romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', wolof:'wo', farsi:'fa'
 };
-const isArabicScript = (id) => ['darija','masri','sudanese','hebrew'].includes(id);
+const isArabicScript = (id) => ['darija','masri','sudanese','hebrew','farsi'].includes(id);
 const googleTranslateUrl = (languageId, phrase) =>
  'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(phrase)+'&op=translate';
 
