@@ -130,3 +130,10 @@
 .language-video-resource a:hover{text-decoration:underline}
 .language-video-resource a b{font-size:12px}
 @media(max-width:600px){.language-video-resource{align-items:flex-start;flex-direction:column;gap:5px;margin:-4px 0 17px}}
+
+
+/* Accès en haut de page à 50study Speak */
+.speak-modal-trigger{border:1px solid #9bbdbb;border-radius:4px;background:#edf5f3;color:#326d75;padding:9px 13px;font:600 11px 'DM Sans';cursor:pointer;white-space:nowrap}
+.speak-modal-trigger:hover{background:#dcece9;border-color:#6d9d9f}
+.speak-modal-trigger span{color:#438b9a;margin-left:5px}
+@media(max-width:760px){.top-actions{display:flex;gap:0;margin-left:auto;margin-right:10px}.top-actions a{display:none}.speak-modal-trigger{font-size:10px;padding:8px 9px}}
