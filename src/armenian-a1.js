@@ -11,7 +11,7 @@ export const armenianA1Lessons = {
         {speaker:'Դավիթ',original:'Մետրոյով ավելի արագ կլինի։',latin:'Metroyov aveli arag klini.',fr:'En métro, ce sera plus rapide.'},
         {speaker:'Անի',original:'Որտե՞ղ է մոտակա կայարանը։',latin:'Vortegh e motaka kayarany?',fr:'Où est la station la plus proche ?'},
         {speaker:'Դավիթ',original:'Հրապարակից երկու րոպե հեռու է։',latin:'Hraparakits yerku rope heru e.',fr:'Elle est à deux minutes de la place.'},
-        {speaker:'Անի',original:'Հիանալի է։ Եթե ուշանամ, քեզ կզանգեմ։',latin:'Hyanali e. Yete ushanam, kez kզangem.',fr:'Parfait. Si je suis en retard, je t’appellerai.'},
+        {speaker:'Անի',original:'Հիանալի է։ Եթե ուշանամ, քեզ կզանգեմ։',latin:'Hyanali e. Yete ushanam, kez kzangem.',fr:'Parfait. Si je suis en retard, je t’appellerai.'},
         {speaker:'Դավիթ',original:'Լավ, ուրեմն մինչև երեկո։',latin:'Lav, ure mn minchev yerek o.',fr:'Très bien, alors à ce soir.'}
       ],
       grammar:[
