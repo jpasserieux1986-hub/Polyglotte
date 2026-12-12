@@ -8217,7 +8217,6 @@ export const lessonContent = {
          }
        ]
      },
-{
      "5": {
        "title": "S’engager dans une association",
        "setting": "Une bénévole explique comment développer les activités d’une association de quartier.",
@@ -8421,7 +8420,6 @@ export const lessonContent = {
          }
        ]
      }
-   }
    },
    B2: {
      "1": {
@@ -9236,7 +9234,6 @@ export const lessonContent = {
          }
        ]
      },
-{
      "5": {
        "title": "Évaluer une politique publique",
        "setting": "Une chercheuse présente les résultats d’une réforme et ses limites.",
@@ -9440,7 +9437,6 @@ export const lessonContent = {
          }
        ]
      }
-   }
    }
 
   },
