@@ -91,7 +91,7 @@ export const georgianLessons = {
         {speaker:'ლუკა',original:'ოცი წლისაა.',latin:'Otsi tslisaa.',fr:'Elle a vingt ans.'},
         {speaker:'თამარი',original:'შენი მშობლები სად ცხოვრობენ?',latin:'Sheni mshoblebi sad tskhovroben?',fr:'Où vivent tes parents ?'},
         {speaker:'ლუკა',original:'ისინი ქუთაისში ცხოვრობენ.',latin:'Isini Kutais shi tskhovroben.',fr:'Ils vivent à Koutaïssi.'},
-        {speaker:'თამარი',original:'ხშირად ნახულობ მათ?',latin:'Khშირad nakhulob mat?',fr:'Leur rends-tu souvent visite ?'},
+        {speaker:'თამარი',original:'ხშირად ნახულობ მათ?',latin:'Khsirad nakhulob mat?',fr:'Leur rends-tu souvent visite ?'},
         {speaker:'ლუკა',original:'დიახ, თვეში ერთხელ მივდივარ მათთან.',latin:'Diakh, tveshi ertkhel mivdivar mattan.',fr:'Oui, je vais les voir une fois par mois.'}
       ],
       grammar:[
@@ -109,7 +109,7 @@ export const georgianLessons = {
         {term:'წლის',latin:'tslis',meaning:'an(s) (pour l’âge)',kind:'Expression'},
         {term:'მშობლები',latin:'mshoblebi',meaning:'les parents',kind:'Nom pluriel'},
         {term:'ცხოვრება',latin:'tskhovreba',meaning:'la vie, vivre',kind:'Nom / verbe'},
-        {term:'ხშირად',latin:'khშირad',meaning:'souvent',kind:'Adverbe'},
+        {term:'ხშირად',latin:'khsirad',meaning:'souvent',kind:'Adverbe'},
         {term:'თვეში',latin:'tveshi',meaning:'par mois',kind:'Expression'},
         {term:'ერთხელ',latin:'ertkhel',meaning:'une fois',kind:'Adverbe'}
       ],
