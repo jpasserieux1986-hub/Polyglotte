@@ -92,7 +92,7 @@ export const pashtoLessons = {
         {speaker:'احمد',original:'ته څو ځله هغوی وینې؟',latin:'Ta tso zala haghoy wine?',fr:'À quelle fréquence les vois-tu ?'},
         {speaker:'لیلا',original:'زه هره میاشت ورسره ګورم.',latin:'Za hara meyasht warsara goram.',fr:'Je les vois chaque mois.'},
         {speaker:'احمد',original:'ښه ده. کورنۍ ډېره مهمه ده.',latin:'Kha da. Koranay dera mohema da.',fr:'C’est bien. La famille est très importante.'},
-        {speaker:'لیلا',original:'هو، زه له خپلې کورنۍ سره ډېره مینه لرم.',latin:'Ho, za la khpale koranay sara dera mena lرم.',fr:'Oui, j’aime beaucoup ma famille.'}
+        {speaker:'لیلا',original:'هو، زه له خپلې کورنۍ سره ډېره مینه لرم.',latin:'Ho, za la khpale koranay sara dera mena laram.',fr:'Oui, j’aime beaucoup ma famille.'}
       ],
       grammar:[
         {title:'Exprimer la possession avec لرل',example:'زه دوه وروڼه لرم.',explanation:'لرم signifie j’ai. Le verbe لرل se conjugue selon la personne.'},
