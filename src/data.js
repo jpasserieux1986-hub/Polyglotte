@@ -49,7 +49,7 @@ export const lessonContent = {
     grammar:[
      {title:'Exprimer un souhait poli avec möchten',example:'Ich möchte eine Fahrkarte kaufen.',explanation:'Möchten est le conditionnel de mögen et sert à formuler une demande polie. Le verbe principal reste à l’infinitif en fin de proposition.'},
      {title:'Former une alternative avec oder',example:'Einfach oder hin und zurück?',explanation:'Oder relie deux possibilités. Dans une question courte sans verbe, les deux options peuvent être simplement juxtaposées.'},
-     {title:'Exprimer une durée avec dauern',example:'Wie lange dauert die Fahrt?',explanation:'Wie lange demande une durée. Dauren se conjugue comme un verbe régulier : die Fahrt dauert.'},
+     {title:'Exprimer une durée avec dauern',example:'Wie lange dauert die Fahrt?',explanation:'Wie lange demande une durée. Dauern se conjugue comme un verbe régulier : die Fahrt dauert.'},
      {title:'Exprimer l’obligation avec müssen',example:'Sie müssen nicht umsteigen.',explanation:'Müssen est un verbe modal ; l’infinitif umsteigen se place à la fin. À la forme négative, nicht müssen signifie « ne pas être obligé de ».'},
      {title:'Former une question indirecte',example:'Wissen Sie, ob noch Plätze frei sind?',explanation:'Après ob (« si »), le verbe conjugué se place à la fin de la proposition subordonnée.'}
     ],
@@ -98,7 +98,7 @@ export const lessonContent = {
      {term:'die Wohnung',meaning:'l’appartement',kind:'Nom féminin · Pluriel : die Wohnungen'},
      {term:'der Vermieter',meaning:'le propriétaire bailleur',kind:'Nom masculin · Féminin : die Vermieterin'},
      {term:'der Stock',meaning:'l’étage',kind:'Nom masculin · Pluriel : die Stockwerke'},
-     {term:'das Quadratmeter',meaning:'le mètre carré',kind:'Nom neutre · Pluriel : die Quadratmeter'},
+     {term:'der Quadratmeter',meaning:'le mètre carré',kind:'Nom masculin · Pluriel : die Quadratmeter'},
      {term:'die Heizkosten',meaning:'les frais de chauffage',kind:'Nom féminin pluriel'},
      {term:'die Nebenkosten',meaning:'les charges annexes',kind:'Nom féminin pluriel'},
      {term:'der Innenhof',meaning:'la cour intérieure',kind:'Nom masculin · Pluriel : die Innenhöfe'},
