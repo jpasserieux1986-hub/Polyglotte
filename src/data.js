@@ -13166,7 +13166,7 @@ export const lessonContent = {
             {
                 "speaker": "Павел",
                 "original": "Понятно. Залог нужно внести сразу?",
-                "latin": "Pon yatno. Zalog nuzhno vnesti srazu?",
+                "latin": "Ponyatno. Zalog nuzhno vnesti srazu?",
                 "fr": "Je comprends. Faut-il verser la caution tout de suite ?"
             },
             {
@@ -13230,7 +13230,7 @@ export const lessonContent = {
         "vocabulary": [
             {
                 "term": "арендная плата",
-                "latin": "arендnaya plata",
+                "latin": "arendnaya plata",
                 "meaning": "le loyer",
                 "kind": "expression"
             },
