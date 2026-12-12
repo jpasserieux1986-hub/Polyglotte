@@ -10399,8 +10399,8 @@ export const lessonContent = {
            "kind": "vocabulaire"
          },
          {
-           "term": "שׁוֹקֵף",
-           "latin": "shokef",
+           "term": "שָׁקוּף",
+           "latin": "shakuf",
            "meaning": "transparent",
            "kind": "vocabulaire"
          },
