@@ -170,7 +170,7 @@ export const hebrewA2Lessons = {
         {speaker:'נֹעָה',original:'בְּעֶרֶךְ שְׁלוֹשׁ שָׁעוֹת בִּמְכוֹנִית, תָּלוּי בַּתְּנוּעָה.',latin:'Be-erekh shalosh shaʿot bi-mekhonit, taluy ba-tnuʿah.',fr:'Environ trois heures en voiture, selon la circulation.'},
         {speaker:'עִידוֹ',original:'אֲנִי חוֹשֵׁב שֶׁכְּדַאי לְהַזְמִין מָקוֹם לִישׁוּן מֵרֹאשׁ.',latin:'Ani khoshev she-kedai lehazmin makom lishun me-rosh.',fr:'Je pense qu’il vaut mieux réserver un hébergement à l’avance.'},
         {speaker:'נֹעָה',original:'נָכוֹן, בִּמְיוּחָד אִם נִסְעָה בְּסוֹף הַשָּׁבוּעַ.',latin:'Nakhon, bi-meyukhad im nisaʿ be-sof ha-shavua.',fr:'C’est vrai, surtout si nous partons le week-end.'},
-        {speaker:'עִידוֹ',original:'בּוֹאִי נַשְׁוֶה מְחִירִים וְנִבְדֹּק אֶת תַּחְזִית מֶזֶג הָאֲוִיר.',latin:'Boʾi nashveh mekhirim ve-nivdok et takhज़it mezeg ha-avir.',fr:'Comparons les prix et vérifions les prévisions météo.'},
+        {speaker:'עִידוֹ',original:'בּוֹאִי נַשְׁוֶה מְחִירִים וְנִבְדֹּק אֶת תַּחְזִית מֶזֶג הָאֲוִיר.',latin:'Boʾi nashveh mekhirim ve-nivdok et takhzit mezeg ha-avir.',fr:'Comparons les prix et vérifions les prévisions météo.'},
         {speaker:'נֹעָה',original:'אֲנִי אֶשְׁלַח הוֹדָעָה לַחֲבֵרִים כְּדֵי לִבְדֹּק מִי רוֹצֶה לְהִצְטָרֵף.',latin:'Ani eshlakh hodaʿah la-khaverim kedei livdok mi rotseh lehitstaref.',fr:'J’enverrai un message aux amis pour voir qui souhaite se joindre à nous.'},
         {speaker:'עִידוֹ',original:'מְעוּלֶּה. אַחֲרֵי שֶׁנְּקַבֵּל תְּשׁוּבוֹת, נוּכַל לְהַחְלִיט.',latin:'Meʿuleh. Akharei she-nekabel teshuvot, nukhal lehakhlit.',fr:'Excellent. Après avoir reçu les réponses, nous pourrons décider.'}
       ],
