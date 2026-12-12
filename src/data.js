@@ -6386,7 +6386,7 @@ export const lessonContent = {
          }
        ]
      }
-   }
+   },
    A2: {
      "1": {
        "title": "Chercher un appartement",
