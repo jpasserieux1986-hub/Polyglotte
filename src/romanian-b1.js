@@ -1,6 +1,6 @@
 export const romanianB1Lessons = {
  B1: {
-  1: {title:'O schimbare de carieră',setting:'Discuție între colegi despre o reconversie profesională',dialogue:[
+  1: {title:'O schimbare de carieră', setting:'Discuție între colegi despre o reconversie profesională', culture:"En Roumanie, les parcours professionnels peuvent associer mobilité vers les grandes villes, télétravail et formation continue, particulièrement dans les secteurs technologiques.",dialogue:[
    {speaker:'Elena',original:'M-am hotărât să urmez un curs de specializare, deși programul este destul de solicitant.',latin:'Mam hotuhrît suh urmez un curs de spekializare, deshi programul este destul de solikitant.',fr:'J’ai décidé de suivre une formation spécialisée, même si le programme est assez exigeant.'},
    {speaker:'Radu',original:'Te gândești să schimbi domeniul sau vrei doar să-ți aprofundezi cunoștințele?',latin:'Te gîndeshti suh skimbi domeniul sau vrei doar suh-tsi aprofundezi cunoshtintsele?',fr:'Tu envisages de changer de domaine ou tu veux simplement approfondir tes connaissances ?'},
    {speaker:'Elena',original:'Aș vrea să mă orientez spre analiza datelor, fiindcă îmi place să lucrez cu informații concrete.',latin:'Ash vrea suh muh orientez spre analiza datelor, fiindcuh îmi plake suh lucrez cu informatsii concrete.',fr:'J’aimerais m’orienter vers l’analyse de données, parce que j’aime travailler avec des informations concrètes.'},
@@ -34,7 +34,7 @@ export const romanianB1Lessons = {
    {type:'text',question:'Complétez : « horaire flexible ».',prompt:'program ___',accepted:['flexibil'],solution:'flexibil',explanation:'Program flexibil signifie horaire flexible.'},
    {type:'choice',question:'Que signifie deși ?',options:['Même si','À l’avance','En revanche'],accepted:['Même si'],explanation:'Deși introduit une concession.'}
   ]},
-  2: {title:'Un dezacord la locul de muncă',setting:'Deux collègues cherchent une solution à un désaccord',dialogue:[
+  2: {title:'Un dezacord la locul de muncă', setting:'Deux collègues cherchent une solution à un désaccord', culture:"Dans les entreprises roumaines, les équipes peuvent réunir des habitudes hiérarchiques différentes selon les générations et les secteurs. Clarifier les attentes aide à prévenir les malentendus.",dialogue:[
    {speaker:'Mihai',original:'Cred că ar trebui să discutăm din nou despre împărțirea responsabilităților.',latin:'Cred cuh ar trebui suh discutuhm din nou despre împuhrtsirea responsabilituhtsilor.',fr:'Je pense que nous devrions reparler de la répartition des responsabilités.'},
    {speaker:'Ioana',original:'Sunt de acord, pentru că în ultima vreme sarcinile nu au fost distribuite în mod egal.',latin:'Sunt de acord, pentru cuh în ultima vreme sarkinile nu au fost distribuite în mod egal.',fr:'Je suis d’accord, car ces derniers temps les tâches n’ont pas été réparties équitablement.'},
    {speaker:'Mihai',original:'Nu vreau să par că mă plâng, însă ajung adesea să lucrez peste program.',latin:'Nu vreau suh par cuh muh plîng, însuh azhung adesea suh lucrez peste program.',fr:'Je ne veux pas donner l’impression de me plaindre, mais je finis souvent par travailler après les heures.'},
@@ -68,7 +68,7 @@ export const romanianB1Lessons = {
    {type:'text',question:'Complétez « à condition que » : cu condiția ___',prompt:'cu condiția ___',accepted:['ca'],solution:'ca',explanation:'La locution complète est cu condiția ca.'},
    {type:'choice',question:'Que signifie peste program ?',options:['Après les heures','Chaque semaine','En avance'],accepted:['Après les heures'],explanation:'Peste program signifie après les heures de travail.'}
   ]},
-  3: {title:'O locuință mai eficientă',setting:'Réunion de copropriété sur la rénovation énergétique',dialogue:[
+  3: {title:'O locuință mai eficientă', setting:'Réunion de copropriété sur la rénovation énergétique', culture:"Le parc immobilier roumain comprend des immeubles anciens dont la rénovation énergétique est un enjeu important, notamment dans les grandes villes.",dialogue:[
    {speaker:'Administrator',original:'Propun să discutăm despre izolarea clădirii, deoarece facturile au crescut considerabil.',latin:'Propun suh discutuhm despre izolarea cluhdirii, deoareke facturile au crescut considerabil.',fr:'Je propose de discuter de l’isolation de l’immeuble, car les factures ont considérablement augmenté.'},
    {speaker:'Doamna Pop',original:'Sunt de acord, dar trebuie să știm cât ar costa lucrările înainte de a lua o decizie.',latin:'Sunt de acord, dar trebuie suh shtim cît ar costa lucruhrile înainte de a lua o dekizie.',fr:'Je suis d’accord, mais nous devons savoir combien coûteraient les travaux avant de prendre une décision.'},
    {speaker:'Administrator',original:'Am solicitat deja trei oferte de la firme specializate.',latin:'Am solikitat dezha trei oferte de la firme spekializate.',fr:'J’ai déjà demandé trois devis à des entreprises spécialisées.'},
@@ -102,7 +102,7 @@ export const romanianB1Lessons = {
    {type:'text',question:'Complétez : « d’ici vendredi ».',prompt:'___ vineri',accepted:['până'],solution:'până',explanation:'Până vineri fixe l’échéance à vendredi.'},
    {type:'choice',question:'Que signifie ofertă dans ce contexte ?',options:['Devis','Réunion','Isolation'],accepted:['Devis'],explanation:'Ofertă désigne ici une offre de prix ou un devis.'}
   ]},
-  4: {title:'Călătorii responsabile',setting:'Deux amis préparent un voyage en train',dialogue:[
+  4: {title:'Călătorii responsabile', setting:'Deux amis préparent un voyage en train', culture:"La Roumanie offre des espaces naturels remarquables, des Carpates au delta du Danube. Le tourisme responsable contribue à protéger ces milieux et les communautés locales.",dialogue:[
    {speaker:'Mara',original:'M-am gândit să mergem în nordul țării cu trenul, în loc să închiriem o mașină.',latin:'M-am gîndit suh merjem în nordul tsuhrii cu trenul, în loc suh înkiriem o mashinuh.',fr:'J’ai pensé que nous pourrions aller dans le nord du pays en train au lieu de louer une voiture.'},
    {speaker:'Vlad',original:'Mi-ar plăcea, cu condiția să găsim legături care să nu dureze prea mult.',latin:'Mi-ar pluhkea, cu conditsia suh guhsim leguhturi care suh nu dureze prea mult.',fr:'Cela me plairait, à condition que nous trouvions des correspondances qui ne durent pas trop longtemps.'},
    {speaker:'Mara',original:'Am verificat orarul și există un tren direct până la Cluj.',latin:'Am verificat orarul shi existuh un tren direct pînuh la Cluzh.',fr:'J’ai vérifié les horaires et il existe un train direct jusqu’à Cluj.'},
@@ -136,7 +136,7 @@ export const romanianB1Lessons = {
    {type:'text',question:'Complétez « piste cyclable ».',prompt:'pistă pentru ___',accepted:['biciclete'],solution:'biciclete',explanation:'Pistă pentru biciclete signifie piste cyclable.'},
    {type:'choice',question:'Quelle forme exprime un regret ou une possibilité non réalisée ?',options:['le conditionnel passé','le présent','l’impératif'],accepted:['le conditionnel passé'],explanation:'Le conditionnel passé exprime ici ce qui aurait pu arriver.'}
   ]},
-  5: {title:'Informația și rețelele sociale',setting:'Discussion sur les médias et la désinformation',dialogue:[
+  5: {title:'Informația și rețelele sociale', setting:'Discussion sur les médias et la désinformation', culture:"En Roumanie, comme ailleurs en Europe, l’éducation aux médias et la vérification des sources sont devenues essentielles face à la circulation rapide des informations.",dialogue:[
    {speaker:'Andrei',original:'În ultima vreme, circulă tot mai multe știri care par credibile, dar nu sunt verificate.',latin:'În ultima vreme, kirculuh tot mai multe shtiri care par credibile, dar nu sunt verificate.',fr:'Ces derniers temps, de plus en plus d’informations semblent crédibles, mais ne sont pas vérifiées.'},
    {speaker:'Diana',original:'De aceea, ar trebui să verificăm sursa înainte de a distribui un articol.',latin:'De akeea, ar trebui suh verificuhm sursa înainte de a distribui un articol.',fr:'C’est pourquoi nous devrions vérifier la source avant de partager un article.'},
    {speaker:'Andrei',original:'Problema este că titlurile senzaționale ne atrag atenția și ne fac să reacționăm imediat.',latin:'Problema este cuh titlurile senzatsionale ne atrag atentsia shi ne fac suh reactsionuhm imediat.',fr:'Le problème est que les titres sensationnels attirent notre attention et nous font réagir immédiatement.'},
