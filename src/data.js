@@ -9440,6 +9440,879 @@ export const lessonContent = {
    }
 
   },
+ italian: {
+  "A2": {
+    "1": {
+      "title": "Acheter un billet de train",
+      "setting": "À la gare de Bologne, une voyageuse demande un billet pour Florence.",
+      "dialogue": [
+        [
+          "Impiegata",
+          "Buongiorno, dove desidera andare?",
+          "Bonjour, où souhaitez-vous aller ?"
+        ],
+        [
+          "Claire",
+          "Vorrei un biglietto per Firenze, per favore.",
+          "Je voudrais un billet pour Florence, s’il vous plaît."
+        ],
+        [
+          "Impiegata",
+          "Solo andata o andata e ritorno?",
+          "Aller simple ou aller-retour ?"
+        ],
+        [
+          "Claire",
+          "Andata e ritorno. Quanto costa?",
+          "Aller-retour. Combien cela coûte-t-il ?"
+        ],
+        [
+          "Impiegata",
+          "Sono trentadue euro con il regionale veloce.",
+          "Cela fait trente-deux euros avec le train régional rapide."
+        ],
+        [
+          "Claire",
+          "C’è un treno dopo le dieci?",
+          "Y a-t-il un train après dix heures ?"
+        ],
+        [
+          "Impiegata",
+          "Sì, parte alle dieci e venti dal binario quattro.",
+          "Oui, il part à dix heures vingt du quai quatre."
+        ],
+        [
+          "Claire",
+          "Devo cambiare a Prato?",
+          "Dois-je changer à Prato ?"
+        ],
+        [
+          "Impiegata",
+          "No, è diretto e arriva alle undici e mezza.",
+          "Non, il est direct et arrive à onze heures et demie."
+        ],
+        [
+          "Claire",
+          "Perfetto. Posso pagare con la carta?",
+          "Parfait. Puis-je payer par carte ?"
+        ]
+      ],
+      "grammar": [
+        [
+          "Vorrei + nom / infinitif",
+          "Vorrei un biglietto.",
+          "Vorrei est le conditionnel de volere. Il permet de formuler une demande polie : « je voudrais ». Il peut être suivi d’un nom ou d’un infinitif."
+        ],
+        [
+          "Solo andata / andata e ritorno",
+          "Solo andata o andata e ritorno?",
+          "Solo andata signifie « aller simple » ; andata e ritorno signifie « aller-retour ». Ce sont des expressions toutes faites utiles pour les transports."
+        ],
+        [
+          "La préposition per",
+          "Un biglietto per Firenze.",
+          "Per introduit ici la destination. On l’emploie aussi pour indiquer le destinataire ou le but."
+        ],
+        [
+          "Dovere pour exprimer une nécessité",
+          "Devo cambiare?",
+          "Dovere + infinitif signifie « devoir ». Il se conjugue : devo, devi, deve, dobbiamo, dovete, devono."
+        ],
+        [
+          "L’heure avec alle",
+          "Alle dieci e venti.",
+          "Pour donner une heure précise, on utilise a + article : alle dieci, all’una, alle undici e mezza."
+        ]
+      ],
+      "vocabulary": [
+        [
+          "il biglietto",
+          "billet"
+        ],
+        [
+          "la stazione",
+          "gare"
+        ],
+        [
+          "solo andata",
+          "aller simple"
+        ],
+        [
+          "andata e ritorno",
+          "aller-retour"
+        ],
+        [
+          "il regionale",
+          "train régional"
+        ],
+        [
+          "il binario",
+          "quai"
+        ],
+        [
+          "partire",
+          "partir"
+        ],
+        [
+          "arrivare",
+          "arriver"
+        ],
+        [
+          "diretto",
+          "direct"
+        ],
+        [
+          "cambiare",
+          "changer / faire une correspondance"
+        ]
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment demander poliment un billet ?",
+          "options": [
+            "Vorrei un biglietto.",
+            "Ho un biglietto.",
+            "Prendo il binario."
+          ],
+          "accepted": [
+            "Vorrei un biglietto."
+          ],
+          "explanation": "Vorrei un biglietto signifie « je voudrais un billet »."
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « aller-retour ».",
+          "prompt": "Écrivez en italien.",
+          "accepted": [
+            "andata e ritorno"
+          ],
+          "solution": "andata e ritorno",
+          "explanation": "Andata e ritorno signifie « aller-retour »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je dois changer ? »",
+          "prompt": "___ cambiare?",
+          "accepted": [
+            "Devo"
+          ],
+          "solution": "Devo",
+          "explanation": "Devo est la première personne du singulier de dovere."
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie binario ?",
+          "options": [
+            "le quai",
+            "le billet",
+            "la gare"
+          ],
+          "accepted": [
+            "le quai"
+          ],
+          "explanation": "Il binario désigne la voie ou le quai de départ."
+        }
+      ]
+    },
+    "2": {
+      "title": "Signaler un problème dans son logement",
+      "setting": "Dans un appartement de location à Turin, un voyageur contacte la propriétaire.",
+      "dialogue": [
+        [
+          "Marco",
+          "Buonasera, la chiamo per l’appartamento.",
+          "Bonsoir, je vous appelle au sujet de l’appartement."
+        ],
+        [
+          "Proprietaria",
+          "Certo, mi dica. C’è qualche problema?",
+          "Bien sûr, dites-moi. Y a-t-il un problème ?"
+        ],
+        [
+          "Marco",
+          "Sì, il riscaldamento non funziona.",
+          "Oui, le chauffage ne fonctionne pas."
+        ],
+        [
+          "Proprietaria",
+          "Da quanto tempo?",
+          "Depuis combien de temps ?"
+        ],
+        [
+          "Marco",
+          "Da ieri sera. Inoltre, in bagno non c’è acqua calda.",
+          "Depuis hier soir. De plus, il n’y a pas d’eau chaude dans la salle de bains."
+        ],
+        [
+          "Proprietaria",
+          "Mi dispiace. Mando subito un tecnico.",
+          "Je suis désolée. J’envoie tout de suite un technicien."
+        ],
+        [
+          "Marco",
+          "Sa quando potrebbe venire?",
+          "Savez-vous quand il pourrait venir ?"
+        ],
+        [
+          "Proprietaria",
+          "Probabilmente domani mattina, verso le nove.",
+          "Probablement demain matin, vers neuf heures."
+        ],
+        [
+          "Marco",
+          "Va bene, ma potrebbe avvisarmi prima di arrivare?",
+          "D’accord, mais pourriez-vous me prévenir avant d’arriver ?"
+        ],
+        [
+          "Proprietaria",
+          "Certamente. La terrò informata.",
+          "Certainement. Je vous tiendrai au courant."
+        ]
+      ],
+      "grammar": [
+        [
+          "Da + durée pour une situation qui continue",
+          "Da ieri sera.",
+          "Da indique le point de départ d’une situation toujours valable : da due giorni, da stamattina. En français, on traduit souvent par « depuis »."
+        ],
+        [
+          "Le verbe funzionare",
+          "Il riscaldamento non funziona.",
+          "Funzionare signifie « fonctionner ». Comme les verbes réguliers en -are, il donne funziona à la troisième personne du singulier."
+        ],
+        [
+          "Non c’è / non ci sono",
+          "Non c’è acqua calda.",
+          "C’è s’emploie au singulier (« il y a ») et ci sono au pluriel. Avec non, on exprime l’absence : non c’è, non ci sono."
+        ],
+        [
+          "Potere au conditionnel pour une demande polie",
+          "Potrebbe avvisarmi?",
+          "Potrebbe est le conditionnel de potere à la troisième personne. Il adoucit une demande : « pourriez-vous… ? »."
+        ],
+        [
+          "Prima di + infinitif",
+          "Prima di arrivare.",
+          "Prima di est suivi d’un infinitif lorsque le sujet reste le même ou que l’action est présentée de façon générale : prima di partire, prima di entrare."
+        ]
+      ],
+      "vocabulary": [
+        [
+          "il riscaldamento",
+          "chauffage"
+        ],
+        [
+          "funzionare",
+          "fonctionner"
+        ],
+        [
+          "l’acqua calda",
+          "eau chaude"
+        ],
+        [
+          "il bagno",
+          "salle de bains"
+        ],
+        [
+          "inoltre",
+          "de plus"
+        ],
+        [
+          "il tecnico",
+          "technicien"
+        ],
+        [
+          "subito",
+          "tout de suite"
+        ],
+        [
+          "probabilmente",
+          "probablement"
+        ],
+        [
+          "avvisare",
+          "prévenir"
+        ],
+        [
+          "tenere informato",
+          "tenir au courant"
+        ]
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « depuis hier soir » ?",
+          "options": [
+            "Da ieri sera",
+            "Domani mattina",
+            "Prima di sera"
+          ],
+          "accepted": [
+            "Da ieri sera"
+          ],
+          "explanation": "Da ieri sera signifie « depuis hier soir »."
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « chauffage ».",
+          "prompt": "Écrivez en italien.",
+          "accepted": [
+            "il riscaldamento",
+            "riscaldamento"
+          ],
+          "solution": "il riscaldamento",
+          "explanation": "Il riscaldamento signifie « le chauffage »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Il n’y a pas d’eau chaude. »",
+          "prompt": "Non ___ acqua calda.",
+          "accepted": [
+            "c’è",
+            "ce"
+          ],
+          "solution": "c’è",
+          "explanation": "On emploie non c’è devant un nom singulier."
+        },
+        {
+          "type": "choice",
+          "question": "Quelle formule permet de demander poliment « pourriez-vous me prévenir ? » ?",
+          "options": [
+            "Potrebbe avvisarmi?",
+            "Mi avvisa ieri?",
+            "Devo avvisato?"
+          ],
+          "accepted": [
+            "Potrebbe avvisarmi?"
+          ],
+          "explanation": "Potrebbe avvisarmi? est une demande polie au conditionnel."
+        }
+      ]
+    },
+    "3": {
+      "title": "À la pharmacie",
+      "setting": "Une personne demande conseil à un pharmacien pour un rhume.",
+      "dialogue": [
+        [
+          "Farmacista",
+          "Buongiorno, come posso aiutarla?",
+          "Bonjour, comment puis-je vous aider ?"
+        ],
+        [
+          "Elena",
+          "Da tre giorni ho il raffreddore e mal di gola.",
+          "Depuis trois jours, j’ai un rhume et mal à la gorge."
+        ],
+        [
+          "Farmacista",
+          "Ha anche la febbre o la tosse?",
+          "Avez-vous aussi de la fièvre ou de la toux ?"
+        ],
+        [
+          "Elena",
+          "Non ho la febbre, però tossisco soprattutto di notte.",
+          "Je n’ai pas de fièvre, mais je tousse surtout la nuit."
+        ],
+        [
+          "Farmacista",
+          "Le consiglierei uno sciroppo per la tosse.",
+          "Je vous conseillerais un sirop contre la toux."
+        ],
+        [
+          "Elena",
+          "Quante volte al giorno devo prenderlo?",
+          "Combien de fois par jour dois-je le prendre ?"
+        ],
+        [
+          "Farmacista",
+          "Due volte al giorno, dopo i pasti.",
+          "Deux fois par jour, après les repas."
+        ],
+        [
+          "Elena",
+          "Ci sono effetti collaterali?",
+          "Y a-t-il des effets secondaires ?"
+        ],
+        [
+          "Farmacista",
+          "Può causare sonnolenza. Legga attentamente il foglietto illustrativo.",
+          "Il peut provoquer de la somnolence. Lisez attentivement la notice."
+        ],
+        [
+          "Elena",
+          "Va bene, grazie. Se non miglioro, consulterò il medico.",
+          "D’accord, merci. Si je ne vais pas mieux, je consulterai le médecin."
+        ]
+      ],
+      "grammar": [
+        [
+          "Avoir mal à : avere + nom",
+          "Ho mal di gola.",
+          "En italien, on dit avere mal di + partie du corps : mal di testa, mal di schiena, mal di gola. L’article ne s’intercale généralement pas."
+        ],
+        [
+          "Da + durée",
+          "Da tre giorni ho il raffreddore.",
+          "Da + durée exprime une situation commencée dans le passé et qui continue au présent."
+        ],
+        [
+          "Le conditionnel pour conseiller",
+          "Le consiglierei uno sciroppo.",
+          "Consiglierei est le conditionnel de consigliare. Il permet de donner un conseil avec tact : « je vous conseillerais »."
+        ],
+        [
+          "Les verbes pronominaux et l’impératif de politesse",
+          "Legga attentamente.",
+          "Legga est l’impératif de politesse (Lei) de leggere. Dans une consigne adressée poliment, on utilise la forme de la troisième personne du singulier."
+        ],
+        [
+          "La condition avec se",
+          "Se non miglioro, consulterò il medico.",
+          "Se introduit une condition. Pour une situation réelle à venir, l’italien utilise souvent le présent après se et le futur dans la principale."
+        ]
+      ],
+      "vocabulary": [
+        [
+          "il raffreddore",
+          "rhume"
+        ],
+        [
+          "il mal di gola",
+          "mal de gorge"
+        ],
+        [
+          "la febbre",
+          "fièvre"
+        ],
+        [
+          "la tosse",
+          "toux"
+        ],
+        [
+          "lo sciroppo",
+          "sirop"
+        ],
+        [
+          "prendere",
+          "prendre"
+        ],
+        [
+          "i pasti",
+          "repas"
+        ],
+        [
+          "gli effetti collaterali",
+          "effets secondaires"
+        ],
+        [
+          "la sonnolenza",
+          "somnolence"
+        ],
+        [
+          "il foglietto illustrativo",
+          "notice"
+        ]
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment dit-on « mal de gorge » ?",
+          "options": [
+            "mal di gola",
+            "mal di testa",
+            "mal di schiena"
+          ],
+          "accepted": [
+            "mal di gola"
+          ],
+          "explanation": "Mal di gola signifie « mal de gorge »."
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « toux ».",
+          "prompt": "Écrivez en italien.",
+          "accepted": [
+            "la tosse",
+            "tosse"
+          ],
+          "solution": "la tosse",
+          "explanation": "La tosse signifie « la toux »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je vous conseillerais un sirop. »",
+          "prompt": "Le ___ uno sciroppo.",
+          "accepted": [
+            "consiglierei"
+          ],
+          "solution": "consiglierei",
+          "explanation": "Consiglierei est le conditionnel de consigliare."
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie effetti collaterali ?",
+          "options": [
+            "effets secondaires",
+            "médicaments gratuits",
+            "heures d’ouverture"
+          ],
+          "accepted": [
+            "effets secondaires"
+          ],
+          "explanation": "Effetti collaterali signifie « effets secondaires »."
+        }
+      ]
+    },
+    "4": {
+      "title": "Organiser un week-end entre amis",
+      "setting": "Deux amis choisissent une destination pour partir le week-end.",
+      "dialogue": [
+        [
+          "Giulia",
+          "Hai già deciso dove andare questo fine settimana?",
+          "As-tu déjà décidé où aller ce week-end ?"
+        ],
+        [
+          "Paolo",
+          "Non ancora. Mi piacerebbe visitare una città sul mare.",
+          "Pas encore. J’aimerais visiter une ville au bord de la mer."
+        ],
+        [
+          "Giulia",
+          "Che ne dici di Genova? Non ci siamo mai stati insieme.",
+          "Que dirais-tu de Gênes ? Nous n’y sommes jamais allés ensemble."
+        ],
+        [
+          "Paolo",
+          "Bella idea! Ho letto che il centro storico è molto interessante.",
+          "Bonne idée ! J’ai lu que le centre historique est très intéressant."
+        ],
+        [
+          "Giulia",
+          "Potremmo partire sabato mattina e tornare domenica sera.",
+          "Nous pourrions partir samedi matin et rentrer dimanche soir."
+        ],
+        [
+          "Paolo",
+          "Preferirei andare in treno, così non dobbiamo cercare parcheggio.",
+          "Je préférerais y aller en train, ainsi nous n’avons pas besoin de chercher un parking."
+        ],
+        [
+          "Giulia",
+          "D’accordo. Prenoto i biglietti stasera.",
+          "D’accord. Je réserve les billets ce soir."
+        ],
+        [
+          "Paolo",
+          "E per dormire? Hai trovato un albergo?",
+          "Et pour dormir ? As-tu trouvé un hôtel ?"
+        ],
+        [
+          "Giulia",
+          "Sì, ce n’è uno vicino al porto, ma costa un po’ di più.",
+          "Oui, il y en a un près du port, mais il coûte un peu plus cher."
+        ],
+        [
+          "Paolo",
+          "Va bene, la posizione è comoda e risparmiamo tempo.",
+          "Ça me va, l’emplacement est pratique et nous gagnons du temps."
+        ]
+      ],
+      "grammar": [
+        [
+          "Mi piacerebbe + infinitif",
+          "Mi piacerebbe visitare Genova.",
+          "Mi piacerebbe signifie « j’aimerais ». C’est le conditionnel de piacere avec mi ; il est suivi d’un infinitif ou d’un nom."
+        ],
+        [
+          "Che ne dici di…?",
+          "Che ne dici di Genova?",
+          "Expression familière pour proposer une idée : « que dirais-tu de… ? ». Elle est suivie d’un nom ou de l’infinitif."
+        ],
+        [
+          "Potremmo pour faire une proposition",
+          "Potremmo partire sabato.",
+          "Potremmo est le conditionnel de potere à la première personne du pluriel : « nous pourrions »."
+        ],
+        [
+          "Non… mai au passé composé",
+          "Non ci siamo mai stati.",
+          "Mai signifie « jamais » et se place généralement après l’auxiliaire. Le verbe andare se conjugue ici avec essere : siamo stati."
+        ],
+        [
+          "Ainsi : così",
+          "Così non dobbiamo cercare parcheggio.",
+          "Così signifie « ainsi / comme ça » et introduit ici la conséquence ou le moyen permettant d’atteindre un résultat."
+        ]
+      ],
+      "vocabulary": [
+        [
+          "il fine settimana",
+          "week-end"
+        ],
+        [
+          "mi piacerebbe",
+          "j’aimerais"
+        ],
+        [
+          "la città sul mare",
+          "ville en bord de mer"
+        ],
+        [
+          "il centro storico",
+          "centre historique"
+        ],
+        [
+          "insieme",
+          "ensemble"
+        ],
+        [
+          "prenotare",
+          "réserver"
+        ],
+        [
+          "l’albergo",
+          "hôtel"
+        ],
+        [
+          "il porto",
+          "port"
+        ],
+        [
+          "la posizione",
+          "emplacement"
+        ],
+        [
+          "risparmiare tempo",
+          "gagner du temps"
+        ]
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle formule signifie « Que dirais-tu de Gênes ? » ?",
+          "options": [
+            "Che ne dici di Genova?",
+            "Dove si trova Genova?",
+            "Quando torni da Genova?"
+          ],
+          "accepted": [
+            "Che ne dici di Genova?"
+          ],
+          "explanation": "Che ne dici di…? sert à proposer une idée."
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « réserver ».",
+          "prompt": "Écrivez en italien.",
+          "accepted": [
+            "prenotare"
+          ],
+          "solution": "prenotare",
+          "explanation": "Prenotare signifie « réserver »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Nous pourrions partir samedi. »",
+          "prompt": "___ partire sabato.",
+          "accepted": [
+            "Potremmo"
+          ],
+          "solution": "Potremmo",
+          "explanation": "Potremmo est le conditionnel de potere à la première personne du pluriel."
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie il centro storico ?",
+          "options": [
+            "le centre historique",
+            "le port",
+            "la gare routière"
+          ],
+          "accepted": [
+            "le centre historique"
+          ],
+          "explanation": "Il centro storico signifie « le centre historique »."
+        }
+      ]
+    },
+    "5": {
+      "title": "Échanger un article dans un magasin",
+      "setting": "Une cliente revient dans une boutique pour échanger une veste.",
+      "dialogue": [
+        [
+          "Commessa",
+          "Buongiorno, posso esserle utile?",
+          "Bonjour, puis-je vous aider ?"
+        ],
+        [
+          "Sophie",
+          "Sì, ho comprato questa giacca qui ieri, ma è troppo piccola.",
+          "Oui, j’ai acheté cette veste ici hier, mais elle est trop petite."
+        ],
+        [
+          "Commessa",
+          "Ha ancora lo scontrino?",
+          "Avez-vous encore le ticket de caisse ?"
+        ],
+        [
+          "Sophie",
+          "Sì, eccolo. Vorrei cambiarla con una taglia più grande.",
+          "Oui, le voici. Je voudrais l’échanger contre une taille plus grande."
+        ],
+        [
+          "Commessa",
+          "Che taglia porta di solito?",
+          "Quelle taille faites-vous habituellement ?"
+        ],
+        [
+          "Sophie",
+          "Di solito porto la quaranta, ma questa veste veste piccola.",
+          "D’habitude je fais du 40, mais cette veste taille petit."
+        ],
+        [
+          "Commessa",
+          "Provi questa. È una quarantadue.",
+          "Essayez celle-ci. C’est un 42."
+        ],
+        [
+          "Sophie",
+          "Posso provarla?",
+          "Puis-je l’essayer ?"
+        ],
+        [
+          "Commessa",
+          "Certamente, i camerini sono in fondo a destra.",
+          "Bien sûr, les cabines sont tout au fond à droite."
+        ],
+        [
+          "Sophie",
+          "Perfetta, questa va bene. Grazie per l’aiuto!",
+          "Parfaite, celle-ci me va bien. Merci pour votre aide !"
+        ]
+      ],
+      "grammar": [
+        [
+          "Passato prossimo avec avere",
+          "Ho comprato questa giacca.",
+          "Le passé composé italien se forme avec avere ou essere + participe passé. Comprare prend avere : ho comprato."
+        ],
+        [
+          "Le pronom direct la",
+          "Vorrei cambiarla.",
+          "La remplace un nom féminin singulier (la giacca). Le pronom se place avant le verbe conjugué ou s’attache à l’infinitif : la vorrei cambiare / vorrei cambiarla."
+        ],
+        [
+          "Volere au conditionnel",
+          "Vorrei cambiarla.",
+          "Vorrei est une formule polie très fréquente pour exprimer un souhait ou une demande : « je voudrais »."
+        ],
+        [
+          "Le comparatif avec più",
+          "Una taglia più grande.",
+          "Più + adjectif signifie « plus… ». Le contraire se forme avec meno : meno caro, meno grande."
+        ],
+        [
+          "Les démonstratifs questo / questa",
+          "Provi questa.",
+          "Questa reprend un nom féminin singulier ; questo s’emploie au masculin singulier. Ils s’accordent avec le nom remplacé."
+        ]
+      ],
+      "vocabulary": [
+        [
+          "la giacca",
+          "veste"
+        ],
+        [
+          "lo scontrino",
+          "ticket de caisse"
+        ],
+        [
+          "cambiare",
+          "échanger / changer"
+        ],
+        [
+          "la taglia",
+          "taille (vêtement)"
+        ],
+        [
+          "più grande",
+          "plus grand"
+        ],
+        [
+          "di solito",
+          "d’habitude"
+        ],
+        [
+          "vestire piccolo",
+          "tailler petit"
+        ],
+        [
+          "provare",
+          "essayer"
+        ],
+        [
+          "il camerino",
+          "cabine d’essayage"
+        ],
+        [
+          "in fondo a destra",
+          "tout au fond à droite"
+        ]
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment dit-on « ticket de caisse » ?",
+          "options": [
+            "lo scontrino",
+            "la taglia",
+            "il camerino"
+          ],
+          "accepted": [
+            "lo scontrino"
+          ],
+          "explanation": "Lo scontrino signifie « le ticket de caisse »."
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « cabine d’essayage ».",
+          "prompt": "Écrivez en italien.",
+          "accepted": [
+            "il camerino",
+            "camerino"
+          ],
+          "solution": "il camerino",
+          "explanation": "Il camerino désigne la cabine d’essayage."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je voudrais l’échanger. »",
+          "prompt": "Vorrei ___.",
+          "accepted": [
+            "cambiarla"
+          ],
+          "solution": "cambiarla",
+          "explanation": "Cambiarla signifie « l’échanger / la changer » ; la reprend la giacca."
+        },
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « plus grand » ?",
+          "options": [
+            "più grande",
+            "meno caro",
+            "di solito"
+          ],
+          "accepted": [
+            "più grande"
+          ],
+          "explanation": "Più grande signifie « plus grand »."
+        }
+      ]
+    }
+  }
+},
   dutch: {
    A1: {
      "1": {
