@@ -8636,7 +8636,7 @@ export const lessonContent = {
          {
            "speaker": "רָאוּבֵן",
            "original": "אֲנִי מִתְלַבֵּט אִם לִבְחֹר בְּטִיּוּל מְאֻרְגָּן אוֹ לְתַכְנֵן הַכֹּל לְבַד.",
-           "latin": "Ani mitלבט im livkhor be-tiyul me'urgan o letakhnen ha-kol levad.",
+           "latin": "Ani mitlabbet im livkhor be-tiyul me'urgan o letakhnen ha-kol levad.",
            "fr": "J’hésite entre choisir un voyage organisé ou tout planifier moi-même."
          },
          {
@@ -8724,7 +8724,7 @@ export const lessonContent = {
        "vocabulary": [
          {
            "term": "לְהִתְלַבֵּט",
-           "latin": "lehitלבet",
+           "latin": "lehitlabbet",
            "meaning": "hésiter",
            "kind": "verbe"
          },
@@ -9096,7 +9096,7 @@ export const lessonContent = {
          {
            "speaker": "תָּמָר",
            "original": "רַעְיוֹן טוֹב. כְּשֶׁהַצִּפִּיּוֹת בְּרוּרוֹת, קַל יוֹתֵר לְהַתְמִיד.",
-           "latin": "Ra'ayon tov. Kshe-ha-tsיפiyot brurot, kal yoter lehatmid.",
+           "latin": "Ra'ayon tov. Kshe-ha-tsipiyot brurot, kal yoter lehatmid.",
            "fr": "Bonne idée. Lorsque les attentes sont claires, il est plus facile de persévérer."
          }
        ],
