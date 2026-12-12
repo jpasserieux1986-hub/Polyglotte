@@ -22291,8 +22291,8 @@ export const lessonContent = {
           }
         ]
       }
-    }
-"A2": {
+    },
+    "A2": {
     "1": {
       "title": "Organiser une excursion à Nauplie",
       "setting": "Deux amis préparent une journée depuis Athènes.",
