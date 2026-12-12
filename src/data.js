@@ -5368,5 +5368,1025 @@ export const lessonContent = {
     ]
    }
   }
- }
+ },
+  dutch: {
+   A1: {
+     "1": {
+       "title": "Faire connaissance",
+       "setting": "Deux personnes se rencontrent à un cours de langue à Utrecht.",
+       "dialogue": [
+         {
+           "speaker": "Emma",
+           "original": "Hoi! Ik ben Emma. Hoe heet jij?",
+           "latin": "Hɔï! Ikh ben Èma. Hou héït yaï?",
+           "fr": "Salut ! Je m’appelle Emma. Comment t’appelles-tu ?"
+         },
+         {
+           "speaker": "Lucas",
+           "original": "Ik heet Lucas. Aangenaam!",
+           "latin": "Ikh héït Lukas. Ânkhénâm!",
+           "fr": "Je m’appelle Lucas. Enchanté !"
+         },
+         {
+           "speaker": "Emma",
+           "original": "Kom je uit Utrecht?",
+           "latin": "Kom ye œït Œtrekht?",
+           "fr": "Tu viens d’Utrecht ?"
+         },
+         {
+           "speaker": "Lucas",
+           "original": "Nee, ik kom uit België. En jij?",
+           "latin": "Néï, ikh kom œït Bélkhiyé. En yaï?",
+           "fr": "Non, je viens de Belgique. Et toi ?"
+         },
+         {
+           "speaker": "Emma",
+           "original": "Ik kom uit Nederland. Woon je hier?",
+           "latin": "Ikh kom œït Néïderlant. Vôn ye hir?",
+           "fr": "Je viens des Pays-Bas. Tu habites ici ?"
+         },
+         {
+           "speaker": "Lucas",
+           "original": "Ja, ik woon sinds kort in de stad.",
+           "latin": "Ya, ikh vôn sint kort in de stat.",
+           "fr": "Oui, j’habite en ville depuis peu."
+         },
+         {
+           "speaker": "Emma",
+           "original": "Wat leuk! Spreek je al Nederlands?",
+           "latin": "Vat leouk! Spréïk ye al Néïderlants?",
+           "fr": "Comme c’est chouette ! Tu parles déjà néerlandais ?"
+         },
+         {
+           "speaker": "Lucas",
+           "original": "Een beetje. Ik leer het op school.",
+           "latin": "Éïn béït-ye. Ikh léïr et op skhol.",
+           "fr": "Un peu. Je l’apprends à l’école."
+         },
+         {
+           "speaker": "Emma",
+           "original": "Je spreekt heel goed!",
+           "latin": "Ye spréïkt hél khout!",
+           "fr": "Tu parles très bien !"
+         },
+         {
+           "speaker": "Lucas",
+           "original": "Dank je. Tot straks!",
+           "latin": "Dank ye. Tot strakhs!",
+           "fr": "Merci. À tout à l’heure !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le verbe zijn (être)",
+           "example": "Ik ben Emma.",
+           "explanation": "Ben est la forme de zijn avec ik. On dit aussi jij bent et hij/zij is."
+         },
+         {
+           "title": "Le verbe heten (s’appeler)",
+           "example": "Hoe heet jij?",
+           "explanation": "La question utilise le verbe conjugué heet. La réponse commence par Ik heet…"
+         },
+         {
+           "title": "La provenance avec uit",
+           "example": "Ik kom uit België.",
+           "explanation": "Uit signifie « de / depuis » pour indiquer l’origine géographique."
+         },
+         {
+           "title": "L’ordre des mots dans une question",
+           "example": "Woon je hier?",
+           "explanation": "Dans une question fermée, le verbe conjugué vient généralement avant le sujet."
+         },
+         {
+           "title": "L’adverbe al",
+           "example": "Spreek je al Nederlands?",
+           "explanation": "Al signifie « déjà » et se place généralement avant le complément ou le groupe verbal concerné."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "hoi",
+           "latin": "hoi",
+           "meaning": "salut",
+           "kind": "interjection"
+         },
+         {
+           "term": "aangenaam",
+           "latin": "aangenaam",
+           "meaning": "enchanté",
+           "kind": "formule"
+         },
+         {
+           "term": "heten",
+           "latin": "heten",
+           "meaning": "s’appeler",
+           "kind": "verbe"
+         },
+         {
+           "term": "komen",
+           "latin": "komen",
+           "meaning": "venir",
+           "kind": "verbe"
+         },
+         {
+           "term": "wonen",
+           "latin": "wonen",
+           "meaning": "habiter",
+           "kind": "verbe"
+         },
+         {
+           "term": "sinds kort",
+           "latin": "sinds kort",
+           "meaning": "depuis peu",
+           "kind": "expression"
+         },
+         {
+           "term": "de stad",
+           "latin": "de stad",
+           "meaning": "la ville",
+           "kind": "nom"
+         },
+         {
+           "term": "een beetje",
+           "latin": "een beetje",
+           "meaning": "un peu",
+           "kind": "expression"
+         },
+         {
+           "term": "heel goed",
+           "latin": "heel goed",
+           "meaning": "très bien",
+           "kind": "expression"
+         },
+         {
+           "term": "tot straks",
+           "latin": "tot straks",
+           "meaning": "à tout à l’heure",
+           "kind": "formule"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez la bonne expression du dialogue.",
+           "options": [
+             "hoi",
+             "aangenaam",
+             "heten"
+           ],
+           "accepted": [
+             "hoi"
+           ],
+           "explanation": "« hoi » : salut."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « venir ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "komen"
+           ],
+           "solution": "komen",
+           "explanation": "komen signifie « venir »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant à l’expression française.",
+           "prompt": "la ville",
+           "accepted": [
+             "de stad"
+           ],
+           "solution": "de stad",
+           "explanation": "de stad signifie « la ville »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression est présente dans le dialogue ?",
+           "options": [
+             "een beetje",
+             "heel goed",
+             "tot straks"
+           ],
+           "accepted": [
+             "tot straks"
+           ],
+           "explanation": "« tot straks » : à tout à l’heure."
+         }
+       ]
+     },
+     "2": {
+       "title": "Au café",
+       "setting": "Un client commande une boisson et quelque chose à manger dans un café.",
+       "dialogue": [
+         {
+           "speaker": "Serveuse",
+           "original": "Goedemiddag! Wat wilt u drinken?",
+           "latin": "Khoudemidakh! Vat vilt u drinkən?",
+           "fr": "Bonjour ! Que souhaitez-vous boire ?"
+         },
+         {
+           "speaker": "Nora",
+           "original": "Een koffie, alstublieft.",
+           "latin": "Éïn kofi, alstublift.",
+           "fr": "Un café, s’il vous plaît."
+         },
+         {
+           "speaker": "Serveuse",
+           "original": "Met melk of zonder melk?",
+           "latin": "Met melk of zonder melk?",
+           "fr": "Avec du lait ou sans lait ?"
+         },
+         {
+           "speaker": "Nora",
+           "original": "Met een beetje melk, graag.",
+           "latin": "Met éïn béït-ye melk, khraakh.",
+           "fr": "Avec un peu de lait, volontiers."
+         },
+         {
+           "speaker": "Serveuse",
+           "original": "Wilt u er iets bij eten?",
+           "latin": "Vilt u èr its baï étən?",
+           "fr": "Voulez-vous manger quelque chose avec ?"
+         },
+         {
+           "speaker": "Nora",
+           "original": "Ja, heeft u een croissant?",
+           "latin": "Ya, héïft u éïn krwasan?",
+           "fr": "Oui, avez-vous un croissant ?"
+         },
+         {
+           "speaker": "Serveuse",
+           "original": "Natuurlijk. Wilt u hier eten?",
+           "latin": "Natyrlək. Vilt u hir étən?",
+           "fr": "Bien sûr. Vous souhaitez manger ici ?"
+         },
+         {
+           "speaker": "Nora",
+           "original": "Ja, ik ga aan dat tafeltje zitten.",
+           "latin": "Ya, ikh kha ân dat tafəltye zitən.",
+           "fr": "Oui, je vais m’asseoir à cette petite table."
+         },
+         {
+           "speaker": "Serveuse",
+           "original": "Dat is dan vijf euro vijftig.",
+           "latin": "Dat is dan faïf œïro faïftig.",
+           "fr": "Cela fera cinq euros cinquante."
+         },
+         {
+           "speaker": "Nora",
+           "original": "Alstublieft. Dank u wel!",
+           "latin": "Alstublift. Dank u vel!",
+           "fr": "Voilà. Merci beaucoup !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La forme polie u",
+           "example": "Wat wilt u drinken?",
+           "explanation": "U est le pronom de politesse. Le verbe prend la forme de la troisième personne : u wilt."
+         },
+         {
+           "title": "L’article indéfini een",
+           "example": "Een koffie",
+           "explanation": "Een correspond à « un/une ». Il est invariable et se prononce souvent de façon réduite."
+         },
+         {
+           "title": "La préposition met / zonder",
+           "example": "Met melk of zonder melk?",
+           "explanation": "Met signifie « avec » et zonder « sans »."
+         },
+         {
+           "title": "La particule er",
+           "example": "Wilt u er iets bij eten?",
+           "explanation": "Er peut reprendre une situation ou un élément déjà évoqué ; ici, « avec cela »."
+         },
+         {
+           "title": "Le futur proche avec gaan",
+           "example": "Ik ga zitten.",
+           "explanation": "Gaan + infinitif exprime une action que l’on va faire : ik ga eten, ik ga werken."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "goedemiddag",
+           "latin": "goedemiddag",
+           "meaning": "bonjour (après-midi)",
+           "kind": "formule"
+         },
+         {
+           "term": "drinken",
+           "latin": "drinken",
+           "meaning": "boire",
+           "kind": "verbe"
+         },
+         {
+           "term": "alstublieft",
+           "latin": "alstublieft",
+           "meaning": "s’il vous plaît / tenez",
+           "kind": "formule"
+         },
+         {
+           "term": "de melk",
+           "latin": "de melk",
+           "meaning": "le lait",
+           "kind": "nom"
+         },
+         {
+           "term": "zonder",
+           "latin": "zonder",
+           "meaning": "sans",
+           "kind": "préposition"
+         },
+         {
+           "term": "graag",
+           "latin": "graag",
+           "meaning": "volontiers",
+           "kind": "adverbe"
+         },
+         {
+           "term": "iets",
+           "latin": "iets",
+           "meaning": "quelque chose",
+           "kind": "pronom"
+         },
+         {
+           "term": "natuurlijk",
+           "latin": "natuurlijk",
+           "meaning": "bien sûr",
+           "kind": "adverbe"
+         },
+         {
+           "term": "het tafeltje",
+           "latin": "het tafeltje",
+           "meaning": "la petite table",
+           "kind": "nom"
+         },
+         {
+           "term": "vijftig",
+           "latin": "vijftig",
+           "meaning": "cinquante",
+           "kind": "nombre"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez la bonne expression du dialogue.",
+           "options": [
+             "goedemiddag",
+             "drinken",
+             "alstublieft"
+           ],
+           "accepted": [
+             "goedemiddag"
+           ],
+           "explanation": "« goedemiddag » : bonjour (après-midi)."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « le lait ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de melk"
+           ],
+           "solution": "de melk",
+           "explanation": "de melk signifie « le lait »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant à l’expression française.",
+           "prompt": "quelque chose",
+           "accepted": [
+             "iets"
+           ],
+           "solution": "iets",
+           "explanation": "iets signifie « quelque chose »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression est présente dans le dialogue ?",
+           "options": [
+             "natuurlijk",
+             "het tafeltje",
+             "vijftig"
+           ],
+           "accepted": [
+             "vijftig"
+           ],
+           "explanation": "« vijftig » : cinquante."
+         }
+       ]
+     },
+     "3": {
+       "title": "Trouver son chemin",
+       "setting": "Une voyageuse demande son chemin près de la gare de Rotterdam.",
+       "dialogue": [
+         {
+           "speaker": "Maya",
+           "original": "Pardon, waar is het centrum?",
+           "latin": "Pardon, var is et sentrom?",
+           "fr": "Pardon, où se trouve le centre-ville ?"
+         },
+         {
+           "speaker": "Passant",
+           "original": "Loop rechtdoor tot het grote plein.",
+           "latin": "Lop rèkhtdor tot et khrotə pléin.",
+           "fr": "Allez tout droit jusqu’à la grande place."
+         },
+         {
+           "speaker": "Maya",
+           "original": "Moet ik bij het stoplicht linksaf?",
+           "latin": "Mout ikh baï et stoplikht linksaf?",
+           "fr": "Dois-je tourner à gauche au feu ?"
+         },
+         {
+           "speaker": "Passant",
+           "original": "Ja, en daarna steekt u de straat over.",
+           "latin": "Ya, en dêrna stéïkt u də straat over.",
+           "fr": "Oui, puis vous traversez la rue."
+         },
+         {
+           "speaker": "Maya",
+           "original": "Is het ver van hier?",
+           "latin": "Is et ver fan hir?",
+           "fr": "Est-ce loin d’ici ?"
+         },
+         {
+           "speaker": "Passant",
+           "original": "Nee, ongeveer vijf minuten lopen.",
+           "latin": "Néï, onkhéfér faïf minutən lopən.",
+           "fr": "Non, environ cinq minutes à pied."
+         },
+         {
+           "speaker": "Maya",
+           "original": "Kan ik ook met de tram gaan?",
+           "latin": "Kan ikh okh met də tram khan?",
+           "fr": "Est-ce que je peux aussi prendre le tram ?"
+         },
+         {
+           "speaker": "Passant",
+           "original": "Zeker. De halte is daar, naast de supermarkt.",
+           "latin": "Zéïker. Də haltə is daar, naast də supermarket.",
+           "fr": "Bien sûr. L’arrêt est là-bas, à côté du supermarché."
+         },
+         {
+           "speaker": "Maya",
+           "original": "Heel erg bedankt voor uw hulp.",
+           "latin": "Hél èrkh bedankht for u hulp.",
+           "fr": "Merci beaucoup pour votre aide."
+         },
+         {
+           "speaker": "Passant",
+           "original": "Graag gedaan. Fijne dag!",
+           "latin": "Khraakh khédan. Faïné dakh!",
+           "fr": "Avec plaisir. Bonne journée !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Les mots interrogatifs",
+           "example": "Waar is het centrum?",
+           "explanation": "Waar signifie « où ». Il est suivi du verbe puis du sujet dans une question."
+         },
+         {
+           "title": "L’impératif",
+           "example": "Loop rechtdoor.",
+           "explanation": "La forme de base du verbe sert souvent à donner une instruction : loop, kijk, wacht."
+         },
+         {
+           "title": "Les directions composées",
+           "example": "Linksaf / rechtdoor",
+           "explanation": "Les particules af et door forment des adverbes de direction : linksaf = à gauche, rechtdoor = tout droit."
+         },
+         {
+           "title": "Le modal moeten",
+           "example": "Moet ik…?",
+           "explanation": "Moeten exprime l’obligation ou la nécessité. À la première personne : ik moet ; dans une question, moet vient en tête."
+         },
+         {
+           "title": "La durée approximative",
+           "example": "Ongeveer vijf minuten",
+           "explanation": "Ongeveer signifie « environ ». Pour indiquer une durée, le nom de mesure reste au pluriel après le nombre."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "het centrum",
+           "latin": "het centrum",
+           "meaning": "le centre-ville",
+           "kind": "nom"
+         },
+         {
+           "term": "rechtdoor",
+           "latin": "rechtdoor",
+           "meaning": "tout droit",
+           "kind": "adverbe"
+         },
+         {
+           "term": "het plein",
+           "latin": "het plein",
+           "meaning": "la place",
+           "kind": "nom"
+         },
+         {
+           "term": "het stoplicht",
+           "latin": "het stoplicht",
+           "meaning": "le feu de circulation",
+           "kind": "nom"
+         },
+         {
+           "term": "linksaf",
+           "latin": "linksaf",
+           "meaning": "à gauche",
+           "kind": "adverbe"
+         },
+         {
+           "term": "de straat",
+           "latin": "de straat",
+           "meaning": "la rue",
+           "kind": "nom"
+         },
+         {
+           "term": "oversteken",
+           "latin": "oversteken",
+           "meaning": "traverser",
+           "kind": "verbe"
+         },
+         {
+           "term": "de halte",
+           "latin": "de halte",
+           "meaning": "l’arrêt",
+           "kind": "nom"
+         },
+         {
+           "term": "naast",
+           "latin": "naast",
+           "meaning": "à côté de",
+           "kind": "préposition"
+         },
+         {
+           "term": "graag gedaan",
+           "latin": "graag gedaan",
+           "meaning": "avec plaisir",
+           "kind": "formule"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez la bonne expression du dialogue.",
+           "options": [
+             "het centrum",
+             "rechtdoor",
+             "het plein"
+           ],
+           "accepted": [
+             "het centrum"
+           ],
+           "explanation": "« het centrum » : le centre-ville."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « le feu de circulation ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "het stoplicht"
+           ],
+           "solution": "het stoplicht",
+           "explanation": "het stoplicht signifie « le feu de circulation »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant à l’expression française.",
+           "prompt": "traverser",
+           "accepted": [
+             "oversteken"
+           ],
+           "solution": "oversteken",
+           "explanation": "oversteken signifie « traverser »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression est présente dans le dialogue ?",
+           "options": [
+             "de halte",
+             "naast",
+             "graag gedaan"
+           ],
+           "accepted": [
+             "graag gedaan"
+           ],
+           "explanation": "« graag gedaan » : avec plaisir."
+         }
+       ]
+     },
+     "4": {
+       "title": "À l’hôtel",
+       "setting": "Un voyageur arrive dans un petit hôtel et pose des questions sur sa chambre.",
+       "dialogue": [
+         {
+           "speaker": "Réceptionniste",
+           "original": "Goedenavond. Heeft u een reservering?",
+           "latin": "Khoudənavond. Héïft u éïn rézervéring?",
+           "fr": "Bonsoir. Avez-vous une réservation ?"
+         },
+         {
+           "speaker": "Thomas",
+           "original": "Ja, op naam van Thomas Martin.",
+           "latin": "Ya, op naam fan Thomas Martin.",
+           "fr": "Oui, au nom de Thomas Martin."
+         },
+         {
+           "speaker": "Réceptionniste",
+           "original": "Mag ik uw paspoort even zien?",
+           "latin": "Makh ikh u pasport évən zin?",
+           "fr": "Puis-je voir votre passeport un instant ?"
+         },
+         {
+           "speaker": "Thomas",
+           "original": "Natuurlijk, hier is het.",
+           "latin": "Natyrlək, hir is et.",
+           "fr": "Bien sûr, le voici."
+         },
+         {
+           "speaker": "Réceptionniste",
+           "original": "U heeft een kamer op de tweede verdieping.",
+           "latin": "U héïft éïn kamər op də tvéïdə verdéping.",
+           "fr": "Vous avez une chambre au deuxième étage."
+         },
+         {
+           "speaker": "Thomas",
+           "original": "Is er een lift in het gebouw?",
+           "latin": "Is èr éïn lift in et khəbâu?",
+           "fr": "Y a-t-il un ascenseur dans le bâtiment ?"
+         },
+         {
+           "speaker": "Réceptionniste",
+           "original": "Ja, tegenover de trap.",
+           "latin": "Ya, tékhən-over də trap.",
+           "fr": "Oui, en face de l’escalier."
+         },
+         {
+           "speaker": "Thomas",
+           "original": "Hoe laat wordt het ontbijt geserveerd?",
+           "latin": "Hou laat vort et ontbéït kheservérd?",
+           "fr": "À quelle heure le petit-déjeuner est-il servi ?"
+         },
+         {
+           "speaker": "Réceptionniste",
+           "original": "Tussen zeven en tien uur, in de eetzaal.",
+           "latin": "Tussən zéïvən en tin ur, in də étzaal.",
+           "fr": "Entre sept et dix heures, dans la salle à manger."
+         },
+         {
+           "speaker": "Thomas",
+           "original": "Prima, hartelijk dank.",
+           "latin": "Prima, hartələk dank.",
+           "fr": "Parfait, merci beaucoup."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passé composé avec hebben",
+           "example": "Heeft u een reservering?",
+           "explanation": "Attention : heeft est le présent de hebben, « avoir ». Le passé composé se construit avec hebben ou zijn + participe passé."
+         },
+         {
+           "title": "La possession avec op naam van",
+           "example": "Op naam van Thomas Martin",
+           "explanation": "Cette expression signifie littéralement « au nom de ». Elle est courante pour les réservations."
+         },
+         {
+           "title": "Les ordinaux",
+           "example": "De tweede verdieping",
+           "explanation": "Les ordinaux indiquent le rang : eerste (premier), tweede (deuxième), derde (troisième)."
+         },
+         {
+           "title": "La construction er is / er zijn",
+           "example": "Is er een lift?",
+           "explanation": "Er is signifie « il y a » au singulier ; er zijn s’emploie au pluriel."
+         },
+         {
+           "title": "La question avec hoe laat",
+           "example": "Hoe laat wordt het ontbijt geserveerd?",
+           "explanation": "Hoe laat signifie « à quelle heure ». Dans une question, le verbe conjugué précède le sujet lorsqu’il est exprimé."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de reservering",
+           "latin": "de reservering",
+           "meaning": "la réservation",
+           "kind": "nom"
+         },
+         {
+           "term": "op naam van",
+           "latin": "op naam van",
+           "meaning": "au nom de",
+           "kind": "expression"
+         },
+         {
+           "term": "het paspoort",
+           "latin": "het paspoort",
+           "meaning": "le passeport",
+           "kind": "nom"
+         },
+         {
+           "term": "de kamer",
+           "latin": "de kamer",
+           "meaning": "la chambre",
+           "kind": "nom"
+         },
+         {
+           "term": "de verdieping",
+           "latin": "de verdieping",
+           "meaning": "l’étage",
+           "kind": "nom"
+         },
+         {
+           "term": "de lift",
+           "latin": "de lift",
+           "meaning": "l’ascenseur",
+           "kind": "nom"
+         },
+         {
+           "term": "de trap",
+           "latin": "de trap",
+           "meaning": "l’escalier",
+           "kind": "nom"
+         },
+         {
+           "term": "het ontbijt",
+           "latin": "het ontbijt",
+           "meaning": "le petit-déjeuner",
+           "kind": "nom"
+         },
+         {
+           "term": "de eetzaal",
+           "latin": "de eetzaal",
+           "meaning": "la salle à manger",
+           "kind": "nom"
+         },
+         {
+           "term": "hartelijk dank",
+           "latin": "hartelijk dank",
+           "meaning": "merci beaucoup",
+           "kind": "formule"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez la bonne expression du dialogue.",
+           "options": [
+             "de reservering",
+             "op naam van",
+             "het paspoort"
+           ],
+           "accepted": [
+             "de reservering"
+           ],
+           "explanation": "« de reservering » : la réservation."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « la chambre ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de kamer"
+           ],
+           "solution": "de kamer",
+           "explanation": "de kamer signifie « la chambre »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant à l’expression française.",
+           "prompt": "l’escalier",
+           "accepted": [
+             "de trap"
+           ],
+           "solution": "de trap",
+           "explanation": "de trap signifie « l’escalier »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression est présente dans le dialogue ?",
+           "options": [
+             "het ontbijt",
+             "de eetzaal",
+             "hartelijk dank"
+           ],
+           "accepted": [
+             "hartelijk dank"
+           ],
+           "explanation": "« hartelijk dank » : merci beaucoup."
+         }
+       ]
+     },
+     "5": {
+       "title": "Organiser une sortie",
+       "setting": "Deux amis organisent une balade à vélo pour le week-end.",
+       "dialogue": [
+         {
+           "speaker": "Sanne",
+           "original": "Heb je zaterdag tijd om te fietsen?",
+           "latin": "Hep ye zaterdag taït om tə fitsən?",
+           "fr": "As-tu le temps de faire du vélo samedi ?"
+         },
+         {
+           "speaker": "Pieter",
+           "original": "Ja, leuk! Hoe laat zullen we vertrekken?",
+           "latin": "Ya, leouk! Hou laat zalən və vertrekkən?",
+           "fr": "Oui, super ! À quelle heure partirons-nous ?"
+         },
+         {
+           "speaker": "Sanne",
+           "original": "Misschien om negen uur, als het niet regent.",
+           "latin": "Misskhin om néïkhən ur, als et nit rékhənt.",
+           "fr": "Peut-être à neuf heures, s’il ne pleut pas."
+         },
+         {
+           "speaker": "Pieter",
+           "original": "Goed idee. Waar spreken we af?",
+           "latin": "Khout idéï. Var sprékən və af?",
+           "fr": "Bonne idée. Où nous retrouvons-nous ?"
+         },
+         {
+           "speaker": "Sanne",
+           "original": "Bij de ingang van het park.",
+           "latin": "Baï də inkhankh fan et park.",
+           "fr": "À l’entrée du parc."
+         },
+         {
+           "speaker": "Pieter",
+           "original": "Moet ik mijn eigen fiets meenemen?",
+           "latin": "Mout ikh maïn éïkhən fits méïnémən?",
+           "fr": "Dois-je apporter mon propre vélo ?"
+         },
+         {
+           "speaker": "Sanne",
+           "original": "Ja, want ik heb geen extra fiets.",
+           "latin": "Ya, vant ikh hep khéïn ekstra fits.",
+           "fr": "Oui, car je n’ai pas de vélo supplémentaire."
+         },
+         {
+           "speaker": "Pieter",
+           "original": "Zullen we onderweg ergens koffie drinken?",
+           "latin": "Zalən və onderweg èrkhəns kofi drinkən?",
+           "fr": "Est-ce qu’on prendra un café quelque part en chemin ?"
+         },
+         {
+           "speaker": "Sanne",
+           "original": "Natuurlijk! Ik ken een gezellig café aan het water.",
+           "latin": "Natyrlək! Ikh ken ən khəzèllikh kafe aan et vatər.",
+           "fr": "Bien sûr ! Je connais un café sympathique au bord de l’eau."
+         },
+         {
+           "speaker": "Pieter",
+           "original": "Afgesproken. Tot zaterdag!",
+           "latin": "Afkhəsproken. Tot zaterdag!",
+           "fr": "Entendu. À samedi !"
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La proposition avec om te",
+           "example": "Tijd om te fietsen",
+           "explanation": "Om te + infinitif exprime le but ou complète certains noms/adjectifs : tijd om te…, leuk om te…"
+         },
+         {
+           "title": "La forme zullen",
+           "example": "Hoe laat zullen we vertrekken?",
+           "explanation": "Zullen + infinitif sert à faire une proposition, parler d’une intention ou du futur."
+         },
+         {
+           "title": "La subordonnée avec als",
+           "example": "Als het niet regent",
+           "explanation": "Als signifie « si / lorsque ». Dans la subordonnée, le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "Le verbe séparable afspreken",
+           "example": "Waar spreken we af?",
+           "explanation": "Afspreken se sépare au présent : ik spreek af, we spreken af. L’élément af vient en fin de proposition."
+         },
+         {
+           "title": "La cause avec want",
+           "example": "Want ik heb geen extra fiets",
+           "explanation": "Want signifie « car ». Contrairement à omdat, il ne provoque pas l’inversion de l’ordre verbal : la phrase garde l’ordre principal."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "zaterdag",
+           "latin": "zaterdag",
+           "meaning": "samedi",
+           "kind": "nom"
+         },
+         {
+           "term": "fietsen",
+           "latin": "fietsen",
+           "meaning": "faire du vélo",
+           "kind": "verbe"
+         },
+         {
+           "term": "vertrekken",
+           "latin": "vertrekken",
+           "meaning": "partir",
+           "kind": "verbe"
+         },
+         {
+           "term": "regenen",
+           "latin": "regenen",
+           "meaning": "pleuvoir",
+           "kind": "verbe"
+         },
+         {
+           "term": "afspreken",
+           "latin": "afspreken",
+           "meaning": "se donner rendez-vous",
+           "kind": "verbe"
+         },
+         {
+           "term": "de ingang",
+           "latin": "de ingang",
+           "meaning": "l’entrée",
+           "kind": "nom"
+         },
+         {
+           "term": "meenemen",
+           "latin": "meenemen",
+           "meaning": "emporter",
+           "kind": "verbe"
+         },
+         {
+           "term": "onderweg",
+           "latin": "onderweg",
+           "meaning": "en chemin",
+           "kind": "adverbe"
+         },
+         {
+           "term": "gezellig",
+           "latin": "gezellig",
+           "meaning": "convivial, agréable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "afgesproken",
+           "latin": "afgesproken",
+           "meaning": "entendu, convenu",
+           "kind": "formule"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez la bonne expression du dialogue.",
+           "options": [
+             "zaterdag",
+             "fietsen",
+             "vertrekken"
+           ],
+           "accepted": [
+             "zaterdag"
+           ],
+           "explanation": "« zaterdag » : samedi."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « pleuvoir ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "regenen"
+           ],
+           "solution": "regenen",
+           "explanation": "regenen signifie « pleuvoir »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le mot néerlandais correspondant à l’expression française.",
+           "prompt": "emporter",
+           "accepted": [
+             "meenemen"
+           ],
+           "solution": "meenemen",
+           "explanation": "meenemen signifie « emporter »."
+         },
+         {
+           "type": "choice",
+           "question": "Quelle expression est présente dans le dialogue ?",
+           "options": [
+             "onderweg",
+             "gezellig",
+             "afgesproken"
+           ],
+           "accepted": [
+             "afgesproken"
+           ],
+           "explanation": "« afgesproken » : entendu, convenu."
+         }
+       ]
+     }
+   }
+  }
+
 };
