@@ -8219,6 +8219,821 @@ export const lessonContent = {
      }
    }
 
+   B2: {
+     "1": {
+       "title": "Débat sur le logement en ville",
+       "setting": "Une urbaniste et un journaliste discutent de l’accès au logement.",
+       "dialogue": [
+         {
+           "speaker": "עִתּוֹנַאי",
+           "original": "מְחִירֵי הַדִּירוֹת בָּעִיר עוֹלִים מִדֵּי שָׁנָה. מָה הַסִּיבָּה הָעִקָּרִית לְדַעְתֵּךְ?",
+           "latin": "Meḥirei ha-dirot ba-ir olim midei shana. Ma ha-siba ha-ikarit le-da'atekh?",
+           "fr": "Les prix des logements en ville augmentent chaque année. Quelle en est la principale raison selon vous ?"
+         },
+         {
+           "speaker": "מְתַכְנֶנֶת",
+           "original": "אֶחָד הַגּוֹרְמִים הוּא הַפְּעָר בֵּין הַבִּקּוּשׁ לְבֵין הַהִיצָּע.",
+           "latin": "Ekhad ha-gormim hu ha-pe'ar bein ha-bikush le-vein ha-hitsa.",
+           "fr": "L’un des facteurs est l’écart entre l’offre et la demande."
+         },
+         {
+           "speaker": "עִתּוֹנַאי",
+           "original": "הַאִם בְּנִיָּה שֶׁל דִּירוֹת נוֹסָפוֹת תִּפְתֹּר אֶת הַבְּעָיָה?",
+           "latin": "Ha'im bniya shel dirot nosafot tiftor et ha-be'aya?",
+           "fr": "La construction de logements supplémentaires résoudra-t-elle le problème ?"
+         },
+         {
+           "speaker": "מְתַכְנֶנֶת",
+           "original": "לֹא בְּהֶכְרֵחַ. אִם הַדִּירוֹת יִהְיוּ יְקָרוֹת מִדַּי, הֵן לֹא יַעֲנוּ עַל הַצְּרָכִים שֶׁל רֹב הָאוּכְלוּסִיָּה.",
+           "latin": "Lo be-hekhre'akh. Im ha-dirot yihyu yekarot midai, hen lo ya'anu al ha-tsrakhim shel rov ha-ukhlusiya.",
+           "fr": "Pas nécessairement. Si les logements sont trop chers, ils ne répondront pas aux besoins de la majorité de la population."
+         },
+         {
+           "speaker": "עִתּוֹנַאי",
+           "original": "אֵילוּ פִּתְרוֹנוֹת אַחֵרִים עוֹמְדִים עַל הַפֶּרֶק?",
+           "latin": "Eilu pitronot akherim omdim al ha-perek?",
+           "fr": "Quelles autres solutions sont à l’étude ?"
+         },
+         {
+           "speaker": "מְתַכְנֶנֶת",
+           "original": "אֶפְשָׁר לְעוֹדֵד בְּנִיָּה שֶׁל דִּיּוּר בְּהֶשְׂג יָד וְלְנַצֵּל מִבְנִים קַיָּמִים.",
+           "latin": "Efshar le'oded bniya shel diur be-heseg yad u-lenat selv?",
+           "fr": "On peut encourager la construction de logements abordables et réutiliser les bâtiments existants."
+         },
+         {
+           "speaker": "עִתּוֹנַאי",
+           "original": "כֵּיצַד אֶפְשָׁר לְוַדֵּא שֶׁהַפִּתְרוֹנוֹת יִהְיוּ בְּרֵי־קַיָּמָא?",
+           "latin": "Keitsad efshar levade she-ha-pitronot yihyu brei-kayama?",
+           "fr": "Comment s’assurer que les solutions soient durables ?"
+         },
+         {
+           "speaker": "מְתַכְנֶנֶת",
+           "original": "צָרִיךְ לְשַׁתֵּף אֶת הַתּוֹשָׁבִים וְלִבְדֹּק אֶת הַהַשְׁפָּעָה עַל הַתַּחְבּוּרָה וְעַל הַשֵּׁרוּתִים.",
+           "latin": "Tsarikh leshat ef et ha-toshavim ve-livdok et ha-hashpa'a al ha-takhbura ve-al ha-sherutim.",
+           "fr": "Il faut associer les habitants et évaluer l’impact sur les transports et les services."
+         },
+         {
+           "speaker": "עִתּוֹנַאי",
+           "original": "כְּלוֹמַר, לֹא מַסְפִּיק לְהוֹסִיף דִּירוֹת; צָרִיךְ לִבְנוֹת שְׁכוּנוֹת שֶׁאֶפְשָׁר לִחְיוֹת בָּהֶן.",
+           "latin": "Khlomar, lo maspik lehosif dirot; tsarikh livnot shekhunot she-efshar likhyot bahen.",
+           "fr": "Autrement dit, il ne suffit pas d’ajouter des logements ; il faut construire des quartiers où il est possible de vivre."
+         },
+         {
+           "speaker": "מְתַכְנֶנֶת",
+           "original": "בְּדִיּוּק. הַמַּטָּרָה הִיא לִיצֹר מֶרְחָב עִירוֹנִי שֶׁמְּשָׁרֵת אֶת כֻּלָּם.",
+           "latin": "Be-diyuk. Ha-matara hi litsor merkhav ironi she-mesharet et kulam.",
+           "fr": "Exactement. L’objectif est de créer un espace urbain qui serve tout le monde."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "L’écart entre deux éléments",
+           "example": "הַפְּעָר בֵּין… לְבֵין…",
+           "explanation": "בֵּין… לְבֵין… signifie « entre… et… » ; פְּעָר = écart."
+         },
+         {
+           "title": "La condition hypothétique",
+           "example": "אִם הַדִּירוֹת יִהְיוּ יְקָרוֹת…",
+           "explanation": "אִם introduit une condition ; le futur יִהְיוּ s’accorde avec דִּירוֹת au pluriel."
+         },
+         {
+           "title": "Le futur avec répondre",
+           "example": "הֵן לֹא יַעֲנוּ",
+           "explanation": "יַעֲנוּ est le futur pluriel de לענות, « répondre »."
+         },
+         {
+           "title": "La tournure impersonnelle",
+           "example": "צָרִיךְ לְשַׁתֵּף",
+           "explanation": "צָרִיךְ + infinitif exprime une nécessité générale : « il faut associer »."
+         },
+         {
+           "title": "La relative avec ש־",
+           "example": "שֶׁמְּשָׁרֵת אֶת כֻּלָּם",
+           "explanation": "שֶׁ introduit une relative. מְשָׁרֵת est le présent masculin singulier de לשרת."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "מְחִיר",
+           "latin": "mekhir",
+           "meaning": "prix",
+           "kind": "nom"
+         },
+         {
+           "term": "הַפְּעָר",
+           "latin": "ha-pe'ar",
+           "meaning": "l’écart",
+           "kind": "nom"
+         },
+         {
+           "term": "בִּקּוּשׁ",
+           "latin": "bikush",
+           "meaning": "demande",
+           "kind": "nom"
+         },
+         {
+           "term": "הִיצָּע",
+           "latin": "hitsa",
+           "meaning": "offre",
+           "kind": "nom"
+         },
+         {
+           "term": "לַעֲנוֹת עַל",
+           "latin": "la'anot al",
+           "meaning": "répondre à",
+           "kind": "verbe"
+         },
+         {
+           "term": "בְּהֶשֵּׂג יָד",
+           "latin": "be-heseg yad",
+           "meaning": "abordable",
+           "kind": "expression"
+         },
+         {
+           "term": "לְנַצֵּל",
+           "latin": "lenat sel",
+           "meaning": "exploiter, réutiliser",
+           "kind": "verbe"
+         },
+         {
+           "term": "בָּר־קַיָּמָא",
+           "latin": "bar-kayama",
+           "meaning": "durable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְשַׁתֵּף",
+           "latin": "leshat ef",
+           "meaning": "associer, faire participer",
+           "kind": "verbe"
+         },
+         {
+           "term": "מֶרְחָב עִירוֹנִי",
+           "latin": "merkhav ironi",
+           "meaning": "espace urbain",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "מְחִיר",
+             "הַפְּעָר",
+             "בִּקּוּשׁ"
+           ],
+           "accepted": [
+             "מְחִיר"
+           ],
+           "explanation": "מְחִיר (mekhir) signifie « prix »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « offre ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "הִיצָּע"
+           ],
+           "solution": "הִיצָּע",
+           "explanation": "הִיצָּע signifie « offre »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le verbe ou l’expression hébraïque.",
+           "prompt": "exploiter, réutiliser",
+           "accepted": [
+             "לְנַצֵּל"
+           ],
+           "solution": "לְנַצֵּל",
+           "explanation": "לְנַצֵּל signifie « exploiter, réutiliser »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « espace urbain » ?",
+           "options": [
+             "בָּר־קַיָּמָא",
+             "לְשַׁתֵּף",
+             "מֶרְחָב עִירוֹנִי"
+           ],
+           "accepted": [
+             "מֶרְחָב עִירוֹנִי"
+           ],
+           "explanation": "מֶרְחָב עִירוֹנִי signifie « espace urbain »."
+         }
+       ]
+     },
+     "2": {
+       "title": "La transition énergétique",
+       "setting": "Deux spécialistes examinent les choix énergétiques d’une région.",
+       "dialogue": [
+         {
+           "speaker": "מְנַהֵל",
+           "original": "הַמַּעֲבָר לְאֶנֶרְגְּיָה מִתְחַדֶּשֶׁת הוּא תַּהֲלִיךְ חָשׁוּב, אַךְ מוּרְכָּב.",
+           "latin": "Ha-ma'avar le-energia mitkhadeshet hu tahalikh khashuv, akh murkav.",
+           "fr": "La transition vers les énergies renouvelables est un processus important, mais complexe."
+         },
+         {
+           "speaker": "מְהַנְדֶּסֶת",
+           "original": "נָכוֹן. הַקּוֹשִׁי הוּא לְהַבְטִיחַ אֲסָפָּה סְדִירָה שֶׁל אֶנֶרְגְּיָה גַּם כְּשֶׁאֵין שֶׁמֶשׁ אוֹ רוּחַ.",
+           "latin": "Nakhon. Ha-koshi hu le-havtiakh asapa sdirá shel energia gam kshe-ein shemesh o ruakh.",
+           "fr": "C’est vrai. La difficulté consiste à garantir un approvisionnement régulier même lorsqu’il n’y a ni soleil ni vent."
+         },
+         {
+           "speaker": "מְנַהֵל",
+           "original": "הַאִם אֲגִירַת אֶנֶרְגְּיָה כְּבָר מַסְפִּיקָה מְפוּתַּחַת?",
+           "latin": "Ha'im agirat energia kvar maspika mefutakhat?",
+           "fr": "Le stockage de l’énergie est-il déjà suffisamment développé ?"
+         },
+         {
+           "speaker": "מְהַנְדֶּסֶת",
+           "original": "הַטֶּכְנוֹלוֹגְיָה מִשְׁתַּפֶּרֶת, אֲבָל הַמְּחִיר עֲדַיִן גָּבוֹהַ.",
+           "latin": "Ha-tekhnologia mishtaperet, aval ha-mekhir adayin gavoha.",
+           "fr": "La technologie s’améliore, mais le coût reste encore élevé."
+         },
+         {
+           "speaker": "מְנַהֵל",
+           "original": "מַה עוֹד נִדְרָשׁ כְּדֵי לְהַאִיץ אֶת הַתַּהֲלִיךְ?",
+           "latin": "Ma od nidrash kedei leha'its et ha-tahalikh?",
+           "fr": "Que faut-il encore pour accélérer le processus ?"
+         },
+         {
+           "speaker": "מְהַנְדֶּסֶת",
+           "original": "בֵּין הַשְּׁאָר, הַשְׁקָעָה בְּרֶשֶׁת הַחַשְׁמַל וְהַכְשָׁרַת אֲנָשִׁים מִקְצוֹעִיִּים.",
+           "latin": "Bein ha-she'ar, hashka'a be-reshet ha-khashmal ve-hakhsharat anashim miktso'iyim.",
+           "fr": "Entre autres, investir dans le réseau électrique et former des professionnels."
+         },
+         {
+           "speaker": "מְנַהֵל",
+           "original": "הַאִם הַצִּיבּוּר מוּכָן לְהִשְׁתַּתֵּף בַּשִּׁנּוּי?",
+           "latin": "Ha'im ha-tsibur mukhan lehishtatef ba-shinui?",
+           "fr": "Le public est-il prêt à participer au changement ?"
+         },
+         {
+           "speaker": "מְהַנְדֶּסֶת",
+           "original": "כְּשֶׁמַּסְבִּירִים אֶת הַתּוֹעֶלֶת וְאֶת הַמְּחִירִים בְּשְׁקִיפוּת, הָאֵמוּן גָּדֵל.",
+           "latin": "Kshe-masbirim et ha-to'elet ve-et ha-mekhirim be-shkifut, ha-emun gadel.",
+           "fr": "Lorsque les avantages et les coûts sont expliqués avec transparence, la confiance augmente."
+         },
+         {
+           "speaker": "מְנַהֵל",
+           "original": "כֵּן, וְלָכֵן חָשׁוּב לְשַׁתֵּף אֶת הַתּוֹשָׁבִים בַּהַחְלָטוֹת.",
+           "latin": "Ken, ve-lakhen khashuv leshat ef et ha-toshavim ba-hakhlatot.",
+           "fr": "Oui, et c’est pourquoi il est important d’associer les habitants aux décisions."
+         },
+         {
+           "speaker": "מְהַנְדֶּסֶת",
+           "original": "אִם נִתְכַּנֵּן לְטוֹוֵחַ אָרוֹךְ, נוּכַל לְהַפְחִית אֶת הַתְּלוּת בִּדְלָקִים מְאֻבָּנִים.",
+           "latin": "Im nitkh anen le-tvaḥ arukh, nukhal lehafkhit et ha-tlут be-dlakim me'ubanim.",
+           "fr": "Si nous planifions à long terme, nous pourrons réduire la dépendance aux combustibles fossiles."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le nom d’action",
+           "example": "הַמַּעֲבָר לְ…",
+           "explanation": "הַמַּעֲבָר signifie « le passage / la transition ». Les noms d’action sont fréquents dans le discours formel."
+         },
+         {
+           "title": "La subordonnée temporelle",
+           "example": "כְּשֶׁאֵין שֶׁמֶשׁ",
+           "explanation": "כְּשֶׁ signifie « lorsque ». La proposition qui suit donne le contexte temporel."
+         },
+         {
+           "title": "L’expression de nécessité",
+           "example": "מַה עוֹד נִדְרָשׁ?",
+           "explanation": "נִדְרָשׁ signifie « est nécessaire / requis ». La tournure est impersonnelle."
+         },
+         {
+           "title": "L’infinitif de but",
+           "example": "כְּדֵי לְהַאִיץ",
+           "explanation": "כְּדֵי לְ + infinitif signifie « afin d’accélérer »."
+         },
+         {
+           "title": "La condition avec אם",
+           "example": "אִם נִתְכַּנֵּן… נוּכַל…",
+           "explanation": "La condition au futur est suivie d’une conséquence au futur : si nous planifions, nous pourrons."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "מִתְחַדֵּשׁ",
+           "latin": "mitkhadesh",
+           "meaning": "renouvelable, qui se renouvelle",
+           "kind": "adjectif"
+         },
+         {
+           "term": "תַּהֲלִיךְ",
+           "latin": "tahalikh",
+           "meaning": "processus",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַבְטִיחַ",
+           "latin": "le-havtiakh",
+           "meaning": "garantir",
+           "kind": "verbe"
+         },
+         {
+           "term": "אֲסָפָּה",
+           "latin": "asapa",
+           "meaning": "approvisionnement",
+           "kind": "nom"
+         },
+         {
+           "term": "אֲגִירָה",
+           "latin": "agira",
+           "meaning": "stockage",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַאִיץ",
+           "latin": "leha'its",
+           "meaning": "accélérer",
+           "kind": "verbe"
+         },
+         {
+           "term": "רֶשֶׁת חַשְׁמַל",
+           "latin": "reshet khashmal",
+           "meaning": "réseau électrique",
+           "kind": "nom"
+         },
+         {
+           "term": "שְׁקִיפוּת",
+           "latin": "shkifut",
+           "meaning": "transparence",
+           "kind": "nom"
+         },
+         {
+           "term": "אֵמוּן",
+           "latin": "emun",
+           "meaning": "confiance",
+           "kind": "nom"
+         },
+         {
+           "term": "דְּלָקִים מְאֻבָּנִים",
+           "latin": "dlakim me'ubanim",
+           "meaning": "combustibles fossiles",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "מִתְחַדֵּשׁ",
+             "תַּהֲלִיךְ",
+             "לְהַבְטִיחַ"
+           ],
+           "accepted": [
+             "מִתְחַדֵּשׁ"
+           ],
+           "explanation": "מִתְחַדֵּשׁ (mitkhadesh) signifie « renouvelable, qui se renouvelle »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « approvisionnement ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "אֲסָפָּה"
+           ],
+           "solution": "אֲסָפָּה",
+           "explanation": "אֲסָפָּה signifie « approvisionnement »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le verbe ou l’expression hébraïque.",
+           "prompt": "réseau électrique",
+           "accepted": [
+             "רֶשֶׁת חַשְׁמַל"
+           ],
+           "solution": "רֶשֶׁת חַשְׁמַל",
+           "explanation": "רֶשֶׁת חַשְׁמַל signifie « réseau électrique »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « combustibles fossiles » ?",
+           "options": [
+             "שְׁקִיפוּת",
+             "אֵמוּן",
+             "דְּלָקִים מְאֻבָּנִים"
+           ],
+           "accepted": [
+             "דְּלָקִים מְאֻבָּנִים"
+           ],
+           "explanation": "דְּלָקִים מְאֻבָּנִים signifie « combustibles fossiles »."
+         }
+       ]
+     },
+     "3": {
+       "title": "Protéger les données personnelles",
+       "setting": "Une juriste conseille une association qui collecte des informations en ligne.",
+       "dialogue": [
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "אֲנַחְנוּ אוֹסְפִים מֵידָע עַל הַמִּשְׁתַּמְּשִׁים כְּדֵי לְשַׁפֵּר אֶת הַשֵּׁרוּת.",
+           "latin": "Anakhnu osfim meida al ha-mishtamshim kedei leshaper et ha-sherut.",
+           "fr": "Nous recueillons des informations sur les utilisateurs afin d’améliorer le service."
+         },
+         {
+           "speaker": "עוֹרֶכֶת דִּין",
+           "original": "הַשְּׁאֵלָה הִיא אֵילוּ פְּרָטִים נֶאֱסָפִים וּלְאֵיזֶה צֹרֶךְ.",
+           "latin": "Ha-she'ela hi eilu פרטים ne'esafim u-le'eize tsorekh.",
+           "fr": "La question est de savoir quelles données sont collectées et dans quel but."
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "הַמֵּידָע נִשְׁמָר בְּמַאֲגָר מְאוּבְטָח וְלֹא נִמְסָר לְגוֹרֵם אַחֵר.",
+           "latin": "Ha-meida nishmar be-ma'agar me'uvtakh ve-lo nim sar le-gorem akher.",
+           "fr": "Les informations sont conservées dans une base sécurisée et ne sont pas transmises à un tiers."
+         },
+         {
+           "speaker": "עוֹרֶכֶת דִּין",
+           "original": "הַאִם הַמִּשְׁתַּמְּשִׁים מְקַבְּלִים הֶסְבֵּר בָּרוּר לִפְנֵי הָאִסּוּף?",
+           "latin": "Ha'im ha-mishtamshim mekablim hesber barur lifnei ha-isuf?",
+           "fr": "Les utilisateurs reçoivent-ils une explication claire avant la collecte ?"
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "כָּרֶגַע, הַהוֹדָעָה קְצָרָה מִדַּי וְאֵינָהּ מַפְרֶטֶת אֶת כָּל הַשִּׁמּוּשִׁים.",
+           "latin": "Ka-reg'a, ha-hoda'a ktsara midai ve-eina mefare tet et kol ha-shimushim.",
+           "fr": "Pour le moment, la notice est trop courte et ne détaille pas tous les usages."
+         },
+         {
+           "speaker": "עוֹרֶכֶת דִּין",
+           "original": "כְּדַאי לְהַבְחִין בֵּין מֵידָע הֶכְרֵחִי לְבֵין מֵידָע רְשׁוּת.",
+           "latin": "Kedai lehavkhin bein meida hekrekhi le-vein meida reshut.",
+           "fr": "Il est souhaitable de distinguer les informations indispensables de celles qui sont facultatives."
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "הַאִם אֲנַחְנוּ חַיָּבִים לִמְחוֹק מֵידָע לְאַחַר תְּקוּפָה מְסֻיֶּמֶת?",
+           "latin": "Ha'im anakhnu khayavim limkhok meida le-akhar tkufa mesuyemet?",
+           "fr": "Sommes-nous obligés de supprimer les données après une certaine période ?"
+         },
+         {
+           "speaker": "עוֹרֶכֶת דִּין",
+           "original": "כֵּן, אֶלָּא אִם יֵשׁ סִיבָּה חוּקִית מֻצְדֶּקֶת לִשְׁמֹר אוֹתָן.",
+           "latin": "Ken, ela im yesh siba khukit mutsdeket lishmor otan.",
+           "fr": "Oui, sauf s’il existe une raison juridique valable de les conserver."
+         },
+         {
+           "speaker": "מְנַהֶלֶת",
+           "original": "אָז נַעֲדְכֵּן אֶת הַמְּדִינִיּוּת וְנִקְבַּע תַּאֲרִיךְ לִמְחִיקָה.",
+           "latin": "Az na'adken et ha-medin iyut ve-nikba ta'arikh limkhika.",
+           "fr": "Nous mettrons donc à jour la politique et fixerons une date de suppression."
+         },
+         {
+           "speaker": "עוֹרֶכֶת דִּין",
+           "original": "זֶה צַעַד חָשׁוּב, אֲבָל גַּם צָרִיךְ לְהַדְרִיךְ אֶת הָעובְדִים.",
+           "latin": "Ze tsa'ad khashuv, aval gam tsarikh lehadrikh et ha-ovdim.",
+           "fr": "C’est une étape importante, mais il faut aussi former les employés."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La proposition de but",
+           "example": "כְּדֵי לְשַׁפֵּר",
+           "explanation": "כְּדֵי לְ + infinitif exprime le but : afin d’améliorer."
+         },
+         {
+           "title": "Le passif au présent",
+           "example": "מֵידָע נִשְׁמָר",
+           "explanation": "Le nifal נִשְׁמָר peut exprimer un état passif : « est conservé »."
+         },
+         {
+           "title": "La distinction avec בין… לבין…",
+           "example": "בֵּין מֵידָע הֶכְרֵחִי לְבֵין…",
+           "explanation": "בֵּין… לְבֵין… signifie « entre… et… »."
+         },
+         {
+           "title": "L’exception avec אלא אם",
+           "example": "אֶלָּא אִם יֵשׁ סִיבָּה…",
+           "explanation": "אֶלָּא אִם signifie « sauf si ». La formule introduit une exception."
+         },
+         {
+           "title": "Le futur à la première personne du pluriel",
+           "example": "נַעֲדְכֵּן / נִקְבַּע",
+           "explanation": "Ces formes signifient « nous mettrons à jour / nous fixerons »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "מֵידָע",
+           "latin": "meida",
+           "meaning": "information, donnée",
+           "kind": "nom"
+         },
+         {
+           "term": "לֶאֱסֹף",
+           "latin": "le'esof",
+           "meaning": "collecter",
+           "kind": "verbe"
+         },
+         {
+           "term": "מִשְׁתַּמֵּשׁ",
+           "latin": "mishtamesh",
+           "meaning": "utilisateur",
+           "kind": "nom"
+         },
+         {
+           "term": "מַאֲגָר",
+           "latin": "ma'agar",
+           "meaning": "base de données",
+           "kind": "nom"
+         },
+         {
+           "term": "לִמְסֹר",
+           "latin": "limsor",
+           "meaning": "transmettre",
+           "kind": "verbe"
+         },
+         {
+           "term": "הֶסְבֵּר",
+           "latin": "hesber",
+           "meaning": "explication",
+           "kind": "nom"
+         },
+         {
+           "term": "לְהַבְחִין",
+           "latin": "lehavkhin",
+           "meaning": "distinguer",
+           "kind": "verbe"
+         },
+         {
+           "term": "הֶכְרֵחִי",
+           "latin": "hekrekhi",
+           "meaning": "indispensable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "מְדִינִיּוּת",
+           "latin": "mediniyut",
+           "meaning": "politique, règlement",
+           "kind": "nom"
+         },
+         {
+           "term": "לִמְחוֹק",
+           "latin": "limkhok",
+           "meaning": "supprimer",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "מֵידָע",
+             "לֶאֱסֹף",
+             "מִשְׁתַּמֵּשׁ"
+           ],
+           "accepted": [
+             "מֵידָע"
+           ],
+           "explanation": "מֵידָע (meida) signifie « information, donnée »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « base de données ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "מַאֲגָר"
+           ],
+           "solution": "מַאֲגָר",
+           "explanation": "מַאֲגָר signifie « base de données »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le verbe ou l’expression hébraïque.",
+           "prompt": "distinguer",
+           "accepted": [
+             "לְהַבְחִין"
+           ],
+           "solution": "לְהַבְחִין",
+           "explanation": "לְהַבְחִין signifie « distinguer »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « supprimer » ?",
+           "options": [
+             "הֶכְרֵחִי",
+             "מְדִינִיּוּת",
+             "לִמְחוֹק"
+           ],
+           "accepted": [
+             "לִמְחוֹק"
+           ],
+           "explanation": "לִמְחוֹק signifie « supprimer »."
+         }
+       ]
+     },
+     "4": {
+       "title": "Préserver une tradition",
+       "setting": "Une historienne et un jeune bénévole discutent de la transmission d’une tradition locale.",
+       "dialogue": [
+         {
+           "speaker": "הִיסְטוֹרִיוֹנִית",
+           "original": "הַמִּנְהָג הַזֶּה עוֹבֵר מִדּוֹר לְדוֹר, אֲבָל הוּא מִשְׁתַּנֶּה עִם הַזְּמַן.",
+           "latin": "Ha-minhag ha-ze over mi-dor le-dor, aval hu mishtane im ha-zman.",
+           "fr": "Cette coutume se transmet de génération en génération, mais elle évolue avec le temps."
+         },
+         {
+           "speaker": "מִתְנַדֵּב",
+           "original": "אֲנִי חוֹשֵׁב שֶׁהַצְּעִירִים מַכִּירִים אוֹתָהּ פָּחוֹת מִפַּעַם.",
+           "latin": "Ani khoshev she-ha-tse'irim makirim ota pakhot mi-pa'am.",
+           "fr": "Je pense que les jeunes la connaissent moins qu’autrefois."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹנִית",
+           "original": "זֶה נָכוֹן, מִפְּנֵי שֶׁהַחַיִּים הַמּוֹדֶרְנִיִּים מַשְׁאִירִים פָּחוֹת מָקוֹם לְטֶקֶסִים קְהִלָּתִיִּים.",
+           "latin": "Ze nakhon, mi-pnei she-ha-khayim ha-moderniyim mash'irim pakhot makom le-tekesim kehilatiyim.",
+           "fr": "C’est vrai, car la vie moderne laisse moins de place aux cérémonies communautaires."
+         },
+         {
+           "speaker": "מִתְנַדֵּב",
+           "original": "אוּלַי אֶפְשָׁר לְתַעֵד אֶת הַסִּפּוּרִים שֶׁל הָאֲנָשִׁים הַמְּבֻגָּרִים.",
+           "latin": "Ulai efshar leta'ed et ha-sipurim shel ha-anashim ha-mevugarim.",
+           "fr": "On pourrait peut-être documenter les récits des personnes âgées."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹנִית",
+           "original": "רַעְיוֹן טוֹב. כָּךְ נוּכַל לִשְׁמֹר גַּם אֶת הַמִּלִּים וְאֶת הַנִּיגּוּנִים הַמְּקוֹרִיִּים.",
+           "latin": "Ra'ayon tov. Kakh nukhal lishmor gam et ha-milim ve-et ha-nigunim ha-mekoriyim.",
+           "fr": "Bonne idée. Ainsi, nous pourrons conserver aussi les paroles et les mélodies originales."
+         },
+         {
+           "speaker": "מִתְנַדֵּב",
+           "original": "אֲנִי מוּכָן לְרַכֵּז רֵאָיוֹנוֹת וְלַעֲלוֹת אוֹתָם לְאֲתַר הָעֲמוּתָה.",
+           "latin": "Ani mukhan lerakez re'ayonot ve-la'alot otam le-atar ha-amuta.",
+           "fr": "Je suis prêt à coordonner des entretiens et à les mettre en ligne sur le site de l’association."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹנִית",
+           "original": "רַק נִדְאַג לְקַבֵּל אֶת הַסְכָּמָתָם שֶׁל הַמְּרֻאְיָנִים.",
+           "latin": "Rak nid'ag lekabel et haskamatam shel ha-meru'yanim.",
+           "fr": "Veillons simplement à obtenir le consentement des personnes interviewées."
+         },
+         {
+           "speaker": "מִתְנַדֵּב",
+           "original": "וּמִי שֶׁלֹּא רוֹצֶה לְהִצָּלֵם יוּכַל לְהִשָּׁאֵר אַנְוֹנִימִי.",
+           "latin": "U-mi she-lo rotse le-hitsalem yukhal le-hisha'er anonim i.",
+           "fr": "Et celui qui ne souhaite pas être filmé pourra rester anonyme."
+         },
+         {
+           "speaker": "הִיסְטוֹרִיוֹנִית",
+           "original": "בְּדִיּוּק. הַמַּטָּרָה הִיא לְהַעֲבִיר אֶת הַמָּסוֹרֶת, לֹא לְשַׁנּוֹת אוֹתָהּ.",
+           "latin": "Be-diyuk. Ha-matara hi leha'avir et ha-masoret, lo leshanot ota.",
+           "fr": "Exactement. Le but est de transmettre la tradition, pas de la modifier."
+         },
+         {
+           "speaker": "מִתְנַדֵּב",
+           "original": "אֲנִי מְקַוֶּה שֶׁהַפְּרוֹיֶקְט יְעוֹרֵר עִנְיָן גַּם אֵצֶל הַדּוֹר הַצָּעִיר.",
+           "latin": "Ani mekave she-ha-proyekt ye'orer inyan gam etsel ha-dor ha-tsa'ir.",
+           "fr": "J’espère que le projet suscitera aussi l’intérêt de la jeune génération."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passif et la transmission",
+           "example": "עוֹבֵר מִדּוֹר לְדוֹר",
+           "explanation": "עוֹבֵר signifie ici « se transmet / passe ». L’expression מִדּוֹר לְדוֹר signifie « de génération en génération »."
+         },
+         {
+           "title": "La cause avec מפני ש־",
+           "example": "מִפְּנֵי שֶׁ…",
+           "explanation": "מִפְּנֵי שֶׁ signifie « parce que / du fait que »."
+         },
+         {
+           "title": "La possibilité avec אפשר",
+           "example": "אֶפְשָׁר לְתַעֵד",
+           "explanation": "אֶפְשָׁר + infinitif exprime une possibilité ou une suggestion."
+         },
+         {
+           "title": "Le futur avec נוכל",
+           "example": "נוּכַל לִשְׁמֹר",
+           "explanation": "נוּכַל signifie « nous pourrons ». Il est suivi de l’infinitif."
+         },
+         {
+           "title": "La relative indéfinie",
+           "example": "מִי שֶׁלֹּא רוֹצֶה",
+           "explanation": "מִי שֶׁ signifie « celui qui / quiconque »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "מִנְהָג",
+           "latin": "minhag",
+           "meaning": "coutume, tradition",
+           "kind": "nom"
+         },
+         {
+           "term": "מִדּוֹר לְדוֹר",
+           "latin": "mi-dor le-dor",
+           "meaning": "de génération en génération",
+           "kind": "expression"
+         },
+         {
+           "term": "לְהִשְׁתַּנּוֹת",
+           "latin": "lehishtanot",
+           "meaning": "changer, évoluer",
+           "kind": "verbe"
+         },
+         {
+           "term": "טֶקֶס",
+           "latin": "tekes",
+           "meaning": "cérémonie",
+           "kind": "nom"
+         },
+         {
+           "term": "לְתַעֵד",
+           "latin": "leta'ed",
+           "meaning": "documenter",
+           "kind": "verbe"
+         },
+         {
+           "term": "נִיגּוּן",
+           "latin": "nigun",
+           "meaning": "mélodie, chant",
+           "kind": "nom"
+         },
+         {
+           "term": "לְרַכֵּז",
+           "latin": "lerakez",
+           "meaning": "coordonner",
+           "kind": "verbe"
+         },
+         {
+           "term": "הַסְכָּמָה",
+           "latin": "haskama",
+           "meaning": "consentement",
+           "kind": "nom"
+         },
+         {
+           "term": "אַנְוֹנִימִי",
+           "latin": "anonimi",
+           "meaning": "anonyme",
+           "kind": "adjectif"
+         },
+         {
+           "term": "לְעוֹרֵר עִנְיָן",
+           "latin": "le'orer inyan",
+           "meaning": "susciter l’intérêt",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme hébreu correspondant.",
+           "options": [
+             "מִנְהָג",
+             "מִדּוֹר לְדוֹר",
+             "לְהִשְׁתַּנּוֹת"
+           ],
+           "accepted": [
+             "מִנְהָג"
+           ],
+           "explanation": "מִנְהָג (minhag) signifie « coutume, tradition »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « cérémonie ».",
+           "prompt": "Écrivez en hébreu.",
+           "accepted": [
+             "טֶקֶס"
+           ],
+           "solution": "טֶקֶס",
+           "explanation": "טֶקֶס signifie « cérémonie »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez le verbe ou l’expression hébraïque.",
+           "prompt": "coordonner",
+           "accepted": [
+             "לְרַכֵּז"
+           ],
+           "solution": "לְרַכֵּז",
+           "explanation": "לְרַכֵּז signifie « coordonner »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot signifie « susciter l’intérêt » ?",
+           "options": [
+             "הַסְכָּמָה",
+             "אַנְוֹנִימִי",
+             "לְעוֹרֵר עִנְיָן"
+           ],
+           "accepted": [
+             "לְעוֹרֵר עִנְיָן"
+           ],
+           "explanation": "לְעוֹרֵר עִנְיָן signifie « susciter l’intérêt »."
+         }
+       ]
+     }
+   }
+
   },
   dutch: {
    A1: {
