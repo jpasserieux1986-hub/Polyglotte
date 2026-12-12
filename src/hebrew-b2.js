@@ -43,7 +43,7 @@ export const hebrewB2Lessons = {
     2: {
       title:'שִׂיחַ צִבּוּרִי וְהֶבְדֵּלֵי דֵּעוֹת', setting:'לדון בדיון ציבורי ובמחלוקת',
       dialogue:[
-        {speaker:'מוֹדֵרָטוֹר',original:'בְּשָׁנִים הָאַחֲרוֹנוֹת הַשִּׂיחַ הַצִּבּוּרִי נַעֲשָׂה מְקֻטָּב יוֹתֵר.',latin:'Ba-shanim ha-akharonot ha-siakh ha-tsiburi naʿasah mekוטav yoter.',fr:'Ces dernières années, le débat public est devenu plus polarisé.'},
+        {speaker:'מוֹדֵרָטוֹר',original:'בְּשָׁנִים הָאַחֲרוֹנוֹת הַשִּׂיחַ הַצִּבּוּרִי נַעֲשָׂה מְקֻטָּב יוֹתֵר.',latin:'Ba-shanim ha-akharonot ha-siakh ha-tsiburi naʿasah mekutav yoter.',fr:'Ces dernières années, le débat public est devenu plus polarisé.'},
         {speaker:'חֹקֶרֶת',original:'אֶחָד הַגּוֹרְמִים לְכָךְ הוּא הַמַּעֲבָר לְרֶשֶׁתוֹת חֶבְרָתִיּוֹת כְּמָקוֹר מֵידָע מֶרְכָּזִי.',latin:'Ekhad ha-gormim le-kakh hu ha-maʿavar le-reshetot khevratiyot ke-makor meida merkazi.',fr:'L’un des facteurs est le passage aux réseaux sociaux comme source centrale d’information.'},
         {speaker:'מוֹדֵרָטוֹר',original:'הַאִם הַדָּבָר מַחְלִישׁ אֶת הָאֱמוּן בְּמוֹסְדוֹת?',latin:'Ha-im ha-davar makhlish et ha-emun be-mosdot?',fr:'Cela affaiblit-il la confiance dans les institutions ?'},
         {speaker:'חֹקֶרֶת',original:'לִפְעָמִים כֵּן, בִּמְיוּחָד כְּשֶׁמֵּידָע מַטְעֶה מוּפָץ בְּלִי בְּדִיקָה.',latin:'Lifʿamim ken, bi-meyukhad ke-she-meida matʿeh mufats beli bedikah.',fr:'Parfois oui, surtout lorsque des informations trompeuses sont diffusées sans vérification.'},
