@@ -52,7 +52,7 @@ export const hebrewA2Lessons = {
         {speaker:'מִיכַל',original:'צָרִיךְ לְהָבִיא אֹכֶל וּמַיִם?',latin:'Tsarikh lehavi okhel u-mayim?',fr:'Faut-il apporter de la nourriture et de l’eau ?'},
         {speaker:'אִיתַי',original:'כֵּן, וְגַם נַעֲלֵי הֲלִיכָה נוֹחוֹת.',latin:'Ken, ve-gam naʿalei halikhah nokhot.',fr:'Oui, ainsi que des chaussures de randonnée confortables.'},
         {speaker:'מִיכַל',original:'מְעוּלֶּה. אֲנִי אֶבְדֹּק אֶת מֶזֶג הָאֲוִיר לִפְנֵי שֶׁנֵּצֵא.',latin:'Meʿuleh. Ani evdok et mezeg ha-avir lifnei she-netse.',fr:'Super. Je vérifierai la météo avant que nous partions.'},
-        {speaker:'אִיתַי',original:'בְּסֵדֶר. נִפְגָּשׁ בְּשַׁבָּת בַּבֹּקֶר.',latin:'Be-seder. Nיפgash be-shabbat ba-boker.',fr:'D’accord. Retrouvons-nous samedi matin.'}
+        {speaker:'אִיתַי',original:'בְּסֵדֶר. נִפְגָּשׁ בְּשַׁבָּת בַּבֹּקֶר.',latin:'Be-seder. Nifgash be-shabbat ba-boker.',fr:'D’accord. Retrouvons-nous samedi matin.'}
       ],
       grammar:[
         {title:'Exprimer un souhait avec רוצה ל־',example:'אֲנִי רוֹצֶה לָצֵאת.',explanation:'רוצה suivi de l’infinitif signifie vouloir faire quelque chose. La forme féminine est רוצה également, avec un accord du sujet.'},
