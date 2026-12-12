@@ -10264,7 +10264,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת הַפְּרוֹיֶקְט",
            "original": "כְּדֵי לְהַפְחִית אֶת הַתְּלוּת בְּדֶלֶקִים מְאוּבָּנִים, אֲנַחְנוּ מַצִּיעִים לְהַרְחִיב אֶת הַשִּׁמּוּשׁ בְּאֶנֶרְגְּיָה סוֹלָרִית.",
-           "latin": "Kedei le-hafḥit et ha-tlut be-dlakim me'ubanim, anaḥnu matsiyim le-harḥiv et ha-sh be-energia solarit.",
+           "latin": "Kedei le-hafḥit et ha-tlut be-dlakim me'ubanim, anaḥnu matsiyim le-harḥiv et ha-shimush be-energia solarit.",
            "fr": "Pour réduire la dépendance aux combustibles fossiles, nous proposons d’élargir le recours à l’énergie solaire."
          },
          {
@@ -10294,7 +10294,7 @@ export const lessonContent = {
          {
            "speaker": "חָבֵר הַמּוֹעָצָה",
            "original": "אֲנִי מְבַקֵּשׁ שֶׁתִּכְלְלוּ בַּתַּכְנִית גַּם אֶת הַשְׁפָּעָתָהּ עַל הַנּוֹף.",
-           "latin": "Ani mevakesh she-tikhlelu ba-takhит gam et hashpa'ata al ha-nof.",
+           "latin": "Ani mevakesh she-tikhlelu ba-takh nit gam et hashpa'ata al ha-nof.",
            "fr": "Je demande que vous incluiez aussi son impact sur le paysage."
          },
          {
@@ -10485,7 +10485,7 @@ export const lessonContent = {
          {
            "speaker": "נְצִיג הָעוֹבְדִים",
            "original": "כְּדֵי שֶׁנַּאֲמִין לָזֶה, אָנוּ זְקוּקִים לְהִתְחַיְּבוּת מְפֹרֶשֶׁת.",
-           "latin": "Kedei she-na'amin la-ze, anu z kukim le-hitḥayvut meforeshet.",
+           "latin": "Kedei she-na'amin la-ze, anu zekukim le-hitḥayvut meforeshet.",
            "fr": "Pour y croire, nous avons besoin d’un engagement explicite."
          },
          {
@@ -10503,7 +10503,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
            "original": "נָקִים צֶוֶת מְשֻׁתָּף שֶׁיִּבְחַן כָּל מִקְרֶה לְגוּפוֹ.",
-           "latin": "Nakim  meshutaf she-yivḥan kol mikre le-gufo.",
+           "latin": "Nakim tsevet meshutaf she-yivḥan kol mikre le-gufo.",
            "fr": "Nous mettrons en place un comité commun qui examinera chaque cas individuellement."
          },
          {
@@ -10515,7 +10515,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת מַשְׁאֲבֵי אֱנוֹשׁ",
            "original": "הַשִּׁמּוּשׁ יִהְיֶה מֻגְבָּל, וְהַנְּתוּנִים יִשָּׁמְרוּ בְּסְבִיבָה מְאוּבְטַחַת.",
-           "latin": "Ha-sh yihye mugbal, ve-ha-netunim yishameru be-sviva me'uvtaḥat.",
+           "latin": "Ha-shimush yihye mugbal, ve-ha-netunim yishameru be-sviva me'uvtaḥat.",
            "fr": "L’utilisation sera limitée et les données seront conservées dans un environnement sécurisé."
          },
          {
@@ -10915,7 +10915,7 @@ export const lessonContent = {
          {
            "speaker": "מְנַהֶלֶת הָרֶכֶשׁ",
            "original": "וּבְמִקְרֶה שֶׁהָאֲסְפָּקָה מִתְעַכֶּבֶת, מָה יִהְיֶה הַפִּיצּוּי?",
-           "latin": "U-ve-mikre she-ha-as paka mit'akевet, ma yihye ha-pitsui?",
+           "latin": "U-ve-mikre she-ha-as paka mit'ak evet, ma yihye ha-pitsui?",
            "fr": "Et si la livraison est retardée, quelle sera la compensation ?"
          },
          {
@@ -11106,13 +11106,13 @@ export const lessonContent = {
          {
            "speaker": "רֹאשׁ הָעִיר",
            "original": "אֲנִי חוֹשֵׁשׁ שֶׁהַצִּיפִּיּוֹת יִהְיוּ גְּבוֹהוֹת מִדַּי.",
-           "latin": "Ani ḥoshe she-ha-tsipiyot yihyu gevohot midai.",
+           "latin": "Ani ḥosheshet she-ha-tsipiyot yihyu gevohot midai.",
            "fr": "Je crains que les attentes ne soient trop élevées."
          },
          {
            "speaker": "חוֹקֶרֶת",
            "original": "עַל הָעִיר לְהַסְבִּיר מַה אֶפְשָׁרִי וּמַה יִדְרֹשׁ תַּקְצִיב נוֹסָף.",
-           "latin": "Al ha-ir le-has ma efshari u-ma yidrosh taktsiv nosaf.",
+           "latin": "Al ha-ir le-hasbir ma efshari u-ma yidrosh taktsiv nosaf.",
            "fr": "La municipalité doit expliquer ce qui est réalisable et ce qui nécessitera un budget supplémentaire."
          },
          {
