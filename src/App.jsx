@@ -1,6 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { languages, resources, lessonContent } from './data';
 import { greekLessons } from './greek';
+import { masriB1Lessons } from './masri-b1';
+import { masriB2Lessons } from './masri-b2';
 import { greekA1Lessons } from './greek-a1';
 import { greekB1Lessons } from './greek-b1';
 import { greekB2Lessons } from './greek-b2';
@@ -44,6 +46,7 @@ import { hebrewB2Lessons } from './hebrew-b2';
 import { sudaneseA1Lessons } from './sudanese-a1';
 import { farsiLessons } from './farsi';
 
+lessonContent.masri = { ...(lessonContent.masri || {}), ...masriB1Lessons, ...masriB2Lessons };
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
 lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons };
