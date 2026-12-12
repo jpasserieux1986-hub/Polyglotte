@@ -11281,6 +11281,1025 @@ export const lessonContent = {
     }
   }
 },
+  russian: {
+  "A0": {
+    "1": {
+      "title": "Познакомиться с соседом",
+      "setting": "Два человека знакомятся в языковой школе в Москве.",
+      "dialogue": [
+        {
+          "speaker": "Анна",
+          "original": "Здравствуйте! Меня зовут Анна. А вас?",
+          "latin": "Zdravstvuyte! Menya zovut Anna. A vas?",
+          "fr": "Bonjour ! Je m’appelle Anna. Et vous ?"
+        },
+        {
+          "speaker": "Павел",
+          "original": "Меня зовут Павел. Очень приятно.",
+          "latin": "Menya zovut Pavel. Ochen priyatno.",
+          "fr": "Je m’appelle Pavel. Enchanté."
+        },
+        {
+          "speaker": "Анна",
+          "original": "Вы из Москвы?",
+          "latin": "Vy iz Moskvy?",
+          "fr": "Vous êtes de Moscou ?"
+        },
+        {
+          "speaker": "Павел",
+          "original": "Нет, я из Казани, но сейчас живу здесь.",
+          "latin": "Net, ya iz Kazani, no seychas zhivu zdes.",
+          "fr": "Non, je viens de Kazan, mais j’habite ici maintenant."
+        },
+        {
+          "speaker": "Анна",
+          "original": "Вы давно здесь живёте?",
+          "latin": "Vy davno zdes zhivyote?",
+          "fr": "Vous habitez ici depuis longtemps ?"
+        },
+        {
+          "speaker": "Павел",
+          "original": "Только две недели. Я приехал по работе.",
+          "latin": "Tolko dve nedeli. Ya priekhal po rabote.",
+          "fr": "Depuis seulement deux semaines. Je suis venu pour le travail."
+        },
+        {
+          "speaker": "Анна",
+          "original": "Вы учите русский язык?",
+          "latin": "Vy uchite russkiy yazyk?",
+          "fr": "Vous apprenez le russe ?"
+        },
+        {
+          "speaker": "Павел",
+          "original": "Да, каждый вечер. Но говорить пока трудно.",
+          "latin": "Da, kazhdyy vecher. No govorit poka trudno.",
+          "fr": "Oui, tous les soirs. Mais parler est encore difficile."
+        },
+        {
+          "speaker": "Анна",
+          "original": "Не волнуйтесь, здесь все помогают друг другу.",
+          "latin": "Ne volnuytes, zdes vse pomogayut drug drugu.",
+          "fr": "Ne vous inquiétez pas, ici tout le monde s’entraide."
+        },
+        {
+          "speaker": "Павел",
+          "original": "Спасибо! Надеюсь, скоро буду говорить лучше.",
+          "latin": "Spasibo! Nadeyus, skoro budu govorit luchshe.",
+          "fr": "Merci ! J’espère que bientôt je parlerai mieux."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Se présenter avec меня зовут",
+          "example": "Меня зовут Анна.",
+          "explanation": "Меня (à moi) + зовут (on appelle) est la formule habituelle pour dire son prénom."
+        },
+        {
+          "title": "Dire son origine avec из",
+          "example": "Я из Казани.",
+          "explanation": "Из signifie « de » pour indiquer la provenance. Le nom de ville prend ici le génitif : Казань → Казани."
+        },
+        {
+          "title": "Le présent de жить",
+          "example": "Я живу здесь.",
+          "explanation": "Жить se conjugue : я живу, ты живёшь, он/она живёт. Le verbe s’accorde avec le sujet."
+        },
+        {
+          "title": "Exprimer une durée avec давно",
+          "example": "Вы давно здесь живёте?",
+          "explanation": "Давно signifie « depuis longtemps ». Dans cette question, le présent décrit une situation commencée dans le passé et toujours vraie."
+        },
+        {
+          "title": "Exprimer une action future avec буду + infinitif",
+          "example": "Буду говорить лучше.",
+          "explanation": "Буду est le futur de быть. Буду + infinitif forme le futur imperfectif : « je parlerai »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "здравствуйте",
+          "latin": "zdravstvuyte",
+          "meaning": "bonjour (formel)",
+          "kind": "formule"
+        },
+        {
+          "term": "меня зовут",
+          "latin": "menya zovut",
+          "meaning": "je m’appelle",
+          "kind": "expression"
+        },
+        {
+          "term": "приятно",
+          "latin": "priyatno",
+          "meaning": "agréable, ravi",
+          "kind": "adverbe"
+        },
+        {
+          "term": "город",
+          "latin": "gorod",
+          "meaning": "ville",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "сейчас",
+          "latin": "seychas",
+          "meaning": "maintenant",
+          "kind": "adverbe"
+        },
+        {
+          "term": "жить",
+          "latin": "zhit",
+          "meaning": "habiter, vivre",
+          "kind": "verbe"
+        },
+        {
+          "term": "неделя",
+          "latin": "nedelya",
+          "meaning": "semaine",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "работа",
+          "latin": "rabota",
+          "meaning": "travail",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "учить",
+          "latin": "uchit",
+          "meaning": "apprendre, étudier",
+          "kind": "verbe"
+        },
+        {
+          "term": "спасибо",
+          "latin": "spasibo",
+          "meaning": "merci",
+          "kind": "formule"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « je m’appelle » ?",
+          "options": [
+            "Я из…",
+            "Меня зовут…",
+            "Я живу…"
+          ],
+          "accepted": [
+            "Меня зовут…"
+          ],
+          "explanation": "Меня зовут introduit le prénom."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Je viens de Kazan. » Я ___ Казани.",
+          "prompt": "",
+          "accepted": [
+            "из"
+          ],
+          "solution": "из",
+          "explanation": "из"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « merci » en russe.",
+          "prompt": "",
+          "accepted": [
+            "спасибо"
+          ],
+          "solution": "спасибо",
+          "explanation": "спасибо"
+        },
+        {
+          "type": "choice",
+          "question": "Quel mot signifie « maintenant » ?",
+          "options": [
+            "давно",
+            "сейчас",
+            "скоро"
+          ],
+          "accepted": [
+            "сейчас"
+          ],
+          "explanation": "Сейчас signifie « maintenant »."
+        }
+      ]
+    },
+    "2": {
+      "title": "Заказать завтрак",
+      "setting": "В кафе в Санкт-Петербурге.",
+      "dialogue": [
+        {
+          "speaker": "Официант",
+          "original": "Доброе утро! Что будете заказывать?",
+          "latin": "Dobroye utro! Chto budete zakazyvat?",
+          "fr": "Bonjour ! Qu’allez-vous commander ?"
+        },
+        {
+          "speaker": "Гость",
+          "original": "Кофе с молоком и омлет, пожалуйста.",
+          "latin": "Kofe s molokom i omlet, pozhaluysta.",
+          "fr": "Un café au lait et une omelette, s’il vous plaît."
+        },
+        {
+          "speaker": "Официант",
+          "original": "Хлеб будете?",
+          "latin": "Khleb budete?",
+          "fr": "Vous prendrez du pain ?"
+        },
+        {
+          "speaker": "Гость",
+          "original": "Да, два кусочка.",
+          "latin": "Da, dva kusochka.",
+          "fr": "Oui, deux morceaux."
+        },
+        {
+          "speaker": "Официант",
+          "original": "Что-нибудь ещё?",
+          "latin": "Chto-nibud eshchyo?",
+          "fr": "Autre chose ?"
+        },
+        {
+          "speaker": "Гость",
+          "original": "Нет, спасибо. Сколько это стоит?",
+          "latin": "Net, spasibo. Skolko eto stoit?",
+          "fr": "Non, merci. Combien cela coûte-t-il ?"
+        },
+        {
+          "speaker": "Официант",
+          "original": "Шестьсот рублей.",
+          "latin": "Shestsot rubley.",
+          "fr": "Six cents roubles."
+        },
+        {
+          "speaker": "Гость",
+          "original": "Можно оплатить картой?",
+          "latin": "Mozhno oplatit kartoy?",
+          "fr": "Peut-on payer par carte ?"
+        },
+        {
+          "speaker": "Официант",
+          "original": "Конечно. Терминал здесь.",
+          "latin": "Konechno. Terminal zdes.",
+          "fr": "Bien sûr. Le terminal est ici."
+        },
+        {
+          "speaker": "Гость",
+          "original": "Отлично, спасибо. Хорошего дня!",
+          "latin": "Otlichno, spasibo. Khoroshego dnya!",
+          "fr": "Parfait, merci. Bonne journée !"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Commander avec пожалуйста",
+          "example": "Кофе с молоком, пожалуйста.",
+          "explanation": "Пожалуйста rend la demande polie et correspond à « s’il vous plaît »."
+        },
+        {
+          "title": "Exprimer l’accompagnement avec с",
+          "example": "Кофе с молоком.",
+          "explanation": "С signifie « avec » et demande l’instrumental : молоко → молоком."
+        },
+        {
+          "title": "Le futur de быть pour proposer",
+          "example": "Что будете заказывать?",
+          "explanation": "Будете est le futur de быть à la deuxième personne du pluriel. Avec un infinitif, il sert à demander ce que la personne va faire."
+        },
+        {
+          "title": "Demander un prix avec сколько",
+          "example": "Сколько это стоит?",
+          "explanation": "Сколько signifie « combien ». Стоить signifie « coûter »."
+        },
+        {
+          "title": "La possibilité avec можно",
+          "example": "Можно оплатить картой?",
+          "explanation": "Можно + infinitif sert à demander si une action est possible ou autorisée."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "доброе утро",
+          "latin": "dobroye utro",
+          "meaning": "bonjour (le matin)",
+          "kind": "formule"
+        },
+        {
+          "term": "заказывать",
+          "latin": "zakazyvat",
+          "meaning": "commander",
+          "kind": "verbe"
+        },
+        {
+          "term": "кофе",
+          "latin": "kofe",
+          "meaning": "café",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "молоко",
+          "latin": "moloko",
+          "meaning": "lait",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "хлеб",
+          "latin": "khleb",
+          "meaning": "pain",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "кусочек",
+          "latin": "kusochek",
+          "meaning": "morceau",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "ещё",
+          "latin": "eshchyo",
+          "meaning": "encore, autre",
+          "kind": "adverbe"
+        },
+        {
+          "term": "стоить",
+          "latin": "stoit",
+          "meaning": "coûter",
+          "kind": "verbe"
+        },
+        {
+          "term": "оплатить",
+          "latin": "oplatit",
+          "meaning": "payer, régler",
+          "kind": "verbe"
+        },
+        {
+          "term": "карта",
+          "latin": "karta",
+          "meaning": "carte",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie можно ?",
+          "options": [
+            "combien",
+            "on peut / est-il possible",
+            "merci"
+          ],
+          "accepted": [
+            "on peut / est-il possible"
+          ],
+          "explanation": "Можно + infinitif demande une possibilité."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « café au lait » : кофе ___ молоком.",
+          "prompt": "",
+          "accepted": [
+            "с"
+          ],
+          "solution": "с",
+          "explanation": "с"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « combien cela coûte ? »",
+          "prompt": "",
+          "accepted": [
+            "Сколько это стоит?"
+          ],
+          "solution": "Сколько это стоит?",
+          "explanation": "Сколько это стоит?"
+        },
+        {
+          "type": "choice",
+          "question": "Quel mot signifie « pain » ?",
+          "options": [
+            "молоко",
+            "хлеб",
+            "кофе"
+          ],
+          "accepted": [
+            "хлеб"
+          ],
+          "explanation": "Хлеб signifie « pain »."
+        }
+      ]
+    },
+    "3": {
+      "title": "Найти дорогу к музею",
+      "setting": "Турист спрашивает дорогу в центре города.",
+      "dialogue": [
+        {
+          "speaker": "Турист",
+          "original": "Извините, как пройти к Русскому музею?",
+          "latin": "Izvinite, kak proyti k Russkomu muzeyu?",
+          "fr": "Excusez-moi, comment aller au Musée russe ?"
+        },
+        {
+          "speaker": "Жительница",
+          "original": "Идите прямо до светофора.",
+          "latin": "Idite pryamo do svetofora.",
+          "fr": "Allez tout droit jusqu’au feu."
+        },
+        {
+          "speaker": "Турист",
+          "original": "Это далеко отсюда?",
+          "latin": "Eto daleko otsyuda?",
+          "fr": "Est-ce loin d’ici ?"
+        },
+        {
+          "speaker": "Жительница",
+          "original": "Нет, примерно десять минут пешком.",
+          "latin": "Net, primerno desyat minut peshkom.",
+          "fr": "Non, environ dix minutes à pied."
+        },
+        {
+          "speaker": "Турист",
+          "original": "Потом нужно повернуть направо?",
+          "latin": "Potom nuzhno povernut napravo?",
+          "fr": "Ensuite, faut-il tourner à droite ?"
+        },
+        {
+          "speaker": "Жительница",
+          "original": "Да, после светофора поверните направо.",
+          "latin": "Da, posle svetofora poverните napravo.",
+          "fr": "Oui, après le feu, tournez à droite."
+        },
+        {
+          "speaker": "Турист",
+          "original": "Музей будет слева?",
+          "latin": "Muzey budet sleva?",
+          "fr": "Le musée sera à gauche ?"
+        },
+        {
+          "speaker": "Жительница",
+          "original": "Да, рядом с большим парком.",
+          "latin": "Da, ryadom s bolshim parkom.",
+          "fr": "Oui, à côté du grand parc."
+        },
+        {
+          "speaker": "Турист",
+          "original": "Большое спасибо за помощь!",
+          "latin": "Bolshoye spasibo za pomoshch!",
+          "fr": "Merci beaucoup pour votre aide !"
+        },
+        {
+          "speaker": "Жительница",
+          "original": "Пожалуйста. Хорошей прогулки!",
+          "latin": "Pozhaluysta. Khoroshey progulki!",
+          "fr": "Je vous en prie. Bonne promenade !"
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Demander un itinéraire avec как пройти",
+          "example": "Как пройти к музею?",
+          "explanation": "Как пройти signifie « comment aller / comment se rendre ». К indique la destination et demande le datif."
+        },
+        {
+          "title": "Donner une instruction polie",
+          "example": "Идите прямо.",
+          "explanation": "Идите est l’impératif poli de идти : « allez ». Прямо signifie « tout droit »."
+        },
+        {
+          "title": "Exprimer une limite avec до",
+          "example": "До светофора.",
+          "explanation": "До signifie « jusqu’à » et est suivi du génitif : светофор → светофора."
+        },
+        {
+          "title": "Indiquer une direction avec направо / налево",
+          "example": "Поверните направо.",
+          "explanation": "Направо signifie « à droite », налево « à gauche ». Ce sont des adverbes."
+        },
+        {
+          "title": "La proximité avec рядом с",
+          "example": "Рядом с большим парком.",
+          "explanation": "Рядом с signifie « à côté de » et est suivi de l’instrumental : большой парк → большим парком."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "извините",
+          "latin": "izvinite",
+          "meaning": "excusez-moi",
+          "kind": "formule"
+        },
+        {
+          "term": "пройти",
+          "latin": "proyti",
+          "meaning": "aller à pied, passer",
+          "kind": "verbe"
+        },
+        {
+          "term": "прямо",
+          "latin": "pryamo",
+          "meaning": "tout droit",
+          "kind": "adverbe"
+        },
+        {
+          "term": "светофор",
+          "latin": "svetofor",
+          "meaning": "feu de circulation",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "далеко",
+          "latin": "daleko",
+          "meaning": "loin",
+          "kind": "adverbe"
+        },
+        {
+          "term": "пешком",
+          "latin": "peshkom",
+          "meaning": "à pied",
+          "kind": "adverbe"
+        },
+        {
+          "term": "повернуть",
+          "latin": "povernut",
+          "meaning": "tourner",
+          "kind": "verbe"
+        },
+        {
+          "term": "направо",
+          "latin": "napravo",
+          "meaning": "à droite",
+          "kind": "adverbe"
+        },
+        {
+          "term": "слева",
+          "latin": "sleva",
+          "meaning": "à gauche",
+          "kind": "adverbe"
+        },
+        {
+          "term": "помощь",
+          "latin": "pomoshch",
+          "meaning": "aide",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Que signifie пешком ?",
+          "options": [
+            "en bus",
+            "à pied",
+            "à droite"
+          ],
+          "accepted": [
+            "à pied"
+          ],
+          "explanation": "Пешком signifie « à pied »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « Allez tout droit. » Идите ___.",
+          "prompt": "",
+          "accepted": [
+            "прямо"
+          ],
+          "solution": "прямо",
+          "explanation": "прямо"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « à droite ».",
+          "prompt": "",
+          "accepted": [
+            "направо"
+          ],
+          "solution": "направо",
+          "explanation": "направо"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle expression signifie « à côté de » ?",
+          "options": [
+            "рядом с",
+            "до",
+            "после"
+          ],
+          "accepted": [
+            "рядом с"
+          ],
+          "explanation": "Рядом с signifie « à côté de »."
+        }
+      ]
+    },
+    "4": {
+      "title": "Купить билет на поезд",
+      "setting": "На вокзале турист покупает билет до Нижнего Новгорода.",
+      "dialogue": [
+        {
+          "speaker": "Пассажир",
+          "original": "Здравствуйте. Мне нужен билет до Нижнего Новгорода.",
+          "latin": "Zdravstvuyte. Mne nuzhen bilet do Nizhnego Novgoroda.",
+          "fr": "Bonjour. Il me faut un billet pour Nijni Novgorod."
+        },
+        {
+          "speaker": "Кассир",
+          "original": "На сегодня или на завтра?",
+          "latin": "Kassir",
+          "fr": "Pour aujourd’hui ou demain ?"
+        },
+        {
+          "speaker": "Пассажир",
+          "original": "На завтра утром, пожалуйста.",
+          "latin": "Na zavtra utrom, pozhaluysta.",
+          "fr": "Pour demain matin, s’il vous plaît."
+        },
+        {
+          "speaker": "Кассир",
+          "original": "Есть поезд в восемь часов и в десять тридцать.",
+          "latin": "Yest poyezd v vosem chasov i v desyat tridtsat.",
+          "fr": "Il y a un train à huit heures et à dix heures trente."
+        },
+        {
+          "speaker": "Пассажир",
+          "original": "Сколько времени занимает поездка?",
+          "latin": "Skolko vremeni zanimaet poyezdka?",
+          "fr": "Combien de temps dure le trajet ?"
+        },
+        {
+          "speaker": "Кассир",
+          "original": "Около четырёх часов.",
+          "latin": "Okolo chetyryokh chasov.",
+          "fr": "Environ quatre heures."
+        },
+        {
+          "speaker": "Пассажир",
+          "original": "Тогда один билет на восемь, пожалуйста.",
+          "latin": "Togda odin bilet na vosem, pozhaluysta.",
+          "fr": "Alors un billet pour celui de huit heures, s’il vous plaît."
+        },
+        {
+          "speaker": "Кассир",
+          "original": "Вам место у окна или у прохода?",
+          "latin": "Vam mesto u okna ili u prokhoda?",
+          "fr": "Une place près de la fenêtre ou du couloir ?"
+        },
+        {
+          "speaker": "Пассажир",
+          "original": "У окна, если можно. Сколько с меня?",
+          "latin": "U okna, yesli mozhno. Skolko s menya?",
+          "fr": "Près de la fenêtre, si possible. Combien vous dois-je ?"
+        },
+        {
+          "speaker": "Кассир",
+          "original": "Две тысячи рублей. Вот ваш билет.",
+          "latin": "Dve tysyachi rubley. Vot vash bilet.",
+          "fr": "Deux mille roubles. Voici votre billet."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Exprimer le besoin avec мне нужен",
+          "example": "Мне нужен билет.",
+          "explanation": "Мне est le datif de я. Нужен s’accorde avec le nom masculin билет ; нужна avec un nom féminin."
+        },
+        {
+          "title": "La destination avec до",
+          "example": "Билет до Нижнего Новгорода.",
+          "explanation": "До est suivi du génitif pour indiquer la destination : Нижний Новгород devient Нижнего Новгорода."
+        },
+        {
+          "title": "Indiquer l’heure avec в",
+          "example": "В восемь часов.",
+          "explanation": "В + accusatif s’emploie pour indiquer une heure précise : в восемь часов."
+        },
+        {
+          "title": "Demander une durée avec сколько времени",
+          "example": "Сколько времени занимает поездка?",
+          "explanation": "Занимать signifie « prendre (du temps) ». Сколько времени demande une durée."
+        },
+        {
+          "title": "Exprimer une condition avec если",
+          "example": "У окна, если можно.",
+          "explanation": "Если signifie « si ». Можно signifie « c’est possible / permis »."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "пассажир",
+          "latin": "passazhir",
+          "meaning": "passager",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "кассир",
+          "latin": "kassir",
+          "meaning": "guichetier",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "билет",
+          "latin": "bilet",
+          "meaning": "billet",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "поезд",
+          "latin": "poyezd",
+          "meaning": "train",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "завтра",
+          "latin": "zavtra",
+          "meaning": "demain",
+          "kind": "adverbe"
+        },
+        {
+          "term": "утром",
+          "latin": "utrom",
+          "meaning": "le matin",
+          "kind": "adverbe"
+        },
+        {
+          "term": "поездка",
+          "latin": "poездka",
+          "meaning": "trajet, voyage",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "около",
+          "latin": "okolo",
+          "meaning": "environ",
+          "kind": "préposition"
+        },
+        {
+          "term": "окно",
+          "latin": "okno",
+          "meaning": "fenêtre",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "проход",
+          "latin": "prokhod",
+          "meaning": "couloir, passage",
+          "kind": "nom masculin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Quel mot signifie « train » ?",
+          "options": [
+            "билет",
+            "поезд",
+            "кассир"
+          ],
+          "accepted": [
+            "поезд"
+          ],
+          "explanation": "Поезд signifie « train »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « J’ai besoin d’un billet. » Мне ___ билет.",
+          "prompt": "",
+          "accepted": [
+            "нужен"
+          ],
+          "solution": "нужен",
+          "explanation": "нужен"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « demain ».",
+          "prompt": "",
+          "accepted": [
+            "завтра"
+          ],
+          "solution": "завтра",
+          "explanation": "завтра"
+        },
+        {
+          "type": "choice",
+          "question": "Quelle préposition introduit l’heure précise ?",
+          "options": [
+            "до",
+            "в",
+            "из"
+          ],
+          "accepted": [
+            "в"
+          ],
+          "explanation": "В s’emploie devant l’heure."
+        }
+      ]
+    },
+    "5": {
+      "title": "В аптеке",
+      "setting": "Путешественница покупает лекарство в аптеке.",
+      "dialogue": [
+        {
+          "speaker": "Покупательница",
+          "original": "Здравствуйте. У меня болит горло и немного кашель.",
+          "latin": "Zdravstvuyte. U menya bolit gorlo i nemnogo kashel.",
+          "fr": "Bonjour. J’ai mal à la gorge et je tousse un peu."
+        },
+        {
+          "speaker": "Фармацевт",
+          "original": "У вас есть температура?",
+          "latin": "Farmatsevt",
+          "fr": "Avez-vous de la fièvre ?"
+        },
+        {
+          "speaker": "Покупательница",
+          "original": "Нет, температуры нет.",
+          "latin": "Net, temperatury net.",
+          "fr": "Non, je n’ai pas de fièvre."
+        },
+        {
+          "speaker": "Фармацевт",
+          "original": "Как давно вы плохо себя чувствуете?",
+          "latin": "Kak davno vy plokho sebya chuvstvuyete?",
+          "fr": "Depuis combien de temps vous sentez-vous mal ?"
+        },
+        {
+          "speaker": "Покупательница",
+          "original": "Со вчерашнего вечера.",
+          "latin": "So vcherashnego vechera.",
+          "fr": "Depuis hier soir."
+        },
+        {
+          "speaker": "Фармацевт",
+          "original": "Вот таблетки для горла. Принимайте их после еды.",
+          "latin": "Vot tabletki dlya gorla. Prinimayte ikh posle yedy.",
+          "fr": "Voici des comprimés pour la gorge. Prenez-les après les repas."
+        },
+        {
+          "speaker": "Покупательница",
+          "original": "Сколько раз в день?",
+          "latin": "Skolko raz v den?",
+          "fr": "Combien de fois par jour ?"
+        },
+        {
+          "speaker": "Фармацевт",
+          "original": "Три раза в день. Пейте больше воды и отдыхайте.",
+          "latin": "Tri raza v den. Peyte bolshe vody i otdykhayte.",
+          "fr": "Trois fois par jour. Buvez davantage d’eau et reposez-vous."
+        },
+        {
+          "speaker": "Покупательница",
+          "original": "Спасибо. Это лекарство можно принимать с едой?",
+          "latin": "Spasibo. Eto lekarstvo mozhno prinimat s yedoy?",
+          "fr": "Merci. Peut-on prendre ce médicament avec les repas ?"
+        },
+        {
+          "speaker": "Фармацевт",
+          "original": "Да, но внимательно прочитайте инструкцию.",
+          "latin": "Da, no vnimatelno prochitayte instruktsiyu.",
+          "fr": "Oui, mais lisez attentivement la notice."
+        }
+      ],
+      "grammar": [
+        {
+          "title": "Exprimer un symptôme avec у меня болит",
+          "example": "У меня болит горло.",
+          "explanation": "У меня (« chez moi / j’ai ») + болит + partie du corps permet de décrire une douleur."
+        },
+        {
+          "title": "La négation d’existence avec нет",
+          "example": "Температуры нет.",
+          "explanation": "Нет signifie « il n’y a pas ». Le nom qui suit se met au génitif : температура → температуры."
+        },
+        {
+          "title": "Indiquer une durée avec со",
+          "example": "Со вчерашнего вечера.",
+          "explanation": "Со + génitif indique le point de départ temporel : « depuis hier soir »."
+        },
+        {
+          "title": "Donner une consigne polie",
+          "example": "Принимайте их после еды.",
+          "explanation": "Принимайте est l’impératif poli de принимать. Après + génitif : после еды."
+        },
+        {
+          "title": "Exprimer une fréquence avec раз в день",
+          "example": "Три раза в день.",
+          "explanation": "Раз signifie « fois ». Три раза в день = trois fois par jour."
+        }
+      ],
+      "vocabulary": [
+        {
+          "term": "аптека",
+          "latin": "apteka",
+          "meaning": "pharmacie",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "болеть",
+          "latin": "bolet",
+          "meaning": "avoir mal, être malade",
+          "kind": "verbe"
+        },
+        {
+          "term": "горло",
+          "latin": "gorlo",
+          "meaning": "gorge",
+          "kind": "nom neutre"
+        },
+        {
+          "term": "кашель",
+          "latin": "kashel",
+          "meaning": "toux",
+          "kind": "nom masculin"
+        },
+        {
+          "term": "температура",
+          "latin": "temperatura",
+          "meaning": "fièvre, température",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "таблетка",
+          "latin": "tabletka",
+          "meaning": "comprimé",
+          "kind": "nom féminin"
+        },
+        {
+          "term": "принимать",
+          "latin": "prinimat",
+          "meaning": "prendre (un médicament)",
+          "kind": "verbe"
+        },
+        {
+          "term": "после еды",
+          "latin": "posle yedy",
+          "meaning": "après les repas",
+          "kind": "expression"
+        },
+        {
+          "term": "отдыхать",
+          "latin": "otdykhat",
+          "meaning": "se reposer",
+          "kind": "verbe"
+        },
+        {
+          "term": "инструкция",
+          "latin": "instruktsiya",
+          "meaning": "notice, mode d’emploi",
+          "kind": "nom féminin"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Comment dit-on « gorge » ?",
+          "options": [
+            "кашель",
+            "горло",
+            "аптека"
+          ],
+          "accepted": [
+            "горло"
+          ],
+          "explanation": "Горло signifie « gorge »."
+        },
+        {
+          "type": "text",
+          "question": "Complétez : « J’ai mal à la gorge. » У меня ___ горло.",
+          "prompt": "",
+          "accepted": [
+            "болит"
+          ],
+          "solution": "болит",
+          "explanation": "болит"
+        },
+        {
+          "type": "text",
+          "question": "Traduisez « pharmacie ».",
+          "prompt": "",
+          "accepted": [
+            "аптека"
+          ],
+          "solution": "аптека",
+          "explanation": "аптека"
+        },
+        {
+          "type": "choice",
+          "question": "Que signifie после еды ?",
+          "options": [
+            "avant le repas",
+            "après les repas",
+            "trois fois par jour"
+          ],
+          "accepted": [
+            "après les repas"
+          ],
+          "explanation": "После еды signifie « après les repas »."
+        }
+      ]
+    }
+  }
+},
   japanese: {
   "A0": {
     "1": {
