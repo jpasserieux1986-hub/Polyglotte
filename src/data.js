@@ -14738,7 +14738,7 @@ export const lessonContent = {
         },
         {
           "term": "η κράτηση",
-          "latin": "i kratìsi",
+          "latin": "i kratisi",
           "meaning": "la réservation",
           "kind": "nom féminin"
         }
@@ -15138,7 +15138,7 @@ export const lessonContent = {
         },
         {
           "term": "επισκευάζω",
-          "latin": "epis kevazo",
+          "latin": "episkevazo",
           "meaning": "réparer",
           "kind": "verbe"
         },
