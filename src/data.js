@@ -7404,6 +7404,2041 @@ export const lessonContent = {
        ]
      }
    },
+   B1: {
+     "1": {
+       "title": "Un désaccord entre voisins",
+       "setting": "Deux voisins cherchent une solution après plusieurs soirées bruyantes.",
+       "dialogue": [
+         {
+           "speaker": "Nora",
+           "original": "Ik wilde even met je praten over het lawaai van afgelopen weekend.",
+           "latin": "Ikh vil-də évən met ye praatən over et lawaaï fan afkhəlopən véïkend.",
+           "fr": "Je voulais te parler du bruit du week-end dernier."
+         },
+         {
+           "speaker": "Bram",
+           "original": "O, was het weer te laat? Ik had niet door dat jullie er last van hadden.",
+           "latin": "O, vas et vér tə laat? Ikh hat nit dor dat yullə èr last fan haddən.",
+           "fr": "Oh, était-ce encore trop tard ? Je ne m’étais pas rendu compte que cela vous gênait."
+         },
+         {
+           "speaker": "Nora",
+           "original": "De muziek stond na middernacht behoorlijk hard.",
+           "latin": "Də muzyik stond na middernakht bəhorlək hard.",
+           "fr": "La musique était assez forte après minuit."
+         },
+         {
+           "speaker": "Bram",
+           "original": "Dat spijt me. We vierden de verjaardag van mijn zus.",
+           "latin": "Dat spaït mə. Və virdən də fərjaardakh fan maïn zus.",
+           "fr": "Je suis désolé. Nous fêtions l’anniversaire de ma sœur."
+         },
+         {
+           "speaker": "Nora",
+           "original": "Dat begrijp ik, maar de kinderen konden niet slapen.",
+           "latin": "Dat bəkhraïp ikh, maar də kindərən kondən nit slaapən.",
+           "fr": "Je comprends, mais les enfants n’arrivaient pas à dormir."
+         },
+         {
+           "speaker": "Bram",
+           "original": "Had je me maar even gebeld, dan had ik het volume zachter gezet.",
+           "latin": "Hat ye mə maar évən khəbèlt, dan hat ikh et volume zakhtər khəzet.",
+           "fr": "Si seulement tu m’avais appelé, j’aurais baissé le volume."
+         },
+         {
+           "speaker": "Nora",
+           "original": "Ik wilde de avond niet verpesten, daarom heb ik gewacht tot de ochtend.",
+           "latin": "Ikh vil-də də avond nit verpestən, daarom hep ikh khəvakht tot də okhtənt.",
+           "fr": "Je ne voulais pas gâcher la soirée, c’est pourquoi j’ai attendu le matin."
+         },
+         {
+           "speaker": "Bram",
+           "original": "Dat snap ik. Volgende keer houden we na elf uur rekening met de buren.",
+           "latin": "Dat snap ikh. Folkhəndə kér houdən və na elf ur rékening met də byrə(n).",
+           "fr": "Je comprends. La prochaine fois, après onze heures, nous ferons attention aux voisins."
+         },
+         {
+           "speaker": "Nora",
+           "original": "Fijn. Dan is het voor iedereen prettiger.",
+           "latin": "Faïn. Dan is et for édéréïn prettikhər.",
+           "fr": "Bien. Ce sera plus agréable pour tout le monde."
+         },
+         {
+           "speaker": "Bram",
+           "original": "Bedankt dat je het rustig hebt aangekaart.",
+           "latin": "Bədankht dat ye et rustikh hep aangəkaart.",
+           "fr": "Merci d’avoir abordé le sujet calmement."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "L’imparfait pour le contexte",
+           "example": "Ik wilde even met je praten",
+           "explanation": "Wilde présente une intention passée ; l’imparfait sert souvent à introduire une démarche avec tact."
+         },
+         {
+           "title": "La proposition avec dat",
+           "example": "Ik had niet door dat jullie er last van hadden",
+           "explanation": "Après dat, le verbe conjugué se place à la fin de la subordonnée."
+         },
+         {
+           "title": "Le plus-que-parfait",
+           "example": "Ik had gewacht",
+           "explanation": "Had + participe passé exprime une action antérieure à un autre moment passé."
+         },
+         {
+           "title": "La condition irréelle passée",
+           "example": "Had je me maar gebeld, dan had ik…",
+           "explanation": "Cette construction exprime un regret ou une situation passée qui aurait pu être différente."
+         },
+         {
+           "title": "Le verbe séparable rekening houden met",
+           "example": "We houden rekening met de buren",
+           "explanation": "Houden et rekening sont séparés dans la proposition principale ; l’expression signifie « tenir compte de »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "het lawaai",
+           "latin": "het lawaai",
+           "meaning": "le bruit",
+           "kind": "nom"
+         },
+         {
+           "term": "afgelopen",
+           "latin": "afgelopen",
+           "meaning": "dernier, écoulé",
+           "kind": "adjectif"
+         },
+         {
+           "term": "last hebben van",
+           "latin": "last hebben van",
+           "meaning": "être gêné par",
+           "kind": "expression"
+         },
+         {
+           "term": "behoorlijk",
+           "latin": "behoorlijk",
+           "meaning": "assez, considérablement",
+           "kind": "adverbe"
+         },
+         {
+           "term": "de verjaardag",
+           "latin": "de verjaardag",
+           "meaning": "l’anniversaire",
+           "kind": "nom"
+         },
+         {
+           "term": "het volume",
+           "latin": "het volume",
+           "meaning": "le volume sonore",
+           "kind": "nom"
+         },
+         {
+           "term": "verpesten",
+           "latin": "verpesten",
+           "meaning": "gâcher",
+           "kind": "verbe"
+         },
+         {
+           "term": "rekening houden met",
+           "latin": "rekening houden met",
+           "meaning": "tenir compte de",
+           "kind": "expression"
+         },
+         {
+           "term": "prettig",
+           "latin": "prettig",
+           "meaning": "agréable",
+           "kind": "adjectif"
+         },
+         {
+           "term": "aankaarten",
+           "latin": "aankaarten",
+           "meaning": "aborder (un sujet)",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "het lawaai",
+             "afgelopen",
+             "last hebben van"
+           ],
+           "accepted": [
+             "het lawaai"
+           ],
+           "explanation": "het lawaai signifie « le bruit »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « assez, considérablement ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "behoorlijk"
+           ],
+           "solution": "behoorlijk",
+           "explanation": "behoorlijk signifie « assez, considérablement »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "tenir compte de",
+           "accepted": [
+             "rekening houden met"
+           ],
+           "solution": "rekening houden met",
+           "explanation": "rekening houden met signifie « tenir compte de »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « aborder (un sujet) » ?",
+           "options": [
+             "verpesten",
+             "prettig",
+             "aankaarten"
+           ],
+           "accepted": [
+             "aankaarten"
+           ],
+           "explanation": "aankaarten signifie « aborder (un sujet) »."
+         }
+       ]
+     },
+     "2": {
+       "title": "Un entretien d’embauche",
+       "setting": "Une candidate échange avec une responsable des ressources humaines.",
+       "dialogue": [
+         {
+           "speaker": "Recruteuse",
+           "original": "Kunt u iets vertellen over uw huidige functie en uw belangrijkste taken?",
+           "latin": "Kunt u its fərtellən over u hyidikhə funktsiə en u belankraïkstə taakən?",
+           "fr": "Pouvez-vous parler de votre poste actuel et de vos principales missions ?"
+         },
+         {
+           "speaker": "Candidate",
+           "original": "Ik coördineer een klein team en bewaak daarnaast de planning.",
+           "latin": "Ik koordinér ən klaïn tim en bəvaak daarnaast də planning.",
+           "fr": "Je coordonne une petite équipe et je veille également au planning."
+         },
+         {
+           "speaker": "Recruteuse",
+           "original": "Wat spreekt u vooral aan in deze vacature?",
+           "latin": "Vat spréïkt u for-al aan in dézə fakatur?",
+           "fr": "Qu’est-ce qui vous attire surtout dans cette offre ?"
+         },
+         {
+           "speaker": "Candidate",
+           "original": "De combinatie van verantwoordelijkheid en de mogelijkheid om nieuwe projecten op te zetten.",
+           "latin": "Də kombinatsiə fan férantvordələkhaït en də mokələkhaït om niwə projèktən op tə zettən.",
+           "fr": "La combinaison de responsabilités et la possibilité de lancer de nouveaux projets."
+         },
+         {
+           "speaker": "Recruteuse",
+           "original": "Kunt u een voorbeeld geven van een lastige situatie die u hebt opgelost?",
+           "latin": "Kunt u ən forbélt khévən fan ən lastikhə situatsiə di u hep opkhəlost?",
+           "fr": "Pouvez-vous donner un exemple de situation difficile que vous avez résolue ?"
+         },
+         {
+           "speaker": "Candidate",
+           "original": "Toen twee collega's uitvielen, heb ik de taken opnieuw verdeeld.",
+           "latin": "Toun tvéï kolékhās œïtvilən, hep ikh də taakən opniw fərdéïlt.",
+           "fr": "Lorsque deux collègues ont été absents, j’ai redistribué les tâches."
+         },
+         {
+           "speaker": "Recruteuse",
+           "original": "Hoe reageerde het team daarop?",
+           "latin": "Hou réakhérdə et tim daarop?",
+           "fr": "Comment l’équipe a-t-elle réagi ?"
+         },
+         {
+           "speaker": "Candidate",
+           "original": "In het begin was er twijfel, maar uiteindelijk werkte de nieuwe verdeling goed.",
+           "latin": "In et bəkhïn vas èr tvaïfəl, maar œït-éïndələk verkhtə də niwə fərdéling khout.",
+           "fr": "Au début, il y avait des hésitations, mais finalement la nouvelle répartition a bien fonctionné."
+         },
+         {
+           "speaker": "Recruteuse",
+           "original": "Wanneer zou u eventueel kunnen beginnen?",
+           "latin": "Vanér zou u éventuél kunnən bəkhinnən?",
+           "fr": "Quand pourriez-vous éventuellement commencer ?"
+         },
+         {
+           "speaker": "Candidate",
+           "original": "Ik zou mijn huidige werkgever eerst netjes willen informeren.",
+           "latin": "Ikh zou maïn hyidikhə verkhéver éïrst nét-yəs villən informérən.",
+           "fr": "Je voudrais d’abord informer correctement mon employeur actuel."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le modal kunnen pour la demande polie",
+           "example": "Kunt u iets vertellen…?",
+           "explanation": "Kunt u + infinitif est une formulation polie pour demander une information ou une action."
+         },
+         {
+           "title": "Le verbe séparable opzetten",
+           "example": "Projecten opzetten",
+           "explanation": "Dans une proposition principale, opzetten se sépare : ik zet projecten op."
+         },
+         {
+           "title": "La relative avec die",
+           "example": "Een situatie die u hebt opgelost",
+           "explanation": "Die reprend un nom commun de-woord ; le verbe conjugué se place à la fin de la relative."
+         },
+         {
+           "title": "Le passé composé",
+           "example": "Ik heb de taken verdeeld",
+           "explanation": "Hebben + participe passé rapporte une action achevée ; verdeeld est le participe de verdelen."
+         },
+         {
+           "title": "Le conditionnel avec zouden",
+           "example": "Ik zou willen informeren",
+           "explanation": "Zou + infinitif permet d’exprimer une intention atténuée ou une hypothèse."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de functie",
+           "latin": "de functie",
+           "meaning": "le poste, la fonction",
+           "kind": "nom"
+         },
+         {
+           "term": "de taak",
+           "latin": "de taak",
+           "meaning": "la tâche, la mission",
+           "kind": "nom"
+         },
+         {
+           "term": "bewaken",
+           "latin": "bewaken",
+           "meaning": "veiller sur, surveiller",
+           "kind": "verbe"
+         },
+         {
+           "term": "de vacature",
+           "latin": "de vacature",
+           "meaning": "l’offre d’emploi",
+           "kind": "nom"
+         },
+         {
+           "term": "de verantwoordelijkheid",
+           "latin": "de verantwoordelijkheid",
+           "meaning": "la responsabilité",
+           "kind": "nom"
+         },
+         {
+           "term": "opzetten",
+           "latin": "opzetten",
+           "meaning": "mettre en place",
+           "kind": "verbe"
+         },
+         {
+           "term": "uitvallen",
+           "latin": "uitvallen",
+           "meaning": "être absent / tomber en panne",
+           "kind": "verbe"
+         },
+         {
+           "term": "verdelen",
+           "latin": "verdelen",
+           "meaning": "répartir",
+           "kind": "verbe"
+         },
+         {
+           "term": "de twijfel",
+           "latin": "de twijfel",
+           "meaning": "le doute",
+           "kind": "nom"
+         },
+         {
+           "term": "netjes",
+           "latin": "netjes",
+           "meaning": "correctement, soigneusement",
+           "kind": "adverbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "de functie",
+             "de taak",
+             "bewaken"
+           ],
+           "accepted": [
+             "de functie"
+           ],
+           "explanation": "de functie signifie « le poste, la fonction »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « l’offre d’emploi ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de vacature"
+           ],
+           "solution": "de vacature",
+           "explanation": "de vacature signifie « l’offre d’emploi »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "répartir",
+           "accepted": [
+             "verdelen"
+           ],
+           "solution": "verdelen",
+           "explanation": "verdelen signifie « répartir »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « correctement, soigneusement » ?",
+           "options": [
+             "uitvallen",
+             "de twijfel",
+             "netjes"
+           ],
+           "accepted": [
+             "netjes"
+           ],
+           "explanation": "netjes signifie « correctement, soigneusement »."
+         }
+       ]
+     },
+     "3": {
+       "title": "Réclamation auprès d’un fournisseur",
+       "setting": "Un client téléphone à une entreprise après avoir reçu une commande incomplète.",
+       "dialogue": [
+         {
+           "speaker": "Client",
+           "original": "Ik bel omdat een deel van mijn bestelling ontbreekt.",
+           "latin": "Ikh bel om-dat ən déél fan maïn bəstellinkh ontbréékt.",
+           "fr": "J’appelle parce qu’une partie de ma commande manque."
+         },
+         {
+           "speaker": "Service client",
+           "original": "Dat is vervelend. Mag ik uw bestelnummer noteren?",
+           "latin": "Dat is fərvélənd. Makh ikh u bəstelnummer notérən?",
+           "fr": "C’est regrettable. Puis-je noter votre numéro de commande ?"
+         },
+         {
+           "speaker": "Client",
+           "original": "Natuurlijk, het nummer staat bovenaan de bevestigingsmail.",
+           "latin": "Natyrlək, et nummer staat bovən-aan də bəféïstikhingsméïl.",
+           "fr": "Bien sûr, le numéro figure en haut du courriel de confirmation."
+         },
+         {
+           "speaker": "Service client",
+           "original": "Ik zie dat er twee onderdelen geleverd hadden moeten worden.",
+           "latin": "Ikh zi dat èr tvéï onderdélən khélévərt haddən moutən wordən.",
+           "fr": "Je vois que deux pièces auraient dû être livrées."
+         },
+         {
+           "speaker": "Client",
+           "original": "Precies. Eén ervan zat niet in de doos.",
+           "latin": "Présies. Éïn ervan zat nit in də dos.",
+           "fr": "Exactement. L’une d’elles n’était pas dans le carton."
+         },
+         {
+           "speaker": "Service client",
+           "original": "Onze excuses. We sturen het ontbrekende onderdeel vandaag nog op.",
+           "latin": "Onzə ekskyzəs. Və styrən et ontbrékəndə onderdéél fan-daakh nokh op.",
+           "fr": "Toutes nos excuses. Nous expédions la pièce manquante dès aujourd’hui."
+         },
+         {
+           "speaker": "Client",
+           "original": "Kunt u bevestigen wanneer ik het kan verwachten?",
+           "latin": "Kunt u bəféïstikhən vanér ikh et kan fərvakhtən?",
+           "fr": "Pouvez-vous confirmer quand je peux l’attendre ?"
+         },
+         {
+           "speaker": "Service client",
+           "original": "U ontvangt straks een e-mail met de verzendgegevens.",
+           "latin": "U ontfangt strakhs ən éïmail met də fərzendkhékhévən(s).",
+           "fr": "Vous recevrez tout à l’heure un e-mail avec les informations d’expédition."
+         },
+         {
+           "speaker": "Client",
+           "original": "Moet ik de rest van de bestelling terugsturen?",
+           "latin": "Mout ikh də rest fan də bəstellinkh teroukhstyrən?",
+           "fr": "Dois-je renvoyer le reste de la commande ?"
+         },
+         {
+           "speaker": "Service client",
+           "original": "Nee, u hoeft niets terug te sturen. Nogmaals onze excuses.",
+           "latin": "Néï, u hoeft niets teroukh tə styrən. Nokhmaals onzə ekskyzəs.",
+           "fr": "Non, vous n’avez rien à renvoyer. Encore toutes nos excuses."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La cause avec omdat",
+           "example": "Ik bel omdat…",
+           "explanation": "Omdat introduit une subordonnée dont le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "Le passif modal",
+           "example": "Hadden moeten worden geleverd",
+           "explanation": "Le passif avec un modal se construit ici avec modal + worden + participe passé ; au passé, hadden moeten worden geleverd."
+         },
+         {
+           "title": "Le pronom ervan",
+           "example": "Eén ervan",
+           "explanation": "Ervan signifie « de cela / parmi eux » et reprend un élément déjà mentionné."
+         },
+         {
+           "title": "Le futur avec zullen",
+           "example": "We sturen het vandaag nog op",
+           "explanation": "Le présent peut exprimer un futur proche ; nog renforce ici l’idée de « dès aujourd’hui »."
+         },
+         {
+           "title": "La tournure hoeven te",
+           "example": "U hoeft niets terug te sturen",
+           "explanation": "Hoeft + niet/niets + te + infinitif exprime l’absence de nécessité : « vous n’avez pas besoin de… »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "ontbreken",
+           "latin": "ontbreken",
+           "meaning": "manquer",
+           "kind": "verbe"
+         },
+         {
+           "term": "de bestelling",
+           "latin": "de bestelling",
+           "meaning": "la commande",
+           "kind": "nom"
+         },
+         {
+           "term": "het bestelnummer",
+           "latin": "het bestelnummer",
+           "meaning": "le numéro de commande",
+           "kind": "nom"
+         },
+         {
+           "term": "de bevestigingsmail",
+           "latin": "de bevestigingsmail",
+           "meaning": "le courriel de confirmation",
+           "kind": "nom"
+         },
+         {
+           "term": "leveren",
+           "latin": "leveren",
+           "meaning": "livrer",
+           "kind": "verbe"
+         },
+         {
+           "term": "het onderdeel",
+           "latin": "het onderdeel",
+           "meaning": "la pièce, l’élément",
+           "kind": "nom"
+         },
+         {
+           "term": "de doos",
+           "latin": "de doos",
+           "meaning": "le carton, la boîte",
+           "kind": "nom"
+         },
+         {
+           "term": "ontbrekend",
+           "latin": "ontbrekend",
+           "meaning": "manquant",
+           "kind": "adjectif"
+         },
+         {
+           "term": "de verzendgegevens",
+           "latin": "de verzendgegevens",
+           "meaning": "les informations d’expédition",
+           "kind": "nom"
+         },
+         {
+           "term": "terugsturen",
+           "latin": "terugsturen",
+           "meaning": "renvoyer",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "ontbreken",
+             "de bestelling",
+             "het bestelnummer"
+           ],
+           "accepted": [
+             "ontbreken"
+           ],
+           "explanation": "ontbreken signifie « manquer »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « le courriel de confirmation ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de bevestigingsmail"
+           ],
+           "solution": "de bevestigingsmail",
+           "explanation": "de bevestigingsmail signifie « le courriel de confirmation »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "manquant",
+           "accepted": [
+             "ontbrekend"
+           ],
+           "solution": "ontbrekend",
+           "explanation": "ontbrekend signifie « manquant »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « renvoyer » ?",
+           "options": [
+             "de doos",
+             "de verzendgegevens",
+             "terugsturen"
+           ],
+           "accepted": [
+             "terugsturen"
+           ],
+           "explanation": "terugsturen signifie « renvoyer »."
+         }
+       ]
+     },
+     "4": {
+       "title": "S’installer dans une nouvelle ville",
+       "setting": "Une personne qui vient d’emménager demande conseil à une collègue.",
+       "dialogue": [
+         {
+           "speaker": "Sofie",
+           "original": "Je woont nu al een paar weken in Groningen. Hoe bevalt het?",
+           "latin": "Ye vont nu al ən paar véïkən in Khroningən. Hou bəfalt et?",
+           "fr": "Tu habites à Groningue depuis quelques semaines. Comment trouves-tu ça ?"
+         },
+         {
+           "speaker": "David",
+           "original": "Beter dan ik had verwacht. De stad is levendig, zonder dat het er te druk wordt.",
+           "latin": "Bétər dan ikh hat fərvakht. Də stat is lévendikh, zonder dat et èr tə druk vort.",
+           "fr": "Mieux que je ne l’avais prévu. La ville est vivante sans devenir trop animée."
+         },
+         {
+           "speaker": "Sofie",
+           "original": "Heb je inmiddels een vaste plek gevonden om boodschappen te doen?",
+           "latin": "Hep ye inmid-dəls ən fastə plek khəfondən om bəskhodə tə don?",
+           "fr": "As-tu entre-temps trouvé un endroit habituel pour faire les courses ?"
+         },
+         {
+           "speaker": "David",
+           "original": "Ja, er zit een markt om de hoek. Daar haal ik meestal verse producten.",
+           "latin": "Ya, èr zit ən markt om də houk. Daar haal ikh mééstal fersə prodüktən.",
+           "fr": "Oui, il y a un marché au coin de la rue. J’y achète généralement des produits frais."
+         },
+         {
+           "speaker": "Sofie",
+           "original": "En hoe is het openbaar vervoer geregeld?",
+           "latin": "En hou is et open-baar fərfér khérékhəlt?",
+           "fr": "Et comment les transports en commun sont-ils organisés ?"
+         },
+         {
+           "speaker": "David",
+           "original": "De bus rijdt vaak, al moet ik voor mijn werk nog steeds overstappen.",
+           "latin": "Də bus raïdt vaak, al mout ikh for maïn verkh nokh stééds over-stappən.",
+           "fr": "Le bus passe souvent, même si je dois encore changer pour aller au travail."
+         },
+         {
+           "speaker": "Sofie",
+           "original": "Misschien is een fiets uiteindelijk handiger.",
+           "latin": "Misskhin is ən fits œït-éïndələk handikhər.",
+           "fr": "Un vélo sera peut-être finalement plus pratique."
+         },
+         {
+           "speaker": "David",
+           "original": "Dat denk ik ook. Ik wil er een kopen zodra ik mijn eerste salaris heb ontvangen.",
+           "latin": "Dat denk ikh okh. Ikh vil èr ən kopən zodra ikh maïn éïrstə salaris hep ontfangən.",
+           "fr": "Je le pense aussi. Je veux en acheter un dès que j’aurai reçu mon premier salaire."
+         },
+         {
+           "speaker": "Sofie",
+           "original": "Als je wilt, kan ik je zaterdag een goede fietsenwinkel laten zien.",
+           "latin": "Als ye vilt, kan ikh ye zaterdag ən khoudə fitsənvinkel laatən zin.",
+           "fr": "Si tu veux, je peux te montrer un bon magasin de vélos samedi."
+         },
+         {
+           "speaker": "David",
+           "original": "Graag! Dan kan ik meteen verschillende modellen vergelijken.",
+           "latin": "Khraakh! Dan kan ikh météén fərskhilləndə modèllən fərkhélaïkən.",
+           "fr": "Avec plaisir ! Je pourrai comparer plusieurs modèles tout de suite."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le présent parfait et l’imparfait",
+           "example": "Hoe bevalt het? / had verwacht",
+           "explanation": "Le présent décrit la situation actuelle ; l’imparfait rapporte une attente passée."
+         },
+         {
+           "title": "La tournure er zit",
+           "example": "Er zit een markt om de hoek",
+           "explanation": "Er zit / er staat / er ligt indiquent la présence d’un lieu selon sa représentation spatiale."
+         },
+         {
+           "title": "La concession avec al",
+           "example": "Al moet ik…",
+           "explanation": "Al signifie ici « même si ». Il introduit une concession et entraîne l’ordre des mots d’une subordonnée."
+         },
+         {
+           "title": "La subordonnée avec zodra",
+           "example": "Zodra ik mijn salaris heb ontvangen",
+           "explanation": "Zodra signifie « dès que ». Le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "Le causatif avec laten",
+           "example": "Ik kan je een winkel laten zien",
+           "explanation": "Laten + infinitif signifie « faire voir / montrer » ; le verbe principal reste à l’infinitif."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "bevallen",
+           "latin": "bevallen",
+           "meaning": "plaire, convenir",
+           "kind": "verbe"
+         },
+         {
+           "term": "levendig",
+           "latin": "levendig",
+           "meaning": "vivant, animé",
+           "kind": "adjectif"
+         },
+         {
+           "term": "inmiddels",
+           "latin": "inmiddels",
+           "meaning": "entre-temps, désormais",
+           "kind": "adverbe"
+         },
+         {
+           "term": "om de hoek",
+           "latin": "om de hoek",
+           "meaning": "au coin de la rue",
+           "kind": "expression"
+         },
+         {
+           "term": "boodschappen doen",
+           "latin": "boodschappen doen",
+           "meaning": "faire les courses",
+           "kind": "expression"
+         },
+         {
+           "term": "het openbaar vervoer",
+           "latin": "het openbaar vervoer",
+           "meaning": "les transports en commun",
+           "kind": "nom"
+         },
+         {
+           "term": "overstappen",
+           "latin": "overstappen",
+           "meaning": "changer (de transport)",
+           "kind": "verbe"
+         },
+         {
+           "term": "handig",
+           "latin": "handig",
+           "meaning": "pratique",
+           "kind": "adjectif"
+         },
+         {
+           "term": "het salaris",
+           "latin": "het salaris",
+           "meaning": "le salaire",
+           "kind": "nom"
+         },
+         {
+           "term": "vergelijken",
+           "latin": "vergelijken",
+           "meaning": "comparer",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "bevallen",
+             "levendig",
+             "inmiddels"
+           ],
+           "accepted": [
+             "bevallen"
+           ],
+           "explanation": "bevallen signifie « plaire, convenir »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « au coin de la rue ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "om de hoek"
+           ],
+           "solution": "om de hoek",
+           "explanation": "om de hoek signifie « au coin de la rue »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "pratique",
+           "accepted": [
+             "handig"
+           ],
+           "solution": "handig",
+           "explanation": "handig signifie « pratique »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « comparer » ?",
+           "options": [
+             "overstappen",
+             "het salaris",
+             "vergelijken"
+           ],
+           "accepted": [
+             "vergelijken"
+           ],
+           "explanation": "vergelijken signifie « comparer »."
+         }
+       ]
+     },
+     "5": {
+       "title": "Débat sur le télétravail",
+       "setting": "Deux collègues discutent des avantages et des limites du travail à distance.",
+       "dialogue": [
+         {
+           "speaker": "Iris",
+           "original": "Ik vind het prettig om een paar dagen per week thuis te werken.",
+           "latin": "Ikh fint et prettikh om ən paar daakhən per véék thaïs tə verkən.",
+           "fr": "Je trouve agréable de travailler à la maison quelques jours par semaine."
+         },
+         {
+           "speaker": "Jeroen",
+           "original": "Dat begrijp ik, vooral omdat je dan minder tijd kwijt bent aan reizen.",
+           "latin": "Dat bəkhraïp ikh, for-al om-dat ye dan mindər taït kvaït bent aan réïzən.",
+           "fr": "Je comprends, surtout parce que tu perds alors moins de temps dans les trajets."
+         },
+         {
+           "speaker": "Iris",
+           "original": "Precies. Bovendien kan ik me thuis beter concentreren op ingewikkelde taken.",
+           "latin": "Présies. Bovəndin kan ikh mə thaïs bétər konsentrérən op ingewikkel-də taakən.",
+           "fr": "Exactement. De plus, je peux mieux me concentrer chez moi sur les tâches complexes."
+         },
+         {
+           "speaker": "Jeroen",
+           "original": "Toch mis ik soms het spontane overleg met collega's.",
+           "latin": "Tokh mis ikh soms et spontané over-lex met kolékhās.",
+           "fr": "Pourtant, les échanges spontanés avec les collègues me manquent parfois."
+         },
+         {
+           "speaker": "Iris",
+           "original": "Dat is waar. Daarom probeer ik op kantoordagen bewust tijd vrij te maken voor overleg.",
+           "latin": "Dat is vaar. Daarom probér ikh op kantoor-daakhən bəvust taït fraï tə maakən for over-lex.",
+           "fr": "C’est vrai. C’est pourquoi j’essaie de réserver volontairement du temps aux échanges les jours au bureau."
+         },
+         {
+           "speaker": "Jeroen",
+           "original": "Zou een vaste teamdag per week een oplossing kunnen zijn?",
+           "latin": "Zou ən fastə tim-dakh per véék ən oplossing kunnən zaïn?",
+           "fr": "Une journée d’équipe fixe par semaine pourrait-elle être une solution ?"
+         },
+         {
+           "speaker": "Iris",
+           "original": "Dat zou helpen, zolang iedereen op die dag beschikbaar is.",
+           "latin": "Dat zou helpən, zolang édéréïn op diə dakh bəskhikbaar is.",
+           "fr": "Cela aiderait, tant que tout le monde est disponible ce jour-là."
+         },
+         {
+           "speaker": "Jeroen",
+           "original": "We zouden het eerst een maand kunnen uitproberen.",
+           "latin": "Və zouden et éïrst ən maand kunnən œïtprobérən.",
+           "fr": "Nous pourrions d’abord l’essayer pendant un mois."
+         },
+         {
+           "speaker": "Iris",
+           "original": "Goed idee. Daarna kunnen we bekijken of de samenwerking is verbeterd.",
+           "latin": "Khout idéï. Daarna kunnən və bəkaïkən of də saamənverkhing is fərbétərt.",
+           "fr": "Bonne idée. Ensuite, nous pourrons voir si la collaboration s’est améliorée."
+         },
+         {
+           "speaker": "Jeroen",
+           "original": "Ik stel voor dat we het tijdens het volgende overleg bespreken.",
+           "latin": "Ikh stel for dat və et tidəns et folkhəndə over-lex bəsprekən.",
+           "fr": "Je propose que nous en discutions lors de la prochaine réunion."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La construction om te",
+           "example": "Prettig om thuis te werken",
+           "explanation": "Om te + infinitif complète un adjectif ou exprime un objectif."
+         },
+         {
+           "title": "La concession avec toch",
+           "example": "Toch mis ik…",
+           "explanation": "Toch marque une opposition ou une concession : « pourtant »."
+         },
+         {
+           "title": "La proposition avec zouden",
+           "example": "Zou een vaste teamdag…?",
+           "explanation": "Zouden + infinitif permet de formuler une suggestion de manière nuancée."
+         },
+         {
+           "title": "La condition avec zolang",
+           "example": "Zolang iedereen beschikbaar is",
+           "explanation": "Zolang signifie « tant que ». Dans la subordonnée, le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "La proposition avec dat",
+           "example": "Ik stel voor dat we het bespreken",
+           "explanation": "Après dat, le verbe conjugué se place à la fin ; bespreken est l’infinitif final."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "kwijt zijn",
+           "latin": "kwijt zijn",
+           "meaning": "perdre (du temps)",
+           "kind": "expression"
+         },
+         {
+           "term": "bovendien",
+           "latin": "bovendien",
+           "meaning": "de plus",
+           "kind": "adverbe"
+         },
+         {
+           "term": "zich concentreren op",
+           "latin": "zich concentreren op",
+           "meaning": "se concentrer sur",
+           "kind": "verbe pronominal"
+         },
+         {
+           "term": "ingewikkeld",
+           "latin": "ingewikkeld",
+           "meaning": "complexe",
+           "kind": "adjectif"
+         },
+         {
+           "term": "het overleg",
+           "latin": "het overleg",
+           "meaning": "la concertation, l’échange",
+           "kind": "nom"
+         },
+         {
+           "term": "bewust",
+           "latin": "bewust",
+           "meaning": "volontairement, consciemment",
+           "kind": "adverbe"
+         },
+         {
+           "term": "beschikbaar",
+           "latin": "beschikbaar",
+           "meaning": "disponible",
+           "kind": "adjectif"
+         },
+         {
+           "term": "uitproberen",
+           "latin": "uitproberen",
+           "meaning": "essayer",
+           "kind": "verbe"
+         },
+         {
+           "term": "de samenwerking",
+           "latin": "de samenwerking",
+           "meaning": "la collaboration",
+           "kind": "nom"
+         },
+         {
+           "term": "voorstellen",
+           "latin": "voorstellen",
+           "meaning": "proposer",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "kwijt zijn",
+             "bovendien",
+             "zich concentreren op"
+           ],
+           "accepted": [
+             "kwijt zijn"
+           ],
+           "explanation": "kwijt zijn signifie « perdre (du temps) »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « complexe ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "ingewikkeld"
+           ],
+           "solution": "ingewikkeld",
+           "explanation": "ingewikkeld signifie « complexe »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "essayer",
+           "accepted": [
+             "uitproberen"
+           ],
+           "solution": "uitproberen",
+           "explanation": "uitproberen signifie « essayer »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « proposer » ?",
+           "options": [
+             "beschikbaar",
+             "de samenwerking",
+             "voorstellen"
+           ],
+           "accepted": [
+             "voorstellen"
+           ],
+           "explanation": "voorstellen signifie « proposer »."
+         }
+       ]
+     }
+   },
+   B2: {
+     "1": {
+       "title": "Une décision municipale contestée",
+       "setting": "Des habitants rencontrent une élue pour discuter d’un projet de circulation dans leur quartier.",
+       "dialogue": [
+         {
+           "speaker": "Habitante",
+           "original": "We begrijpen dat de gemeente de verkeersveiligheid wil verbeteren, maar het voorgestelde plan roept vragen op.",
+           "latin": "Və bəkhraïpən dat də khəməéntə də fərkéérsfeïlikhaït vil fərbétərən, maar et for khəstell-də plan ropt vraakhən op.",
+           "fr": "Nous comprenons que la municipalité souhaite améliorer la sécurité routière, mais le plan proposé soulève des questions."
+         },
+         {
+           "speaker": "Élue",
+           "original": "Welke gevolgen verwacht u voor de ondernemers in de winkelstraat?",
+           "latin": "Vélkə khəfolkhən fərvakht u for də ondernémərs in də vinkelstraat?",
+           "fr": "Quelles conséquences prévoyez-vous pour les commerçants de la rue commerçante ?"
+         },
+         {
+           "speaker": "Habitante",
+           "original": "Als laad- en losplaatsen verdwijnen, wordt het voor kleine zaken moeilijker om hun voorraad aan te vullen.",
+           "latin": "Als laat en losplaatsən fərdvaïnən, vort et for klaïnə zaakən mouiləkər om hun forraat aan tə fullən.",
+           "fr": "Si les places de livraison disparaissent, il sera plus difficile pour les petits commerces de réapprovisionner leurs stocks."
+         },
+         {
+           "speaker": "Élue",
+           "original": "Dat punt is tijdens de voorbereiding onvoldoende onderzocht.",
+           "latin": "Dat punt is tidəns də for-béréïding on-foldondə onderzokht.",
+           "fr": "Ce point n’a pas été suffisamment étudié pendant la préparation."
+         },
+         {
+           "speaker": "Habitante",
+           "original": "Zou het mogelijk zijn om eerst een proefperiode in te voeren?",
+           "latin": "Zou et mokələk zaïn om éïrst ən proefpériodə in tə forən?",
+           "fr": "Serait-il possible d’instaurer d’abord une période d’essai ?"
+         },
+         {
+           "speaker": "Élue",
+           "original": "Dat kunnen we overwegen, mits we vooraf duidelijke criteria vastleggen.",
+           "latin": "Dat kunnən və overvékhən, mits və for-af daïdə-ləkə kritéria fastlékhən.",
+           "fr": "Nous pouvons l’envisager, à condition de définir au préalable des critères clairs."
+         },
+         {
+           "speaker": "Habitante",
+           "original": "Wij zouden ook graag zien dat de resultaten openbaar worden gemaakt.",
+           "latin": "Vaï zouden okh khraakh zin dat də résultaatən open-baar wordən khəmaakt.",
+           "fr": "Nous souhaiterions également que les résultats soient rendus publics."
+         },
+         {
+           "speaker": "Élue",
+           "original": "Daar kan ik me in vinden. Transparantie is essentieel om draagvlak te creëren.",
+           "latin": "Daar kan ikh mə in vindən. Transparantie is essentiél om draagvlak tə kréérən.",
+           "fr": "Je peux adhérer à cette idée. La transparence est essentielle pour créer l’adhésion."
+         },
+         {
+           "speaker": "Habitante",
+           "original": "Wanneer kunnen we een aangepast voorstel verwachten?",
+           "latin": "Vanér kunnən və ən aangəpast for-stel fərvakhtən?",
+           "fr": "Quand pouvons-nous attendre une proposition modifiée ?"
+         },
+         {
+           "speaker": "Élue",
+           "original": "Ik zal ervoor zorgen dat u vóór de volgende raadsvergadering een terugkoppeling ontvangt.",
+           "latin": "Ikh zal èrfor zorgən dat u for də folkhəndə raadsfərkhadéring ən teroukhkoppeling ontfangt.",
+           "fr": "Je veillerai à ce que vous receviez un retour avant la prochaine séance du conseil municipal."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La concession avec maar",
+           "example": "We begrijpen…, maar…",
+           "explanation": "Maar oppose deux propositions ; il permet de reconnaître un objectif tout en signalant une réserve."
+         },
+         {
+           "title": "La condition avec als",
+           "example": "Als laadplaatsen verdwijnen…",
+           "explanation": "Als introduit une condition ; le verbe conjugué se place en fin de subordonnée."
+         },
+         {
+           "title": "La condition restrictive avec mits",
+           "example": "Mits we vooraf criteria vastleggen",
+           "explanation": "Mits signifie « à condition que ». Il introduit une condition nécessaire."
+         },
+         {
+           "title": "Le passif avec worden",
+           "example": "De resultaten openbaar worden gemaakt",
+           "explanation": "Worden + participe passé forme le passif au présent ; le groupe verbal se place en fin de subordonnée."
+         },
+         {
+           "title": "La construction ervoor zorgen dat",
+           "example": "Ik zal ervoor zorgen dat u… ontvangt",
+           "explanation": "Ervoor zorgen dat signifie « veiller à ce que ». Le verbe de la subordonnée se place à la fin."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de verkeersveiligheid",
+           "latin": "de verkeersveiligheid",
+           "meaning": "la sécurité routière",
+           "kind": "nom"
+         },
+         {
+           "term": "het voorstel",
+           "latin": "het voorstel",
+           "meaning": "la proposition",
+           "kind": "nom"
+         },
+         {
+           "term": "de ondernemer",
+           "latin": "de ondernemer",
+           "meaning": "le commerçant, l’entrepreneur",
+           "kind": "nom"
+         },
+         {
+           "term": "de laadplaats",
+           "latin": "de laadplaats",
+           "meaning": "la place de livraison",
+           "kind": "nom"
+         },
+         {
+           "term": "de voorraad",
+           "latin": "de voorraad",
+           "meaning": "le stock",
+           "kind": "nom"
+         },
+         {
+           "term": "de proefperiode",
+           "latin": "de proefperiode",
+           "meaning": "la période d’essai",
+           "kind": "nom"
+         },
+         {
+           "term": "mits",
+           "latin": "mits",
+           "meaning": "à condition que",
+           "kind": "conjonction"
+         },
+         {
+           "term": "vastleggen",
+           "latin": "vastleggen",
+           "meaning": "fixer, consigner",
+           "kind": "verbe"
+         },
+         {
+           "term": "het draagvlak",
+           "latin": "het draagvlak",
+           "meaning": "l’adhésion, le soutien",
+           "kind": "nom"
+         },
+         {
+           "term": "de terugkoppeling",
+           "latin": "de terugkoppeling",
+           "meaning": "le retour d’information",
+           "kind": "nom"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "de verkeersveiligheid",
+             "het voorstel",
+             "de ondernemer"
+           ],
+           "accepted": [
+             "de verkeersveiligheid"
+           ],
+           "explanation": "de verkeersveiligheid signifie « la sécurité routière »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « la place de livraison ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de laadplaats"
+           ],
+           "solution": "de laadplaats",
+           "explanation": "de laadplaats signifie « la place de livraison »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "fixer, consigner",
+           "accepted": [
+             "vastleggen"
+           ],
+           "solution": "vastleggen",
+           "explanation": "vastleggen signifie « fixer, consigner »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « le retour d’information » ?",
+           "options": [
+             "mits",
+             "het draagvlak",
+             "de terugkoppeling"
+           ],
+           "accepted": [
+             "de terugkoppeling"
+           ],
+           "explanation": "de terugkoppeling signifie « le retour d’information »."
+         }
+       ]
+     },
+     "2": {
+       "title": "Réorganiser un service",
+       "setting": "Une responsable présente à son équipe une nouvelle organisation du travail.",
+       "dialogue": [
+         {
+           "speaker": "Responsable",
+           "original": "De afgelopen maanden is de werkdruk merkbaar toegenomen, terwijl onze capaciteit gelijk is gebleven.",
+           "latin": "Də afkhəlopən maandən is də verkdruk merkbaar tokhənomən, ter-vaïl onzə kapasitéït khəlaïk is khəblévən.",
+           "fr": "Ces derniers mois, la charge de travail a sensiblement augmenté, alors que notre capacité est restée identique."
+         },
+         {
+           "speaker": "Collègue",
+           "original": "Betekent dit dat bepaalde taken voortaan anders verdeeld worden?",
+           "latin": "Bétékənt dit dat bəpaaldə taakən fort-aan anders fərdéélt wordən?",
+           "fr": "Cela signifie-t-il que certaines tâches seront désormais réparties autrement ?"
+         },
+         {
+           "speaker": "Responsable",
+           "original": "Inderdaad. We willen voorkomen dat dezelfde informatie op verschillende plekken wordt ingevoerd.",
+           "latin": "Indərdaad. Və villən for-komən dat dəzèlf-də informatsiə op fərskhilləndə plekən vort ingəford.",
+           "fr": "En effet. Nous voulons éviter que les mêmes informations soient saisies à différents endroits."
+         },
+         {
+           "speaker": "Collègue",
+           "original": "Dat klinkt efficiënt, maar hoe zorgen we ervoor dat niemand belangrijke details over het hoofd ziet?",
+           "latin": "Dat klinkt éffisiènt, maar hou zorgən və èrfor dat niémant belankraïkə détails over et hoofd zit?",
+           "fr": "Cela semble efficace, mais comment éviter que quelqu’un ne passe à côté de détails importants ?"
+         },
+         {
+           "speaker": "Responsable",
+           "original": "Daarom komt er een gezamenlijke controle voordat een dossier wordt afgesloten.",
+           "latin": "Daarom komt èr ən khəzaamən-ləkə kontrolə for-dat ən dossier vort afkhəslotən.",
+           "fr": "C’est pourquoi un contrôle collectif aura lieu avant la clôture d’un dossier."
+         },
+         {
+           "speaker": "Collègue",
+           "original": "Wie is verantwoordelijk voor die laatste controle?",
+           "latin": "Vi is fər-antvordələk for diə laatstə kontrolə?",
+           "fr": "Qui sera responsable de ce dernier contrôle ?"
+         },
+         {
+           "speaker": "Responsable",
+           "original": "De medewerker die het dossier behandelt, blijft eindverantwoordelijk.",
+           "latin": "Də médévérker di et dossier bəhandəlt, blaïft éïndfər-antvordələk.",
+           "fr": "Le collaborateur qui traite le dossier reste responsable en dernier ressort."
+         },
+         {
+           "speaker": "Collègue",
+           "original": "Zouden we de procedure niet eerst op een beperkt aantal dossiers kunnen testen?",
+           "latin": "Zouden və də prosedyr nit éïrst op ən bəperkt aantal dossiers kunnən testən?",
+           "fr": "Ne pourrions-nous pas d’abord tester la procédure sur un nombre limité de dossiers ?"
+         },
+         {
+           "speaker": "Responsable",
+           "original": "Dat lijkt me verstandig. Op basis van die ervaring kunnen we bijsturen.",
+           "latin": "Dat laïkt mə fərstandig. Op basis fan diə ervaring kunnən və baïstyrən.",
+           "fr": "Cela me paraît judicieux. Sur la base de cette expérience, nous pourrons ajuster."
+         },
+         {
+           "speaker": "Collègue",
+           "original": "Prima, zolang het team bij de evaluatie betrokken wordt.",
+           "latin": "Prima, zolang et tim baï də évaluatsiə bə-trokken vort.",
+           "fr": "Très bien, tant que l’équipe est associée à l’évaluation."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le passif au parfait",
+           "example": "De werkdruk is toegenomen",
+           "explanation": "Zijn + participe passé est utilisé avec certains verbes de changement d’état ou de mouvement."
+         },
+         {
+           "title": "La subordonnée avec terwijl",
+           "example": "Terwijl onze capaciteit gelijk is gebleven",
+           "explanation": "Terwijl signifie « alors que ». Le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "Le passif présent",
+           "example": "Informatie wordt ingevoerd",
+           "explanation": "Worden + participe passé exprime une action subie au présent."
+         },
+         {
+           "title": "La relative",
+           "example": "De medewerker die het dossier behandelt",
+           "explanation": "Die reprend un nom commun de-woord ; le verbe de la relative se place à la fin."
+         },
+         {
+           "title": "La condition avec zolang",
+           "example": "Zolang het team betrokken wordt",
+           "explanation": "Zolang signifie « tant que » et introduit une subordonnée à verbe final."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de werkdruk",
+           "latin": "de werkdruk",
+           "meaning": "la charge de travail",
+           "kind": "nom"
+         },
+         {
+           "term": "merkbaar",
+           "latin": "merkbaar",
+           "meaning": "sensible, perceptible",
+           "kind": "adjectif"
+         },
+         {
+           "term": "de capaciteit",
+           "latin": "de capaciteit",
+           "meaning": "la capacité",
+           "kind": "nom"
+         },
+         {
+           "term": "voortaan",
+           "latin": "voortaan",
+           "meaning": "désormais",
+           "kind": "adverbe"
+         },
+         {
+           "term": "invoeren",
+           "latin": "invoeren",
+           "meaning": "saisir, introduire",
+           "kind": "verbe"
+         },
+         {
+           "term": "over het hoofd zien",
+           "latin": "over het hoofd zien",
+           "meaning": "ne pas remarquer",
+           "kind": "expression"
+         },
+         {
+           "term": "afsluiten",
+           "latin": "afsluiten",
+           "meaning": "clôturer",
+           "kind": "verbe"
+         },
+         {
+           "term": "eindverantwoordelijk",
+           "latin": "eindverantwoordelijk",
+           "meaning": "responsable en dernier ressort",
+           "kind": "adjectif"
+         },
+         {
+           "term": "bijsturen",
+           "latin": "bijsturen",
+           "meaning": "ajuster, rectifier",
+           "kind": "verbe"
+         },
+         {
+           "term": "betrokken",
+           "latin": "betrokken",
+           "meaning": "impliqué, associé",
+           "kind": "adjectif"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "de werkdruk",
+             "merkbaar",
+             "de capaciteit"
+           ],
+           "accepted": [
+             "de werkdruk"
+           ],
+           "explanation": "de werkdruk signifie « la charge de travail »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « désormais ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "voortaan"
+           ],
+           "solution": "voortaan",
+           "explanation": "voortaan signifie « désormais »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "responsable en dernier ressort",
+           "accepted": [
+             "eindverantwoordelijk"
+           ],
+           "solution": "eindverantwoordelijk",
+           "explanation": "eindverantwoordelijk signifie « responsable en dernier ressort »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « impliqué, associé » ?",
+           "options": [
+             "afsluiten",
+             "bijsturen",
+             "betrokken"
+           ],
+           "accepted": [
+             "betrokken"
+           ],
+           "explanation": "betrokken signifie « impliqué, associé »."
+         }
+       ]
+     },
+     "3": {
+       "title": "L’intelligence artificielle au quotidien",
+       "setting": "Deux spécialistes débattent de l’usage de l’IA dans les services publics.",
+       "dialogue": [
+         {
+           "speaker": "Journaliste",
+           "original": "Steeds meer overheidsdiensten maken gebruik van algoritmen om aanvragen sneller te verwerken.",
+           "latin": "Stééds mér overhéïtsdistən maakən khəbrœïk fan alkhoritmən om aan-vraakhən snèllər tə fərverkən.",
+           "fr": "De plus en plus de services publics utilisent des algorithmes pour traiter les demandes plus rapidement."
+         },
+         {
+           "speaker": "Experte",
+           "original": "Dat kan de efficiëntie verhogen, mits de systemen zorgvuldig worden gecontroleerd.",
+           "latin": "Dat kan də éffisièntsiə fərhôkhən, mits də sistémən zorg-foldikh wordən khəkontrolérd.",
+           "fr": "Cela peut accroître l’efficacité, à condition que les systèmes soient contrôlés avec soin."
+         },
+         {
+           "speaker": "Journaliste",
+           "original": "Waar ligt volgens u het grootste risico?",
+           "latin": "Var likht folkhəns u et khrootstə risico?",
+           "fr": "Où se situe selon vous le risque principal ?"
+         },
+         {
+           "speaker": "Experte",
+           "original": "Wanneer de gegevens onvolledig of verouderd zijn, kunnen bepaalde groepen onterecht benadeeld worden.",
+           "latin": "Vanér də khəkhévən(s) on-follédikh of fər-oudərt zaïn, kunnən bəpaaldə khroupən on-térékht bəna-déélt wordən.",
+           "fr": "Lorsque les données sont incomplètes ou obsolètes, certains groupes peuvent être injustement désavantagés."
+         },
+         {
+           "speaker": "Journaliste",
+           "original": "Moet een burger kunnen achterhalen waarom een aanvraag is afgewezen?",
+           "latin": "Mout ən burger kunnən akhterhaalən waarom ən aanvraag is afkhévézən?",
+           "fr": "Un citoyen doit-il pouvoir comprendre pourquoi une demande a été refusée ?"
+         },
+         {
+           "speaker": "Experte",
+           "original": "Absoluut. Zonder inzicht in de besluitvorming is bezwaar maken nauwelijks mogelijk.",
+           "latin": "Absolut. Zonder inzicht in də bəslœïtforming is bə-zvaar maakən naouləïks mokələk.",
+           "fr": "Absolument. Sans visibilité sur la prise de décision, il est à peine possible de faire appel."
+         },
+         {
+           "speaker": "Journaliste",
+           "original": "Betekent dat dat menselijke controle altijd noodzakelijk blijft?",
+           "latin": "Bétékənt dat dat mensələkə kontrolə altéït noodzakelijk blaïft?",
+           "fr": "Cela signifie-t-il qu’un contrôle humain reste toujours nécessaire ?"
+         },
+         {
+           "speaker": "Experte",
+           "original": "In ieder geval bij besluiten die grote gevolgen hebben voor iemands rechten of inkomen.",
+           "latin": "In idər khəval baï bəslœïtən di khrotə khəfolkhən hebbən for imants rèkhtən of inkomen.",
+           "fr": "En tout cas pour les décisions qui ont des conséquences importantes sur les droits ou les revenus d’une personne."
+         },
+         {
+           "speaker": "Journaliste",
+           "original": "Hoe voorkomt u dat innovatie daardoor onnodig wordt afgeremd?",
+           "latin": "Hou fərkompt u dat innovatsiə daardoor onnodikh vort afkhəremt?",
+           "fr": "Comment éviter que l’innovation soit ainsi freinée inutilement ?"
+         },
+         {
+           "speaker": "Experte",
+           "original": "Door vooraf heldere grenzen vast te stellen en de uitkomsten regelmatig onafhankelijk te toetsen.",
+           "latin": "Dor for-af helderə khrenzən fast tə stellən en də œïtkomstən rékhəlmatikh onafhankələk tə toetsən.",
+           "fr": "En fixant à l’avance des limites claires et en évaluant régulièrement les résultats de manière indépendante."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La proposition de but avec om te",
+           "example": "Om aanvragen sneller te verwerken",
+           "explanation": "Om te + infinitif exprime ici le but : « afin de traiter »."
+         },
+         {
+           "title": "La condition avec mits",
+           "example": "Mits de systemen zorgvuldig worden gecontroleerd",
+           "explanation": "Mits introduit une condition ; le passif est formé avec worden + participe passé."
+         },
+         {
+           "title": "La subordonnée temporelle avec wanneer",
+           "example": "Wanneer de gegevens onvolledig zijn",
+           "explanation": "Wanneer signifie « lorsque ». Le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "La question indirecte avec waarom",
+           "example": "Waarom een aanvraag is afgewezen",
+           "explanation": "Dans une interrogative indirecte, le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "Le passif avec worden afgeremd",
+           "example": "Innovatie wordt afgeremd",
+           "explanation": "Worden + participe passé forme le passif au présent ; afgeremd est le participe d’afremmen."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "de overheidsdienst",
+           "latin": "de overheidsdienst",
+           "meaning": "le service public",
+           "kind": "nom"
+         },
+         {
+           "term": "het algoritme",
+           "latin": "het algoritme",
+           "meaning": "l’algorithme",
+           "kind": "nom"
+         },
+         {
+           "term": "zorgvuldig",
+           "latin": "zorgvuldig",
+           "meaning": "avec soin",
+           "kind": "adverbe"
+         },
+         {
+           "term": "verouderd",
+           "latin": "verouderd",
+           "meaning": "obsolète",
+           "kind": "adjectif"
+         },
+         {
+           "term": "benadelen",
+           "latin": "benadelen",
+           "meaning": "désavantager",
+           "kind": "verbe"
+         },
+         {
+           "term": "achterhalen",
+           "latin": "achterhalen",
+           "meaning": "comprendre, découvrir",
+           "kind": "verbe"
+         },
+         {
+           "term": "de besluitvorming",
+           "latin": "de besluitvorming",
+           "meaning": "la prise de décision",
+           "kind": "nom"
+         },
+         {
+           "term": "bezwaar maken",
+           "latin": "bezwaar maken",
+           "meaning": "faire appel, contester",
+           "kind": "expression"
+         },
+         {
+           "term": "afremmen",
+           "latin": "afremmen",
+           "meaning": "freiner",
+           "kind": "verbe"
+         },
+         {
+           "term": "toetsen",
+           "latin": "toetsen",
+           "meaning": "évaluer, vérifier",
+           "kind": "verbe"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "de overheidsdienst",
+             "het algoritme",
+             "zorgvuldig"
+           ],
+           "accepted": [
+             "de overheidsdienst"
+           ],
+           "explanation": "de overheidsdienst signifie « le service public »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « obsolète ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "verouderd"
+           ],
+           "solution": "verouderd",
+           "explanation": "verouderd signifie « obsolète »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "faire appel, contester",
+           "accepted": [
+             "bezwaar maken"
+           ],
+           "solution": "bezwaar maken",
+           "explanation": "bezwaar maken signifie « faire appel, contester »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « évaluer, vérifier » ?",
+           "options": [
+             "de besluitvorming",
+             "afremmen",
+             "toetsen"
+           ],
+           "accepted": [
+             "toetsen"
+           ],
+           "explanation": "toetsen signifie « évaluer, vérifier »."
+         }
+       ]
+     },
+     "4": {
+       "title": "Préserver un patrimoine local",
+       "setting": "Une association défend la restauration d’un ancien bâtiment industriel.",
+       "dialogue": [
+         {
+           "speaker": "Présidente",
+           "original": "Het voormalige fabrieksterrein dreigt plaats te maken voor nieuwbouw, terwijl het een belangrijk onderdeel van onze geschiedenis vormt.",
+           "latin": "Et for-mâlakhə fabrieksteréïn dréïkht plaats tə maakən for niw-bâu, ter-vaïl et ən belankraïk onderdéél fan onzə khəskhédənis vormt.",
+           "fr": "L’ancien site industriel risque de laisser place à de nouvelles constructions, alors qu’il constitue une part importante de notre histoire."
+         },
+         {
+           "speaker": "Échevin",
+           "original": "De gemeente erkent de historische waarde, maar het gebouw verkeert in slechte staat.",
+           "latin": "Də khəməéntə erkent də istoriséə vardə, maar et khəbâu fərkért in slèkhtə staat.",
+           "fr": "La municipalité reconnaît la valeur historique, mais le bâtiment est en mauvais état."
+         },
+         {
+           "speaker": "Présidente",
+           "original": "Juist daarom pleiten we voor een gefaseerde restauratie in plaats van volledige sloop.",
+           "latin": "Yœïst daarom pléïtən və for ən khəfâzérdə restauratsiə in plaats fan fol-lédikhə slop.",
+           "fr": "C’est précisément pourquoi nous plaidons pour une restauration par étapes plutôt qu’une démolition complète."
+         },
+         {
+           "speaker": "Échevin",
+           "original": "Heeft uw vereniging onderzocht hoeveel de werkzaamheden zouden kosten?",
+           "latin": "Héïft u vereniging onderzokht hovél də verkzaam-hédən zouden kostən?",
+           "fr": "Votre association a-t-elle étudié combien les travaux coûteraient ?"
+         },
+         {
+           "speaker": "Présidente",
+           "original": "We hebben een haalbaarheidsstudie laten uitvoeren, waaruit blijkt dat hergebruik mogelijk is.",
+           "latin": "Və hebbən ən haalbaarhéïts-studiə laatən œïtvoérən, vaar-œït blaïkt dat herkhəbrœïk mokələk is.",
+           "fr": "Nous avons fait réaliser une étude de faisabilité, dont il ressort que la réutilisation est possible."
+         },
+         {
+           "speaker": "Échevin",
+           "original": "Dat neemt niet weg dat er aanvullende financiering nodig zal zijn.",
+           "latin": "Dat néémt nit vékh dat èr aanvulləndə finanséring nodig zal zaïn.",
+           "fr": "Cela n’empêche pas qu’un financement complémentaire sera nécessaire."
+         },
+         {
+           "speaker": "Présidente",
+           "original": "We zijn bereid om samen met lokale bedrijven en bewoners middelen te zoeken.",
+           "latin": "Və zaïn bə-réït om saamən met lokalə bədréïvən en bəvonərs middələn tə zoukən.",
+           "fr": "Nous sommes prêts à chercher des moyens avec les entreprises locales et les habitants."
+         },
+         {
+           "speaker": "Échevin",
+           "original": "Als u een concreet plan indient, kunnen we bekijken of het project voor subsidie in aanmerking komt.",
+           "latin": "Als u ən konkret plan indint, kunnən və bəkaïkən of et projèkt for subsidiə in aanmèrking komt.",
+           "fr": "Si vous déposez un plan concret, nous pourrons examiner si le projet peut bénéficier d’une subvention."
+         },
+         {
+           "speaker": "Présidente",
+           "original": "We zullen ervoor zorgen dat het voorstel zowel financieel als maatschappelijk onderbouwd is.",
+           "latin": "Və zullen èrfor zorgən dat et for-stel zovél finansién als maatskhappələk onderbouwt is.",
+           "fr": "Nous veillerons à ce que la proposition soit étayée tant sur le plan financier que social."
+         },
+         {
+           "speaker": "Échevin",
+           "original": "Dan zie ik mogelijkheden om het gesprek voort te zetten.",
+           "latin": "Dan zi ikh mokələkhédən om et khəsprék fort tə zettən.",
+           "fr": "Dans ce cas, je vois des possibilités de poursuivre la discussion."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "Le verbe dreigen te",
+           "example": "Dreigt plaats te maken",
+           "explanation": "Dreigen + te + infinitif signifie « risquer de / être sur le point de »."
+         },
+         {
+           "title": "La concession avec terwijl",
+           "example": "Terwijl het een belangrijk onderdeel vormt",
+           "explanation": "Terwijl oppose deux faits ; le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "La tournure in plaats van",
+           "example": "In plaats van volledige sloop",
+           "explanation": "In plaats van signifie « au lieu de » et peut être suivi d’un nom ou d’un infinitif avec te."
+         },
+         {
+           "title": "Le causatif laten uitvoeren",
+           "example": "Een studie laten uitvoeren",
+           "explanation": "Laten + infinitif exprime le fait de faire réaliser une action par quelqu’un."
+         },
+         {
+           "title": "La locution in aanmerking komen",
+           "example": "Voor subsidie in aanmerking komt",
+           "explanation": "In aanmerking komen voor signifie « être éligible à / pouvoir prétendre à »."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "het fabrieksterrein",
+           "latin": "het fabrieksterrein",
+           "meaning": "le site industriel",
+           "kind": "nom"
+         },
+         {
+           "term": "dreigen",
+           "latin": "dreigen",
+           "meaning": "menacer de, risquer de",
+           "kind": "verbe"
+         },
+         {
+           "term": "de nieuwbouw",
+           "latin": "de nieuwbouw",
+           "meaning": "la construction neuve",
+           "kind": "nom"
+         },
+         {
+           "term": "de sloop",
+           "latin": "de sloop",
+           "meaning": "la démolition",
+           "kind": "nom"
+         },
+         {
+           "term": "de haalbaarheidsstudie",
+           "latin": "de haalbaarheidsstudie",
+           "meaning": "l’étude de faisabilité",
+           "kind": "nom"
+         },
+         {
+           "term": "hergebruik",
+           "latin": "hergebruik",
+           "meaning": "la réutilisation",
+           "kind": "nom"
+         },
+         {
+           "term": "aanvullend",
+           "latin": "aanvullend",
+           "meaning": "complémentaire",
+           "kind": "adjectif"
+         },
+         {
+           "term": "de financiering",
+           "latin": "de financiering",
+           "meaning": "le financement",
+           "kind": "nom"
+         },
+         {
+           "term": "onderbouwen",
+           "latin": "onderbouwen",
+           "meaning": "étayer, justifier",
+           "kind": "verbe"
+         },
+         {
+           "term": "in aanmerking komen",
+           "latin": "in aanmerking komen",
+           "meaning": "être éligible à",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "het fabrieksterrein",
+             "dreigen",
+             "de nieuwbouw"
+           ],
+           "accepted": [
+             "het fabrieksterrein"
+           ],
+           "explanation": "het fabrieksterrein signifie « le site industriel »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « la démolition ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "de sloop"
+           ],
+           "solution": "de sloop",
+           "explanation": "de sloop signifie « la démolition »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "le financement",
+           "accepted": [
+             "de financiering"
+           ],
+           "solution": "de financiering",
+           "explanation": "de financiering signifie « le financement »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « être éligible à » ?",
+           "options": [
+             "aanvullend",
+             "onderbouwen",
+             "in aanmerking komen"
+           ],
+           "accepted": [
+             "in aanmerking komen"
+           ],
+           "explanation": "in aanmerking komen signifie « être éligible à »."
+         }
+       ]
+     },
+     "5": {
+       "title": "Gérer une situation de crise",
+       "setting": "Une équipe de direction prépare une communication après une interruption majeure de service.",
+       "dialogue": [
+         {
+           "speaker": "Directeur",
+           "original": "Sinds vanochtend ondervinden klanten problemen doordat een storing meerdere systemen heeft platgelegd.",
+           "latin": "Sint fanokhtənd ondervindən klantən problemən doordat ən storing meerdere sistémən hééft platkhəlékht.",
+           "fr": "Depuis ce matin, les clients rencontrent des problèmes parce qu’une panne a mis plusieurs systèmes hors service."
+         },
+         {
+           "speaker": "Responsable communication",
+           "original": "We moeten voorkomen dat er tegenstrijdige informatie naar buiten komt.",
+           "latin": "Və moutən for-komən dat èr tékhənstréïdikhə informatsiə naar buiten komt.",
+           "fr": "Nous devons éviter que des informations contradictoires soient diffusées."
+         },
+         {
+           "speaker": "Directeur",
+           "original": "Kunnen we al aangeven hoe lang het herstel naar verwachting zal duren?",
+           "latin": "Kunnən və al aankhévən hou lankh et herstel naar fərvakhting zal dyrən?",
+           "fr": "Pouvons-nous déjà indiquer combien de temps le rétablissement devrait prendre ?"
+         },
+         {
+           "speaker": "Responsable communication",
+           "original": "Alleen als de technische dienst die inschatting kan bevestigen.",
+           "latin": "Alléén als də tèkh-niséə dienst diə inskhatting kan bəféïstikhən.",
+           "fr": "Seulement si le service technique peut confirmer cette estimation."
+         },
+         {
+           "speaker": "Directeur",
+           "original": "Wat stellen we voor aan klanten die hun werk niet kunnen afronden?",
+           "latin": "Vat stellən və for aan klantən di hun verk nit kunnən afrondən?",
+           "fr": "Que proposons-nous aux clients qui ne peuvent pas terminer leur travail ?"
+         },
+         {
+           "speaker": "Responsable communication",
+           "original": "We kunnen tijdelijk een alternatieve werkwijze aanbieden en de getroffen gebruikers persoonlijk informeren.",
+           "latin": "Və kunnən tidələk ən alternatiévə verkvaïzə aanbiedən en də khətroffən khəbrœïkərs person-lək informérən.",
+           "fr": "Nous pouvons proposer temporairement une méthode alternative et informer personnellement les utilisateurs concernés."
+         },
+         {
+           "speaker": "Directeur",
+           "original": "Zorg er dan voor dat de boodschap helder is en geen onrealistische beloftes bevat.",
+           "latin": "Zorkh èr dan for dat də boodschap helder is en khéén onréél-istikə bəloftəs bəvat.",
+           "fr": "Veillez alors à ce que le message soit clair et ne contienne pas de promesses irréalistes."
+         },
+         {
+           "speaker": "Responsable communication",
+           "original": "Ik laat de tekst eerst door de juridische afdeling controleren.",
+           "latin": "Ikh laat də tèks éïrst dor də yuridiséə afdeling kontrolérən.",
+           "fr": "Je fais d’abord vérifier le texte par le service juridique."
+         },
+         {
+           "speaker": "Directeur",
+           "original": "Goed. Zodra we meer zekerheid hebben, publiceren we een bijgewerkte verklaring.",
+           "latin": "Khout. Zodra və mér zékerhéït hebbən, publikérən və ən baïkhəverkhtə fərklarinkh.",
+           "fr": "Bien. Dès que nous aurons davantage de certitudes, nous publierons une déclaration mise à jour."
+         },
+         {
+           "speaker": "Responsable communication",
+           "original": "Ik houd u op de hoogte en zorg dat de vragen van klanten worden opgevolgd.",
+           "latin": "Ikh hout u op də hoogte en zorkh dat də vraakhən fan klantən wordən opkhəfolkht.",
+           "fr": "Je vous tiendrai informé et veillerai à ce que les questions des clients fassent l’objet d’un suivi."
+         }
+       ],
+       "grammar": [
+         {
+           "title": "La cause avec doordat",
+           "example": "Doordat een storing systemen heeft platgelegd",
+           "explanation": "Doordat signifie « du fait que ». Le groupe verbal se place à la fin de la subordonnée."
+         },
+         {
+           "title": "La question indirecte",
+           "example": "Hoe lang het herstel zal duren",
+           "explanation": "Dans une interrogative indirecte, le verbe conjugué se place à la fin."
+         },
+         {
+           "title": "La condition restrictive avec alleen als",
+           "example": "Alleen als de dienst kan bevestigen",
+           "explanation": "Alleen als signifie « seulement si » ; l’ordre de la subordonnée est à verbe final."
+         },
+         {
+           "title": "Le causatif laten controleren",
+           "example": "Ik laat de tekst controleren",
+           "explanation": "Laten + infinitif signifie « faire vérifier » par une autre personne ou un service."
+         },
+         {
+           "title": "Le passif avec worden opgevolgd",
+           "example": "De vragen worden opgevolgd",
+           "explanation": "Worden + participe passé forme le passif ; op volgen est séparable au présent actif mais le participe est opgevolgd."
+         }
+       ],
+       "vocabulary": [
+         {
+           "term": "ondervinden",
+           "latin": "ondervinden",
+           "meaning": "rencontrer, subir",
+           "kind": "verbe"
+         },
+         {
+           "term": "de storing",
+           "latin": "de storing",
+           "meaning": "la panne",
+           "kind": "nom"
+         },
+         {
+           "term": "platleggen",
+           "latin": "platleggen",
+           "meaning": "mettre hors service",
+           "kind": "verbe"
+         },
+         {
+           "term": "tegenstrijdig",
+           "latin": "tegenstrijdig",
+           "meaning": "contradictoire",
+           "kind": "adjectif"
+         },
+         {
+           "term": "het herstel",
+           "latin": "het herstel",
+           "meaning": "le rétablissement",
+           "kind": "nom"
+         },
+         {
+           "term": "de inschatting",
+           "latin": "de inschatting",
+           "meaning": "l’estimation",
+           "kind": "nom"
+         },
+         {
+           "term": "de werkwijze",
+           "latin": "de werkwijze",
+           "meaning": "la méthode de travail",
+           "kind": "nom"
+         },
+         {
+           "term": "getroffen",
+           "latin": "getroffen",
+           "meaning": "concerné, touché",
+           "kind": "adjectif"
+         },
+         {
+           "term": "de belofte",
+           "latin": "de belofte",
+           "meaning": "la promesse",
+           "kind": "nom"
+         },
+         {
+           "term": "op de hoogte houden",
+           "latin": "op de hoogte houden",
+           "meaning": "tenir informé",
+           "kind": "expression"
+         }
+       ],
+       "exercises": [
+         {
+           "type": "choice",
+           "question": "Choisissez le terme néerlandais qui correspond à la définition.",
+           "options": [
+             "ondervinden",
+             "de storing",
+             "platleggen"
+           ],
+           "accepted": [
+             "ondervinden"
+           ],
+           "explanation": "ondervinden signifie « rencontrer, subir »."
+         },
+         {
+           "type": "text",
+           "question": "Traduisez : « contradictoire ».",
+           "prompt": "Écrivez en néerlandais.",
+           "accepted": [
+             "tegenstrijdig"
+           ],
+           "solution": "tegenstrijdig",
+           "explanation": "tegenstrijdig signifie « contradictoire »."
+         },
+         {
+           "type": "text",
+           "question": "Retrouvez l’expression néerlandaise.",
+           "prompt": "concerné, touché",
+           "accepted": [
+             "getroffen"
+           ],
+           "solution": "getroffen",
+           "explanation": "getroffen signifie « concerné, touché »."
+         },
+         {
+           "type": "choice",
+           "question": "Quel mot du dialogue signifie « tenir informé » ?",
+           "options": [
+             "de werkwijze",
+             "de belofte",
+             "op de hoogte houden"
+           ],
+           "accepted": [
+             "op de hoogte houden"
+           ],
+           "explanation": "op de hoogte houden signifie « tenir informé »."
+         }
+       ]
+     }
+   },
+
   }
 
 };
