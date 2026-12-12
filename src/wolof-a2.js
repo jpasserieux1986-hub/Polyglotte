@@ -1,6 +1,6 @@
 export const wolofA2Lessons = {
  A2: {
-  1:{title:'Jëfandikoo transport bu bees',setting:'Organiser un déplacement à Dakar',dialogue:[
+  1:{title:'Jëfandikoo transport bu bees', setting:'Organiser un déplacement à Dakar', culture:"À Dakar, les déplacements combinent bus, taxis, cars rapides et nouvelles solutions de transport collectif. Les embouteillages rendent la planification des trajets particulièrement utile.",dialogue:[
    {speaker:'Awa',original:'Dinañu dem ci dëkk bi ak taxi walla bus?',latin:'Dinañu dem ci dëkk bi ak taxi walla bus?',fr:'Allons-nous au centre-ville en taxi ou en bus ?'},
    {speaker:'Moussa',original:'Buñu jël bus, dinañu fay lu néew.',latin:'Buñu jël bus, dinañu fay lu néew.',fr:'Si nous prenons le bus, nous paierons moins cher.'},
    {speaker:'Awa',original:'Waaye bus bi dafay tax ñu xaar ci yoon wi.',latin:'Waaye bus bi dafay tax ñu xaar ci yoon wi.',fr:'Mais le bus risque de nous faire attendre sur la route.'},
@@ -34,7 +34,7 @@ export const wolofA2Lessons = {
    {type:'text',question:'Complétez « nous devons partir » : war nañu ___.',prompt:'war nañu ___',accepted:['génn'],solution:'génn',explanation:'Génn signifie sortir ou partir.'},
    {type:'choice',question:'Que signifie léegi ?',options:['Maintenant','Demain','Hier'],accepted:['Maintenant'],explanation:'Léegi signifie maintenant.'}
   ]},
-  2:{title:'Jënd ak waxtaan ci marché bi',setting:'Acheter des produits au marché',dialogue:[
+  2:{title:'Jënd ak waxtaan ci marché bi', setting:'Acheter des produits au marché', culture:"Les marchés sénégalais sont aussi des lieux de sociabilité. La négociation du prix fait partie de nombreux échanges, avec des formules de politesse et un ton convivial.",dialogue:[
    {speaker:'Jëndkat',original:'Salaam aleekum, ban meññeef yi am nga tey?',latin:'Salaam aleekum, ban meññeef yi am nga tey?',fr:'Bonjour, quels fruits avez-vous aujourd’hui ?'},
    {speaker:'Jaaykat',original:'Am naa mango, pom, ak banan yu neex.',latin:'Am naa mango, pom, ak banan yu neex.',fr:'J’ai des mangues, des pommes et de bonnes bananes.'},
    {speaker:'Jëndkat',original:'Mango yi ñaata lañu?',latin:'Mango yi ñaata lañu?',fr:'Combien coûtent les mangues ?'},
@@ -68,7 +68,7 @@ export const wolofA2Lessons = {
    {type:'text',question:'Complétez « donnez-moi » : jox ___.',prompt:'jox ___',accepted:['ma'],solution:'ma',explanation:'Jox ma signifie donnez-moi.'},
    {type:'choice',question:'Que signifie waaye ?',options:['Mais','Aussi','Combien'],accepted:['Mais'],explanation:'Waaye marque l’opposition.'}
   ]},
-  3:{title:'Wér-gu-yaram ak jàngoro',setting:'Décrire des symptômes dans un centre de santé',dialogue:[
+  3:{title:'Wér-gu-yaram ak jàngoro', setting:'Décrire des symptômes dans un centre de santé', culture:"Au Sénégal, les postes et centres de santé de proximité jouent un rôle important. Les langues nationales, dont le wolof, facilitent souvent les échanges avec les patients.",dialogue:[
    {speaker:'Nurse',original:'Nanga def tey? Lan moo la metti?',latin:'Nanga def tey? Lan moo la metti?',fr:'Comment allez-vous aujourd’hui ? Qu’est-ce qui vous fait mal ?'},
    {speaker:'Pape',original:'Sama bopp moo metti te dama am fever.',latin:'Sama bopp moo metti te dama am fever.',fr:'J’ai mal à la tête et j’ai de la fièvre.'},
    {speaker:'Nurse',original:'Ban fan la tàmbalee?',latin:'Ban fan la tàmbalee?',fr:'Quand cela a-t-il commencé ?'},
@@ -102,7 +102,7 @@ export const wolofA2Lessons = {
    {type:'text',question:'Complétez « je dois » : war ___.',prompt:'war ___',accepted:['naa'],solution:'naa',explanation:'War naa signifie je dois.'},
    {type:'choice',question:'Que signifie démb ?',options:['Hier','Demain','Maintenant'],accepted:['Hier'],explanation:'Démb signifie hier.'}
   ]},
-  4:{title:'Jàng ak liggéey',setting:'Parler de formation et de travail',dialogue:[
+  4:{title:'Jàng ak liggéey', setting:'Parler de formation et de travail', culture:"Au Sénégal, le français est la langue officielle de l’administration et de l’enseignement, tandis que le wolof et les autres langues nationales occupent une place essentielle dans la vie quotidienne.",dialogue:[
    {speaker:'Fatou',original:'Lan nga bëgg def bu paree jang?',latin:'Lan nga bëgg def bu paree jang?',fr:'Que veux-tu faire après tes études ?'},
    {speaker:'Ibra',original:'Bëgg naa liggéey ci informatique, ndax dama bëgg teknoloosi.',latin:'Bëgg naa liggéey ci informatique, ndax dama bëgg teknoloosi.',fr:'Je veux travailler dans l’informatique, car j’aime la technologie.'},
    {speaker:'Fatou',original:'Ndax am nga plan bu leer?',latin:'Ndax am nga plan bu leer?',fr:'As-tu un projet clair ?'},
@@ -136,7 +136,7 @@ export const wolofA2Lessons = {
    {type:'text',question:'Complétez « demain matin ».',prompt:'___',accepted:['suba'],solution:'suba',explanation:'Suba signifie demain matin.'},
    {type:'choice',question:'Que signifie man naa ?',options:['Je peux','Je veux','Je pars'],accepted:['Je peux'],explanation:'Man naa exprime la capacité.'}
   ]},
-  5:{title:'Ndox ak aar àddina',setting:'Discussion sur l’environnement et les déchets',dialogue:[
+  5:{title:'Ndox ak aar àddina', setting:'Discussion sur l’environnement et les déchets', culture:"La gestion de l’eau et la protection du littoral sont des enjeux importants au Sénégal, notamment face à l’érosion côtière et aux épisodes de sécheresse.",dialogue:[
    {speaker:'Awa',original:'Ci dëkk bi, mbalit yi bari nañu ci yoon yi.',latin:'Ci dëkk bi, mbalit yi bari nañu ci yoon yi.',fr:'En ville, il y a beaucoup de déchets dans les rues.'},
    {speaker:'Moussa',original:'Waaw, te ndox mi itam dafa metti ci jamono jii.',latin:'Waaw, te ndox mi itam dafa metti ci jamono jii.',fr:'Oui, et l’eau pose aussi problème en ce moment.'},
    {speaker:'Awa',original:'Lan lañu man a def ngir aar àddina?',latin:'Lan lañu man a def ngir aar àddina?',fr:'Que pouvons-nous faire pour protéger la planète ?'},
