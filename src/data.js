@@ -7403,8 +7403,7 @@ export const lessonContent = {
          }
        ]
      }
-   }
-
+   },
    B1: {
      "1": {
        "title": "Défendre une idée en réunion",
