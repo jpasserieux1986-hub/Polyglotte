@@ -90,7 +90,7 @@ export const tigrinyaLessons = {
         {speaker:'ሚልካ',original:'ወለድኻ ኣበይ ይነብሩ?',latin:'Weledkha abey yənəbru?',fr:'Où vivent tes parents ?'},
         {speaker:'ዳዊት',original:'ኣብ ኣስመራ ይነብሩ።',latin:'Ab Asmara yənəbru.',fr:'Ils vivent à Asmara.'},
         {speaker:'ሚልካ',original:'ብብዙሕ ግዜ ትርእዮም ዲኻ?',latin:'Bəbəzuh gize tiriyom dikha?',fr:'Les vois-tu souvent ?'},
-        {speaker:'ዳዊት',original:'እወ፣ ኣብ ሰሙን ሓንሳብ እኸይድ እየ።',latin:'Ewe, ab semun hansab ekheyd eyе.',fr:'Oui, j’y vais une fois par semaine.'},
+        {speaker:'ዳዊት',original:'እወ፣ ኣብ ሰሙን ሓንሳብ እኸይድ እየ።',latin:'Ewe, ab semun hansab ekheyd eye.',fr:'Oui, j’y vais une fois par semaine.'},
         {speaker:'ሚልካ',original:'ጽቡቕ እዩ። ስድራ ኣገዳሲት እያ።',latin:'Tsebuk eyu. Sidra agedasit iya.',fr:'C’est bien. La famille est importante.'},
         {speaker:'ዳዊት',original:'እወ፣ ንስድራይ እፈትዋ።',latin:'Ewe, nəsidray efetwa.',fr:'Oui, j’aime ma famille.'}
       ],
