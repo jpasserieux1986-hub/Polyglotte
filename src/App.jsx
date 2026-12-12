@@ -29,6 +29,7 @@ import { georgianLessons } from './georgian';
 import { georgianA1Lessons } from './georgian-a1';
 import { pashtoLessons } from './pashto';
 import { pashtoA1Lessons } from './pashto-a1';
+import { tigrinyaLessons } from './tigrinya';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
@@ -42,6 +43,7 @@ lessonContent.albanian = { ...(lessonContent.albanian || {}), ...albanianLessons
 lessonContent.armenian = { ...(lessonContent.armenian || {}), ...armenianLessons, ...armenianA1Lessons };
 lessonContent.georgian = { ...(lessonContent.georgian || {}), ...georgianLessons, ...georgianA1Lessons };
 lessonContent.pashto = { ...(lessonContent.pashto || {}), ...pashtoLessons, ...pashtoA1Lessons };
+lessonContent.tigrinya = { ...(lessonContent.tigrinya || {}), ...tigrinyaLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
