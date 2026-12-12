@@ -11517,7 +11517,7 @@ export const lessonContent = {
       {
         "speaker": "מְתַכְנֵן",
         "original": "נִצְטָרֵךְ לְסַפֵּק צֵל לַמִּדְרָכוֹת, לִפְתֹּחַ מֶרְכְּזֵי קֵרוּר וּלְהַתְאִים אֶת שְׁעוֹת הַפְּעִילוּת.",
-        "latin": "Metakhnen. Nits'tarekh lesapek tsel la-mid rak hot, liftoakh merkazei kirur u-lehat'im et sha'ot ha-pe'ilut.",
+        "latin": "Metakhnen. Nits'tarekh lesapek tsel la-midrakhot, liftoakh merkazei kirur u-lehat'im et sha'ot ha-pe'ilut.",
         "fr": "Nous devrons ombrager les trottoirs, ouvrir des centres de rafraîchissement et adapter les horaires d’activité."
       },
       {
