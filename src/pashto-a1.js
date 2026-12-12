@@ -12,7 +12,7 @@ export const pashtoA1Lessons = {
         {speaker:'مسافر',original:'کرایه څومره ده؟',latin:'Karaya tsomra da?',fr:'Combien coûte le trajet ?'},
         {speaker:'لاروی',original:'شل افغانۍ.',latin:'Shal afghani.',fr:'Vingt afghanis.'},
         {speaker:'مسافر',original:'ډېره مننه. په کوم تمځای کې ښکته شم؟',latin:'Dera manana. Pa kum tamdzay ke kkhata sham?',fr:'Merci beaucoup. À quel arrêt dois-je descendre ?'},
-        {speaker:'لاروی',original:'په وروستي تمځای کې ښکته شئ.',latin:'Pa wroستي tamdzay ke kkhata shay.',fr:'Descendez au dernier arrêt.'}
+        {speaker:'لاروی',original:'په وروستي تمځای کې ښکته شئ.',latin:'Pa wrosti tamdzay ke kkhata shay.',fr:'Descendez au dernier arrêt.'}
       ],
       grammar:[
         {title:'Demander un moyen de transport avec کوم بس',example:'کوم بس ځي؟',explanation:'کوم signifie quel. Il précède le nom : کوم بس, quel bus.'},
@@ -31,7 +31,7 @@ export const pashtoA1Lessons = {
         {term:'وخت',latin:'wakht',meaning:'le temps',kind:'Nom masculin'},
         {term:'کرایه',latin:'karaya',meaning:'le tarif, le prix du trajet',kind:'Nom féminin'},
         {term:'ښکته کېدل',latin:'kkhata kedal',meaning:'descendre',kind:'Verbe'},
-        {term:'وروستی',latin:'wroستی',meaning:'dernier',kind:'Adjectif'}
+        {term:'وروستی',latin:'wrosti',meaning:'dernier',kind:'Adjectif'}
       ],
       exercises:[
         {type:'choice',question:'Quel mot signifie « l’arrêt de bus » ?',options:['تمځای','کرایه','مرکز'],accepted:['تمځای'],explanation:'تمځای signifie arrêt.'},
@@ -52,7 +52,7 @@ export const pashtoA1Lessons = {
         {speaker:'فریده',original:'له کار وروسته څه کوې؟',latin:'La kar wrusta tsa kawe?',fr:'Que fais-tu après le travail ?'},
         {speaker:'نعیم',original:'کله کتاب لولم او کله ورزش کوم.',latin:'Kala kitab lowlam aw kala warzish kawom.',fr:'Parfois je lis un livre et parfois je fais du sport.'},
         {speaker:'فریده',original:'ته ډېر بوخت یې!',latin:'Ta der bokht ye!',fr:'Tu es très occupé !'},
-        {speaker:'نعیم',original:'هو، خو هڅه کوم د کورنۍ لپاره هم وخت پیدا کړم.',latin:'Ho, kho hatsه kawom da koranay lapara ham wakht peda kram.',fr:'Oui, mais j’essaie aussi de trouver du temps pour ma famille.'}
+        {speaker:'نعیم',original:'هو، خو هڅه کوم د کورنۍ لپاره هم وخت پیدا کړم.',latin:'Ho, kho hatsa kawom da koranay lapara ham wakht peda kram.',fr:'Oui, mais j’essaie aussi de trouver du temps pour ma famille.'}
       ],
       grammar:[
         {title:'Exprimer une fréquence avec هره ورځ',example:'هره ورځ کار ته ځې؟',explanation:'هره ورځ signifie chaque jour. هره s’accorde avec ورځ, féminin.'},
@@ -166,7 +166,7 @@ export const pashtoA1Lessons = {
         {speaker:'سارا',original:'د اونۍ په پای کې چیرته ځې؟',latin:'Da onay pa pay ke cherta dzay?',fr:'Où vas-tu ce week-end ?'},
         {speaker:'حامد',original:'له کورنۍ سره پنجشېر ته ځم.',latin:'La koranay sara Panjshir ta dzam.',fr:'Je vais au Panchir avec ma famille.'},
         {speaker:'سارا',original:'هلته څو ورځې پاتې کېږئ؟',latin:'Halta tso wradze pate kegay?',fr:'Combien de jours restez-vous là-bas ?'},
-        {speaker:'حامد',original:'درې ورځې. غواړو غرونه او سیند وګورو.',latin:'Dre wradze. Ghwaru gharuna aw sind wogورو.',fr:'Trois jours. Nous voulons voir les montagnes et la rivière.'},
+        {speaker:'حامد',original:'درې ورځې. غواړو غرونه او سیند وګورو.',latin:'Dre wradze. Ghwaru gharuna aw sind wogoru.',fr:'Trois jours. Nous voulons voir les montagnes et la rivière.'},
         {speaker:'سارا',original:'هلته هوا څنګه وي؟',latin:'Halta hawa tsanga wi?',fr:'Quel temps fait-il là-bas ?'},
         {speaker:'حامد',original:'د ورځې ګرمه وي، خو د شپې سړه وي.',latin:'Da wrazay garma wi, kho da shpay sra wi.',fr:'Il fait chaud le jour, mais froid la nuit.'},
         {speaker:'سارا',original:'نو ګرمې جامې هم درسره یوسئ.',latin:'No garme jame ham darsara yosay.',fr:'Alors emportez aussi des vêtements chauds.'},
