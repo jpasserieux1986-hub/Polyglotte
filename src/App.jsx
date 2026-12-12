@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { languages, resources, lessonContent } from './data';
+import { darijaB1Lessons } from './darija-b1';
 import { farsiLessons } from './farsi';
 import { greekLessons } from './greek';
 import { greekA1Lessons } from './greek-a1';
@@ -61,6 +62,7 @@ lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, .
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseA1Lessons };
+lessonContent.darija = { ...(lessonContent.darija || {}), ...darijaB1Lessons };
 lessonContent.farsi = { ...(lessonContent.farsi || {}), ...farsiLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
