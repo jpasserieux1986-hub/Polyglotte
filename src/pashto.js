@@ -12,7 +12,7 @@ export const pashtoLessons = {
         {speaker:'مریم',original:'زما نوم مریم دی.',latin:'Zma num Maryam de.',fr:'Je m’appelle Maryam.'},
         {speaker:'پاول',original:'ته د کوم ځای یې؟',latin:'Ta da kum zay ye?',fr:'D’où viens-tu ?'},
         {speaker:'مریم',original:'زه د افغانستان یم، د کابل.',latin:'Za da Afghanistan yam, da Kabul.',fr:'Je viens d’Afghanistan, de Kaboul.'},
-        {speaker:'پاول',original:'له تا سره په پېژندلو خوښ شوم.',latin:'La ta sara pa pezhندلو khosh shum.',fr:'Enchanté de faire ta connaissance.'}
+        {speaker:'پاول',original:'له تا سره په پېژندلو خوښ شوم.',latin:'La ta sara pa pezhandalo khosh shum.',fr:'Enchanté de faire ta connaissance.'}
       ],
       grammar:[
         {title:'Saluer avec سلام',example:'سلام!',explanation:'سلام est la salutation courante « bonjour / salut ».'},
@@ -51,7 +51,7 @@ export const pashtoLessons = {
         {speaker:'پېرودونکی',original:'نه، یوازې چای.',latin:'Na, yawaze chay.',fr:'Non, seulement du thé.'},
         {speaker:'ګارسون',original:'بل څه غواړئ؟',latin:'Bal tsa ghwaray?',fr:'Désirez-vous autre chose ?'},
         {speaker:'پېرودونکی',original:'نه، همدا بس دی.',latin:'Na, hamda bas de.',fr:'Non, c’est tout.'},
-        {speaker:'ګارسون',original:'پنځوس افغانۍ کېږي.',latin:'Pinzوس afghani kegi.',fr:'Cela fait cinquante afghanis.'},
+        {speaker:'ګارسون',original:'پنځوس افغانۍ کېږي.',latin:'Pinzos afghani kegi.',fr:'Cela fait cinquante afghanis.'},
         {speaker:'پېرودونکی',original:'دا واخلئ. ډېره مننه.',latin:'Da wakhlay. Dera manana.',fr:'Tenez. Merci beaucoup.'}
       ],
       grammar:[
@@ -86,7 +86,7 @@ export const pashtoLessons = {
         {speaker:'احمد',original:'ستا کورنۍ لویه ده؟',latin:'Sta koranay loya da?',fr:'Ta famille est-elle grande ?'},
         {speaker:'لیلا',original:'نه، موږ پنځه کسان یو.',latin:'Na, mung pinza kasan yu.',fr:'Non, nous sommes cinq.'},
         {speaker:'احمد',original:'څو وروڼه او خویندې لرې؟',latin:'Tso wruna aw khwende lरे?',fr:'Combien as-tu de frères et sœurs ?'},
-        {speaker:'لیلا',original:'زه دوه وروڼه او یوه خور لرم.',latin:'Za dwa wruna aw yawa khor lرم.',fr:'J’ai deux frères et une sœur.'},
+        {speaker:'لیلا',original:'زه دوه وروڼه او یوه خور لرم.',latin:'Za dwa wruna aw yawa khor laram.',fr:'J’ai deux frères et une sœur.'},
         {speaker:'احمد',original:'ستا مور او پلار چېرته اوسېږي؟',latin:'Sta mor aw plar cherta osegi?',fr:'Où vivent tes parents ?'},
         {speaker:'لیلا',original:'هغوی په هرات کې اوسېږي.',latin:'Haghoy pa Herat ke osegi.',fr:'Ils vivent à Hérat.'},
         {speaker:'احمد',original:'ته څو ځله هغوی وینې؟',latin:'Ta tso zala haghoy wine?',fr:'À quelle fréquence les vois-tu ?'},
@@ -124,10 +124,10 @@ export const pashtoLessons = {
       title:'په هوټل کې', setting:'Demander une chambre à la réception',
       dialogue:[
         {speaker:'مېلمه',original:'سلام، یوه خالي کوټه لرئ؟',latin:'Salam, yawa khali kota laray?',fr:'Bonjour, avez-vous une chambre libre ?'},
-        {speaker:'کارکوونکی',original:'هو، د دوو کسانو لپاره یوه کوټه لرو.',latin:'Ho, da dwo kasano lapara yawa kota lرو.',fr:'Oui, nous avons une chambre pour deux personnes.'},
+        {speaker:'کارکوونکی',original:'هو، د دوو کسانو لپاره یوه کوټه لرو.',latin:'Ho, da dwo kasano lapara yawa kota laru.',fr:'Oui, nous avons une chambre pour deux personnes.'},
         {speaker:'مېلمه',original:'د یوې شپې بیه څومره ده؟',latin:'Da yowe shpe beya tsomra da?',fr:'Combien coûte une nuit ?'},
-        {speaker:'کارکوونکی',original:'درې زره افغانۍ، له سهارنۍ سره.',latin:'Dre zره afghani, la saharnay sara.',fr:'Trois mille afghanis, petit-déjeuner compris.'},
-        {speaker:'مېلمه',original:'په کوټه کې تشناب شته؟',latin:'Pa kota ke tashnab shته?',fr:'Y a-t-il une salle de bains dans la chambre ?'},
+        {speaker:'کارکوونکی',original:'درې زره افغانۍ، له سهارنۍ سره.',latin:'Dre zra afghani, la saharnay sara.',fr:'Trois mille afghanis, petit-déjeuner compris.'},
+        {speaker:'مېلمه',original:'په کوټه کې تشناب شته؟',latin:'Pa kota ke tashnab shte?',fr:'Y a-t-il une salle de bains dans la chambre ?'},
         {speaker:'کارکوونکی',original:'هو، او یو کوچنی بالکون هم لري.',latin:'Ho, aw yaw kochnay balkun ham lari.',fr:'Oui, et elle a aussi un petit balcon.'},
         {speaker:'مېلمه',original:'زه په کارت پیسې ورکولی شم؟',latin:'Za pa kart pese warkawalay sham?',fr:'Puis-je payer par carte ?'},
         {speaker:'کارکوونکی',original:'هو، مهرباني وکړئ خپل پاسپورټ راکړئ.',latin:'Ho, mehrabani wakray khpal passport rakray.',fr:'Oui, veuillez me donner votre passeport.'},
