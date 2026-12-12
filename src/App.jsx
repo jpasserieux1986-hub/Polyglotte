@@ -42,6 +42,7 @@ import { dutchB2Lessons } from './dutch-b2';
 import { germanB1Lessons } from './german-b1';
 import { germanB2Lessons } from './german-b2';
 import { masriB1Lessons } from './masri-b1';
+import { hebrewA2Lessons } from './hebrew-a2';
 
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
 lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
@@ -61,6 +62,7 @@ lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseLessons
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.german = { ...(lessonContent.german || {}), ...germanB1Lessons, ...germanB2Lessons };
 lessonContent.masri = { ...(lessonContent.masri || {}), ...masriB1Lessons };
+lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA2Lessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
