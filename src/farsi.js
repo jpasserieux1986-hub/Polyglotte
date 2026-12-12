@@ -5,7 +5,7 @@ export const farsiLessons = {
    setting:'یک کافه در تهران',
    dialogue:[
     {speaker:'مشتری',original:'سلام، خسته نباشید.',latin:'Salâm, khaste nabâshid.',fr:'Bonjour. (Formule de politesse adressée à quelqu’un qui travaille.)'},
-    {speaker:'فروشنده',original:'سلام، خوش آمدید. بفرمایید.',latin:'Salâm, khosh âm adelante. Befarmâyid.',fr:'Bonjour, bienvenue. Je vous en prie.'},
+    {speaker:'فروشنده',original:'سلام، خوش آمدید. بفرمایید.',latin:'Salâm, khosh âm did. Befarmâyid.',fr:'Bonjour, bienvenue. Je vous en prie.'},
     {speaker:'مشتری',original:'یک چای لطفاً.',latin:'Yek chây lotfan.',fr:'Un thé, s’il vous plaît.'},
     {speaker:'فروشنده',original:'چای سیاه یا سبز؟',latin:'Chây-e siyâh yâ sabz?',fr:'Thé noir ou vert ?'},
     {speaker:'مشتری',original:'چای سیاه، ممنون.',latin:'Chây-e siyâh, mamnun.',fr:'Thé noir, merci.'},
@@ -13,7 +13,7 @@ export const farsiLessons = {
     {speaker:'مشتری',original:'نه، بدون قند.',latin:'Na, bedun-e qand.',fr:'Non, sans sucre.'},
     {speaker:'فروشنده',original:'چیز دیگری می‌خواهید؟',latin:'Chiz-e digari mikhâhid?',fr:'Désirez-vous autre chose ?'},
     {speaker:'مشتری',original:'نه، همین کافی است.',latin:'Na, hamin kâfi ast.',fr:'Non, cela suffit.'},
-    {speaker:'فروشنده',original:'بفرمایید، نوش جان.',latin:'Befarmâyid, نوش jân.',fr:'Voici. Bonne dégustation !'}
+    {speaker:'فروشنده',original:'بفرمایید، نوش جان.',latin:'Befarmâyid, nush-e jân.',fr:'Voici. Bonne dégustation !'}
    ],
    grammar:[
     {title:'Le mot سلام pour saluer',example:'سلام',explanation:'Salâm signifie « bonjour » ou « salut ». Il est courant dans les situations formelles comme informelles.'},
@@ -96,7 +96,7 @@ export const farsiLessons = {
     {speaker:'مهمان',original:'دقیقاً. آیا صبحانه در قیمت اتاق حساب شده است؟',latin:'Daqiqan. Âyâ sobhâne dar gheymat-e otâq hesâb shode ast?',fr:'Exactement. Le petit-déjeuner est-il compris dans le prix de la chambre ?'},
     {speaker:'پذیرش',original:'بله، صبحانه از ساعت هفت تا ده سرو می‌شود.',latin:'Bale, sobhâne az sâat-e haft tâ dah serv mishavad.',fr:'Oui, le petit-déjeuner est servi de sept heures à dix heures.'},
     {speaker:'مهمان',original:'عالی است. امکان دارد اتاقی در طبقه بالاتر داشته باشیم؟',latin:'Âli ast. Emkân dârad otâqi dar tabaqe-ye bâlâtar dâshte bâshim?',fr:'Parfait. Serait-il possible d’avoir une chambre à un étage plus élevé ?'},
-    {speaker:'پذیرش',original:'البته، اگر اتاق آماده باشد، با کمال میل.',latin:'Albत्तé, agar otâq âmâde bâshad, bâ kamâl-e میل.',fr:'Bien sûr, si une chambre est prête, ce sera avec plaisir.'},
+    {speaker:'پذیرش',original:'البته، اگر اتاق آماده باشد، با کمال میل.',latin:'Albatte, agar otâq âmâde bâshad, bâ kamâl-e میل.',fr:'Bien sûr, si une chambre est prête, ce sera avec plaisir.'},
     {speaker:'مهمان',original:'ممنون. ساعت تحویل اتاق چه زمانی است؟',latin:'Mamnun. Sâat-e tahvil-e otâq che zamâni ast?',fr:'Merci. À quelle heure peut-on prendre possession de la chambre ?'},
     {speaker:'پذیرش',original:'از ساعت دو بعدازظهر. تا آن زمان می‌توانید چمدان‌هایتان را اینجا بگذارید.',latin:'Az sâat-e do ba’d-az-zohr. Tâ ân zamân mitavânid chamadân-hâyetân râ injâ bogzârid.',fr:'À partir de quatorze heures. D’ici là, vous pouvez laisser vos valises ici.'}
    ],
