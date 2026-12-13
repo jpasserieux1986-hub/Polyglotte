@@ -124,18 +124,17 @@ export default function App(){
  const matchingVerbs=useMemo(()=>{
    const query=normalize(verbSearch);
    if(!query)return [];
-   // Match both French headwords and all Darija forms/transliterations in the entry.
-   // The vowel-insensitive pass accepts common spelling variants such as kayn3s/kayne3s and n3s/n3es.
-   const compact=value=>normalize(value).replace(/[\\s\\-_'’]/g,'');
-   const flexible=value=>compact(value).replace(/[aeiou]/g,'');
+   const compact=value=>normalize(value).replace(/[\\s\\-_'’.,;:!?()[\\]{}]/g,'');
+   const flexible=value=>compact(value).replace(/e/g,'');
    const queryCompact=compact(query);
    const queryFlexible=flexible(query);
    return darijaVerbs.filter(item=>{
-     const searchable=normalize([item.verb,item.answer,item.extra].filter(Boolean).join(' '));
-     const searchableCompact=compact(searchable);
-     return searchable.includes(query) ||
-       (queryCompact.length>=2 && searchableCompact.includes(queryCompact)) ||
-       (queryFlexible.length>=2 && flexible(searchable).includes(queryFlexible));
+     const darijaText=normalize([item.answer,item.extra].filter(Boolean).join(' '));
+     const darijaTokens=darijaText.split(/[\\s/;,()]+/).map(compact).filter(Boolean);
+     return normalize(item.verb).includes(query) ||
+       darijaText.includes(query) ||
+       (queryCompact.length>=2 && darijaTokens.includes(queryCompact)) ||
+       (queryFlexible.length>=2 && darijaTokens.some(token=>flexible(token)===queryFlexible));
    });
  },[verbSearch]);
  const totalLevels=languages.reduce((n,l)=>n+l.levels.length,0);
