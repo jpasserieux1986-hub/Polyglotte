@@ -457,7 +457,7 @@ export const russianA2Lessons = {
         {
           "speaker": "Продавец",
           "original": "Помидоры сегодня очень свежие.",
-          "latin": "Pomидory segodnya ochen' svezhiye.",
+          "latin": "Pomidory segodnya ochen' svezhiye.",
           "fr": "Les tomates sont très fraîches aujourd’hui."
         },
         {
@@ -619,7 +619,7 @@ export const russianA2Lessons = {
         {
           "speaker": "Пассажир",
           "original": "Извините, этот поезд идёт до Нижнего Новгорода?",
-          "latin": "Izвините, etot poyezd idyot do Nizhnego Novgoroda?",
+          "latin": "Izvinite, etot poyezd idyot do Nizhnego Novgoroda?",
           "fr": "Excusez-moi, ce train va-t-il jusqu’à Nijni Novgorod ?"
         },
         {
@@ -643,7 +643,7 @@ export const russianA2Lessons = {
         {
           "speaker": "Пассажир",
           "original": "У меня билет на верхнее место. Можно поменять его?",
-          "latin": "U menya bilet na verkhнее mesto. Mozhno pomenyat' ego?",
+          "latin": "U menya bilet na verkhneye mesto. Mozhno pomenyat' ego?",
           "fr": "J’ai un billet pour une couchette du haut. Puis-je le changer ?"
         },
         {
@@ -725,7 +725,7 @@ export const russianA2Lessons = {
         },
         {
           "term": "верхнее место",
-          "latin": "verkhnее mesto",
+          "latin": "verkhneye mesto",
           "meaning": "place du haut",
           "kind": "Expression nominale"
         },
