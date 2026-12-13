@@ -721,7 +721,7 @@ export const lessonContent = {
         "speaker": "Youssef",
         "original": "إِلَا بْغِيتِي، نْقْدَرْ نْوَرِّيكْ شْوِيَّة دْالمَدِينَة.",
         "latin": "Ila bghiti, nqder nwerrik shwiya d-l-mdina.",
-        "fr": "Si tu veux, je peux te faire découvrir un peu la ville."
+        "fr": "Si tu veux, je peux te montrer un peu la ville."
       }
     ],
     "grammar": [
