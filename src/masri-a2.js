@@ -618,61 +618,61 @@ export const masriA2Lessons = {
       "dialogue": [
         {
           "speaker": "المسافر",
-          "original": "عايز تذكرة للإسكندرية بكرة الصبح.",
+          "original": "عَايِز تَذْكَرَة لِلإِسْكَنْدَرِيَّة بُكْرَه الصُّبْح.",
           "latin": "ʿĀyez tazkara lil-Iskandariyya bokra iṣ-ṣobḥ.",
           "fr": "Je voudrais un billet pour Alexandrie demain matin."
         },
         {
           "speaker": "الموظف",
-          "original": "رايح الساعة كام؟",
+          "original": "رَايِح السَّاعَة كَام؟",
           "latin": "Rāyeḥ is-sāʿa kām?",
           "fr": "Vous partez à quelle heure ?"
         },
         {
           "speaker": "المسافر",
-          "original": "حوالي الساعة تسعة.",
+          "original": "حَوَالَي السَّاعَة تِسْعَة.",
           "latin": "Ḥawāli is-sāʿa tisʿa.",
           "fr": "Vers neuf heures."
         },
         {
           "speaker": "الموظف",
-          "original": "فيه قطر الساعة تسعة وربع.",
+          "original": "فِيه قُطْر السَّاعَة تِسْعَة وَرُبْع.",
           "latin": "Fīh ʾoṭor is-sāʿa tisʿa wi-robʿ.",
           "fr": "Il y a un train à neuf heures et quart."
         },
         {
           "speaker": "المسافر",
-          "original": "التذكرة بكام؟",
+          "original": "التَّذْكَرَة بِكَام؟",
           "latin": "It-tazkara bikām?",
           "fr": "Combien coûte le billet ?"
         },
         {
           "speaker": "الموظف",
-          "original": "الدرجة التانية بمية وعشرين جنيه.",
+          "original": "الدَّرَجَة التَّانْيَة بِمِيَّة وَعِشْرِين جُنَيْه.",
           "latin": "Id-daraga it-tānya bimiya wi-ʿishrīn ginēh.",
           "fr": "La deuxième classe coûte cent vingt livres."
         },
         {
           "speaker": "المسافر",
-          "original": "فيه كرسي جنب الشباك؟",
+          "original": "فِيه كُرْسِي جَنْب الشُّبَّاك؟",
           "latin": "Fīh kursi gamb ish-shubbāk?",
           "fr": "Y a-t-il une place près de la fenêtre ?"
         },
         {
           "speaker": "الموظف",
-          "original": "أيوه، تحب أحجزهولك؟",
+          "original": "أَيُوه، تُحِبّ أَحْجِزْهُولَك؟",
           "latin": "Aywa, tiḥibb aḥgezholak?",
           "fr": "Oui, voulez-vous que je vous la réserve ?"
         },
         {
           "speaker": "المسافر",
-          "original": "أيوه، ممكن أدفع بالكارت؟",
+          "original": "أَيُوه، مُمْكِن أَدْفَع بِالكَارْت؟",
           "latin": "Aywa, mumkin adfaʿ bil-kārt?",
           "fr": "Oui, puis-je payer par carte ?"
         },
         {
           "speaker": "الموظف",
-          "original": "طبعًا، اتفضل التذكرة.",
+          "original": "طَبْعًا، اِتْفَضَّل التَّذْكَرَة.",
           "latin": "Ṭabʿan, itfaḍḍal it-tazkara.",
           "fr": "Bien sûr, voici votre billet."
         }
@@ -822,61 +822,61 @@ export const masriA2Lessons = {
       "dialogue": [
         {
           "speaker": "مريم",
-          "original": "إنت فاضي يوم الجمعة؟",
+          "original": "إِنْتَ فَاضِي يَوْم الجُمْعَة؟",
           "latin": "Enta fāḍi yōm il-gomʿa?",
           "fr": "Tu es libre vendredi ?"
         },
         {
           "speaker": "أحمد",
-          "original": "غالبًا آه، ليه؟",
+          "original": "غَالِبًا آه، لِيه؟",
           "latin": "Ghāliban āh, leh?",
           "fr": "Probablement oui, pourquoi ?"
         },
         {
           "speaker": "مريم",
-          "original": "إيه رأيك نروح السينما؟",
+          "original": "إِيه رَأْيَك نِرُوح السِّينِمَا؟",
           "latin": "Ēh raʾyak nirūḥ is-sinima?",
           "fr": "Que dirais-tu d’aller au cinéma ?"
         },
         {
           "speaker": "أحمد",
-          "original": "فكرة حلوة، الساعة كام؟",
+          "original": "فِكْرَة حِلْوَة، السَّاعَة كَام؟",
           "latin": "Fikra ḥelwa, is-sāʿa kām?",
           "fr": "Bonne idée, à quelle heure ?"
         },
         {
           "speaker": "مريم",
-          "original": "الفيلم بيبدأ الساعة سبعة.",
+          "original": "الفِيلْم بِيِبْدَأ السَّاعَة سَبْعَة.",
           "latin": "Il-film biyibdaʾ is-sāʿa sabʿa.",
           "fr": "Le film commence à sept heures."
         },
         {
           "speaker": "أحمد",
-          "original": "نتقابل قدام السينما الساعة ستة ونص؟",
+          "original": "نِتْقَابِل قُدَّام السِّينِمَا السَّاعَة سِتَّة وَنُصّ؟",
           "latin": "Nitʾābil ʾoddām is-sinima is-sāʿa sitta wi-noṣṣ?",
           "fr": "On se retrouve devant le cinéma à six heures et demie ?"
         },
         {
           "speaker": "مريم",
-          "original": "مناسب، بس ممكن أتأخر شوية.",
+          "original": "مُنَاسِب، بَسّ مُمْكِن أَتْأَخَّر شُوَيَّة.",
           "latin": "Munāsib, bass mumkin atʾakhkhar shwayya.",
           "fr": "Ça me va, mais je peux avoir un peu de retard."
         },
         {
           "speaker": "أحمد",
-          "original": "ولا يهمك، ابعتيلي رسالة لما توصلي.",
+          "original": "وَلَا يِهِمَّك، اِبْعَتِيلِي رِسَالَة لَمَّا تِوْصَلِي.",
           "latin": "Wala yhemmik, ibʿatili risāla lamma tewṣali.",
           "fr": "Pas de souci, envoie-moi un message quand tu arrives."
         },
         {
           "speaker": "مريم",
-          "original": "تمام، هكلمك يوم الجمعة.",
+          "original": "تَمَام، هَكَلِّمَك يَوْم الجُمْعَة.",
           "latin": "Tamām, hakallimak yōm il-gomʿa.",
           "fr": "D’accord, je t’appellerai vendredi."
         },
         {
           "speaker": "أحمد",
-          "original": "مستنيكي، أشوفك قريب.",
+          "original": "مُسْتَنِّيكِي، أَشُوفِك قَرِيب.",
           "latin": "Mistannīk, ashūfik ʾorayyib.",
           "fr": "Je t’attends, à bientôt."
         }
