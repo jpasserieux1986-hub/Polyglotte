@@ -128,7 +128,7 @@ export default function App(){
    const flexible=value=>compact(value).replace(/e/g,'');
    const queryCompact=compact(query);
    const queryFlexible=flexible(query);
-   return darijaVerbs.filter(item=>{
+   const matches=darijaVerbs.filter(item=>{
      const darijaText=normalize([item.answer,item.extra].filter(Boolean).join(' '));
      const darijaTokens=darijaText.split(/[\\s/;,()]+/).map(compact).filter(Boolean);
      return normalize(item.verb).includes(query) ||
@@ -136,6 +136,14 @@ export default function App(){
        (queryCompact.length>=2 && darijaTokens.includes(queryCompact)) ||
        (queryFlexible.length>=2 && darijaTokens.some(token=>flexible(token)===queryFlexible));
    });
+   const exactFrench=matches.filter(item=>normalize(item.verb)===query);
+   if(exactFrench.length)return exactFrench;
+   const conjugationMatches=matches.filter(item=>/^Présent\\s*:/im.test(item.answer) && (
+     normalize(item.answer).includes(query) ||
+     compact(item.answer).includes(queryCompact) ||
+     flexible(item.answer).includes(queryFlexible)
+   ));
+   return conjugationMatches.length?conjugationMatches:matches;
  },[verbSearch]);
  const totalLevels=languages.reduce((n,l)=>n+l.levels.length,0);
  const resetExercises=()=>{setAnswers(['','','','']);setSubmitted(false)};
