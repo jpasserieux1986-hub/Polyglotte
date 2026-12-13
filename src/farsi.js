@@ -19,7 +19,8 @@ export const farsiLessons = {
     {title:'Le mot سلام pour saluer',example:'سلام',explanation:'Salâm signifie « bonjour » ou « salut ». Il est courant dans les situations formelles comme informelles.'},
     {title:'La formule خسته نباشید',example:'خسته نباشید',explanation:'Littéralement « ne soyez pas fatigué », cette formule reconnaît le travail de la personne et s’emploie très fréquemment dans les commerces.'},
     {title:'Demander avec لطفاً',example:'یک چای لطفاً',explanation:'Lotfan signifie « s’il vous plaît ». Il peut être placé à la fin d’une demande courte.'},
-    {title:'La négation avec نه',example:'نه، بدون قند',explanation:'Na signifie « non ». Bedun-e signifie « sans » et se construit avec le nom qui suit.'}
+    {title:'La négation avec نه',example:'نه، بدون قند',explanation:'Na signifie « non ». Bedun-e signifie « sans » et se construit avec le nom qui suit.'},
+    {title:'Employer همین pour désigner précisément',example:'نه، همین کافی است.',explanation:'Hamin signifie « cela même ». Il sert à confirmer que ce qui est proposé suffit, sans demander autre chose.'}
    ],
    vocabulary:[
     {term:'سلام',latin:'salâm',meaning:'bonjour, salut',kind:'Salutation'},
