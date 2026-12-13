@@ -5,14 +5,17 @@ import { germanB1Lessons } from './german-b1';
 import { germanB2Lessons } from './german-b2';
 import { greekLessons } from './greek';
 import { masriB1Lessons } from './masri-b1';
+import { masriA2Lessons } from './masri-a2';
 import { masriB2Lessons } from './masri-b2';
 import { greekA1Lessons } from './greek-a1';
 import { greekB1Lessons } from './greek-b1';
 import { greekB2Lessons } from './greek-b2';
 import { japaneseLessons } from './japanese';
 import { japaneseA1Lessons } from './japanese-a1';
+import { japaneseA2Lessons } from './japanese-a2';
 import { russianLessons } from './russian';
 import { russianA1Lessons } from './russian-a1';
+import { russianA2Lessons } from './russian-a2';
 import { wolofLessons } from './wolof';
 import { wolofA1Lessons } from './wolof-a1';
 import { wolofA2Lessons } from './wolof-a2';
@@ -55,10 +58,10 @@ import { farsiLessons } from './farsi';
 
 lessonContent.darija = { ...(lessonContent.darija || {}), ...darijaB1Lessons };
 lessonContent.german = { ...(lessonContent.german || {}), ...germanB1Lessons, ...germanB2Lessons };
-lessonContent.masri = { ...(lessonContent.masri || {}), ...masriB1Lessons, ...masriB2Lessons };
+lessonContent.masri = { ...(lessonContent.masri || {}), ...masriA2Lessons, ...masriB1Lessons, ...masriB2Lessons };
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
-lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
-lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons };
+lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons, ...japaneseA2Lessons };
+lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons, ...russianA2Lessons };
 lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons, ...wolofA1Lessons, ...wolofA2Lessons };
 lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons, ...swahiliA1Lessons, ...swahiliA2Lessons };
 lessonContent.portuguese = { ...(lessonContent.portuguese || {}), ...portugueseLessons, ...portugueseB1Lessons, ...portugueseB2Lessons, ...portugueseC1Lessons };
@@ -140,7 +143,7 @@ export default function App(){
  return <div className="app-shell">
   <header className="topbar">
    <a className="brand" href="#" onClick={e=>e.preventDefault()}><span className="brand-mark">✦</span><span>POLYGLOTTE<small>LES LANGUES EN VOYAGE</small></span></a>
-   <div className="top-actions">{resources.map(r=><a key={r.label} href={r.url} target="_blank" rel="noreferrer">{r.label}<span>↗</span></a>)}</div>
+   <div className="top-actions">{resources.filter(r=>r.label==='I Love Languages').map(r=><a key={r.label} href={r.url} target="_blank" rel="noreferrer">{r.label}<span>↗</span></a>)}</div>
    <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Ouvrir le menu" aria-expanded={mobileOpen}>☰</button>
   </header>
   <section className="translation-bar" aria-label="Barre de traduction"><div className="translation-bar-heading"><span>TRADUCTEUR</span><span className={'connection-status '+(isOnline?'online':'offline')}><i/> {isOnline?'EN LIGNE':'HORS CONNEXION'}</span></div><form className="translation-form" onSubmit={openTranslation}><input className="translation-input" aria-label="Texte à traduire" value={translateText} onChange={e=>setTranslateText(e.target.value)} placeholder="Écrivez un mot ou une phrase à traduire…"/><label className="translation-select-wrap"><span>DE</span><select aria-label="Langue source" value={translateSource} onChange={e=>setTranslateSource(e.target.value)}><option value="auto">Détection auto.</option><option value="fr">Français</option>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></label><span className="translation-arrow" aria-hidden="true">→</span><label className="translation-select-wrap"><span>VERS</span><select aria-label="Langue cible" value={translateTarget} onChange={e=>setTranslateTarget(e.target.value)}><option value="fr">Français</option>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></label><button className="translation-submit" type="submit" disabled={!translateText.trim()||!isOnline}>Google Traduction ↗</button></form>{!isOnline&&<p className="translation-offline-note">La traduction en ligne sera disponible dès le retour du réseau. Vos leçons restent accessibles.</p>}</section>
