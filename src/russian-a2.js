@@ -701,7 +701,7 @@ export const russianA2Lessons = {
         {
           "title": "Demander un quai avec с какой платформы",
           "example": "С какой платформы отправляется поезд?",
-          "explanation": "С est suivi de l’instrumental : платформа devient платформы dans cette question de provenance."
+          "explanation": "С est suivi du génitif pour indiquer le point de départ : платформа devient платформы dans cette question de provenance."
         }
       ],
       "vocabulary": [
