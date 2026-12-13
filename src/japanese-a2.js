@@ -987,7 +987,7 @@ export const japaneseA2Lessons = {
         {
           "type": "text",
           "question": "Complétez : « s’il fait beau »",
-          "prompt": "天気がよ ___ ば",
+          "prompt": "天気がよ___",
           "accepted": [
             "けれ"
           ],
