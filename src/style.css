@@ -150,3 +150,8 @@
 
 /* German and Italian: reduce only the original-language text by 2 pt */
 .dialogue-line-bilingual .original-line{font-size:calc(21px - 2pt)}
+
+
+/* Darija verb dictionary */
+.verb-dictionary>h3{margin-bottom:8px}.verb-search-label{display:block;margin:24px 0 8px;font-size:11px;font-weight:700;color:#477f89;letter-spacing:.5px}.verb-search-input{width:100%;max-width:620px;border:1px solid #cbdcd8;border-radius:10px;background:#fbfdfc;padding:14px 16px;font:inherit;font-size:14px;color:#25332f;outline:none}.verb-search-input:focus{border-color:#438f91;box-shadow:0 0 0 3px #438f9120}.verb-search-meta{margin:12px 0 18px;font-size:12px;color:#71827c}.verb-results{display:grid;gap:12px}.verb-result{border:1px solid #dce8e4;border-radius:12px;background:#fbfdfc;padding:16px 18px}.verb-result h4{margin:0 0 12px;color:#285b50;font:600 19px 'Playfair Display',serif;text-transform:lowercase}.verb-result-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.verb-result-columns>div:only-child{grid-column:1/-1}.verb-column-label{display:block;margin-bottom:6px;color:#718b8e;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase}.verb-result-columns p{margin:0;color:#35443e;font-size:13px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}.verb-no-results{padding:18px;border-radius:10px;background:#f3f7f5;color:#687a73;font-size:13px}
+@media(max-width:680px){.verb-result-columns{grid-template-columns:1fr;gap:12px}.verb-result{padding:14px}}
