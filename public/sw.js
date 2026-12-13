@@ -1,37 +1,7 @@
-const CACHE_NAME = 'polyglotte-offline-v1';
-const APP_SHELL = ['/', '/index.html'];
-
-self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
+const CACHE_NAME = 'polyglotte-offline-v2';
+const SHELL = ['/','/index.html'];
+self.addEventListener('install', event => {
+ event.waitUntil((async()=>{const cache=await caches.open(CACHE_NAME);await cache.addAll(SHELL);const response=await cache.match('/index.html');if(response){const html=await response.text();const assets=[...html.matchAll(/(?:src|href)="([^"]+\\.(?:js|css))"/g)].map(m=>m[1]).filter(x=>x.startsWith('/'));await Promise.all(assets.map(async asset=>{try{const r=await fetch(asset);if(r.ok)await cache.put(asset,r)}catch(e){console.warn('Préchargement hors ligne impossible :',asset)}}));}await self.skipWaiting();})());
 });
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith('polyglotte-') && key !== CACHE_NAME).map((key) => caches.delete(key)))).then(() => self.clients.claim()));
-});
-
-self.addEventListener('fetch', (event) => {
-  const request = event.request;
-  if (request.method !== 'GET') return;
-  const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
-
-  if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).then((response) => {
-      const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
-      return response;
-    }).catch(() => caches.match('/index.html').then((cached) => cached || caches.match('/'))));
-    return;
-  }
-
-  event.respondWith(caches.match(request).then((cached) => {
-    if (cached) return cached;
-    return fetch(request).then((response) => {
-      if (response && response.ok) {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-      }
-      return response;
-    });
-  }));
-});
+self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('polyglotte-')&&k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET')return;const url=new URL(req.url);if(url.origin!==self.location.origin)return;if(req.mode==='navigate'){event.respondWith(fetch(req).then(r=>{if(r.ok)caches.open(CACHE_NAME).then(c=>c.put('/index.html',r.clone()));return r}).catch(()=>caches.match('/index.html').then(r=>r||caches.match('/'))));return;}event.respondWith((async()=>{const cache=await caches.open(CACHE_NAME);const cached=await cache.match(url.pathname);if(cached)return cached;const r=await fetch(req);if(r.ok)await cache.put(url.pathname,r.clone());return r})());});
