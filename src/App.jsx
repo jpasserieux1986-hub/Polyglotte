@@ -1,26 +1,38 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { languages, resources, lessonContent } from './data';
+import { darijaB1Lessons } from './darija-b1';
+import { germanB1Lessons } from './german-b1';
+import { germanB2Lessons } from './german-b2';
 import { greekLessons } from './greek';
+import { masriB1Lessons } from './masri-b1';
+import { masriA2Lessons } from './masri-a2';
+import { masriB2Lessons } from './masri-b2';
 import { greekA1Lessons } from './greek-a1';
 import { greekB1Lessons } from './greek-b1';
 import { greekB2Lessons } from './greek-b2';
 import { japaneseLessons } from './japanese';
 import { japaneseA1Lessons } from './japanese-a1';
+import { japaneseA2Lessons } from './japanese-a2';
 import { russianLessons } from './russian';
 import { russianA1Lessons } from './russian-a1';
+import { russianA2Lessons } from './russian-a2';
 import { wolofLessons } from './wolof';
 import { wolofA1Lessons } from './wolof-a1';
+import { wolofA2Lessons } from './wolof-a2';
 import { swahiliLessons } from './swahili';
 import { swahiliA1Lessons } from './swahili-a1';
+import { swahiliA2Lessons } from './swahili-a2';
 import { portugueseLessons } from './portuguese';
 import { portugueseB1Lessons } from './portuguese-b1';
 import { portugueseB2Lessons } from './portuguese-b2';
+import { portugueseC1Lessons } from './portuguese-c1';
 import { italianLessons } from './italian';
 import { italianB1Lessons } from './italian-b1';
 import { italianB2Lessons } from './italian-b2';
 import { italianC1Lessons } from './italian-c1';
 import { romanianLessons } from './romanian';
 import { romanianA2Lessons } from './romanian-a2';
+import { romanianB1Lessons } from './romanian-b1';
 import { albanianLessons } from './albanian';
 import { albanianA1Lessons } from './albanian-a1';
 import { armenianLessons } from './armenian';
@@ -42,15 +54,19 @@ import { hebrewA2Lessons } from './hebrew-a2';
 import { hebrewB1Lessons } from './hebrew-b1';
 import { hebrewB2Lessons } from './hebrew-b2';
 import { sudaneseA1Lessons } from './sudanese-a1';
+import { farsiLessons } from './farsi';
 
+lessonContent.darija = { ...(lessonContent.darija || {}), ...darijaB1Lessons };
+lessonContent.german = { ...(lessonContent.german || {}), ...germanB1Lessons, ...germanB2Lessons };
+lessonContent.masri = { ...(lessonContent.masri || {}), ...masriA2Lessons, ...masriB1Lessons, ...masriB2Lessons };
 lessonContent.greek = { ...(lessonContent.greek || {}), ...greekA1Lessons, ...greekLessons, ...greekB1Lessons, ...greekB2Lessons };
-lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons };
-lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons };
-lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons, ...wolofA1Lessons };
-lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons, ...swahiliA1Lessons };
-lessonContent.portuguese = { ...(lessonContent.portuguese || {}), ...portugueseLessons, ...portugueseB1Lessons, ...portugueseB2Lessons };
+lessonContent.japanese = { ...(lessonContent.japanese || {}), ...japaneseLessons, ...japaneseA1Lessons, ...japaneseA2Lessons };
+lessonContent.russian = { ...(lessonContent.russian || {}), ...russianLessons, ...russianA1Lessons, ...russianA2Lessons };
+lessonContent.wolof = { ...(lessonContent.wolof || {}), ...wolofLessons, ...wolofA1Lessons, ...wolofA2Lessons };
+lessonContent.swahili = { ...(lessonContent.swahili || {}), ...swahiliLessons, ...swahiliA1Lessons, ...swahiliA2Lessons };
+lessonContent.portuguese = { ...(lessonContent.portuguese || {}), ...portugueseLessons, ...portugueseB1Lessons, ...portugueseB2Lessons, ...portugueseC1Lessons };
 lessonContent.italian = { ...(lessonContent.italian || {}), ...italianLessons, ...italianB1Lessons, ...italianB2Lessons, ...italianC1Lessons };
-lessonContent.romanian = { ...(lessonContent.romanian || {}), ...romanianLessons, ...romanianA2Lessons };
+lessonContent.romanian = { ...(lessonContent.romanian || {}), ...romanianLessons, ...romanianA2Lessons, ...romanianB1Lessons };
 lessonContent.albanian = { ...(lessonContent.albanian || {}), ...albanianLessons, ...albanianA1Lessons };
 lessonContent.armenian = { ...(lessonContent.armenian || {}), ...armenianLessons, ...armenianA1Lessons };
 lessonContent.georgian = { ...(lessonContent.georgian || {}), ...georgianLessons, ...georgianA1Lessons };
@@ -60,6 +76,7 @@ lessonContent.chinese = { ...(lessonContent.chinese || {}), ...chineseLessons, .
 lessonContent.dutch = { ...(lessonContent.dutch || {}), ...dutchLessons, ...dutchA2Lessons, ...dutchB1Lessons, ...dutchB2Lessons };
 lessonContent.hebrew = { ...(lessonContent.hebrew || {}), ...hebrewA1Lessons, ...hebrewA2Lessons, ...hebrewB1Lessons, ...hebrewB2Lessons };
 lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseA1Lessons };
+lessonContent.farsi = { ...(lessonContent.farsi || {}), ...farsiLessons };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -85,11 +102,11 @@ const languageVideoResources = {
 };
 const googleLanguageCodes = {
  albanian:'sq', german:'de', masri:'ar', sudanese:'ar', armenian:'hy',
- chinese:'zh-CN', darija:'ar', georgian:'ka', greek:'el', hebrew:'he',
+ chinese:'zh-CN', darija:'ar', farsi:'fa', georgian:'ka', greek:'el', hebrew:'he',
  italian:'it', japanese:'ja', dutch:'nl', pashto:'ps', portuguese:'pt-PT',
  romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', wolof:'wo'
 };
-const isArabicScript = (id) => ['darija','masri','sudanese','hebrew'].includes(id);
+const isArabicScript = (id) => ['darija','masri','sudanese','hebrew','farsi'].includes(id);
 const googleTranslateUrl = (languageId, phrase) =>
  'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(phrase)+'&op=translate';
 
@@ -115,7 +132,6 @@ export default function App(){
  const [lesson,setLesson]=useState(1);
  const [tab,setTab]=useState('dialogue');
  const [mobileOpen,setMobileOpen]=useState(false);
- const [darijaTranslatorOpen,setDarijaTranslatorOpen]=useState(false);
  const [answers,setAnswers]=useState(['','','','']);
  const [submitted,setSubmitted]=useState(false);
  const content=lessonContent[languageId]?.[level]?.[lesson];
@@ -127,7 +143,7 @@ export default function App(){
  return <div className="app-shell">
   <header className="topbar">
    <a className="brand" href="#" onClick={e=>e.preventDefault()}><span className="brand-mark">✦</span><span>POLYGLOTTE<small>LES LANGUES EN VOYAGE</small></span></a>
-   <div className="top-actions">{resources.map(r=><a key={r.label} href={r.url} target="_blank" rel="noreferrer">{r.label}<span>↗</span></a>)}</div>
+   <div className="top-actions">{resources.filter(r=>r.label==='I Love Languages').map(r=><a key={r.label} href={r.url} target="_blank" rel="noreferrer">{r.label}<span>↗</span></a>)}</div>
    <button className="mobile-toggle" onClick={()=>setMobileOpen(!mobileOpen)} aria-label="Ouvrir le menu" aria-expanded={mobileOpen}>☰</button>
   </header>
   <section className="translation-bar" aria-label="Barre de traduction"><div className="translation-bar-heading"><span>TRADUCTEUR</span><span className={'connection-status '+(isOnline?'online':'offline')}><i/> {isOnline?'EN LIGNE':'HORS CONNEXION'}</span></div><form className="translation-form" onSubmit={openTranslation}><input className="translation-input" aria-label="Texte à traduire" value={translateText} onChange={e=>setTranslateText(e.target.value)} placeholder="Écrivez un mot ou une phrase à traduire…"/><label className="translation-select-wrap"><span>DE</span><select aria-label="Langue source" value={translateSource} onChange={e=>setTranslateSource(e.target.value)}><option value="auto">Détection auto.</option><option value="fr">Français</option>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></label><span className="translation-arrow" aria-hidden="true">→</span><label className="translation-select-wrap"><span>VERS</span><select aria-label="Langue cible" value={translateTarget} onChange={e=>setTranslateTarget(e.target.value)}><option value="fr">Français</option>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select></label><button className="translation-submit" type="submit" disabled={!translateText.trim()||!isOnline}>Google Traduction ↗</button></form>{!isOnline&&<p className="translation-offline-note">La traduction en ligne sera disponible dès le retour du réseau. Vos leçons restent accessibles.</p>}</section>
@@ -147,17 +163,16 @@ export default function App(){
    </aside>
    <main className="content">
     <div className="breadcrumb">ACCUEIL <span>/</span> {language.name.toUpperCase()} <span>/</span> {level} <span>/</span> LEÇON {lesson}</div>
-    <div className="lesson-heading"><div><p className="eyebrow">{content?'IMMERSION · '+content.setting.toUpperCase():'VOTRE PROCHAINE ÉTAPE'}</p><h2>{content?content.title:language.name} <span>{level}</span></h2><p className="muted">Leçon {lesson} · Parcours {level}</p></div><div className="lesson-heading-actions">{languageId==='darija'&&<><a className="darija-translator-trigger" href="https://www.marocemoi.com/" target="_blank" rel="noreferrer">Maroc Émoi ↗</a><button className="darija-translator-trigger" onClick={()=>setDarijaTranslatorOpen(true)}>ترجمة · Traducteur Darija ↗</button></>}<div className="lesson-number">0{lesson}<small>/ 05</small></div></div></div>
+    <div className="lesson-heading"><div><p className="eyebrow">{content?'IMMERSION · '+content.setting.toUpperCase():'VOTRE PROCHAINE ÉTAPE'}</p><h2>{content?content.title:language.name} <span>{level}</span></h2><p className="muted">Leçon {lesson} · Parcours {level}</p></div><div className="lesson-heading-actions">{languageId==='darija'&&<><a className="darija-translator-trigger" href="https://www.marocemoi.com/" target="_blank" rel="noreferrer">Maroc Émoi ↗</a><a className="darija-translator-trigger" href="https://www.learnmoroccan.com/fr/translator" target="_blank" rel="noreferrer">ترجمة · Traducteur Darija ↗</a></>}<div className="lesson-number">0{lesson}<small>/ 05</small></div></div></div>
     {languageVideoResources[languageId]&&<div className="language-video-resource"><span>POUR ALLER PLUS LOIN</span><a href={languageVideoResources[languageId].url} target="_blank" rel="noreferrer">{languageVideoResources[languageId].label} <b>↗</b></a></div>}{languagePhrasebookResources[languageId]&&<div className="language-video-resource language-phrasebook-resource"><span>PHRASES UTILES</span><a href={languagePhrasebookResources[languageId].url} target="_blank" rel="noreferrer">{languagePhrasebookResources[languageId].label} <b>↗</b></a></div>}
     <nav className="tabs" aria-label="Rubriques de la leçon">{[['dialogue','Dialogue'],['grammar','Grammaire'],['vocabulary','Vocabulaire'],['exercise','Exercices']].map(([id,label])=><button key={id} className={tab===id?'active':''} onClick={()=>setTab(id)} aria-current={tab===id?'page':undefined}>{label}</button>)}</nav>
-    {tab==='dialogue'&&<section className="paper"><div className="section-kicker">01 — IMMERSION</div><h3>{content?'Une rencontre à l’accueil':'Le dialogue du jour'}</h3>{content?<div className="dialogue-list">{content.dialogue.map((line,index)=><article className="dialogue-line" key={index}><div className="line-meta"><span className="line-number">{String(index+1).padStart(2,'0')}</span><span className="speaker">{line.speaker}</span></div><a className="original-line" href={googleTranslateUrl(languageId,line.original)} target="_blank" rel="noreferrer" lang={googleLanguageCodes[languageId] || 'und'} dir={isArabicScript(languageId)?'rtl':'ltr'} title="Écouter cette phrase sur Google Traduction" aria-label="Écouter la phrase originale sur Google Traduction">{line.original}<span className="audio-link" aria-hidden="true">▶</span></a>{line.latin&&<p className="transliteration" dir="ltr">{line.latin}</p>}<p className="french-line">{line.fr}</p></article>)}</div>:<div className="empty-state"><div className="empty-icon">✈</div><h4>Votre prochaine conversation commence ici.</h4><p>Le dialogue de cette leçon sera intégré après rédaction et vérification : exactement 10 répliques, une traduction naturelle et, lorsque nécessaire, une translittération.</p><span className="status-pill">CONTENU EN PRÉPARATION</span></div>}</section>}
+    {tab==='dialogue'&&<section className="paper"><div className="section-kicker">01 — IMMERSION</div><h3>{content?'Une rencontre à l’accueil':'Le dialogue du jour'}</h3>{content?<div className="dialogue-list">{content.dialogue.map((line,index)=><article className={'dialogue-line '+(['german','italian'].includes(languageId)&&!line.latin?'dialogue-line-bilingual':'')} key={index}><div className="line-meta"><span className="line-number">{String(index+1).padStart(2,'0')}</span><span className="speaker">{line.speaker}</span></div><a className="original-line" href={googleTranslateUrl(languageId,line.original)} target="_blank" rel="noreferrer" lang={googleLanguageCodes[languageId] || 'und'} dir={isArabicScript(languageId)?'rtl':'ltr'} title="Écouter cette phrase sur Google Traduction" aria-label="Écouter la phrase originale sur Google Traduction">{line.original}<span className="audio-link" aria-hidden="true">▶</span></a>{line.latin&&<p className="transliteration" dir="ltr">{line.latin}</p>}<p className="french-line">{line.fr}</p></article>)}</div>:<div className="empty-state"><div className="empty-icon">✈</div><h4>Votre prochaine conversation commence ici.</h4><p>Le dialogue de cette leçon sera intégré après rédaction et vérification : exactement 10 répliques, une traduction naturelle et, lorsque nécessaire, une translittération.</p><span className="status-pill">CONTENU EN PRÉPARATION</span></div>}</section>}{tab==='dialogue'&&content?.culture&&<section className="paper culture-note"><div className="section-kicker">05 — REPÈRES CULTURELS</div><h3>Un peu de culture</h3><p>{content.culture}</p></section>}
     {tab==='grammar'&&<section className="paper"><div className="section-kicker">02 — LES CLÉS DE LA LANGUE</div><h3>Grammaire essentielle</h3>{content?<div className="grammar-list">{content.grammar.map((point,index)=><article className="grammar-point" key={index}><div className="grammar-index">{String(index+1).padStart(2,'0')}</div><div><h4>{point.title}</h4><div className="grammar-example" dir={isArabicScript(languageId)?'rtl':'ltr'}>{point.example}</div><p>{point.explanation}</p></div></article>)}</div>:<div className="empty-state compact"><div className="empty-icon">✎</div><h4>Cinq points de grammaire par leçon</h4><p>Les explications seront directement liées au dialogue et adaptées à la progression du niveau {level}.</p></div>}</section>}
     {tab==='vocabulary'&&<section className="paper"><div className="section-kicker">03 — LE MOT JUSTE</div><h3>Vocabulaire du voyage</h3>{content?<div className="vocabulary-list">{content.vocabulary.map((word,index)=><article className="vocabulary-item" key={index}><div className="vocab-main"><span className="vocab-index">{String(index+1).padStart(2,'0')}</span><span className="vocab-term" dir={isArabicScript(languageId)?'rtl':'ltr'}>{word.term}</span>{word.latin&&<span className="vocab-latin">{word.latin}</span>}</div><div className="vocab-meaning"><strong>{word.meaning}</strong><span>{word.kind}</span>{word.forms&&<small>{word.forms}</small>}</div></article>)}</div>:<div className="empty-state compact"><div className="empty-icon">◇</div><h4>10 mots et expressions à retenir</h4><p>Les noms préciseront leur genre ; les verbes présenteront leurs formes au présent, au passé et au futur à la troisième personne du singulier.</p></div>}</section>}
     {tab==='exercise'&&<section className="paper"><div className="section-kicker">04 — À VOUS DE JOUER</div><h3>À vous de pratiquer</h3>{content?<><p className="muted exercise-intro">Quatre exercices. Les corrections restent masquées jusqu’à votre validation.</p><div className="exercise-list">{content.exercises.map((exercise,index)=><article className="exercise-card" key={index}><div className="exercise-heading"><span>EXERCICE {index+1}</span><span>{exercise.type==='choice'?'CHOIX':'RÉPONSE LIBRE'}</span></div><h4>{exercise.question}</h4>{exercise.prompt&&<p className="exercise-prompt" dir="auto">{exercise.prompt}</p>}{exercise.type==='choice'?<div className="choice-list">{exercise.options.map(option=><label key={option} className="choice-option"><input type="radio" name={'exercise-'+index} value={option} checked={answers[index]===option} onChange={e=>{updateAnswer(index,e.target.value);setSubmitted(false)}}/><span>{option}</span></label>)}</div>:<input className="answer-input" value={answers[index]} onChange={e=>{updateAnswer(index,e.target.value);setSubmitted(false)}} placeholder="Votre réponse…" />}{submitted&&<div className={'answer-feedback '+(exercise.accepted.some(answer=>normalize(answer)===normalize(answers[index]))?'correct':'incorrect')}><strong>{exercise.accepted.some(answer=>normalize(answer)===normalize(answers[index]))?'Bonne réponse':'À revoir'}</strong><p>Réponse attendue : <b>{exercise.solution||exercise.accepted[0]}</b></p><p>{exercise.explanation}</p></div>}</article>)}</div><div className="exercise-submit"><button onClick={()=>setSubmitted(true)}>Vérifier mes réponses</button>{submitted&&<strong>Résultat : {score} / {content.exercises.length}</strong>}</div></>:<div className="empty-state compact"><div className="empty-icon">✧</div><h4>Pratique active</h4><p>Les exercices de cette leçon seront ajoutés avec le dialogue et les notions de grammaire correspondantes.</p></div>}</section>}
     <div className="bottom-note"><span>✦</span> Un petit pas chaque jour, un grand voyage au bout du chemin.</div>
    </main>
   </div>
-  {darijaTranslatorOpen&&<div className="translator-modal-backdrop" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)setDarijaTranslatorOpen(false)}}><section className="translator-modal" role="dialog" aria-modal="true" aria-labelledby="darija-translator-title"><div className="translator-modal-head"><div><p className="eyebrow">OUTIL COMPLÉMENTAIRE · DARIJA MAROCAIN</p><h3 id="darija-translator-title">Traducteur de darija</h3></div><button className="translator-modal-close" onClick={()=>setDarijaTranslatorOpen(false)} aria-label="Fermer">×</button></div><p className="translator-modal-note">Traduisez du français vers le darija marocain ou inversement, sans quitter votre leçon.</p><iframe className="darija-translator-frame" src="https://www.learnmoroccan.com/fr/translator" title="Traducteur Learn Moroccan" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="clipboard-read; clipboard-write"/><div className="translator-modal-footer"><span>Si le traducteur ne s’affiche pas dans cette fenêtre :</span><a href="https://www.learnmoroccan.com/fr/translator" target="_blank" rel="noreferrer">Ouvrir Learn Moroccan dans un nouvel onglet ↗</a></div></section></div>}
 
   <footer><span>POLYGLOTTE</span><span>{languages.length} langues · {totalLevels} niveaux · 5 leçons par niveau</span><span>FAIT POUR APPRENDRE EN VOYAGE</span></footer>
  </div>

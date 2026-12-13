@@ -1,24 +1,25 @@
 export const languages = [
  {id:'albanian',name:'Albanais',levels:['A0','A1'],native:'Shqip'},
  {id:'german',name:'Allemand',levels:['A2','B1','B2'],native:'Deutsch'},
- {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1'],native:'العامية المصرية'},
+ {id:'masri',name:'Arabe égyptien',levels:['A1','A2','B1','B2'],native:'العامية المصرية'},
  {id:'sudanese',name:'Arabe soudanais',levels:['A0','A1'],native:'السودانية'},
  {id:'armenian',name:'Arménien',levels:['A0','A1'],native:'Հայերեն'},
  {id:'chinese',name:'Chinois (mandarin)',levels:['A0','A1'],native:'普通话 · Pinyin'},
- {id:'darija',name:'Darija marocain',levels:['A1','A2','B1','B2','C1','C2'],native:'الدارجة المغربية'},
+ {id:'darija',name:'Darija marocain',levels:['A2','B1','B2'],native:'الدارجة المغربية'},
+ {id:'farsi',name:'Farsi (persan)',levels:['A0','A1','A2'],native:'فارسی'},
  {id:'georgian',name:'Géorgien',levels:['A0','A1'],native:'ქართული'},
  {id:'greek',name:'Grec',levels:['A1','A2','B1','B2'],native:'Ελληνικά'},
  {id:'hebrew',name:'Hébreu',levels:['A1','A2','B1','B2'],native:'עברית'},
  {id:'italian',name:'Italien',levels:['A2','B1','B2','C1'],native:'Italiano'},
- {id:'japanese',name:'Japonais',levels:['A0','A1'],native:'日本語'},
+ {id:'japanese',name:'Japonais',levels:['A0','A1','A2'],native:'日本語'},
  {id:'dutch',name:'Néerlandais',levels:['A1','A2','B1','B2'],native:'Nederlands'},
  {id:'pashto',name:'Pachto',levels:['A0','A1'],native:'پښتو'},
- {id:'portuguese',name:'Portugais européen',levels:['A2','B1','B2'],native:'Português'},
- {id:'romanian',name:'Roumain',levels:['A1','A2'],native:'Română'},
- {id:'russian',name:'Russe',levels:['A0','A1'],native:'Русский'},
- {id:'swahili',name:'Swahili',levels:['A0','A1'],native:'Kiswahili'},
+ {id:'portuguese',name:'Portugais européen',levels:['A2','B1','B2','C1'],native:'Português'},
+ {id:'romanian',name:'Roumain',levels:['A1','A2','B1'],native:'Română'},
+ {id:'russian',name:'Russe',levels:['A0','A1','A2'],native:'Русский'},
+ {id:'swahili',name:'Swahili',levels:['A0','A1','A2'],native:'Kiswahili'},
  {id:'tigrinya',name:'Tigrigna',levels:['A0','A1'],native:'ትግርኛ'},
- {id:'wolof',name:'Wolof',levels:['A0','A1'],native:'Wolof'}
+ {id:'wolof',name:'Wolof',levels:['A0','A1','A2'],native:'Wolof'}
 ];
 export const resources = [
  {label:'I Love Languages',url:'https://ilovelanguages.org/'},
@@ -13132,7 +13133,1027 @@ export const lessonContent = {
         }
       ]
     }
-  }
+  },
+  "A2": {
+    "1": {
+        "title": "Trouver un appartement à louer",
+        "setting": "Deux amis visitent un appartement à Saint-Pétersbourg et discutent avec la propriétaire.",
+        "dialogue": [
+            {
+                "speaker": "Ирина",
+                "original": "Квартира вам понравилась?",
+                "latin": "Kvartira vam ponravilas'?",
+                "fr": "L’appartement vous a plu ?"
+            },
+            {
+                "speaker": "Павел",
+                "original": "Да, особенно большая кухня и вид из окна.",
+                "latin": "Da, osobenno bol'shaya kukhnya i vid iz okna.",
+                "fr": "Oui, surtout la grande cuisine et la vue depuis la fenêtre."
+            },
+            {
+                "speaker": "Ирина",
+                "original": "А сколько составляет ежемесячная арендная плата?",
+                "latin": "A skol'ko sostavlyaet ezhemesyachnaya arენდnaya plata?",
+                "fr": "Et à combien s’élève le loyer mensuel ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Пятьдесят тысяч рублей, коммунальные услуги оплачиваются отдельно.",
+                "latin": "Pyat'desyat tysyach rubley, kommunal'nye uslugi oplachivayutsya otdel'no.",
+                "fr": "Cinquante mille roubles ; les charges sont payées séparément."
+            },
+            {
+                "speaker": "Павел",
+                "original": "Понятно. Залог нужно внести сразу?",
+                "latin": "Ponyatno. Zalog nuzhno vnesti srazu?",
+                "fr": "Je comprends. Faut-il verser la caution tout de suite ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Да, в размере месячной платы. Его вернут после выезда, если всё будет в порядке.",
+                "latin": "Da, v razmere mesyachnoy platy. Yego vernut posle vyezda, yesli vsyo budet v poryadke.",
+                "fr": "Oui, à hauteur d’un mois de loyer. Elle sera rendue après votre départ si tout est en ordre."
+            },
+            {
+                "speaker": "Ирина",
+                "original": "А можно заключить договор на год с возможностью продления?",
+                "latin": "A mozhno zaklyuchit' dogovor na god s vozmozhnost'yu prodleniya?",
+                "fr": "Peut-on signer un contrat d’un an avec possibilité de renouvellement ?"
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Конечно. В договоре будут указаны все условия и срок предупреждения.",
+                "latin": "Konechno. V dogovore budut ukazany vse usloviya i srok preduprezhdeniya.",
+                "fr": "Bien sûr. Toutes les conditions et le délai de préavis seront indiqués dans le contrat."
+            },
+            {
+                "speaker": "Павел",
+                "original": "Отлично. Мы могли бы подписать его в пятницу, если вы свободны.",
+                "latin": "Otlichno. My mogli by podpisat' yego v pyatnitsu, yesli vy svobodny.",
+                "fr": "Parfait. Nous pourrions le signer vendredi, si vous êtes disponible."
+            },
+            {
+                "speaker": "Хозяйка",
+                "original": "Договорились. Я пришлю вам проект договора сегодня вечером.",
+                "latin": "Dogovorilis'. Ya prishlyu vam proyekt dogovora segodnya vecherom.",
+                "fr": "Entendu. Je vous enverrai le projet de contrat ce soir."
+            }
+        ],
+        "grammar": [
+            {
+                "title": "Exprimer un montant avec составлять",
+                "example": "Сколько составляет арендная плата?",
+                "explanation": "Составлять signifie ici « s’élever à ». La question porte sur le montant total ou régulier."
+            },
+            {
+                "title": "Exprimer l’obligation avec нужно + infinitif",
+                "example": "Залог нужно внести сразу.",
+                "explanation": "Нужно est suivi de l’infinitif : нужно внести (« il faut verser »). La personne concernée peut être précisée au datif."
+            },
+            {
+                "title": "Construire une condition avec если",
+                "example": "Если всё будет в порядке…",
+                "explanation": "Если introduit une condition. Pour parler d’une situation future, le russe emploie ici будет + adjectif ou nom au locatif selon la construction."
+            },
+            {
+                "title": "Exprimer une possibilité polie avec мог бы",
+                "example": "Мы могли бы подписать его в пятницу.",
+                "explanation": "Могли бы + infinitif correspond à « nous pourrions ». Бы rend la proposition hypothétique ou plus diplomatique."
+            },
+            {
+                "title": "Employer le passif en -ся",
+                "example": "Коммунальные услуги оплачиваются отдельно.",
+                "explanation": "Оплачиваются est une forme en -ся qui exprime ici une règle générale : les charges sont payées séparément."
+            }
+        ],
+        "vocabulary": [
+            {
+                "term": "арендная плата",
+                "latin": "arendnaya plata",
+                "meaning": "le loyer",
+                "kind": "expression"
+            },
+            {
+                "term": "коммунальные услуги",
+                "latin": "kommunal'nye uslugi",
+                "meaning": "les charges (eau, chauffage, etc.)",
+                "kind": "expression"
+            },
+            {
+                "term": "залог",
+                "latin": "zalog",
+                "meaning": "la caution",
+                "kind": "nom masculin"
+            },
+            {
+                "term": "внести",
+                "latin": "vnesti",
+                "meaning": "verser, déposer",
+                "kind": "verbe perfectif"
+            },
+            {
+                "term": "договор",
+                "latin": "dogovor",
+                "meaning": "le contrat",
+                "kind": "nom masculin"
+            },
+            {
+                "term": "продление",
+                "latin": "prodleniye",
+                "meaning": "le renouvellement, la prolongation",
+                "kind": "nom neutre"
+            },
+            {
+                "term": "условие",
+                "latin": "usloviye",
+                "meaning": "la condition",
+                "kind": "nom neutre"
+            },
+            {
+                "term": "срок предупреждения",
+                "latin": "srok preduprezhdeniya",
+                "meaning": "le délai de préavis",
+                "kind": "expression"
+            },
+            {
+                "term": "проект договора",
+                "latin": "proyekt dogovora",
+                "meaning": "le projet de contrat",
+                "kind": "expression"
+            },
+            {
+                "term": "выезд",
+                "latin": "vyezd",
+                "meaning": "le départ (d’un logement)",
+                "kind": "nom masculin"
+            }
+        ],
+        "exercises": [
+            {
+                "type": "choice",
+                "question": "Que signifie коммунальные услуги ?",
+                "options": [
+                    "les charges",
+                    "les meubles",
+                    "les frais d’agence"
+                ],
+                "accepted": [
+                    "les charges"
+                ],
+                "explanation": "Коммунальные услуги désigne les services et charges du logement."
+            },
+            {
+                "type": "text",
+                "question": "Complétez : « Il faut verser la caution. »",
+                "prompt": "Залог нужно ___.",
+                "accepted": [
+                    "внести"
+                ],
+                "solution": "внести",
+                "explanation": "Нужно est suivi de l’infinitif."
+            },
+            {
+                "type": "text",
+                "question": "Retrouvez le mot russe pour « contrat ».",
+                "prompt": "",
+                "accepted": [
+                    "договор"
+                ],
+                "solution": "договор",
+                "explanation": "Договор signifie « contrat »."
+            },
+            {
+                "type": "choice",
+                "question": "Quelle forme signifie « nous pourrions signer » ?",
+                "options": [
+                    "мы подписали",
+                    "мы могли бы подписать",
+                    "мы подписываем"
+                ],
+                "accepted": [
+                    "мы могли бы подписать"
+                ],
+                "explanation": "Могли бы + infinitif exprime une possibilité ou une proposition polie."
+            }
+        ]
+    },
+    "2": {
+          "dialogue": [
+                {
+                      "speaker": "Пациент",
+                      "original": "У меня уже несколько дней болит горло, и по ночам начинается кашель.",
+                      "latin": "U menya uzhe neskol'ko dney bolit gorlo, i po nocham nachinayetsya kashel'.",
+                      "fr": "J’ai mal à la gorge depuis plusieurs jours et je commence à tousser la nuit."
+                },
+                {
+                      "speaker": "Врач",
+                      "original": "Температура была?",
+                      "latin": "Temperatura byla?",
+                      "fr": "Avez-vous eu de la fièvre ?"
+                },
+                {
+                      "speaker": "Пациент",
+                      "original": "Вчера вечером было почти тридцать восемь градусов.",
+                      "latin": "Vchera vecherom bylo pochti tridtsat' vosem' gradusov.",
+                      "fr": "Hier soir, j’avais presque 38 degrés."
+                },
+                {
+                      "speaker": "Врач",
+                      "original": "Вы принимали какие-нибудь лекарства?",
+                      "latin": "Vy prinimali kakiye-nibud' lekarstva?",
+                      "fr": "Avez-vous pris des médicaments ?"
+                },
+                {
+                      "speaker": "Пациент",
+                      "original": "Только таблетки от боли, но они помогают ненадолго.",
+                      "latin": "Tol'ko tabletki ot boli, no oni pomogayut nenadolgo.",
+                      "fr": "Seulement des comprimés contre la douleur, mais ils ne soulagent que brièvement."
+                },
+                {
+                      "speaker": "Врач",
+                      "original": "Я осмотрю горло и послушаю лёгкие.",
+                      "latin": "Ya osmotryu gorlo i poslushayu lyogkiye.",
+                      "fr": "Je vais examiner votre gorge et écouter vos poumons."
+                },
+                {
+                      "speaker": "Пациент",
+                      "original": "Это может быть что-то серьёзное?",
+                      "latin": "Eto mozhet byt' chto-to ser'yoznoye?",
+                      "fr": "Cela peut-il être quelque chose de grave ?"
+                },
+                {
+                      "speaker": "Врач",
+                      "original": "Пока рано делать выводы. Возможно, это вирусная инфекция.",
+                      "latin": "Poka rano delat' vyvody. Vozmozhno, eto virusnaya infektsiya.",
+                      "fr": "Il est trop tôt pour conclure. Il s’agit peut-être d’une infection virale."
+                },
+                {
+                      "speaker": "Пациент",
+                      "original": "Мне нужно остаться дома и не ходить на работу?",
+                      "latin": "Mne nuzhno ostat'sya doma i ne khodit' na rabotu?",
+                      "fr": "Dois-je rester chez moi et ne pas aller travailler ?"
+                },
+                {
+                      "speaker": "Врач",
+                      "original": "Да, отдохните несколько дней и пейте достаточно воды. Если станет хуже, позвоните мне.",
+                      "latin": "Da, otdokhnite neskol'ko dney i peyte dostatochno vody. Yesli stanet khuzhe, pozvonite mne.",
+                      "fr": "Oui, reposez-vous quelques jours et buvez suffisamment d’eau. Si votre état s’aggrave, appelez-moi."
+                }
+          ],
+          "grammar": [
+                {
+                      "title": "Exprimer une durée avec уже + durée",
+                      "example": "Уже несколько дней болит горло.",
+                      "explanation": "Уже несколько дней indique que la situation dure depuis plusieurs jours."
+                },
+                {
+                      "title": "Exprimer une fréquence avec по + datif pluriel",
+                      "example": "По ночам начинается кашель.",
+                      "explanation": "По ночам signifie « la nuit / pendant les nuits » et décrit une répétition."
+                },
+                {
+                      "title": "Parler d’une prise de médicament à l’imparfait",
+                      "example": "Вы принимали лекарства?",
+                      "explanation": "Принимали est l’imparfait de принимать : le médecin demande si le patient en prenait."
+                },
+                {
+                      "title": "Exprimer une possibilité avec возможно",
+                      "example": "Возможно, это вирусная инфекция.",
+                      "explanation": "Возможно signifie « peut-être ». Il introduit une hypothèse sans certitude."
+                },
+                {
+                      "title": "Construire une condition avec если",
+                      "example": "Если станет хуже, позвоните мне.",
+                      "explanation": "Если introduit la condition ; l’impératif позвоните donne la consigne à suivre."
+                }
+          ],
+          "vocabulary": [
+                {
+                      "term": "горло",
+                      "latin": "gorlo",
+                      "meaning": "la gorge",
+                      "kind": "nom neutre"
+                },
+                {
+                      "term": "кашель",
+                      "latin": "kashel'",
+                      "meaning": "la toux",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "температура",
+                      "latin": "temperatura",
+                      "meaning": "la température, la fièvre",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "лекарство",
+                      "latin": "lekarstvo",
+                      "meaning": "le médicament",
+                      "kind": "nom neutre"
+                },
+                {
+                      "term": "таблетка",
+                      "latin": "tabletka",
+                      "meaning": "le comprimé",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "осмотреть",
+                      "latin": "osmotret'",
+                      "meaning": "examiner",
+                      "kind": "verbe perfectif"
+                },
+                {
+                      "term": "лёгкие",
+                      "latin": "lyogkiye",
+                      "meaning": "les poumons",
+                      "kind": "nom pluriel"
+                },
+                {
+                      "term": "вывод",
+                      "latin": "vyvod",
+                      "meaning": "la conclusion",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "инфекция",
+                      "latin": "infektsiya",
+                      "meaning": "l’infection",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "отдохнуть",
+                      "latin": "otdokhnut'",
+                      "meaning": "se reposer",
+                      "kind": "verbe perfectif"
+                }
+          ],
+          "exercises": [
+                {
+                      "type": "choice",
+                      "question": "Que signifie кашель ?",
+                      "options": [
+                            "la toux",
+                            "la gorge",
+                            "la fièvre"
+                      ],
+                      "accepted": [
+                            "la toux"
+                      ],
+                      "solution": "la toux",
+                      "explanation": "Кашель signifie « la toux »."
+                },
+                {
+                      "type": "text",
+                      "question": "Complétez : « Peut-être, c’est une infection. »",
+                      "options": "Возможно, это ___ инфекция.",
+                      "accepted": [
+                            "вирусная"
+                      ],
+                      "solution": "вирусная",
+                      "explanation": "L’adjectif вирусная s’accorde avec инфекция."
+                },
+                {
+                      "type": "text",
+                      "question": "Quel mot signifie « se reposer » ?",
+                      "accepted": [
+                            "отдохнуть"
+                      ],
+                      "solution": "отдохнуть",
+                      "explanation": "Отдохнуть signifie « se reposer »."
+                },
+                {
+                      "type": "choice",
+                      "question": "Quelle conjonction introduit « si » ?",
+                      "options": [
+                            "потому что",
+                            "если",
+                            "хотя"
+                      ],
+                      "accepted": [
+                            "если"
+                      ],
+                      "solution": "если",
+                      "explanation": "Если introduit une condition."
+                }
+          ],
+          "title": "Consulter un médecin",
+          "setting": "Un patient décrit ses symptômes dans un cabinet médical à Moscou."
+    },
+    "3": {
+          "dialogue": [
+                {
+                      "speaker": "Ольга",
+                      "original": "Ты уже купил билеты до Казани?",
+                      "latin": "Ty uzhe kupil bilety do Kazani?",
+                      "fr": "Tu as déjà acheté les billets pour Kazan ?"
+                },
+                {
+                      "speaker": "Михаил",
+                      "original": "Пока нет. Я сравниваю цены на разных сайтах.",
+                      "latin": "Poka net. Ya sravnivayu tseny na raznykh saytakh.",
+                      "fr": "Pas encore. Je compare les prix sur différents sites."
+                },
+                {
+                      "speaker": "Ольга",
+                      "original": "Если выехать вечером, мы приедем рано утром.",
+                      "latin": "Yesli vyyekhat' vecherom, my priyedem rano utrom.",
+                      "fr": "Si nous partons le soir, nous arriverons tôt le matin."
+                },
+                {
+                      "speaker": "Михаил",
+                      "original": "Тогда лучше взять спальные места в купе.",
+                      "latin": "Togda luchshe vzyat' spal'nyye mesta v kupe.",
+                      "fr": "Dans ce cas, mieux vaut prendre des couchettes dans un compartiment."
+                },
+                {
+                      "speaker": "Ольга",
+                      "original": "Сколько багажа можно взять с собой?",
+                      "latin": "Skol'ko bagazha mozhno vzyat' s soboy?",
+                      "fr": "Combien de bagages peut-on emporter ?"
+                },
+                {
+                      "speaker": "Михаил",
+                      "original": "По правилам, один большой чемодан и ручную кладь.",
+                      "latin": "Po pravilam, odin bol'shoy chemodan i ruchnuyu klad'.",
+                      "fr": "D’après le règlement, une grande valise et un bagage à main."
+                },
+                {
+                      "speaker": "Ольга",
+                      "original": "Я бы ещё заказала что-нибудь поесть в вагоне-ресторане.",
+                      "latin": "Ya by yeshchyo zakazala chto-nibud' poyest' v vagone-restorane.",
+                      "fr": "Je commanderais aussi quelque chose à manger dans la voiture-restaurant."
+                },
+                {
+                      "speaker": "Михаил",
+                      "original": "Хорошая идея. Но сначала проверим, включён ли завтрак в билет.",
+                      "latin": "Khoroshaya ideya. No snachala proverim, vklyuchyon li zavtrak v bilet.",
+                      "fr": "Bonne idée. Mais vérifions d’abord si le petit-déjeuner est inclus dans le billet."
+                },
+                {
+                      "speaker": "Ольга",
+                      "original": "Я нашла сайт, где можно выбрать места и оплатить картой.",
+                      "latin": "Ya nashla sayt, gde mozhno vybrat' mesta i oplatit' kartoy.",
+                      "fr": "J’ai trouvé un site où l’on peut choisir les places et payer par carte."
+                },
+                {
+                      "speaker": "Михаил",
+                      "original": "Отлично, покупай. Потом отправь мне подтверждение бронирования.",
+                      "latin": "Otlichno, pokupay. Potom otprav' mne podtverzhdeniye bronirovaniya.",
+                      "fr": "Parfait, achète-les. Ensuite, envoie-moi la confirmation de réservation."
+                }
+          ],
+          "grammar": [
+                {
+                      "title": "Exprimer une action déjà réalisée avec уже",
+                      "example": "Ты уже купил билеты?",
+                      "explanation": "Уже signifie « déjà » et se place généralement avant le verbe ou l’élément concerné."
+                },
+                {
+                      "title": "Exprimer une action non encore réalisée avec пока нет",
+                      "example": "Пока нет.",
+                      "explanation": "Пока нет signifie « pas encore » dans une réponse négative."
+                },
+                {
+                      "title": "Former une condition avec если + infinitif",
+                      "example": "Если выехать вечером…",
+                      "explanation": "L’infinitif выехать présente la condition de manière générale ou impersonnelle."
+                },
+                {
+                      "title": "Exprimer un souhait avec бы",
+                      "example": "Я бы заказала…",
+                      "explanation": "Бы associé au passé du verbe forme le conditionnel ; заказала marque ici le féminin singulier."
+                },
+                {
+                      "title": "Introduire une proposition relative avec где",
+                      "example": "Сайт, где можно выбрать места.",
+                      "explanation": "Где signifie « où » et introduit une relative qui précise сайт."
+                }
+          ],
+          "vocabulary": [
+                {
+                      "term": "сравнивать",
+                      "latin": "sravnivat'",
+                      "meaning": "comparer",
+                      "kind": "verbe imperfectif"
+                },
+                {
+                      "term": "цена",
+                      "latin": "tsena",
+                      "meaning": "le prix",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "купе",
+                      "latin": "kupe",
+                      "meaning": "le compartiment",
+                      "kind": "nom neutre"
+                },
+                {
+                      "term": "спальное место",
+                      "latin": "spal'noye mesto",
+                      "meaning": "la couchette",
+                      "kind": "expression"
+                },
+                {
+                      "term": "багаж",
+                      "latin": "bagazh",
+                      "meaning": "les bagages",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "ручная кладь",
+                      "latin": "ruchnaya klad'",
+                      "meaning": "le bagage à main",
+                      "kind": "expression"
+                },
+                {
+                      "term": "вагон-ресторан",
+                      "latin": "vagon-restoran",
+                      "meaning": "la voiture-restaurant",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "включённый",
+                      "latin": "vklyuchyonnyy",
+                      "meaning": "inclus",
+                      "kind": "participe adjectival"
+                },
+                {
+                      "term": "подтверждение",
+                      "latin": "podtverzhdeniye",
+                      "meaning": "la confirmation",
+                      "kind": "nom neutre"
+                },
+                {
+                      "term": "бронирование",
+                      "latin": "bronirovaniye",
+                      "meaning": "la réservation",
+                      "kind": "nom neutre"
+                }
+          ],
+          "exercises": [
+                {
+                      "type": "choice",
+                      "question": "Que signifie пока нет ?",
+                      "options": [
+                            "pas encore",
+                            "déjà",
+                            "jamais"
+                      ],
+                      "accepted": [
+                            "pas encore"
+                      ],
+                      "solution": "pas encore",
+                      "explanation": "Пока нет signifie « pas encore »."
+                },
+                {
+                      "type": "text",
+                      "question": "Complétez : « Je comparerai les prix. »",
+                      "options": "Я ___ цены.",
+                      "accepted": [
+                            "сравниваю"
+                      ],
+                      "solution": "сравниваю",
+                      "explanation": "Сравниваю signifie « je compare »."
+                },
+                {
+                      "type": "text",
+                      "question": "Retrouvez « bagage à main ».",
+                      "accepted": [
+                            "ручная кладь"
+                      ],
+                      "solution": "ручная кладь",
+                      "explanation": "Ручная кладь signifie « bagage à main »."
+                },
+                {
+                      "type": "choice",
+                      "question": "Quel mot introduit « où » dans une relative ?",
+                      "options": [
+                            "когда",
+                            "где",
+                            "почему"
+                      ],
+                      "accepted": [
+                            "где"
+                      ],
+                      "solution": "где",
+                      "explanation": "Где introduit une relative de lieu."
+                }
+          ],
+          "title": "Organiser un voyage en train",
+          "setting": "Deux collègues préparent un trajet de nuit vers Kazan."
+    },
+    "4": {
+          "dialogue": [
+                {
+                      "speaker": "Анна",
+                      "original": "Заказчик сообщил, что доставка задерживается на два дня.",
+                      "latin": "Zakazchik soobshchil, chto dostavka zaderzhivayetsya na dva dnya.",
+                      "fr": "Le client a indiqué que la livraison avait deux jours de retard."
+                },
+                {
+                      "speaker": "Сергей",
+                      "original": "Из-за чего возникла задержка?",
+                      "latin": "Iz-za chego voznikla zaderzhka?",
+                      "fr": "Qu’est-ce qui a provoqué le retard ?"
+                },
+                {
+                      "speaker": "Анна",
+                      "original": "Поставщик не получил все необходимые детали вовремя.",
+                      "latin": "Postavshchik ne poluchil vse neobkhodimyye detali vovremya.",
+                      "fr": "Le fournisseur n’a pas reçu toutes les pièces nécessaires à temps."
+                },
+                {
+                      "speaker": "Сергей",
+                      "original": "Мы могли бы отправить часть заказа отдельно.",
+                      "latin": "My mogli by otpravit' chast' zakaza otdel'no.",
+                      "fr": "Nous pourrions envoyer une partie de la commande séparément."
+                },
+                {
+                      "speaker": "Анна",
+                      "original": "Это поможет, хотя транспортные расходы увеличатся.",
+                      "latin": "Eto pomozhet, khotya transportnyye raskhody uvelichatsya.",
+                      "fr": "Cela aidera, même si les frais de transport augmenteront."
+                },
+                {
+                      "speaker": "Сергей",
+                      "original": "Сначала нужно согласовать новый график с клиентом.",
+                      "latin": "Snachala nuzhno soglasovat' novyy grafik s klientom.",
+                      "fr": "Il faut d’abord convenir d’un nouveau calendrier avec le client."
+                },
+                {
+                      "speaker": "Анна",
+                      "original": "Я уже подготовила письмо с объяснением ситуации.",
+                      "latin": "Ya uzhe podgotovila pis'mo s ob'yasneniyem situatsii.",
+                      "fr": "J’ai déjà préparé un courrier expliquant la situation."
+                },
+                {
+                      "speaker": "Сергей",
+                      "original": "Добавь, пожалуйста, что мы сделаем всё возможное, чтобы ускорить процесс.",
+                      "latin": "Dobav', pozhaluysta, chto my sdelayem vsyo vozmozhnoye, chtoby uskorit' protsess.",
+                      "fr": "Ajoute que nous ferons tout notre possible pour accélérer le processus."
+                },
+                {
+                      "speaker": "Анна",
+                      "original": "Хорошо. Я также предложу скидку на следующую поставку.",
+                      "latin": "Khorosho. Ya takzhe predlozhu skidku na sleduyushchuyu postavku.",
+                      "fr": "D’accord. Je proposerai également une réduction sur la prochaine livraison."
+                },
+                {
+                      "speaker": "Сергей",
+                      "original": "Отлично. Главное — предупредить клиента как можно скорее.",
+                      "latin": "Otlichno. Glavnoye — predupredit' klienta kak mozhno skoreye.",
+                      "fr": "Parfait. L’essentiel est de prévenir le client le plus rapidement possible."
+                }
+          ],
+          "grammar": [
+                {
+                      "title": "Rapporter une information avec что",
+                      "example": "Заказчик сообщил, что доставка задерживается.",
+                      "explanation": "Что introduit le contenu de ce qui a été annoncé : « que »."
+                },
+                {
+                      "title": "Demander la cause avec из-за чего",
+                      "example": "Из-за чего возникла задержка?",
+                      "explanation": "Из-за + génitif exprime la cause ; чего est le génitif de что."
+                },
+                {
+                      "title": "Exprimer une possibilité avec могли бы",
+                      "example": "Мы могли бы отправить часть заказа.",
+                      "explanation": "Могли бы + infinitif forme une proposition atténuée : « nous pourrions »."
+                },
+                {
+                      "title": "Exprimer une concession avec хотя",
+                      "example": "Это поможет, хотя расходы увеличатся.",
+                      "explanation": "Хотя signifie « bien que / même si » et introduit un contraste."
+                },
+                {
+                      "title": "Exprimer le but avec чтобы + infinitif",
+                      "example": "Чтобы ускорить процесс.",
+                      "explanation": "Чтобы introduit ici le but ; il est suivi de l’infinitif lorsque le sujet reste le même."
+                }
+          ],
+          "vocabulary": [
+                {
+                      "term": "заказчик",
+                      "latin": "zakazchik",
+                      "meaning": "le client (donneur d’ordre)",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "доставка",
+                      "latin": "dostavka",
+                      "meaning": "la livraison",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "задержка",
+                      "latin": "zaderzhka",
+                      "meaning": "le retard",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "поставщик",
+                      "latin": "postavshchik",
+                      "meaning": "le fournisseur",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "деталь",
+                      "latin": "detal'",
+                      "meaning": "la pièce, le détail",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "согласовать",
+                      "latin": "soglasovat'",
+                      "meaning": "convenir de, coordonner",
+                      "kind": "verbe perfectif"
+                },
+                {
+                      "term": "график",
+                      "latin": "grafik",
+                      "meaning": "le calendrier",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "объяснение",
+                      "latin": "ob'yasneniye",
+                      "meaning": "l’explication",
+                      "kind": "nom neutre"
+                },
+                {
+                      "term": "ускорить",
+                      "latin": "uskorit'",
+                      "meaning": "accélérer",
+                      "kind": "verbe perfectif"
+                },
+                {
+                      "term": "скидка",
+                      "latin": "skidka",
+                      "meaning": "la réduction",
+                      "kind": "nom féminin"
+                }
+          ],
+          "exercises": [
+                {
+                      "type": "choice",
+                      "question": "Que signifie поставщик ?",
+                      "options": [
+                            "le fournisseur",
+                            "le client",
+                            "le transporteur"
+                      ],
+                      "accepted": [
+                            "le fournisseur"
+                      ],
+                      "solution": "le fournisseur",
+                      "explanation": "Поставщик signifie « fournisseur »."
+                },
+                {
+                      "type": "text",
+                      "question": "Complétez : « à cause de quoi ».",
+                      "options": "Из-за ___?",
+                      "accepted": [
+                            "чего"
+                      ],
+                      "solution": "чего",
+                      "explanation": "Из-за est suivi du génitif."
+                },
+                {
+                      "type": "text",
+                      "question": "Quel verbe signifie « accélérer » ?",
+                      "accepted": [
+                            "ускорить"
+                      ],
+                      "solution": "ускорить",
+                      "explanation": "Ускорить signifie « accélérer »."
+                },
+                {
+                      "type": "choice",
+                      "question": "Quelle conjonction signifie « même si » ?",
+                      "options": [
+                            "потому что",
+                            "хотя",
+                            "поэтому"
+                      ],
+                      "accepted": [
+                            "хотя"
+                      ],
+                      "solution": "хотя",
+                      "explanation": "Хотя introduit une concession."
+                }
+          ],
+          "title": "Résoudre un problème au travail",
+          "setting": "Une équipe discute d’un retard de livraison pendant une réunion."
+    },
+    "5": {
+          "dialogue": [
+                {
+                      "speaker": "Елена",
+                      "original": "В нашем районе недавно открыли пункт сбора батареек и старой электроники.",
+                      "latin": "V nashem rayone nedavno otkryli punkt sbora batareyek i staroy elektroniki.",
+                      "fr": "Dans notre quartier, on a récemment ouvert un point de collecte des piles et des vieux appareils électroniques."
+                },
+                {
+                      "speaker": "Дмитрий",
+                      "original": "Хорошо, что такие места становятся доступнее.",
+                      "latin": "Khorosho, chto takie mesta stanovyatsya dostupneye.",
+                      "fr": "C’est bien que ces lieux deviennent plus accessibles."
+                },
+                {
+                      "speaker": "Елена",
+                      "original": "Я стараюсь покупать меньше упаковки и чаще пользоваться общественным транспортом.",
+                      "latin": "Ya starayus' pokupat' men'she upakovki i chashche pol'zovat'sya obshchestvennym transportom.",
+                      "fr": "J’essaie d’acheter moins d’emballages et d’utiliser plus souvent les transports en commun."
+                },
+                {
+                      "speaker": "Дмитрий",
+                      "original": "Это полезно не только для природы, но и для семейного бюджета.",
+                      "latin": "Eto polezno ne tol'ko dlya prirody, no i dlya semeynogo byudzheta.",
+                      "fr": "C’est utile non seulement pour la nature, mais aussi pour le budget familial."
+                },
+                {
+                      "speaker": "Елена",
+                      "original": "Правда. Если каждый изменит хотя бы одну привычку, результат будет заметен.",
+                      "latin": "Pravda. Yesli kazhdyy izmenit khotya by odnu privychku, rezul'tat budet zameten.",
+                      "fr": "C’est vrai. Si chacun change ne serait-ce qu’une habitude, le résultat sera visible."
+                },
+                {
+                      "speaker": "Дмитрий",
+                      "original": "Некоторые считают, что раздельный сбор мусора слишком сложен.",
+                      "latin": "Nekotoryye schitayut, chto razdel'nyy sbor musora slishkom slozhen.",
+                      "fr": "Certains pensent que le tri des déchets est trop compliqué."
+                },
+                {
+                      "speaker": "Елена",
+                      "original": "Но на самом деле достаточно поставить дома несколько контейнеров.",
+                      "latin": "No na samom dele dostatochno postavit' doma neskol'ko konteynerov.",
+                      "fr": "Mais en réalité, il suffit de mettre plusieurs bacs chez soi."
+                },
+                {
+                      "speaker": "Дмитрий",
+                      "original": "А куда сдавать старую одежду?",
+                      "latin": "A kuda sdavat' staruyu odezhdu?",
+                      "fr": "Et où déposer les vieux vêtements ?"
+                },
+                {
+                      "speaker": "Елена",
+                      "original": "Есть благотворительные организации, которые передают её нуждающимся.",
+                      "latin": "Yest' blagotvoritel'nyye organizatsii, kotoryye peredayut yeyo nuzhdayushchimsya.",
+                      "fr": "Il existe des associations caritatives qui les transmettent aux personnes dans le besoin."
+                },
+                {
+                      "speaker": "Дмитрий",
+                      "original": "Тогда давай начнём с этого и расскажем соседям.",
+                      "latin": "Togda davay nachnyom s etogo i rasskazhem sosedyam.",
+                      "fr": "Alors commençons par cela et parlons-en aux voisins."
+                }
+          ],
+          "grammar": [
+                {
+                      "title": "Exprimer un constat avec хорошо, что",
+                      "example": "Хорошо, что такие места становятся доступнее.",
+                      "explanation": "Хорошо, что signifie « c’est bien que ». La proposition qui suit exprime le fait apprécié."
+                },
+                {
+                      "title": "Exprimer une habitude avec стараться + infinitif",
+                      "example": "Я стараюсь покупать меньше упаковки.",
+                      "explanation": "Стараться est suivi de l’infinitif pour exprimer un effort ou une intention."
+                },
+                {
+                      "title": "Construire une corrélation avec не только…, но и…",
+                      "example": "Не только для природы, но и для бюджета.",
+                      "explanation": "La structure signifie « non seulement…, mais aussi… »."
+                },
+                {
+                      "title": "Exprimer une hypothèse générale avec если",
+                      "example": "Если каждый изменит привычку…",
+                      "explanation": "Если introduit une condition ; le futur perfectif изменит présente le changement comme un fait ponctuel."
+                },
+                {
+                      "title": "Employer une relative avec который",
+                      "example": "Организации, которые передают её…",
+                      "explanation": "Которые reprend organisations au pluriel et introduit une proposition relative."
+                }
+          ],
+          "vocabulary": [
+                {
+                      "term": "пункт сбора",
+                      "latin": "punkt sbora",
+                      "meaning": "le point de collecte",
+                      "kind": "expression"
+                },
+                {
+                      "term": "батарейка",
+                      "latin": "batareyka",
+                      "meaning": "la pile",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "упаковка",
+                      "latin": "upakovka",
+                      "meaning": "l’emballage",
+                      "kind": "nom féminin"
+                },
+                {
+                      "term": "общественный транспорт",
+                      "latin": "obshchestvennyy transport",
+                      "meaning": "les transports en commun",
+                      "kind": "expression"
+                },
+                {
+                      "term": "бюджет",
+                      "latin": "byudzhet",
+                      "meaning": "le budget",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "раздельный сбор",
+                      "latin": "razdel'nyy sbor",
+                      "meaning": "le tri sélectif",
+                      "kind": "expression"
+                },
+                {
+                      "term": "мусор",
+                      "latin": "musor",
+                      "meaning": "les déchets",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "контейнер",
+                      "latin": "konteyner",
+                      "meaning": "le bac, le conteneur",
+                      "kind": "nom masculin"
+                },
+                {
+                      "term": "благотворительный",
+                      "latin": "blagotvoritel'nyy",
+                      "meaning": "caritatif",
+                      "kind": "adjectif"
+                },
+                {
+                      "term": "нуждающийся",
+                      "latin": "nuzhdayushchiysya",
+                      "meaning": "une personne dans le besoin",
+                      "kind": "participe substantivé"
+                }
+          ],
+          "exercises": [
+                {
+                      "type": "choice",
+                      "question": "Que signifie раздельный сбор мусора ?",
+                      "options": [
+                            "le tri des déchets",
+                            "la collecte d’eau",
+                            "le ramassage des meubles"
+                      ],
+                      "accepted": [
+                            "le tri des déchets"
+                      ],
+                      "solution": "le tri des déchets",
+                      "explanation": "Раздельный сбор мусора signifie « tri des déchets »."
+                },
+                {
+                      "type": "text",
+                      "question": "Complétez : « les transports en commun ».",
+                      "accepted": [
+                            "общественный транспорт"
+                      ],
+                      "solution": "общественный транспорт",
+                      "explanation": "Общественный транспорт signifie « transports en commun »."
+                },
+                {
+                      "type": "text",
+                      "question": "Quel mot signifie « emballage » ?",
+                      "accepted": [
+                            "упаковка"
+                      ],
+                      "solution": "упаковка",
+                      "explanation": "Упаковка signifie « emballage »."
+                },
+                {
+                      "type": "choice",
+                      "question": "Quelle structure signifie « non seulement…, mais aussi… » ?",
+                      "options": [
+                            "либо…, либо…",
+                            "не только…, но и…",
+                            "ни…, ни…"
+                      ],
+                      "accepted": [
+                            "не только…, но и…"
+                      ],
+                      "solution": "не только…, но и…",
+                      "explanation": "Не только…, но и… exprime l’addition renforcée."
+                }
+          ],
+          "title": "Parler d’environnement et de consommation",
+          "setting": "Deux amis échangent sur les habitudes écologiques dans leur ville."
+    }
+}
 },
   japanese: {
   "A0": {
