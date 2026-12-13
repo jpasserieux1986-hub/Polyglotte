@@ -147,3 +147,6 @@
  .dialogue-line-bilingual{grid-template-columns:1fr;row-gap:4px}
  .dialogue-line-bilingual .french-line{grid-column:1}
 }
+
+/* German and Italian: reduce only the original-language text by 2 pt */
+.dialogue-line-bilingual .original-line{font-size:calc(21px - 2pt)}
