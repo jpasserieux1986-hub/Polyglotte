@@ -239,6 +239,25 @@ export const supplementaryLessons = [
  ['Patient','واخّا دكتور، كنتمنّى نكون بخير.','wāxxā docteur, kan-temennā n-kūn b-xīr.','D’accord docteur, j’espère aller mieux.'],
  ['Médecin','إن شاء الله، غادي نبقاو نراقبو الحالة ديالك مزيان.','inšā llāh, ġādi n-bqāw n-rāqbu l-ḥāla dyālek mzyān.','Si Dieu le veut, nous allons surveiller votre état de près.']
  ],questions:['Quels symptômes le patient présente-t-il ?','Depuis combien de temps a-t-il de la fièvre ?','Qui était malade dans sa famille et quand ?','Pourquoi le médecin veut-il le garder aux urgences ?','Le patient doit-il être opéré ?','Quel traitement le médecin prévoit-il ?']},
+ {id:'metiers',level:'A1-A2',title:'Les métiers — qui fait quoi ?',dialogue:[
+ ['Maîtresse','اليوم غادي نهضرو على المهن. شكون عارف شنو كيدير الطبيب؟','l-yūm ġādi n-hḍru ʿla l-mihan. škūn ʿāref šnu kay-dīr ṭ-ṭbīb?','Aujourd’hui, nous allons parler des métiers. Qui sait ce que fait le médecin ?'],
+ ['Élève','الطبيب كيعالج الناس المرضى.','ṭ-ṭbīb kay-ʿāleǧ n-nās l-mṛāḍa.','Le médecin soigne les personnes malades.'],
+ ['Maîtresse','مزيان. وشكون كيعون الطبيب؟','mzyān. u škūn kay-ʿāwen ṭ-ṭbīb?','Très bien. Et qui aide le médecin ?'],
+ ['Élève','الممرّض كيعون الطبيب وكيعطي الدوا.','l-mmerreḍ kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā.','L’infirmier aide le médecin et donne les médicaments.'],
+ ['Maîtresse','دابا، شكون كيقري الدراري؟','dāba, škūn kay-qerri d-drāri?','Maintenant, qui enseigne aux enfants ?'],
+ ['Élève','المعلّم كيقري الدراري فالمدرسة.','l-mʿellem kay-qerri d-drāri f-l-madrasa.','L’instituteur enseigne aux enfants à l’école.'],
+ ['Maîtresse','وإلا كان شي مشكل فالقانون، شكون كيدافع على الناس؟','u ila kān ši moškil f-l-qānūn, škūn kay-dāfeʿ ʿla n-nās?','Et s’il y a un problème juridique, qui défend les gens ?'],
+ ['Élève','المحامي كيدافع على الناس فالمحكمة.','l-mḥāmi kay-dāfeʿ ʿla n-nās f-l-maḥkama.','L’avocat défend les gens au tribunal.'],
+ ['Maîtresse','وشكون كيعالج الحيوانات؟','u škūn kay-ʿāleǧ l-ḥaywānāt?','Qui soigne les animaux ?'],
+ ['Élève','البيطري كيعالج الحيوانات.','l-bayṭāri kay-ʿāleǧ l-ḥaywānāt.','Le vétérinaire soigne les animaux.'],
+ ['Maîtresse','شكون كيبني وكيطوّر المشاريع؟','škūn kay-bni u kay-ṭawwer l-mašārīʿ?','Qui construit et développe des projets ?'],
+ ['Élève','المهندس كيبني وكيطوّر المشاريع.','l-mhandes kay-bni u kay-ṭawwer l-mašārīʿ.','L’ingénieur construit et développe des projets.'],
+ ['Maîtresse','وشكون كيطيب الخبز؟','u škūn kay-ṭayyeb l-xobz?','Qui prépare le pain ?'],
+ ['Élève','الخبّاز كيطيب الخبز.','l-xebbāz kay-ṭayyeb l-xobz.','Le boulanger prépare le pain.'],
+ ['Maîtresse','وشكون كيبيع اللحم؟','u škūn kay-bīʿ l-lḥem?','Et qui vend la viande ?'],
+ ['Élève','الجزّار كيبيع اللحم.','l-jazzār kay-bīʿ l-lḥem.','Le boucher vend la viande.'],
+ ['Maîtresse','برافو عليكم، المهن كاملين مهمّين فالمجتمع.','brāvo ʿlīkum, l-mihan kāmlīn mohimīn f-l-mojtamaʿ.','Bravo à vous, tous les métiers sont importants dans la société.']
+ ],questions:['Que fait le médecin ?','Qui aide le médecin et donne les médicaments ?','Qui enseigne aux enfants ?','Qui défend les gens au tribunal ?','Qui soigne les animaux ?','Qui construit et développe des projets ?','Qui prépare le pain ?','Qui vend la viande ?']},
 ];
 
 export const supplementaryExercises = {
@@ -361,6 +380,14 @@ export const supplementaryExercises = {
  {fr:'Je vais rester aux urgences.',darija:'غادي نبقى فالمستعجلات.',latin:'ġādi n-bqā f-l-mostaʿjalāt.'},
  {fr:'Nous allons vous donner de l’oxygène.',darija:'غادي نعطيوك الأوكسيجين.',latin:'ġādi n-ʿṭīw-ek l-oksijīn.'}
  ],
+ 'metiers': [
+ {fr:'Le médecin soigne les personnes malades.',darija:'الطبيب كيعالج الناس المرضى.',latin:'ṭ-ṭbīb kay-ʿāleǧ n-nās l-mṛāḍa.'},
+ {fr:'L’infirmier aide le médecin.',darija:'الممرّض كيعون الطبيب.',latin:'l-mmerreḍ kay-ʿāwen ṭ-ṭbīb.'},
+ {fr:'L’instituteur enseigne aux enfants.',darija:'المعلّم كيقري الدراري.',latin:'l-mʿellem kay-qerri d-drāri.'},
+ {fr:'L’avocat défend les gens au tribunal.',darija:'المحامي كيدافع على الناس فالمحكمة.',latin:'l-mḥāmi kay-dāfeʿ ʿla n-nās f-l-maḥkama.'},
+ {fr:'Le vétérinaire soigne les animaux.',darija:'البيطري كيعالج الحيوانات.',latin:'l-bayṭāri kay-ʿāleǧ l-ḥaywānāt.'},
+ {fr:'Le boulanger prépare le pain.',darija:'الخبّاز كيطيب الخبز.',latin:'l-xebbāz kay-ṭayyeb l-xobz.'}
+ ],
 
 };
 export const supplementaryQuestionAnswers = {
@@ -477,6 +504,16 @@ export const supplementaryQuestionAnswers = {
  {fr:'Le patient doit-il être opéré ?',darija:'واش المريض خاصو يدير شي عملية؟',latin:'wāš l-mrīḍ xāṣṣo y-dīr ši ʿamaliyya?',answerDarija:'لا، ما غاديش يحتاج لعملية.',answerLatin:'lā, ma-ġādiš y-ḥtāj l-ʿamaliyya.',answerFr:'Non, il n’aura pas besoin d’une opération.'},
  {fr:'Quel traitement le médecin prévoit-il ?',darija:'شنو هو العلاج اللي قرّر الطبيب؟',latin:'šnu huwa l-ʿilāj lli qerrer ṭ-ṭbīb?',answerDarija:'غادي يعطيه الأوكسيجين ويبدا ليه علاج بالمضادّات الحيوية.',answerLatin:'ġādi y-ʿṭīh l-oksijīn u y-bdā līh ʿilāj b-l-moḍāddāt l-ḥayawiyya.',answerFr:'Il va lui donner de l’oxygène et commencer un traitement antibiotique.'}
  ],
+ 'metiers': [
+ {fr:'Que fait le médecin ?',darija:'شنو كيدير الطبيب؟',latin:'šnu kay-dīr ṭ-ṭbīb?',answerDarija:'كيعالج الناس المرضى.',answerLatin:'kay-ʿāleǧ n-nās l-mṛāḍa.',answerFr:'Il soigne les personnes malades.'},
+ {fr:'Qui aide le médecin et donne les médicaments ?',darija:'شكون كيعون الطبيب وكيعطي الدوا؟',latin:'škūn kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā?',answerDarija:'الممرّض.',answerLatin:'l-mmerreḍ.',answerFr:'L’infirmier.'},
+ {fr:'Qui enseigne aux enfants ?',darija:'شكون كيقري الدراري؟',latin:'škūn kay-qerri d-drāri?',answerDarija:'المعلّم.',answerLatin:'l-mʿellem.',answerFr:'L’instituteur.'},
+ {fr:'Qui défend les gens au tribunal ?',darija:'شكون كيدافع على الناس فالمحكمة؟',latin:'škūn kay-dāfeʿ ʿla n-nās f-l-maḥkama?',answerDarija:'المحامي.',answerLatin:'l-mḥāmi.',answerFr:'L’avocat.'},
+ {fr:'Qui soigne les animaux ?',darija:'شكون كيعالج الحيوانات؟',latin:'škūn kay-ʿāleǧ l-ḥaywānāt?',answerDarija:'البيطري.',answerLatin:'l-bayṭāri.',answerFr:'Le vétérinaire.'},
+ {fr:'Qui construit et développe des projets ?',darija:'شكون كيبني وكيطوّر المشاريع؟',latin:'škūn kay-bni u kay-ṭawwer l-mašārīʿ?',answerDarija:'المهندس.',answerLatin:'l-mhandes.',answerFr:'L’ingénieur.'},
+ {fr:'Qui prépare le pain ?',darija:'شكون كيطيب الخبز؟',latin:'škūn kay-ṭayyeb l-xobz?',answerDarija:'الخبّاز.',answerLatin:'l-xebbāz.',answerFr:'Le boulanger.'},
+ {fr:'Qui vend la viande ?',darija:'شكون كيبيع اللحم؟',latin:'škūn kay-bīʿ l-lḥem?',answerDarija:'الجزّار.',answerLatin:'l-jazzār.',answerFr:'Le boucher.'}
+ ],
 
 };
 
@@ -582,4 +619,16 @@ export const emergencyVocabulary = [
  ['hôpital','s-sbīṭār','السبيطار'],['état / condition','l-ḥāla','الحالة'],['surveillance','l-morāqaba','المراقبة'],
  ['lit / place disponible','blāṣa','بلاصة'],['opération','ʿamaliyya','عملية'],['traitement','l-ʿilāj','العلاج'],
  ['oxygène','l-oksijīn','الأوكسيجين'],['antibiotiques','l-moḍāddāt l-ḥayawiyya','المضادّات الحيوية'],['manger','ākul','آكل'],['boire','šreb','شرب']
+];
+
+export const jobsVocabulary = [
+ ['médecin','ṭ-ṭbīb','الطبيب'],['personnes malades','n-nās l-mṛāḍa','الناس المرضى'],['infirmier','l-mmerreḍ','الممرّض'],
+ ['aider','ʿāwen','عاون'],['médicament','d-dwā','الدوا'],['instituteur / enseignant','l-mʿellem','المعلّم'],
+ ['enseigner','qerri','قرّي'],['enfants','d-drāri','الدراري'],['avocat','l-mḥāmi','المحامي'],
+ ['loi','l-qānūn','القانون'],['défendre','dāfeʿ ʿla','دافع على'],['tribunal','l-maḥkama','المحكمة'],
+ ['vétérinaire','l-bayṭāri','البيطري'],['animaux','l-ḥaywānāt','الحيوانات'],['ingénieur','l-mhandes','المهندس'],
+ ['construire','bni','بنى'],['développer','ṭawwer','طوّر'],['projets','l-mašārīʿ','المشاريع'],
+ ['boulanger','l-xebbāz','الخبّاز'],['préparer / cuire','ṭayyeb','طيّب'],['pain','l-xobz','الخبز'],
+ ['boucher','l-jazzār','الجزّار'],['vendre','bīʿ','بيع'],['viande','l-lḥem','اللحم'],
+ ['métier / profession','l-mihna','المهنة'],['société','l-mojtamaʿ','المجتمع']
 ];
