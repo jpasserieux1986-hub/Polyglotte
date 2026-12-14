@@ -194,6 +194,35 @@ export const supplementaryLessons = [
  ],questions:['Que fait Judy à la poste ?','Veut-elle envoyer ses lettres en express ?','Qu’est-ce que Paul veut envoyer ?','Que doit-il faire avant l’envoi ?']}
 
 
+
+ {id:'restaurant-karla-jason',level:'A1-A2',title:'Au restaurant — choisir et commander',dialogue:[
+  ['Serveur','تفضلو! مرحبا بكم.','t-fḍḍlu! mrḥba bikum.','Bienvenue ! Soyez les bienvenus.'],
+  ['Jason','شكرا. واش كاينة شي طبلة ديال جوج الناس؟','šukran. weš kāyna ši ṭ-ṭabla dyāl jūj d n-nās?','Merci. Est-ce qu’il y a une table pour deux personnes ?'],
+  ['Serveur','معلوم كاينة. فين بغيتو تگلسو؟','mʿlūm kāyna. fīn bġītu t-glsu?','Bien sûr. Où voulez-vous vous asseoir ?'],
+  ['Jason','بغينا واحد الطبلة حدا السرجم.','bġīna wāḥd ṭ-ṭabla ḥda s-srjem.','Nous voudrions une table près de la fenêtre.'],
+  ['Serveur','شنو بغيتو تاكلو؟','šnu bġītu t-āk lu?','Qu’est-ce que vous voulez manger ?'],
+  ['Karla','شنو عندكم؟','šnu ʿndkum?','Qu’est-ce que vous avez ?'],
+  ['Serveur','ها المينو.','hā l-mīnu.','Voici le menu.'],
+  ['Karla','أنا بغيت شالاضة وكسكسو بالغنمي.','ana bġīt šlāḍa u ksksu b-l-ġnmi.','Je voudrais une salade et du couscous à l’agneau.'],
+  ['Serveur','واخا أ للا. ونتا أ سيدي؟','wāxā a lalla. u nta a sīdi?','Très bien, madame. Et vous, monsieur ?'],
+  ['Jason','أنا كناكل غير الخضرة. واش كاينة شي ماكلة بلا لحم؟','ana kan-ākul ġīr l-xḍra. weš kāyna ši mākla bla l-ḥem?','Je ne mange que des légumes. Y a-t-il un plat sans viande ?'],
+  ['Serveur','إيه، كاينة اللوبيا.','īyeh, kāyna l-lūbya.','Oui, il y a des haricots blancs.'],
+  ['Jason','واخا. جيب ليا شالاضة وطبسيل د اللوبيا.','wāxā. jīb līya šlāḍa u ṭbsīl d l-lūbya.','D’accord. Apportez-moi une salade et une assiette de haricots blancs.'],
+  ['Serveur','واش بغيتو تشربو شي حاجة؟','weš bġītu t-šrbu ši ḥāja?','Voulez-vous boire quelque chose ?'],
+  ['Karla','أنا بغيت كوكا باردة.','ana bġīt kūka bārda.','Je voudrais un Coca bien frais.'],
+  ['Jason','أنا بغيت غير الما عافاك.','ana bġīt ġīr l-mā ʿāfāk.','Je voudrais seulement de l’eau, s’il vous plaît.'],
+  ['Jason','الحساب عافاك.','l-ḥsāb ʿāfāk.','L’addition, s’il vous plaît.'],
+  ['Serveur','ستين درهم.','sttīn drham.','Soixante dirhams.'],
+  ['Jason','هاك أ سيدي.','hāk a sīdi.','Tenez, monsieur.'],
+  ['Serveur','الله يخلف. كيف جاتكم الماكلة؟','llāh y-xlef. kīf jāt-kum l-mākla?','Merci. Comment avez-vous trouvé le repas ?'],
+  ['Karla et Jason','بنينة! عجباتنا بزاف.','bnīna! ʿjābtna bzzāf.','Délicieux ! Nous avons beaucoup aimé.'],
+  ['Serveur','بالصحة والراحة.','b-ṣ-ṣḥḥa u r-rāḥa.','Bon appétit ! (formule de politesse après le repas)'],
+  ['Karla et Jason','الله يعطيك الصحة.','llāh y-ʿṭīk ṣ-ṣḥḥa.','Merci, bonne santé à vous.']
+ ],questions:[
+  'Où Karla et Jason veulent-ils s’asseoir ?','Que commande Karla ?',
+  'Pourquoi Jason demande-t-il un plat sans viande ?','Quel plat le serveur lui propose-t-il ?',
+  'Quelles boissons commandent-ils ?','Combien coûte le repas ?'
+ ]},
 ];
 
 export const supplementaryExercises = {
@@ -299,6 +328,16 @@ export const supplementaryExercises = {
   {fr:'Remplissez ce formulaire, s’il vous plaît.',darija:'عمّر هاد المطبوع عافاك.',latin:'ʿemmer hād l-mṭbūʿ ʿāfāk.'},
   {fr:'En normal, s’il vous plaît.',darija:'غير عادي عافاك.',latin:'ġīr ʿādi ʿāfāk.'}
  ],
+
+ 'restaurant-karla-jason': [
+  {fr:'Nous voudrions une table pour deux près de la fenêtre.',darija:'بغينا واحد الطبلة ديال جوج حدا السرجم.',latin:'bġīna wāḥd ṭ-ṭabla dyāl jūj ḥda s-srjem.'},
+  {fr:'Je voudrais une salade et du couscous à l’agneau.',darija:'أنا بغيت شالاضة وكسكسو بالغنمي.',latin:'ana bġīt šlāḍa u ksksu b-l-ġnmi.'},
+  {fr:'Y a-t-il un plat sans viande ?',darija:'واش كاينة شي ماكلة بلا لحم؟',latin:'weš kāyna ši mākla bla l-ḥem?'},
+  {fr:'Apportez-moi une assiette de haricots blancs.',darija:'جيب ليا طبسيل د اللوبيا.',latin:'jīb līya ṭbsīl d l-lūbya.'},
+  {fr:'Je voudrais seulement de l’eau, s’il vous plaît.',darija:'أنا بغيت غير الما عافاك.',latin:'ana bġīt ġīr l-mā ʿāfāk.'},
+  {fr:'L’addition, s’il vous plaît.',darija:'الحساب عافاك.',latin:'l-ḥsāb ʿāfāk.'}
+ ],
+
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -397,6 +436,16 @@ export const supplementaryQuestionAnswers = {
   {fr:'Qu’est-ce que Paul veut envoyer ?',darija:'شنو بغا بول يصيفط؟',latin:'šnu bġā Paul y-ṣīfṭ?',answerDarija:'بغا يصيفط كولية لميريكان.',answerLatin:'bġā y-ṣīfṭ kūliyya l-Mīrikān.',answerFr:'Il veut envoyer un colis en Amérique.'},
   {fr:'Que doit-il faire avant l’envoi ?',darija:'شنو خاصو يدير قبل ما يصيفطها؟',latin:'šnu xāṣṣo y-dīr qbel ma y-ṣīfṭha?',answerDarija:'خاصو يعمّر المطبوع.',answerLatin:'xāṣṣo y-ʿemmer l-mṭbūʿ.',answerFr:'Il doit remplir le formulaire.'}
  ],
+
+ 'restaurant-karla-jason': [
+  {fr:'Où Karla et Jason veulent-ils s’asseoir ?',darija:'فين بغاو يگلسو كارلا وجايسون؟',latin:'fīn bġāw y-glsu Karla u Jason?',answerDarija:'بغاو يگلسو حدا السرجم.',answerLatin:'bġāw y-glsu ḥda s-srjem.',answerFr:'Ils veulent s’asseoir près de la fenêtre.'},
+  {fr:'Que commande Karla ?',darija:'شنو طلبات كارلا؟',latin:'šnu ṭlbāt Karla?',answerDarija:'طلبات شالاضة وكسكسو بالغنمي.',answerLatin:'ṭlbāt šlāḍa u ksksu b-l-ġnmi.',answerFr:'Elle commande une salade et du couscous à l’agneau.'},
+  {fr:'Pourquoi Jason demande-t-il un plat sans viande ?',darija:'علاش جايسون طلب ماكلة بلا لحم؟',latin:'ʿlāš Jason ṭleb mākla bla l-ḥem?',answerDarija:'حيت كياكل غير الخضرة.',answerLatin:'ḥīt kay-ākul ġīr l-xḍra.',answerFr:'Parce qu’il ne mange que des légumes.'},
+  {fr:'Quel plat le serveur lui propose-t-il ?',darija:'شنو اقترح عليه الگارسون؟',latin:'šnu qtreḥ ʿlīh l-garsūn?',answerDarija:'اقترح عليه اللوبيا.',answerLatin:'qtreḥ ʿlīh l-lūbya.',answerFr:'Il lui propose des haricots blancs.'},
+  {fr:'Quelles boissons commandent-ils ?',darija:'شنو طلبو يشربو؟',latin:'šnu ṭlbu y-šrbu?',answerDarija:'كارلا طلبات كوكا باردة، وجايسون طلب غير الما.',answerLatin:'Karla ṭlbāt kūka bārda, u Jason ṭleb ġīr l-mā.',answerFr:'Karla commande un Coca frais et Jason demande seulement de l’eau.'},
+  {fr:'Combien coûte le repas ?',darija:'بشحال جاهم الحساب؟',latin:'b-šḥāl jāhum l-ḥsāb?',answerDarija:'ستين درهم.',answerLatin:'sttīn drham.',answerFr:'Soixante dirhams.'}
+ ],
+
 };
 
 export const marketVocabulary = [
@@ -478,4 +527,15 @@ export const postVocabulary = [
  ['Combien vais-je payer pour envoyer ceci ?','b-šḥāl ġādi n-ṣīfṭ hād…?','بشحال غادي نصيفط هاد…؟'],
  ['Combien de temps faudra-t-il pour que cela arrive à… ?','šḥāl d l-wqt kay-xṣṣ bāš twṣel l…?','شحال د الوقت كيخص باش توصل ل…؟'],
  ['Pourquoi les lettres n’arrivent-elles pas rapidement ?','ʿlāš l-brāwāt ma-kay-wṣlū-š dġya?','علاش البراوات ما كيوصلوش دغيا؟']
+];
+
+
+export const restaurantVocabulary = [
+ ['restaurant','r-risṭora','الريسطورا'],['serveur','l-garsūn','الگارصون'],['bienvenue','mrḥba bikum','مرحبا بكم'],
+ ['table','ṭ-ṭabla','الطبلة'],['deux personnes','jūj d n-nās','جوج د الناس'],['fenêtre','s-srjem','السرجم'],
+ ['menu','l-mīnu','المينو'],['manger','ākul','آكل'],['salade','šlāḍa','شالاضة'],['couscous','ksksu','كسكسو'],
+ ['agneau','l-ġnmi','الغنمي'],['légumes','l-xḍra','الخضرة'],['viande','l-ḥem','اللحم'],['plat / nourriture','mākla','ماكلة'],
+ ['haricots blancs','l-lūbya','اللوبيا'],['assiette','ṭbsīl','طبسيل'],['boire','šreb','شرب'],['eau','l-mā','الما'],
+ ['frais / froide','bārda','باردة'],['addition','l-ḥsāb','الحساب'],['soixante','sttīn','ستين'],
+ ['délicieux','bnīna','بنينة'],['beaucoup','bzzāf','بزاف'],['bon appétit / à votre santé','b-ṣ-ṣḥḥa u r-rāḥa','بالصحة والراحة']
 ];
