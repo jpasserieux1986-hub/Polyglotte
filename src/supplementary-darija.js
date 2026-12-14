@@ -93,7 +93,7 @@ export const supplementaryLessons = [
  ['Susan','شحال من درهم؟','šḥāl mn dṛhem?','Combien en dirhams ?'],
  ['Le marchand de légumes','48 درهم.','48 dṛhem.','48 dirhams.'],
  ['Susan','هاك أ سيدي، الله يعاون.','hāk a sīdi, llāh yʿāwen.','Tenez, monsieur. Bon courage.'],
- ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxلف a lalla.','Merci beaucoup, madame.']
+ ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxlef a lalla.','Merci beaucoup, madame.']
  ],questions:['Où se trouve Susan ?','Qu’est-ce que Susan a acheté ?','Quelle quantité a-t-elle achetée de chaque chose ?','A-t-elle acheté autre chose ?']},
 ];
 
@@ -168,7 +168,10 @@ export const supplementaryQuestionAnswers = {
   {fr:'Comment s’appelle leur fille ?',darija:'شنو سميّة بنتهم؟',latin:'šnu smiyya benthom?',answerDarija:'سميتها نادية.',answerLatin:'smītha Nadia.',answerFr:'Elle s’appelle Nadia.'},
   {fr:'Comment s’appelle la mère de John ?',darija:'شنو سميّة مّ دجون؟',latin:'šnu smiyya mm John?',answerDarija:'سميتها دجودي.',answerLatin:'smītha Judy.',answerFr:'Elle s’appelle Judy.'},
   {fr:'Combien John a-t-il de frères et sœurs ?',darija:'شحال عند دجون من خوت؟',latin:'šḥāl ʿnd John mn xūt?',answerDarija:'عندو تلاتة: جوج بنات وولد.',answerLatin:'ʿndo tlāta: jūj b-nāt u wld.',answerFr:'Il en a trois : deux sœurs et un frère.'},
-  {fr:'Quel âge a le fils de Kathy ?',darija:'شحال فعمر ولد كاثي؟',latin:'šḥāl f-ʿmer wld Kathy?',answerDarija:'عندو تلات شهور.',answerLatin:'ʿndo tlāt šhūr.',answerFr:'Il a trois mois.'}
+  {fr:'Quel âge a le fils de Kathy ?',darija:'شحال فعمر ولد كاثي؟',latin:'šḥāl f-ʿmer wld Kathy?',answerDarija:'عندو تلات شهور.',answerLatin:'ʿndo tlāt šhūr.',answerFr:'Il a trois mois.'},
+  {fr:'Quel est le lien de parenté entre John et la fille de Kathy ?',darija:'شنو كتكون بنت كاثي بالنسبة لدجون؟',latin:'šnu kat-kūn bent Kathy b-nnisba l-John?',answerDarija:'هي بنت ختو، يعني بنت أخته.',answerLatin:'hiyya bent xto, yaʿni bent oxto.',answerFr:'C’est sa nièce : la fille de sa sœur.'},
+  {fr:'Qui est la plus jeune de la famille de John ?',darija:'شكون هي الصغيرة ف عائلة دجون؟',latin:'škūn hiyya ṣ-ṣġīra f-ʿāʾilat John?',answerDarija:'ختو الصغيرة ماري.',answerLatin:'xto ṣ-ṣġīra Mary.',answerFr:'C’est sa petite sœur, Mary.'},
+  {fr:'Que fait Mary ?',darija:'أش كتدير ماري؟',latin:'āš kat-dīr Mary?',answerDarija:'كتقرا فالجامعة.',answerLatin:'kat-qra f-l-jāmʿa.',answerFr:'Elle étudie à l’université.'}
  ],
  'marche-fruits-legumes': [
   {fr:'Où se trouve Susan ?',darija:'فين كاينة سوزان؟',latin:'fīn kāyna Susan?',answerDarija:'سوزان فالسوق.',answerLatin:'Susan f-s-sūq.',answerFr:'Susan est au marché.'},
