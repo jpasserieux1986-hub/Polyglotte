@@ -158,7 +158,7 @@ export const supplementaryLessons = [
  ['Amanda','واش الما سخون؟','weš l-mā sxūn?','Est-ce que l’eau est chaude ?'],
  ['Réceptionniste','إيه أ لالة.','īyeh, a lalla.','Oui, madame.'],
  ['Amanda','واخا، عطينا شامبر.','wāxa, ʿṭīna šāmbər.','D’accord, donnez-nous une chambre.'],
- ['Réceptionniste','عمّرو هاد الوراق عافاكم. كتبو عليها السمية والعنوان ورقم الباسپور.','ʿemّru hād l-wrāq ʿāfākum. ktbu ʿlīha s-smiyya, l-ʿunwān u rqm l-pāspūr.','Remplissez ces papiers, s’il vous plaît. Écrivez le nom, l’adresse et le numéro de passeport.'],
+ ['Réceptionniste','عمّرو هاد الوراق عافاكم. كتبو عليها السمية والعنوان ورقم الباسپور.','ʿemru hād l-wrāq ʿāfākum. ktbu ʿlīha s-smiyya, l-ʿunwān u rqm l-pāspūr.','Remplissez ces papiers, s’il vous plaît. Écrivez le nom, l’adresse et le numéro de passeport.'],
  ['Jack','شكرا.','šukran.','Merci.'],
  ['Réceptionniste','تفضل آ سيدي. ها الساروت ديال البيت، 156 فالطبقة اللولة.','tfḍḍel ā sīdi. hā s-sārūt dyāl l-bīt, 156 f ṭ-ṭbqa l-lūla.','Je vous en prie, monsieur. Voici la clé de la chambre, la 156, au premier étage.']
  ],questions:['Où sont allés Jack et Amanda ?','Combien de chambres ont-ils voulu ?','Quel est le prix de la chambre ?','Est-ce que cet hôtel est bon marché ?','Que doivent-ils faire pour y séjourner ?']},
@@ -166,7 +166,7 @@ export const supplementaryLessons = [
  ['Mark','السلام عليكم.','s-salāmu ʿalaykum.','Bonjour. (Que la paix soit sur vous.)'],
  ['Le Hajj','وعليكم السلام.','wa ʿalaykum s-salām.','Bonjour. (Et que la paix soit sur vous.)'],
  ['Mark','واش كاينة شي دار للكرا؟','weš kāyna ši dār l-kra?','Y a-t-il une maison à louer ?'],
- ['Le Hajj','واش بغيتي محال كبير ولا صغير؟','weš bġīti maḥall kbīr wlla ṣġīr?','Tu veux une grande maison ou une petite ?'],
+ ['Le Hajj','واش بغيتي دار كبيرة ولا صغيرة؟','weš bġīti dār kbīra wlla ṣġīra?','Tu veux une grande maison ou une petite ?'],
  ['Mark','بغيت دار متوسطة، يكون فيها صالون وبيت النعاس والدوش والكوزينة، وتدخل ليها الشمس، ويكون السطح ديالي بوحدي.','bġīt dār mtwessṭa, ykūn fīha ṣ-ṣālūn u bīt n-nʿās u d-dūš u l-kūzīna, u katdxel līha š-šems, u ykūn s-ṭṭeḥ dyāli b-wḥdi.','Je voudrais une maison de taille moyenne, avec un salon, une chambre, une douche et une cuisine, bien ensoleillée, et avec une terrasse rien que pour moi.'],
  ['Le Hajj','كاينة وحدة، ولكن الثمن ديالها عشرين ألف ريال.','kāyna wāḥda, wlākīn t-taman dyālha ʿšrīn alf riyāl.','Il y en a une, mais elle coûte 20 000 rials.'],
  ['Mark','لا، بزاف عليا، حيث أنا غير بوحدي وما غاديش نقدر نخلص هاد الثمن.','lā, bzzāf ʿliyya, ḥīt ana ġīr b-wḥdi u ma-ġādīš n-qder n-xelleṣ hād t-taman.','Non, c’est trop cher pour moi, car je suis seul et je ne pourrai pas payer ce prix.'],
@@ -352,7 +352,7 @@ export const supplementaryQuestionAnswers = {
   {fr:'Combien de types de chambres leur propose-t-on ?',darija:'شحال من نوع ديال الشامبر عرض عليهم؟',latin:'šḥāl mn nūʿ dyāl š-šāmbər ʿreḍ ʿlīhum?',answerDarija:'عرض عليهم شامبر فيها فراش كبير وشامبر فيها جوج فراشات.',answerLatin:'ʿreḍ ʿlīhum šāmbər fīha frāš kbīr u šāmbər fīha jūj frāšāt.',answerFr:'On leur propose une chambre avec un grand lit et une autre avec deux lits.'},
   {fr:'Quel est le prix d’une nuit ?',darija:'بشحال ليلة وحدة؟',latin:'b-šḥāl līla wāḥda?',answerDarija:'مية وأربعين درهم.',answerLatin:'miyya u rbʿīn drham.',answerFr:'Cent quarante dirhams.'},
   {fr:'Est-ce que cet hôtel est bon marché ?',darija:'واش هاد لوطيل رخيص؟',latin:'weš hād lūṭīl rxīṣ?',answerDarija:'لا، ليلة وحدة كتكلّف مية وأربعين درهم.',answerLatin:'lā, līla wāḥda kat-kellef miyya u rbʿīn drham.',answerFr:'Non, une nuit coûte 140 dirhams.'},
-  {fr:'Que doivent-ils faire pour y séjourner ?',darija:'شنو خاصهم يديرو باش يگلسو فهاد لوطيل؟',latin:'šnu xāṣṣhum y-dīru bāš y-glsu f-hād lūṭīl?',answerDarija:'خاصهم يعمّرو الوراق ويكتبو السمية والعنوان ورقم الباسپور.',answerLatin:'xāṣṣhum y-ʿemّru l-wrāq u y-ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.',answerFr:'Ils doivent remplir les papiers et y écrire leur nom, leur adresse et leur numéro de passeport.'}
+  {fr:'Que doivent-ils faire pour y séjourner ?',darija:'شنو خاصهم يديرو باش يگلسو فهاد لوطيل؟',latin:'šnu xāṣṣhum y-dīru bāš y-glsu f-hād lūṭīl?',answerDarija:'خاصهم يعمّرو الوراق ويكتبو السمية والعنوان ورقم الباسپور.',answerLatin:'xāṣṣhum y-ʿemru l-wrāq u y-ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.',answerFr:'Ils doivent remplir les papiers et y écrire leur nom, leur adresse et leur numéro de passeport.'}
  ],
  'maison-a-louer': [
   {fr:'Pourquoi Mark est-il allé voir le Hajj ?',darija:'علاش مشى مارك عند الحاج؟',latin:'ʿlāš mša Mark ʿnd l-ḥājj?',answerDarija:'مشى يقلب على شي دار للكرا.',answerLatin:'mša y-qelleb ʿla ši dār l-kra.',answerFr:'Il est allé chercher une maison à louer.'},
