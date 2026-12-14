@@ -95,6 +95,32 @@ export const supplementaryLessons = [
  ['Susan','هاك أ سيدي، الله يعاون.','hāk a sīdi, llāh yʿāwen.','Tenez, monsieur. Bon courage.'],
  ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxlef a lalla.','Merci beaucoup, madame.']
  ],questions:['Où se trouve Susan ?','Qu’est-ce que Susan a acheté ?','Quelle quantité a-t-elle achetée de chaque chose ?','A-t-elle acheté autre chose ?']},
+
+ {id:'conjugaison-passe',level:'A2',title:'Conjugaison — raconter au passé',dialogue:[
+ ['Exemple 1','طوني شرب الحليب.','Tony šreb l-ḥlīb.','Tony a bu le lait.'],
+ ['Exemple 2','أحمد شرى طوموبيل.','Ahmed šra ṭṭumobil.','Ahmed a acheté une voiture.'],
+ ['Exemple 3','المتطوعين مشاو للسوق.','l-mutaṭawwiʿīn mšāw l-sūq.','Les bénévoles sont allés au marché.'],
+ ['Exemple 4','لطيفة دّات الدراري للمدرسة.','Latifa ddāt d-drāri l-l-mdərsa.','Latifa a emmené les enfants à l’école.'],
+ ['Exemple 5','واش نسيتي المگانة فالدار؟','weš nsīti l-magana f-d-dār?','Est-ce que tu as oublié la montre à la maison ?'],
+ ['Exemple 6','گريگ عطى الفلوس لأيمي.','Greg ʿṭa l-flūs l-Amy.','Greg a donné l’argent à Amy.'],
+ ['Exemple 7','الدراري سافرو مع صحابهم.','d-drāri sāfru mʿa ṣḥābhum.','Les enfants ont voyagé avec leurs amis.'],
+ ['Exemple 8','سارة ما كتاكلش اللحم.','Sara ma-katākul-š l-lḥem.','Sara ne mange pas de viande.'],
+ ['Exemple 9','سلّم على موالين الدار.','sellem ʿla mwālin d-dār.','Dis bonjour aux habitants de la maison.'],
+ ['Exemple 10','جيري كيخاف من طوم.','Jerry kay-xāf mn Tom.','Jerry a peur de Tom.']
+ ],questions:[]},
+ {id:'conjugaison-conditionnel',level:'A2-B1',title:'Conjugaison — la condition et ses conséquences',dialogue:[
+ ['Exemple 1','إلا طلبو منك الفلوس، مشي معاهم للبنكة.','ila ṭlbu mnnek l-flūs, mši mʿāhum l-l-banka.','S’ils te demandent de l’argent, va avec eux à la banque.'],
+ ['Exemple 2','إلا سافرت، غادي نجيب كادو.','ila sāfert, ghādi njīb kado.','Si je voyage, j’apporterai un cadeau.'],
+ ['Exemple 3','إلا ما لقيتيهمش فالدار، عيّط ليا.','ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.','Si tu ne les trouves pas à la maison, appelle-moi.'],
+ ['Exemple 4','إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.','ila xsert, ma-yemken-š līya nṣīft līha l-flūs.','Si je perds, je ne pourrai pas lui envoyer l’argent.'],
+ ['Exemple 5','إلا جيتي عندي، غادي نعطيك التصاور.','ila jīti ʿndi, ghādi nʿṭīk t-tṣāwer.','Si tu viens chez moi, je te donnerai les photos.'],
+ ['Exemple 6','إلا سافرت، غادي نسكن فلوطيل.','ila sāfert, ghādi n-sken f-lotil.','Si je voyage, je logerai à l’hôtel.'],
+ ['Exemple 7','إلا مشيتي لمراكش، زور جامع الفنا.','ila mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.','Si tu vas à Marrakech, visite la place Jemaa el-Fna.'],
+ ['Exemple 8','إلا نسيتي، غادي نفكّرك.','ila nsīti, ghādi nfekkrek.','Si tu oublies, je te le rappellerai.'],
+ ['Exemple 9','إلا كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.','ila kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.','S’il y a du soleil dimanche prochain, on ira à la mer.'],
+ ['Exemple 10','إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.','ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.','Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.'],
+ ['Exemple 11','إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.','ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.','Si tu ne respectes pas le code de la route, tu en paieras les conséquences.']
+ ],questions:[]},
 ];
 
 export const supplementaryExercises = {
@@ -132,7 +158,33 @@ export const supplementaryExercises = {
   {fr:'Où est la gare, s’il te plaît ?',darija:'فين لاگار عفاك؟',latin:'fīn la-gār ʿafāk?'},
   {fr:'Continue tout droit.',darija:'سير نيشان.',latin:'sīr nīšān.'},
   {fr:'Tourne à gauche.',darija:'ضور على ليسر.',latin:'ḍūr ʿla l-līser.'}
- ]
+ ],
+
+ 'conjugaison-passe': [
+  {fr:'Tony a bu le lait.',darija:'طوني شرب الحليب.',latin:'Tony šreb l-ḥlīb.'},
+  {fr:'Ahmed a acheté une voiture.',darija:'أحمد شرى طوموبيل.',latin:'Ahmed šra ṭṭumobil.'},
+  {fr:'Les bénévoles sont allés au marché.',darija:'المتطوعين مشاو للسوق.',latin:'l-mutaṭawwiʿīn mšāw l-sūq.'},
+  {fr:'Latifa a emmené les enfants à l’école.',darija:'لطيفة دّات الدراري للمدرسة.',latin:'Latifa ddāt d-drāri l-l-mdərsa.'},
+  {fr:'Est-ce que tu as oublié la montre à la maison ?',darija:'واش نسيتي المگانة فالدار؟',latin:'weš nsīti l-magana f-d-dār?'},
+  {fr:'Greg a donné l’argent à Amy.',darija:'گريگ عطى الفلوس لأيمي.',latin:'Greg ʿṭa l-flūs l-Amy.'},
+  {fr:'Les enfants ont voyagé avec leurs amis.',darija:'الدراري سافرو مع صحابهم.',latin:'d-drāri sāfru mʿa ṣḥābhum.'},
+  {fr:'Sara ne mange pas de viande.',darija:'سارة ما كتاكلش اللحم.',latin:'Sara ma-katākul-š l-lḥem.'},
+  {fr:'Dis bonjour aux habitants de la maison.',darija:'سلّم على موالين الدار.',latin:'sellem ʿla mwālin d-dār.'},
+  {fr:'Jerry a peur de Tom.',darija:'جيري كيخاف من طوم.',latin:'Jerry kay-xāf mn Tom.'}
+ ],
+ 'conjugaison-conditionnel': [
+  {fr:'S’ils te demandent de l’argent, va avec eux à la banque.',darija:'إلا طلبو منك الفلوس، مشي معاهم للبنكة.',latin:'ila ṭlbu mnnek l-flūs, mši mʿāhum l-l-banka.'},
+  {fr:'Si je voyage, j’apporterai un cadeau.',darija:'إلا سافرت، غادي نجيب كادو.',latin:'ila sāfert, ghādi njīb kado.'},
+  {fr:'Si tu ne les trouves pas à la maison, appelle-moi.',darija:'إلا ما لقيتيهمش فالدار، عيّط ليا.',latin:'ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.'},
+  {fr:'Si je perds, je ne pourrai pas lui envoyer l’argent.',darija:'إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.',latin:'ila xsert, ma-yemken-š līya nṣīft līha l-flūs.'},
+  {fr:'Si tu viens chez moi, je te donnerai les photos.',darija:'إلا جيتي عندي، غادي نعطيك التصاور.',latin:'ila jīti ʿndi, ghādi nʿṭīk t-tṣāwer.'},
+  {fr:'Si je voyage, je logerai à l’hôtel.',darija:'إلا سافرت، غادي نسكن فلوطيل.',latin:'ila sāfert, ghādi n-sken f-lotil.'},
+  {fr:'Si tu vas à Marrakech, visite la place Jemaa el-Fna.',darija:'إلا مشيتي لمراكش، زور جامع الفنا.',latin:'ila mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.'},
+  {fr:'Si tu oublies, je te le rappellerai.',darija:'إلا نسيتي، غادي نفكّرك.',latin:'ila nsīti, ghādi nfekkrek.'},
+  {fr:'S’il y a du soleil dimanche prochain, on ira à la mer.',darija:'إلا كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.',latin:'ila kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.'},
+  {fr:'Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.',darija:'إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.',latin:'ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.'},
+  {fr:'Si tu ne respectes pas le code de la route, tu en paieras les conséquences.',darija:'إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.',latin:'ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.'}
+ ],
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
