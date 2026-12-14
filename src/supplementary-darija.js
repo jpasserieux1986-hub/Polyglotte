@@ -124,12 +124,12 @@ export const supplementaryLessons = [
  ['Exemple 3','إلا ما لقيتيهمش فالدار، عيّط ليا.','ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.','Si tu ne les trouves pas à la maison, appelle-moi.'],
  ['Exemple 4','إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.','ila xsert, ma-yemken-š līya nṣīft līha l-flūs.','Si je perds, je ne pourrai pas lui envoyer l’argent.'],
  ['Exemple 5','إلا جيتي عندي، غادي نعطيك التصاور.','ila jīti ʿndi, ghādi nʿṭīk t-tṣāwer.','Si tu viens chez moi, je te donnerai les photos.'],
- ['Exemple 6','إلا سافرت، غادي نسكن فلوطيل.','ila sāfert, ghādi n-sken f-lotil.','Si je voyage, je logerai à l’hôtel.'],
- ['Exemple 7','إلا مشيتي لمراكش، زور جامع الفنا.','ila mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.','Si tu vas à Marrakech, visite la place Jemaa el-Fna.'],
- ['Exemple 8','إلا نسيتي، غادي نفكّرك.','ila nsīti, ghādi nfekkrek.','Si tu oublies, je te le rappellerai.'],
- ['Exemple 9','إلا كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.','ila kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.','S’il y a du soleil dimanche prochain, on ira à la mer.'],
- ['Exemple 10','إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.','ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.','Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.'],
- ['Exemple 11','إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.','ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.','Si tu ne respectes pas le code de la route, tu en paieras les conséquences.']
+ ['Avec kun — 1','كون سافرت، غادي نسكن فلوطيل.','kun sāfert, ghādi n-sken f-lotil.','Si je voyage, je logerai à l’hôtel.'],
+ ['Avec kun — 2','كون مشيتي لمراكش، زور جامع الفنا.','kun mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.','Si tu vas à Marrakech, visite la place Jemaa el-Fna.'],
+ ['Avec kun — 3','كون نسيتي، غادي نفكّرك.','kun nsīti, ghādi nfekkrek.','Si tu oublies, je te le rappellerai.'],
+ ['Avec kun — 4','كون كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.','kun kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.','S’il y a du soleil dimanche prochain, on ira à la mer.'],
+ ['Avec kun — 5','كون تعلمتي العربية مزيان، غادي تكون متطوع ناجح.','kun tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.','Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.'],
+ ['Avec kun — 6','كون ما حترمتيش قانون السير، غادي تجيبها فراسك.','kun ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.','Si tu ne respectes pas le code de la route, tu en paieras les conséquences.']
  ],questions:[]},
 
  {id:'voyage-marrakech',level:'A1-A2',title:'Préparer un voyage à Marrakech',dialogue:[
@@ -334,12 +334,12 @@ export const supplementaryExercises = {
   {fr:'Si tu ne les trouves pas à la maison, appelle-moi.',darija:'إلا ما لقيتيهمش فالدار، عيّط ليا.',latin:'ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.'},
   {fr:'Si je perds, je ne pourrai pas lui envoyer l’argent.',darija:'إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.',latin:'ila xsert, ma-yemken-š līya nṣīft līha l-flūs.'},
   {fr:'Si tu viens chez moi, je te donnerai les photos.',darija:'إلا جيتي عندي، غادي نعطيك التصاور.',latin:'ila jīti ʿndi, ghādi nʿṭīk t-tṣāwer.'},
-  {fr:'Si je voyage, je logerai à l’hôtel.',darija:'إلا سافرت، غادي نسكن فلوطيل.',latin:'ila sāfert, ghādi n-sken f-lotil.'},
-  {fr:'Si tu vas à Marrakech, visite la place Jemaa el-Fna.',darija:'إلا مشيتي لمراكش، زور جامع الفنا.',latin:'ila mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.'},
-  {fr:'Si tu oublies, je te le rappellerai.',darija:'إلا نسيتي، غادي نفكّرك.',latin:'ila nsīti, ghādi nfekkrek.'},
-  {fr:'S’il y a du soleil dimanche prochain, on ira à la mer.',darija:'إلا كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.',latin:'ila kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.'},
-  {fr:'Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.',darija:'إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.',latin:'ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.'},
-  {fr:'Si tu ne respectes pas le code de la route, tu en paieras les conséquences.',darija:'إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.',latin:'ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.'}
+  {fr:'Si je voyage, je logerai à l’hôtel (avec kun).',darija:'كون سافرت، غادي نسكن فلوطيل.',latin:'kun sāfert, ghādi n-sken f-lotil.'},
+  {fr:'Si tu vas à Marrakech, visite la place Jemaa el-Fna (avec kun).',darija:'كون مشيتي لمراكش، زور جامع الفنا.',latin:'kun mšīti l-Marrakech, zūr Jāmeʿ l-Fnā.'},
+  {fr:'Si tu oublies, je te le rappellerai (avec kun).',darija:'كون نسيتي، غادي نفكّرك.',latin:'kun nsīti, ghādi nfekkrek.'},
+  {fr:'S’il y a du soleil dimanche prochain, on ira à la mer (avec kun).',darija:'كون كانت الشمس نهار الحد الجاي، غادي نمشيو للبحر.',latin:'kun kānet š-šems nhār l-ḥed j-jāy, ghādi nmšīw l-l-bḥer.'},
+  {fr:'Si tu apprends bien l’arabe, tu deviendras un bénévole efficace (avec kun).',darija:'كون تعلمتي العربية مزيان، غادي تكون متطوع ناجح.',latin:'kun tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.'},
+  {fr:'Si tu ne respectes pas le code de la route, tu en paieras les conséquences (avec kun).',darija:'كون ما حترمتيش قانون السير، غادي تجيبها فراسك.',latin:'kun ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.'}
  ],
  'voyage-marrakech': [
   {fr:'Je vais voyager à Marrakech.',darija:'غادية نسافر لمراكش.',latin:'ġādya n-sāfer l-Marrākeš.'},
