@@ -404,7 +404,16 @@ export const supplementaryExercises = {
   {fr:'Chaque jour, elle se lève tôt et elle court.',darija:'كل نهار كتفيق بكري وكتجري.',latin:'kul nhār kat-fīq bekri u kat-jri.'},
   {fr:'Ensuite, elle prend une douche et son petit-déjeuner.',darija:'من بعد كتدوش وكتفطر.',latin:'mn bʿd kat-dūš u kat-fṭer.'},
   {fr:'Elle travaille jusqu’à onze heures et demie.',darija:'كتخدم حتى للحادية عشرة ونص.',latin:'kat-xdem ḥtta l-ḥādya ʿšra u nṣ.'},
-  {fr:'Le soir, elle lit avant de dormir.',darija:'فالليل كتقرا قبل ما تنعس.',latin:'f-l-līl kat-qra qbel ma t-nʿes.'}
+  {fr:'Le soir, elle lit avant de dormir.',darija:'فالليل كتقرا قبل ما تنعس.',latin:'f-l-līl kat-qra qbel ma t-nʿes.'},
+
+  {fr:'A. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
+  {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيّق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-feyyeq d-drāri.'},
+  {fr:'C. Je me lève à 7 h 30.',darija:'كنوض ف السبعة ونص.',latin:'kan-nūḍ f-s-sbʿa u nṣ.'},
+  {fr:'D. L’après-midi, je fais les courses ou je reste paresseux à la maison.',darija:'فالعشية كنقضى ولا كنخمّل فالدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-xemmel f-d-dār.'},
+  {fr:'E. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
+  {fr:'F. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
+  {fr:'G. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
+  {fr:'H. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'}
  ],
 };
 export const supplementaryQuestionAnswers = {
