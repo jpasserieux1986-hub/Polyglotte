@@ -413,7 +413,8 @@ export const supplementaryExercises = {
   {fr:'E. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
   {fr:'F. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
   {fr:'G. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
-  {fr:'H. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'}
+  {fr:'H. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
+  {fr:'I. Je me couche généralement à 23 h.',darija:'غالباً كننعس ف الحداش.',latin:'ġāliban kan-nʿes f-l-ḥdāš.'}
  ],
 };
 export const supplementaryQuestionAnswers = {
