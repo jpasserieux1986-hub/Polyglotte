@@ -257,6 +257,22 @@ export const supplementaryExercises = {
   {fr:'Je vais me promener.',darija:'غادية نتسارى.',latin:'ġādya n-tsāra.'},
   {fr:'Alors, bon voyage !',darija:'إوا، طريق السلامة.',latin:'īwa, ṭrīq s-slāma.'}
  ],
+
+ 'hotel-jack-amanda': [
+  {fr:'Est-ce qu’il y a une chambre ?',darija:'واش كاين شي شامبر؟',latin:'weš kāyn ši šāmbər?'},
+  {fr:'Nous voudrions une chambre avec un grand lit.',darija:'بغينا ديال فراش واحد كبير.',latin:'bġīna dyāl frāš wāḥd kbīr.'},
+  {fr:'Combien coûte une nuit ?',darija:'بشحال ليلة وحدة؟',latin:'b-šḥāl līla wāḥda?'},
+  {fr:'Est-ce que l’eau est chaude ?',darija:'واش الما سخون؟',latin:'weš l-mā sxūn?'},
+  {fr:'Écrivez le nom, l’adresse et le numéro de passeport.',darija:'كتبو السمية والعنوان ورقم الباسپور.',latin:'ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.'}
+ ],
+ 'maison-a-louer': [
+  {fr:'Y a-t-il une maison à louer ?',darija:'واش كاينة شي دار للكرا؟',latin:'weš kāyna ši dār l-kra?'},
+  {fr:'Je voudrais une maison de taille moyenne.',darija:'بغيت دار متوسطة.',latin:'bġīt dār mtwessṭa.'},
+  {fr:'Je voudrais un salon, une chambre, une douche et une cuisine.',darija:'بغيت صالون وبيت النعاس والدوش والكوزينة.',latin:'bġīt ṣ-ṣālūn u bīt n-nʿās u d-dūš u l-kūzīna.'},
+  {fr:'C’est trop cher pour moi.',darija:'بزاف عليا.',latin:'bzzāf ʿliyya.'},
+  {fr:'Combien veux-tu payer ?',darija:'شحال بغيتي تخلص؟',latin:'šḥāl bġīti t-xelleṣ?'},
+  {fr:'Reviens de temps en temps.',darija:'رجع عندي مرة مرة.',latin:'rjeʿ ʿndi mrra mrra.'}
+ ],
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -330,6 +346,20 @@ export const supplementaryQuestionAnswers = {
   {fr:'Où va-t-elle loger ?',darija:'فين غادية تگلس؟',latin:'fīn ġādya t-gls?',answerDarija:'غادية تگلس ف لوطيل.',answerLatin:'ġādya t-gls f-lūṭīl.',answerFr:'Elle va loger à l’hôtel.'},
   {fr:'Quels lieux souhaite-t-elle visiter ?',darija:'شنو هما البلايص اللي بغات تزور؟',latin:'šnu huma l-blāyeṣ lli bġāt tzūr?',answerDarija:'بغات تمشي لجامع الفنا وقصر البديع.',answerLatin:'bġāt tmši l-Jāmeʿ l-Fnā u Qṣer l-Bdīʿ.',answerFr:'Elle veut aller à Jemaa el-Fna et au palais El Badi.'}
  ],
+
+ 'hotel-jack-amanda': [
+  {fr:'Où sont allés Jack et Amanda ?',darija:'فين مشاو دجاك وأماندا؟',latin:'fīn mšāw Jack u Amanda?',answerDarija:'مشاو للفندق.',answerLatin:'mšāw l-fondoq.',answerFr:'Ils sont allés à l’hôtel.'},
+  {fr:'Combien de types de chambres leur propose-t-on ?',darija:'شحال من نوع ديال الشامبر عرض عليهم؟',latin:'šḥāl mn nūʿ dyāl š-šāmbər ʿreḍ ʿlīhum?',answerDarija:'عرض عليهم شامبر فيها فراش كبير وشامبر فيها جوج فراشات.',answerLatin:'ʿreḍ ʿlīhum šāmbər fīha frāš kbīr u šāmbər fīha jūj frāšāt.',answerFr:'On leur propose une chambre avec un grand lit et une autre avec deux lits.'},
+  {fr:'Quel est le prix d’une nuit ?',darija:'بشحال ليلة وحدة؟',latin:'b-šḥāl līla wāḥda?',answerDarija:'مية وأربعين درهم.',answerLatin:'miyya u rbʿīn drham.',answerFr:'Cent quarante dirhams.'},
+  {fr:'Que doivent-ils écrire sur les papiers ?',darija:'شنو خاصهم يكتبو فالوراق؟',latin:'šnu xāṣṣhum y-ktbu f-l-wrāq?',answerDarija:'خاصهم يكتبو السمية والعنوان ورقم الباسپور.',answerLatin:'xāṣṣhum y-ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.',answerFr:'Ils doivent écrire leur nom, leur adresse et leur numéro de passeport.'}
+ ],
+ 'maison-a-louer': [
+  {fr:'Pourquoi Mark est-il allé voir le Hajj ?',darija:'علاش مشى مارك عند الحاج؟',latin:'ʿlāš mša Mark ʿnd l-ḥājj?',answerDarija:'مشى يقلب على شي دار للكرا.',answerLatin:'mša y-qelleb ʿla ši dār l-kra.',answerFr:'Il est allé chercher une maison à louer.'},
+  {fr:'Quels espaces voulait-il dans la maison ?',darija:'شنو بغا يكون فالدار؟',latin:'šnu bġā ykūn f-d-dār?',answerDarija:'بغا صالون وبيت النعاس والدوش والكوزينة وسطح بوحدو.',answerLatin:'bġā ṣ-ṣālūn u bīt n-nʿās u d-dūš u l-kūzīna u s-ṭṭeḥ b-wḥdu.',answerFr:'Il voulait un salon, une chambre, une douche, une cuisine et une terrasse privée.'},
+  {fr:'Pourquoi refuse-t-il la maison ?',darija:'علاش ما بغاهاش؟',latin:'ʿlāš ma-bġāhā-š?',answerDarija:'حيت الثمن ديالها بزاف عليه.',answerLatin:'ḥīt t-taman dyālha bzzāf ʿlīh.',answerFr:'Parce qu’elle est trop chère pour lui.'},
+  {fr:'Combien propose-t-il de payer ?',darija:'شحال عرض يخلص؟',latin:'šḥāl ʿreḍ y-xelleṣ?',answerDarija:'عرض عشرة آلاف ريال.',answerLatin:'ʿreḍ ʿšra ālāf riyāl.',answerFr:'Il propose 10 000 rials.'},
+  {fr:'Quand doit-il revenir ?',darija:'فوقاش خاصو يرجع؟',latin:'fūqāš xāṣṣo yrjeʿ?',answerDarija:'خاصو يرجع مرة مرة.',answerLatin:'xāṣṣo yrjeʿ mrra mrra.',answerFr:'Il doit revenir de temps en temps.'}
+ ],
 };
 
 export const marketVocabulary = [
@@ -377,4 +407,22 @@ export const travelVocabulary = [
  ['Où vend-on les billets, s’il vous plaît ?','fīn kay-qṭʿū l-wrāq ʿāfāk?','فين كيقطعو الوراق عافاك؟'],
  ['Puis-je réserver une couchette pour Oujda ?','weš ymken līya n-rizirvī kūšīṭ l-Wjda?','واش يمكن ليا نريزيرڤي كوشيط لوجدة؟'],
  ['Je veux garder le billet.','bġīt n-ḥtāfeḍ b-l-wrqa.','بغيت نحتافظ بالورقة.']
+];
+
+export const hotelVocabulary = [
+ ['hôtel','l-fondoq / lūṭīl','الفندق / لوطيل'],['réceptionniste / propriétaire de l’hôtel','mūl l-fondoq','مول الفندق'],
+ ['chambre','šāmbər / bīt','شامبر / بيت'],['lit','frāš','فراش'],['grand lit','frāš kbīr','فراش كبير'],
+ ['salle de bains','l-ḥammām','الحمّام'],['eau','l-mā','الما'],['chaud','sxūn','سخون'],['nuit','līla','ليلة'],
+ ['dirham','drham','درهم'],['papiers / formulaires','l-wrāq','الوراق'],['nom','s-smiyya','السمية'],
+ ['adresse','l-ʿunwān','العنوان'],['numéro de passeport','rqm l-pāspūr','رقم الباسپور'],['clé','s-sārūt','الساروت'],
+ ['étage','ṭ-ṭbqa','الطبقة'],['premier étage','ṭ-ṭbqa l-lūla','الطبقة اللولة']
+];
+export const housingVocabulary = [
+ ['immeuble','ʿimāra','عمارة'],['étage','ṭ-ṭbqa','طبقة'],['appartement','brṭma','برطمة'],['maison','dār','دار'],
+ ['escaliers','druj','دروج'],['ascenseur','sansūr','سانسور'],['balcon','balkūn','بالكون'],
+ ['salle de bains','l-ḥammām','الحمّام'],['douche','d-dūš','الدوش'],['cuisine','l-kūzīna','الكوزينة'],
+ ['voisin / voisine','jār / jāra','جار / جارة'],['voisins','jīrān','جيران'],['salon','ṣ-ṣālūn','صالون'],
+ ['chambre à coucher','bīt n-nʿās','بيت النعاس'],['salle de bains / toilettes','bīt l-mā / ṭwālīṭ','بيت الما / طواليط'],
+ ['agent immobilier (en ville)','s-səmsār','السمسار'],['Je cherche une maison à louer.','kan-qelleb ʿla ši dār l-kra.','كنقلب على شي دار للكرا.'],
+ ['Peux-tu me la montrer ?','weš ymken lik t-werrīha līya?','واش يمكن ليك تورّيها ليا؟']
 ];
