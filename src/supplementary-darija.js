@@ -292,7 +292,7 @@ export const supplementaryQuestionAnswers = {
   {fr:'Que doit-il faire jusqu’à la troisième rue ?',darija:'شنو خاصو يدير حتى للزنقة التالتة؟',latin:'šnu xāṣṣo ydir ḥtta l-z-znqa t-tālta?',answerDarija:'خاصو يمشي نيشان حتى للزنقة التالتة.',answerLatin:'xāṣṣo ymši nīšān ḥtta l-z-znqa t-tālta.',answerFr:'Il doit continuer tout droit jusqu’à la troisième rue.'},
   {fr:'De quel côté doit-il tourner ensuite ?',darija:'من أي جهة خاصو يدور؟',latin:'mn āy jiha xāṣṣo ydūr?',answerDarija:'خاصو يدور على ليسر، ومن بعد على ليمن.',answerLatin:'xāṣṣo ydūr ʿla l-līser, u mn bʿd ʿla l-līmen.',answerFr:'Il doit tourner à gauche, puis à droite.'},
   {fr:'Jason est-il français ?',darija:'واش جايسون فرَنساوي؟',latin:'weš Jason fransāwi?',answerDarija:'لا، هو مِريكاني.',answerLatin:'lā, huwa mīrikāni.',answerFr:'Non, il est américain.'}
- ]
+ ],
  'voyage-marrakech': [
   {fr:'Que va faire Jill la semaine prochaine ?',darija:'شنو غادية تدير جيل السيمانة الجاية؟',latin:'šnu ġādya t-dīr Jill s-sīmāna j-jāya?',answerDarija:'غادية تسافر لمراكش.',answerLatin:'ġādya tsāfer l-Marrākeš.',answerFr:'Elle va voyager à Marrakech.'},
   {fr:'À quelle heure part-elle de Rabat ?',darija:'فوقاش غادية تخرج من الرباط؟',latin:'fūqāš ġādya t-xrej mn R-Rbāṭ?',answerDarija:'غادية تخرج ف التمنية ونص د الصباح.',answerLatin:'ġādya t-xrej f-t-tmnya u nṣ d-ṣ-ṣbāḥ.',answerFr:'Elle part à huit heures et demie du matin.'},
