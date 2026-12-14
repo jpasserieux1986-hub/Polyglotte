@@ -220,7 +220,26 @@ export const supplementaryLessons = [
   'Pourquoi Jason demande-t-il un plat sans viande ?','Quel plat le serveur lui propose-t-il ?',
   'Quelles boissons commandent-ils ?','Combien coûte le repas ?'
  ]},
- {id:'urgences',level:'A2-B1',title:'Aux urgences — décrire ses symptômes',dialogue:[
+  {id:'metiers',level:'A1-A2',title:'Les métiers — qui fait quoi ?',dialogue:[
+ ['Maîtresse','اليوم غادي نهضرو على المهن. شكون عارف شنو كيدير الطبيب؟','l-yūm ġādi n-hḍru ʿla l-mihan. škūn ʿāref šnu kay-dīr ṭ-ṭbīb?','Aujourd’hui, nous allons parler des métiers. Qui sait ce que fait le médecin ?'],
+ ['Élève','الطبيب كيعالج الناس المرضى.','ṭ-ṭbīb kay-ʿāleǧ n-nās l-mṛāḍa.','Le médecin soigne les personnes malades.'],
+ ['Maîtresse','مزيان. وشكون كيعون الطبيب؟','mzyān. u škūn kay-ʿāwen ṭ-ṭbīb?','Très bien. Et qui aide le médecin ?'],
+ ['Élève','الممرّض كيعون الطبيب وكيعطي الدوا.','l-mmerreḍ kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā.','L’infirmier aide le médecin et donne les médicaments.'],
+ ['Maîtresse','دابا، شكون كيقري الدراري؟','dāba, škūn kay-qerri d-drāri?','Maintenant, qui enseigne aux enfants ?'],
+ ['Élève','المعلّم كيقري الدراري فالمدرسة.','l-mʿellem kay-qerri d-drāri f-l-madrasa.','L’instituteur enseigne aux enfants à l’école.'],
+ ['Maîtresse','وإلا كان شي مشكل فالقانون، شكون كيدافع على الناس؟','u ila kān ši moškil f-l-qānūn, škūn kay-dāfeʿ ʿla n-nās?','Et s’il y a un problème juridique, qui défend les gens ?'],
+ ['Élève','المحامي كيدافع على الناس فالمحكمة.','l-mḥāmi kay-dāfeʿ ʿla n-nās f-l-maḥkama.','L’avocat défend les gens au tribunal.'],
+ ['Maîtresse','وشكون كيعالج الحيوانات؟','u škūn kay-ʿāleǧ l-ḥaywānāt?','Qui soigne les animaux ?'],
+ ['Élève','البيطري كيعالج الحيوانات.','l-bayṭāri kay-ʿāleǧ l-ḥaywānāt.','Le vétérinaire soigne les animaux.'],
+ ['Maîtresse','شكون كيبني وكيطوّر المشاريع؟','škūn kay-bni u kay-ṭawwer l-mašārīʿ?','Qui construit et développe des projets ?'],
+ ['Élève','المهندس كيبني وكيطوّر المشاريع.','l-mhandes kay-bni u kay-ṭawwer l-mašārīʿ.','L’ingénieur construit et développe des projets.'],
+ ['Maîtresse','وشكون كيطيب الخبز؟','u škūn kay-ṭayyeb l-xobz?','Qui prépare le pain ?'],
+ ['Élève','الخبّاز كيطيب الخبز.','l-xebbāz kay-ṭayyeb l-xobz.','Le boulanger prépare le pain.'],
+ ['Maîtresse','وشكون كيبيع اللحم؟','u škūn kay-bīʿ l-lḥem?','Et qui vend la viande ?'],
+ ['Élève','الجزّار كيبيع اللحم.','l-jazzār kay-bīʿ l-lḥem.','Le boucher vend la viande.'],
+ ['Maîtresse','برافو عليكم، المهن كاملين مهمّين فالمجتمع.','brāvo ʿlīkum, l-mihan kāmlīn mohimīn f-l-mojtamaʿ.','Bravo à vous, tous les métiers sont importants dans la société.']
+ ],questions:['Que fait le médecin ?','Qui aide le médecin et donne les médicaments ?','Qui enseigne aux enfants ?','Qui défend les gens au tribunal ?','Qui soigne les animaux ?','Qui construit et développe des projets ?','Qui prépare le pain ?','Qui vend la viande ?']},,
+  {id:'urgences',level:'A2-B1',title:'Aux urgences — décrire ses symptômes',dialogue:[
  ['Médecin','السلام عليكم، أنا الطبيب ديال المستعجلات. شنو واقع ليك؟','s-salām ʿlīkum, ana ṭ-ṭbīb dyāl l-mostaʿjalāt. šnu wāqeʿ līk?','Bonjour, je suis le médecin des urgences. Qu’est-ce qui vous arrive ?'],
  ['Patient','وعليكم السلام دكتور. عندي السخانة وكنترجّع وكنحس بالغثيان.','wa ʿlīkum s-salām docteur. ʿndi s-sxāna u kan-treǧǧeʿ u kan-ḥess b-l-ġeṯyān.','Bonjour docteur. J’ai de la fièvre, des nausées et je vomis.'],
  ['Médecin','شحال هادي ونتا عندك السخانة؟','šḥāl hādi u nta ʿndek s-sxāna?','Depuis quand avez-vous de la fièvre ?'],
@@ -239,25 +258,6 @@ export const supplementaryLessons = [
  ['Patient','واخّا دكتور، كنتمنّى نكون بخير.','wāxxā docteur, kan-temennā n-kūn b-xīr.','D’accord docteur, j’espère aller mieux.'],
  ['Médecin','إن شاء الله، غادي نبقاو نراقبو الحالة ديالك مزيان.','inšā llāh, ġādi n-bqāw n-rāqbu l-ḥāla dyālek mzyān.','Si Dieu le veut, nous allons surveiller votre état de près.']
  ],questions:['Quels symptômes le patient présente-t-il ?','Depuis combien de temps a-t-il de la fièvre ?','Qui était malade dans sa famille et quand ?','Pourquoi le médecin veut-il le garder aux urgences ?','Le patient doit-il être opéré ?','Quel traitement le médecin prévoit-il ?']},
- {id:'metiers',level:'A1-A2',title:'Les métiers — qui fait quoi ?',dialogue:[
- ['Maîtresse','اليوم غادي نهضرو على المهن. شكون عارف شنو كيدير الطبيب؟','l-yūm ġādi n-hḍru ʿla l-mihan. škūn ʿāref šnu kay-dīr ṭ-ṭbīb?','Aujourd’hui, nous allons parler des métiers. Qui sait ce que fait le médecin ?'],
- ['Élève','الطبيب كيعالج الناس المرضى.','ṭ-ṭbīb kay-ʿāleǧ n-nās l-mṛāḍa.','Le médecin soigne les personnes malades.'],
- ['Maîtresse','مزيان. وشكون كيعون الطبيب؟','mzyān. u škūn kay-ʿāwen ṭ-ṭbīb?','Très bien. Et qui aide le médecin ?'],
- ['Élève','الممرّض كيعون الطبيب وكيعطي الدوا.','l-mmerreḍ kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā.','L’infirmier aide le médecin et donne les médicaments.'],
- ['Maîtresse','دابا، شكون كيقري الدراري؟','dāba, škūn kay-qerri d-drāri?','Maintenant, qui enseigne aux enfants ?'],
- ['Élève','المعلّم كيقري الدراري فالمدرسة.','l-mʿellem kay-qerri d-drāri f-l-madrasa.','L’instituteur enseigne aux enfants à l’école.'],
- ['Maîtresse','وإلا كان شي مشكل فالقانون، شكون كيدافع على الناس؟','u ila kān ši moškil f-l-qānūn, škūn kay-dāfeʿ ʿla n-nās?','Et s’il y a un problème juridique, qui défend les gens ?'],
- ['Élève','المحامي كيدافع على الناس فالمحكمة.','l-mḥāmi kay-dāfeʿ ʿla n-nās f-l-maḥkama.','L’avocat défend les gens au tribunal.'],
- ['Maîtresse','وشكون كيعالج الحيوانات؟','u škūn kay-ʿāleǧ l-ḥaywānāt?','Qui soigne les animaux ?'],
- ['Élève','البيطري كيعالج الحيوانات.','l-bayṭāri kay-ʿāleǧ l-ḥaywānāt.','Le vétérinaire soigne les animaux.'],
- ['Maîtresse','شكون كيبني وكيطوّر المشاريع؟','škūn kay-bni u kay-ṭawwer l-mašārīʿ?','Qui construit et développe des projets ?'],
- ['Élève','المهندس كيبني وكيطوّر المشاريع.','l-mhandes kay-bni u kay-ṭawwer l-mašārīʿ.','L’ingénieur construit et développe des projets.'],
- ['Maîtresse','وشكون كيطيب الخبز؟','u škūn kay-ṭayyeb l-xobz?','Qui prépare le pain ?'],
- ['Élève','الخبّاز كيطيب الخبز.','l-xebbāz kay-ṭayyeb l-xobz.','Le boulanger prépare le pain.'],
- ['Maîtresse','وشكون كيبيع اللحم؟','u škūn kay-bīʿ l-lḥem?','Et qui vend la viande ?'],
- ['Élève','الجزّار كيبيع اللحم.','l-jazzār kay-bīʿ l-lḥem.','Le boucher vend la viande.'],
- ['Maîtresse','برافو عليكم، المهن كاملين مهمّين فالمجتمع.','brāvo ʿlīkum, l-mihan kāmlīn mohimīn f-l-mojtamaʿ.','Bravo à vous, tous les métiers sont importants dans la société.']
- ],questions:['Que fait le médecin ?','Qui aide le médecin et donne les médicaments ?','Qui enseigne aux enfants ?','Qui défend les gens au tribunal ?','Qui soigne les animaux ?','Qui construit et développe des projets ?','Qui prépare le pain ?','Qui vend la viande ?']},
 ];
 
 export const supplementaryExercises = {
