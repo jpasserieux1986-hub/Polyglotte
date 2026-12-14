@@ -370,7 +370,8 @@ export const supplementaryQuestionAnswers = {
   {fr:'Que va faire Jill la semaine prochaine ?',darija:'شنو غادية تدير جيل السيمانة الجاية؟',latin:'šnu ġādya t-dīr Jill s-sīmāna j-jāya?',answerDarija:'غادية تسافر لمراكش.',answerLatin:'ġādya tsāfer l-Marrākeš.',answerFr:'Elle va voyager à Marrakech.'},
   {fr:'À quelle heure part-elle de Rabat ?',darija:'فوقاش غادية تخرج من الرباط؟',latin:'fūqāš ġādya t-xrej mn R-Rbāṭ?',answerDarija:'غادية تخرج ف التمنية ونص د الصباح.',answerLatin:'ġādya t-xrej f-t-tmnya u nṣ d-ṣ-ṣbāḥ.',answerFr:'Elle part à huit heures et demie du matin.'},
   {fr:'Où va-t-elle loger ?',darija:'فين غادية تگلس؟',latin:'fīn ġādya t-gls?',answerDarija:'غادية تگلس ف لوطيل.',answerLatin:'ġādya t-gls f-lūṭīl.',answerFr:'Elle va loger à l’hôtel.'},
-  {fr:'Quels lieux souhaite-t-elle visiter ?',darija:'شنو هما البلايص اللي بغات تزور؟',latin:'šnu huma l-blāyeṣ lli bġāt tzūr?',answerDarija:'بغات تمشي لجامع الفنا وقصر البديع.',answerLatin:'bġāt tmši l-Jāmeʿ l-Fnā u Qṣer l-Bdīʿ.',answerFr:'Elle veut aller à Jemaa el-Fna et au palais El Badi.'}
+  {fr:'Quels lieux souhaite-t-elle visiter ?',darija:'شنو هما البلايص اللي بغات تزور؟',latin:'šnu huma l-blāyeṣ lli bġāt tzūr?',answerDarija:'بغات تمشي لجامع الفنا وقصر البديع.',answerLatin:'bġāt tmši l-Jāmeʿ l-Fnā u Qṣer l-Bdīʿ.',answerFr:'Elle veut aller à Jemaa el-Fna et au palais El Badi.'},
+  {fr:'Comment envisage-t-elle de voyager ?',darija:'بشنو غادية تسافر؟',latin:'b-šnu ġādya tsāfer?',answerDarija:'غادية تمشي بالتران ولا بوسيلة نقل أخرى؛ الكلمة الثانية فالمصدر ما واضحةش.',answerLatin:'ġādya tmši b-t-trān wlla b-wsīla n-naql xra; l-kelma t-tānya f-l-maṣdar ma-wāḍḥā-š.',answerFr:'Elle pense prendre le train ou un autre moyen de transport ; le second terme du document source est incertain.'}
  ],
 
  'hotel-jack-amanda': [
