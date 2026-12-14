@@ -77,8 +77,7 @@ export const supplementaryLessons = [
  ['Brahim','واش نتَ فرَنساوي؟','weš nta fransāwi?','Tu es français ?'],
  ['Jason','لا، أنا مِريكاني. الله يهنّيك.','lā, ana mīrikāni. llāh y-hennīk','Non, je suis américain. Merci.'],
  ['Brahim','ب السلامة.','b-s-slāma','Au revoir.']
- ],questions:['Où Jason veut-il aller ?','Que doit-il faire jusqu’à la troisième rue ?','De quel côté doit-il tourner ensuite ?','Jason est-il français ?']}
-
+ ],questions:['Où Jason veut-il aller ?','Que doit-il faire jusqu’à la troisième rue ?','De quel côté doit-il tourner ensuite ?','Jason est-il français ?']},
  {id:'marche-fruits-legumes',level:'A1-A2',title:'Au marché — acheter des fruits et des légumes',dialogue:[
  ['Susan','صباح الخير.','ṣbāḥ l-xīr.','Bonjour.'],
  ['Le marchand de légumes','صباح الخير. أش حب الخاطر أ لَلاّ؟','ṣbāḥ l-xīr. āš ḥebb l-xāṭer a lalla?','Bonjour. Que désirez-vous, madame ?'],
