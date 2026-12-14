@@ -106,7 +106,7 @@ export const supplementaryLessons = [
  ['Zahra','واش غادي يجي يتعشّى معانا غدا إن شاء الله؟','weš ghādi yji ytʿešša mʿāna ghdda inšā llāh?','Est-ce qu’il viendra dîner avec nous demain, si Dieu le veut ?'],
  ['Chad','إيه، نشوفوكم غدا إن شاء الله.','īyeh, nšūfkum ghdda inšā llāh.','Oui ! On se voit demain, si Dieu le veut.']
  ],questions:['À quelle heure s’est-il réveillé ?','Qu’a-t-il fait après son réveil ?','Où a-t-il déjeuné et avec qui ?','Qu’a-t-il fait à trois heures ?','Est-ce qu’il viendra dîner demain ?']},
- {id:'conjugaison-passe',level:'A2',title:'Conjugaison — raconter au passé',dialogue:[
+ {id:'prepositions-pronoms',level:'A2',title:'Prépositions et pronoms — remplacer les noms',dialogue:[
  ['Exemple 1','طوني شرب الحليب.','Tony šreb l-ḥlīb.','Tony a bu le lait.'],
  ['Exemple 2','أحمد شرى طوموبيل.','Ahmed šra ṭṭumobil.','Ahmed a acheté une voiture.'],
  ['Exemple 3','المتطوعين مشاو للسوق.','l-mutaṭawwiʿīn mšāw l-sūq.','Les bénévoles sont allés au marché.'],
@@ -316,7 +316,7 @@ export const supplementaryExercises = {
   {fr:'Puis il est rentré à la maison.',darija:'ومن بعد رجع للدار.',latin:'u mn bʿd rjeʿ l-dār.'},
   {fr:'À trois heures, il a étudié un peu l’arabe.',darija:'مع التلاتة قرا شوية د العربية.',latin:'mʿa t-tlāta qra šwiyya d l-ʿrbiya.'}
  ],
- 'conjugaison-passe': [
+ 'prepositions-pronoms': [
   {fr:'Tony a bu le lait.',darija:'طوني شرب الحليب.',latin:'Tony šreb l-ḥlīb.'},
   {fr:'Ahmed a acheté une voiture.',darija:'أحمد شرى طوموبيل.',latin:'Ahmed šra ṭṭumobil.'},
   {fr:'Les bénévoles sont allés au marché.',darija:'المتطوعين مشاو للسوق.',latin:'l-mutaṭawwiʿīn mšāw l-sūq.'},
@@ -400,21 +400,16 @@ export const supplementaryExercises = {
  ],
 
  'journee-suzanne': [
-  {fr:'Suzanne est volontaire avec l’Organisation de la Paix.',darija:'سوزان متطوّعة مع هيئة السلام.',latin:'Susan motaṭawwiʿa mʿa hayʾat s-salām.'},
-  {fr:'Chaque jour, elle se lève tôt et elle court.',darija:'كل نهار كتفيق بكري وكتجري.',latin:'kul nhār kat-fīq bekri u kat-jri.'},
-  {fr:'Ensuite, elle prend une douche et son petit-déjeuner.',darija:'من بعد كتدوش وكتفطر.',latin:'mn bʿd kat-dūš u kat-fṭer.'},
-  {fr:'Elle travaille jusqu’à onze heures et demie.',darija:'كتخدم حتى للحادية عشرة ونص.',latin:'kat-xdem ḥtta l-ḥādya ʿšra u nṣ.'},
-  {fr:'Le soir, elle lit avant de dormir.',darija:'فالليل كتقرا قبل ما تنعس.',latin:'f-l-līl kat-qra qbel ma t-nʿes.'},
-
-  {fr:'A. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
+  {fr:'A. Je me lève à 7 h 30.',darija:'كنناض ف السبعة ونص.',latin:'kan-nāḍ f-s-sbʿa u nṣ.'},
   {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيّق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-feyyeq d-drāri.'},
-  {fr:'C. Je me lève à 7 h 30.',darija:'كنوض ف السبعة ونص.',latin:'kan-nūḍ f-s-sbʿa u nṣ.'},
-  {fr:'D. L’après-midi, je fais les courses ou je reste paresseux à la maison.',darija:'فالعشية كنقضى ولا كنخمّل فالدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-xemmel f-d-dār.'},
-  {fr:'E. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
-  {fr:'F. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
-  {fr:'G. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
-  {fr:'H. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
-  {fr:'I. Je me couche généralement à 23 h.',darija:'غالباً كننعس ف الحداش.',latin:'ġāliban kan-nʿes f-l-ḥdāš.'}
+  {fr:'C. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
+  {fr:'D. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
+  {fr:'E. Je prends le bus à 8 h pour aller au travail.',darija:'كنشد الطوبيس ف التمنية باش نمشي للخدمة.',latin:'kan-šdd t-tubīs f-t-tmnya baš kan-mši l-xedma.'},
+  {fr:'F. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
+  {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنجمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-njmel d-dār.'},
+  {fr:'H. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
+  {fr:'I. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
+  {fr:'J. Je me couche généralement à 23 h.',darija:'غالباً كننعس ف الحداش.',latin:'ġāliban kan-nʿes f-l-ḥdāš.'}
  ],
 };
 export const supplementaryQuestionAnswers = {
