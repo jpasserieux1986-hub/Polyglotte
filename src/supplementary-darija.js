@@ -176,6 +176,23 @@ export const supplementaryLessons = [
  ['Mark','واخا آ سيدي، بارك الله فيك.','wāxa ā sīdi, bārak llāh fīk.','D’accord, monsieur. Merci beaucoup.'],
  ['Le Hajj','الله يبارك فيك.','llāh ybārek fīk.','Merci à toi. (Que Dieu te bénisse.)']
  ],questions:['Pourquoi Mark est-il allé voir le Hajj ?','Voulait-il une grande maison ou une petite ?','Quels équipements et espaces souhaitait-il ?','Mark a-t-il vu la maison dont parlait le Hajj ?','Pourquoi ne l’a-t-il pas louée ?','Y a-t-il une autre maison moins chère que celle-ci ?','Quand Mark va-t-il revenir voir le Hajj ?']}
+ ,
+ {id:'a-la-poste',level:'A2',title:'À la poste : envoyer des lettres et un colis',dialogue:[
+ ['Judy','بغيت التنابر الله يخليك.','bġīt t-tnāber, llāh y-xellīk.','Je voudrais des timbres, s’il vous plaît.'],
+ ['Employé','فين غادية تصيفطي البراوات؟','fīn ġādya t-ṣīfṭi l-brāwāt?','Où vas-tu envoyer les lettres ?'],
+ ['Judy','بغيت نصيفط وحدة عادية لميريكان ووحدة ريكوموندي هنا فالمغرب.','bġīt n-ṣīfṭ wāḥda ʿādiyya l-Mīrikān u wāḥda rīkūmāndī hna f-l-Mġrib.','Je veux en envoyer une normale vers l’Amérique et une recommandée ici au Maroc.'],
+ ['Employé','واخا أ لالة، عندك 22.50 درهم.','wāxa a lalla, ʿndek 22.50 drham.','D’accord, madame, cela fait 22,50 dirhams.'],
+ ['Paul','أنا بغيت نصيفط كولية لميريكان.','ana bġīt n-ṣīfṭ kūliyya l-Mīrikān.','Je voudrais envoyer un colis vers l’Amérique.'],
+ ['Employé','آرا نشوف شنو فيها.','ārā n-šūf šnu fīha.','Voyons ce qu’il y a dedans.'],
+ ['Paul','هاك آ سيدي.','hāk ā sīdi.','Tenez, monsieur.'],
+ ['Employé','عمّر هاد المطبوع عافاك.','ʿemmer hād l-mṭbūʿ ʿāfāk.','Remplissez ce formulaire, s’il vous plaît.'],
+ ['Employé','واش تصيفطها عادي ولا إكسپريس؟','weš t-ṣīfṭha ʿādi wlla ikspres?','Tu l’envoies en normal ou en express ?'],
+ ['Paul','غير عادي عافاك.','ġīr ʿādi ʿāfāk.','En normal, s’il vous plaît.'],
+ ['Employé','واخا آ سيدي، عندك 250 درهم.','wāxa ā sīdi, ʿndek 250 drham.','D’accord, monsieur, cela fait 250 dirhams.'],
+ ['Paul et Judy','شكرا، بالسلامة.','šukran, b-s-slāma.','Merci, au revoir.'],
+ ['Employé','الله يعاون.','llāh y-ʿāwen.','Bon courage.']
+ ],questions:['Que fait Judy à la poste ?','Veut-elle envoyer ses lettres en express ?','Qu’est-ce que Paul veut envoyer ?','Que doit-il faire avant l’envoi ?']}
+
 
 ];
 
