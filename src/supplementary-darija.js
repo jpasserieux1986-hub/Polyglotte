@@ -267,7 +267,7 @@ export const supplementaryLessons = [
  ['Récit','كتوجد الماكلة وكتتغدى.','kat-wejjed l-mākla u kat-tġeddā.','Elle prépare le repas et elle déjeune.'],
  ['Récit','فالعشية كتقضى، وبعض المرات كتلاقى صحابها ولا كتمشي للسيبر.','f-l-ʿšiyya kat-tqḍḍā, u bʿḍ l-merrāt kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.','L’après-midi, elle fait des courses et parfois elle retrouve ses amis ou va au cybercafé.'],
  ['Récit','فالليل كتتعشى وديما كتقرا قبل ما تنعس.','f-l-līl kat-tʿešša u dīma kat-qra qbel ma t-nʿes.','Le soir, elle dîne et lit toujours avant de dormir.']
- ],questions:['Avec quelle organisation Suzanne est-elle volontaire ?','Que fait-elle chaque jour avant de prendre son petit-déjeuner ?','Jusqu’à quelle heure travaille-t-elle le matin ?','Que fait-elle après être rentrée chez elle ?','Que fait-elle parfois l’après-midi ?']},
+ ],questions:['Que fait Suzanne ? Est-elle touriste ?','Est-ce qu’elle travaille l’après-midi ?','Que fait-elle avant de dormir ?','Que fait-elle tous les jours ?']},
 ];
 
 export const supplementaryExercises = {
