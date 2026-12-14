@@ -51,14 +51,21 @@ export const supplementaryLessons = [
  ['Serveur','مرحبا، على الراس و العين.','merḥba, ʿla r-rās u l-ʿīn','Bienvenue, avec plaisir.']
  ],questions:['Qu’est-ce que Jack a commandé ?','Amy a-t-elle demandé du lait chaud ?','Qu’est-ce que Chris a commandé ?']},
  {id:'famille',level:'A1-A2',title:'Parler de sa famille',dialogue:[
- ['Karim','صاحبي طوم بغيتيني نهضر ليك على الفاميلا ديالي؟','ṣāḥbi Tom, bġīt n-hḍer līk ʿla l-fāmīla dyāli','Mon ami Tom, j’aimerais te parler de ma famille.'],
- ['Karim','بّا سميتو علي','bba smīto ʿAli','Mon père s’appelle Ali.'],
- ['Karim','مّي عندها غير 52 عام. سميتها حكيمة.','mmi ʿndha ġīr 52 ʿām. smītha Ḥakima','Maman a seulement 52 ans. Elle s’appelle Hakima.'],
- ['Karim','عندي جوج خوت: حسن عندو 15 عام ومحمد عندو 20 عام.','ʿndi jūj xūt: Ḥassan ʿndo 15 ʿām u Mohamed ʿndo 20 ʿām','J’ai deux frères : Hassan a 15 ans et Mohamed a 20 ans.'],
- ['Karim','ولكن ختي مزوّجة. كيسكنو معانا فالدار.','wākin xti mzewja. kay-sknu mʿāna f-d-dār','Mais ma sœur est mariée. Ils habitent avec moi dans la maison.'],
- ['Karim','راجلها سميتو موحى. عندهم واحد البنت سميتها نادية.','rājlha smīto Moḥa. ʿndhom wāḥd l-bent smītha Nadia','Son mari s’appelle Moha. Ils ont une fille qui s’appelle Nadia.'],
- ['Karim','أنا دابا خال. هضر ليا على الفاميلا ديالك حتى نتَ.','ana daba xāl. hḍer līya ʿla l-fāmīla dyālk ḥtta nta','Je suis maintenant oncle. Parle-moi de ta famille et de toi.']
- ],questions:['Comment s’appelle le père de Karim ?','Quel âge ont Hassan et Mohamed ?','La sœur de Karim est-elle mariée ?','Comment s’appelle son mari ?','Comment s’appelle leur fille ?']},
+ ['Karim','صاحبي طوم، بغيتيني نهضر ليك على الفاميلا ديالي؟','ṣāḥbi Tom, bġītīni n-hḍer līk ʿla l-fāmīla dyāli?','Mon ami Tom, veux-tu que je te parle de ma famille ?'],
+ ['Karim','با سميتو علي.','bā smīto ʿAli.','Mon père s’appelle Ali.'],
+ ['Karim','مّي عندها غير 52 عام. سميتها حكيمة.','mmi ʿndha ġīr 52 ʿām. smītha Ḥakima.','Ma mère n’a que 52 ans. Elle s’appelle Hakima.'],
+ ['Karim','عندي جوج خوت: حسن عندو 15 عام ومحمد عندو 20 عام.','ʿndi jūj xūt: Ḥassan ʿndo 15 ʿām u Mohamed ʿndo 20 ʿām.','J’ai deux frères : Hassan a 15 ans et Mohamed a 20 ans.'],
+ ['Karim','ولكن ختي مزوّجة. كيسكنو معانا فالدار.','wākin xti mzewja. kay-sknu mʿāna f-d-dār.','Mais ma sœur est mariée. Ils habitent avec nous à la maison.'],
+ ['Karim','راجلها سميتو موحى. عندهم واحد البنت سميتها نادية. عندو 26 عام.','rājlha smīto Moḥa. ʿndhom wāḥd l-bent smītha Nadia. ʿndo 26 ʿām.','Son mari s’appelle Moha. Ils ont une fille qui s’appelle Nadia. Il a 26 ans.'],
+ ['Karim','أنا دابا خال. هضر ليا على الفاميلا ديالك حتى نتَ.','ana daba xāl. hḍer līya ʿla l-fāmīla dyālk ḥtta nta.','Je suis maintenant oncle. Parle-moi aussi de ta famille.'],
+ ['John','سميتي دجون. بابا سميتو ستيفن وماما سميتها دجودي.','smīti John. bāba smīto Stephen u mama smītha Judy.','Je m’appelle John. Mon père s’appelle Stephen et ma mère s’appelle Judy.'],
+ ['John','عندي تلاتة د الخوت: جوج بنات وولد.','ʿndi tlāta d l-xūt: jūj b-nāt u wld.','J’ai trois frères et sœurs : deux sœurs et un frère.'],
+ ['John','خويا سميتو بريان. هو خدام فواحد الشركة.','xūya smīto Brian. huwa xeddām f-wāḥd š-širka.','Mon frère s’appelle Brian. Il travaille dans une entreprise.'],
+ ['John','ختي كاثي مزوّجة وعندها جوج دراري: ولد وبنت.','xti Kathy mzewja u ʿndha jūj drāri: wld u bent.','Ma sœur Kathy est mariée et a deux enfants : un garçon et une fille.'],
+ ['John','الولد مازال صغير، عندو تلات شهور.','l-wld mazāl ṣġīr, ʿndo tlāt šhūr.','Le garçon est encore petit : il a trois mois.'],
+ ['John','البنت عندها تمن سنين وكتَمشي للمدرسة.','l-bent ʿndha tmən snīn u kat-mši l-l-mdərsa.','La fille a huit ans et va à l’école.'],
+ ['John','ختي الصغيرة، ماري، مازال كتقرا فالجامعة.','xti ṣ-ṣġīra, Mary, mazāl kat-qra f-l-jāmʿa.','Ma petite sœur, Mary, étudie encore à l’université.']
+ ],questions:['Comment s’appelle le père de Karim ?','Quel âge ont Hassan et Mohamed ?','La sœur de Karim est-elle mariée ?','Comment s’appelle son mari ?','Comment s’appelle leur fille ?','Comment s’appelle la mère de John ?','Combien John a-t-il de frères et sœurs ?','Quel âge a le fils de Kathy ?']},
  {id:'directions',level:'A1-A2',title:'Demander son chemin — trouver la gare',dialogue:[
  ['Jason','السَلامُ عَلَيكُم','s-salāmu ʿalaykum','Bonjour.'],
  ['Brahim','وَ عَلَيكُم السَلام','wa ʿalaykum s-salām','Bonjour.'],
@@ -72,6 +79,83 @@ export const supplementaryLessons = [
  ['Brahim','ب السلامة.','b-s-slāma','Au revoir.']
  ],questions:['Où Jason veut-il aller ?','Que doit-il faire jusqu’à la troisième rue ?','De quel côté doit-il tourner ensuite ?','Jason est-il français ?']}
 ];
+
+export const supplementaryExercises = {
+ 'faire-connaissance-1': [
+  {fr:'Comment ça va ?',darija:'كيف داير؟',latin:'kif dāyer?'},
+  {fr:'Je m’appelle John. Et toi ?',darija:'سميتي دجون. ونتَ؟',latin:'smīti John. u nta?'},
+  {fr:'Enchanté.',darija:'متشرفين',latin:'mtšerrfīn'}
+ ],
+ 'faire-connaissance-2': [
+  {fr:'Excuse-moi, est-ce que tu es français ?',darija:'سمح لي، واش نتَ فرَنساوي؟',latin:'smeḥ lī, weš nta fransāwi?'},
+  {fr:'Je suis américain.',darija:'أنا مِريكاني.',latin:'ana mīrikāni.'},
+  {fr:'Quel âge as-tu ?',darija:'شحال ف عمرك؟',latin:'šḥāl f ʿmrk?'}
+ ],
+ 'epicerie-marchandage': [
+  {fr:'Est-ce que tu as du chocolat ?',darija:'واش عندك شكلاط؟',latin:'weš ʿndk šklāṭ?'},
+  {fr:'Donne-moi deux paquets.',darija:'عطيني جوج بَكيات.',latin:'ʿṭīni jūj bākīyāt.'},
+  {fr:'Combien ça coûte ?',darija:'بشحال؟',latin:'b-šḥāl?'}
+ ],
+ 'au-cafe': [
+  {fr:'Qu’est-ce que vous désirez ?',darija:'أش حب الخاطر؟',latin:'āš ḥebb l-xāṭer?'},
+  {fr:'Je voudrais un jus de citron.',darija:'أنا بغيت عصير الليمون.',latin:'ana bġīt ʿaṣīr l-līmūn.'},
+  {fr:'Je voudrais un café noir.',darija:'بغيت قهوة كحلة.',latin:'bġīt qhwa keḥla.'}
+ ],
+ 'famille': [
+  {fr:'Mon père s’appelle Ali.',darija:'با سميتو علي.',latin:'bā smīto ʿAli.'},
+  {fr:'J’ai deux frères.',darija:'عندي جوج خوت.',latin:'ʿndi jūj xūt.'},
+  {fr:'Ma sœur est mariée.',darija:'ختي مزوّجة.',latin:'xti mzewja.'}
+ ],
+ 'directions': [
+  {fr:'Où est la gare, s’il te plaît ?',darija:'فين لاگار عفاك؟',latin:'fīn la-gār ʿafāk?'},
+  {fr:'Continue tout droit.',darija:'سير نيشان.',latin:'sīr nīšān.'},
+  {fr:'Tourne à gauche.',darija:'ضور على ليسر.',latin:'ḍūr ʿla l-līser.'}
+ ]
+};
+export const supplementaryQuestionAnswers = {
+ 'faire-connaissance-1': [
+  {fr:'Comment se saluent John et Mohamed ?',darija:'كيفاش كيسلّمو دجون ومحمد؟',latin:'kīfāš kay-sellmu John u Mohamed?',answerDarija:'بالسلام عليكم، ووعليكم السلام.',answerLatin:'b-s-salāmu ʿalaykum, u wa ʿalaykum s-salām.',answerFr:'Ils se saluent en disant « as-salāmu ʿalaykum » et « wa ʿalaykum as-salām ». '},
+  {fr:'Comment va Mohamed ?',darija:'كيف داير محمد؟',latin:'kīf dāyer Mohamed?',answerDarija:'لاباس، الحمد لله.',answerLatin:'lā bās, l-ḥamdu lillāh.',answerFr:'Il va bien, Dieu merci.'},
+  {fr:'Comment s’appelle le premier interlocuteur ?',darija:'شنو سميّة أول واحد؟',latin:'šnu smiyya dyāl l-wəl?',answerDarija:'سميتو دجون.',answerLatin:'smīto John.',answerFr:'Il s’appelle John.'},
+  {fr:'Que signifie « mtšerrfīn » ?',darija:'شنو كتعني « متشرفين »؟',latin:'šnu kat-ʿni “mtšerrfīn”?',answerDarija:'كتعني « فرحانين بالتعارف ».',answerLatin:'kat-ʿni “ferḥānīn b-t-tʿārof”.',answerFr:'Cela signifie « ravis de faire connaissance ».'}
+ ],
+ 'faire-connaissance-2': [
+  {fr:'Tom est-il français ?',darija:'واش طوم فرَنساوي؟',latin:'weš Tom fransāwi?',answerDarija:'لا، هو مِريكاني.',answerLatin:'lā, huwa mīrikāni.',answerFr:'Non, il est américain.'},
+  {fr:'De quelle ville vient Tom ?',darija:'منين من مِريكان جا طوم؟',latin:'mnīn mn Mīrikān jā Tom?',answerDarija:'من مدينة سياتل فولاية واشنطن.',answerLatin:'mn mdīnt Seattle f-wilāyat Washington.',answerFr:'Il vient de Seattle, dans l’État de Washington.'},
+  {fr:'Quel âge a Fatima ?',darija:'شحال ف عمر فاطمة؟',latin:'šḥāl f ʿmer Fatima?',answerDarija:'عندها تنين وعشرين عام.',answerLatin:'ʿndha tnīn u ʿšrīn ʿām.',answerFr:'Elle a vingt-deux ans.'},
+  {fr:'Tom est-il marié ?',darija:'واش طوم مزوّج؟',latin:'weš Tom mzūwej?',answerDarija:'لا، مازال.',answerLatin:'lā, mazāl.',answerFr:'Non, pas encore.'},
+  {fr:'Avec quelle organisation travaille Tom ?',darija:'معَ أشمن هيئة كيخدم طوم؟',latin:'mʿa āšmn hayʾa kay-xdem Tom?',answerDarija:'كيخدم مع هيئة السلام.',answerLatin:'kay-xdem mʿa Hayʾat s-Salām.',answerFr:'Il travaille avec l’Organisation de la Paix.'}
+ ],
+ 'epicerie-marchandage': [
+  {fr:'Où se trouve Karla ?',darija:'فين كاينة كارلا؟',latin:'fīn kāyna Karla?',answerDarija:'كارلا فالحانوت.',answerLatin:'Karla f-l-ḥānūt.',answerFr:'Karla est à l’épicerie.'},
+  {fr:'A-t-elle acheté du lait ?',darija:'واش شرات الحليب؟',latin:'weš šrāt l-ḥlīb?',answerDarija:'لا، ما شراتش الحليب.',answerLatin:'lā, ma-šrātš l-ḥlīb.',answerFr:'Non, elle n’a pas acheté de lait.'},
+  {fr:'Qu’a-t-elle acheté ?',darija:'شنو شرات من الحانوت؟',latin:'šnu šrāt mn l-ḥānūt?',answerDarija:'شرات جوج بكيات ديال الشكلاط.',answerLatin:'šrāt jūj bākīyāt dyāl š-šklāṭ.',answerFr:'Elle a acheté deux paquets de chocolat.'},
+  {fr:'Combien de paquets ?',darija:'شحال من باكية؟',latin:'šḥāl mn bākīya?',answerDarija:'جوج بكيات.',answerLatin:'jūj bākīyāt.',answerFr:'Deux paquets.'},
+  {fr:'À quel prix ?',darija:'بشحال؟',latin:'b-šḥāl?',answerDarija:'بـ 12 درهم.',answerLatin:'b-tnāš dṛhem.',answerFr:'Douze dirhams.'}
+ ],
+ 'au-cafe': [
+  {fr:'Qu’est-ce que Jack a commandé ?',darija:'شنو طلب جاك؟',latin:'šnu ṭleb Jack?',answerDarija:'طلب عصير الليمون.',answerLatin:'ṭleb ʿaṣīr l-līmūn.',answerFr:'Il a commandé un jus de citron.'},
+  {fr:'Amy a-t-elle demandé du lait chaud ?',darija:'واش أيمي طلبات حليب سخون؟',latin:'weš Amy ṭlebāt ḥlīb sxūn?',answerDarija:'لا، طلبات قهوة كحلة.',answerLatin:'lā, ṭlebāt qhwa keḥla.',answerFr:'Non, elle a commandé un café noir.'},
+  {fr:'Qu’est-ce que Chris a commandé ?',darija:'شنو طلب كريس؟',latin:'šnu ṭleb Chris?',answerDarija:'طلب قهوة نص نص.',answerLatin:'ṭleb qhwa nṣ nṣ.',answerFr:'Il a commandé un café moitié-moitié, c’est-à-dire un café au lait.'}
+ ],
+ 'famille': [
+  {fr:'Comment s’appelle le père de Karim ?',darija:'شنو سميّة با كريم؟',latin:'šnu smiyya bā Karim?',answerDarija:'سميتو علي.',answerLatin:'smīto ʿAli.',answerFr:'Il s’appelle Ali.'},
+  {fr:'Quel âge ont Hassan et Mohamed ?',darija:'شحال فعمر حسن ومحمد؟',latin:'šḥāl f-ʿmer Ḥassan u Mohamed?',answerDarija:'حسن عندو 15 عام ومحمد عندو 20 عام.',answerLatin:'Ḥassan ʿndo 15 ʿām u Mohamed ʿndo 20 ʿām.',answerFr:'Hassan a 15 ans et Mohamed a 20 ans.'},
+  {fr:'La sœur de Karim est-elle mariée ?',darija:'واش خت كريم مزوّجة؟',latin:'weš xt Karim mzewja?',answerDarija:'إيه، ختو مزوّجة.',answerLatin:'īyeh, xto mzewja.',answerFr:'Oui, sa sœur est mariée.'},
+  {fr:'Comment s’appelle son mari ?',darija:'شنو سميّة راجلها؟',latin:'šnu smiyya rājlha?',answerDarija:'سميتو موحى.',answerLatin:'smīto Moḥa.',answerFr:'Il s’appelle Moha.'},
+  {fr:'Comment s’appelle leur fille ?',darija:'شنو سميّة بنتهم؟',latin:'šnu smiyya benthom?',answerDarija:'سميتها نادية.',answerLatin:'smītha Nadia.',answerFr:'Elle s’appelle Nadia.'},
+  {fr:'Comment s’appelle la mère de John ?',darija:'شنو سميّة مّ دجون؟',latin:'šnu smiyya mm John?',answerDarija:'سميتها دجودي.',answerLatin:'smītha Judy.',answerFr:'Elle s’appelle Judy.'},
+  {fr:'Combien John a-t-il de frères et sœurs ?',darija:'شحال عند دجون من خوت؟',latin:'šḥāl ʿnd John mn xūt?',answerDarija:'عندو تلاتة: جوج بنات وولد.',answerLatin:'ʿndo tlāta: jūj b-nāt u wld.',answerFr:'Il en a trois : deux sœurs et un frère.'},
+  {fr:'Quel âge a le fils de Kathy ?',darija:'شحال فعمر ولد كاثي؟',latin:'šḥāl f-ʿmer wld Kathy?',answerDarija:'عندو تلات شهور.',answerLatin:'ʿndo tlāt šhūr.',answerFr:'Il a trois mois.'}
+ ],
+ 'directions': [
+  {fr:'Où Jason veut-il aller ?',darija:'فين بغا يمشي جايسون؟',latin:'fīn bġā ymši Jason?',answerDarija:'بغا يمشي للگار.',answerLatin:'bġā ymši l-l-gār.',answerFr:'Il veut aller à la gare.'},
+  {fr:'Que doit-il faire jusqu’à la troisième rue ?',darija:'شنو خاصو يدير حتى للزنقة التالتة؟',latin:'šnu xāṣṣo ydir ḥtta l-z-znqa t-tālta?',answerDarija:'خاصو يمشي نيشان حتى للزنقة التالتة.',answerLatin:'xāṣṣo ymši nīšān ḥtta l-z-znqa t-tālta.',answerFr:'Il doit continuer tout droit jusqu’à la troisième rue.'},
+  {fr:'De quel côté doit-il tourner ensuite ?',darija:'من أي جهة خاصو يدور؟',latin:'mn āy jiha xāṣṣo ydūr?',answerDarija:'خاصو يدور على ليسر، ومن بعد على ليمن.',answerLatin:'xāṣṣo ydūr ʿla l-līser, u mn bʿd ʿla l-līmen.',answerFr:'Il doit tourner à gauche, puis à droite.'},
+  {fr:'Jason est-il français ?',darija:'واش جايسون فرَنساوي؟',latin:'weš Jason fransāwi?',answerDarija:'لا، هو مِريكاني.',answerLatin:'lā, huwa mīrikāni.',answerFr:'Non, il est américain.'}
+ ]
+};
+
 export const groceryVocabulary = [
  ['épicerie','l-ḥānūt','الحانوت'],['épicier','mūl l-ḥānūt','مول الحانوت'],['soda','l-monāda','المونادا'],['chocolat','š-šklāṭ','الشكلاط'],['bonbons','l-ḥlwa','الحلوة'],['chewing-gum','l-mska','المسكة'],['biscuits','l-biskwi','البسكوي'],['jus','l-ʿaṣīr','العصير'],['pain','l-xobz','الخبز'],['confiture','l-konfitūr','الكونفيتور'],['beurre','z-zbda','الزبدة'],['œufs','l-bīḍ','البيض'],['yaourt','dānūn','دانون'],['lait','l-ḥlīb','الحليب'],['café','l-qhwa','القهوة'],['thé','ātāy','أتاي'],['sucre','s-skkar','السكر'],['fromage','l-frmāj','الفرماج'],['huile','z-zīt','الزيت'],['cacahuètes','kāw kāw','كاو كاو'],['amandes','l-lūz','اللوز'],['bouteille','l-qṛʿa','القرعة'],['bouteille d’eau','qṛʿa d l-mā','قرعة د الما'],['mouchoirs en papier','klīnīks','كلينكس'],['papier toilette','ppāpyi jīnīk','پاپيي جينيك'],['dentifrice','dōntifrīs','دونتيفريس'],['savon','ṣ-ṣābūn','الصابون'],['shampoing','š-šāmpwān','الشامبوان'],['lessive','tīd','تيد'],['eau de Javel','jāvil','جافيل'],['piles','l-ḥjrāt d r-rādyū','الحجرات د الراديو'],['rasoir','r-rāzwār','الرازوار'],['bureau de tabac','ṣ-ṣāka','الصاكة'],['cigarettes','l-gārrū','الگارو'],['paquet(s)','bākīya(t)','باكية / بكيات'],['argent','l-flūs','الفلوس'],['monnaie','ṣ-ṣṛf','الصرف']
 ];
