@@ -146,8 +146,6 @@ export const supplementaryLessons = [
  ['Doha','إوا، طريق السلامة.','īwa, ṭrīq s-slāma.','Alors, bon voyage !'],
  ['Jill','الله يسلمك.','llāh y-sellmek.','Merci (littéralement : que Dieu te garde).']
  ],questions:['Que va faire Jill la semaine prochaine ?','Comment envisage-t-elle de voyager ?','À quelle heure part-elle de Rabat ?','Où va-t-elle loger à Marrakech ?','Quels lieux souhaite-t-elle visiter ?']},
-];
-
  {id:'hotel-jack-amanda',level:'A1-A2',title:'À l’hôtel : réserver une chambre',dialogue:[
  ['Jack et Amanda','السلام عليكم','s-salāmu ʿalaykum','Bonjour. (Que la paix soit sur vous.)'],
  ['Réceptionniste','وعليكم السلام','wa ʿalaykum s-salām','Bonjour. (Et que la paix soit sur vous.)'],
@@ -179,6 +177,7 @@ export const supplementaryLessons = [
  ['Le Hajj','الله يبارك فيك.','llāh ybārek fīk.','Merci à toi. (Que Dieu te bénisse.)']
  ],questions:['Pourquoi Mark est-il allé voir le Hajj ?','Voulait-il une grande maison ou une petite ?','Quels équipements et espaces souhaitait-il ?','Pourquoi Mark refuse-t-il la maison proposée ?','Combien propose-t-il de payer ?','Le Hajj a-t-il une autre maison à ce prix ?','Quand Mark doit-il revenir ?']}
 
+];
 
 export const supplementaryExercises = {
  'faire-connaissance-1': [
