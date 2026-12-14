@@ -131,6 +131,21 @@ export const supplementaryLessons = [
  ['Exemple 10','إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.','ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.','Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.'],
  ['Exemple 11','إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.','ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.','Si tu ne respectes pas le code de la route, tu en paieras les conséquences.']
  ],questions:[]},
+
+ {id:'voyage-marrakech',level:'A1-A2',title:'Préparer un voyage à Marrakech',dialogue:[
+ ['Doha','شنو غادية تديري السيمانة الجاية؟','šnu ġādya t-dīri s-sīmāna j-jāya?','Qu’est-ce que tu vas faire la semaine prochaine ?'],
+ ['Jill','غادية نسافر لمراكش.','ġādya n-sāfer l-Marrākeš.','Je vais voyager à Marrakech.'],
+ ['Doha','فاش غادية تمشي؟','fāš ġādya t-mši?','Comment vas-tu y aller ?'],
+ ['Jill','فالتران ولا ف السّاتيّام.','f-t-trān wlla f-s-sātyām.','En train ou en autocar (le terme « s-sātyām » de la source reste à confirmer).'],
+ ['Doha','فوقاش غادية تخرجي من الرباط؟','fūqāš ġādya t-xrji mn R-Rbāṭ?','À quelle heure vas-tu partir de Rabat ?'],
+ ['Jill','غادية نخرج ف التمنية ونص د الصباح.','ġādya n-xrj f-t-tmnya u nṣ d-ṣ-ṣbāḥ.','Je vais partir à huit heures et demie du matin.'],
+ ['Doha','فين غادية تگلسي ف مراكش؟','fīn ġādya t-glsi f-Marrākeš?','Où vas-tu loger à Marrakech ?'],
+ ['Jill','فلوطيل.','f-lūṭīl.','À l’hôtel.'],
+ ['Doha','شنو غادية تديري تمّا؟','šnu ġādya t-dīri tmma?','Qu’est-ce que tu vas faire là-bas ?'],
+ ['Jill','غادية نتسارى: غادية نمشي لجامع الفنا وقصر البديع...','ġādya n-tsāra: ġādya n-mši l-Jāmeʿ l-Fnā u Qṣer l-Bdīʿ...','Je vais me promener : je vais aller à Jemaa el-Fna et au palais El Badi…'],
+ ['Doha','إوا، طريق السلامة.','īwa, ṭrīq s-slāma.','Alors, bon voyage !'],
+ ['Jill','الله يسلمك.','llāh y-sellmek.','Merci (littéralement : que Dieu te garde).']
+ ],questions:['Que va faire Jill la semaine prochaine ?','Comment envisage-t-elle de voyager ?','À quelle heure part-elle de Rabat ?','Où va-t-elle loger à Marrakech ?','Quels lieux souhaite-t-elle visiter ?']},
 ];
 
 export const supplementaryExercises = {
@@ -284,4 +299,38 @@ export const groceryVocabulary = [
 ];
 export const shoppingExpressions = [
  ['Avez-vous… ?','weš ʿndk…?','واش عندك ... ؟'],['Oui, j’en ai.','īyeh, ʿndi.','إيه، عندي.'],['Non, je n’en ai pas.','lā, ma-ʿndi-š.','لا، ما عنديش.'],['Y a-t-il… ? (masculin)','weš kāyn…?','واش كاين ... ؟'],['Oui, il y en a (masculin).','īyeh, kāyn / mawjūd','إيه، كاين / موجود'],['Oui, il y en a (féminin).','īyeh, kāyna / mawjūda','إيه، كاينة / موجودة'],['Non, il n’y en a pas (masculin).','lā, ma-kāyn-š.','لا، ما كاينش'],['Non, il n’y en a pas (féminin).','lā, ma-kāyna-š.','لا، ما كايناش'],['Donnez-moi… s’il vous plaît.','ʿṭīni… ʿafāk.','عطيني ... عفاك.'],['Que désirez-vous, madame / monsieur ?','šnu bġīti a lalla / sīdi?','شنو بغيتي أ لَلا / سيدي؟'],['Combien ?','b-šḥāl?','بشحال؟'],['Avez-vous de la monnaie ?','weš ʿndk ṣ-ṣṛf?','واش عندك الصرف؟'],['Avez-vous de la monnaie sur… ?','weš ʿndk ṣ-ṣṛf dyāl…?','واش عندك الصرف ديال ... ؟']
+];
+
+
+export const travelVocabulary = [
+ ['taxi','ṭ-ṭāksi','الطاكسي'],['Où se trouve la station de taxis ?','fīn blāṣa ṭ-ṭāksiyāt?','فين بلاصة الطاكسيات؟'],
+ ['Conduisez-moi à… s’il vous plaît.','wṣṣelni ʿāfāk l…','وصّلني عافاك ل...'],['Je veux aller à cette adresse.','bġīt n-mši l-hād l-ʿunwān.','بغيت نمشي ل هاد العنوان.'],
+ ['Attendez-moi une minute, s’il vous plaît.','tsennāni ʿāfāk šwiyya.','تسنّاني عافاك شوية.'],['Combien, s’il vous plaît ?','šḥāl ʿāfāk?','شحال عافاك؟'],
+ ['Mettez le compteur, s’il vous plaît.','xeddem l-kūntūr ʿāfāk.','خدّم الكونتور عافاك.'],['Arrêtez-vous ici, s’il vous plaît.','weqef hna ʿafāk.','وقف هنا عافاك.'],
+ ['petit taxi (en ville)','ṭāksi ṣġīr','طاكسي صغير'],['grand taxi (entre les villes)','ṭāksi kbīr','طاكسي كبير'],
+ ['Y a-t-il une place pour… ?','weš kāyna ši blāṣa l…?','واش كاينة شي بلاصة ل...؟'],['Oui, il y en a.','īyeh, kāyna.','إيه، كاينة.'],
+ ['Combien de places sont déjà prises ?','šḥāl mn blāṣa kāyna dāba?','شحال من بلاصة كاينة دابا؟'],['Quatre, et vous êtes la cinquième.','rbʿa u nti l-xāmṣa.','ربعة ونتي الخامسة.'],
+ ['Je veux payer deux places.','bġīt n-xelleṣ jūj blāyeṣ.','بغيت نخلّص جوج بلايص.'],['chauffeur de taxi','mūl ṭāksi','مول طاكسي'],
+ ['chauffeur de taxi','š-šīfūr d ṭāksi','الشيفور د طاكسي'],['bagages','l-bagāj','الباگاج'],['coffre (de voiture)','l-kūfer','الكوفر'],
+ ['bus urbain','ṭ-ṭūbīs','الطوبيس'],['station / arrêt de bus','maḥaṭṭat ṭ-ṭūbīsāt','محطة الطوبيسات'],
+ ['Où s’arrête le bus numéro… ?','fīn kay-weqef ṭ-ṭūbīs reqm…?','فين كيوقف الطوبيس رقم...؟'],
+ ['Est-ce que le bus numéro… s’arrête ici ?','weš kay-weqef ṭ-ṭūbīs reqm… hna?','واش كيوقف الطوبيس رقم... هنا؟'],
+ ['Est-ce que ce bus passe par… ?','weš hād ṭ-ṭūbīs kay-dūz ʿla…?','واش هاد الطوبيس كيدوز على...؟'],
+ ['Quel bus dois-je prendre pour aller à… ?','āšmen ṭ-ṭūbīs xāṣṣni n-āxud ila bġīt n-mši l…?','أشمن طوبيس خاصني ناخد إلا بغيت نمشي ل...؟'],
+ ['Pouvez-vous vous arrêter ici ?','weš ymken līk t-weqef hna?','واش يمكن ليك توقف هنا؟'],['terminus','t-tīrminūs','التيرمينوس'],
+ ['chauffeur','š-šīfūr','الشيفور'],['receveur de bus','r-rūsūvūr','الروسوڤور'],['autocar interurbain','l-kār','الكار'],
+ ['gare routière','maḥaṭṭat l-kīrān','محطة الكيران'],['Quel autocar va à… ?','āšmen kār ġādi l…?','أشمن كار غادي ل...؟'],
+ ['À quelle heure part l’autocar pour… ?','fūqāš kay-xrej l-kār l…?','فوقاش كيخرج الكار ل...؟'],
+ ['À quelle heure arrive l’autocar à… ?','fūqāš kay-wṣel l-kār l…?','فوقاش كيوصل الكار ل...؟'],
+ ['Je voudrais un billet pour…','bġīt wāḥd l-wrqa l…','بغيت واحد الورقة ل...؟'],['Combien coûte le billet pour… ?','b-šḥāl l-wrqa l…?','بشحال الورقة ل...؟'],
+ ['Je veux garder mon sac près de moi.','bġīt n-dīr ṣ-ṣāk dyāli ḥdāya.','بغيت ندير الصاك ديالي حدايا.'],
+ ['Dites-le-moi quand nous arriverons à…','ʿāfāk ila wṣelna l… gūlha līya.','عافاك إلى وصلنا ل... گولها ليا.'],
+ ['chauffeur','š-šīfūr','الشيفور'],['assistant du chauffeur','l-grīsūn','الگريسون'],
+ ['Combien de temps allez-vous rester ici ?','šḥāl ġādi t-bqa hna?','شحال غادي تبقى هنا؟'],
+ ['Cette place est-elle libre ?','weš hād l-blāṣa xāwya?','واش هاد البلاصة خاوية؟'],
+ ['train','t-trān / l-qīṭār','التران / القطار'],['gare ferroviaire','lagār / maḥaṭṭat l-qīṭār','لاگار / محطة القطار'],
+ ['Y a-t-il un train pour… ?','weš kāyn ši trān l…?','واش كاين شي تران ل...؟'],
+ ['Où vend-on les billets, s’il vous plaît ?','fīn kay-qṭʿū l-wrāq ʿāfāk?','فين كيقطعو الوراق عافاك؟'],
+ ['Puis-je réserver une couchette pour Oujda ?','weš ymken līya n-rizirvī kūšīṭ l-Wjda?','واش يمكن ليا نريزيرڤي كوشيط لوجدة؟'],
+ ['Je veux garder le billet.','bġīt n-ḥtāfeḍ b-l-wrqa.','بغيت نحتافظ بالورقة.']
 ];
