@@ -95,6 +95,17 @@ export const supplementaryLessons = [
  ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxlef a lalla.','Merci beaucoup, madame.']
  ],questions:['Où se trouve Susan ?','Qu’est-ce que Susan a acheté ?','Quelle quantité a-t-elle achetée de chaque chose ?','A-t-elle acheté autre chose ?']},
 
+ {id:'conjugaison-recit',level:'A2-B1',title:'Conjugaison — raconter une journée passée',dialogue:[
+ ['Zahra','فوقاش ناض البارح؟','fuqāš nāḍ l-bāreḥ?','À quelle heure s’est-il levé hier ?'],
+ ['Chad','فاق مع السبعة د الصباح.','fāq mʿa s-sbʿa d ṣ-ṣbāḥ.','Il s’est réveillé à sept heures du matin.'],
+ ['Zahra','شنو دار من بعد؟','šnu dār mn bʿd?','Qu’est-ce qu’il a fait après ?'],
+ ['Chad','فطر وخرج.','fṭer u xrej.','Il a pris le petit-déjeuner et il est sorti.'],
+ ['Zahra','فين مشى من بعد؟','fīn mša mn bʿd?','Où est-il allé ensuite ?'],
+ ['Chad','مشى للخدمة ديالي مع التناش. تغدّى مع صاحبي طوم فمطعم السلام، ومن بعد رجع للدار.','mša l-xdma dyāli mʿa t-nāš. tġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām, u mn bʿd rjeʿ l-dār.','Il est allé à mon travail à midi. Il a déjeuné avec mon ami Tom au restaurant As-Salam, puis il est rentré à la maison.'],
+ ['Chad','مع التلاتة قرا شوية د العربية مع الأستاذ ديالي.','mʿa t-tlāta qra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.','À trois heures, il a étudié un peu l’arabe avec mon professeur.'],
+ ['Zahra','واش غادي يجي يتعشّى معانا غدا إن شاء الله؟','weš ghādi yji ytʿešša mʿāna ghdda inšā llāh?','Est-ce qu’il viendra dîner avec nous demain, si Dieu le veut ?'],
+ ['Chad','إيه، نشوفوكم غدا إن شاء الله.','īyeh, nšūfkum ghdda inšā llāh.','Oui ! On se voit demain, si Dieu le veut.']
+ ],questions:['À quelle heure s’est-il réveillé ?','Qu’a-t-il fait après son réveil ?','Où a-t-il déjeuné et avec qui ?','Qu’a-t-il fait à trois heures ?','Est-ce qu’il viendra dîner demain ?']},
  {id:'conjugaison-passe',level:'A2',title:'Conjugaison — raconter au passé',dialogue:[
  ['Exemple 1','طوني شرب الحليب.','Tony šreb l-ḥlīb.','Tony a bu le lait.'],
  ['Exemple 2','أحمد شرى طوموبيل.','Ahmed šra ṭṭumobil.','Ahmed a acheté une voiture.'],
@@ -159,6 +170,15 @@ export const supplementaryExercises = {
   {fr:'Tourne à gauche.',darija:'ضور على ليسر.',latin:'ḍūr ʿla l-līser.'}
  ],
 
+ 'conjugaison-recit': [
+  {fr:'À quelle heure s’est-il levé hier ?',darija:'فوقاش ناض البارح؟',latin:'fuqāš nāḍ l-bāreḥ?'},
+  {fr:'Il s’est réveillé à sept heures.',darija:'فاق مع السبعة.',latin:'fāq mʿa s-sbʿa.'},
+  {fr:'Il a pris le petit-déjeuner et il est sorti.',darija:'فطر وخرج.',latin:'fṭer u xrej.'},
+  {fr:'Il est allé au travail à midi.',darija:'مشى للخدمة مع التناش.',latin:'mša l-xdma mʿa t-nāš.'},
+  {fr:'Il a déjeuné avec mon ami Tom.',darija:'تغدّى مع صاحبي طوم.',latin:'tġedda mʿa ṣāḥbi Tom.'},
+  {fr:'Puis il est rentré à la maison.',darija:'ومن بعد رجع للدار.',latin:'u mn bʿd rjeʿ l-dār.'},
+  {fr:'À trois heures, il a étudié un peu l’arabe.',darija:'مع التلاتة قرا شوية د العربية.',latin:'mʿa t-tlāta qra šwiyya d l-ʿrbiya.'}
+ ],
  'conjugaison-passe': [
   {fr:'Tony a bu le lait.',darija:'طوني شرب الحليب.',latin:'Tony šreb l-ḥlīb.'},
   {fr:'Ahmed a acheté une voiture.',darija:'أحمد شرى طوموبيل.',latin:'Ahmed šra ṭṭumobil.'},
@@ -229,6 +249,11 @@ export const supplementaryQuestionAnswers = {
   {fr:'Qu’a acheté Susan ?',darija:'شنو شرات سوزان؟',latin:'šnu šrāt Susan?',answerDarija:'شرات الخيزو ومطيشة والباربة والبصلة والقصبور والمعدنوس.',answerLatin:'šrāt l-xīzu u mṭīša u l-barba u l-bṣla u l-qṣbūr u l-mʿdnūs.',answerFr:'Elle a acheté des carottes, des tomates, des betteraves, des oignons, de la coriandre et du persil.'},
   {fr:'Quelles quantités a-t-elle demandées ?',darija:'شحال طلبات من كل حاجة؟',latin:'šḥāl ṭlebāt mn kul ḥāja?',answerDarija:'جوج كيلو د الخيزو، كيلو د المطيشة، نص كيلو د الباربة، وكيلو وربع د البصلة.',answerLatin:'jūj kīlu d l-xīzu, kīlu d l-mṭīša, nṣ kīlu d l-barba, u kīlu u rbuʿ d l-bṣla.',answerFr:'Deux kilos de carottes, un kilo de tomates, un demi-kilo de betteraves et un kilo et quart d’oignons.'},
   {fr:'A-t-elle acheté autre chose ?',darija:'واش شرات شي حاجة خرى؟',latin:'weš šrāt ši ḥāja xra?',answerDarija:'إيه، شرات شوية د القصبور والمعدنوس.',answerLatin:'īyeh, šrāt šwiyya d l-qṣbūr u l-mʿdnūs.',answerFr:'Oui, elle a acheté un peu de coriandre et de persil.'}
+ ],
+ 'conjugaison-recit': [
+  {fr:'Quelle forme signifie « il s’est réveillé » ?',darija:'شنو هي الصيغة اللي كتعني « فاق »؟',latin:'šnu hiya ṣ-ṣīġa lli katʿni “fāq”?',answerDarija:'« فاق » هي صيغة الماضي للغائب المفرد المذكر من الفعل « فاق ».',answerLatin:'“fāq” hiya ṣīġat l-māḍi l-l-ġāʾib l-mufrad l-muḏakkar mn l-fiʿl “fāq”.',answerFr:'« fāq » est le passé à la troisième personne du masculin singulier : « il s’est réveillé ».'},
+  {fr:'Quelle est la forme du passé de « rentrer » dans le récit ?',darija:'شنو هي صيغة الماضي ديال « رجع » فالحكاية؟',latin:'šnu hiya ṣīġat l-māḍi dyāl “rjeʿ” f-l-ḥkāya?',answerDarija:'« رجع »، وكتعني « il est rentré / revenu » هنا.',answerLatin:'“rjeʿ”, u katʿni “il est rentré / revenu” hna.',answerFr:'« rjeʿ » signifie « il est rentré / revenu ».'},
+  {fr:'Pourquoi emploie-t-on « ghādi yji » dans la dernière question ?',darija:'علاش كنستعملو « غادي يجي » فالسؤال الأخير؟',latin:'ʿlāš kan-stʿemlu “ghādi yji” f-s-suʾāl l-āxer?',answerDarija:'حيت السؤال على المستقبل: « واش غادي يجي؟ » يعني « est-ce qu’il viendra ? ».',answerLatin:'ḥīt s-suʾāl ʿla l-mosta qbel: “weš ghādi yji?” yaʿni “est-ce qu’il viendra?”.',answerFr:'Parce qu’on parle du futur : « ghādi yji » signifie « il viendra ».'}
  ],
  'conjugaison-passe': [
   {fr:'Quelle forme du passé est employée avec « les enfants » dans « les enfants ont voyagé » ?',darija:'شنو هي صيغة الماضي اللي كنستعملو مع « الدراري »؟',latin:'šnu hiya ṣīġat l-māḍi lli kan-stʿemlu mʿa “d-drāri”?',answerDarija:'كنستعملو « سافرو »، وهي صيغة الغائب الجمع.',answerLatin:'kan-stʿemlu “sāfru”, u hiya ṣīġat l-ġāʾib l-jamʿ.',answerFr:'On emploie « sāfru », la forme de la troisième personne du pluriel.'},
