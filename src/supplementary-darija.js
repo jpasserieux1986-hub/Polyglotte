@@ -533,12 +533,11 @@ export const supplementaryQuestionAnswers = {
  ],
 
  'journee-suzanne': [
-  {fr:'Avec quelle organisation Suzanne est-elle volontaire ?',darija:'مع أشمن هيئة سوزان متطوّعة؟',latin:'mʿa āšmen hayʾa Susan motaṭawwiʿa?',answerDarija:'هي متطوّعة مع هيئة السلام.',answerLatin:'hiyya motaṭawwiʿa mʿa hayʾat s-salām.',answerFr:'Elle est volontaire avec l’Organisation de la Paix.'},
-  {fr:'Que fait-elle chaque jour au réveil ?',darija:'شنو كتدير كل نهار ملي كتفيق؟',latin:'šnu kat-dīr kul nhār mlli kat-fīq?',answerDarija:'كتفيق بكري وكتجري.',answerLatin:'kat-fīq bekri u kat-jri.',answerFr:'Elle se lève tôt et elle court.'},
-  {fr:'Jusqu’à quelle heure travaille-t-elle le matin ?',darija:'حتى لفوقاش كتخدم فالصباح؟',latin:'ḥtta l-fūqāš kat-xdem f-ṣ-ṣbāḥ?',answerDarija:'كتخدم حتى للحادية عشرة ونص.',answerLatin:'kat-xdem ḥtta l-ḥādya ʿšra u nṣ.',answerFr:'Elle travaille jusqu’à 11 h 30.'},
-  {fr:'Que fait-elle quand elle rentre à la maison ?',darija:'شنو كتدير ملي كترجع للدار؟',latin:'šnu kat-dīr mlli kat-rjeʿ l-dār?',answerDarija:'كتوجد الماكلة وكتتغدى.',answerLatin:'kat-wejjed l-mākla u kat-tġeddā.',answerFr:'Elle prépare le repas et elle déjeune.'},
-  {fr:'Que fait-elle parfois l’après-midi ?',darija:'شنو كتدير بعض المرات فالعشية؟',latin:'šnu kat-dīr bʿḍ l-merrāt f-l-ʿšiyya?',answerDarija:'كتلاقى صحابها ولا كتمشي للسيبر.',answerLatin:'kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.',answerFr:'Elle retrouve ses amis ou va au cybercafé.'}
- ],
+  {fr:'Que fait Suzanne ? Est-elle touriste ?',darija:'شنو كتدير سوزان؟ واش توريست؟',latin:'šnu kat-dīr Susan? wāš tūrist?',answerDarija:'هي متطوّعة مع هيئة السلام، ماشي سائحة.',answerLatin:'hiyya motaṭawwiʿa mʿa hayʾat s-salām, māši sāʾiḥa.',answerFr:'Elle est volontaire avec l’Organisation de la Paix ; elle n’est pas touriste.'},
+  {fr:'Est-ce qu’elle travaille l’après-midi ?',darija:'واش كتخدم فالعشية؟',latin:'wāš kat-xdem f-l-ʿšiyya?',answerDarija:'لا، كتقضى، وبعض المرات كتلاقى صحابها ولا كتمشي للسيبر.',answerLatin:'lā, kat-tqḍḍā, u bʿḍ l-merrāt kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.',answerFr:'Non. Elle fait des courses et parfois elle retrouve ses amis ou va au cybercafé.'},
+  {fr:'Que fait-elle avant de dormir ?',darija:'شنو كتدير قبل ما تنعس؟',latin:'šnu kat-dīr qbel ma t-nʿes?',answerDarija:'كتتعشى وكتقرا.',answerLatin:'kat-tʿešša u kat-qra.',answerFr:'Elle dîne et elle lit.'},
+  {fr:'Que fait-elle tous les jours ?',darija:'شنو كتدير كل نهار؟',latin:'šnu kat-dīr kul nhār?',answerDarija:'كتفيق بكري وكتجري، كتدوش وكتفطر، وكتخدم حتى للحادية عشرة ونص. من بعد كترجع للدار وكتوجد الماكلة وكتتغدى.',answerLatin:'kat-fīq bekri u kat-jri, kat-dūš u kat-fṭer, u kat-xdem ḥtta l-ḥādya ʿšra u nṣ. mn bʿd kat-rjeʿ l-dār u kat-wejjed l-mākla u kat-tġeddā.',answerFr:'Elle se lève tôt, court, prend une douche et son petit-déjeuner, travaille jusqu’à 11 h 30, puis rentre, prépare le repas et déjeune.'}
+,
 };
 
 export const marketVocabulary = [
