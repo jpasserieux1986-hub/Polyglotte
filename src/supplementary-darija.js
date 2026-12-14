@@ -78,6 +78,23 @@ export const supplementaryLessons = [
  ['Jason','لا، أنا مِريكاني. الله يهنّيك.','lā, ana mīrikāni. llāh y-hennīk','Non, je suis américain. Merci.'],
  ['Brahim','ب السلامة.','b-s-slāma','Au revoir.']
  ],questions:['Où Jason veut-il aller ?','Que doit-il faire jusqu’à la troisième rue ?','De quel côté doit-il tourner ensuite ?','Jason est-il français ?']}
+
+ {id:'marche-fruits-legumes',level:'A1-A2',title:'Au marché — acheter des fruits et des légumes',dialogue:[
+ ['Susan','صباح الخير.','ṣbāḥ l-xīr.','Bonjour.'],
+ ['Le marchand de légumes','صباح الخير. أش حب الخاطر أ لَلاّ؟','ṣbāḥ l-xīr. āš ḥebb l-xāṭer a lalla?','Bonjour. Que désirez-vous, madame ?'],
+ ['Susan','بغيت جوج كيلو د خيزو، وكيلو د مطيشة ونص كيلو د الباربة. وختار ليا شي حاجة مزيانة. عبر ليا كيلو وربع د البصلة.','bġīt jūj kīlu d xīzu, u kīlu d mṭīša u nṣ kīlu d l-barba. u xtār līya ši ḥāja mzyāna. ʿber līya kīlu u rbuʿ d l-bṣla.','Je voudrais deux kilos de carottes, un kilo de tomates et un demi-kilo de betteraves. Choisissez-moi quelque chose de bon. Pesez-moi aussi un kilo et quart d’oignons.'],
+ ['Le marchand de légumes','صافي أ لَلاّ؟','ṣāfi a lalla?','C’est tout, madame ?'],
+ ['Susan','بشحال التفاح؟','b-šḥāl t-tffāḥ?','Combien coûtent les pommes ?'],
+ ['Le marchand de légumes','سطّاش لدرهم للكيلو.','sṭṭāš dṛhem l-l-kīlu.','Seize dirhams le kilo.'],
+ ['Susan','وخّا، عبر ليا كيلو وربع. آه! نسيت، عطيني شوية د القصبور والمعدنوس.','wāxxa, ʿber līya kīlu u rbuʿ. āh! nsīt, ʿṭīni šwiyya d l-qṣbūr u l-mʿdnūs.','D’accord, pesez-moi un kilo et quart. Ah ! J’ai oublié : donnez-moi un peu de coriandre et de persil.'],
+ ['Le marchand de légumes','هاني أ لَلاّ.','hāni a lalla.','Voilà, madame.'],
+ ['Susan','بشحال كلشي؟','b-šḥāl kulši?','Combien ça fait en tout ?'],
+ ['Le marchand de légumes','عندك أ لَلاّ تسعمية وستين ريال.','ʿndk a lalla tsʿmiyya u sttīn riyāl.','Cela fait neuf cent soixante rials, madame.'],
+ ['Susan','شحال من درهم؟','šḥāl mn dṛhem?','Combien en dirhams ?'],
+ ['Le marchand de légumes','48 درهم.','48 dṛhem.','48 dirhams.'],
+ ['Susan','هاك أ سيدي، الله يعاون.','hāk a sīdi, llāh yʿāwen.','Tenez, monsieur. Bon courage.'],
+ ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxلف a lalla.','Merci beaucoup, madame.']
+ ],questions:['Où se trouve Susan ?','Qu’est-ce que Susan a acheté ?','Quelle quantité a-t-elle achetée de chaque chose ?','A-t-elle acheté autre chose ?']},
 ];
 
 export const supplementaryExercises = {
@@ -105,6 +122,11 @@ export const supplementaryExercises = {
   {fr:'Mon père s’appelle Ali.',darija:'با سميتو علي.',latin:'bā smīto ʿAli.'},
   {fr:'J’ai deux frères.',darija:'عندي جوج خوت.',latin:'ʿndi jūj xūt.'},
   {fr:'Ma sœur est mariée.',darija:'ختي مزوّجة.',latin:'xti mzewja.'}
+ ],
+ 'marche-fruits-legumes': [
+  {fr:'Je voudrais deux kilos de carottes.',darija:'بغيت جوج كيلو د خيزو.',latin:'bġīt jūj kīlu d xīzu.'},
+  {fr:'Pesez-moi un kilo et quart d’oignons.',darija:'عبر ليا كيلو وربع د البصلة.',latin:'ʿber līya kīlu u rbuʿ d l-bṣla.'},
+  {fr:'Donnez-moi un peu de coriandre et de persil.',darija:'عطيني شوية د القصبور والمعدنوس.',latin:'ʿṭīni šwiyya d l-qṣbūr u l-mʿdnūs.'}
  ],
  'directions': [
   {fr:'Où est la gare, s’il te plaît ?',darija:'فين لاگار عفاك؟',latin:'fīn la-gār ʿafāk?'},
@@ -148,6 +170,12 @@ export const supplementaryQuestionAnswers = {
   {fr:'Combien John a-t-il de frères et sœurs ?',darija:'شحال عند دجون من خوت؟',latin:'šḥāl ʿnd John mn xūt?',answerDarija:'عندو تلاتة: جوج بنات وولد.',answerLatin:'ʿndo tlāta: jūj b-nāt u wld.',answerFr:'Il en a trois : deux sœurs et un frère.'},
   {fr:'Quel âge a le fils de Kathy ?',darija:'شحال فعمر ولد كاثي؟',latin:'šḥāl f-ʿmer wld Kathy?',answerDarija:'عندو تلات شهور.',answerLatin:'ʿndo tlāt šhūr.',answerFr:'Il a trois mois.'}
  ],
+ 'marche-fruits-legumes': [
+  {fr:'Où se trouve Susan ?',darija:'فين كاينة سوزان؟',latin:'fīn kāyna Susan?',answerDarija:'سوزان فالسوق.',answerLatin:'Susan f-s-sūq.',answerFr:'Susan est au marché.'},
+  {fr:'Qu’a acheté Susan ?',darija:'شنو شرات سوزان؟',latin:'šnu šrāt Susan?',answerDarija:'شرات الخيزو ومطيشة والباربة والبصلة والقصبور والمعدنوس.',answerLatin:'šrāt l-xīzu u mṭīša u l-barba u l-bṣla u l-qṣbūr u l-mʿdnūs.',answerFr:'Elle a acheté des carottes, des tomates, des betteraves, des oignons, de la coriandre et du persil.'},
+  {fr:'Quelles quantités a-t-elle demandées ?',darija:'شحال طلبات من كل حاجة؟',latin:'šḥāl ṭlebāt mn kul ḥāja?',answerDarija:'جوج كيلو د الخيزو، كيلو د المطيشة، نص كيلو د الباربة، وكيلو وربع د البصلة.',answerLatin:'jūj kīlu d l-xīzu, kīlu d l-mṭīša, nṣ kīlu d l-barba, u kīlu u rbuʿ d l-bṣla.',answerFr:'Deux kilos de carottes, un kilo de tomates, un demi-kilo de betteraves et un kilo et quart d’oignons.'},
+  {fr:'A-t-elle acheté autre chose ?',darija:'واش شرات شي حاجة خرى؟',latin:'weš šrāt ši ḥāja xra?',answerDarija:'إيه، شرات شوية د القصبور والمعدنوس.',answerLatin:'īyeh, šrāt šwiyya d l-qṣbūr u l-mʿdnūs.',answerFr:'Oui, elle a acheté un peu de coriandre et de persil.'}
+ ],
  'directions': [
   {fr:'Où Jason veut-il aller ?',darija:'فين بغا يمشي جايسون؟',latin:'fīn bġā ymši Jason?',answerDarija:'بغا يمشي للگار.',answerLatin:'bġā ymši l-l-gār.',answerFr:'Il veut aller à la gare.'},
   {fr:'Que doit-il faire jusqu’à la troisième rue ?',darija:'شنو خاصو يدير حتى للزنقة التالتة؟',latin:'šnu xāṣṣo ydir ḥtta l-z-znqa t-tālta?',answerDarija:'خاصو يمشي نيشان حتى للزنقة التالتة.',answerLatin:'xāṣṣo ymši nīšān ḥtta l-z-znqa t-tālta.',answerFr:'Il doit continuer tout droit jusqu’à la troisième rue.'},
@@ -156,6 +184,9 @@ export const supplementaryQuestionAnswers = {
  ]
 };
 
+export const marketVocabulary = [
+ ['carottes','l-xīzu','الخيزو'],['tomates','l-mṭīša','المطيشة'],['betteraves','l-barba','الباربة'],['oignons','l-bṣla','البصلة'],['pommes','t-tffāḥ','التفاح'],['coriandre','l-qṣbūr','القصبور'],['persil','l-mʿdnūs','المعدنوس'],['kilo','kīlu','كيلو'],['un kilo et quart','kīlu u rbuʿ','كيلو وربع'],['un demi-kilo','nṣ kīlu','نص كيلو']
+];
 export const groceryVocabulary = [
  ['épicerie','l-ḥānūt','الحانوت'],['épicier','mūl l-ḥānūt','مول الحانوت'],['soda','l-monāda','المونادا'],['chocolat','š-šklāṭ','الشكلاط'],['bonbons','l-ḥlwa','الحلوة'],['chewing-gum','l-mska','المسكة'],['biscuits','l-biskwi','البسكوي'],['jus','l-ʿaṣīr','العصير'],['pain','l-xobz','الخبز'],['confiture','l-konfitūr','الكونفيتور'],['beurre','z-zbda','الزبدة'],['œufs','l-bīḍ','البيض'],['yaourt','dānūn','دانون'],['lait','l-ḥlīb','الحليب'],['café','l-qhwa','القهوة'],['thé','ātāy','أتاي'],['sucre','s-skkar','السكر'],['fromage','l-frmāj','الفرماج'],['huile','z-zīt','الزيت'],['cacahuètes','kāw kāw','كاو كاو'],['amandes','l-lūz','اللوز'],['bouteille','l-qṛʿa','القرعة'],['bouteille d’eau','qṛʿa d l-mā','قرعة د الما'],['mouchoirs en papier','klīnīks','كلينكس'],['papier toilette','ppāpyi jīnīk','پاپيي جينيك'],['dentifrice','dōntifrīs','دونتيفريس'],['savon','ṣ-ṣābūn','الصابون'],['shampoing','š-šāmpwān','الشامبوان'],['lessive','tīd','تيد'],['eau de Javel','jāvil','جافيل'],['piles','l-ḥjrāt d r-rādyū','الحجرات د الراديو'],['rasoir','r-rāzwār','الرازوار'],['bureau de tabac','ṣ-ṣāka','الصاكة'],['cigarettes','l-gārrū','الگارو'],['paquet(s)','bākīya(t)','باكية / بكيات'],['argent','l-flūs','الفلوس'],['monnaie','ṣ-ṣṛf','الصرف']
 ];
