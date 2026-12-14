@@ -120,6 +120,9 @@ export default function App(){
  const [mobileOpen,setMobileOpen]=useState(false);
  const [showSupplementary,setShowSupplementary]=useState(false);
  const [supplementaryId,setSupplementaryId]=useState('faire-connaissance-1');
+ const [supplementaryTab,setSupplementaryTab]=useState('dialogue');
+ const [supplementaryAnswers,setSupplementaryAnswers]=useState({});
+ const [supplementaryRevealed,setSupplementaryRevealed]=useState({});
  const [darijaTranslatorOpen,setDarijaTranslatorOpen]=useState(false);
  const [answers,setAnswers]=useState(['','','','']);
  const [submitted,setSubmitted]=useState(false);
