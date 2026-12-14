@@ -219,6 +219,13 @@ export const supplementaryExercises = {
   {fr:'Si tu apprends bien l’arabe, tu deviendras un bénévole efficace.',darija:'إلا تعلمتي العربية مزيان، غادي تكون متطوع ناجح.',latin:'ila tʿellmti l-ʿrbiya mzyān, ghādi tkūn mutaṭawwiʿ nājeḥ.'},
   {fr:'Si tu ne respectes pas le code de la route, tu en paieras les conséquences.',darija:'إلا ما حترمتيش قانون السير، غادي تجيبها فراسك.',latin:'ila ma-ḥtremti-š qānūn s-siyer, ghādi tjībha f-rāsk.'}
  ],
+ 'voyage-marrakech': [
+  {fr:'Je vais voyager à Marrakech.',darija:'غادية نسافر لمراكش.',latin:'ġādya n-sāfer l-Marrākeš.'},
+  {fr:'À quelle heure vas-tu partir de Rabat ?',darija:'فوقاش غادية تخرجي من الرباط؟',latin:'fūqāš ġādya t-xrji mn R-Rbāṭ?'},
+  {fr:'Où vas-tu loger à Marrakech ?',darija:'فين غادية تگلسي ف مراكش؟',latin:'fīn ġādya t-glsi f-Marrākeš?'},
+  {fr:'Je vais me promener.',darija:'غادية نتسارى.',latin:'ġādya n-tsāra.'},
+  {fr:'Alors, bon voyage !',darija:'إوا، طريق السلامة.',latin:'īwa, ṭrīq s-slāma.'}
+ ],
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -286,6 +293,12 @@ export const supplementaryQuestionAnswers = {
   {fr:'De quel côté doit-il tourner ensuite ?',darija:'من أي جهة خاصو يدور؟',latin:'mn āy jiha xāṣṣo ydūr?',answerDarija:'خاصو يدور على ليسر، ومن بعد على ليمن.',answerLatin:'xāṣṣo ydūr ʿla l-līser, u mn bʿd ʿla l-līmen.',answerFr:'Il doit tourner à gauche, puis à droite.'},
   {fr:'Jason est-il français ?',darija:'واش جايسون فرَنساوي؟',latin:'weš Jason fransāwi?',answerDarija:'لا، هو مِريكاني.',answerLatin:'lā, huwa mīrikāni.',answerFr:'Non, il est américain.'}
  ]
+ 'voyage-marrakech': [
+  {fr:'Que va faire Jill la semaine prochaine ?',darija:'شنو غادية تدير جيل السيمانة الجاية؟',latin:'šnu ġādya t-dīr Jill s-sīmāna j-jāya?',answerDarija:'غادية تسافر لمراكش.',answerLatin:'ġādya tsāfer l-Marrākeš.',answerFr:'Elle va voyager à Marrakech.'},
+  {fr:'À quelle heure part-elle de Rabat ?',darija:'فوقاش غادية تخرج من الرباط؟',latin:'fūqāš ġādya t-xrej mn R-Rbāṭ?',answerDarija:'غادية تخرج ف التمنية ونص د الصباح.',answerLatin:'ġādya t-xrej f-t-tmnya u nṣ d-ṣ-ṣbāḥ.',answerFr:'Elle part à huit heures et demie du matin.'},
+  {fr:'Où va-t-elle loger ?',darija:'فين غادية تگلس؟',latin:'fīn ġādya t-gls?',answerDarija:'غادية تگلس ف لوطيل.',answerLatin:'ġādya t-gls f-lūṭīl.',answerFr:'Elle va loger à l’hôtel.'},
+  {fr:'Quels lieux souhaite-t-elle visiter ?',darija:'شنو هما البلايص اللي بغات تزور؟',latin:'šnu huma l-blāyeṣ lli bġāt tzūr?',answerDarija:'بغات تمشي لجامع الفنا وقصر البديع.',answerLatin:'bġāt tmši l-Jāmeʿ l-Fnā u Qṣer l-Bdīʿ.',answerFr:'Elle veut aller à Jemaa el-Fna et au palais El Badi.'}
+ ],
 };
 
 export const marketVocabulary = [
