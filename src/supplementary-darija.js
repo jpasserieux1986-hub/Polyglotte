@@ -238,7 +238,7 @@ export const supplementaryLessons = [
  ['Maîtresse','وشكون كيبيع اللحم؟','u škūn kay-bīʿ l-lḥem?','Et qui vend la viande ?'],
  ['Élève','الجزّار كيبيع اللحم.','l-jazzār kay-bīʿ l-lḥem.','Le boucher vend la viande.'],
  ['Maîtresse','برافو عليكم، المهن كاملين مهمّين فالمجتمع.','brāvo ʿlīkum, l-mihan kāmlīn mohimīn f-l-mojtamaʿ.','Bravo à vous, tous les métiers sont importants dans la société.']
- ],questions:['Que fait le médecin ?','Qui aide le médecin et donne les médicaments ?','Qui enseigne aux enfants ?','Qui défend les gens au tribunal ?','Qui soigne les animaux ?','Qui construit et développe des projets ?','Qui prépare le pain ?','Qui vend la viande ?']},,
+ ],questions:['Que fait le médecin ?','Qui aide le médecin et donne les médicaments ?','Qui enseigne aux enfants ?','Qui défend les gens au tribunal ?','Qui soigne les animaux ?','Qui construit et développe des projets ?','Qui prépare le pain ?','Qui vend la viande ?']},
   {id:'urgences',level:'A2-B1',title:'Aux urgences — décrire ses symptômes',dialogue:[
  ['Médecin','السلام عليكم، أنا الطبيب ديال المستعجلات. شنو واقع ليك؟','s-salām ʿlīkum, ana ṭ-ṭbīb dyāl l-mostaʿjalāt. šnu wāqeʿ līk?','Bonjour, je suis le médecin des urgences. Qu’est-ce qui vous arrive ?'],
  ['Patient','وعليكم السلام دكتور. عندي السخانة وكنترجّع وكنحس بالغثيان.','wa ʿlīkum s-salām docteur. ʿndi s-sxāna u kan-treǧǧeʿ u kan-ḥess b-l-ġeṯyān.','Bonjour docteur. J’ai de la fièvre, des nausées et je vomis.'],
