@@ -191,10 +191,7 @@ export const supplementaryLessons = [
  ['Employé','واخا آ سيدي، عندك 250 درهم.','wāxa ā sīdi, ʿndek 250 drham.','D’accord, monsieur, cela fait 250 dirhams.'],
  ['Paul et Judy','شكرا، بالسلامة.','šukran, b-s-slāma.','Merci, au revoir.'],
  ['Employé','الله يعاون.','llāh y-ʿāwen.','Bon courage.']
- ],questions:['Que fait Judy à la poste ?','Veut-elle envoyer ses lettres en express ?','Qu’est-ce que Paul veut envoyer ?','Que doit-il faire avant l’envoi ?']}
-
-
-
+ ],questions:['Que fait Judy à la poste ?','Veut-elle envoyer ses lettres en express ?','Qu’est-ce que Paul veut envoyer ?','Que doit-il faire avant l’envoi ?']},
  {id:'restaurant-karla-jason',level:'A1-A2',title:'Au restaurant — choisir et commander',dialogue:[
   ['Serveur','تفضلو! مرحبا بكم.','t-fḍḍlu! mrḥba bikum.','Bienvenue ! Soyez les bienvenus.'],
   ['Jason','شكرا. واش كاينة شي طبلة ديال جوج الناس؟','šukran. weš kāyna ši ṭ-ṭabla dyāl jūj d n-nās?','Merci. Est-ce qu’il y a une table pour deux personnes ?'],
