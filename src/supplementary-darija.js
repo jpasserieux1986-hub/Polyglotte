@@ -317,16 +317,16 @@ export const supplementaryExercises = {
   {fr:'À trois heures, il a étudié un peu l’arabe.',darija:'مع التلاتة قرا شوية د العربية.',latin:'mʿa t-tlāta qra šwiyya d l-ʿrbiya.'}
  ],
  'prepositions-pronoms': [
-  {fr:'Tony a bu le lait.',darija:'طوني شرب الحليب.',latin:'Tony šreb l-ḥlīb.'},
-  {fr:'Ahmed a acheté une voiture.',darija:'أحمد شرى طوموبيل.',latin:'Ahmed šra ṭṭumobil.'},
-  {fr:'Les bénévoles sont allés au marché.',darija:'المتطوعين مشاو للسوق.',latin:'l-mutaṭawwiʿīn mšāw l-sūq.'},
-  {fr:'Latifa a emmené les enfants à l’école.',darija:'لطيفة دّات الدراري للمدرسة.',latin:'Latifa ddāt d-drāri l-l-mdərsa.'},
-  {fr:'Est-ce que tu as oublié la montre à la maison ?',darija:'واش نسيتي المگانة فالدار؟',latin:'weš nsīti l-magana f-d-dār?'},
-  {fr:'Greg a donné l’argent à Amy.',darija:'گريگ عطى الفلوس لأيمي.',latin:'Greg ʿṭa l-flūs l-Amy.'},
-  {fr:'Les enfants ont voyagé avec leurs amis.',darija:'الدراري سافرو مع صحابهم.',latin:'d-drāri sāfru mʿa ṣḥābhum.'},
-  {fr:'Sara ne mange pas de viande.',darija:'سارة ما كتاكلش اللحم.',latin:'Sara ma-katākul-š l-lḥem.'},
-  {fr:'Dis bonjour aux habitants de la maison.',darija:'سلّم على موالين الدار.',latin:'sellem ʿla mwālin d-dār.'},
-  {fr:'Jerry a peur de Tom.',darija:'جيري كيخاف من طوم.',latin:'Jerry kay-xāf mn Tom.'}
+  {fr:'Tony a bu le lait. (Remplace « le lait » par un pronom.)',darija:'طوني شربو.',latin:'Tony šrbo.'},
+  {fr:'Ahmed a acheté une voiture. (Remplace « une voiture » par un pronom.)',darija:'أحمد شراها.',latin:'Ahmed šrāha.'},
+  {fr:'Les bénévoles sont allés au marché. (Remplace « au marché » par un pronom.)',darija:'المتطوعين مشاو ليه.',latin:'l-mutaṭawwiʿīn mšāw lih.'},
+  {fr:'Latifa a emmené les enfants à l’école. (Remplace « les enfants » et « à l’école » par des pronoms.)',darija:'لطيفة دّاتهم لتمّا.',latin:'Latifa ddāthum l-tmma.'},
+  {fr:'As-tu oublié la montre à la maison ? (Remplace « la montre » par un pronom.)',darija:'واش نسيتيها فالدار؟',latin:'weš nsītīha f-d-dār?'},
+  {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاهم ليها.',latin:'Greg ʿṭāhum līha.'},
+  {fr:'Les enfants ont voyagé avec leurs amis. (Remplace « leurs amis » par un pronom.)',darija:'الدراري سافرو معاهم.',latin:'d-drāri sāfru mʿāhum.'},
+  {fr:'Sara ne mange pas de viande. (Remplace « de viande » par un pronom.)',darija:'سارة ما كتاكلوْش.',latin:'Sara ma-katākulūš.'},
+  {fr:'Dis bonjour aux habitants de la maison. (Remplace « aux habitants de la maison » par un pronom.)',darija:'سلّم عليهم.',latin:'sellem ʿlihum.'},
+  {fr:'Jerry a peur de Tom. (Remplace « de Tom » par un pronom.)',darija:'جيري كيخاف منّو.',latin:'Jerry kay-xāf mnnu.'}
  ],
  'conjugaison-conditionnel': [
   {fr:'S’ils te demandent de l’argent, va avec eux à la banque.',darija:'إلا طلبو منك الفلوس، مشي معاهم للبنكة.',latin:'ila ṭlbu mnnek l-flūs, mši mʿāhum l-l-banka.'},
