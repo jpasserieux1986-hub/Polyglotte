@@ -290,6 +290,15 @@ export const supplementaryExercises = {
   {fr:'Combien veux-tu payer ?',darija:'شحال بغيتي تخلص؟',latin:'šḥāl bġīti t-xelleṣ?'},
   {fr:'Reviens de temps en temps.',darija:'رجع عندي مرة مرة.',latin:'rjeʿ ʿndi mrra mrra.'}
  ],
+
+ 'a-la-poste': [
+  {fr:'Je voudrais des timbres, s’il vous plaît.',darija:'بغيت التنابر الله يخليك.',latin:'bġīt t-tnāber, llāh y-xellīk.'},
+  {fr:'Je veux envoyer une lettre normale en Amérique.',darija:'بغيت نصيفط برا عادية لميريكان.',latin:'bġīt n-ṣīfṭ brā ʿādiyya l-Mīrikān.'},
+  {fr:'Je veux envoyer une lettre recommandée au Maroc.',darija:'بغيت نصيفط برا ريكوموندي فالمغرب.',latin:'bġīt n-ṣīfṭ brā rīkūmāndī f-l-Mġrib.'},
+  {fr:'Je voudrais envoyer un colis en Amérique.',darija:'بغيت نصيفط كولية لميريكان.',latin:'bġīt n-ṣīfṭ kūliyya l-Mīrikān.'},
+  {fr:'Remplissez ce formulaire, s’il vous plaît.',darija:'عمّر هاد المطبوع عافاك.',latin:'ʿemmer hād l-mṭbūʿ ʿāfāk.'},
+  {fr:'En normal, s’il vous plaît.',darija:'غير عادي عافاك.',latin:'ġīr ʿādi ʿāfāk.'}
+ ],
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -380,6 +389,13 @@ export const supplementaryQuestionAnswers = {
   {fr:'Y a-t-il une autre maison moins chère que celle-ci ?',darija:'واش كاينة شي دار خرى رخص من هادي؟',latin:'weš kāyna ši dār xra rxṣ mn hādi?',answerDarija:'لا، فداك الوقت ما كانت حتى شي دار بداك الثمن.',answerLatin:'lā, f-dāk l-wqt ma-kānat ḥtta ši dār b-dāk t-taman.',answerFr:'Non, à ce moment-là, il n’y avait aucune maison à ce prix.'},
   {fr:'Quand Mark va-t-il revenir voir le Hajj ?',darija:'فوقاش غادي يرجع مارك عند الحاج؟',latin:'fūqāš ġādi yrjeʿ Mark ʿnd l-ḥājj?',answerDarija:'غادي يرجع عندو مرة مرة.',answerLatin:'ġādi yrjeʿ ʿndo mrra mrra.',answerFr:'Il reviendra le voir de temps en temps.'}
  ],
+
+ 'a-la-poste': [
+  {fr:'Que fait Judy à la poste ?',darija:'شنو كتدير جودي فالبوسطة؟',latin:'šnu kat-dīr Judy f-l-bosṭa?',answerDarija:'بغات تشري التنابر وتصيفط جوج براوات.',answerLatin:'bġāt t-šrī t-tnāber u t-ṣīfṭ jūj brāwāt.',answerFr:'Elle veut acheter des timbres et envoyer deux lettres.'},
+  {fr:'Veut-elle envoyer ses lettres en express ?',darija:'واش بغات تصيفط البراوات إكسپريس؟',latin:'weš bġāt t-ṣīfṭ l-brāwāt ikspres?',answerDarija:'لا، بغات تصيفط وحدة عادية ووحدة ريكوموندي.',answerLatin:'lā, bġāt t-ṣīfṭ wāḥda ʿādiyya u wāḥda rīkūmāndī.',answerFr:'Non, elle veut en envoyer une normale et une recommandée.'},
+  {fr:'Qu’est-ce que Paul veut envoyer ?',darija:'شنو بغا بول يصيفط؟',latin:'šnu bġā Paul y-ṣīfṭ?',answerDarija:'بغا يصيفط كولية لميريكان.',answerLatin:'bġā y-ṣīfṭ kūliyya l-Mīrikān.',answerFr:'Il veut envoyer un colis en Amérique.'},
+  {fr:'Que doit-il faire avant l’envoi ?',darija:'شنو خاصو يدير قبل ما يصيفطها؟',latin:'šnu xāṣṣo y-dīr qbel ma y-ṣīfṭha?',answerDarija:'خاصو يعمّر المطبوع.',answerLatin:'xāṣṣo y-ʿemmer l-mṭbūʿ.',answerFr:'Il doit remplir le formulaire.'}
+ ],
 };
 
 export const marketVocabulary = [
@@ -445,4 +461,20 @@ export const housingVocabulary = [
  ['chambre à coucher','bīt n-nʿās','بيت النعاس'],['salle de bains / toilettes','bīt l-mā / ṭwālīṭ','بيت الما / طواليط'],
  ['agent immobilier (en ville)','s-səmsār','السمسار'],['Je cherche une maison à louer.','kan-qelleb ʿla ši dār l-kra.','كنقلب على شي دار للكرا.'],
  ['Peux-tu me la montrer ?','weš ymken lik t-werrīha līya?','واش يمكن ليك تورّيها ليا؟']
+];
+
+
+export const postVocabulary = [
+ ['poste / bureau de poste','l-bosṭa','البوسطة'],['enveloppe','jwa','جوا'],['lettre','brā','برا'],['timbre','tanber','تنبر'],['timbres','tnāber','تنابر'],
+ ['lettre recommandée','brā rīkūmāndī','برا ريكوموندي'],['facteur','l-fāktūr','الفاكتور'],['boîte aux lettres','bwāṭa postāl','بواطة پوسطال'],
+ ['carton (pour colis)','kārṭūna','كارطونة'],['adresse','l-ʿunwān / l-ʿadrīsa','العنوان / الدريسة'],['carte postale','kārṭ postāl','كارط پوسطال'],
+ ['mandat','l-mānḍa','المانضة'],['colis','kūliyya','كولية'],['envoi ordinaire','ʿādi','عادي'],['express','ikspres','إكسپريس'],
+ ['douane','d-dīwāna','الديوانة'],['ruban adhésif','s-skōtš','السكوتش'],['colle','l-ṣāq','لصاق'],
+ ['envoyer','ṣīfṭ','صيفط'],['fermer / sceller','šedd','شدّ'],['coller','leṣṣeq','لصّق'],['recevoir / être livré','twṣṣel b','توصل ب'],
+ ['remplir un formulaire','ʿemmer','عمّر'],
+ ['Je voudrais un timbre pour les États-Unis / le Maroc.','bġīt wāḥd t-tanber dyāl Mīrikān / l-Mġrib.','بغيت واحد التنبر ديال ميريكان / المغرب.'],
+ ['Je veux envoyer cette lettre / ce colis.','bġīt n-ṣīfṭ hād l-brā / hād l-kūliyya.','بغيت نصيفط هاد البرا / هاد الكولية.'],
+ ['Combien vais-je payer pour envoyer ceci ?','b-šḥāl ġādi n-ṣīfṭ hād…?','بشحال غادي نصيفط هاد…؟'],
+ ['Combien de temps faudra-t-il pour que cela arrive à… ?','šḥāl d l-wqt kay-xṣṣ bāš twṣel l…?','شحال د الوقت كيخص باش توصل ل…؟'],
+ ['Pourquoi les lettres n’arrivent-elles pas rapidement ?','ʿlāš l-brāwāt ma-kay-wṣlū-š dġya?','علاش البراوات ما كيوصلوش دغيا؟']
 ];
