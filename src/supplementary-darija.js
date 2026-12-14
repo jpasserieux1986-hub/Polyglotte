@@ -64,7 +64,7 @@ export const supplementaryLessons = [
  ['John','ختي كاثي مزوّجة وعندها جوج دراري: ولد وبنت.','xti Kathy mzewja u ʿndha jūj drāri: wld u bent.','Ma sœur Kathy est mariée et a deux enfants : un garçon et une fille.'],
  ['John','الولد مازال صغير، عندو تلات شهور.','l-wld mazāl ṣġīr, ʿndo tlāt šhūr.','Le garçon est encore petit : il a trois mois.'],
  ['John','البنت عندها تمن سنين وكتَمشي للمدرسة.','l-bent ʿndha tmən snīn u kat-mši l-l-mdərsa.','La fille a huit ans et va à l’école.'],
- ['John','ختي الصغيرة، ماري، مازال كتقرا فالجامعة.','xti ṣ-ṣġīra, Mary, mazāl kat-qra f-l-jāmʿa.','Ma petite sœur, Mary, étudie encore à l’université.']
+ ['John','ختي الصغيرة، ماري، مازال عازبة وكتقرا فالجامعة.','xti ṣ-ṣġīra, Mary, mazāl ʿāzba u kat-qra f-l-jāmʿa.','Ma petite sœur, Mary, est encore célibataire et étudie à l’université.']
  ],questions:['Comment s’appelle le père de Karim ?','Quel âge ont Hassan et Mohamed ?','La sœur de Karim est-elle mariée ?','Comment s’appelle son mari ?','Comment s’appelle leur fille ?','Comment s’appelle la mère de John ?','Combien John a-t-il de frères et sœurs ?','Quel âge a le fils de Kathy ?']},
  {id:'directions',level:'A1-A2',title:'Demander son chemin — trouver la gare',dialogue:[
  ['Jason','السَلامُ عَلَيكُم','s-salāmu ʿalaykum','Bonjour.'],
