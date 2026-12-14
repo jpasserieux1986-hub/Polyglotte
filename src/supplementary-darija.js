@@ -401,12 +401,12 @@ export const supplementaryExercises = {
 
  'journee-suzanne': [
   {fr:'A. Je me lève à 7 h 30.',darija:'كنناض ف السبعة ونص.',latin:'kan-nāḍ f-s-sbʿa u nṣ.'},
-  {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيّق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-feyyeq d-drāri.'},
+  {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-fīq d-drāri.'},
   {fr:'C. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
   {fr:'D. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
   {fr:'E. Je prends le bus à 8 h pour aller au travail.',darija:'كنشد الطوبيس ف التمنية باش نمشي للخدمة.',latin:'kan-šdd t-tubīs f-t-tmnya baš kan-mši l-xedma.'},
   {fr:'F. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
-  {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنجمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-njmel d-dār.'},
+  {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنجمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-jmel d-dār.'},
   {fr:'H. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
   {fr:'I. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
   {fr:'J. Je me couche généralement à 23 h.',darija:'غالباً كننعس ف الحداش.',latin:'ġāliban kan-nʿes f-l-ḥdāš.'}
