@@ -161,7 +161,7 @@ export const supplementaryLessons = [
  ['Réceptionniste','عمّرو هاد الوراق عافاكم. كتبو عليها السمية والعنوان ورقم الباسپور.','ʿemّru hād l-wrāq ʿāfākum. ktbu ʿlīha s-smiyya, l-ʿunwān u rqm l-pāspūr.','Remplissez ces papiers, s’il vous plaît. Écrivez le nom, l’adresse et le numéro de passeport.'],
  ['Jack','شكرا.','šukran.','Merci.'],
  ['Réceptionniste','تفضل آ سيدي. ها الساروت ديال البيت، 156 فالطبقة اللولة.','tfḍḍel ā sīdi. hā s-sārūt dyāl l-bīt, 156 f ṭ-ṭbqa l-lūla.','Je vous en prie, monsieur. Voici la clé de la chambre, la 156, au premier étage.']
- ],questions:['Où sont allés Jack et Amanda ?','Combien de types de chambres leur propose-t-on ?','Quel est le prix d’une nuit ?','Que demande Amanda au sujet de l’eau ?','Quelles informations doivent-ils écrire sur les papiers ?']},
+ ],questions:['Où sont allés Jack et Amanda ?','Combien de chambres ont-ils voulu ?','Quel est le prix de la chambre ?','Est-ce que cet hôtel est bon marché ?','Que doivent-ils faire pour y séjourner ?']},
  {id:'maison-a-louer',level:'A2',title:'Chercher une maison à louer',dialogue:[
  ['Mark','السلام عليكم.','s-salāmu ʿalaykum.','Bonjour. (Que la paix soit sur vous.)'],
  ['Le Hajj','وعليكم السلام.','wa ʿalaykum s-salām.','Bonjour. (Et que la paix soit sur vous.)'],
@@ -175,7 +175,7 @@ export const supplementaryLessons = [
  ['Le Hajj','إيوا، فهاد الساعة ما كاينة حتى شي حاجة بداك الثمن. ولكن رجع عندي مرة مرة، إلا لقيت شي حاجة غادي نعلمك.','īwa, f-hād s-sāʿa ma-kāyna ḥtta ši ḥāja b-dāk t-taman. wlākīn rjeʿ ʿndi mrra mrra, ila lqīt ši ḥāja ġādi n-ʿellmek.','À ce prix-là, il n’y a rien pour le moment. Mais repasse de temps en temps ; si je trouve quelque chose, je te le dirai.'],
  ['Mark','واخا آ سيدي، بارك الله فيك.','wāxa ā sīdi, bārak llāh fīk.','D’accord, monsieur. Merci beaucoup.'],
  ['Le Hajj','الله يبارك فيك.','llāh ybārek fīk.','Merci à toi. (Que Dieu te bénisse.)']
- ],questions:['Pourquoi Mark est-il allé voir le Hajj ?','Voulait-il une grande maison ou une petite ?','Quels équipements et espaces souhaitait-il ?','Pourquoi Mark refuse-t-il la maison proposée ?','Combien propose-t-il de payer ?','Le Hajj a-t-il une autre maison à ce prix ?','Quand Mark doit-il revenir ?']}
+ ],questions:['Pourquoi Mark est-il allé voir le Hajj ?','Voulait-il une grande maison ou une petite ?','Quels équipements et espaces souhaitait-il ?','Mark a-t-il vu la maison dont parlait le Hajj ?','Pourquoi ne l’a-t-il pas louée ?','Y a-t-il une autre maison moins chère que celle-ci ?','Quand Mark va-t-il revenir voir le Hajj ?']}
 
 ];
 
@@ -351,14 +351,18 @@ export const supplementaryQuestionAnswers = {
   {fr:'Où sont allés Jack et Amanda ?',darija:'فين مشاو دجاك وأماندا؟',latin:'fīn mšāw Jack u Amanda?',answerDarija:'مشاو للفندق.',answerLatin:'mšāw l-fondoq.',answerFr:'Ils sont allés à l’hôtel.'},
   {fr:'Combien de types de chambres leur propose-t-on ?',darija:'شحال من نوع ديال الشامبر عرض عليهم؟',latin:'šḥāl mn nūʿ dyāl š-šāmbər ʿreḍ ʿlīhum?',answerDarija:'عرض عليهم شامبر فيها فراش كبير وشامبر فيها جوج فراشات.',answerLatin:'ʿreḍ ʿlīhum šāmbər fīha frāš kbīr u šāmbər fīha jūj frāšāt.',answerFr:'On leur propose une chambre avec un grand lit et une autre avec deux lits.'},
   {fr:'Quel est le prix d’une nuit ?',darija:'بشحال ليلة وحدة؟',latin:'b-šḥāl līla wāḥda?',answerDarija:'مية وأربعين درهم.',answerLatin:'miyya u rbʿīn drham.',answerFr:'Cent quarante dirhams.'},
-  {fr:'Que doivent-ils écrire sur les papiers ?',darija:'شنو خاصهم يكتبو فالوراق؟',latin:'šnu xāṣṣhum y-ktbu f-l-wrāq?',answerDarija:'خاصهم يكتبو السمية والعنوان ورقم الباسپور.',answerLatin:'xāṣṣhum y-ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.',answerFr:'Ils doivent écrire leur nom, leur adresse et leur numéro de passeport.'}
+  {fr:'Est-ce que cet hôtel est bon marché ?',darija:'واش هاد لوطيل رخيص؟',latin:'weš hād lūṭīl rxīṣ?',answerDarija:'لا، ليلة وحدة كتكلّف مية وأربعين درهم.',answerLatin:'lā, līla wāḥda kat-kellef miyya u rbʿīn drham.',answerFr:'Non, une nuit coûte 140 dirhams.'},
+  {fr:'Que doivent-ils faire pour y séjourner ?',darija:'شنو خاصهم يديرو باش يگلسو فهاد لوطيل؟',latin:'šnu xāṣṣhum y-dīru bāš y-glsu f-hād lūṭīl?',answerDarija:'خاصهم يعمّرو الوراق ويكتبو السمية والعنوان ورقم الباسپور.',answerLatin:'xāṣṣhum y-ʿemّru l-wrāq u y-ktbu s-smiyya, l-ʿunwān u rqm l-pāspūr.',answerFr:'Ils doivent remplir les papiers et y écrire leur nom, leur adresse et leur numéro de passeport.'}
  ],
  'maison-a-louer': [
   {fr:'Pourquoi Mark est-il allé voir le Hajj ?',darija:'علاش مشى مارك عند الحاج؟',latin:'ʿlāš mša Mark ʿnd l-ḥājj?',answerDarija:'مشى يقلب على شي دار للكرا.',answerLatin:'mša y-qelleb ʿla ši dār l-kra.',answerFr:'Il est allé chercher une maison à louer.'},
   {fr:'Quels espaces voulait-il dans la maison ?',darija:'شنو بغا يكون فالدار؟',latin:'šnu bġā ykūn f-d-dār?',answerDarija:'بغا صالون وبيت النعاس والدوش والكوزينة وسطح بوحدو.',answerLatin:'bġā ṣ-ṣālūn u bīt n-nʿās u d-dūš u l-kūzīna u s-ṭṭeḥ b-wḥdu.',answerFr:'Il voulait un salon, une chambre, une douche, une cuisine et une terrasse privée.'},
   {fr:'Pourquoi refuse-t-il la maison ?',darija:'علاش ما بغاهاش؟',latin:'ʿlāš ma-bġāhā-š?',answerDarija:'حيت الثمن ديالها بزاف عليه.',answerLatin:'ḥīt t-taman dyālha bzzāf ʿlīh.',answerFr:'Parce qu’elle est trop chère pour lui.'},
   {fr:'Combien propose-t-il de payer ?',darija:'شحال عرض يخلص؟',latin:'šḥāl ʿreḍ y-xelleṣ?',answerDarija:'عرض عشرة آلاف ريال.',answerLatin:'ʿreḍ ʿšra ālāf riyāl.',answerFr:'Il propose 10 000 rials.'},
-  {fr:'Quand doit-il revenir ?',darija:'فوقاش خاصو يرجع؟',latin:'fūqāš xāṣṣo yrjeʿ?',answerDarija:'خاصو يرجع مرة مرة.',answerLatin:'xāṣṣo yrjeʿ mrra mrra.',answerFr:'Il doit revenir de temps en temps.'}
+  {fr:'Mark a-t-il vu la maison dont parlait le Hajj ?',darija:'واش شاف مارك الدار اللي هضر عليها الحاج؟',latin:'weš šāf Mark d-dār lli hḍer ʿlīha l-ḥājj?',answerDarija:'لا، ما كاين حتى دليل أنه شافها؛ غير هضروا على الثمن.',answerLatin:'lā, ma-kāyn ḥtta dalīl blli šāfhā; ġīr hdru ʿla t-taman.',answerFr:'Non, rien n’indique qu’il l’ait visitée ; ils ont seulement discuté du prix.'},
+  {fr:'Pourquoi ne l’a-t-il pas louée ?',darija:'علاش ما كراهاش؟',latin:'ʿlāš ma-krāhā-š?',answerDarija:'حيت الثمن ديالها كان بزاف عليه.',answerLatin:'ḥīt t-taman dyālha kān bzzāf ʿlīh.',answerFr:'Parce que son prix était trop élevé pour lui.'},
+  {fr:'Y a-t-il une autre maison moins chère que celle-ci ?',darija:'واش كاينة شي دار خرى رخص من هادي؟',latin:'weš kāyna ši dār xra rxṣ mn hādi?',answerDarija:'لا، فداك الوقت ما كانت حتى شي دار بداك الثمن.',answerLatin:'lā, f-dāk l-wqt ma-kānat ḥtta ši dār b-dāk t-taman.',answerFr:'Non, à ce moment-là, il n’y avait aucune maison à ce prix.'},
+  {fr:'Quand Mark va-t-il revenir voir le Hajj ?',darija:'فوقاش غادي يرجع مارك عند الحاج؟',latin:'fūqāš ġādi yrjeʿ Mark ʿnd l-ḥājj?',answerDarija:'غادي يرجع عندو مرة مرة.',answerLatin:'ġādi yrjeʿ ʿndo mrra mrra.',answerFr:'Il reviendra le voir de temps en temps.'}
  ],
 };
 
