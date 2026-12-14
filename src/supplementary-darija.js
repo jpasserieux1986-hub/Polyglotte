@@ -148,6 +148,38 @@ export const supplementaryLessons = [
  ],questions:['Que va faire Jill la semaine prochaine ?','Comment envisage-t-elle de voyager ?','À quelle heure part-elle de Rabat ?','Où va-t-elle loger à Marrakech ?','Quels lieux souhaite-t-elle visiter ?']},
 ];
 
+ {id:'hotel-jack-amanda',level:'A1-A2',title:'À l’hôtel : réserver une chambre',dialogue:[
+ ['Jack et Amanda','السلام عليكم','s-salāmu ʿalaykum','Bonjour. (Que la paix soit sur vous.)'],
+ ['Réceptionniste','وعليكم السلام','wa ʿalaykum s-salām','Bonjour. (Et que la paix soit sur vous.)'],
+ ['Jack','واش كاين شي شامبر؟','weš kāyn ši šāmbər?','Est-ce qu’il y a une chambre ?'],
+ ['Réceptionniste','إيه، كاين ديال فراش واحد كبير وكاين ديال جوج فراشات.','īyeh, kāyn dyāl frāš wāḥd kbīr u kāyn dyāl jūj frāšāt.','Oui, il y en a une avec un grand lit et une avec deux lits.'],
+ ['Jack','بغينا ديال فراش واحد وفيه الحمّام.','bġīna dyāl frāš wāḥd u fīh l-ḥammām.','Nous voudrions une chambre avec un grand lit et une salle de bains.'],
+ ['Réceptionniste','مرحبا.','mrḥba.','Bienvenue.'],
+ ['Jack','بشحال ليلة وحدة؟','b-šḥāl līla wāḥda?','Combien coûte une nuit ?'],
+ ['Réceptionniste','مية وأربعين درهم.','miyya u rbʿīn drham.','Cent quarante dirhams.'],
+ ['Amanda','واش الما سخون؟','weš l-mā sxūn?','Est-ce que l’eau est chaude ?'],
+ ['Réceptionniste','إيه أ لالة.','īyeh, a lalla.','Oui, madame.'],
+ ['Amanda','واخا، عطينا شامبر.','wāxa, ʿṭīna šāmbər.','D’accord, donnez-nous une chambre.'],
+ ['Réceptionniste','عمّرو هاد الوراق عافاكم. كتبو عليها السمية والعنوان ورقم الباسپور.','ʿemّru hād l-wrāq ʿāfākum. ktbu ʿlīha s-smiyya, l-ʿunwān u rqm l-pāspūr.','Remplissez ces papiers, s’il vous plaît. Écrivez le nom, l’adresse et le numéro de passeport.'],
+ ['Jack','شكرا.','šukran.','Merci.'],
+ ['Réceptionniste','تفضل آ سيدي. ها الساروت ديال البيت، 156 فالطبقة اللولة.','tfḍḍel ā sīdi. hā s-sārūt dyāl l-bīt, 156 f ṭ-ṭbqa l-lūla.','Je vous en prie, monsieur. Voici la clé de la chambre, la 156, au premier étage.']
+ ],questions:['Où sont allés Jack et Amanda ?','Combien de types de chambres leur propose-t-on ?','Quel est le prix d’une nuit ?','Que demande Amanda au sujet de l’eau ?','Quelles informations doivent-ils écrire sur les papiers ?']},
+ {id:'maison-a-louer',level:'A2',title:'Chercher une maison à louer',dialogue:[
+ ['Mark','السلام عليكم.','s-salāmu ʿalaykum.','Bonjour. (Que la paix soit sur vous.)'],
+ ['Le Hajj','وعليكم السلام.','wa ʿalaykum s-salām.','Bonjour. (Et que la paix soit sur vous.)'],
+ ['Mark','واش كاينة شي دار للكرا؟','weš kāyna ši dār l-kra?','Y a-t-il une maison à louer ?'],
+ ['Le Hajj','واش بغيتي محال كبير ولا صغير؟','weš bġīti maḥall kbīr wlla ṣġīr?','Tu veux une grande maison ou une petite ?'],
+ ['Mark','بغيت دار متوسطة، يكون فيها صالون وبيت النعاس والدوش والكوزينة، وتدخل ليها الشمس، ويكون السطح ديالي بوحدي.','bġīt dār mtwessṭa, ykūn fīha ṣ-ṣālūn u bīt n-nʿās u d-dūš u l-kūzīna, u katdxel līha š-šems, u ykūn s-ṭṭeḥ dyāli b-wḥdi.','Je voudrais une maison de taille moyenne, avec un salon, une chambre, une douche et une cuisine, bien ensoleillée, et avec une terrasse rien que pour moi.'],
+ ['Le Hajj','كاينة وحدة، ولكن الثمن ديالها عشرين ألف ريال.','kāyna wāḥda, wlākīn t-taman dyālha ʿšrīn alf riyāl.','Il y en a une, mais elle coûte 20 000 rials.'],
+ ['Mark','لا، بزاف عليا، حيث أنا غير بوحدي وما غاديش نقدر نخلص هاد الثمن.','lā, bzzāf ʿliyya, ḥīt ana ġīr b-wḥdi u ma-ġādīš n-qder n-xelleṣ hād t-taman.','Non, c’est trop cher pour moi, car je suis seul et je ne pourrai pas payer ce prix.'],
+ ['Le Hajj','شحال بغيتي تخلص؟','šḥāl bġīti t-xelleṣ?','Combien veux-tu payer ?'],
+ ['Mark','عشرة آلاف ريال.','ʿšra ālāf riyāl.','10 000 rials.'],
+ ['Le Hajj','إيوا، فهاد الساعة ما كاينة حتى شي حاجة بداك الثمن. ولكن رجع عندي مرة مرة، إلا لقيت شي حاجة غادي نعلمك.','īwa, f-hād s-sāʿa ma-kāyna ḥtta ši ḥāja b-dāk t-taman. wlākīn rjeʿ ʿndi mrra mrra, ila lqīt ši ḥāja ġādi n-ʿellmek.','À ce prix-là, il n’y a rien pour le moment. Mais repasse de temps en temps ; si je trouve quelque chose, je te le dirai.'],
+ ['Mark','واخا آ سيدي، بارك الله فيك.','wāxa ā sīdi, bārak llāh fīk.','D’accord, monsieur. Merci beaucoup.'],
+ ['Le Hajj','الله يبارك فيك.','llāh ybārek fīk.','Merci à toi. (Que Dieu te bénisse.)']
+ ],questions:['Pourquoi Mark est-il allé voir le Hajj ?','Voulait-il une grande maison ou une petite ?','Quels équipements et espaces souhaitait-il ?','Pourquoi Mark refuse-t-il la maison proposée ?','Combien propose-t-il de payer ?','Le Hajj a-t-il une autre maison à ce prix ?','Quand Mark doit-il revenir ?']}
+
+
 export const supplementaryExercises = {
  'faire-connaissance-1': [
   {fr:'Comment ça va ?',darija:'كيف داير؟',latin:'kif dāyer?'},
