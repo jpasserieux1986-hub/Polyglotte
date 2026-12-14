@@ -220,6 +220,25 @@ export const supplementaryLessons = [
   'Pourquoi Jason demande-t-il un plat sans viande ?','Quel plat le serveur lui propose-t-il ?',
   'Quelles boissons commandent-ils ?','Combien coûte le repas ?'
  ]},
+ {id:'urgences',level:'A2-B1',title:'Aux urgences — décrire ses symptômes',dialogue:[
+ ['Médecin','السلام عليكم، أنا الطبيب ديال المستعجلات. شنو واقع ليك؟','s-salām ʿlīkum, ana ṭ-ṭbīb dyāl l-mostaʿjalāt. šnu wāqeʿ līk?','Bonjour, je suis le médecin des urgences. Qu’est-ce qui vous arrive ?'],
+ ['Patient','وعليكم السلام دكتور. عندي السخانة وكنترجّع وكنحس بالغثيان.','wa ʿlīkum s-salām docteur. ʿndi s-sxāna u kan-treǧǧeʿ u kan-ḥess b-l-ġeṯyān.','Bonjour docteur. J’ai de la fièvre, des nausées et je vomis.'],
+ ['Médecin','شحال هادي ونتا عندك السخانة؟','šḥāl hādi u nta ʿndek s-sxāna?','Depuis quand avez-vous de la fièvre ?'],
+ ['Patient','من جوج أيام تقريباً.','men jūj iyyām taqrīban.','Depuis environ deux jours.'],
+ ['Médecin','واش ترجعتي؟','wāš treǧǧeʿti?','Avez-vous vomi ?'],
+ ['Patient','إيه، رجّعت بزاف البارح.','īyeh, rǧǧeʿt bzzāf l-bāreḥ.','Oui, beaucoup hier.'],
+ ['Médecin','واش شي واحد من العائلة ديالك كان مريض مؤخّراً؟','wāš ši wāḥed men l-ʿāʾila dyālek kān mrīḍ mʾaxxaran?','Est-ce que quelqu’un dans votre entourage était malade récemment ?'],
+ ['Patient','إيه، حفيدي كان مزكوم قبل خمسة أيام.','īyeh, ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.','Oui, mon petit-fils était enrhumé il y a cinq jours.'],
+ ['Médecin','دابا غادي نفحصك. كنلاحظ بلي راك كتتنفّس بصعوبة، لونك شاحب وعيان بزاف.','dāba ġādi n-fḥṣek. kan-lāḥeḍ belli rāk kat-teneffes b-ṣ-ṣuʿūba, l-lūn dyālek šāḥeb u ʿyān bzzāf.','Je vais vous examiner. Je constate que vous êtes essoufflé, pâle et très fatigué.'],
+ ['Patient','كنحس براسي ضعيف وصعيب عليّا نتنفّس.','kan-ḥess b-rāsi ḍʿīf u ṣʿīb ʿliya n-teneffes.','Je me sens faible et j’ai du mal à respirer.'],
+ ['Médecin','خاصنا ندخلوك للسبيطار، الحالة ديالك كتحتاج المراقبة. ولكن دابا ما كايناش بلاصة، غادي تبقى هنا فالمستعجلات.','xāṣṣna n-dexlūk l-sbīṭār, l-ḥāla dyālek kat-ḥtāj l-morāqaba. wālākīn dāba ma-kāynāš blāṣa, ġādi tbqā hna f-l-mostaʿjalāt.','Nous devons vous hospitaliser : votre état nécessite une surveillance. Mais pour le moment, il n’y a pas de lit disponible ; vous allez rester aux urgences.'],
+ ['Patient','واش غادي نحتاج لشي عملية؟','wāš ġādi n-ḥtāj ši ʿamaliyya?','Est-ce que je vais être opéré ?'],
+ ['Médecin','لا، ما غاديش تحتاج لعملية. تقدر تاكل وتشرب.','lā, ma-ġādiš t-ḥtāj l-ʿamaliyya. tqder t-ākul u t-šreb.','Non, vous n’aurez pas besoin d’opération. Vous pourrez manger et boire.'],
+ ['Patient','والعلاج؟','u l-ʿilāj?','Et le traitement ?'],
+ ['Médecin','غادي نعطيوك الأوكسيجين باش نعاونوك تتنفّس، وغادي نبداو ليك علاج بالمضادّات الحيوية.','ġādi n-ʿṭīw-ek l-oksijīn bāš n-ʿāwnūk t-teneffes, u ġādi n-bdāw līk ʿilāj b-l-moḍāddāt l-ḥayawiyya.','Nous allons vous donner de l’oxygène pour vous aider à respirer et commencer un traitement antibiotique.'],
+ ['Patient','واخّا دكتور، كنتمنّى نكون بخير.','wāxxā docteur, kan-temennā n-kūn b-xīr.','D’accord docteur, j’espère aller mieux.'],
+ ['Médecin','إن شاء الله، غادي نبقاو نراقبو الحالة ديالك مزيان.','inšā llāh, ġādi n-bqāw n-rāqbu l-ḥāla dyālek mzyān.','Si Dieu le veut, nous allons surveiller votre état de près.']
+ ],questions:['Quels symptômes le patient présente-t-il ?','Depuis combien de temps a-t-il de la fièvre ?','Qui était malade dans sa famille et quand ?','Pourquoi le médecin veut-il le garder aux urgences ?','Le patient doit-il être opéré ?','Quel traitement le médecin prévoit-il ?']},
 ];
 
 export const supplementaryExercises = {
@@ -334,6 +353,14 @@ export const supplementaryExercises = {
   {fr:'Je voudrais seulement de l’eau, s’il vous plaît.',darija:'أنا بغيت غير الما عافاك.',latin:'ana bġīt ġīr l-mā ʿāfāk.'},
   {fr:'L’addition, s’il vous plaît.',darija:'الحساب عافاك.',latin:'l-ḥsāb ʿāfāk.'}
  ],
+ 'urgences': [
+ {fr:'J’ai de la fièvre depuis deux jours.',darija:'عندي السخانة من جوج أيام.',latin:'ʿndi s-sxāna men jūj iyyām.'},
+ {fr:'J’ai des nausées et je vomis.',darija:'كنحس بالغثيان وكنترجّع.',latin:'kan-ḥess b-l-ġeṯyān u kan-treǧǧeʿ.'},
+ {fr:'Mon petit-fils était enrhumé il y a cinq jours.',darija:'حفيدي كان مزكوم قبل خمسة أيام.',latin:'ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.'},
+ {fr:'J’ai du mal à respirer.',darija:'صعيب عليّا نتنفّس.',latin:'ṣʿīb ʿliya n-teneffes.'},
+ {fr:'Je vais rester aux urgences.',darija:'غادي نبقى فالمستعجلات.',latin:'ġādi n-bqā f-l-mostaʿjalāt.'},
+ {fr:'Nous allons vous donner de l’oxygène.',darija:'غادي نعطيوك الأوكسيجين.',latin:'ġādi n-ʿṭīw-ek l-oksijīn.'}
+ ],
 
 };
 export const supplementaryQuestionAnswers = {
@@ -442,6 +469,14 @@ export const supplementaryQuestionAnswers = {
   {fr:'Quelles boissons commandent-ils ?',darija:'شنو طلبو يشربو؟',latin:'šnu ṭlbu y-šrbu?',answerDarija:'كارلا طلبات كوكا باردة، وجايسون طلب غير الما.',answerLatin:'Karla ṭlbāt kūka bārda, u Jason ṭleb ġīr l-mā.',answerFr:'Karla commande un Coca frais et Jason demande seulement de l’eau.'},
   {fr:'Combien coûte le repas ?',darija:'بشحال جاهم الحساب؟',latin:'b-šḥāl jāhum l-ḥsāb?',answerDarija:'ستين درهم.',answerLatin:'sttīn drham.',answerFr:'Soixante dirhams.'}
  ],
+ 'urgences': [
+ {fr:'Quels symptômes le patient présente-t-il ?',darija:'شنو الأعراض اللي عند المريض؟',latin:'šnu l-aʿrāḍ lli ʿnd l-mrīḍ?',answerDarija:'عندو السخانة والغثيان وكيترجّع.',answerLatin:'ʿndo s-sxāna u l-ġeṯyān u kay-treǧǧeʿ.',answerFr:'Il a de la fièvre, des nausées et des vomissements.'},
+ {fr:'Depuis combien de temps a-t-il de la fièvre ?',darija:'شحال هادي وعندو السخانة؟',latin:'šḥāl hādi u ʿndo s-sxāna?',answerDarija:'من جوج أيام تقريباً.',answerLatin:'men jūj iyyām taqrīban.',answerFr:'Depuis environ deux jours.'},
+ {fr:'Qui était malade dans sa famille et quand ?',darija:'شكون كان مريض فالعائلة ديالو وفوقاش؟',latin:'škūn kān mrīḍ f-l-ʿāʾila dyālo u fūqāš?',answerDarija:'حفيديو كان مزكوم قبل خمسة أيام.',answerLatin:'ḥfīdo kān m-zkūm qbel xemsa d l-iyyām.',answerFr:'Son petit-fils était enrhumé cinq jours auparavant.'},
+ {fr:'Pourquoi le médecin veut-il le garder aux urgences ?',darija:'علاش الطبيب بغا يخليه فالمستعجلات؟',latin:'ʿlāš ṭ-ṭbīb bġā y-xallīh f-l-mostaʿjalāt?',answerDarija:'حيت الحالة ديالو كتحتاج المراقبة وما كايناش بلاصة فالسبيطار دابا.',answerLatin:'ḥīt l-ḥāla dyālo kat-ḥtāj l-morāqaba u ma-kāynāš blāṣa f-s-sbīṭār dāba.',answerFr:'Parce que son état nécessite une surveillance et qu’aucun lit n’est disponible à l’hôpital pour le moment.'},
+ {fr:'Le patient doit-il être opéré ?',darija:'واش المريض خاصو يدير شي عملية؟',latin:'wāš l-mrīḍ xāṣṣo y-dīr ši ʿamaliyya?',answerDarija:'لا، ما غاديش يحتاج لعملية.',answerLatin:'lā, ma-ġādiš y-ḥtāj l-ʿamaliyya.',answerFr:'Non, il n’aura pas besoin d’une opération.'},
+ {fr:'Quel traitement le médecin prévoit-il ?',darija:'شنو هو العلاج اللي قرّر الطبيب؟',latin:'šnu huwa l-ʿilāj lli qerrer ṭ-ṭbīb?',answerDarija:'غادي يعطيه الأوكسيجين ويبدا ليه علاج بالمضادّات الحيوية.',answerLatin:'ġādi y-ʿṭīh l-oksijīn u y-bdā līh ʿilāj b-l-moḍāddāt l-ḥayawiyya.',answerFr:'Il va lui donner de l’oxygène et commencer un traitement antibiotique.'}
+ ],
 
 };
 
@@ -535,4 +570,16 @@ export const restaurantVocabulary = [
  ['haricots blancs','l-lūbya','اللوبيا'],['assiette','ṭbsīl','طبسيل'],['boire','šreb','شرب'],['eau','l-mā','الما'],
  ['frais / froide','bārda','باردة'],['addition','l-ḥsāb','الحساب'],['soixante','sttīn','ستين'],
  ['délicieux','bnīna','بنينة'],['beaucoup','bzzāf','بزاف'],['bon appétit / à votre santé','b-ṣ-ṣḥḥa u r-rāḥa','بالصحة والراحة']
+];
+
+export const emergencyVocabulary = [
+ ['urgences / service des urgences','l-mostaʿjalāt','المستعجلات'],['médecin','ṭ-ṭbīb','الطبيب'],['patient / malade','l-mrīḍ','المريض'],['fièvre','s-sxāna','السخانة'],
+ ['nausées','l-ġeṯyān','الغثيان'],['vomir','treǧǧeʿ','ترجّع'],['vomissement','l-qey','القيء'],['depuis quand ?','šḥāl hādi?','شحال هادي؟'],
+ ['environ / à peu près','taqrīban','تقريباً'],['hier','l-bāreḥ','البارح'],['entourage / famille','l-ʿāʾila','العائلة'],['récemment','mʾaxxaran','مؤخّراً'],
+ ['petit-fils','ḥfīd','حفِيد'],['être enrhumé','m-zkūm','مزكوم'],['examiner','fḥeṣ','فحص'],['constater / remarquer','lāḥeḍ','لاحظ'],
+ ['respirer','teneffes','تنفّس'],['difficulté','ṣuʿūba','صعوبة'],['pâle','šāḥeb','شاحب'],['fatigué','ʿyān','عيان'],
+ ['faible','ḍʿīf','ضعيف'],['avoir du mal à…','ṣʿīb ʿliya…','صعيب عليّا...'],['hospitaliser','dexxel l-sbīṭār','دخّل للسبيطار'],
+ ['hôpital','s-sbīṭār','السبيطار'],['état / condition','l-ḥāla','الحالة'],['surveillance','l-morāqaba','المراقبة'],
+ ['lit / place disponible','blāṣa','بلاصة'],['opération','ʿamaliyya','عملية'],['traitement','l-ʿilāj','العلاج'],
+ ['oxygène','l-oksijīn','الأوكسيجين'],['antibiotiques','l-moḍāddāt l-ḥayawiyya','المضادّات الحيوية'],['manger','ākul','آكل'],['boire','šreb','شرب']
 ];
