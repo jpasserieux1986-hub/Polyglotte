@@ -258,6 +258,16 @@ export const supplementaryLessons = [
  ['Patient','واخّا دكتور، كنتمنّى نكون بخير.','wāxxā docteur, kan-temennā n-kūn b-xīr.','D’accord docteur, j’espère aller mieux.'],
  ['Médecin','إن شاء الله، حنا مراقبين الحالة ديالك.','inšā llāh, ḥna morāqbīn l-ḥāla dyālek.','Si Dieu le veut, nous allons surveiller votre état de près.']
  ],questions:['Quels symptômes le patient présente-t-il ?','Depuis combien de temps a-t-il de la fièvre ?','Qui était malade dans sa famille et quand ?','Pourquoi le médecin veut-il le garder aux urgences ?','Le patient doit-il être opéré ?','Quel traitement le médecin prévoit-il ?']},
+  {id:'journee-suzanne',level:'A1-A2',title:'Comment se passe ta journée ?',dialogue:[
+ ['Récit','سوزان متطوّعة مع هيئة السلام.','Susan motaṭawwiʿa mʿa hayʾat s-salām.','Suzanne est volontaire avec l’Organisation de la Paix.'],
+ ['Récit','كل نهار كتفيق بكري وكتجري.','kul nhār kat-fīq bekri u kat-jri.','Chaque jour, elle se lève tôt et elle court.'],
+ ['Récit','من بعد كتدوش وكتفطر.','mn bʿd kat-dūš u kat-fṭer.','Ensuite, elle prend une douche et son petit-déjeuner.'],
+ ['Récit','ديما فالصباح كتخدم حتى لـ 11:30.','dīma f-ṣ-ṣbāḥ kat-xdem ḥtta l-11:30.','Tous les matins, elle travaille jusqu’à 11 h 30.'],
+ ['Récit','ملي كتسالي، كترجع للدار.','mlli kat-sāli, kat-rjeʿ l-dār.','Quand elle finit, elle rentre à la maison.'],
+ ['Récit','كتوجد الماكلة وكتتغدى.','kat-wejjed l-mākla u kat-tġeddā.','Elle prépare le repas et elle déjeune.'],
+ ['Récit','فالعشية كتقضى، وبعض المرات كتلاقى صحابها ولا كتمشي للسيبر.','f-l-ʿšiyya kat-tqḍḍā, u bʿḍ l-merrāt kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.','L’après-midi, elle fait des courses et parfois elle retrouve ses amis ou va au cybercafé.'],
+ ['Récit','فالليل كتتعشى وديما كتقرا قبل ما تنعس.','f-l-līl kat-tʿešša u dīma kat-qra qbel ma t-nʿes.','Le soir, elle dîne et lit toujours avant de dormir.']
+ ],questions:['Avec quelle organisation Suzanne est-elle volontaire ?','Que fait-elle chaque jour avant de prendre son petit-déjeuner ?','Jusqu’à quelle heure travaille-t-elle le matin ?','Que fait-elle après être rentrée chez elle ?','Que fait-elle parfois l’après-midi ?']},
 ];
 
 export const supplementaryExercises = {
@@ -389,6 +399,13 @@ export const supplementaryExercises = {
  {fr:'Le boulanger prépare le pain.',darija:'الخبّاز كيطيب الخبز.',latin:'l-xebbāz kay-ṭayyeb l-xobz.'}
  ],
 
+ 'journee-suzanne': [
+  {fr:'Suzanne est volontaire avec l’Organisation de la Paix.',darija:'سوزان متطوّعة مع هيئة السلام.',latin:'Susan motaṭawwiʿa mʿa hayʾat s-salām.'},
+  {fr:'Chaque jour, elle se lève tôt et elle court.',darija:'كل نهار كتفيق بكري وكتجري.',latin:'kul nhār kat-fīq bekri u kat-jri.'},
+  {fr:'Ensuite, elle prend une douche et son petit-déjeuner.',darija:'من بعد كتدوش وكتفطر.',latin:'mn bʿd kat-dūš u kat-fṭer.'},
+  {fr:'Elle travaille jusqu’à onze heures et demie.',darija:'كتخدم حتى للحادية عشرة ونص.',latin:'kat-xdem ḥtta l-ḥādya ʿšra u nṣ.'},
+  {fr:'Le soir, elle lit avant de dormir.',darija:'فالليل كتقرا قبل ما تنعس.',latin:'f-l-līl kat-qra qbel ma t-nʿes.'}
+ ],
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -515,6 +532,13 @@ export const supplementaryQuestionAnswers = {
  {fr:'Qui vend la viande ?',darija:'شكون كيبيع اللحم؟',latin:'škūn kay-bīʿ l-lḥem?',answerDarija:'الجزّار.',answerLatin:'l-jazzār.',answerFr:'Le boucher.'}
  ],
 
+ 'journee-suzanne': [
+  {fr:'Avec quelle organisation Suzanne est-elle volontaire ?',darija:'مع أشمن هيئة سوزان متطوّعة؟',latin:'mʿa āšmen hayʾa Susan motaṭawwiʿa?',answerDarija:'هي متطوّعة مع هيئة السلام.',answerLatin:'hiyya motaṭawwiʿa mʿa hayʾat s-salām.',answerFr:'Elle est volontaire avec l’Organisation de la Paix.'},
+  {fr:'Que fait-elle chaque jour au réveil ?',darija:'شنو كتدير كل نهار ملي كتفيق؟',latin:'šnu kat-dīr kul nhār mlli kat-fīq?',answerDarija:'كتفيق بكري وكتجري.',answerLatin:'kat-fīq bekri u kat-jri.',answerFr:'Elle se lève tôt et elle court.'},
+  {fr:'Jusqu’à quelle heure travaille-t-elle le matin ?',darija:'حتى لفوقاش كتخدم فالصباح؟',latin:'ḥtta l-fūqāš kat-xdem f-ṣ-ṣbāḥ?',answerDarija:'كتخدم حتى للحادية عشرة ونص.',answerLatin:'kat-xdem ḥtta l-ḥādya ʿšra u nṣ.',answerFr:'Elle travaille jusqu’à 11 h 30.'},
+  {fr:'Que fait-elle quand elle rentre à la maison ?',darija:'شنو كتدير ملي كترجع للدار؟',latin:'šnu kat-dīr mlli kat-rjeʿ l-dār?',answerDarija:'كتوجد الماكلة وكتتغدى.',answerLatin:'kat-wejjed l-mākla u kat-tġeddā.',answerFr:'Elle prépare le repas et elle déjeune.'},
+  {fr:'Que fait-elle parfois l’après-midi ?',darija:'شنو كتدير بعض المرات فالعشية؟',latin:'šnu kat-dīr bʿḍ l-merrāt f-l-ʿšiyya?',answerDarija:'كتلاقى صحابها ولا كتمشي للسيبر.',answerLatin:'kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.',answerFr:'Elle retrouve ses amis ou va au cybercafé.'}
+ ],
 };
 
 export const marketVocabulary = [
@@ -631,4 +655,16 @@ export const jobsVocabulary = [
  ['boulanger','l-xebbāz','الخبّاز'],['préparer / cuire','ṭayyeb','طيّب'],['pain','l-xobz','الخبز'],
  ['boucher','l-jazzār','الجزّار'],['vendre','bīʿ','بيع'],['viande','l-lḥem','اللحم'],
  ['métier / profession','l-mihna','المهنة'],['société','l-mojtamaʿ','المجتمع']
+];
+
+export const dayVocabulary = [
+ ['volontaire (féminin)','motaṭawwiʿa','متطوّعة'],['Organisation de la Paix','hayʾat s-salām','هيئة السلام'],
+ ['chaque jour','kul nhār','كل نهار'],['se lever / se réveiller','fāq / fīq','فاق / فيق'],['tôt','bekri','بكري'],
+ ['courir','jri','جري'],['ensuite / après','mn bʿd','من بعد'],['prendre une douche','dūš','دوش'],
+ ['prendre le petit-déjeuner','fṭer','فطر'],['le matin','ṣ-ṣbāḥ','الصباح'],['travailler','xdem','خدم'],
+ ['jusqu’à','ḥtta','حتى'],['terminer / finir','sāli','سالي'],['rentrer à la maison','rjeʿ l-dār','رجع للدار'],
+ ['préparer','wejjed','وجد'],['repas / nourriture','l-mākla','الماكلة'],['déjeuner','tġeddā','تغدى'],
+ ['l’après-midi','l-ʿšiyya','العشية'],['faire des courses','tqḍḍā','تقضى'],['parfois','bʿḍ l-merrāt','بعض المرات'],
+ ['retrouver ses amis','lāqa ṣḥābo','لاقى صحابو'],['ou / ou bien','wlla','ولا'],['cybercafé','s-sīber','السيبر'],
+ ['le soir / la nuit','l-līl','الليل'],['dîner','tʿešša','تعشى'],['lire','qra','قرا'],['avant de','qbel ma','قبل ما'],['dormir','nʿes','نعس']
 ];
