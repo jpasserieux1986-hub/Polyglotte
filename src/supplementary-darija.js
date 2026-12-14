@@ -537,7 +537,7 @@ export const supplementaryQuestionAnswers = {
   {fr:'Est-ce qu’elle travaille l’après-midi ?',darija:'واش كتخدم فالعشية؟',latin:'wāš kat-xdem f-l-ʿšiyya?',answerDarija:'لا، كتقضى، وبعض المرات كتلاقى صحابها ولا كتمشي للسيبر.',answerLatin:'lā, kat-tqḍḍā, u bʿḍ l-merrāt kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.',answerFr:'Non. Elle fait des courses et parfois elle retrouve ses amis ou va au cybercafé.'},
   {fr:'Que fait-elle avant de dormir ?',darija:'شنو كتدير قبل ما تنعس؟',latin:'šnu kat-dīr qbel ma t-nʿes?',answerDarija:'كتتعشى وكتقرا.',answerLatin:'kat-tʿešša u kat-qra.',answerFr:'Elle dîne et elle lit.'},
   {fr:'Que fait-elle tous les jours ?',darija:'شنو كتدير كل نهار؟',latin:'šnu kat-dīr kul nhār?',answerDarija:'كتفيق بكري وكتجري، كتدوش وكتفطر، وكتخدم حتى للحادية عشرة ونص. من بعد كترجع للدار وكتوجد الماكلة وكتتغدى.',answerLatin:'kat-fīq bekri u kat-jri, kat-dūš u kat-fṭer, u kat-xdem ḥtta l-ḥādya ʿšra u nṣ. mn bʿd kat-rjeʿ l-dār u kat-wejjed l-mākla u kat-tġeddā.',answerFr:'Elle se lève tôt, court, prend une douche et son petit-déjeuner, travaille jusqu’à 11 h 30, puis rentre, prépare le repas et déjeune.'}
-,
+ ],
 };
 
 export const marketVocabulary = [
