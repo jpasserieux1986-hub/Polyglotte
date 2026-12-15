@@ -133,13 +133,13 @@ export default function App(){
  const matchingVerbs=useMemo(()=>{
    const query=normalize(verbSearch);
    if(!query)return [];
-   const compact=value=>normalize(value).replace(/[\\s\\-_'’.,;:!?()[\\]{}]/g,'');
+   const compact=value=>normalize(value).replace(/[\s\-_'’.,;:!?()[\]{}]/g,'');
    const flexible=value=>compact(value).replace(/e/g,'');
    const queryCompact=compact(query);
    const queryFlexible=flexible(query);
    const matches=darijaVerbs.filter(item=>{
      const darijaText=normalize([item.answer,item.extra].filter(Boolean).join(' '));
-     const darijaTokens=darijaText.split(/[\\s/;,()]+/).map(compact).filter(Boolean);
+     const darijaTokens=darijaText.split(/[\s/;,()]+/).map(compact).filter(Boolean);
      return normalize(item.verb).includes(query) ||
        darijaText.includes(query) ||
        (queryCompact.length>=2 && darijaTokens.includes(queryCompact)) ||
