@@ -353,16 +353,15 @@ export const dutchSupplementaryLessons = [
 ],notes:['Le verbe blijven est irrégulier. Dans le verbe séparable thuisblijven, thuis se place à la fin : Ik blijf thuis.']},
  {id:'nl-les-7',level:'A1',title:'Révision des six premières leçons',subtitle:'Prononciation, articles et conjugaison',dialogue:[
   ['Thomas','Goedendag.','khout-en-dakh','Bonjour.'],
-  ['Julia','Dag.','dakh','Salut.'],
-  ['Thomas','Alles goed?','al-les khout','Tout va bien ?'],
-  ['Julia','Ja, prima.','ya, pri-ma','Oui, très bien.'],
-  ['Thomas','Waar kom je vandaan?','vaar kom ye van-daan','D’où viens-tu ?'],
-  ['Julia','Uit België.','euyt bel-khie','De Belgique.'],
-  ['Thomas','Wil je een koffie met appeltaart?','vil ye eun kof-fi met ap-pel-taart','Veux-tu un café avec une tarte aux pommes ?'],
-  ['Julia','Ja, graag.','ya, khraakh','Oui, volontiers.'],
-  ['Thomas','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
-  ['Julia','Heb je zin om naar het strand te gaan?','hep ye zin om naar et strand te khaan','As-tu envie d’aller à la plage ?'],
-  ['Thomas','Oké, leuk!','o-kee, leuk','D’accord, chouette !']
+  ['Julia','Dag. Alles goed?','dakh, al-les khout','Salut. Ça va ?'],
+  ['Thomas','Ja, prima.','ya, pri-ma','Oui, très bien.'],
+  ['Julia','Waar kom je vandaan?','vaar kom ye van-daan','D’où viens-tu ?'],
+  ['Thomas','Uit België.','euyt bel-khie','De Belgique.'],
+  ['Julia','Wil je een koffie met appeltaart?','vil ye eun kof-fi met ap-pel-taart','Veux-tu un café avec une tarte aux pommes ?'],
+  ['Thomas','Ja, graag.','ya, khraakh','Oui, volontiers.'],
+  ['Julia','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
+  ['Thomas','Heb je zin om naar het strand te gaan?','hep ye zin om naar et strand te khaan','As-tu envie d’aller à la plage ?'],
+  ['Julia','Oké, leuk!','o-kee, leuk','D’accord, chouette !']
  ],grammar:[
   ['Prononciation : voyelles brèves et longues','man / maan ; bed / beet','Une voyelle suivie d’une consonne dans une syllabe fermée est généralement brève ; dans une syllabe ouverte, elle est souvent longue.'],
   ['Orthographe des voyelles','man → mannen ; maan → manen','Pour conserver le son bref, on double généralement la consonne quand on ajoute une terminaison. Pour conserver une voyelle longue dans une syllabe fermée, on adapte le nombre de voyelles.'],
@@ -551,6 +550,7 @@ export const dutchSupplementaryLessons = [
   ['Cliente','Ik.','ik','Moi.'],
   ['Marchand','Heeft u bananen?','heeft u ba-naa-nen','Avez-vous des bananes ?'],
   ['Marchand','Nee mevrouw, de bananen zijn op.','nay me-vraou, de ba-naa-nen zayn op','Non madame, les bananes sont épuisées.'],
+  ['Cliente','Geeft u dan maar een kilo pruimen.','kheeft u dan maar eun kie-lo pruymen','Alors donnez-moi un kilo de prunes.'],
   ['Cliente','En zijn de aardbeien lekker?','èn zayn de aard-bay-en lek-ker','Et les fraises, sont-elles bonnes ?'],
   ['Marchand','Die zijn heerlijk.','die zayn heer-lik','Elles sont délicieuses.'],
   ['Marchand','En ze zijn niet duur.','èn ze zayn niet duur','Et elles ne sont pas chères.'],
