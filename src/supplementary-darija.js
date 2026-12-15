@@ -211,10 +211,10 @@ export const supplementaryLessons = [
  ],questions:['Que fait Judy à la poste ?','Veut-elle envoyer ses lettres en express ?','Qu’est-ce que Paul veut envoyer ?','Que doit-il faire avant l’envoi ?']},
  {id:'restaurant-karla-jason',level:'A1-A2',title:'Au restaurant — choisir et commander',dialogue:[
   ['Serveur','تفضلو! مرحبا بكم.','t-fḍḍlu! mrḥba bikum.','Bienvenue ! Soyez les bienvenus.'],
-  ['Jason','شكرا. واش كاينة شي طبلة ديال جوج الناس؟','šukran. weš kāyna ši ṭ-ṭabla dyāl jūj d n-nās?','Merci. Est-ce qu’il y a une table pour deux personnes ?'],
+  ['Jason','شكرا. واش كاينة شي طبلة ديال جوج الناس؟','šukran. weš kāyna ši ṭabla dyāl jūj d-n-nās?','Merci. Est-ce qu’il y a une table pour deux personnes ?'],
   ['Serveur','معلوم كاينة. فين بغيتو تگلسو؟','mʿlūm kāyna. fīn bġītu t-glsu?','Bien sûr. Où voulez-vous vous asseoir ?'],
   ['Jason','بغينا واحد الطبلة حدا السرجم.','bġīna wāḥd ṭ-ṭabla ḥda s-srjem.','Nous voudrions une table près de la fenêtre.'],
-  ['Serveur','شنو بغيتو تاكلو؟','šnu bġītu t-āk lu?','Qu’est-ce que vous voulez manger ?'],
+  ['Serveur','شنو بغيتو تاكلو؟','šnu bġītu tāklo?','Qu’est-ce que vous voulez manger ?'],
   ['Karla','شنو عندكم؟','šnu ʿndkum?','Qu’est-ce que vous avez ?'],
   ['Serveur','ها المينو.','hā l-mīnu.','Voici le menu.'],
   ['Karla','أنا بغيت شالاضة وكسكسو بالغنمي.','ana bġīt šlāḍa u ksksu b-l-ġnmi.','Je voudrais une salade et du couscous à l’agneau.'],
