@@ -359,7 +359,7 @@ export const supplementaryExercises = {
   {fr:'Nous ne nous sommes pas couchés tôt parce que nous n’avons pas dîné tôt.',darija:'حنا ما نعسناش بكري حيت ما تعشيناش بكري.',latin:'ḥna ma-nʿesnāš bkri ḥīt ma-tʿeššīnāš bkri.'},
   {fr:'Kari n’a pas mis sa nouvelle robe à la fête parce qu’elle n’avait pas le temps.',darija:'كاري ما لبساتش الكسوة الجديدة فالحفلة حيت ما كانتش عندها الوقت.',latin:'Kari ma-lbsātš l-kswa j-jdida f-l-ḥefla ḥīt ma-kānetš ʿndha l-waqt.'},
   {fr:'Quand il est arrivé au Maroc, il n’a pas envoyé de lettre à ses parents.',darija:'ملي جا للمغرب، ما صيفطش برا لوالديه.',latin:'mlli ja l-l-Mġrib, ma-ṣīftš bra l-l-wāldīn dyālo.'},
-  {fr:'Il ne faisait pas froid et je n’ai pas ouvert les fenêtres.',darija:'ما كانش البرد وأنا ما حليتش السراجم.',latin:'ma-kānš l-berd u ana ma-ḥellītš s-srājem.'},
+  {fr:'Il faisait froid et je n’ai pas ouvert les fenêtres.',darija:'ما كانش البرد وأنا ما حليتش السراجم.',latin:'ma-kānš l-berd u ana ma-ḥellītš s-srājem.'},
   {fr:'John et Amy ont loué une jolie maison à Marrakech.',darija:'دجون وأيمي كراو دار زوينة فمراكش.',latin:'John u Amy krāw dār zwīna f-Marrākeš.'},
   {fr:'Hier, Paul et moi avons retrouvé nos amis au restaurant et nous avons déjeuné ensemble.',darija:'البارح أنا وبول تلاقينا مع صحابنا فالريسطوران وتغدينا مجموعين.',latin:'l-bāreḥ ana u Paul tlāqīna mʿa ṣḥābna f-r-rīstūrān u tġeddīna mjmūʿīn.'},
   {fr:'La semaine dernière, ils ont terminé leur travail au Maroc.',darija:'السيمانة اللي فاتت، هما سالاو الخدمة ديالهم فالمغرب.',latin:'s-sīmāna lli fātet, huma salāw l-xedma dyālhom f-l-Mġrib.'},
