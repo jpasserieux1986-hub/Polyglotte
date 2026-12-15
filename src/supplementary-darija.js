@@ -352,12 +352,12 @@ export const supplementaryExercises = {
 
  'conjugaison-recit': [
   {fr:'À quelle heure s’est-il levé hier ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',note:'Le document demande de mettre les verbes au futur, mais ses phrases françaises sont formulées au passé. Le darija indique ici demain ; je conserve le texte français source et signale l’écart.'},
-  {fr:'Il s’est réveillé à 7 h 00.',darija:'غادي يفيق مع السبعة د الصباح.',latin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.'},
-  {fr:'Il a pris le petit-déjeuner et il est sorti.',darija:'غادي يفطر ويخرج.',latin:'ġādi yefṭer u yxrej.'},
-  {fr:'Il est allé à mon travail à midi.',darija:'غادي يمشي للخدمة ديالي ف التناش.',latin:'ġādi ymši l-xdma dyāli f t-nāš.'},
-  {fr:'Il a déjeuné avec mon ami Tom au restaurant As-Salam.',darija:'غادي يتغدى مع صاحبي طوم ف مطعم السلام.',latin:'ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.'},
-  {fr:'Puis il est rentré à la maison.',darija:'ومن بعد غادي يرجع للدار.',latin:'u mn bʿd ġādi yrjeʿ l-dār.'},
-  {fr:'À 15 h, il a étudié un peu l’arabe avec mon professeur.',darija:'ف التلاتة غادي يقرا شوية د العربية مع الأستاذ ديالي.',latin:'f-t-tlāta ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.'}
+  {fr:'Il se réveillera à 7 h 00.',darija:'غادي يفيق مع السبعة د الصباح.',latin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.'},
+  {fr:'Il prendra le petit-déjeuner et sortira.',darija:'غادي يفطر ويخرج.',latin:'ġādi yefṭer u yxrej.'},
+  {fr:'Il ira à mon travail à midi.',darija:'غادي يمشي للخدمة ديالي ف التناش.',latin:'ġādi ymši l-xdma dyāli f t-nāš.'},
+  {fr:'Il déjeunera avec mon ami Tom au restaurant As-Salam.',darija:'غادي يتغدى مع صاحبي طوم ف مطعم السلام.',latin:'ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.'},
+  {fr:'Puis il rentrera à la maison.',darija:'ومن بعد غادي يرجع للدار.',latin:'u mn bʿd ġādi yrjeʿ l-dār.'},
+  {fr:'À 15 h, il étudiera un peu l’arabe avec mon professeur.',darija:'ف التلاتة غادي يقرا شوية د العربية مع الأستاذ ديالي.',latin:'f-t-tlāta ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.'}
  ],
  'rendez-vous-semaine': [
   {fr:'Je vais à la fête lundi à huit heures et demie.',darija:'غادية نمشي للحفلة لتنين ف التمنية ونص.',latin:'ġādya nmši l-l-ḥefla t-tnīn f-t-tmnya u nṣ.'},
