@@ -428,7 +428,7 @@ export const supplementaryExercises = {
   {fr:'A. Je me lève à 7 h 30.',darija:'أنا كنوض ف السبعة ونص.',latin:'ana kan-nūḍ f-s-sbʿa u nṣ.'},
   {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيّق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-feyyeq d-drāri.'},
   {fr:'C. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
-  {fr:'D. Je prends le petit-déjeuner.',darija:'كنفطر.',latin:'kan-fṭer.'},
+  {fr:'D. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
   {fr:'E. Je prends le bus à 8 h pour aller au travail.',darija:'أنا كنشد الطوبيس ف التمنية باش نمشي للخدمة.',latin:'ana kan-šdd t-tubīs f-t-tmnya baš kan-mši l-xedma.'},
   {fr:'F. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'أنا كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'ana kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
   {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنخمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-xemmel d-dār.'},
@@ -487,7 +487,7 @@ export const supplementaryQuestionAnswers = {
   {fr:'Que fera-t-il après son réveil ?',darija:'شنو غادي يدير من بعد ما يفيق؟',latin:'šnu ġādi ydir mn bʿd ma yfiq?',answerDarija:'غادي يفطر ويخرج.',answerLatin:'ġādi yefṭer u yxrej.',answerFr:'Il prendra le petit-déjeuner et sortira.'},
   {fr:'Où ira-t-il à midi et avec qui déjeunera-t-il ?',darija:'فين غادي يمشي فالتناش ومع من غادي يتغدى؟',latin:'fīn ġādi ymši f-t-nāš u mʿa mn ġādi ytġedda?',answerDarija:'غادي يمشي للخدمة ديالي، وغادي يتغدى مع صاحبي طوم ف مطعم السلام.',answerLatin:'ġādi ymši l-xdma dyāli, u ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.',answerFr:'Il ira à mon travail et déjeunera avec mon ami Tom au restaurant As-Salam.'},
   {fr:'Qu’étudiera-t-il à trois heures ?',darija:'شنو غادي يقرا فالتلاتة؟',latin:'šnu ġādi yqra f-t-tlāta?',answerDarija:'غادي يقرا شوية د العربية مع الأستاذ ديالي.',answerLatin:'ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.',answerFr:'Il étudiera un peu l’arabe avec mon professeur.'},
-  {fr:'Viendra-t-il dîner demain ?',darija:'واش غادي يجي يتعشى معانا غدا؟',latin:'weš ġādi yji ytʿešša mʿāna ġdda?',answerDarija:'إيه، غادي نشوفوكم غدا إن شاء الله.',answerLatin:'īyeh, ġādi nšūfkum ġdda inšā llāh.',answerFr:'Oui, nous vous verrons demain, si Dieu le veut.'}
+  {fr:'Viendra-t-il dîner demain ?',darija:'واش غادي يجي يتعشى معانا غدا؟',latin:'weš ġādi yji ytʿešša mʿāna ġdda?',answerDarija:'واخا، نشوفوكم غدا إن شاء الله.',answerLatin:'wāxxa, nšūfkum ġdda inšā llāh.',answerFr:'D’accord, on se voit demain, si Dieu le veut.'}
  ],
  'rendez-vous-semaine': [
   {fr:'Quand Karla va-t-elle à la fête ?',darija:'فوقاش غادية تمشي كارلا للحفلة؟',latin:'fuqāš ġādya tmši Karla l-l-ḥefla?',answerDarija:'نهار لتنين ف التمنية ونص.',answerLatin:'nhār t-tnīn f-t-tmnya u nṣ.',answerFr:'Lundi à huit heures et demie.'},
