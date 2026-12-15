@@ -26,7 +26,7 @@ export const dutchSupplementaryLessons = [
   ['Client','Met graag.','met khraakh','Avec, s’il vous plaît.']
  ],grammar:[
   ['Demander la permission avec mag ik','Mag ik ’t bestellen?','Mag ik + infinitif signifie « puis-je… ? ». Mag est une forme de mogen.'],
-  ['La formule polie u','Zegt u het maar.','U est le pronom de politesse « vous ». Le verbe conjugué se place après le sujet u.'],
+  ['La formule polie u','Zegt u het maar.','U est le pronom de politesse « vous ». Dans cette formule de politesse à valeur d’invitation (« je vous écoute »), le verbe précède u : zeg(t) u. Dans une phrase déclarative, u commande normalement la forme verbale de la troisième personne du singulier.'],
   ['L’impératif poli','Zegt u het maar.','À l’oral, cette formule signifie « dites-moi / je vous écoute ».'],
   ['Former des mots composés','slagroom, appeltaart','En néerlandais, les noms composés s’écrivent généralement en un seul mot.'],
   ['Exprimer le choix','Met of zonder slagroom?','Of signifie « ou » ; zonder signifie « sans ».']
@@ -225,11 +225,11 @@ export const dutchSupplementaryLessons = [
   ['Julia','Oké, leuk!','o-kee, leuk','D’accord, chouette !'],
   ['Thomas','Naar welke voorstelling?','naar vel-ke voor-stel-ling','À quelle séance ?']
  ],grammar:[
-  ['Exprimer une envie','Ik heb zin om…','Avoir envie de se dit zin hebben om, suivi d’un infinitif.'],
+  ['Exprimer une envie avec om… te','Ik heb zin om vanavond uit te gaan.','Avoir envie de se dit zin hebben om + te + infinitif. Avec le verbe séparable uitgaan, on place te entre la particule et le verbe : uit te gaan.'],
   ['Parler d’une sortie','uitgaan','Uitgaan signifie sortir (pour se divertir).'],
   ['Construire une question avec wil je','Wil je naar de film?','Wil est la forme de willen avec je dans l’ordre interrogatif.'],
   ['Demander une destination','Waar gaan we naartoe?','Naartoe indique la direction ; waar naartoe signifie « où / vers où ».'],
-  ['Employer les adjectifs invariables','prima, leuk','Prima et leuk s’emploient ici comme adjectifs attributs.']
+  ['Les adjectifs attributs','Dat is prima ; het is leuk.','Après un verbe comme zijn (être), l’adjectif attribut ne prend généralement pas la terminaison -e.']
  ],vocabulary:[
   ['zin hebben','zin hè-ben','avoir envie','expression'],['vanavond','van-aa-vond','ce soir','adverbe'],['uitgaan','euyt-khaan','sortir','verbe'],['idee','i-dee','idée','nom'],['gaan','khaan','aller','verbe'],['naartoe','naar-too','vers (où)','adverbe'],['willen','vil-len','vouloir','verbe'],['film','film','film, cinéma','nom'],['leuk','leuk','sympa, chouette','adjectif'],['voorstelling','voor-stel-ling','séance, représentation','nom']
  ],exercises:[
