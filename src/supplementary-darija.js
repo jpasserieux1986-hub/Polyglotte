@@ -242,7 +242,7 @@ export const supplementaryLessons = [
  ['Élève','الطبيب كيعالج الناس المرضى.','ṭ-ṭbīb kay-ʿāleǧ n-nās l-mṛāḍa.','Le médecin soigne les personnes malades.'],
  ['Maîtresse','مزيان. وشكون كيعون الطبيب؟','mzyān. u škūn kay-ʿāwen ṭ-ṭbīb?','Très bien. Et qui aide le médecin ?'],
  ['Élève','الممرّض كيعون الطبيب وكيعطي الدوا.','l-mmerreḍ kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā.','L’infirmier aide le médecin et donne les médicaments.'],
- ['Maîtresse','دابا، شكون كيقري الدراري؟','dāba, škūn kay-qerri d-drāri?','Maintenant, qui enseigne aux enfants ?'],
+ ['Maîtresse','دابا، شكون كيقري الدراري؟','dāba, škūn kay-qra d-drāri?','Maintenant, qui enseigne aux enfants ?'],
  ['Élève','المعلّم كيقرا الدراري فالمدرسة.','l-mʿellem kay-qra d-drāri f-l-madrasa.','L’instituteur enseigne aux enfants à l’école.'],
  ['Maîtresse','وإلا كان شي مشكل فالقانون، شكون كيدافع على الناس؟','u ila kān ši moškil f-l-qānūn, škūn kay-dāfeʿ ʿla n-nās?','Et s’il y a un problème juridique, qui défend les gens ?'],
  ['Élève','المحامي كيدافع على الناس فالمحكمة.','l-mḥāmi kay-dāfeʿ ʿla n-nās f-l-maḥkama.','L’avocat défend les gens au tribunal.'],
