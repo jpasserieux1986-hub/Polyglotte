@@ -95,17 +95,17 @@ export const supplementaryLessons = [
  ['Le marchand de légumes','الله يخلف أ لَلاّ.','llāh yxlef a lalla.','Merci beaucoup, madame.']
  ],questions:['Où se trouve Susan ?','Qu’est-ce que Susan a acheté ?','Quelle quantité a-t-elle achetée de chaque chose ?','A-t-elle acheté autre chose ?']},
 
- {id:'conjugaison-recit',level:'A2-B1',title:'Conjugaison — raconter une journée passée',dialogue:[
- ['Zahra','فوقاش ناض البارح؟','fuqāš nāḍ l-bāreḥ?','À quelle heure s’est-il levé hier ?'],
- ['Chad','فاق مع السبعة د الصباح.','fāq mʿa s-sbʿa d ṣ-ṣbāḥ.','Il s’est réveillé à sept heures du matin.'],
- ['Zahra','شنو دار من بعد؟','šnu dār mn bʿd?','Qu’est-ce qu’il a fait après ?'],
- ['Chad','فطر وخرج.','fṭer u xrej.','Il a pris le petit-déjeuner et il est sorti.'],
- ['Zahra','فين مشى من بعد؟','fīn mša mn bʿd?','Où est-il allé ensuite ?'],
- ['Chad','مشى للخدمة ديالي مع التناش. تغدّى مع صاحبي طوم فمطعم السلام، ومن بعد رجع للدار.','mša l-xdma dyāli mʿa t-nāš. tġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām, u mn bʿd rjeʿ l-dār.','Il est allé à mon travail à midi. Il a déjeuné avec mon ami Tom au restaurant As-Salam, puis il est rentré à la maison.'],
- ['Chad','مع التلاتة قرا شوية د العربية مع الأستاذ ديالي.','mʿa t-tlāta qra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.','À trois heures, il a étudié un peu l’arabe avec mon professeur.'],
- ['Zahra','واش غادي يجي يتعشّى معانا غدا إن شاء الله؟','weš ghādi yji ytʿešša mʿāna ghdda inšā llāh?','Est-ce qu’il viendra dîner avec nous demain, si Dieu le veut ?'],
- ['Chad','إيه، نشوفوكم غدا إن شاء الله.','īyeh, nšūfkum ghdda inšā llāh.','Oui ! On se voit demain, si Dieu le veut.']
- ],questions:['À quelle heure s’est-il réveillé ?','Qu’a-t-il fait après son réveil ?','Où a-t-il déjeuné et avec qui ?','Qu’a-t-il fait à trois heures ?','Est-ce qu’il viendra dîner demain ?']},
+ {id:'conjugaison-recit',level:'A2-B1',title:'Le futur — organiser une journée et des rendez-vous',dialogue:[
+ ['Zahra','فوقاش غادي ينوض غدا؟','fuqāš ġādi ynūḍ ġdda?','À quelle heure se lèvera-t-il demain ?'],
+ ['Chad','غادي يفيق مع السبعة د الصباح.','ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.','Il se réveillera à sept heures du matin.'],
+ ['Zahra','شنو غادي يدير من بعد؟','šnu ġādi ydir mn bʿd?','Qu’est-ce qu’il fera après ?'],
+ ['Chad','غادي يفطر ويخرج.','ġādi yefṭer u yxrej.','Il prendra le petit-déjeuner et sortira.'],
+ ['Zahra','فين غادي يمشي من بعد؟','fīn ġādi ymši mn bʿd?','Où ira-t-il ensuite ?'],
+ ['Chad','غادي يمشي للخدمة ديالي ف التناش. غادي يتغدى مع صاحبي طوم ف مطعم السلام، ومن بعد غادي يرجع للدار.','ġādi ymši l-xdma dyāli f t-nāš. ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām, u mn bʿd ġādi yrjeʿ l-dār.','Il ira à mon travail à midi. Il déjeunera avec mon ami Tom au restaurant As-Salam, puis il rentrera à la maison.'],
+ ['Chad','ف التلاتة غادي يقرا شوية د العربية مع الأستاذ ديالي.','f-t-tlāta ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.','À trois heures, il étudiera un peu l’arabe avec mon professeur.'],
+ ['Zahra','واش غادي يجي يتعشى معانا غدا إن شاء الله؟','weš ġādi yji ytʿešša mʿāna ġdda inšā llāh?','Est-ce qu’il viendra dîner avec nous demain, si Dieu le veut ?'],
+ ['Chad','واخا، نشوفوكم غدا إن شاء الله.','wāxxa, nšūfkum ġdda inšā llāh.','D’accord ! On se voit demain, si Dieu le veut.']
+ ],questions:['À quelle heure se lèvera-t-il demain ?','Que fera-t-il après son réveil ?','Où ira-t-il à midi et avec qui déjeunera-t-il ?','Qu’étudiera-t-il à trois heures ?','Viendra-t-il dîner demain ?']},
  {id:'prepositions-pronoms',level:'A2',title:'Prépositions et pronoms — remplacer les noms',dialogue:[
  ['Exemple 1','طوني شرب الحليب.','Tony šreb l-ḥlīb.','Tony a bu le lait.'],
  ['Exemple 2','أحمد شرى طوموبيل.','Ahmed šra ṭṭumobil.','Ahmed a acheté une voiture.'],
@@ -308,13 +308,13 @@ export const supplementaryExercises = {
  ],
 
  'conjugaison-recit': [
-  {fr:'À quelle heure s’est-il levé hier ?',darija:'فوقاش ناض البارح؟',latin:'fuqāš nāḍ l-bāreḥ?'},
-  {fr:'Il s’est réveillé à sept heures.',darija:'فاق مع السبعة.',latin:'fāq mʿa s-sbʿa.'},
-  {fr:'Il a pris le petit-déjeuner et il est sorti.',darija:'فطر وخرج.',latin:'fṭer u xrej.'},
-  {fr:'Il est allé au travail à midi.',darija:'مشى للخدمة مع التناش.',latin:'mša l-xdma mʿa t-nāš.'},
-  {fr:'Il a déjeuné avec mon ami Tom.',darija:'تغدّى مع صاحبي طوم.',latin:'tġedda mʿa ṣāḥbi Tom.'},
-  {fr:'Puis il est rentré à la maison.',darija:'ومن بعد رجع للدار.',latin:'u mn bʿd rjeʿ l-dār.'},
-  {fr:'À trois heures, il a étudié un peu l’arabe.',darija:'مع التلاتة قرا شوية د العربية.',latin:'mʿa t-tlāta qra šwiyya d l-ʿrbiya.'}
+  {fr:'À quelle heure se lèvera-t-il demain ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?'},
+  {fr:'Il se réveillera à sept heures du matin.',darija:'غادي يفيق مع السبعة د الصباح.',latin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.'},
+  {fr:'Il prendra le petit-déjeuner et sortira.',darija:'غادي يفطر ويخرج.',latin:'ġādi yefṭer u yxrej.'},
+  {fr:'Il ira à mon travail à midi.',darija:'غادي يمشي للخدمة ديالي ف التناش.',latin:'ġādi ymši l-xdma dyāli f t-nāš.'},
+  {fr:'Il déjeunera avec mon ami Tom au restaurant As-Salam.',darija:'غادي يتغدى مع صاحبي طوم ف مطعم السلام.',latin:'ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.'},
+  {fr:'Puis il rentrera à la maison.',darija:'ومن بعد غادي يرجع للدار.',latin:'u mn bʿd ġādi yrjeʿ l-dār.'},
+  {fr:'À trois heures, il étudiera un peu l’arabe avec mon professeur.',darija:'ف التلاتة غادي يقرا شوية د العربية مع الأستاذ ديالي.',latin:'f-t-tlāta ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.'}
  ],
  'prepositions-pronoms': [
   {fr:'Tony a bu le lait. (Remplace « le lait » par un pronom.)',darija:'طوني شربو.',latin:'Tony šrbo.'},
@@ -400,16 +400,16 @@ export const supplementaryExercises = {
  ],
 
  'journee-suzanne': [
-  {fr:'A. Je me lève à 7 h 30.',darija:'كنناض ف السبعة ونص.',latin:'kan-nāḍ f-s-sbʿa u nṣ.'},
-  {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-fīq d-drāri.'},
+  {fr:'A. Je me lève à 7 h 30.',darija:'أنا كنوض ف السبعة ونص.',latin:'ana kan-nūḍ f-s-sbʿa u nṣ.'},
+  {fr:'B. Je me lave le visage et les dents, puis je réveille les enfants.',darija:'كنغسل وجهي وسناني، من بعد كنفيّق الدراري.',latin:'kan-ġsel wejhi u snāni, mn bʿd kan-feyyeq d-drāri.'},
   {fr:'C. Ensuite, je m’habille.',darija:'من بعد كنلبس حوايجي.',latin:'mn bʿd kan-lbes ḥwayji.'},
-  {fr:'D. Je prends le petit-déjeuner.',darija:'كناخد الفطور.',latin:'kan-āxud l-fṭūr.'},
-  {fr:'E. Je prends le bus à 8 h pour aller au travail.',darija:'كنشد الطوبيس ف التمنية باش نمشي للخدمة.',latin:'kan-šdd t-tubīs f-t-tmnya baš kan-mši l-xedma.'},
-  {fr:'F. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
-  {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنجمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-jmel d-dār.'},
+  {fr:'D. Je prends le petit-déjeuner.',darija:'كنفطر.',latin:'kan-fṭer.'},
+  {fr:'E. Je prends le bus à 8 h pour aller au travail.',darija:'أنا كنشد الطوبيس ف التمنية باش نمشي للخدمة.',latin:'ana kan-šdd t-tubīs f-t-tmnya baš kan-mši l-xedma.'},
+  {fr:'F. Je travaille jusqu’à 13 h, puis je déjeune.',darija:'أنا كنخدم حتى للواحدة، من بعد كنتغدى.',latin:'ana kan-xdem ḥtta l-wāḥda, mn bʿd kan-tġeddā.'},
+  {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنخمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-xemmel d-dār.'},
   {fr:'H. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
   {fr:'I. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
-  {fr:'J. Je me couche généralement à 23 h.',darija:'غالباً كننعس ف الحداش.',latin:'ġāliban kan-nʿes f-l-ḥdāš.'}
+  {fr:'J. Je me couche généralement à 23 h.',darija:'أنا غالباً كننعس ف الحداش.',latin:'ana ġāliban kan-nʿes f-l-ḥdāš.'}
  ],
 };
 export const supplementaryQuestionAnswers = {
