@@ -410,7 +410,7 @@ export const dutchSupplementaryLessons = [
   }
 ],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
-  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
+  ['Julia','Je mag twee keer raden!','ye makh tvee keer raa-den','Tu as deux chances de deviner !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
   ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
@@ -418,7 +418,7 @@ export const dutchSupplementaryLessons = [
   ['Thomas','Maar hoe heet hij?','maar hou heet hey','Mais comment s’appelle-t-il ?'],
   ['Julia','O, hij heet Martin.','o, hey heet mar-tin','Oh, il s’appelle Martin.']
  ],grammar:[
-  ['Le verbe modal mogen','Je mag drie keer raden.','Mag est la forme de mogen avec je/jij inversé dans la phrase interrogative ou avec je sujet : ici « tu peux ».'],
+  ['Le verbe modal mogen','Je mag twee keer raden.','Mogen exprime ici la permission ou la possibilité. À la deuxième personne du singulier, on emploie mag : je mag (« tu peux / tu as le droit de »).'],
   ['Le présent de zijn','Je bent verliefd.','Bent est la deuxième personne du singulier du verbe zijn (être).'],
   ['L’inversion dans la question','Hoe weet jij dat?','Dans une question, le verbe conjugué précède souvent le sujet.'],
   ['Les adjectifs attributs','Hij is groot, blond, sterk en lief.','Après zijn, les adjectifs attributs ne prennent pas de terminaison -e.'],
@@ -454,57 +454,17 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['hitte','hit-te','chaleur','nom'],['warm','varm','chaud','adjectif'],['zeker','zee-ker','certainement','adverbe'],['dertig','der-tikh','trente','nombre'],['graad','khraad','degré','nom'],['jullie','yu-lie','vous (pluriel)','pronom'],['geen','khéén','ne… pas de / aucun','déterminant négatif'],['dorst','dorst','soif','nom'],['jawel','ya-vel','si (réponse affirmative)','particule'],['vreselijk','vre-se-lik','terrible','adjectif'],['koelbox','koul-boks','glacière','nom'],['water','vaa-ter','eau','nom'],['staan','staan','être placé, se trouver','verbe'],['nog','nokh','encore','adverbe'],['thuis','theuys','à la maison','adverbe']
  ],exercises:[
-  {
-    direction: "nl-fr",
-    prompt: "Het is warm: het is dertig graden.",
-    solution: "Il fait chaud : il fait trente degrés."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "De koelbox met het water staat nog op het strand.",
-    solution: "La glacière avec l’eau est encore sur la plage."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "We hebben vreselijke dorst.",
-    solution: "Nous avons terriblement soif."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Wat een hitte!",
-    solution: "Quelle chaleur !"
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Hij is nog thuis.",
-    solution: "Il est encore à la maison."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « La chambre au quatrième étage est grande. » — De kamer op de ___ verdieping is groot.",
-    solution: "De kamer op de vierde verdieping is groot."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Veux-tu faire du vélo ou rester à la maison ? » — Wil je gaan fietsen of ___?",
-    solution: "Wil je gaan fietsen of thuisblijven?"
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Comment puis-je commander un café ? » — ___ kan ik een koffie bestellen?",
-    solution: "Hoe kan ik een koffie bestellen?"
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Thomas est très fort. » — Thomas is ___ sterk.",
-    solution: "Thomas is erg sterk."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Madame, d’où venez-vous ? » — Mevrouw, waar komt u ___?",
-    solution: "Mevrouw, waar komt u vandaan?"
-  }
-],notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
+  {direction:"nl-fr",prompt:"Het is warm: het is dertig graden.",solution:"Il fait chaud : il fait trente degrés."},
+  {direction:"nl-fr",prompt:"De koelbox met het water staat nog op het strand.",solution:"La glacière avec l’eau est encore sur la plage."},
+  {direction:"nl-fr",prompt:"We hebben vreselijke dorst.",solution:"Nous avons terriblement soif."},
+  {direction:"nl-fr",prompt:"Wat een hitte!",solution:"Quelle chaleur !"},
+  {direction:"nl-fr",prompt:"Hij is nog thuis.",solution:"Il est encore à la maison."},
+  {direction:"fr-nl",prompt:"Complète : « La glacière est sur la plage. » — De koelbox staat op het ___.",solution:"De koelbox staat op het strand."},
+  {direction:"fr-nl",prompt:"Complète : « Vous avez soif ? » — Hebben jullie ___?",solution:"Hebben jullie dorst?"},
+  {direction:"fr-nl",prompt:"Complète : « Il fait trente degrés. » — Het is dertig ___.",solution:"Het is dertig graden."},
+  {direction:"fr-nl",prompt:"Complète : « Quelle chaleur ! » — Wat een ___!",solution:"Wat een hitte!"},
+  {direction:"fr-nl",prompt:"Complète : « Elle est encore à la maison. » — Ze is nog ___.",solution:"Ze is nog thuis."}
+,notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
  {id:'nl-les-10',level:'A1',title:'Chez le marchand de légumes',subtitle:'Acheter des fruits et demander leur qualité',dialogue:[
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
@@ -520,7 +480,7 @@ export const dutchSupplementaryLessons = [
   ['La forme polie u','Heeft u bananen?','U est le pronom de politesse ; le verbe prend la forme de la troisième personne du singulier.'],
   ['Le pluriel en -en','banaan → bananen','La plupart des noms forment leur pluriel en -en. Les règles d’orthographe déterminent les éventuelles modifications de voyelles.'],
   ['Le démonstratif die','Die zijn heerlijk.','Die remplace ici un nom pluriel déjà mentionné : « celles-ci / elles ».'],
-  ['La négation avec niet','Ze zijn niet duur.','Niet nie une qualité ou un adjectif : « elles ne sont pas chères ».']
+  ['La négation avec niet','Ze zijn niet duur.','Niet se place ici devant l’adjectif duur pour nier la qualité : « elles ne sont pas chères ».']
  ],vocabulary:[
   ['aan de beurt','aan de beurt','être son tour','expression'],['hebben','heb-ben','avoir','verbe'],['banaan','ba-naan','banane','nom'],['op zijn','op zayn','être épuisé, ne plus être disponible','expression'],['aardbei','aard-bay','fraise','nom'],['lekker','lek-ker','bon, délicieux','adjectif'],['heerlijk','heer-lik','délicieux','adjectif'],['duur','duur','cher','adjectif'],['nemen','nee-men','prendre','verbe'],['die','die','celui/celle(s)-ci ; les','pronom démonstratif'],['niet','niet','ne… pas','adverbe de négation'],['mevrouw','me-vraou','madame','nom']
  ],exercises:[
