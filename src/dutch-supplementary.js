@@ -464,7 +464,7 @@ export const dutchSupplementaryLessons = [
   {direction:"fr-nl",prompt:"Complète : « Il fait trente degrés. » — Het is dertig ___.",solution:"Het is dertig graden."},
   {direction:"fr-nl",prompt:"Complète : « Quelle chaleur ! » — Wat een ___!",solution:"Wat een hitte!"},
   {direction:"fr-nl",prompt:"Complète : « Elle est encore à la maison. » — Ze is nog ___.",solution:"Ze is nog thuis."}
-,notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
+],notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
  {id:'nl-les-10',level:'A1',title:'Chez le marchand de légumes',subtitle:'Acheter des fruits et demander leur qualité',dialogue:[
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
