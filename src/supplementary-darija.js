@@ -392,7 +392,7 @@ export const supplementaryExercises = {
   {fr:'Hier matin, Marie a rendu le livre à la bibliothèque.',darija:'البارح فالصباح، ماري ردات الكتاب للخزانة.',latin:'l-bāreḥ f-ṣ-ṣbāḥ, Mary rddāt l-ktāb l-l-xzāna.'},
   {fr:'Quand il y avait une tempête de sable, j’ai fermé les fenêtres.',darija:'ملي كان العجاج، سديت السراجم.',latin:'mlli kān l-ʿjāj, seddīt s-srājem.'},
   {fr:'Nous avons mis les vêtements dans la machine à laver.',darija:'حنا حطينا الحوايج فالماكينة ديال الصابون.',latin:'ḥna ḥṭṭīna l-ḥwāyǧ f-l-mākīna d-ṣ-ṣābūn.'},
-  {fr:'Dimanche dernier, il est resté à la maison ; il n’est pas sorti parce qu’il pleuvait.',darija:'الحد اللي فات، جلس فالدار وما خرجش علاحقاش طاحت الشتا.',latin:'l-ḥedd lli fāt, gls f-d-dār u ma-xrejš ʿlaḥqqāš ṭāḥ š-šta.'},
+  {fr:'Dimanche dernier, il est resté à la maison ; il n’est pas sorti parce qu’il pleuvait.',darija:'الحد اللي فات، جلس فالدار وما خرجش حيت طاحت الشتا.',latin:'l-ḥedd lli fāt, gls f-d-dār u ma-xrejš ḥīt ṭāḥ š-šta.'},
   {fr:'L’après-midi, mon ami est venu et nous sommes allés tous les deux au cybercafé.',darija:'فالعشية، صاحبي جا ومشينا للسيبر بجوج.',latin:'f-l-ʿšiya, ṣāḥbi ja u mšīna l-s-sīber bjūj.'},
   {fr:'Ensuite, il est allé au cinéma.',darija:'من بعد، مشى للسينما.',latin:'mn bʿd, mša l-s-sīnima.'},
   {fr:'Il a vu un bon film.',darija:'شاف واحد الفيلم زوين.',latin:'šāf wāḥd l-film zwīn.'},
