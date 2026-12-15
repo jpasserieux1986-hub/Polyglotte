@@ -340,7 +340,7 @@ export const supplementaryExercises = {
   {fr:'Je joue au tennis jeudi à quatre heures moins le quart.',darija:'غادية نلعب التنس الخميس ف الربعة إلا ربع.',latin:'ġādya nlʿeb t-tinis l-xmīs f-r-rbʿa illa rbʿ.'},
   {fr:'Je vois le médecin vendredi à onze heures pile.',darija:'غادية نشوف الطبيب الجمعة ف الحداش نيشان.',latin:'ġādya nšūf ṭ-ṭṭbīb j-jmʿa f-l-ḥdāš nīšān.'},
   {fr:'Je fais les courses samedi à cinq heures moins cinq.',darija:'غادية نتقضى السبت ف الخمسة قل خمسة.',latin:'ġādya ntqḍḍā s-sbt f-l-xmsa ql xmsa.'},
-  {fr:'Le train que je prends part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmayn.'}
+  {fr:'Mon train part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmayn.'}
  ],
  'conjugaison-passe': [
   {fr:'Tu as dormi tôt hier ?',darija:'واش نعستي بكري البارح؟',latin:'weš nʿesti bkri l-bāreḥ?'},
@@ -375,7 +375,7 @@ export const supplementaryExercises = {
   {fr:'Puis il a pris le bus et il est rentré à la maison.',darija:'من بعد شد الطوبيس ورجع للدار.',latin:'mn bʿd šedd ṭ-ṭubīs u rjeʿ l-d-dār.'},
   {fr:'J’ai lu ce journal hier matin.',darija:'قريت ديك الجريدة البارح فالصباح.',latin:'qrit dik l-jarīda l-bāreḥ f-ṣ-ṣbāḥ.'},
   {fr:'Ils ont oublié leurs clés à la maison.',darija:'نساو الساروت ديالهم فالدار.',latin:'nsāw s-srūt dyālhom f-d-dār.'},
-  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'زربو دوك الناس ففاس البارح.',latin:'zrbū duk n-nās f-Fās l-bāreḥ.'},
+  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'دوك الناس زربو ففاس البارح.',latin:'duk n-nās zrbū f-Fās l-bāreḥ.'},
   {fr:'Ils ont emmené leur fils avec eux au cinéma.',darija:'داو ولدهم معاهم للسينما.',latin:'ddāw wldhom mʿāhum l-s-sīnima.'},
   {fr:'Nous avons arrêté un voleur dans la rue.',darija:'وقفنا شفار فالزنقة.',latin:'wqefna šeffār f-z-znqa.'},
   {fr:'Papa a aidé ton frère pour les calculs.',darija:'با عاون خوك فالحساب.',latin:'bba ʿāwen xūk f-l-ḥsāb.'}
