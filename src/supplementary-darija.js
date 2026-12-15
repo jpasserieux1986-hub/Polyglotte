@@ -132,7 +132,7 @@ export const supplementaryLessons = [
  ['Exemple 6','گريگ عطى الفلوس لأيمي.','Greg ʿṭa l-flūs l-Amy.','Greg a donné l’argent à Amy.'],
  ['Exemple 7','الدراري سافرو مع صحابهم.','d-drāri sāfru mʿa ṣḥābhum.','Les enfants ont voyagé avec leurs amis.'],
  ['Exemple 8','سارة ما كتاكلش اللحم.','Sara ma-katākul-š l-lḥem.','Sara ne mange pas de viande.'],
- ['Exemple 9','سلّم على موالين الدار.','sellem ʿla mwālin d-dār.','Dis bonjour aux habitants de la maison.'],
+ ['Exemple 9','سلّم على موالين الدار.','sellem ʿla mwālin d-dār.','Dis bonjour aux propriétaires de la maison.'],
  ['Exemple 10','جيري كيخاف من طوم.','Jerry kay-xāf mn Tom.','Jerry a peur de Tom.']
  ],questions:[]},
  {id:'conjugaison-conditionnel',level:'A2-B1',title:'Conjugaison — la condition et ses conséquences',dialogue:[
