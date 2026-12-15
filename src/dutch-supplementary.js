@@ -17,12 +17,7 @@ export const dutchSupplementaryLessons = [
   ['Employer hoor','Ja hoor.','Hoor renforce la réponse et lui donne un ton naturel et rassurant.']
  ],vocabulary:[
   ['dag','dakh','salut ; bonjour','salutation'],['hoi','hoï','salut','salutation'],['alles','al-les','tout','pronom'],['goed','khout','bien','adjectif/adverbe'],['prima','pri-ma','très bien, parfait','adjectif'],['en','èn','et','conjonction'],['met','met','avec','préposition'],['jou','yaou','toi','pronom'],['ook','ook','aussi','adverbe'],['hoor','hoor','particule de renforcement','particule']
- ],exercises:[
-  {type:'translate',prompt:'Traduis en néerlandais : « Salut, Thomas. »',solution:'Dag, Thomas.'},
-  {type:'translate',prompt:'Traduis en néerlandais : « Tout va bien ? »',solution:'Alles goed?'},
-  {type:'translate',prompt:'Traduis en néerlandais : « Oui, très bien. »',solution:'Ja, prima.'},
-  {type:'translate',prompt:'Traduis en néerlandais : « Et toi ? »',solution:'En met jou?'}
- ],notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
+ ],exercises:[],notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
  {id:'nl-les-2',level:'A1',title:'Dans un café',subtitle:'Commander poliment',dialogue:[
   ['Client','Mag ik ’t bestellen?','mak ik et bestèl-len','Puis-je commander ?'],
   ['Serveur','Ja, zegt u het maar.','ya, zèkht u et maar','Oui, je vous écoute (dites-moi).'],
@@ -38,11 +33,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['bestellen','bestèl-len','commander','verbe'],['mag','makh','pouvoir (permission)','verbe'],['koffie','kof-fi','café','nom'],['appel','ap-pel','pomme','nom'],['taart','taart','tarte','nom'],['alstublieft','als-tu-blieft','s’il vous plaît','expression'],['zeggen','zèk-khen','dire','verbe'],['maar','maar','donc ; allez-y','particule'],['met','met','avec','préposition'],['zonder','zon-der','sans','préposition'],['slagroom','slakh-room','crème chantilly','nom'],['graag','khraakh','volontiers, s’il vous plaît','adverbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Une tarte aux pommes, s’il vous plaît. »',solution:'Een appeltaart, alstublieft.'},
-  {type:'translate',prompt:'Traduis : « Un café sans crème. »',solution:'Een koffie zonder slagroom.'},
-  {type:'fill',prompt:'Complète : « Avec ou sans crème chantilly ? » — Met of ___ slagroom?',solution:'zonder'},
-  {type:'fill',prompt:'Complète : « Oui, je vous écoute. » — Ja, zegt u het ___.',solution:'maar'}
- ],notes:['Dans le dialogue original, la commande est « een koffie met appeltaart » ; l’expression est conservée et expliquée dans son contexte.']},
+  {
+    direction: "nl-fr",
+    prompt: "Een appeltaart graag.",
+    solution: "Une tarte aux pommes, s’il vous plaît."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Een koffie zonder room.",
+    solution: "Un café sans crème."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Zegt u het maar.",
+    solution: "Je vous écoute ; dites-moi."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Gaat alles goed?",
+    solution: "Tout va bien ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Mag ik bestellen?",
+    solution: "Puis-je commander ?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Avec de la crème chantilly. » — ___ slagroom.",
+    solution: "Met slagroom."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Je vous écoute. » — ___ u het maar.",
+    solution: "Zegt u het maar."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Un café, s’il vous plaît. » — Een koffie ___.",
+    solution: "Een koffie alstublieft."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Dans un café. » — In ___ café.",
+    solution: "In een café."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Bonjour. » — ___.",
+    solution: "Goedendag."
+  }
+],notes:['Dans le dialogue original, la commande est « een koffie met appeltaart » ; l’expression est conservée et expliquée dans son contexte.']},
  {id:'nl-les-3',level:'A1',title:'Le taxi',subtitle:'Indiquer une destination et demander l’arrêt',dialogue:[
   ['Chauffeur','Dag meneer.','dakh me-neer','Bonjour monsieur.'],
   ['Passagère','Goedendag mevrouw.','khout-en-dakh me-vraou','Bonjour madame.'],
@@ -57,11 +98,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['meneer','me-neer','monsieur','nom'],['mevrouw','me-vraou','madame','nom'],['waar','vaar','où','adverbe interrogatif'],['moeten','mou-ten','devoir','verbe'],['zijn','zayn','être','verbe'],['wonen','voo-nen','habiter','verbe'],['straat','straat','rue','nom'],['nummer','num-mer','numéro','nom'],['kunnen','kun-nen','pouvoir','verbe'],['stoppen','stop-pen','s’arrêter','verbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Vous pouvez vous arrêter. »',solution:'U kunt stoppen.'},
-  {type:'translate',prompt:'Traduis : « J’habite ici, au numéro dix. »',solution:'Ik woon hier, op nummer tien.'},
-  {type:'translate',prompt:'Traduis : « Où allez-vous ? »',solution:'Waar moet u zijn?'},
-  {type:'translate',prompt:'Traduis : « Bonjour, monsieur. »',solution:'Goedendag, meneer.'}
- ],notes:['Dans une phrase avec un verbe modal (kunnen, moeten), l’infinitif se place à la fin.']},
+  {
+    direction: "nl-fr",
+    prompt: "U kunt stoppen.",
+    solution: "Vous pouvez vous arrêter."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik woon hier, op nummer tien.",
+    solution: "J’habite ici, au numéro dix."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Waar moet u zijn?",
+    solution: "Où allez-vous ? / Où devez-vous être ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Goedendag mevrouw.",
+    solution: "Bonjour madame."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Zegt u het maar.",
+    solution: "Je vous écoute ; dites-moi."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Bonjour madame. » — ___ mevrouw.",
+    solution: "Goedendag mevrouw."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Où pouvez-vous vous arrêter ? » — Waar kunt u ___?",
+    solution: "Waar kunt u stoppen?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « J’habite rue du Roi. » — Ik woon in de ___.",
+    solution: "Ik woon in de Koningstraat."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Au numéro un. » — Op nummer ___.",
+    solution: "Op nummer één."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Vous pouvez commander un café avec une tarte aux pommes. » — U kunt een koffie met appeltaart ___.",
+    solution: "U kunt een koffie met appeltaart bestellen."
+  }
+],notes:['Dans une phrase avec un verbe modal (kunnen, moeten), l’infinitif se place à la fin.']},
  {id:'nl-les-4',level:'A1',title:'Au foyer d’étudiants',subtitle:'Parler de son origine et de son logement',dialogue:[
   ['Thomas','Waar kom je vandaan?','vaar kom ye van-daan','D’où viens-tu ?'],
   ['Julia','Ik kom uit Argentinië.','ik kom euyt ar-khen-ti-nie','Je viens d’Argentine.'],
@@ -79,11 +166,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['komen','koo-men','venir','verbe'],['vandaan','van-daan','de provenance','adverbe'],['uit','euyt','de (origine)','préposition'],['Argentinië','ar-khen-ti-nie','Argentine','nom propre'],['België','bel-khie','Belgique','nom propre'],['kamer','kaa-mer','chambre','nom'],['verdieping','ver-die-ping','étage','nom'],['tweede','tvee-de','deuxième','ordinal'],['vierde','vier-de','quatrième','ordinal'],['studentenhuis','stu-den-ten-heuys','foyer d’étudiants','nom']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Où est ma chambre ? »',solution:'Waar is mijn kamer?'},
-  {type:'translate',prompt:'Traduis : « Je viens de Belgique. »',solution:'Ik kom uit België.'},
-  {type:'translate',prompt:'Traduis : « J’habite au troisième étage. »',solution:'Ik woon op de derde verdieping.'},
-  {type:'translate',prompt:'Traduis : « Je viens d’Argentine. »',solution:'Ik kom uit Argentinië.'}
- ],notes:['Le document distingue je (forme non accentuée) et jij (forme accentuée).']},
+  {
+    direction: "nl-fr",
+    prompt: "Waar is je kamer?",
+    solution: "Où est ta chambre ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "En jij? Waar kom je vandaan?",
+    solution: "Et toi ? D’où viens-tu ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik kom uit Amsterdam.",
+    solution: "Je viens d’Amsterdam."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik heb een appeltaart.",
+    solution: "J’ai une tarte aux pommes."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik woon op de derde verdieping.",
+    solution: "J’habite au troisième étage."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Salut Karin. Tout va bien ? » — Hallo Karin. Gaat ___ goed?",
+    solution: "Hallo Karin. Gaat alles goed?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Où est Thomas ? » — Waar ___ Thomas?",
+    solution: "Waar is Thomas?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Madame, vous pouvez commander ici. » — Mevrouw, u ___ hier bestellen.",
+    solution: "Mevrouw, u kunt hier bestellen."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « J’ai le numéro dix. » — Ik ___ nummer tien.",
+    solution: "Ik heb nummer tien."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Ça va très bien, tu sais. » — Het ___ is prima hoor.",
+    solution: "Het is prima hoor."
+  }
+],notes:['Le document distingue je (forme non accentuée) et jij (forme accentuée).']},
  {id:'nl-les-5',level:'A1',title:'Au cinéma',subtitle:'Proposer une sortie',dialogue:[
   ['Julia','Ik heb zin om vanavond uit te gaan.','ik hep zin om van-aa-vond euyt te khaan','J’ai envie de sortir ce soir.'],
   ['Thomas','Dat is een prima idee.','dat is eun pri-ma i-dee','C’est une très bonne idée.'],
@@ -100,11 +233,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['zin hebben','zin hè-ben','avoir envie','expression'],['vanavond','van-aa-vond','ce soir','adverbe'],['uitgaan','euyt-khaan','sortir','verbe'],['idee','i-dee','idée','nom'],['gaan','khaan','aller','verbe'],['naartoe','naar-too','vers (où)','adverbe'],['willen','vil-len','vouloir','verbe'],['film','film','film, cinéma','nom'],['leuk','leuk','sympa, chouette','adjectif'],['voorstelling','voor-stel-ling','séance, représentation','nom']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « J’ai envie de sortir ce soir. »',solution:'Ik heb zin om vanavond uit te gaan.'},
-  {type:'translate',prompt:'Traduis : « C’est une très bonne idée. »',solution:'Dat is een prima idee.'},
-  {type:'translate',prompt:'Traduis : « Où allons-nous ce soir ? »',solution:'Waar gaan we vanavond naartoe?'},
-  {type:'translate',prompt:'Traduis : « À quelle séance veux-tu aller ? »',solution:'Naar welke voorstelling wil je?'}
- ],notes:['Le groupe om… te + infinitif exprime ici le but ou l’activité désirée.']},
+  {
+    direction: "nl-fr",
+    prompt: "Ik heb zin om uit te gaan.",
+    solution: "J’ai envie de sortir."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Dat is een prima film.",
+    solution: "C’est un très bon film."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wil je vanavond komen?",
+    solution: "Veux-tu venir ce soir ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Welke voorstelling?",
+    solution: "Quelle séance ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Leuk!",
+    solution: "Chouette !"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Je viens de Belgique. » — Ik kom ___ België.",
+    solution: "Ik kom uit België."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Où allons-nous ce soir ? » — Waar gaan we vanavond ___?",
+    solution: "Waar gaan we vanavond naartoe?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « C’est très bien. » — Dat ___ prima.",
+    solution: "Dat is prima."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « À quelle séance veux-tu aller ? » — Naar ___ voorstelling wil je?",
+    solution: "Naar welke voorstelling wil je?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Où est le foyer d’étudiants ? » — Waar is ___ studentenhuis?",
+    solution: "Waar is het studentenhuis?"
+  }
+],notes:['Le groupe om… te + infinitif exprime ici le but ou l’activité désirée.']},
  {id:'nl-les-6',level:'A1',title:'Un jour de congé',subtitle:'Parler de ses projets et de ses possibilités',dialogue:[
   ['Thomas','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
   ['Julia','Wat kan ik gaan doen?','vat kan ik khaan doon','Que puis-je faire ?'],
@@ -121,11 +300,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['vandaag','van-dakh','aujourd’hui','adverbe'],['vrij','vray','libre','adjectif'],['vrije dag','vrie dakh','jour de congé','expression'],['kunnen','kun-nen','pouvoir','verbe'],['doen','doon','faire','verbe'],['stukje','stuk-ye','petit morceau / petit tour','nom'],['fietsen','fiet-sen','faire du vélo','verbe'],['strand','strand','plage','nom'],['boodschappen doen','bood-skhap-pen doon','faire les courses','expression'],['blijven','blay-ven','rester','verbe'],['thuis','theuys','à la maison','adverbe'],['gewoon','khe-voon','simplement, tout simplement','adverbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Je reste à la maison aujourd’hui. »',solution:'Ik blijf vandaag thuis.'},
-  {type:'translate',prompt:'Traduis : « Que puis-je faire ? »',solution:'Wat kan ik doen?'},
-  {type:'fill',prompt:'Complète : « Je peux faire du vélo. » — Ik kan ___ .',solution:'fietsen'},
-  {type:'translate',prompt:'Traduis : « Veux-tu aller à la plage ? »',solution:'Wil je naar het strand gaan?'}
- ],notes:['Le verbe blijven est irrégulier. Dans le verbe séparable thuisblijven, thuis se place à la fin : Ik blijf thuis.']},
+  {
+    direction: "nl-fr",
+    prompt: "Ik blijf vandaag thuis.",
+    solution: "Je reste à la maison aujourd’hui."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wat kan ik doen?",
+    solution: "Que puis-je faire ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik kan gaan fietsen of boodschappen doen.",
+    solution: "Je peux faire du vélo ou faire les courses."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik heb een vrije dag.",
+    solution: "J’ai un jour de congé."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wil je naar het strand gaan?",
+    solution: "Veux-tu aller à la plage ?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Puis-je rester à la maison ce soir ? » — ___ ik vanavond thuisblijven?",
+    solution: "Kan ik vanavond thuisblijven?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Vous devez faire des courses aujourd’hui. » — U moet vandaag boodschappen ___.",
+    solution: "U moet vandaag boodschappen doen."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « J’habite au foyer d’étudiants. » — ___ in het studentenhuis.",
+    solution: "Ik woon in het studentenhuis."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Faire du vélo, c’est une bonne idée. » — Fietsen, ___ dat is een prima idee.",
+    solution: "Fietsen, ja, dat is een prima idee."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Que veux-tu faire ? » — Wat ___ je doen?",
+    solution: "Wat wil je doen?"
+  }
+],notes:['Le verbe blijven est irrégulier. Dans le verbe séparable thuisblijven, thuis se place à la fin : Ik blijf thuis.']},
  {id:'nl-les-7',level:'A1',title:'Révision des six premières leçons',subtitle:'Prononciation, articles et conjugaison',dialogue:[
   ['Thomas','Goedendag.','khout-en-dakh','Bonjour.'],
   ['Julia','Dag.','dakh','Salut.'],
@@ -148,11 +373,42 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['de','de','article défini de genre commun','article'],['het','het','article défini neutre','article'],['een','eun','un, une','article'],['ik','ik','je, moi','pronom'],['jij','yay','tu, toi (accentué)','pronom'],['u','u','vous (politesse)','pronom'],['wonen','voo-nen','habiter','verbe'],['bestellen','bestèl-len','commander','verbe'],['blijven','blay-ven','rester','verbe'],['doen','doon','faire','verbe'],['fietsen','fiet-sen','faire du vélo','verbe'],['hebben','heb-ben','avoir','verbe'],['kunnen','kun-nen','pouvoir','verbe'],['mogen','moo-khen','avoir la permission','verbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Je commande. »',solution:'Ik bestel.'},
-  {type:'translate',prompt:'Traduis : « Je reste à la maison ; nous restons à la maison. »',solution:'Ik blijf thuis; we blijven thuis.'},
-  {type:'translate',prompt:'Traduis : « J’habite ; nous habitons ; vous habitez (politesse). »',solution:'Ik woon; we wonen; u woont.'},
-  {type:'translate',prompt:'Traduis : « Je peux ; nous pouvons ; je peux (permission). »',solution:'Ik kan; we kunnen; ik mag.'}
- ],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur l’orthographe, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
+  {
+    direction: "nl-fr",
+    prompt: "Ik bestel; we bestellen.",
+    solution: "Je commande ; nous commandons."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik blijf thuis; we blijven thuis.",
+    solution: "Je reste à la maison ; nous restons à la maison."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik woon; we wonen; u woont.",
+    solution: "J’habite ; nous habitons ; vous habitez (politesse)."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Ik mag; we mogen.",
+    solution: "J’ai la permission / je peux ; nous avons la permission / nous pouvons."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Je woont; u woont.",
+    solution: "Tu habites ; vous habitez."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Je moet; u moet; moet je?",
+    solution: "Tu dois ; vous devez ; dois-tu ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wil je; wilt u?",
+    solution: "Veux-tu ? ; voulez-vous ?"
+  }
+],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur l’orthographe, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
   ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
@@ -170,11 +426,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['raden','raa-den','deviner','verbe'],['drie keer','drie keer','trois fois','expression'],['verliefd','ver-lieft','amoureux / amoureuse','adjectif'],['precies','pre-sies','exactement','adverbe'],['maar','maar','mais','conjonction'],['weten','vee-ten','savoir','verbe'],['gelukkig','khe-luk-kikh','heureux','adjectif'],['groot','khroot','grand','adjectif'],['blond','blond','blond','adjectif'],['sterk','sterk','fort','adjectif'],['lief','lief','gentil, adorable','adjectif'],['heten','hee-ten','s’appeler','verbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Martin est amoureux. »',solution:'Martin is verliefd.'},
-  {type:'translate',prompt:'Traduis : « Tu as trois chances de deviner. »',solution:'Je mag drie keer raden.'},
-  {type:'translate',prompt:'Traduis : « Comment s’appelle-t-il ? »',solution:'Hoe heet hij?'},
-  {type:'fill',prompt:'Complète : « Il est grand, blond et fort. » — Hij is groot, blond en ___.',solution:'sterk'}
- ],notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
+  {
+    direction: "nl-fr",
+    prompt: "Martin is verliefd.",
+    solution: "Martin est amoureux."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Je mag drie keer raden.",
+    solution: "Tu as trois chances de deviner."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Hoe heet hij precies?",
+    solution: "Comment s’appelle-t-il exactement ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wie is groot, blond en sterk?",
+    solution: "Qui est grand, blond et fort ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Hoe weet jij dat nou?",
+    solution: "Comment sais-tu cela, toi ?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Tu es amoureux. » — Je bent ___.",
+    solution: "Je bent verliefd."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Je reste simplement à la maison. » — Ik blijf gewoon ___.",
+    solution: "Ik blijf gewoon thuis."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Comment s’appelle-t-il ? » — Hoe ___ hij?",
+    solution: "Hoe heet hij?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Il est très fort. » — Hij is erg ___.",
+    solution: "Hij is erg sterk."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « D’où viens-tu ? » — Waar kom je ___?",
+    solution: "Waar kom je vandaan?"
+  }
+],notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
   ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Eh bien, qu’est-ce qu’il fait chaud, hein ?'],
@@ -192,11 +494,57 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['hitte','hit-te','chaleur','nom'],['warm','varm','chaud','adjectif'],['zeker','zee-ker','certainement','adverbe'],['dertig','der-tikh','trente','nombre'],['graad','khraad','degré','nom'],['jullie','yu-lie','vous (pluriel)','pronom'],['geen','khéén','ne… pas de / aucun','déterminant négatif'],['dorst','dorst','soif','nom'],['jawel','ya-vel','si (réponse affirmative)','particule'],['vreselijk','vre-se-lik','terrible','adjectif'],['koelbox','koul-boks','glacière','nom'],['water','vaa-ter','eau','nom'],['staan','staan','être placé, se trouver','verbe'],['nog','nokh','encore','adverbe'],['thuis','theuys','à la maison','adverbe']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Il fait chaud : il fait trente degrés. »',solution:'Het is warm: het is dertig graden.'},
-  {type:'translate',prompt:'Traduis : « La glacière avec l’eau est encore à la plage. »',solution:'De koelbox met het water staat nog op het strand.'},
-  {type:'translate',prompt:'Traduis : « Nous avons très soif. »',solution:'We hebben vreselijke dorst.'},
-  {type:'fill',prompt:'Complète : « Vous n’avez pas soif ? » — Hebben jullie ___ dorst?',solution:'geen'}
- ],notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
+  {
+    direction: "nl-fr",
+    prompt: "Het is warm: het is dertig graden.",
+    solution: "Il fait chaud : il fait trente degrés."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "De koelbox met het water staat nog op het strand.",
+    solution: "La glacière avec l’eau est encore sur la plage."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "We hebben vreselijke dorst.",
+    solution: "Nous avons terriblement soif."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wat een hitte!",
+    solution: "Quelle chaleur !"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Hij is nog thuis.",
+    solution: "Il est encore à la maison."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « La chambre au quatrième étage est grande. » — De kamer op de ___ verdieping is groot.",
+    solution: "De kamer op de vierde verdieping is groot."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Veux-tu faire du vélo ou rester à la maison ? » — Wil je gaan fietsen of ___?",
+    solution: "Wil je gaan fietsen of thuisblijven?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Comment puis-je commander un café ? » — ___ kan ik een koffie bestellen?",
+    solution: "Hoe kan ik een koffie bestellen?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Thomas est très fort. » — Thomas is ___ sterk.",
+    solution: "Thomas is erg sterk."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Madame, d’où venez-vous ? » — Mevrouw, waar komt u ___?",
+    solution: "Mevrouw, waar komt u vandaan?"
+  }
+],notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
  {id:'nl-les-10',level:'A1',title:'Chez le marchand de légumes',subtitle:'Acheter des fruits et demander leur qualité',dialogue:[
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
@@ -215,9 +563,55 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['aan de beurt','aan de beurt','être son tour','expression'],['hebben','heb-ben','avoir','verbe'],['banaan','ba-naan','banane','nom'],['op zijn','op zayn','être épuisé, ne plus être disponible','expression'],['aardbei','aard-bay','fraise','nom'],['lekker','lek-ker','bon, délicieux','adjectif'],['heerlijk','heer-lik','délicieux','adjectif'],['duur','duur','cher','adjectif'],['nemen','nee-men','prendre','verbe'],['die','die','celui/celle(s)-ci ; les','pronom démonstratif'],['niet','niet','ne… pas','adverbe de négation'],['mevrouw','me-vraou','madame','nom']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Donnez-moi un kilo de bananes, s’il vous plaît. »',solution:'Geeft u dan maar een kilo bananen, alstublieft.'},
-  {type:'translate',prompt:'Traduis : « Les prunes sont-elles bonnes ? »',solution:'Zijn de pruimen lekker?'},
-  {type:'translate',prompt:'Traduis : « Les fraises sont délicieuses et pas chères. »',solution:'De aardbeien zijn heerlijk en niet duur.'},
-  {type:'translate',prompt:'Traduis : « C’est à qui le tour ? »',solution:'Wie is er aan de beurt?'}
- ],notes:['Le pluriel de banaan est bananen ; celui de pruim est pruimen. Le démonstratif die peut remplacer le nom pour éviter une répétition.']}
+  {
+    direction: "nl-fr",
+    prompt: "Geeft u dan maar een kilo bananen.",
+    solution: "Donnez-moi alors un kilo de bananes."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Zijn de pruimen lekker?",
+    solution: "Les prunes sont-elles bonnes ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Wie is er aan de beurt?",
+    solution: "C’est à qui le tour ?"
+  },
+  {
+    direction: "nl-fr",
+    prompt: "De aardbeien zijn heerlijk en niet duur.",
+    solution: "Les fraises sont délicieuses et ne sont pas chères."
+  },
+  {
+    direction: "nl-fr",
+    prompt: "Zegt u het maar.",
+    solution: "Je vous écoute ; dites-moi."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Les prunes et les fraises sont délicieuses. » — De pruimen ___ de aardbeien zijn heerlijk.",
+    solution: "De pruimen en de aardbeien zijn heerlijk."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Je prends aussi un kilo de bananes. » — Ik ___ ook een kilo bananen.",
+    solution: "Ik neem ook een kilo bananen."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Veux-tu faire des courses chez le marchand de légumes ? » — Wil je boodschappen gaan doen bij de ___?",
+    solution: "Wil je boodschappen gaan doen bij de groenteman?"
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Je peux rester à la maison aujourd’hui. » — Ik ___ vandaag thuisblijven.",
+    solution: "Ik kan vandaag thuisblijven."
+  },
+  {
+    direction: "fr-nl",
+    prompt: "Complète : « Il est très grand et il s’appelle Erik. » — ___ is erg groot en ___ Erik.",
+    solution: "Hij is erg groot en heet Erik."
+  }
+],notes:['Le pluriel de banaan est bananen ; celui de pruim est pruimen. Le démonstratif die peut remplacer le nom pour éviter une répétition.']}
 ];
