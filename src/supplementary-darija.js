@@ -263,7 +263,7 @@ export const supplementaryLessons = [
  ['Patient','من جوج أيام تقريباً.','men jūj iyyām taqrīban.','Depuis environ deux jours.'],
  ['Médecin','واش ترجعتي؟','wāš treǧǧeʿti?','Avez-vous vomi ?'],
  ['Patient','إيه، رجّعت بزاف البارح.','īyeh, rǧǧeʿt bzzāf l-bāreḥ.','Oui, beaucoup hier.'],
- ['Médecin','واش شي واحد من العائلة ديالك كان مريض مؤخّراً؟','wāš ši wāḥed men l-ʿāʾila dyālek kān mrīḍ mʾaxxaran?','Est-ce que quelqu’un dans votre entourage était malade récemment ?'],
+ ['Médecin','واش شي واحد من العائلة ديالك كان مريض مؤخّراً؟','wāš ši wāḥed men l-ʿāʾila dyālek kān mrīḍ mʾaxxaran?','Est-ce que quelqu’un dans votre famille était malade récemment ?'],
  ['Patient','إيه، حفيدي كان مزكوم قبل خمسة أيام.','īyeh, ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.','Oui, mon petit-fils était enrhumé il y a cinq jours.'],
  ['Médecin','دابا غادي نفحصك. كنلاحظ بلي راك كتتنفّس بصعوبة، لونك شاحب وعيان شوية.','dāba ġādi n-fḥṣek. kan-lāḥeḍ belli rāk kat-teneffes b-ṣ-ṣuʿūba, l-lūn dyālek šāḥeb u ʿyān šwiya.','Je vais vous examiner. Je constate que vous êtes essoufflé, pâle et un peu fatigué.'],
  ['Patient','كنحس براسي ضعيف وكنقطع النفس.','kan-ḥess b-rāsi ḍʿīf u kan-qṭaʿ n-neffās.','Je me sens faible et j’ai du mal à respirer.'],
