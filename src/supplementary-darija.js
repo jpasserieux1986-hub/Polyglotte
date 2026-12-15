@@ -110,7 +110,7 @@ export const supplementaryLessons = [
  ['Mohamed','فوقاش غادية تمشي للحفلة؟','fuqāš ġādya tmši l-l-ḥefla?','Quand vas-tu aller à la fête ?'],
  ['Karla','لتنين ف التمنية ونص.','t-tnīn f-t-tmnya u nṣ.','Lundi à huit heures et demie.'],
  ['Mohamed','أشمن وقت غادية تلاقاي الأستاذ ديالك؟','āšmn wqt ġādya tlāqāy l-ostād dyālk?','À quelle heure vas-tu rencontrer ton professeur ?'],
- ['Karla','التلات ف الجوج وتلت.','t-tlāt f-j-jūj u tlut.','Mardi à deux heures vingt.'],
+ ['Karla','التالت ف الجوج وتلت.','t-tlat f j-jūj u tulut.','Mardi à deux heures vingt.'],
  ['Mohamed','فوقاش غادية تشوفي الفيلم؟','fuqāš ġādya tšūfi l-film?','Quand vas-tu voir le film ?'],
  ['Karla','الأربع ف التسعود وربع.','l-arbʿ f-t-tsʿūd u rbʿ.','Mercredi à neuf heures et quart.'],
  ['Mohamed','فوقاش غادية تلعبي التنس؟','fuqāš ġādya tlʿbi t-tinis?','Quand vas-tu jouer au tennis ?'],
@@ -120,7 +120,7 @@ export const supplementaryLessons = [
  ['Mohamed','إمتى غادية تقضاي؟','imtā ġādya tqḍāy?','Quand vas-tu faire les courses ?'],
  ['Karla','السبت ف الخمسة قل خمسة.','s-sbt f-l-xmsa ql xmsa.','Samedi à cinq heures moins cinq.'],
  ['Mohamed','أشمن وقت غادي يخرج التران فاش غادية تركبي؟','āšmn wqt ġādi yxrej t-trān fāš ġādya trkbi?','À quelle heure partira le train que tu vas prendre ?'],
- ['Karla','الأحد ف العشرة قل قسيمين.','l-ḥdd f-l-ʿšra ql qsmīn.','Dimanche à dix heures moins vingt.']
+ ['Karla','الأحد ف العشرة قل قسيمين.','l-ḥdd f-l-ʿšra ql qsmayn.','Dimanche à dix heures moins vingt.']
  ],questions:['Quand Karla va-t-elle à la fête ?','À quelle heure rencontre-t-elle son professeur ?','Quand va-t-elle voir le film ?','Quand joue-t-elle au tennis ?','À quelle heure voit-elle le médecin ?','Quand fait-elle les courses ?','À quelle heure part le train qu’elle prend ?']},
  {id:'conjugaison-passe',level:'A2-B1',title:'Le passé — raconter des événements',dialogue:[],questions:[]},
  {id:'prepositions-pronoms',level:'A2',title:'Prépositions et pronoms — remplacer les noms',dialogue:[
