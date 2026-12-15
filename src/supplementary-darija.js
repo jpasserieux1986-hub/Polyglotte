@@ -343,7 +343,7 @@ export const supplementaryExercises = {
   {fr:'Le train que je prends part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmayn.'}
  ],
  'conjugaison-passe': [
-  {fr:'Tu t’es couché tôt hier ?',darija:'واش نعستي بكري البارح؟',latin:'weš nʿesti bkri l-bāreḥ?'},
+  {fr:'Tu as dormi tôt hier ?',darija:'واش نعستي بكري البارح؟',latin:'weš nʿesti bkri l-bāreḥ?'},
   {fr:'Je me suis assis avec ma famille et j’ai parlé un peu avec eux.',darija:'گلست مع العائلة ديالي وتكلمت معاهم شوية.',latin:'glest mʿa l-ʿāʾila dyāli u tkellemt mʿāhum šwiya.'},
   {fr:'Ensuite, nous sommes sortis.',darija:'من بعد خرجنا.',latin:'mn bʿd xrejna.'},
   {fr:'Quand je suis rentré, j’ai joué aux cartes et regardé la télévision.',darija:'ملي رجعت، لعبت الكارطة وتفرجت فالتلفزة.',latin:'mlli rjeʿt, lʿebt l-kārṭa u tferrjt f-t-tilfaza.'},
