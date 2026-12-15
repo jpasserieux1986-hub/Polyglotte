@@ -549,7 +549,7 @@ export const dutchSupplementaryLessons = [
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
   ['Marchand','Heeft u bananen?','heeft u ba-naa-nen','Avez-vous des bananes ?'],
-  ['Cliente','Nee mevrouw, de bananen zijn op.','nay me-vraou, de ba-naa-nen zayn op','Non madame, les bananes sont épuisées.'],
+  ['Marchand','Nee mevrouw, de bananen zijn op.','nay me-vraou, de ba-naa-nen zayn op','Non madame, les bananes sont épuisées.'],
   ['Cliente','En zijn de aardbeien lekker?','èn zayn de aard-bay-en lek-ker','Et les fraises, sont-elles bonnes ?'],
   ['Marchand','Die zijn heerlijk.','die zayn heer-lik','Elles sont délicieuses.'],
   ['Marchand','En ze zijn niet duur.','èn ze zayn niet duur','Et elles ne sont pas chères.'],
