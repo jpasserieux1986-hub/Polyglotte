@@ -215,7 +215,7 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['aan de beurt','aan de beurt','être son tour','expression'],['hebben','heb-ben','avoir','verbe'],['banaan','ba-naan','banane','nom'],['op zijn','op zayn','être épuisé, ne plus être disponible','expression'],['aardbei','aard-bay','fraise','nom'],['lekker','lek-ker','bon, délicieux','adjectif'],['heerlijk','heer-lik','délicieux','adjectif'],['duur','duur','cher','adjectif'],['nemen','nee-men','prendre','verbe'],['die','die','celui/celle(s)-ci ; les','pronom démonstratif'],['niet','niet','ne… pas','adverbe de négation'],['mevrouw','me-vraou','madame','nom']
  ],exercises:[
-  {type:'translate',prompt:'Traduis : « Donnez-moi un kilo de bananes, s’il vous plaît. »',solution:'Geef u dan maar een kilo bananen, alstublieft.'},
+  {type:'translate',prompt:'Traduis : « Donnez-moi un kilo de bananes, s’il vous plaît. »',solution:'Geeft u dan maar een kilo bananen, alstublieft.'},
   {type:'translate',prompt:'Traduis : « Les prunes sont-elles bonnes ? »',solution:'Zijn de pruimen lekker?'},
   {type:'translate',prompt:'Traduis : « Les fraises sont délicieuses et pas chères. »',solution:'De aardbeien zijn heerlijk en niet duur.'},
   {type:'translate',prompt:'Traduis : « C’est à qui le tour ? »',solution:'Wie is er aan de beurt?'}
