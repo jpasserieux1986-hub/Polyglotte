@@ -106,6 +106,22 @@ export const supplementaryLessons = [
  ['Zahra','واش غادي يجي يتعشى معانا غدا إن شاء الله؟','weš ġādi yji ytʿešša mʿāna ġdda inšā llāh?','Est-ce qu’il viendra dîner avec nous demain, si Dieu le veut ?'],
  ['Chad','واخا، نشوفوكم غدا إن شاء الله.','wāxxa, nšūfkum ġdda inšā llāh.','D’accord ! On se voit demain, si Dieu le veut.']
  ],questions:['À quelle heure se lèvera-t-il demain ?','Que fera-t-il après son réveil ?','Où ira-t-il à midi et avec qui déjeunera-t-il ?','Qu’étudiera-t-il à trois heures ?','Viendra-t-il dîner demain ?']},
+ {id:'rendez-vous-semaine',level:'A2',title:'Organiser ses rendez-vous de la semaine',dialogue:[
+ ['Mohamed','فوقاش غادية تمشي للحفلة؟','fuqāš ġādya tmši l-l-ḥefla?','Quand vas-tu aller à la fête ?'],
+ ['Karla','لتنين ف التمنية ونص.','t-tnīn f-t-tmnya u nṣ.','Lundi à huit heures et demie.'],
+ ['Mohamed','أشمن وقت غادية تلاقاي الأستاذ ديالك؟','āšmn wqt ġādya tlāqāy l-ostād dyālk?','À quelle heure vas-tu rencontrer ton professeur ?'],
+ ['Karla','التلات ف الجوج وتلت.','t-tlāt f-j-jūj u tlut.','Mardi à deux heures vingt.'],
+ ['Mohamed','فوقاش غادية تشوفي الفيلم؟','fuqāš ġādya tšūfi l-film?','Quand vas-tu voir le film ?'],
+ ['Karla','الأربع ف التسعود وربع.','l-arbʿ f-t-tsʿūd u rbʿ.','Mercredi à neuf heures et quart.'],
+ ['Mohamed','فوقاش غادية تلعبي التنس؟','fuqāš ġādya tlʿbi t-tinis?','Quand vas-tu jouer au tennis ?'],
+ ['Karla','الخميس ف الربعة إلا ربع.','l-xmīs f-r-rbʿa illa rbʿ.','Jeudi à quatre heures moins le quart.'],
+ ['Mohamed','إمتى غادية تشوفي الطبيب؟','imtā ġādya tšūfi ṭ-ṭṭbīb?','Quand vas-tu voir le médecin ?'],
+ ['Karla','الجمعة ف الحداش نيشان.','j-jmʿa f-l-ḥdāš nīšān.','Vendredi à onze heures pile.'],
+ ['Mohamed','إمتى غادية تقضاي؟','imtā ġādya tqḍāy?','Quand vas-tu faire les courses ?'],
+ ['Karla','السبت ف الخمسة قل خمسة.','s-sbt f-l-xmsa ql xmsa.','Samedi à cinq heures moins cinq.'],
+ ['Mohamed','أشمن وقت غادي يخرج التران فاش غادية تركبي؟','āšmn wqt ġādi yxrej t-trān fāš ġādya trkbi?','À quelle heure partira le train que tu vas prendre ?'],
+ ['Karla','الأحد ف العشرة قل قسيمين.','l-ḥdd f-l-ʿšra ql qsmīn.','Dimanche à dix heures moins vingt.']
+ ],questions:['Quand Karla va-t-elle à la fête ?','À quelle heure rencontre-t-elle son professeur ?','Quand va-t-elle voir le film ?','Quand joue-t-elle au tennis ?','À quelle heure voit-elle le médecin ?','Quand fait-elle les courses ?','À quelle heure part le train qu’elle prend ?']},
  {id:'prepositions-pronoms',level:'A2',title:'Prépositions et pronoms — remplacer les noms',dialogue:[
  ['Exemple 1','طوني شرب الحليب.','Tony šreb l-ḥlīb.','Tony a bu le lait.'],
  ['Exemple 2','أحمد شرى طوموبيل.','Ahmed šra ṭṭumobil.','Ahmed a acheté une voiture.'],
@@ -315,6 +331,15 @@ export const supplementaryExercises = {
   {fr:'Il déjeunera avec mon ami Tom au restaurant As-Salam.',darija:'غادي يتغدى مع صاحبي طوم ف مطعم السلام.',latin:'ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.'},
   {fr:'Puis il rentrera à la maison.',darija:'ومن بعد غادي يرجع للدار.',latin:'u mn bʿd ġādi yrjeʿ l-dār.'},
   {fr:'À trois heures, il étudiera un peu l’arabe avec mon professeur.',darija:'ف التلاتة غادي يقرا شوية د العربية مع الأستاذ ديالي.',latin:'f-t-tlāta ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.'}
+ ],
+ 'rendez-vous-semaine': [
+  {fr:'Je vais à la fête lundi à huit heures et demie.',darija:'غادية نمشي للحفلة لتنين ف التمنية ونص.',latin:'ġādya nmši l-l-ḥefla t-tnīn f-t-tmnya u nṣ.'},
+  {fr:'Je rencontre mon professeur mardi à deux heures vingt.',darija:'غادية نلاقى الأستاذ ديالي التلات ف الجوج وتلت.',latin:'ġādya nlāqā l-ostād dyāli t-tlāt f-j-jūj u tlut.'},
+  {fr:'Je vais voir le film mercredi à neuf heures et quart.',darija:'غادية نشوف الفيلم الأربعاء ف التسعود وربع.',latin:'ġādya nšūf l-film l-arbʿ f-t-tsʿūd u rbʿ.'},
+  {fr:'Je joue au tennis jeudi à quatre heures moins le quart.',darija:'غادية نلعب التنس الخميس ف الربعة إلا ربع.',latin:'ġādya nlʿeb t-tinis l-xmīs f-r-rbʿa illa rbʿ.'},
+  {fr:'Je vois le médecin vendredi à onze heures pile.',darija:'غادية نشوف الطبيب الجمعة ف الحداش نيشان.',latin:'ġādya nšūf ṭ-ṭṭbīb j-jmʿa f-l-ḥdāš nīšān.'},
+  {fr:'Je fais les courses samedi à cinq heures moins cinq.',darija:'غادية نتقضى السبت ف الخمسة قل خمسة.',latin:'ġādya ntqḍḍā s-sbt f-l-xmsa ql xmsa.'},
+  {fr:'Le train que je prends part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmīn.'}
  ],
  'prepositions-pronoms': [
   {fr:'Tony a bu le lait. (Remplace « le lait » par un pronom.)',darija:'طوني شربو.',latin:'Tony šrbo.'},
