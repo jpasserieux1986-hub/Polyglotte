@@ -351,7 +351,7 @@ export const supplementaryExercises = {
  ],
 
  'conjugaison-recit': [
-  {fr:'À quelle heure s’est-il levé hier ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',note:'Le document demande de mettre les verbes au futur, mais ses phrases françaises sont formulées au passé. Le darija indique ici demain ; je conserve le texte français source et signale l’écart.'},
+  {fr:'À quelle heure se lèvera-t-il demain ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',note:'Le français du document source disait « À quelle heure s’est-il levé hier ? », alors que la consigne et le darija indiquent le futur et demain. J’ai harmonisé la traduction française avec l’exercice.'},
   {fr:'Il se réveillera à 7 h 00.',darija:'غادي يفيق مع السبعة د الصباح.',latin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.'},
   {fr:'Il prendra le petit-déjeuner et sortira.',darija:'غادي يفطر ويخرج.',latin:'ġādi yefṭer u yxrej.'},
   {fr:'Il ira à mon travail à midi.',darija:'غادي يمشي للخدمة ديالي ف التناش.',latin:'ġādi ymši l-xdma dyāli f t-nāš.'},
