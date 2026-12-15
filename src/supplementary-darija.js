@@ -393,7 +393,7 @@ export const supplementaryExercises = {
   {fr:'Jerry a peur de Tom. (Remplace « de Tom » par un pronom.)',darija:'جيري كيخاف منّو.',latin:'Jerry kay-xāf mnnu.'}
  ],
  'conjugaison-conditionnel': [
-  {fr:'S’ils te demandent de l’argent, va avec eux à la banque.',darija:'إلا طلبو منك الفلوس، مشي معاهم للبنكة.',latin:'ila ṭlbu mnnek l-flūs, mši mʿāhum l-l-banka.'},
+  {fr:'S’ils te demandent de l’argent, va avec eux à la banque.',darija:'إلا طلبو منك الفلوس، مشي معاهم للبنكة.',latin:'ila ṭlbu mnnek l-flūs, mši mʿāhum l-banka.'},
   {fr:'Si je voyage, j’apporterai un cadeau.',darija:'إلا سافرت، غادي نجيب كادو.',latin:'ila sāfert, ghādi njīb kado.'},
   {fr:'Si tu ne les trouves pas à la maison, appelle-moi.',darija:'إلا ما لقيتيهمش فالدار، عيّط ليا.',latin:'ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.'},
   {fr:'Si je perds, je ne pourrai pas lui envoyer l’argent.',darija:'إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.',latin:'ila xsert, ma-yemken-š līya nṣīft līha l-flūs.'},
