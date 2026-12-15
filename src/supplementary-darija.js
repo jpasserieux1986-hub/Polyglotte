@@ -263,7 +263,7 @@ export const supplementaryLessons = [
  ['Patient','من جوج أيام تقريباً.','men jūj iyyām taqrīban.','Depuis environ deux jours.'],
  ['Médecin','واش ترجعتي؟','wāš treǧǧeʿti?','Avez-vous vomi ?'],
  ['Patient','إيه، رجّعت بزاف البارح.','īyeh, rǧǧeʿt bzzāf l-bāreḥ.','Oui, beaucoup hier.'],
- ['Médecin','واش شي واحد من العائلة ديالك كان مريض مؤخّراً؟','wāš ši wāḥed men l-ʿāʾila dyālek kān mrīḍ mʾaxxaran?','Est-ce que quelqu’un dans votre famille était malade récemment ?'],
+ ['Médecin','واش شي واحد فداركم كان مريض مؤخّراً؟','wāš ši wāḥed f-dārkom kān mʿayyen qbel?','Est-ce que quelqu’un chez vous a été malade récemment ?'],
  ['Patient','إيه، حفيدي كان مزكوم قبل خمسة أيام.','īyeh, ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.','Oui, mon petit-fils était enrhumé il y a cinq jours.'],
  ['Médecin','دابا غادي نفحصك. كنلاحظ بلي راك كتتنفّس بصعوبة، لونك شاحب وعيان شوية.','dāba ġādi n-fḥṣek. kan-lāḥeḍ belli rāk kat-teneffes b-ṣ-ṣuʿūba, l-lūn dyālek šāḥeb u ʿyān šwiya.','Je vais vous examiner. Je constate que vous êtes essoufflé, pâle et un peu fatigué.'],
  ['Patient','كنحس براسي ضعيف وكنقطع النفس.','kan-ḥess b-rāsi ḍʿīf u kan-qṭaʿ n-neffās.','Je me sens faible et j’ai du mal à respirer.'],
@@ -592,7 +592,7 @@ export const supplementaryQuestionAnswers = {
  'urgences': [
  {fr:'Quels symptômes le patient présente-t-il ?',darija:'شنو الأعراض اللي عند المريض؟',latin:'šnu l-aʿrāḍ lli ʿnd l-mrīḍ?',answerDarija:'عندو السخانة والغثيان وكيترجّع.',answerLatin:'ʿndo s-sxāna u l-ġeṯyān u kay-treǧǧeʿ.',answerFr:'Il a de la fièvre, des nausées et des vomissements.'},
  {fr:'Depuis combien de temps a-t-il de la fièvre ?',darija:'شحال هادي وعندو السخانة؟',latin:'šḥāl hādi u ʿndo s-sxāna?',answerDarija:'من جوج أيام تقريباً.',answerLatin:'men jūj iyyām taqrīban.',answerFr:'Depuis environ deux jours.'},
- {fr:'Qui était malade dans sa famille et quand ?',darija:'شكون كان مريض فالعائلة ديالو وفوقاش؟',latin:'škūn kān mrīḍ f-l-ʿāʾila dyālo u fūqāš?',answerDarija:'حفيدي كان مزكوم قبل خمسة أيام.',answerLatin:'ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.',answerFr:'Son petit-fils était enrhumé cinq jours auparavant.'},
+ {fr:'Qui était malade chez lui et quand ?',darija:'شكون كان مريض فدارهم وفوقاش؟',latin:'škūn kān mʿayyen f-dārhom u fūqāš?',answerDarija:'حفيدي كان مزكوم قبل خمسة أيام.',answerLatin:'ḥfīdi kān m-zkūm qbel xemsa d l-iyyām.',answerFr:'Son petit-fils était enrhumé cinq jours auparavant.'},
  {fr:'Pourquoi le médecin veut-il le garder aux urgences ?',darija:'علاش الطبيب بغا يخليه فالمستعجلات؟',latin:'ʿlāš ṭ-ṭbīb bġā y-xallīh f-l-mostaʿjalāt?',answerDarija:'حيت الحالة ديالو كتحتاج المراقبة وما كايناش بلاصة فالسبيطار دابا.',answerLatin:'ḥīt l-ḥāla dyālo kat-ḥtāj l-morāqaba u ma-kāynāš blāṣa f-s-sbīṭār dāba.',answerFr:'Parce que son état nécessite une surveillance et qu’aucun lit n’est disponible à l’hôpital pour le moment.'},
  {fr:'Le patient doit-il être opéré ?',darija:'واش المريض خاصو يدير شي عملية؟',latin:'wāš l-mrīḍ xāṣṣo y-dīr ši ʿamaliyya?',answerDarija:'لا، ما غاديش يحتاج لعملية.',answerLatin:'lā, ma-ġādiš y-ḥtāj l-ʿamaliyya.',answerFr:'Non, il n’aura pas besoin d’une opération.'},
  {fr:'Quel traitement le médecin prévoit-il ?',darija:'شنو هو العلاج اللي قرّر الطبيب؟',latin:'šnu huwa l-ʿilāj lli qerrer ṭ-ṭbīb?',answerDarija:'غادي يعطيه الأوكسيجين ويبدا ليه علاج بالمضادّات الحيوية.',answerLatin:'ġādi y-ʿṭīh l-oksijīn u y-bdā līh ʿilāj b-l-moḍāddāt l-ḥayawiyya.',answerFr:'Il va lui donner de l’oxygène et commencer un traitement antibiotique.'}
