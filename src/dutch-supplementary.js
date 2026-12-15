@@ -450,7 +450,7 @@ export const dutchSupplementaryLessons = [
 ],notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
-  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Eh bien, qu’est-ce qu’il fait chaud, hein ?'],
+  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?'],
   ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait largement trente degrés.'],
   ['Julia','Hebben jullie geen dorst?','heb-ben yu-lie khéén dorst','Vous n’avez pas soif ?'],
   ['Thomas','Jawel, we hebben vreselijke dorst.','ya-vel, ve heb-ben vre-se-lik-ke dorst','Si, nous avons une soif terrible.'],
@@ -466,7 +466,7 @@ export const dutchSupplementaryLessons = [
   ['hitte','hit-te','chaleur','nom'],['warm','varm','chaud','adjectif'],['zeker','zee-ker','certainement','adverbe'],['dertig','der-tikh','trente','nombre'],['graad','khraad','degré','nom'],['jullie','yu-lie','vous (pluriel)','pronom'],['geen','khéén','ne… pas de / aucun','déterminant négatif'],['dorst','dorst','soif','nom'],['jawel','ya-vel','si (réponse affirmative)','particule'],['vreselijk','vre-se-lik','terrible','adjectif'],['koelbox','koul-boks','glacière','nom'],['water','vaa-ter','eau','nom'],['staan','staan','être placé, se trouver','verbe'],['nog','nokh','encore','adverbe'],['thuis','theuys','à la maison','adverbe']
  ],exercises:[
   {direction:"nl-fr",prompt:"Het is warm: het is dertig graden.",solution:"Il fait chaud : il fait trente degrés."},
-  {direction:"nl-fr",prompt:"De koelbox met het water staat nog op het strand.",solution:"La glacière avec l’eau est encore sur la plage."},
+  {direction:"nl-fr",prompt:"De koelbox met het water staat nog thuis.",solution:"La glacière avec l’eau est encore à la maison."},
   {direction:"nl-fr",prompt:"We hebben vreselijke dorst.",solution:"Nous avons terriblement soif."},
   {direction:"nl-fr",prompt:"Wat een hitte!",solution:"Quelle chaleur !"},
   {direction:"nl-fr",prompt:"Hij is nog thuis.",solution:"Il est encore à la maison."},
