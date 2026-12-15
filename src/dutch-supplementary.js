@@ -365,6 +365,7 @@ export const dutchSupplementaryLessons = [
   ['Thomas','Oké, leuk!','o-kee, leuk','D’accord, chouette !']
  ],grammar:[
   ['Prononciation : voyelles brèves et longues','man / maan ; bed / beet','Une voyelle suivie d’une consonne dans une syllabe fermée est généralement brève ; dans une syllabe ouverte, elle est souvent longue.'],
+  ['Orthographe des voyelles','man → mannen ; maan → manen','Pour conserver le son bref, on double généralement la consonne quand on ajoute une terminaison. Pour conserver une voyelle longue dans une syllabe fermée, on adapte le nombre de voyelles.'],
   ['Articles définis : de et het','de taxi ; het studentenhuis','De accompagne les noms de genre commun ; het accompagne les noms neutres. Le genre se mémorise avec chaque nom.'],
   ['Article indéfini : een','een koffie','Een est l’article indéfini pour les trois genres.'],
   ['Présent régulier','ik woon ; jij woont ; wij wonen','Pour la première personne, on retire -en de l’infinitif. Avec jij/je, on ajoute généralement -t ; au pluriel, on garde l’infinitif.'],
@@ -408,7 +409,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Wil je; wilt u?",
     solution: "Veux-tu ? ; voulez-vous ?"
   }
-],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur l’orthographe, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
+],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
   ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
