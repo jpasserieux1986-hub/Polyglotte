@@ -17,7 +17,18 @@ export const dutchSupplementaryLessons = [
   ['Employer hoor','Ja hoor.','Hoor renforce la réponse et lui donne un ton naturel et rassurant.']
  ],vocabulary:[
   ['dag','dakh','salut ; bonjour','salutation'],['hoi','hoï','salut','salutation'],['alles','al-les','tout','pronom'],['goed','khout','bien','adjectif/adverbe'],['prima','pri-ma','très bien, parfait','adjectif'],['en','èn','et','conjonction'],['met','met','avec','préposition'],['jou','yaou','toi','pronom'],['ook','ook','aussi','adverbe'],['hoor','hoor','particule de renforcement','particule']
- ],exercises:[],notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
+ ],exercises:[
+  {direction:'nl-fr',prompt:'Hoi Ingrid.',solution:'Salut Ingrid.'},
+  {direction:'nl-fr',prompt:'Dag.',solution:'Salut.'},
+  {direction:'nl-fr',prompt:'Alles goed met Luuk?',solution:'Tout va bien avec Luuk ?'},
+  {direction:'nl-fr',prompt:'Alles prima.',solution:'Tout va très bien.'},
+  {direction:'nl-fr',prompt:'Ja Thomas.',solution:'Oui Thomas.'},
+  {direction:'fr-nl',prompt:'Complète : « Salut Tim. » — ___ Tim.',solution:'Hoi Tim.'},
+  {direction:'fr-nl',prompt:'Complète : « Parfait. » — ___.',solution:'Prima.'},
+  {direction:'fr-nl',prompt:'Complète : « Ça va ? » — Alles ___?',solution:'Alles goed?'},
+  {direction:'fr-nl',prompt:'Complète : « Et toi ? » — ___ jou ook?',solution:'En met jou ook?'},
+  {direction:'fr-nl',prompt:'Complète : « Mais bien sûr. » — Ja ___.',solution:'Ja hoor.'}
+ ],notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
  {id:'nl-les-2',level:'A1',title:'Dans un café',subtitle:'Commander poliment',dialogue:[
   ['Client','Mag ik ’t bestellen?','mak ik et bestèl-len','Puis-je commander ?'],
   ['Serveur','Ja, zegt u het maar.','ya, zèkht u et maar','Oui, je vous écoute (dites-moi).'],
@@ -410,7 +421,7 @@ export const dutchSupplementaryLessons = [
   }
 ],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
-  ['Julia','Je mag drie keer raden!','ye makh tvee keer raa-den','Tu as deux chances de deviner !'],
+  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
   ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
@@ -440,7 +451,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-9',level:'A1',title:'À la plage',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
   ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Eh bien, qu’est-ce qu’il fait chaud, hein ?'],
-  ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait certainement trente degrés.'],
+  ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait largement trente degrés.'],
   ['Julia','Hebben jullie geen dorst?','heb-ben yu-lie khéén dorst','Vous n’avez pas soif ?'],
   ['Thomas','Jawel, we hebben vreselijke dorst.','ya-vel, ve heb-ben vre-se-lik-ke dorst','Si, nous avons une soif terrible.'],
   ['Julia','Waar is de koelbox met het water?','vaar is de koul-boks met et vaa-ter','Où est la glacière avec l’eau ?'],
@@ -468,7 +479,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-10',level:'A1',title:'Chez le marchand de légumes',subtitle:'Acheter des fruits et demander leur qualité',dialogue:[
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
-  ['Marchand','Heeft u bananen?','heeft u ba-naa-nen','Avez-vous des bananes ?'],
+  ['Cliente','Heeft u bananen?','heeft u ba-naa-nen','Avez-vous des bananes ?'],
   ['Marchand','Nee mevrouw, de bananen zijn op.','nay me-vraou, de ba-naa-nen zayn op','Non madame, les bananes sont épuisées.'],
   ['Cliente','Geeft u dan maar een kilo pruimen.','kheeft u dan maar eun kie-lo pruymen','Alors donnez-moi un kilo de prunes.'],
   ['Cliente','En zijn de aardbeien lekker?','èn zayn de aard-bay-en lek-ker','Et les fraises, sont-elles bonnes ?'],
