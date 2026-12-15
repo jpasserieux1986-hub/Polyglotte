@@ -97,7 +97,7 @@ export const supplementaryLessons = [
 
  {id:'conjugaison-recit',level:'A2-B1',title:'Le futur — organiser une journée et des rendez-vous',dialogue:[
  ['Zahra','فوقاش غادي ينوض غدا؟','fuqāš ġādi ynūḍ ġdda?','À quelle heure se lèvera-t-il demain ?'],
- ['Chad','غادي يفيق مع السبعة د الصباح.','ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.','Il se réveillera à sept heures du matin.'],
+ ['Chad','غادي ينوض مع السبعة د الصباح.','ġādi ynūḍ mʿa s-sbʿa d ṣ-ṣbāḥ.','Il se lèvera à sept heures du matin.'],
  ['Zahra','شنو غادي يدير من بعد؟','šnu ġādi ydir mn bʿd?','Qu’est-ce qu’il fera après ?'],
  ['Chad','غادي يفطر ويخرج.','ġādi yefṭer u yxrej.','Il prendra le petit-déjeuner et sortira.'],
  ['Zahra','فين غادي يمشي من بعد؟','fīn ġādi ymši mn bʿd?','Où ira-t-il ensuite ?'],
@@ -352,7 +352,7 @@ export const supplementaryExercises = {
 
  'conjugaison-recit': [
   {fr:'À quelle heure se lèvera-t-il demain ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',note:'Le français du document source disait « À quelle heure s’est-il levé hier ? », alors que la consigne et le darija indiquent le futur et demain. J’ai harmonisé la traduction française avec l’exercice.'},
-  {fr:'Il se réveillera à 7 h 00.',darija:'غادي يفيق مع السبعة د الصباح.',latin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.'},
+  {fr:'Il se lèvera à 7 h 00.',darija:'غادي ينوض مع السبعة د الصباح.',latin:'ġādi ynūḍ mʿa s-sbʿa d ṣ-ṣbāḥ.'},
   {fr:'Il prendra le petit-déjeuner et sortira.',darija:'غادي يفطر ويخرج.',latin:'ġādi yefṭer u yxrej.'},
   {fr:'Il ira à mon travail à midi.',darija:'غادي يمشي للخدمة ديالي ف التناش.',latin:'ġādi ymši l-xdma dyāli f t-nāš.'},
   {fr:'Il déjeunera avec mon ami Tom au restaurant As-Salam.',darija:'غادي يتغدى مع صاحبي طوم ف مطعم السلام.',latin:'ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.'},
