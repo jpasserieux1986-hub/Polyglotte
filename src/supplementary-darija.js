@@ -412,7 +412,7 @@ export const supplementaryExercises = {
   {fr:'Les bénévoles sont allés au marché. (Remplace « au marché » par un pronom.)',darija:'المتطوعين مشاو ليه.',latin:'l-mutaṭawwiʿīn mšāw lih.'},
   {fr:'Latifa a emmené les enfants à l’école. (Remplace « les enfants » et « l’école » par des pronoms.)',darija:'لطيفة دّاتهم ليها.',latin:'Latifa ddāthum līha.'},
   {fr:'As-tu oublié la montre à la maison ? (Remplace « la montre » par un pronom.)',darija:'واش نسيتيها فالدار؟',latin:'weš nsītīha f-d-dār?'},
-  {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاهم ليها.',latin:'Greg ʿṭāhum līha.'},
+  {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاه ليها.',latin:'Greg ʿṭāh līha.'},
   {fr:'Les enfants ont voyagé avec leurs amis. (Remplace « leurs amis » par un pronom.)',darija:'الدراري سافرو معاهم.',latin:'d-drāri sāfru mʿāhum.'},
   {fr:'Sara ne mange pas de viande. (Remplace « de viande » par un pronom.)',darija:'سارة ما كتاكلوْش.',latin:'Sara ma-katākulūš.'},
   {fr:'Dis bonjour aux propriétaires de la maison. (Remplace « aux propriétaires de la maison » par un pronom.)',darija:'سلّم عليهم.',latin:'sellem ʿlihum.'},
