@@ -268,7 +268,7 @@ export const supplementaryLessons = [
  ['Patient','كنحس براسي ضعيف وكنقطع النفس.','kan-ḥess b-rāsi ḍʿīf u kan-qṭaʿ n-neffās.','Je me sens faible et j’ai du mal à respirer.'],
  ['Médecin','خاصنا ندخلوك للسبيطار، الحالة ديالك كتحتاج المراقبة. ولكن دابا ما كايناش بلاصة، غادي تبقى شوية هنا فالمستعجلات.','xāṣṣna n-dexlūk l-sbīṭār, l-ḥāla dyālek kat-ḥtāj l-morāqaba. wālākīn dāba ma-kāynāš blāṣa, ġādi tbqā šwiya hna f-l-mostaʿjalāt.','Nous devons vous hospitaliser : votre état nécessite une surveillance. Mais pour le moment, il n’y a pas de lit disponible ; vous allez rester aux urgences.'],
  ['Patient','واش غادي نحتاج عملية؟','wāš ġādi n-ḥtāj ʿamaliyya?','Est-ce que je vais devoir être opéré ?'],
- ['Médecin','لا، ما غاديش نحتاج عملية. تقدر تاكل وتشرب.','lā, ma-ġādi n-ḥtājš ʿamaliyya. tqder t-ākul u t-šreb.','Non, vous n’aurez pas besoin d’opération. Vous pourrez manger et boire.'],
+ ['Médecin','لا، ما غاديش تحتاج لعملية. تقدر تاكل وتشرب.','lā, ma-ġādiš t-ḥtāj l-ʿamaliyya. tqder t-ākul u t-šreb.','Non, vous n’aurez pas besoin d’opération. Vous pourrez manger et boire.'],
  ['Patient','والعلاج؟','u l-ʿilāj?','Et le traitement ?'],
  ['Médecin','غادي نعطيوك أوكسيجين باش نعاونوك فالتنفّس، وغادي تبدا علاج بالمضادّات الحيوية.','ġādi n-ʿṭīw-ek oksijīn bāš n-ʿāwnūk f-t-teneffes, u ġādi tbda ʿilāj b-l-moḍāddāt l-ḥayawiyya.','Nous allons vous donner de l’oxygène pour vous aider à respirer et commencer un traitement antibiotique.'],
  ['Patient','واخّا دكتور، كنتمنّى نكون بخير.','wāxxā docteur, kan-temennā n-kūn b-xīr.','D’accord docteur, j’espère aller mieux.'],
@@ -561,7 +561,7 @@ export const supplementaryQuestionAnswers = {
  'metiers': [
  {fr:'Que fait le médecin ?',darija:'شنو كيدير الطبيب؟',latin:'šnu kay-dīr ṭ-ṭbīb?',answerDarija:'كيعالج الناس المرضى.',answerLatin:'kay-ʿāleǧ n-nās l-mṛāḍa.',answerFr:'Il soigne les personnes malades.'},
  {fr:'Qui aide le médecin et donne les médicaments ?',darija:'شكون كيعون الطبيب وكيعطي الدوا؟',latin:'škūn kay-ʿāwen ṭ-ṭbīb u kay-ʿṭi d-dwā?',answerDarija:'الممرّض.',answerLatin:'l-mmerreḍ.',answerFr:'L’infirmier.'},
- {fr:'Qui enseigne aux enfants ?',darija:'شكون كيقري الدراري؟',latin:'škūn kay-qerri d-drāri?',answerDarija:'المعلّم.',answerLatin:'l-mʿellem.',answerFr:'L’instituteur.'},
+ {fr:'Qui enseigne aux enfants ?',darija:'شكون كيقري الدراري؟',latin:'škūn kay-qra d-drāri?',answerDarija:'المعلّم.',answerLatin:'l-mʿellem.',answerFr:'L’instituteur.'},
  {fr:'Qui défend les gens au tribunal ?',darija:'شكون كيدافع على الناس فالمحكمة؟',latin:'škūn kay-dāfeʿ ʿla n-nās f-l-maḥkama?',answerDarija:'المحامي.',answerLatin:'l-mḥāmi.',answerFr:'L’avocat.'},
  {fr:'Qui soigne les animaux ?',darija:'شكون كيعالج الحيوانات؟',latin:'škūn kay-ʿāleǧ l-ḥaywānāt?',answerDarija:'البيطري.',answerLatin:'l-bayṭāri.',answerFr:'Le vétérinaire.'},
  {fr:'Qui construit et développe des projets ?',darija:'شكون كيبني وكيطوّر المشاريع؟',latin:'škūn kay-bni u kay-ṭawwer l-mašārīʿ?',answerDarija:'المهندس.',answerLatin:'l-mhandes.',answerFr:'L’ingénieur.'},
