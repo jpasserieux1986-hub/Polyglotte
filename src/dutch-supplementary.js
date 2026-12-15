@@ -426,56 +426,16 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['raden','raa-den','deviner','verbe'],['drie keer','drie keer','trois fois','expression'],['verliefd','ver-lieft','amoureux / amoureuse','adjectif'],['precies','pre-sies','exactement','adverbe'],['maar','maar','mais','conjonction'],['weten','vee-ten','savoir','verbe'],['gelukkig','khe-luk-kikh','heureux','adjectif'],['groot','khroot','grand','adjectif'],['blond','blond','blond','adjectif'],['sterk','sterk','fort','adjectif'],['lief','lief','gentil, adorable','adjectif'],['heten','hee-ten','s’appeler','verbe']
  ],exercises:[
-  {
-    direction: "nl-fr",
-    prompt: "Martin is verliefd.",
-    solution: "Martin est amoureux."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Je mag drie keer raden.",
-    solution: "Tu as trois chances de deviner."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Hoe heet hij precies?",
-    solution: "Comment s’appelle-t-il exactement ?"
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Wie is groot, blond en sterk?",
-    solution: "Qui est grand, blond et fort ?"
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Hoe weet jij dat nou?",
-    solution: "Comment sais-tu cela, toi ?"
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Tu es amoureux. » — Je bent ___.",
-    solution: "Je bent verliefd."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Je reste simplement à la maison. » — Ik blijf gewoon ___.",
-    solution: "Ik blijf gewoon thuis."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Comment s’appelle-t-il ? » — Hoe ___ hij?",
-    solution: "Hoe heet hij?"
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Il est très fort. » — Hij is erg ___.",
-    solution: "Hij is erg sterk."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « D’où viens-tu ? » — Waar kom je ___?",
-    solution: "Waar kom je vandaan?"
-  }
+  {direction:"nl-fr",prompt:"Martin is verliefd.",solution:"Martin est amoureux."},
+  {direction:"nl-fr",prompt:"Je mag twee keer raden.",solution:"Tu as deux chances de deviner."},
+  {direction:"nl-fr",prompt:"Hoe heet hij precies?",solution:"Comment s’appelle-t-il exactement ?"},
+  {direction:"nl-fr",prompt:"Wie is groot, blond en sterk?",solution:"Qui est grand, blond et fort ?"},
+  {direction:"nl-fr",prompt:"Hoe weet jij dat?",solution:"Comment sais-tu cela ?"},
+  {direction:"fr-nl",prompt:"La chambre au quatrième étage est grande. — De kamer op de ___ verdieping is groot.",solution:"De kamer op de vierde verdieping is groot."},
+  {direction:"fr-nl",prompt:"Veux-tu faire du vélo ou rester à la maison ? — Wil je gaan fietsen of ___?",solution:"Wil je gaan fietsen of thuisblijven?"},
+  {direction:"fr-nl",prompt:"Comment puis-je commander un café ? — ___ kan ik een koffie bestellen?",solution:"Hoe kan ik een koffie bestellen?"},
+  {direction:"fr-nl",prompt:"Thomas est très fort. — Thomas is ___ sterk.",solution:"Thomas is erg sterk."},
+  {direction:"fr-nl",prompt:"Madame, d’où venez-vous ? — Mevrouw, waar komt u ___?",solution:"Mevrouw, waar komt u vandaan?"}
 ],notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
@@ -564,55 +524,15 @@ export const dutchSupplementaryLessons = [
  ],vocabulary:[
   ['aan de beurt','aan de beurt','être son tour','expression'],['hebben','heb-ben','avoir','verbe'],['banaan','ba-naan','banane','nom'],['op zijn','op zayn','être épuisé, ne plus être disponible','expression'],['aardbei','aard-bay','fraise','nom'],['lekker','lek-ker','bon, délicieux','adjectif'],['heerlijk','heer-lik','délicieux','adjectif'],['duur','duur','cher','adjectif'],['nemen','nee-men','prendre','verbe'],['die','die','celui/celle(s)-ci ; les','pronom démonstratif'],['niet','niet','ne… pas','adverbe de négation'],['mevrouw','me-vraou','madame','nom']
  ],exercises:[
-  {
-    direction: "nl-fr",
-    prompt: "Geeft u dan maar een kilo bananen.",
-    solution: "Donnez-moi alors un kilo de bananes."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Zijn de pruimen lekker?",
-    solution: "Les prunes sont-elles bonnes ?"
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Wie is er aan de beurt?",
-    solution: "C’est à qui le tour ?"
-  },
-  {
-    direction: "nl-fr",
-    prompt: "De aardbeien zijn heerlijk en niet duur.",
-    solution: "Les fraises sont délicieuses et ne sont pas chères."
-  },
-  {
-    direction: "nl-fr",
-    prompt: "Zegt u het maar.",
-    solution: "Je vous écoute ; dites-moi."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Les prunes et les fraises sont délicieuses. » — De pruimen ___ de aardbeien zijn heerlijk.",
-    solution: "De pruimen en de aardbeien zijn heerlijk."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Je prends aussi un kilo de bananes. » — Ik ___ ook een kilo bananen.",
-    solution: "Ik neem ook een kilo bananen."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Veux-tu faire des courses chez le marchand de légumes ? » — Wil je boodschappen gaan doen bij de ___?",
-    solution: "Wil je boodschappen gaan doen bij de groenteman?"
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Je peux rester à la maison aujourd’hui. » — Ik ___ vandaag thuisblijven.",
-    solution: "Ik kan vandaag thuisblijven."
-  },
-  {
-    direction: "fr-nl",
-    prompt: "Complète : « Il est très grand et il s’appelle Erik. » — ___ is erg groot en ___ Erik.",
-    solution: "Hij is erg groot en heet Erik."
-  }
+  {direction:"nl-fr",prompt:"Geeft u dan maar een kilo bananen.",solution:"Alors donnez-moi un kilo de bananes."},
+  {direction:"nl-fr",prompt:"Zijn de pruimen lekker?",solution:"Les prunes sont-elles bonnes ?"},
+  {direction:"nl-fr",prompt:"Wie is er aan de beurt?",solution:"C’est à qui le tour ?"},
+  {direction:"nl-fr",prompt:"De aardbeien zijn heerlijk en niet duur.",solution:"Les fraises sont délicieuses et ne sont pas chères."},
+  {direction:"nl-fr",prompt:"Zegt u het maar.",solution:"Je vous écoute ; dites-moi."},
+  {direction:"fr-nl",prompt:"Les prunes et les fraises sont délicieuses. — De pruimen ___ de aardbeien zijn heerlijk.",solution:"De pruimen en de aardbeien zijn heerlijk."},
+  {direction:"fr-nl",prompt:"Je prends aussi un kilo de bananes. — Ik ___ ook een kilo bananen.",solution:"Ik neem ook een kilo bananen."},
+  {direction:"fr-nl",prompt:"Veux-tu faire des courses chez le marchand de légumes ? — Wil je boodschappen gaan doen bij de ___?",solution:"Wil je boodschappen gaan doen bij de groenteman?"},
+  {direction:"fr-nl",prompt:"Je peux rester à la maison aujourd’hui. — Ik ___ vandaag thuisblijven.",solution:"Ik kan vandaag thuisblijven."},
+  {direction:"fr-nl",prompt:"Il est très grand et il s’appelle Erik. — ___ is erg groot en ___ Erik.",solution:"Hij is erg groot en heet Erik."}
 ],notes:['Le pluriel de banaan est bananen ; celui de pruim est pruimen. Le démonstratif die peut remplacer le nom pour éviter une répétition.']}
 ];
