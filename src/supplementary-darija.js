@@ -136,7 +136,7 @@ export const supplementaryLessons = [
  ['Exemple 10','جيري كيخاف من طوم.','Jerry kay-xāf mn Tom.','Jerry a peur de Tom.']
  ],questions:[]},
  {id:'conjugaison-conditionnel',level:'A2-B1',title:'Conjugaison — la condition et ses conséquences',dialogue:[
- ['Exemple 1','إلا طلبو منك الفلوس، مشي معاهم للبنكة.','ila ṭlbu mnnek l-flūs, mši mʿāhum l-l-banka.','S’ils te demandent de l’argent, va avec eux à la banque.'],
+ ['Exemple 1','إلا طلبو منك الفلوس، مشي معاهم للبنكة.','ila ṭlbu mnnek l-flūs, mši mʿāhum l-banka.','S’ils te demandent de l’argent, va avec eux à la banque.'],
  ['Exemple 2','إلا سافرت، غادي نجيب كادو.','ila sāfert, ghādi njīb kado.','Si je voyage, j’apporterai un cadeau.'],
  ['Exemple 3','إلا ما لقيتيهمش فالدار، عيّط ليا.','ila ma-lqītīhum-š f-d-dār, ʿiyyṭ līya.','Si tu ne les trouves pas à la maison, appelle-moi.'],
  ['Exemple 4','إلا خسرت، ما يمكنش ليا نصيفط ليها الفلوس.','ila xsert, ma-yemken-š līya nṣīft līha l-flūs.','Si je perds, je ne pourrai pas lui envoyer l’argent.'],
