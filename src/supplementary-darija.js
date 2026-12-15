@@ -349,7 +349,7 @@ export const supplementaryExercises = {
   {fr:'Quand je suis rentré, j’ai joué aux cartes et regardé la télévision.',darija:'ملي رجعت، لعبت الكارطة وتفرجت فالتلفزة.',latin:'mlli rjeʿt, lʿebt l-kārṭa u tferrjt f-t-tilfaza.'},
   {fr:'Après ça, je suis entré dans ma chambre et je me suis endormi.',darija:'من بعد دخلت للبيت ديالي ونعست.',latin:'mn bʿd dkhelt l-l-bīt dyāli u nʿest.'},
   {fr:'Dimanche dernier, j’ai aidé ma sœur dans la cuisine : j’ai lavé la vaisselle et préparé le déjeuner.',darija:'الحد اللي فات، عاونت ختي فالكوزينة: غسلت الماعن وطيبت الغدا.',latin:'l-ḥedd lli fāt, ʿāwnt xti f-l-kūzina: ġselt l-māʿen u ṭyebt l-ġda.'},
-  {fr:'La semaine dernière, mes amis et moi avons nagé à la piscine.',darija:'السيمانة اللي فاتت، أنا وصحابي عامو فالبسين.',latin:'s-sīmāna lli fātet, ana u ṣḥābi ʿāmu f-l-pisīn.'},
+  {fr:'La semaine dernière, mes amis et moi avons nagé à la piscine.',darija:'السيمانة اللي فاتت، أنا وصحابي عمنا فالبسين.',latin:'s-sīmāna lli fātet, ana u ṣḥābi ʿemna f-l-pisīn.'},
   {fr:'Sara a vécu en Amérique pendant deux ans.',darija:'سارة عاشت فمريكان عامين.',latin:'Sara ʿāšet f-Mīrikān ʿāmīn.'},
   {fr:'Le samedi après-midi, mes amies et moi étions au hammam.',darija:'نهار السبت فالعشية، أنا وصحاباتي كنا فالحمام.',latin:'nhār s-sbt f-l-ʿšiya, ana u ṣḥābāti konna f-l-ḥammām.'},
   {fr:'Quand nous sommes sorties, nous sommes passées au café.',darija:'ملي خرجنا، دازنا للقهوة.',latin:'mlli xrejna, dāzna l-l-qhwa.'},
