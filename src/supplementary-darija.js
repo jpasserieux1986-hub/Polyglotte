@@ -375,7 +375,7 @@ export const supplementaryExercises = {
   {fr:'Puis il a pris le bus et il est rentré à la maison.',darija:'من بعد شد الطوبيس ورجع للدار.',latin:'mn bʿd šedd ṭ-ṭubīs u rjeʿ l-d-dār.'},
   {fr:'J’ai lu ce journal hier matin.',darija:'قريت ديك الجريدة البارح فالصباح.',latin:'qrit dik l-jarīda l-bāreḥ f-ṣ-ṣbāḥ.'},
   {fr:'Ils ont oublié leurs clés à la maison.',darija:'نساو الساروت ديالهم فالدار.',latin:'nsāw s-srūt dyālhom f-d-dār.'},
-  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'زربو دوك الناس ففاس البارح.',latin:'zrbū duk n-nās f-Fās l-bāreḥ.'},
+  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'زربو دوك الناس ففاس البارح.',latin:'zrb duk n-nās f-Fās l-bāreḥ.'},
   {fr:'Ils ont emmené leur fils avec eux au cinéma.',darija:'داو ولدهم معاهم للسينما.',latin:'ddāw wldhom mʿāhum l-s-sīnima.'},
   {fr:'Nous avons arrêté un voleur dans la rue.',darija:'وقفنا شفار فالزنقة.',latin:'wqefna šeffār f-z-znqa.'},
   {fr:'Papa a aidé ton frère pour les calculs.',darija:'با عاون خوك فالحساب.',latin:'bba ʿāwen xūk f-l-ḥsāb.'}
