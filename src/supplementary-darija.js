@@ -348,7 +348,7 @@ export const supplementaryExercises = {
   {fr:'Ensuite, nous sommes sortis.',darija:'من بعد خرجنا.',latin:'mn bʿd xrejna.'},
   {fr:'Quand je suis rentré, j’ai joué aux cartes et regardé la télévision.',darija:'ملي رجعت، لعبت الكارطة وتفرجت فالتلفزة.',latin:'mlli rjeʿt, lʿebt l-kārṭa u tferrjt f-t-tilfaza.'},
   {fr:'Après ça, je suis entré dans ma chambre et je me suis endormi.',darija:'من بعد دخلت للبيت ديالي ونعست.',latin:'mn bʿd dkhelt l-l-bīt dyāli u nʿest.'},
-  {fr:'Dimanche dernier, j’ai aidé ma sœur dans la cuisine : j’ai lavé la vaisselle et préparé le déjeuner.',darija:'الحد اللي فات، عاونت ختي فالكوزينة: غسلت الماعن وطيبت الغدا.',latin:'l-ḥedd lli fāt, ʿāwnt xti f-l-kūzina: ġselt l-māʿen u ṭīb(t) l-ġda.'},
+  {fr:'Dimanche dernier, j’ai aidé ma sœur dans la cuisine : j’ai lavé la vaisselle et préparé le déjeuner.',darija:'الحد اللي فات، عاونت ختي فالكوزينة: غسلت الماعن وطيبت الغدا.',latin:'l-ḥedd lli fāt, ʿāwnt xti f-l-kūzina: ġselt l-māʿen u ṭyebt l-ġda.'},
   {fr:'La semaine dernière, mes amis et moi avons nagé à la piscine.',darija:'السيمانة اللي فاتت، أنا وصحابي عامو فالبسين.',latin:'s-sīmāna lli fātet, ana u ṣḥābi ʿāmu f-l-pisīn.'},
   {fr:'Sara a vécu en Amérique pendant deux ans.',darija:'سارة عاشت فمريكان عامين.',latin:'Sara ʿāšet f-Mīrikān ʿāmīn.'},
   {fr:'Le samedi après-midi, mes amies et moi étions au hammam.',darija:'نهار السبت فالعشية، أنا وصحاباتي كنا فالحمام.',latin:'nhār s-sbt f-l-ʿšiya, ana u ṣḥābāti konna f-l-ḥammām.'},
@@ -375,7 +375,7 @@ export const supplementaryExercises = {
   {fr:'Puis il a pris le bus et il est rentré à la maison.',darija:'من بعد شد الطوبيس ورجع للدار.',latin:'mn bʿd šedd ṭ-ṭubīs u rjeʿ l-d-dār.'},
   {fr:'J’ai lu ce journal hier matin.',darija:'قريت ديك الجريدة البارح فالصباح.',latin:'qrit dik l-jarīda l-bāreḥ f-ṣ-ṣbāḥ.'},
   {fr:'Ils ont oublié leurs clés à la maison.',darija:'نساو الساروت ديالهم فالدار.',latin:'nsāw s-srūt dyālhom f-d-dār.'},
-  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'زربو دوك الناس ففاس البارح.',latin:'zrb duk n-nās f-Fās l-bāreḥ.'},
+  {fr:'Ces gens se sont dépêchés à Fès hier.',darija:'زربو دوك الناس ففاس البارح.',latin:'zrbū duk n-nās f-Fās l-bāreḥ.'},
   {fr:'Ils ont emmené leur fils avec eux au cinéma.',darija:'داو ولدهم معاهم للسينما.',latin:'ddāw wldhom mʿāhum l-s-sīnima.'},
   {fr:'Nous avons arrêté un voleur dans la rue.',darija:'وقفنا شفار فالزنقة.',latin:'wqefna šeffār f-z-znqa.'},
   {fr:'Papa a aidé ton frère pour les calculs.',darija:'با عاون خوك فالحساب.',latin:'bba ʿāwen xūk f-l-ḥsāb.'}
@@ -384,12 +384,12 @@ export const supplementaryExercises = {
   {fr:'Tony a bu le lait. (Remplace « le lait » par un pronom.)',darija:'طوني شربو.',latin:'Tony šrbo.'},
   {fr:'Ahmed a acheté une voiture. (Remplace « une voiture » par un pronom.)',darija:'أحمد شراها.',latin:'Ahmed šrāha.'},
   {fr:'Les bénévoles sont allés au marché. (Remplace « au marché » par un pronom.)',darija:'المتطوعين مشاو ليه.',latin:'l-mutaṭawwiʿīn mšāw lih.'},
-  {fr:'Latifa a emmené les enfants à l’école. (Remplace « les enfants » et « à l’école » par des pronoms.)',darija:'لطيفة دّاتهم لتمّا.',latin:'Latifa ddāthum l-tmma.'},
+  {fr:'Latifa a emmené les enfants à l’école. (Remplace « les enfants » et « l’école » par des pronoms.)',darija:'لطيفة دّاتهم ليها.',latin:'Latifa ddāthum līha.'},
   {fr:'As-tu oublié la montre à la maison ? (Remplace « la montre » par un pronom.)',darija:'واش نسيتيها فالدار؟',latin:'weš nsītīha f-d-dār?'},
   {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاهم ليها.',latin:'Greg ʿṭāhum līha.'},
   {fr:'Les enfants ont voyagé avec leurs amis. (Remplace « leurs amis » par un pronom.)',darija:'الدراري سافرو معاهم.',latin:'d-drāri sāfru mʿāhum.'},
   {fr:'Sara ne mange pas de viande. (Remplace « de viande » par un pronom.)',darija:'سارة ما كتاكلوْش.',latin:'Sara ma-katākulūš.'},
-  {fr:'Dis bonjour aux habitants de la maison. (Remplace « aux habitants de la maison » par un pronom.)',darija:'سلّم عليهم.',latin:'sellem ʿlihum.'},
+  {fr:'Dis bonjour aux propriétaires de la maison. (Remplace « aux propriétaires de la maison » par un pronom.)',darija:'سلّم عليهم.',latin:'sellem ʿlihum.'},
   {fr:'Jerry a peur de Tom. (Remplace « de Tom » par un pronom.)',darija:'جيري كيخاف منّو.',latin:'Jerry kay-xāf mnnu.'}
  ],
  'conjugaison-conditionnel': [
