@@ -22,7 +22,6 @@ export const languages = [
 ];
 export const resources = [
  {label:'I Love Languages',url:'https://ilovelanguages.org/'},
- {label:'50study · Speak',url:'https://50study.com/app/speak.html'}
 ];
 export const darijaResources = [
  {label:'Learn Moroccan – Traducteur',url:'https://www.learnmoroccan.com/fr/translator'}
