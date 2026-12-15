@@ -410,7 +410,7 @@ export const dutchSupplementaryLessons = [
   }
 ],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
-  ['Julia','Je mag twee keer raden!','ye makh tvee keer raa-den','Tu as deux chances de deviner !'],
+  ['Julia','Je mag drie keer raden!','ye makh tvee keer raa-den','Tu as deux chances de deviner !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
   ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
@@ -418,7 +418,7 @@ export const dutchSupplementaryLessons = [
   ['Thomas','Maar hoe heet hij?','maar hou heet hey','Mais comment s’appelle-t-il ?'],
   ['Julia','O, hij heet Martin.','o, hey heet mar-tin','Oh, il s’appelle Martin.']
  ],grammar:[
-  ['Le verbe modal mogen','Je mag twee keer raden.','Mogen exprime ici la permission ou la possibilité. À la deuxième personne du singulier, on emploie mag : je mag (« tu peux / tu as le droit de »).'],
+  ['Le verbe modal mogen','Je mag drie keer raden.','Mogen exprime ici la permission ou la possibilité. À la deuxième personne du singulier, on emploie mag : je mag (« tu peux / tu as le droit de »). La réplique du dialogue signifie littéralement « Tu peux deviner trois fois ! ».'],
   ['Le présent de zijn','Je bent verliefd.','Bent est la deuxième personne du singulier du verbe zijn (être).'],
   ['L’inversion dans la question','Hoe weet jij dat?','Dans une question, le verbe conjugué précède souvent le sujet.'],
   ['Les adjectifs attributs','Hij is groot, blond, sterk en lief.','Après zijn, les adjectifs attributs ne prennent pas de terminaison -e.'],
