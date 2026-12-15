@@ -412,7 +412,7 @@ export const supplementaryExercises = {
   {fr:'Les bénévoles sont allés au marché. (Remplace « au marché » par un pronom.)',darija:'المتطوعين مشاو ليه.',latin:'l-mutaṭawwiʿīn mšāw lih.'},
   {fr:'Latifa a emmené les enfants à l’école. (Remplace « les enfants » et « l’école » par des pronoms.)',darija:'لطيفة دّاتهم ليها.',latin:'Latifa ddāthum līha.'},
   {fr:'As-tu oublié la montre à la maison ? (Remplace « la montre » par un pronom.)',darija:'واش نسيتيها فالدار؟',latin:'weš nsītīha f-d-dār?'},
-  {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاه ليها.',latin:'Greg ʿṭāh līha.'},
+  {fr:'Greg a donné l’argent à Amy. (Remplace « l’argent » et « à Amy » par des pronoms.)',darija:'گريگ عطاهم ليها.',latin:'Greg ʿṭāhum līha.'},
   {fr:'Les enfants ont voyagé avec leurs amis. (Remplace « leurs amis » par un pronom.)',darija:'الدراري سافرو معاهم.',latin:'d-drāri sāfru mʿāhum.'},
   {fr:'Sara ne mange pas de viande. (Remplace « de viande » par un pronom.)',darija:'سارة ما كتاكلوْش.',latin:'Sara ma-katākulūš.'},
   {fr:'Dis bonjour aux propriétaires de la maison. (Remplace « aux propriétaires de la maison » par un pronom.)',darija:'سلّم عليهم.',latin:'sellem ʿlihum.'},
@@ -574,7 +574,7 @@ export const supplementaryQuestionAnswers = {
   {fr:'A-t-elle acheté autre chose ?',darija:'واش شرات شي حاجة خرى؟',latin:'weš šrāt ši ḥāja xra?',answerDarija:'إيه، شرات شوية د القصبور والمعدنوس.',answerLatin:'īyeh, šrāt šwiyya d l-qṣbūr u l-mʿdnūs.',answerFr:'Oui, elle a acheté un peu de coriandre et de persil.'}
  ],
  'conjugaison-recit': [
-  {fr:'À quelle heure se lèvera-t-il demain ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',answerDarija:'غادي يفيق مع السبعة د الصباح.',answerLatin:'ġādi yfiq mʿa s-sbʿa d ṣ-ṣbāḥ.',answerFr:'Il se réveillera à sept heures du matin.'},
+  {fr:'À quelle heure se lèvera-t-il demain ?',darija:'فوقاش غادي ينوض غدا؟',latin:'fuqāš ġādi ynūḍ ġdda?',answerDarija:'غادي ينوض مع السبعة د الصباح.',answerLatin:'ġādi ynūḍ mʿa s-sbʿa d ṣ-ṣbāḥ.',answerFr:'Il se lèvera à sept heures du matin.'},
   {fr:'Que fera-t-il après son réveil ?',darija:'شنو غادي يدير من بعد ما يفيق؟',latin:'šnu ġādi ydir mn bʿd ma yfiq?',answerDarija:'غادي يفطر ويخرج.',answerLatin:'ġādi yefṭer u yxrej.',answerFr:'Il prendra le petit-déjeuner et sortira.'},
   {fr:'Où ira-t-il à midi et avec qui déjeunera-t-il ?',darija:'فين غادي يمشي فالتناش ومع من غادي يتغدى؟',latin:'fīn ġādi ymši f-t-nāš u mʿa mn ġādi ytġedda?',answerDarija:'غادي يمشي للخدمة ديالي، وغادي يتغدى مع صاحبي طوم ف مطعم السلام.',answerLatin:'ġādi ymši l-xdma dyāli, u ġādi ytġedda mʿa ṣāḥbi Tom f-mṭʿem s-salām.',answerFr:'Il ira à mon travail et déjeunera avec mon ami Tom au restaurant As-Salam.'},
   {fr:'Qu’étudiera-t-il à trois heures ?',darija:'شنو غادي يقرا فالتلاتة؟',latin:'šnu ġādi yqra f-t-tlāta?',answerDarija:'غادي يقرا شوية د العربية مع الأستاذ ديالي.',answerLatin:'ġādi yqra šwiyya d l-ʿrbiya mʿa l-ostād dyāli.',answerFr:'Il étudiera un peu l’arabe avec mon professeur.'},
