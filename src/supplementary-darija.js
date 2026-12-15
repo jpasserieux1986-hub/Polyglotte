@@ -340,7 +340,7 @@ export const supplementaryExercises = {
   {fr:'Je joue au tennis jeudi à quatre heures moins le quart.',darija:'غادية نلعب التنس الخميس ف الربعة إلا ربع.',latin:'ġādya nlʿeb t-tinis l-xmīs f-r-rbʿa illa rbʿ.'},
   {fr:'Je vois le médecin vendredi à onze heures pile.',darija:'غادية نشوف الطبيب الجمعة ف الحداش نيشان.',latin:'ġādya nšūf ṭ-ṭṭbīb j-jmʿa f-l-ḥdāš nīšān.'},
   {fr:'Je fais les courses samedi à cinq heures moins cinq.',darija:'غادية نتقضى السبت ف الخمسة قل خمسة.',latin:'ġādya ntqḍḍā s-sbt f-l-xmsa ql xmsa.'},
-  {fr:'Le train que je prends part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmīn.'}
+  {fr:'Le train que je prends part dimanche à dix heures moins vingt.',darija:'التران اللي غادية نركب يخرج الأحد ف العشرة قل قسيمين.',latin:'t-trān lli ġādya nrkeb yxrej l-ḥdd f-l-ʿšra ql qsmayn.'}
  ],
  'conjugaison-passe': [
   {fr:'Tu t’es couché tôt hier ?',darija:'واش نعستي بكري البارح؟',latin:'weš nʿesti bkri l-bāreḥ?'},
