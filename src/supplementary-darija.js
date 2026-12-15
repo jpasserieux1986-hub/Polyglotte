@@ -285,6 +285,32 @@ export const supplementaryLessons = [
  ['Récit','فالعشية كتقضى، وبعض المرات كتلاقى صحابها ولا كتمشي للسيبر.','f-l-ʿšiyya kat-tqḍḍā, u bʿḍ l-merrāt kat-lāqa ṣḥābha wlla kat-mši l-s-sīber.','L’après-midi, elle fait des courses et parfois elle retrouve ses amis ou va au cybercafé.'],
  ['Récit','فالليل كتتعشى وديما كتقرا قبل ما تنعس.','f-l-līl kat-tʿešša u dīma kat-qra qbel ma t-nʿes.','Le soir, elle dîne et lit toujours avant de dormir.']
  ],questions:['Que fait Suzanne ? Est-elle touriste ?','Est-ce qu’elle travaille l’après-midi ?','Que fait-elle avant de dormir ?','Que fait-elle tous les jours ?']},
+
+ {id:'kati-harcelement',level:'A2-B1',title:'Kati — réagir face au harcèlement dans la rue',dialogue:[
+  ['Récit','ملي كانت كاتي خارجة من دار الشباب، كان واحد مول الطوموبيل واقف فالجنب ديال الطريق.','mlli kānat Kati xārja mn dār š-šbāb, kān wāḥed mūl ṭ-ṭūmūbīl wāqef f-j-jneb dyāl ṭ-ṭrīq.','Quand Kati sortait de la maison des jeunes, un automobiliste était garé sur le côté de la route.'],
+  ['Récit','منين وصلات كاتي حداه، قال ليها: «طلعي أ الغزالة، نوّصلك».','mnīn wṣlāt Kati ḥdāh, qāl līha: “ṭlʿi a l-ġzāla, n-wṣṣlek”.','Quand Kati est arrivée à sa hauteur, il lui a dit : « Monte, ma belle, je vais te déposer. »'],
+  ['Récit','كاتي گالت ليه: «سير فحالك. واش بغيتي شي واحد يتبع ختك؟»','Kati qālet līh: “sīr f-ḥālek. wāš bġīti ši wāḥed y-tbʿ xttek?”','Kati lui a répondu : « Occupe-toi de tes affaires. Tu voudrais que quelqu’un fasse ça à ta sœur ? »'],
+  ['Récit','بقات كاتي غادية وبقى مول الطوموبيل تابعها.','bqāt Kati ġādya u bqā mūl ṭ-ṭūmūbīl tābʿha.','Kati a continué son chemin et l’automobiliste l’a suivie.'],
+  ['Récit','قطعات كاتي الطريق للجهة الأخرى، حنات راسها وكملات طريقها.','qṭʿāt Kati ṭ-ṭrīq l-j-jiha l-xūra, ḥnāt rāsha u kmmelāt ṭrīqha.','Elle a traversé la route pour aller de l’autre côté, a baissé la tête et a continué son chemin.'],
+  ['Récit','نهار التاني عاود نفس الشي مع مول الطوموبيل.','nhār t-tāni ʿāwed nefs š-ši mʿa mūl ṭ-ṭūmūbīl.','Le lendemain, la même chose s’est reproduite avec l’automobiliste.'],
+  ['Récit','نهار التالت گالت كاتي لمول الطوموبيل: «إلا عاودتي تبعني غادي نبلّغ البوليس».','nhār t-tālet qālet Kati l-mūl ṭ-ṭūmūbīl: “ila ʿāwditi tbʿni, ġādi n-belleġ l-būlīs”.','Le troisième jour, Kati lui a dit : « Si tu me suis encore, je vais prévenir la police. »'],
+  ['Récit','بالفعل عاود تبعها ومشات للبوليس وبلّغات وعطاتهم رقم الطوموبيل.','b-l-fiʿl ʿāwed tbʿha u mšāt l-l-būlīs u belleġāt u ʿṭāthom reqm ṭ-ṭūmūbīl.','Il l’a effectivement suivie de nouveau. Elle est allée à la police, a porté plainte et leur a donné le numéro de la voiture.'],
+  ['Récit','البوليس شدّو مول الطوموبيل وعيّطو على كاتي.','l-būlīs šeddū mūl ṭ-ṭūmūbīl u ʿiyyṭū ʿla Kati.','La police a arrêté l’automobiliste et a appelé Kati.'],
+  ['Récit','طلب مول الطوموبيل السماحة من كاتي والتزم باش ما يبقاش يتعرّض ليها مرة أخرى.','ṭleb mūl ṭ-ṭūmūbīl s-smāḥa mn Kati u ltāzem bāš ma-ybqā-š y-tʿerreḍ līha mrra xūra.','L’homme s’est excusé auprès d’elle et s’est engagé à ne plus jamais la harceler.']
+ ],questions:['Où se trouvait Kati ?','Où était garé l’automobiliste ?','Que lui a-t-il proposé ?','Kati est-elle montée dans sa voiture ?','Qu’a fait Kati après qu’il l’a suivie de nouveau ?','Que s’est-il passé après l’intervention de la police ?']},
+ {id:'taxi-stand',level:'A2',title:'À la station de taxis — choisir un taxi sûr',dialogue:[
+  ['Le convoyeur','بالصة أقا، بالصة أقا!','blāṣa Aqqa, blāṣa Aqqa!','Une place pour Aqqa ! Une place pour Aqqa !'],
+  ['Max','أنا غادي ل أقا.','ana ġādi l-Aqqa.','Je vais à Aqqa.'],
+  ['Le convoyeur','طلع.','ṭlʿ.','Monte.'],
+  ['Max','بالّاتي، خلّيني نشوف الطاكسي بعدا. ما بغيتش نمشي فهاد الطاكسي.','bllāti, xellīni n-šūf ṭ-ṭāksi bʿda. ma-bġīt-š n-mši f-hād ṭ-ṭāksi.','Attends, laisse-moi d’abord regarder le taxi. Je ne veux pas prendre celui-ci.'],
+  ['Le convoyeur','علاش؟','ʿlāš?','Pourquoi ?'],
+  ['Max','الروايض ممسوحين والجاجة القدّامية مشقوقة.','r-rwāyeḍ mmsūḥīn u j-jāja l-qddāmiyya mšqūqa.','Les pneus sont usés et le pare-brise est fissuré.'],
+  ['Le convoyeur','غير زيد، ما تخافش، ما غادي يوقع والو.','ġīr zīd, ma-t-xāf-š, ma-ġādi y-wqʿ wālu.','Allez, avance, n’aie pas peur, il ne se passera rien.'],
+  ['Max','شوف ليا شي طاكسي مزيان عفاك.','šūf līya ši ṭāksi mzyān ʿāfāk.','Trouve-moi un bon taxi, s’il te plaît.'],
+  ['Le convoyeur','خصّك تسنّى شوية.','xṣṣek t-tsennā šwiyya.','Il faut que tu attendes un peu.'],
+  ['Max','الوقت ماشي مشكل. اللهم السلامة ولا الندامة.','l-wqt māši muškil. llāhumma s-slāma wla n-ndāma.','Le temps n’est pas un problème. Mieux vaut la sécurité que le regret.']
+ ],questions:['Où se trouve Max ?','Où veut-il aller ?','Pourquoi refuse-t-il de prendre le premier taxi ?','Que demande-t-il au convoyeur ?']}
+
 ];
 
 export const supplementaryExercises = {
@@ -475,6 +501,23 @@ export const supplementaryExercises = {
   {fr:'I. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
   {fr:'J. Je me couche généralement à 23 h.',darija:'أنا غالباً كننعس ف الحداش.',latin:'ana ġāliban kan-nʿes f-l-ḥdāš.'}
  ],
+
+  'kati-harcelement': [
+   {fr:'Occupe-toi de tes affaires.',darija:'سير فحالك.',latin:'sīr f-ḥālek.'},
+   {fr:'Ne me suis plus.',darija:'ما تعاودش تبعني.',latin:'ma-t-ʿāwd-š t-tbʿni.'},
+   {fr:'Je vais prévenir la police.',darija:'غادي نبلّغ البوليس.',latin:'ġādi n-belleġ l-būlīs.'},
+   {fr:'Elle a porté plainte.',darija:'مشات للبوليس وبلّغات.',latin:'mšāt l-l-būlīs u belleġāt.'},
+   {fr:'Elle leur a donné le numéro de la voiture.',darija:'عطاتهم رقم الطوموبيل.',latin:'ʿṭāthom reqm ṭ-ṭūmūbīl.'},
+   {fr:'Il s’est excusé auprès de Kati.',darija:'طلب السماحة من كاتي.',latin:'ṭleb s-smāḥa mn Kati.'}
+  ],
+  'taxi-stand': [
+   {fr:'Je vais à Aqqa.',darija:'أنا غادي لأقا.',latin:'ana ġādi l-Aqqa.'},
+   {fr:'Je ne veux pas prendre ce taxi.',darija:'ما بغيتش نمشي فهاد الطاكسي.',latin:'ma-bġīt-š n-mši f-hād ṭ-ṭāksi.'},
+   {fr:'Les pneus sont usés et le pare-brise est fissuré.',darija:'الروايض ممسوحين والجاجة القدّامية مشقوقة.',latin:'r-rwāyeḍ mmsūḥīn u j-jāja l-qddāmiyya mšqūqa.'},
+   {fr:'Il faut que tu attendes un peu.',darija:'خصّك تسنّى شوية.',latin:'xṣṣek t-tsennā šwiyya.'},
+   {fr:'Mieux vaut la sécurité que le regret.',darija:'اللهم السلامة ولا الندامة.',latin:'llāhumma s-slāma wla n-ndāma.'}
+  ],
+
 };
 export const supplementaryQuestionAnswers = {
  'faire-connaissance-1': [
@@ -614,6 +657,22 @@ export const supplementaryQuestionAnswers = {
   {fr:'Que fait-elle avant de dormir ?',darija:'شنو كتدير قبل ما تنعس؟',latin:'šnu kat-dīr qbel ma t-nʿes?',answerDarija:'كتتعشى وكتقرا.',answerLatin:'kat-tʿešša u kat-qra.',answerFr:'Elle dîne et elle lit.'},
   {fr:'Que fait-elle tous les jours ?',darija:'شنو كتدير كل نهار؟',latin:'šnu kat-dīr kul nhār?',answerDarija:'كتفيق بكري وكتجري، كتدوش وكتفطر، وكتخدم حتى للحادية عشرة ونص. من بعد كترجع للدار وكتوجد الماكلة وكتتغدى.',answerLatin:'kat-fīq bekri u kat-jri, kat-dūš u kat-fṭer, u kat-xdem ḥtta l-ḥādya ʿšra u nṣ. mn bʿd kat-rjeʿ l-dār u kat-wejjed l-mākla u kat-tġeddā.',answerFr:'Elle se lève tôt, court, prend une douche et son petit-déjeuner, travaille jusqu’à 11 h 30, puis rentre, prépare le repas et déjeune.'}
  ],
+
+  'kati-harcelement': [
+   {fr:'Où se trouvait Kati ?',darija:'فين كانت كاتي؟',latin:'fīn kānat Kati?',answerDarija:'كانت خارجة من دار الشباب.',answerLatin:'kānat xārja mn dār š-šbāb.',answerFr:'Elle sortait de la maison des jeunes.'},
+   {fr:'Où était garé l’automobiliste ?',darija:'فين كان مول الطوموبيل؟',latin:'fīn kān mūl ṭ-ṭūmūbīl?',answerDarija:'كان واقف فالجنب ديال الطريق.',answerLatin:'kān wāqef f-j-jneb dyāl ṭ-ṭrīq.',answerFr:'Il était garé sur le côté de la route.'},
+   {fr:'Que lui a-t-il proposé ?',darija:'شنو قال ليها؟',latin:'šnu qāl līha?',answerDarija:'قال ليها تطلع معاه وهو يوصلها.',answerLatin:'qāl līha ṭlʿ mʿāh u huwa y-wṣṣelha.',answerFr:'Il lui a proposé de monter dans sa voiture pour la déposer.'},
+   {fr:'Kati est-elle montée dans sa voiture ?',darija:'واش طلعات معاه فالطوموبيل؟',latin:'wāš ṭlʿāt mʿāh f-ṭ-ṭūmūbīl?',answerDarija:'لا، بقات غادية وقطعات الطريق للجهة الأخرى.',answerLatin:'lā, bqāt ġādya u qṭʿāt ṭ-ṭrīq l-j-jiha l-xūra.',answerFr:'Non. Elle a continué son chemin et traversé la route pour aller de l’autre côté.'},
+   {fr:'Qu’a fait Kati après qu’il l’a suivie de nouveau ?',darija:'شنو دارت كاتي ملي عاود تبعها؟',latin:'šnu dāret Kati mlli ʿāwed tbʿha?',answerDarija:'مشات للبوليس وبلّغات وعطاتهم رقم الطوموبيل.',answerLatin:'mšāt l-l-būlīs u belleġāt u ʿṭāthom reqm ṭ-ṭūmūbīl.',answerFr:'Elle est allée à la police, a porté plainte et leur a donné le numéro de la voiture.'},
+   {fr:'Que s’est-il passé après l’intervention de la police ?',darija:'شنو وقع من بعد تدخل البوليس؟',latin:'šnu wqʿ mn bʿd t-daxxol dyāl l-būlīs?',answerDarija:'البوليس شدّو مول الطوموبيل وعيّطو على كاتي، وهو طلب السماحة والتزم ما يبقاش يتعرّض ليها.',answerLatin:'l-būlīs šeddū mūl ṭ-ṭūmūbīl u ʿiyyṭū ʿla Kati, u huwa ṭleb s-smāḥa u ltāzem ma-ybqā-š y-tʿerreḍ līha.',answerFr:'La police a arrêté l’automobiliste et a appelé Kati. Il s’est excusé et a promis de ne plus la harceler.'}
+  ],
+  'taxi-stand': [
+   {fr:'Où se trouve Max ?',darija:'فين كاين ماكس؟',latin:'fīn kāyn Max?',answerDarija:'كاين فمحطة الطاكسيات.',answerLatin:'kāyn f-maḥaṭṭat ṭ-ṭāksiyāt.',answerFr:'Il se trouve à la station de taxis.'},
+   {fr:'Où veut-il aller ?',darija:'فين غادي يمشي ماكس؟',latin:'fīn ġādi ymši Max?',answerDarija:'غادي لأقا.',answerLatin:'ġādi l-Aqqa.',answerFr:'Il veut aller à Aqqa.'},
+   {fr:'Pourquoi refuse-t-il de prendre le premier taxi ?',darija:'علاش ما بغاش يمشي فداك الطاكسي؟',latin:'ʿlāš ma-bġā-š ymši f-dāk ṭ-ṭāksi?',answerDarija:'حيت الروايض ممسوحين والجاجة القدّامية مشقوقة.',answerLatin:'ḥīt r-rwāyeḍ mmsūḥīn u j-jāja l-qddāmiyya mšqūqa.',answerFr:'Parce que les pneus sont usés et que le pare-brise est fissuré.'},
+   {fr:'Que demande-t-il au convoyeur ?',darija:'شنو طلب من الكورتي؟',latin:'šnu ṭleb mn l-kūrti?',answerDarija:'طلب منو يشوف ليه شي طاكسي مزيان.',answerLatin:'ṭleb mno y-šūf līh ši ṭāksi mzyān.',answerFr:'Il lui demande de lui trouver un bon taxi.'}
+  ],
+
 };
 
 export const marketVocabulary = [
@@ -742,4 +801,14 @@ export const dayVocabulary = [
  ['l’après-midi','l-ʿšiyya','العشية'],['faire des courses','tqḍḍā','تقضى'],['parfois','bʿḍ l-merrāt','بعض المرات'],
  ['retrouver ses amis','lāqa ṣḥābo','لاقى صحابو'],['ou / ou bien','wlla','ولا'],['cybercafé','s-sīber','السيبر'],
  ['le soir / la nuit','l-līl','الليل'],['dîner','tʿešša','تعشى'],['lire','qra','قرا'],['avant de','qbel ma','قبل ما'],['dormir','nʿes','نعس']
+];
+
+export const katiVocabulary = [
+ ['harcèlement sexuel','taḥarruš jinsi','تحرّش جنسي'],['Il m’a suivi(e)','tbʿni','تبعني'],['Que veux-tu ?','šnu bġīti?','شنو بغيتي؟'],['Va-t’en / occupe-toi de tes affaires','sīr f-ḥālek','سير فحالك'],['Éloigne-toi de moi','bʿed mnni','بعّد مني'],['Lâche-moi','ṭleq mnni','طلق مني'],['Ne me touche pas','ma-t-qisni-š','ما تقيسنيش'],['Ne me suis plus','ma-t-ʿāwd-š t-tbʿni','ما تعاودش تتبعني'],['Laisse-moi tranquille / donne-moi de l’espace','ʿṭīni t-tisāʿ','عطيني التساع'],['Va-t’en, sinon tu le regretteras','sīr wlla ġādi t-ndem','سير ولا غادي تندم'],['Je vais prévenir la police','ġādi n-belleġ l-būlīs','غادي نبلّغ البوليس'],['Je vais appeler les gendarmes','ġādi n-ʿiyyṭ ʿla j-jandarmiyya','غادي نعيّط على الجدارمية'],['Respecte-toi','ḥtarem rāsk','حترم راسك'],['Il ne veut pas s’éloigner de moi','ma-bġā-š y-bʿed mnni','ما بغاش يبعد مني'],['Je t’ai dit : éloigne-toi de moi','gelt līk: bʿed mnni','گلت ليك: بعد مني'],['Je t’ai dit : va-t’en','gelt līk: sīr f-ḥālek','گلت ليك: سير فحالك']
+];
+export const taxiStandVocabulary = [
+ ['place / siège','blāṣa','بالصة'],['pneu','rwīḍa','رويضة'],['pare-brise','j-jāja','الجاجة'],['usé / lisse','mmsūḥa','ممسوحة'],['fissuré(e)','mšqūqa','مشقوقة'],['avoir peur','xāf','خاف'],['se passer / arriver','wqʿ','وقع']
+];
+export const taxiStandExpressions = [
+ ['Conduisez lentement, s’il vous plaît.','ṣūq b-š-šwiyya ʿāfāk.','صوگ بالشوية عفاك.'],['Mieux vaut la sécurité que le regret.','llāhumma s-slāma wla n-ndāma.','اللهم السلامة ولا الندامة.']
 ];
