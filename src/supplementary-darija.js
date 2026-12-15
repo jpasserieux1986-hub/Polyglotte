@@ -392,7 +392,7 @@ export const supplementaryExercises = {
   {fr:'Hier matin, Marie a rendu le livre à la bibliothèque.',darija:'البارح فالصباح، ماري ردات الكتاب للخزانة.',latin:'l-bāreḥ f-ṣ-ṣbāḥ, Mary rddāt l-ktāb l-l-xzāna.'},
   {fr:'Quand il y avait une tempête de sable, j’ai fermé les fenêtres.',darija:'ملي كان العجاج، سديت السراجم.',latin:'mlli kān l-ʿjāj, seddīt s-srājem.'},
   {fr:'Nous avons mis les vêtements dans la machine à laver.',darija:'حنا حطينا الحوايج فالماكينة ديال الصابون.',latin:'ḥna ḥṭṭīna l-ḥwāyǧ f-l-mākīna d-ṣ-ṣābūn.'},
-  {fr:'Dimanche dernier, il est resté à la maison ; il n’est pas sorti parce qu’il pleuvait.',darija:'الحد اللي فات، جلس فالدار وما خرجش علاش طاحت الشتا.',latin:'l-ḥedd lli fāt, gls f-d-dār u ma-xrejš ʿlaḥqqāš ṭāḥ š-šta.'},
+  {fr:'Dimanche dernier, il est resté à la maison ; il n’est pas sorti parce qu’il pleuvait.',darija:'الحد اللي فات، جلس فالدار وما خرجش علاحقاش طاحت الشتا.',latin:'l-ḥedd lli fāt, gls f-d-dār u ma-xrejš ʿlaḥqqāš ṭāḥ š-šta.'},
   {fr:'L’après-midi, mon ami est venu et nous sommes allés tous les deux au cybercafé.',darija:'فالعشية، صاحبي جا ومشينا للسيبر بجوج.',latin:'f-l-ʿšiya, ṣāḥbi ja u mšīna l-s-sīber bjūj.'},
   {fr:'Ensuite, il est allé au cinéma.',darija:'من بعد، مشى للسينما.',latin:'mn bʿd, mša l-s-sīnima.'},
   {fr:'Il a vu un bon film.',darija:'شاف واحد الفيلم زوين.',latin:'šāf wāḥd l-film zwīn.'},
@@ -499,7 +499,16 @@ export const supplementaryExercises = {
   {fr:'G. L’après-midi, je fais les courses ou je nettoie la maison.',darija:'فالعشية كنتقضى ولا كنخمل الدار.',latin:'f-l-ʿšiyya kan-tqḍḍā wlla kan-xemmel d-dār.'},
   {fr:'H. Nous dînons ensemble.',darija:'حنا كنتعشّاو مجموعين.',latin:'ḥna kan-tʿeššāw mjmūʿīn.'},
   {fr:'I. Les enfants se couchent à 20 h.',darija:'الدراري كينعسو ف التمنية.',latin:'d-drāri kay-nʿsu f-t-tmnya.'},
-  {fr:'J. Je me couche généralement à 23 h.',darija:'أنا غالباً كننعس ف الحداش.',latin:'ana ġāliban kan-nʿes f-l-ḥdāš.'}
+  {fr:'J. Je me couche généralement à 23 h.',darija:'أنا غالباً كننعس ف الحداش.',latin:'ana ġāliban kan-nʿes f-l-ḥdāš.'},
+  {fr:'Greg parle bien le darija.',darija:'گريگ كيتكلم الدارجة مزيان.',latin:'Greg kay-tkllm d-darija mzyan.',note:'Exercice source sur le présent habituel.'},
+  {fr:'Malika boit du lait tous les matins.',darija:'مليكة كتشرب الحليب كل صباح.',latin:'Malika kat-šrb l-ḥlib kul ṣbāḥ.'},
+  {fr:'Amina et son amie voyagent en France une fois par an.',darija:'أمينة وصاحبتها كيسافرو لفرنسا مرة فالعام.',latin:'Amina u ṣāḥbtha kay-sāfru l-Fransa mrra f-l-ʿām.'},
+  {fr:'Aïcha verse du thé.',darija:'عيشة كتكب أتاي.',latin:'Aicha kat-kbb atay.'},
+  {fr:'Je ne bois pas de café.',darija:'ما كنشربش القهوة.',latin:'ma-kan-šrb-š l-qhwa.'},
+  {fr:'Est-ce que Greg parle bien le tamazight ?',darija:'واش گريگ كيتكلم تامازيغت مزيان؟',latin:'weš Greg kay-tkllm tamaziġt mzyan?'},
+  {fr:'Est-ce que Malika boit du thé tous les matins ?',darija:'واش مليكة كتشرب أتاي كل صباح؟',latin:'weš Malika kat-šrb atay kul ṣbāḥ?'},
+  {fr:'Est-ce qu’Amina et son amie voyagent en Amérique une fois par an ?',darija:'واش أمينة وصاحبتها كيسافرو لمريكان مرة فالعام؟',latin:'weš Amina u ṣāḥbtha kay-sāfru l-Mīrikān mrra f-l-ʿām?',note:'La phrase affirmative source dit « France », mais la question dit « Amérique ». Je conserve cet écart.'},
+  {fr:'Est-ce qu’Aïcha verse de l’eau (ou la renverse) ?',darija:'واش عيشة كتكب الما؟',latin:'weš Aicha kat-kbb l-mā?',note:'La phrase affirmative précédente parle de thé, tandis que la question porte sur l’eau ; la source propose aussi « renverser ».'}
  ],
 
   'kati-harcelement': [
