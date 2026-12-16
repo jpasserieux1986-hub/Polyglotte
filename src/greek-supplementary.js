@@ -1518,5 +1518,140 @@ export const greekSupplementaryLessons = [
       "solution": "Quelques étrangers, quelques filles, quelques îles."
     }
   ]
+},
+{
+  "id": "el-les-22",
+  "sourceLessonNumber": 22,
+  "level": "A1",
+  "title": "Les îles de la mer Égée",
+  "subtitle": "Décrire un itinéraire en ferry",
+  "sourcePages": {
+    "dialogue": [
+      132
+    ],
+    "grammar": [
+      132
+    ],
+    "exercises": [
+      133
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Η Καλόνησος βρίσκεται κοντά στην τουρκική ακτή.",
+      "i-kalonissoss vriskété konda stin-tourkiki-akti",
+      "Kalonissos se trouve près de la côte turque."
+    ],
+    [
+      "",
+      "Το φέρι μποτ περνά πρώτα μπροστά από το Σούνιο.",
+      "to-feri-bot pérna prota brosta apo-to-sounio",
+      "Le ferry passe d’abord devant le cap Sounion."
+    ],
+    [
+      "",
+      "Έπειτα περνά ανάμεσα από την Εύβοια και την Άνδρο",
+      "épita pérna anamesa apo-tin-évvia ke-tin-andro",
+      "Ensuite, il passe entre l’Eubée et Andros"
+    ],
+    [
+      "",
+      "και συνεχίζει προς τη Χίο.",
+      "ke-sineÇHizi pros-ti-ÇHio",
+      "et continue vers Chios."
+    ],
+    [
+      "",
+      "Μετά από τη στάση στη Χίο, το φέρι πηγαίνει στην Καλόνησο.",
+      "meta-apo-ti-stasi-sti-ÇHio to-feri piyeni-stin-kalonisso",
+      "Après l’escale à Chios, le ferry va à Kalonissos."
+    ],
+    [
+      "",
+      "Η πρωτεύουσα της Καλόνησου ονομάζεται Λιμένας.",
+      "i-protevousa-tis-kalonissou onomazete-limenas",
+      "La capitale de Kalonissos s’appelle Liménas."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      1
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Malgré une terminaison en -ος au nominatif singulier, un certain nombre de noms géographiques grecs sont féminins : η Λέσβος, « Lesbos » ; η Χίος, « Chios » ; η Άνδρος, « Andros » ; η Κόρινθος, « Corinthe ». L’article et l’adjectif qui les accompagnent s’accordent bien au féminin."
+    },
+    {
+      "number": 3,
+      "text": "L’adverbe πρώτα, « premièrement / d’abord », est dérivé de l’adjectif πρώτος, « premier ». Souvenez-vous que les adverbes dérivés d’adjectifs sont formés sur le radical de l’adjectif et terminés en -α, comme le neutre pluriel. Il existe aussi quelques formes dérivées en -ο et d’autres terminées en -ως."
+    },
+    {
+      "number": 4,
+      "text": "Voici le radical aoriste de deux verbes de la leçon : συνεχίζω (radical présent / continu), « je continue », a pour radical aoriste συνεχίσω ; περνώ (radical présent / continu), « je passe / traverse », a pour radical aoriste περάσω."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Ο Λιμένας είναι η πρωτεύουσα της Καλόνησου.",
+      "solution": "Liménas est la capitale de Kalonissos."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Πώς ονομάζεται αυτό το νησί;",
+      "solution": "Comment s’appelle cette île ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ταξιδεύουν με το πλοίο από την Άνδρο στη Χίο.",
+      "solution": "Ils voyagent en bateau d’Andros à Chios."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Από το κατάστρωμα βλέπουμε την τουρκική ακτή.",
+      "solution": "Depuis le pont, nous voyons la côte turque."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Το πλοίο μας περνά μπροστά από τις τουρκικές ακτές.",
+      "solution": "Notre bateau passe devant les côtes turques."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Το πλοίο θα … προς τη Χίο.",
+      "translation": "Le bateau va continuer vers Chios.",
+      "solution": "Το πλοίο θα συνεχίσει προς τη Χίο."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Θα … θέσεις;",
+      "translation": "Tu vas réserver des places ?",
+      "solution": "Θα κλείσεις θέσεις;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Όχι, δεν θέλω να … θέσεις … .",
+      "translation": "Non, je ne veux pas réserver de places maintenant.",
+      "solution": "Όχι, δεν θέλω να κλείσω θέσεις τώρα."
+    }
+  ]
 }
 ];
