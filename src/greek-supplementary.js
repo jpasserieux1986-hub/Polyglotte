@@ -329,5 +329,126 @@ export const greekSupplementaryLessons = [
       "solution": "Είμαστε ήδη εδώ."
     }
   ]
+},
+{
+  "id": "el-les-13",
+  "sourceLessonNumber": 13,
+  "level": "A1",
+  "title": "La mer",
+  "subtitle": "Voyager en bateau et parler du trajet",
+  "sourcePages": {
+    "dialogue": [
+      113,
+      114
+    ],
+    "grammar": [
+      114
+    ],
+    "exercises": [
+      114
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο.",
+      "tora to-plio DHé'n-iné pÇH'a sto-limani to-éyièo",
+      "Maintenant, le bateau n’est plus dans le port, il vogue vers [la mer] Égée."
+    ],
+    [
+      "",
+      "Οι φίλοι βρίσκονται στο κατάστρωμα.",
+      "i-fili vrisko'ndé sto-katastroma",
+      "Les amis se trouvent sur le pont."
+    ],
+    [
+      "",
+      "Ταξιδεύουν μαζί με άλλους επιβάτες στην οικονομική θέση",
+      "taksiDHévo'n mazi me-alouss épivatéss stin-ikonomiki-thési",
+      "Ils voyagent (ensemble) avec d’autres passagers en classe économique"
+    ],
+    [
+      "",
+      "γιατί τα εισιτήρια είναι πιο φθηνά.",
+      "yati ta-issitirya iné pÇH'o-[THina",
+      "car les billets sont meilleur marché (plus bon marché)."
+    ],
+    [
+      "",
+      "Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.",
+      "to-taksiDHI omos DHodHéka oréss péripou",
+      "Le voyage cependant dure environ douze heures (douze heures environ)."
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [
+      6
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 6,
+      "text": "Les noms neutres en -ο prennent la terminaison -α au nominatif pluriel. Remarquez l’accord de l’adjectif φθηνά, qui prend la même terminaison : φθηνό, « bon marché » (neutre nominatif singulier), φθηνά (neutre nominatif pluriel)."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Δώδεκα επιβάτες βρίσκονται στο κατάστρωμα.",
+      "solution": "Douze passagers se trouvent sur le pont."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Οι τρεις φίλοι ταξιδεύουν με φθηνά εισιτήρια.",
+      "solution": "Les trois amis voyagent avec des billets bon marché."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Το ταξίδι δεν είναι φθηνό.",
+      "solution": "Le voyage n’est pas bon marché."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Οι φίλοι μου μένουν στην Καλόνησο.",
+      "solution": "Mes amis habitent à Kalonissos."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Δεν ταξιδεύω πια στο κατάστρωμα.",
+      "solution": "Je ne voyage plus sur le pont."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Οι επιβάτες είναι ήδη … στο κατάστρωμα.",
+      "translation": "Les passagers sont déjà sur le pont.",
+      "solution": "Οι επιβάτες είναι ήδη στο κατάστρωμα."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Πού είναι το πλοίο … την Πάτρα;",
+      "translation": "Où est le bateau pour Patras ?",
+      "solution": "Πού είναι το πλοίο για την Πάτρα;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Περιμένουμε μαζί … στο λιμάνι.",
+      "translation": "Nous attendons ensemble sur le port.",
+      "solution": "Περιμένουμε μαζί στο λιμάνι."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Ο Νίκος τρέχει … στην αποβάθρα.",
+      "translation": "Nikos court sur le quai.",
+      "solution": "Ο Νίκος τρέχει στην αποβάθρα."
+    }
+  ]
 }
 ];
