@@ -906,5 +906,179 @@ export const portugueseSupplementaryLessons = [
       "solution": "A ponte é muito pequena."
     }
   ]
+},
+{
+  "id": "pt-les-10",
+  "sourceLessonNumber": 10,
+  "level": "A1",
+  "title": "Joyeux anniversaire !",
+  "subtitle": "Parler de son anniversaire et offrir un cadeau",
+  "sourcePages": {
+    "dialogue": [
+      207
+    ],
+    "grammar": [
+      208
+    ],
+    "exercises": [
+      208,
+      209
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Muitos parabéns! Parabéns a você! Nesta data querida…",
+      "mouitou parabars a vosse nesta data kerida",
+      " (Beaucoup de) félicitations ! Joyeux anniversaire à toi, en cette journée chère…"
+    ],
+    [
+      "",
+      "Obrigada! Por favor, não cantes! Fico envergonhada.",
+      "obrigada por favor nao kantes fico envergonhada",
+      "Merci (obligée) ! S’il te plaît, ne chante pas ! Je suis gênée."
+    ],
+    [
+      "",
+      "Que surpresa! Como sabes a data do meu aniversário?",
+      "ke surpresa komo sabes a data do meu aniversario",
+      "Quelle surprise ! Comment connais-tu la date de mon anniversaire ?"
+    ],
+    [
+      "",
+      "É segredo! Aqui tens um presente.",
+      "e segredo aki tens um presente",
+      "C’est un secret ! Voici un cadeau."
+    ],
+    [
+      "",
+      "Muito obrigada! Não era preciso nada.",
+      "mouito obrigada nao era preciso nada",
+      "Merci beaucoup ! Ce n’était pas nécessaire."
+    ],
+    [
+      "",
+      "E tu? Quando fazes anos?",
+      "e tou quando fazes anos",
+      "Et toi ? Quand est ton anniversaire ?"
+    ],
+    [
+      "",
+      "Faço este mês, em maio, no dia seis.",
+      "fasso este mes em maio no dia seis",
+      "C’est ce mois-ci, en mai, le six."
+    ],
+    [
+      "",
+      "Mas é já amanhã!",
+      "mas e ja amanha",
+      "Mais c’est déjà demain !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Você peut être traduit par « vous », faute de meilleure traduction. Ce pronom est utilisé avec le verbe à la 3e personne du singulier en cas de vouvoiement. Au pluriel, vocês est une forme neutre au Portugal et au Brésil."
+    },
+    {
+      "number": 2,
+      "text": "Nesta correspond à la contraction de la préposition em avec le démonstratif esta : nesta, « en / à cette-ci »."
+    },
+    {
+      "number": 3,
+      "text": "Por favor signifie littéralement « par faveur » et est invariable : por favor, desculpa, « s’il te plaît, excuse-moi » ; por favor, desculpem, « s’il vous plaît, excusez-moi »."
+    },
+    {
+      "number": 4,
+      "text": "Les démonstratifs este / esta indiquent la proximité et s’accordent en genre et en nombre : este mês, « ce mois-ci » ; nesta data, « à cette date » ; estes / estas, « ceux-ci / celles-ci ». Pour les dates, on emploie notamment no dia + nombre : no dia 6 de maio, « le 6 mai »."
+    },
+    {
+      "number": 5,
+      "text": "Fazer anos signifie « avoir son anniversaire » (littéralement « faire des ans ») : Quando fazes anos?, « Quand est ton anniversaire ? »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Estamos envergonhados!",
+      "solution": "Nous sommes gênés !"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "O presente é uma surpresa.",
+      "solution": "Le cadeau est une surprise."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Por favor, estuda inglês.",
+      "solution": "S’il te plaît, étudie l’anglais."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Muitos parabéns!",
+      "solution": "(Beaucoup de) félicitations !"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Faço anos no dia 25 de maio.",
+      "solution": "Mon anniversaire est le 25 mai."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Esta … é muito … .",
+      "translation": "Cette surprise est très bonne.",
+      "solution": "Esta surpresa é muito boa."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "A … do meu aniversário é um … .",
+      "translation": "La date de mon anniversaire est un secret.",
+      "solution": "A data do meu aniversário é um segredo."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "As … não … necessárias.",
+      "translation": "Les surprises ne sont pas nécessaires.",
+      "solution": "As surpresas não são necessárias."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ela … fala três … .",
+      "translation": "Elle parle déjà trois langues.",
+      "solution": "Ela já fala três línguas."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Amanhã, … Pedro e … Inês um café … do almoço.",
+      "translation": "Demain, Pedro et Inês prennent un café après le déjeuner.",
+      "solution": "Amanhã, o Pedro e a Inês tomam um café depois do almoço."
+    }
+  ]
 }
 ];
