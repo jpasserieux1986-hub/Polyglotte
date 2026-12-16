@@ -804,5 +804,127 @@ export const armenianSupplementaryLessons = [
       "solution": "Սեդայի տարեդարձն է։ — Sédayi tdarédartsn é"
     }
   ]
+},
+{
+  "id": "hy-les-12",
+  "sourceLessonNumber": 12,
+  "level": "A1",
+  "title": "La réunion",
+  "subtitle": "Demander l’heure et parler du début d’une réunion",
+  "sourcePages": {
+    "dialogue": [
+      331
+    ],
+    "grammar": [
+      331
+    ],
+    "exercises": [
+      330
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ժամը քանի՞սն է։",
+      "Jame qani-sn_é",
+      "Quelle heure est-il ? (Heure-la combien-la est ?)"
+    ],
+    [
+      "",
+      "Ժամը տասն է։",
+      "Jame tdasn_é",
+      "Il est dix heures. (Heure-la dix-la est.)"
+    ],
+    [
+      "",
+      "Մեր ժողովը ե՞րբ պետք է սկսվի։",
+      "Mér joghove yérp pbétdq_é skesvi",
+      "Quand notre réunion doit-elle commencer ? (Notre réunion-la quand nécessaire est qu’elle-se-commence ?)"
+    ],
+    [
+      "",
+      "Կես ժամից, ժամը տասն անց կեսին։",
+      "Kés jamits, jame tdasn_ants késin",
+      "Dans une demi-heure, à dix heures et demie. (Demi d’heure, heure-la dix passé à-demie-la.)"
+    ],
+    [
+      "",
+      "Հուսով եմ, որ այսօր «ջուր չենք ծեծելու»։",
+      "Housov_ém, vor aïsor djour tchénq tzétzélou",
+      "J’espère qu’aujourd’hui nous ne parlerons pas inutilement. (Avec-espoir suis que aujourd’hui « eau ne-sommes-pas pour-battre ».)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [
+      3
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 3,
+      "text": "«Ջուր ծեծել» (djour tzétzel), littéralement « battre de l’eau », est une expression populaire qui signifie « perdre son temps » ou « parler pour ne rien dire »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Այս սեղանն ազատ է։",
+      "solution": "Cette table est libre."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ի՞նչ եք ցանկանում։",
+      "solution": "Que désirez-vous ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սառը գարեջուր և սուրճ։",
+      "solution": "De la bière fraîche et du café."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Այսօր սուրճ չունենք։",
+      "solution": "Aujourd’hui, nous n’avons pas de café."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սառը հանքային ջուր է։",
+      "solution": "C’est de l’eau minérale fraîche."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Հանքային … ունե՞ք։",
+      "translation": "Avez-vous de l’eau minérale ?",
+      "solution": "Հանքային ջուր ունե՞ք։ — Hangayin djour ounéq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Այսօր … ունենք։",
+      "translation": "Aujourd’hui, nous avons de la bière fraîche.",
+      "solution": "Այսօր սառը գարեջուր ունենք։ — Aïsor sarre garédjour ounénq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Սուրճ և մի … սառը գարեջուր։",
+      "translation": "Du café et une bouteille de bière fraîche.",
+      "solution": "Սուրճ և մի շիշ սառը գարեջուր։ — Sourtj yév mi chich sarre garédjour"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… , ի՞նչ եք ցանկանում։",
+      "translation": "Asseyez-vous, que désirez-vous ?",
+      "solution": "Նստեցե՛ք, ի՞նչ եք ցանկանում։ — Nestdétséq, intch éq tsankanoum"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Բարի երեկո, … ազա՞տ է։",
+      "translation": "Bonsoir, la table est-elle libre ?",
+      "solution": "Բարի երեկո, սեղանն ազա՞տ է։ — Bari yéréko, séghann azatd é"
+    }
+  ]
 }
 ];
