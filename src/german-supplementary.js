@@ -1519,5 +1519,192 @@ export const germanSupplementaryLessons = [
     }
   ],
   "exercises": []
+},
+{
+  "id": "de-les-20",
+  "sourceLessonNumber": 20,
+  "level": "A1",
+  "title": "À la gare",
+  "subtitle": "Parler d’une correspondance et venir chercher quelqu’un",
+  "sourcePages": {
+    "dialogue": [
+      27,
+      28
+    ],
+    "grammar": [
+      27,
+      28
+    ],
+    "exercises": [
+      28,
+      29
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Hallo Gabi! Ich bin am Bahnhof in Köln.",
+      "",
+      "Salut, Gabi ! Je suis à la gare, à Cologne."
+    ],
+    [
+      "",
+      "Ich habe den Anschluss nach Hamburg verpasst.",
+      "",
+      "J’ai manqué la correspondance pour Hambourg."
+    ],
+    [
+      "",
+      "Oh, das ist schade! Welchen Zug nimmst du denn jetzt?",
+      "",
+      "Oh, c’est dommage ! Quel train prends-tu (donc) maintenant ?"
+    ],
+    [
+      "",
+      "Ich nehme den ICE um fünf vor sechs.",
+      "",
+      "Je prends le ICE à six heures moins cinq (cinq avant six)."
+    ],
+    [
+      "",
+      "Kommst du mich abholen?",
+      "",
+      "Tu viens me chercher ?"
+    ],
+    [
+      "",
+      "Natürlich hole ich dich ab.",
+      "",
+      "Bien sûr, je viendrai te chercher (viens je te chercher)."
+    ],
+    [
+      "",
+      "Um wie viel Uhr kommt dein Zug genau an?",
+      "",
+      "À quelle heure arrive ton train exactement ?"
+    ],
+    [
+      "",
+      "Ich glaube, um zwanzig nach zehn.",
+      "",
+      "Je crois [qu’il arrive] à vingt-deux heures vingt (vingt après dix)."
+    ],
+    [
+      "",
+      "Prima! Ich freue mich.",
+      "",
+      "Super ! Je suis ravie (je me réjouis)."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Der Bahnhof, « la gare », est un mot composé de die Bahn, « le train, la voie », et de der Hof, « la cour ». Souvenez-vous que c’est le dernier élément qui donne son genre au mot composé. Am est la contraction de la préposition an et de l’article dem."
+    },
+    {
+      "number": 2,
+      "text": "Verpasst, « manqué, raté », est le participe passé de verpassen. Notez simplement pour le moment que le participe passé se met à la fin de la phrase."
+    },
+    {
+      "number": 3,
+      "text": "L’interrogatif welcher, welche, welches, « quel, quelle », se décline comme l’article défini der, die, das. À l’accusatif masculin, il prend -en : Welchen Zug nimmst du?, « Quel train prends-tu ? »."
+    },
+    {
+      "number": 5,
+      "text": "Abholen, « aller chercher, venir chercher », est un verbe à particule séparable : la particule ab se place à la fin de la phrase quand le verbe est conjugué : Ich hole dich ab, « Je viens te chercher »."
+    },
+    {
+      "number": 6,
+      "text": "Ankommen, « arriver », est également un verbe à particule séparable : la particule an se place à la fin de la phrase : Wann kommt der Zug an?, « Quand le train arrive-t-il ? »."
+    },
+    {
+      "number": 7,
+      "text": "L’heure peut s’exprimer avec nach, « après », et vor, « avant », dans la langue courante : Es ist zehn nach acht, « Il est huit heures dix » (littéralement « dix après huit ») ; Es ist zwanzig vor sieben, « Il est sept heures moins vingt ». À la radio et à la télévision, on entendra acht Uhr zehn, « huit heures dix », et zwanzig Uhr zehn, « vingt heures dix »."
+    },
+    {
+      "number": 8,
+      "text": "Sich freuen, « se réjouir, être content », est un verbe très usité. Retenez pour l’instant la 1re personne : ich freue mich, « je me réjouis, je suis content(e) »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Peter kommt um zwanzig nach fünf in Köln an.",
+      "solution": "Peter arrive à Cologne à dix-sept heures vingt."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Nehmen Sie den ICE um achtzehn Uhr fünf?",
+      "solution": "Prenez-vous le ICE à dix-huit heures cinq ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Um wie viel Uhr kommt der nächste Zug aus Hamburg an?",
+      "solution": "À quelle heure arrive le prochain train de Hambourg ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Warten Sie am Bahnhof, ich hole Sie ab.",
+      "solution": "Attendez à la gare, je viendrai vous chercher."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Ich komme um sechzehn Uhr in Hannover an.",
+      "solution": "J’arrive à seize heures à Hanovre."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Um wie viel Uhr kommst du mich …? — Prima, ich … mich.",
+      "translation": "À quelle heure viendras-tu me chercher ? — Super, je suis ravi.",
+      "solution": "Um wie viel Uhr kommst du mich abholen? — Prima, ich freue mich."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Ich glaube, es gibt zwei Züge … Bonn, … welchen nimmst du?",
+      "translation": "Je crois qu’il y a deux trains pour Bonn, lequel prends-tu ?",
+      "solution": "Ich glaube, es gibt zwei Züge nach Bonn, welchen nimmst du?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Schade, der ICE … sieben Uhr vier … heute nicht.",
+      "translation": "Dommage, le ICE de sept heures quatre ne part pas aujourd’hui.",
+      "solution": "Schade, der ICE um sieben Uhr vier fährt heute nicht."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Sie hat den Anschluss …, sie kommt eine Stunde später … .",
+      "translation": "Elle a manqué la correspondance, elle arrive une heure plus tard.",
+      "solution": "Sie hat den Anschluss verpasst, sie kommt eine Stunde später an."
+    }
+  ]
 }
 ];
