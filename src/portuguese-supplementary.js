@@ -1668,5 +1668,118 @@ export const portugueseSupplementaryLessons = [
       "solution": "Não gostam de vinho."
     }
   ]
+},
+{
+  "id": "pt-review-2",
+  "level": "A1",
+  "title": "Révision",
+  "subtitle": "Réviser les verbes, les accords, les questions et les nombres",
+  "sourcePages": {
+    "dialogue": [
+      218
+    ],
+    "grammar": [
+      216,
+      217
+    ],
+    "exercises": []
+  },
+  "dialogue": [
+    [
+      "",
+      "Gostas da tua casa nova?",
+      "",
+      "Tu aimes ta nouvelle maison ?"
+    ],
+    [
+      "",
+      "Sim, estou contente com a casa. Tem quatro quartos.",
+      "",
+      "Oui, je suis satisfaite de la maison. Elle dispose de quatre chambres."
+    ],
+    [
+      "",
+      "Tem quatro quartos?",
+      "",
+      "Quatre chambres ?"
+    ],
+    [
+      "",
+      "Sim, nós somos muitos.",
+      "",
+      "Oui, nous sommes nombreux."
+    ],
+    [
+      "",
+      "Quem mora na tua casa de Lisboa?",
+      "",
+      "Qui habite dans ta maison à Lisbonne ?"
+    ],
+    [
+      "",
+      "Moramos eu, os meus irmãos e um tio que está em Lisboa.",
+      "",
+      "J’y habite avec mes frères et aussi un oncle qui est à Lisbonne."
+    ],
+    [
+      "",
+      "Que idade tem o teu tio?",
+      "",
+      "Quel âge a ton oncle ?"
+    ],
+    [
+      "",
+      "Ele já tem 30 anos, é mais velho do que nós.",
+      "",
+      "Il a déjà 30 ans, il est plus âgé que nous."
+    ],
+    [
+      "",
+      "É professor de português como língua estrangeira.",
+      "",
+      "Il est professeur de portugais langue étrangère."
+    ],
+    [
+      "",
+      "Tem muito trabalho, nem tem tempo para tomar um café com os sobrinhos.",
+      "",
+      "Il a beaucoup de travail, il n’a même pas le temps de prendre un café avec ses neveux."
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Les verbes ter, « avoir », querer, « vouloir », poder, « pouvoir », fazer, « faire », et trazer, « apporter », présentent des formes irrégulières au présent. Les tableaux de conjugaison du document récapitulent leurs formes aux différentes personnes."
+    },
+    {
+      "number": 2,
+      "text": "En portugais, les noms, les adjectifs et les articles s’accordent en genre et en nombre. Certains noms ont un genre fixe et ne varient pas ; d’autres noms désignant des personnes ou des métiers ont des formes masculine et féminine."
+    },
+    {
+      "number": 3,
+      "text": "Les noms et les adjectifs forment leur pluriel selon différentes terminaisons : -s pour la plupart des mots terminés par une voyelle, -es pour de nombreux mots terminés par une consonne, avec quelques formes particulières comme irmãos."
+    },
+    {
+      "number": 4,
+      "text": "La phrase interrogative totale se forme en ajoutant un point d’interrogation à la fin de la phrase et en utilisant l’intonation interrogative. Les mots interrogatifs incluent quando, « quand », como, « comment », qual / quais, « quel(s) », quantos / quantas, « combien », porque, « pourquoi », et onde, « où »."
+    },
+    {
+      "number": 5,
+      "text": "Les nombres cardinaux jusqu’à 20 doivent être mémorisés. Ensuite, on ajoute les unités aux dizaines à l’aide de e : vinte e sete, « vingt-sept » ; trinta e cinco, « trente-cinq ». Um / uma et dois / duas varient selon le genre."
+    }
+  ],
+  "exercises": []
 }
 ];
