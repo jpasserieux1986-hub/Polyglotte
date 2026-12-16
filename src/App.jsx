@@ -159,7 +159,7 @@ export default function App(){
  },[verbSearch]);
  const totalLevels=languages.reduce((n,l)=>n+l.levels.length,0);
  const resetExercises=()=>{setAnswers(['','','','']);setSubmitted(false)};
- function changeLanguage(id){const next=languages.find(x=>x.id===id);setLanguageId(id);setLevel(next.levels[0]);setLesson(1);setMobileOpen(false);setTab('dialogue');resetExercises()}
+ function changeLanguage(id){const next=languages.find(x=>x.id===id);setLanguageId(id);setLevel(next.levels[0]);setLesson(1);setShowSupplementary(false);setSupplementaryTab('dialogue');setMobileOpen(false);setTab('dialogue');resetExercises()}
  function updateAnswer(index,value){setAnswers(prev=>prev.map((answer,i)=>i===index?value:answer))}
  const score=content?content.exercises.reduce((total,exercise,index)=>total+(exercise.accepted.some(answer=>normalize(answer)===normalize(answers[index]))?1:0),0):0;
  return <div className="app-shell">
