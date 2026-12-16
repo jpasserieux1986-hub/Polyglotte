@@ -448,5 +448,120 @@ export const armenianSupplementaryLessons = [
       "solution": "Նրան ասում են վարդագույն քաղաք։ — Neran asoum én vartagouïn qaghaq"
     }
   ]
+},
+{
+  "id": "hy-les-8",
+  "sourceLessonNumber": 8,
+  "level": "A1",
+  "title": "Faisons connaissance",
+  "subtitle": "Se présenter et demander le nom de quelqu’un",
+  "sourcePages": {
+    "dialogue": [
+      323
+    ],
+    "grammar": [
+      323
+    ],
+    "exercises": [
+      324
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Եկե՛ք ծանոթանանք։",
+      "Yékéq tzanotananq",
+      "Faisons connaissance. (Venez devenons-connus.)"
+    ],
+    [
+      "",
+      "Հաճույքով։",
+      "Hatjouïqov",
+      "Avec plaisir. (Avec-plaisir.)"
+    ],
+    [
+      "",
+      "Անունս Արամ է, իսկ ձե՞րը։",
+      "Anounes_Aram_é, isk dzére",
+      "Mon nom est Aram, et le vôtre ? (Nom-mon Aram est, mais vôtre-le ?)"
+    ],
+    [
+      "",
+      "Իմ անունը Շուշան է։",
+      "Im_anoune Chouchan_é",
+      "Mon nom est Chouchan. (Mon nom-le Chouchan est.)"
+    ],
+    [
+      "",
+      "Ուրախ եմ, շատ գեղեցիկ անուն է։",
+      "Ourakh_ém, chatd géghétsik anoun_é",
+      "Enchanté, c’est un très joli nom. (Joyeux suis, très joli nom est.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Շուշանը գեղեցիկ անուն է։",
+      "solution": "Chouchan est un joli nom."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Իմ անունը Արամ է։",
+      "solution": "Mon nom est Aram."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Հաճույքով։",
+      "solution": "Avec plaisir."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Արամը և Շուշանը ուրախ են։",
+      "solution": "Aram et Chouchan sont joyeux."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ծանոթանանք։",
+      "solution": "Faisons connaissance."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Անունս Արամ է։",
+      "translation": "Mon nom est Aram.",
+      "solution": "Անունս Արամ է։ — Anounes Aram é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Շատ գեղեցիկ անուն է։",
+      "translation": "C’est un très joli nom.",
+      "solution": "Շատ գեղեցիկ անուն է։ — Chatd géghétsik anoun é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Շուշանը … է։",
+      "translation": "Chouchan est belle.",
+      "solution": "Շուշանը գեղեցիկ է։ — Chouchane géghétsik é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Իմ անունը Շուշան է, իսկ … ?",
+      "translation": "Mon nom est Chouchan, et le vôtre ?",
+      "solution": "Իմ անունը Շուշան է, իսկ ձե՞րը։ — Im anoune Chouchan é, isk dzére"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Արամը շատ … է։",
+      "translation": "Aram est très joyeux.",
+      "solution": "Արամը շատ ուրախ է։ — Arame chatd ourakh é"
+    }
+  ]
 }
 ];
