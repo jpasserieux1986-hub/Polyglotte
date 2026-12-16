@@ -617,5 +617,161 @@ export const greekSupplementaryLessons = [
       "solution": "Δεν περιμένουμε πια."
     }
   ]
+},
+{
+  "id": "el-les-16",
+  "sourceLessonNumber": 16,
+  "level": "A1",
+  "title": "Qui veut un café ?",
+  "subtitle": "Proposer de boire quelque chose et trouver une place",
+  "sourcePages": {
+    "dialogue": [
+      120
+    ],
+    "grammar": [
+      120
+    ],
+    "exercises": [
+      121
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Παιδιά, πάμε να πιούμε κάτι στο μπαρ!",
+      "pÇHyoss-THèli ènañn_gafè",
+      "Les garçons (les enfants), allons boire quelque chose au bar !"
+    ],
+    [
+      "",
+      "Θέλω να πιω έναν καφέ, εσείς;",
+      "THèlo na-pÇH'o èna'n_gafè éssiss",
+      "Je voudrais boire (je veux que je boive) un café, [et] vous ?"
+    ],
+    [
+      "",
+      "Κι εγώ. Άντε, πάμε!",
+      "ki-égo adé pamé",
+      "Moi aussi ! Bon, allons-y !"
+    ],
+    [
+      "",
+      "Ο Κώστας και οι φίλοι του φτάνουν στο μπαρ.",
+      "o-kostass kri-i-fili-tou fTHanou’n sto-bar",
+      "Kostas et ses amis arrivent au bar."
+    ],
+    [
+      "",
+      "Πού καθόμαστε;",
+      "kaTHomasté",
+      "Où s’assied-on (où nous asseyons-nous) ?"
+    ],
+    [
+      "",
+      "Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.",
+      "ékri konda sto-paraTHiro èÇHi èna trapézak",
+      "Là, près de la fenêtre, il y a une petite table libre."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Παιδιά, vocatif pluriel de παιδί, « enfant », sert à s’adresser à des amis ou à des intimes : Να, παιδιά!, « Allons-y, les gars (ou les filles) ! ». On ne le rend pas toujours dans la traduction."
+    },
+    {
+      "number": 2,
+      "text": "Il n’y a pas d’infinitif en grec moderne ; il est toujours remplacé par le subjonctif : να πιούμε, « que nous buvions ». On reconnaît le subjonctif parce qu’il est toujours précédé du préverbe να. Nous retrouvons le radical πι- de ce verbe dans να πιω, « que je boive »."
+    },
+    {
+      "number": 3,
+      "text": "Le verbe pronominal (médio-passif) κάθομαι signifie « s’asseoir » et peut également signifier « habiter » : κάθομαι στο Παρίσι, « j’habite à Paris »."
+    },
+    {
+      "number": 4,
+      "text": "Το τραπεζάκι, « la petite table », est le diminutif de το τραπέζι, « la table ». Le grec moderne est très riche en suffixes diminutifs et augmentatifs. Le suffixe -άκι est parmi les plus fréquents ; le nom suffixé avec -άκι devient neutre. Il n’est pas toujours nécessaire de le rendre en français."
+    },
+    {
+      "number": 5,
+      "text": "La tournure έχει, littéralement « il / elle a », est employée ici dans le sens impersonnel « il y a » : έχει ένα τραπεζάκι ελεύθερο, « il y a une petite table libre »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Κάθεται και περιμένει.",
+      "solution": "Il est assis et il attend."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Θέλεις να πιεις κάτι;",
+      "solution": "Veux-tu boire quelque chose ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ναι, πάμε να πιούμε.",
+      "solution": "Oui, allons boire."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Είσαι ελεύθερος σήμερα;",
+      "solution": "Es-tu libre aujourd’hui ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Όχι, βρε παιδί μου.",
+      "solution": "Non, mon cher (mon enfant)."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Πού … ;",
+      "translation": "Où sont-ils assis ?",
+      "solution": "Πού κάθονται;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "… ένα τραπεζάκι ελεύθερο.",
+      "translation": "Il n’y a pas de table libre.",
+      "solution": "Δεν έχει ένα τραπεζάκι ελεύθερο."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Τα πλοία … τώρα … στο λιμάνι.",
+      "translation": "Les bateaux arrivent maintenant au port.",
+      "solution": "Τα πλοία φτάνουν τώρα στο λιμάνι."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Είμαι … στο … .",
+      "translation": "Je suis près de la fenêtre.",
+      "solution": "Είμαι κοντά στο παράθυρο."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Δεν ξέρω πού … .",
+      "translation": "Je ne sais pas où tu habites.",
+      "solution": "Δεν ξέρω πού κατοικείς."
+    }
+  ]
 }
 ];
