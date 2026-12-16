@@ -858,5 +858,181 @@ export const germanSupplementaryLessons = [
       "solution": "Gehen Sie die zweite Straße links, die Oper ist gleich rechts."
     }
   ]
+},
+{
+  "id": "de-les-16",
+  "sourceLessonNumber": 16,
+  "level": "A1",
+  "title": "Pourquoi le temps passe-t-il si vite ?",
+  "subtitle": "Prendre le train et dire au revoir",
+  "sourcePages": {
+    "dialogue": [
+      17,
+      18
+    ],
+    "grammar": [
+      17,
+      18
+    ],
+    "exercises": [
+      18,
+      19
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Um wie viel Uhr fährt dein Zug ab?",
+      "",
+      "À quelle heure (à combien) part ton train ?"
+    ],
+    [
+      "",
+      "In drei Minuten, um sechzehn Uhr achtzehn, Gleis zwölf.",
+      "",
+      "Dans trois minutes, à seize heures dix-huit, voie douze."
+    ],
+    [
+      "",
+      "Das ist hier.",
+      "",
+      "C’est ici."
+    ],
+    [
+      "",
+      "Komm, steig schnell ein!",
+      "",
+      "Viens, monte vite !"
+    ],
+    [
+      "",
+      "Achtung an Gleis zwölf, die Türen schließen.",
+      "",
+      "Attention (à) voie 12, les portes [se] ferment."
+    ],
+    [
+      "",
+      "Der Zug nach Hannover fährt ab.",
+      "",
+      "Le train pour (vers) Hanovre va partir (part)."
+    ],
+    [
+      "",
+      "Gute Reise! Und vergiss nicht: ich liebe dich!",
+      "",
+      "Bon voyage ! Et n’oublie pas [que] je t’aime !"
+    ],
+    [
+      "",
+      "Warte, gib mir noch einen Kuss!",
+      "",
+      "Attends, donne-moi encore un baiser !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1,
+      2
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Fahren, « aller en train, en voiture, etc. », mais pas à pied ; abfahren, « partir ». La particule séparable ab exprime souvent un détachement ou un éloignement. La voyelle du radical -a se change en ä aux 2e et 3e personnes du singulier : du fährst, er / sie / es fährt. Les autres formes sont régulières : ich fahre, etc."
+    },
+    {
+      "number": 2,
+      "text": "De treize à dix-neuf, les nombres sont composés de l’unité suivie de zehn, « dix » : dreizehn (« trois-dix » = treize), vierzehn, etc. On emploie um pour indiquer l’heure précise : um fünfzehn Uhr, « à quinze heures »."
+    },
+    {
+      "number": 3,
+      "text": "Vergessen, « oublier », est un verbe irrégulier. Comme geben, « donner », la voyelle du radical se change en i aux 2e et 3e personnes du singulier et à l’impératif du singulier : du vergisst, « tu oublies » ; Vergiss!, « Oublie ! » ; Gib!, « Donne ! »."
+    },
+    {
+      "number": 4,
+      "text": "Du, « tu », devient dich, « te », lorsqu’il est complément d’objet direct (accusatif)."
+    },
+    {
+      "number": 5,
+      "text": "Pour les verbes dont le radical se termine par -t, le -e est obligatoire à l’impératif du singulier : Warte!, « Attends ! » ; Antworte!, « Réponds ! »."
+    },
+    {
+      "number": 6,
+      "text": "Kuss, « baiser », est masculin : der Kuss. Lorsque le nom est sujet, l’article défini est au nominatif : ein Kuss ist nicht genug, « un baiser n’est pas assez ». Lorsqu’il est complément d’objet direct, l’article se met à l’accusatif : ein devient einen et der devient den : Ich möchte bitte einen Kuss, « Je voudrais un baiser, s’il te plaît » ; Nehmen Sie den Zug?, « Prenez-vous le train ? ». Seul l’article masculin singulier change à l’accusatif ; le féminin, le neutre et le pluriel sont semblables à l’accusatif et au nominatif."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Um wie viel Uhr fährt der Zug nach Hannover ab?",
+      "solution": "À quelle heure part le train pour Hanovre ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Thomas hat einen Platz für die Oper heute Abend.",
+      "solution": "Thomas a une place pour l’opéra ce soir."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Gute Reise! Ruf mich von Berlin aus an!",
+      "solution": "Bon voyage ! Appelle-moi de Berlin !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Gibst du mir noch einen Kuss?",
+      "solution": "Me donnes-tu encore un baiser ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Warte, ich nehme auch den Zug nach Hannover.",
+      "solution": "Attends, je prends aussi le train pour Hanovre."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Achtung, die Türen …, steigen Sie bitte schnell …!",
+      "translation": "Attention, les portes se ferment, montez vite, s’il vous plaît !",
+      "solution": "Achtung, die Türen schließen, steigen Sie bitte schnell ein!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… mich nicht! Ich … dich!",
+      "translation": "Ne m’oublie pas ! Je t’aime !",
+      "solution": "Vergiss mich nicht! Ich liebe dich!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Der Zug nach Köln … um fünfzehn Uhr zehn … .",
+      "translation": "Le train pour Cologne part à quinze heures dix.",
+      "solution": "Der Zug nach Köln fährt um fünfzehn Uhr zehn ab."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Wir nehmen … um … Uhr … in drei Minuten.",
+      "translation": "Nous prenons le train à seize heures cinq, c’est dans trois minutes.",
+      "solution": "Wir nehmen den Zug um sechzehn Uhr fünf in drei Minuten."
+    }
+  ]
 }
 ];
