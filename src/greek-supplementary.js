@@ -469,5 +469,153 @@ export const greekSupplementaryLessons = [
       "solution": "Je t’attends."
     }
   ]
+},
+{
+  "id": "el-les-15",
+  "sourceLessonNumber": 15,
+  "level": "A1",
+  "title": "Le golfe Saronique",
+  "subtitle": "Décrire les îles et situer un lieu",
+  "sourcePages": {
+    "dialogue": [
+      117,
+      118
+    ],
+    "grammar": [
+      118
+    ],
+    "exercises": [
+      119
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Από το κατάστρωμα βλέπουμε τα νησιά του Σαρωνικού κόλπου.",
+      "apo-to-katastroma vlépoumé ta-nisia tou-saronikou-kolpou",
+      "Du pont, nous voyons les îles du golfe Saronique."
+    ],
+    [
+      "",
+      "Ξέρεις ποια είναι αυτά τα νησιά;",
+      "kséris pÇH'a iné afta ta-nisia",
+      "Sais-tu quelles sont ces îles ?"
+    ],
+    [
+      "",
+      "Λοιπόν, βλέπω καλά τη Σαλαμίνα και την Αίγινα.",
+      "lipon vlépo kala ti-salamina ke-tin-egina",
+      "Eh bien, je vois bien Salamine et Égine."
+    ],
+    [
+      "",
+      "Ναι, είναι μεγάλα νησιά.",
+      "ne iné megala-nisia",
+      "Oui, ce sont de grandes îles."
+    ],
+    [
+      "",
+      "Αλλά την Ύδρα δεν τη βλέπουμε. Γιατί;",
+      "ala tin-idra dhen-ti-vlépoumé yati",
+      "Mais nous ne voyons pas Hydra. Pourquoi ?"
+    ],
+    [
+      "",
+      "Γιατί είναι πίσω από τα βουνά εκεί πέρα.",
+      "yati iné piso-apo-ta-vouna éki-péra",
+      "Parce qu’elle est derrière les montagnes, là-bas."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "L’adverbe καλά, « bien », se forme à partir de l’adjectif καλός, « bon », en le mettant à la forme neutre pluriel. Vous connaissez déjà γρήγορα, « vite », qui dérive de l’adjectif γρήγορος, « rapide »."
+    },
+    {
+      "number": 2,
+      "text": "Il n’y a pas de pronom impersonnel « on » en grec. Pour rendre la construction impersonnelle, on peut se servir de la voix passive ou de la première personne du pluriel."
+    },
+    {
+      "number": 3,
+      "text": "πίσω από signifie « derrière » (quelque chose). Certains adverbes sont suivis d’une préposition (από, με, σε) et servent à introduire un complément circonstanciel. πέρα signifie d’une façon générale « au-delà », aussi bien dans l’espace que dans le temps : εκεί πέρα, « par là-bas » ; πιο πέρα, « plus loin » (par rapport au locuteur)."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Ο φίλος μας μένει σε βουνό.",
+      "solution": "Notre ami habite en montagne."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ποια βουνά είναι;",
+      "solution": "Quelles sont ces montagnes ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Δεν βλέπουμε όλα τα νησιά του Σαρωνικού.",
+      "solution": "Nous ne voyons pas toutes les îles du golfe Saronique."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Τι έχει πέρα από αυτά τα βουνά;",
+      "solution": "Qu’est-ce qu’il y a au-delà de ces montagnes ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Οι επιβάτες έχουν εισιτήρια για την Πάτρα.",
+      "solution": "Les passagers ont des billets pour Patras."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Το τηλέφωνο … δεν είναι … .",
+      "translation": "Le téléphone n’est pas bon marché.",
+      "solution": "Το τηλέφωνο δεν είναι φθηνό."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "… τη θάλασσα και τα … .",
+      "translation": "Nous voyons la mer et les montagnes.",
+      "solution": "Βλέπουμε τη θάλασσα και τα βουνά."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Ο Νίκος … στα … .",
+      "translation": "Nikos voyage dans les îles.",
+      "solution": "Ο Νίκος ταξιδεύει στα νησιά."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Το ταξίδι … τρεις … .",
+      "translation": "Le voyage dure trois heures.",
+      "solution": "Το ταξίδι διαρκεί τρεις ώρες."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Δεν … πια.",
+      "translation": "Nous n’attendons plus.",
+      "solution": "Δεν περιμένουμε πια."
+    }
+  ]
 }
 ];
