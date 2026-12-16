@@ -835,9 +835,9 @@ export const germanSupplementaryLessons = [
     },
     {
       "direction": "fr-de",
-      "prompt": "… Sie …, ist …?",
-      "translation": "Excusez-moi, j’ai une question : où est un café ici ?",
-      "solution": "Entschuldigen Sie, eine Frage: Wo ist ein Café?"
+      "prompt": "… ich habe …, wo … ein Café hier?",
+      "translation": "Excusez-moi, j’ai une question : où y a-t-il un café ici ?",
+      "solution": "Entschuldigen Sie, ich habe eine Frage, wo gibt es ein Café hier?"
     },
     {
       "direction": "fr-de",
