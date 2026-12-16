@@ -926,5 +926,125 @@ export const armenianSupplementaryLessons = [
       "solution": "Բարի երեկո, սեղանն ազա՞տ է։ — Bari yéréko, séghann azatd é"
     }
   ]
+},
+{
+  "id": "hy-les-11",
+  "sourceLessonNumber": 11,
+  "level": "A1",
+  "title": "Au café",
+  "subtitle": "Commander une boisson et demander de l’eau minérale",
+  "sourcePages": {
+    "dialogue": [
+      329
+    ],
+    "grammar": [
+      329
+    ],
+    "exercises": [
+      330
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Բարի երեկո, այս սեղանն ազատ է՞։",
+      "Bari yéréko, aïs séghann azatd_é",
+      "Bonsoir, cette table est-elle libre ? (Bon soir, cette table-la libre est ?)"
+    ],
+    [
+      "",
+      "Այո, համեցե՛ք նստեցե՛ք, ի՞նչ եք ցանկանում։",
+      "Ayo, hamétséq nestdétséq, intch_éq tsankanoum",
+      "Oui, asseyez-vous, je vous en prie, que désirez-vous ?"
+    ],
+    [
+      "",
+      "Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։",
+      "Mi chich sarre garédjour yév mi bajak sourtj",
+      "Une bouteille de bière fraîche et une tasse de café."
+    ],
+    [
+      "",
+      "Կներեք, բայց այսօր սառը գարեջուր չունենք։",
+      "Kenéréq, baïts aïsor sarre garédjour tchounénq",
+      "Excusez-moi, mais aujourd’hui nous n’avons pas de bière fraîche."
+    ],
+    [
+      "",
+      "Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։",
+      "Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq",
+      "Il n’y a même pas de bière fraîche dans un café, mais avez-vous au moins de l’eau minérale fraîche ?"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 2,
+      "text": "L’article défini en fin de mot ը est remplacé par ն lorsque le mot suivant commence par une voyelle : սեղանն ազատ է, « la table est libre »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Այս սեղանն ազատ է։",
+      "solution": "Cette table est libre."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ի՞նչ եք ցանկանում։",
+      "solution": "Que désirez-vous ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սառը գարեջուր և սուրճ։",
+      "solution": "De la bière fraîche et du café."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Այսօր սուրճ չունենք։",
+      "solution": "Aujourd’hui, nous n’avons pas de café."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սառը հանքային ջուր է։",
+      "solution": "C’est de l’eau minérale fraîche."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Հանքային … ունե՞ք։",
+      "translation": "Avez-vous de l’eau minérale ?",
+      "solution": "Հանքային ջուր ունե՞ք։ — Hangayin djour ounéq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Այսօր … ունենք։",
+      "translation": "Aujourd’hui nous avons de la bière fraîche.",
+      "solution": "Այսօր սառը գարեջուր ունենք։ — Aïsor sarre garédjour ounénq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Սուրճ և մի … սառը գարեջուր։",
+      "translation": "Du café et une bouteille de bière fraîche.",
+      "solution": "Սուրճ և մի շիշ սառը գարեջուր։ — Sourtj yév mi chich sarre garédjour"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… , ի՞նչ եք ցանկանում։",
+      "translation": "Asseyez-vous, que désirez-vous ?",
+      "solution": "Նստեցե՛ք, ի՞նչ եք ցանկանում։ — Nestdétséq, intch éq tsankanoum"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Բարի երեկո, … ազա՞տ է։",
+      "translation": "Bonsoir, la table est-elle libre ?",
+      "solution": "Բարի երեկո, սեղանն ազա՞տ է։ — Bari yéréko, séghann azatd é"
+    }
+  ]
 }
 ];
