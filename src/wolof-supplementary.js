@@ -233,4 +233,182 @@ export const wolofSupplementaryLessons = [
       'Les trois séries d’exercices sont conservées séparément. Certaines formes typographiques ou certains noms propres ont été normalisés avec prudence ; ils devront être revérifiés lors de la relecture finale.'
     ]
   },
+  {
+    id: 'wo-les-3',
+    level: 'A0',
+    title: 'Présentations',
+    subtitle: 'Dans la maison d’Aliou et Omar Guissé',
+    sourcePages: '40–51',
+    dialogue: [
+      ['Aliou', 'Omar, nuyool ak suma gan gi !', 'Omar, voici mon invité !'],
+      ['Omar', 'Naka la sant ?', 'Comment s’appelle-t-il ?'],
+      ['Aliou', 'Dumas la sant.', 'Il s’appelle Dumas.'],
+      ['Omar', 'Mbaa dégg na wolof ?', 'J’espère qu’il comprend (parle) le wolof ?'],
+      ['Aliou', 'Waaw, dégg na wolof tuuti.', 'Oui, il parle un peu.'],
+      ['Omar', 'Dumas ! Jàmm nga am ?', 'Dumas ! Ça va ?'],
+      ['Pierre', 'Jàmm rekk ; sant wi ?', 'Ça va. Comment t’appelles-tu ?'],
+      ['Omar', 'Gisé !', 'Guissé !'],
+      ['Pierre', 'Sa yaram jàmm ?', 'Ça va ? (litt. ton corps est en paix ?)'],
+      ['Omar', 'Jàmm rekk ; mbokki fan ?', 'Ça va ; d’où viens-tu ?'],
+      ['Pierre', '« Paris » !', 'De Paris !'],
+      ['Omar', 'Kañ nga fi ñów ?', 'Quand es-tu arrivé ici ?'],
+      ['Pierre', 'Ñów naa fi altine.', 'Je suis arrivé ici lundi.'],
+      ['Omar', 'Turist nga xanaa ?', 'Est-ce que, par hasard, tu es touriste ?'],
+      ['Pierre', 'Déédéet, man duma turist, koperan laa.', 'Non, moi, je ne suis pas touriste, je suis coopérant.'],
+      ['Omar', 'Kon Ndakaaru nga dëkk ?', 'Alors, tu habites à Dakar ?'],
+      ['Pierre', 'Déédéet, Ndar laa dëkk.', 'Non, j’habite à Saint-Louis.'],
+      ['Omar', 'Lan ngay def Ndakaaru ?', 'Qu’est-ce que tu fais à Dakar ?'],
+      ['Pierre', 'Sumay mbokk laay teertusi.', 'Je viens accueillir ma famille.']
+    ],
+    grammar: [
+      ['L’adjectif possessif et l’article', 'suma gan gi', 'L’adjectif possessif n’exclut pas l’emploi de l’article : suma gan gi (« mon invité »). Le nom conserve donc son déterminant de classe.'],
+      ['Les questions fermées', 'Mbaa dégg na wolof ? / Turist nga xanaa ?', 'Les questions appelant une réponse oui/non se distinguent des phrases affirmatives par l’intonation. Les particules mbaa (« j’espère que… ») et xanaa (« serait-ce que ? / par hasard ? ») orientent la réponse de l’interlocuteur.'],
+      ['La conjugaison en -na : aspect résultatif', 'dem naa ; dégg naa', 'La conjugaison en -na énonce un fait dans son aspect résultatif. Avec un verbe d’action, elle correspond souvent au passé composé français : dem naa (« je suis parti »). Avec un verbe d’état comme dégg (« comprendre, parler une langue »), elle se traduit par un présent d’état sans valeur temporelle. Au singulier : dem naa, dem nga, dem na ; dégg naa, dégg nga, dégg na. Au pluriel : dem nañu, dem ngeen, dem nañu ; dégg nañu, dégg ngeen, dégg nañu.'],
+      ['Les questions ouvertes en -la', 'Sant wi ? Mbokki fan ? Lan ngay def Ndakaaru ?', 'Les questions ouvertes (avec un mot interrogatif) sont souvent construites avec la conjugaison en -la. Le manuel donne aussi des constructions elliptiques : sant wi ? (« comment t’appelles-tu ? », litt. « le nom ? »), mbokki fan ? (« d’où es-tu ? », litt. « parent d’où ? »).'],
+      ['La négation portant sur le nom', 'Koperan laa / Duma koperan', 'Le verbe « être » n’existe pas en wolof. À l’affirmatif, la forme -la précédée d’un nom ou d’un pronom libre en tient lieu : koperan laa (« je suis coopérant »), turist nga (« tu es touriste »), suma gan la (« c’est mon invité »). À la négation, la construction est dissymétrique : duma koperan (« je ne suis pas coopérant »), doo turist (« tu n’es pas touriste »), du suma gan (« ce n’est pas mon invité »), duñu say doom (« nous ne sommes pas tes enfants »).'],
+      ['La négation avec un nom de profession ou d’identité', 'Duma tusifné ; doo pintiirkat', 'Le manuel oppose la négation de l’identité (duma + nom) à la négation verbale qui sera étudiée plus loin. Exemples : duma mason (« je ne suis pas maçon »), doo wolof (« tu n’es pas wolof »), duñu joolaa (« nous ne sommes pas diola »).'],
+      ['Les pronoms possessifs présentatifs', 'Suma kër a ngi ! / Sa fas a ngi !', 'Pour présenter ce que quelqu’un possède, le manuel utilise am (« avoir ») suivi de a ngi : am naa kër → suma kër a ngi (« voici ma maison ») ; am nga fas → sa fas a ngi (« voici ton cheval »). Les exemples comprennent aussi suma jabar a ngi, seen gan a ngi, xarit-am a ngi, seen jën a ngi.'],
+      ['Les pronoms objets de troisième personne', 'Dëgg naa ko ; gis naa leen', 'Pour remplacer un complément par un pronom objet de troisième personne : ko au singulier et leen au pluriel. Exemples : dëgg naa ko (« je le comprends »), gis naa leen (« je les ai vus »), jaay nga leen (« tu les as vendus »).']
+    ],
+    vocabulary: [
+      ['wonale', 'présenter', 'verbe'], ['sant', 'se nommer (nom de famille)', 'verbe'], ['tuuti', 'être petit, être peu', 'verbe / adverbe'], ['dégg', 'entendre, comprendre, parler (une langue)', 'verbe'], ['bokk', 'appartenir', 'verbe'], ['ñów', 'venir, arriver', 'verbe'], ['dëkk', 'habiter', 'verbe'], ['teertu', 'accueillir', 'verbe'],
+      ['wonale (g)', 'présentation', 'nom'], ['gan (g)', 'invité', 'nom'], ['sant (w)', 'nom de famille', 'nom'], ['mbokk (m)', 'parent, allié', 'nom'], ['dëkk (b)', 'ville, village', 'nom'], ['turist (b)', 'touriste', 'nom'], ['koperan (b)', 'coopérant', 'nom'],
+      ['mbaa', 'est-ce que (j’espère)', 'autre'], ['xanaa', 'est-ce que (par hasard)', 'autre'], ['ndax', 'est-ce que (incertitude)', 'autre'], ['tuuti', 'un peu', 'autre'], ['fan', 'où est-ce que', 'autre'], ['lan', 'quoi, qu’est-ce que', 'autre'],
+      ['tudd', 'se nommer (prénom-nom)', 'mot supplémentaire'], ['waajur', 'parents (père et mère)', 'mot supplémentaire'], ['tur', 'prénom et nom', 'mot supplémentaire'],
+      ['altine', 'lundi', 'jours de la semaine'], ['talaata', 'mardi', 'jours de la semaine'], ['alarba', 'mercredi', 'jours de la semaine'], ['alxames', 'jeudi', 'jours de la semaine'], ['ajjuma', 'vendredi', 'jours de la semaine'], ['gaaw / aset', 'samedi', 'jours de la semaine'], ['dibéer', 'dimanche', 'jours de la semaine']
+    ],
+    exerciseGroups: [
+      {
+        title: 'I. La négation portant sur le nom',
+        instruction: 'Exercice 1 : transformer les phrases affirmatives en phrases négatives selon le modèle. Exercice 2 : transformer les énoncés en changeant la personne, puis rétablir l’affirmatif demandé.',
+        items: [
+          ['Mason laa.', 'Duma mason.'],
+          ['Wolof nga.', 'Doo wolof.'],
+          ['Joolaa lañu.', 'Duñu joolaa.'],
+          ['Turist laa.', 'Duma turist.'],
+          ['Koperan ngeen.', 'Dungeen koperan.'],
+          ['Doktoor nga.', 'Doo doktoor.'],
+          ['Mekanise laa.', 'Duma mekanise.'],
+          ['Mool ngeen.', 'Dungeen mool.'],
+          ['Ràbb la.', 'Du ràbb.'],
+          ['Sinwaa lañu.', 'Duñu sinwaa.'],
+          ['Farañse nga.', 'Doo farañse.'],
+          ['Dongo nga.', 'Doo dongo.'],
+          ['Jàngalekat ngeen.', 'Dungeen jàngalekat.'],
+          ['Cuubkat la.', 'Du cuubkat.'],
+          ['Jaaykat la.', 'Du jaaykat.'],
+          ['Surga nga.', 'Doo surga.'],
+          ['Sardiñe lañu.', 'Duñu sardiñe.'],
+          ['Waa taax lañu.', 'Duñu waa taax.']
+        ]
+      },
+      {
+        title: 'II. Les pronoms possessifs',
+        instruction: 'Transformer selon le modèle : « J’ai une maison » → « Voici ma maison ». Les personnes et les noms possédés sont conservés.',
+        items: [
+          ['Am nga fas.', 'Sa fas a ngi !'],
+          ['Am nga xaj.', 'Sa xaj a ngi !'],
+          ['Man ak Omar, am nañu kër.', 'Sunuy kër a ngi !'],
+          ['Am ngeen doom.', 'Seen doom a ngi !'],
+          ['Omar am na gan.', 'Gan-am a ngi !'],
+          ['Am nga mbàjj.', 'Sa mbàjj a ngi !'],
+          ['Am naa jabar.', 'Suma jabar a ngi !'],
+          ['Omar ak Abdu, am nañu gan.', 'Seen gan a ngi !'],
+          ['Am na xarit.', 'Xarit-am a ngi !'],
+          ['Am ngeen jën.', 'Seen jën a ngi !'],
+          ['Pierre ak Sofi, am nañu kamera.', 'Seen kamera a ngi !'],
+          ['Am naa fetal.', 'Suma fetal a ngi !'],
+          ['Am nga ay lonet.', 'Say lonet a ngi !']
+        ]
+      },
+      {
+        title: 'III. Pronom objet — troisième personne',
+        instruction: 'Remplacer le nom complément par le pronom objet correspondant : ko au singulier, leen au pluriel.',
+        items: [
+          ['Dëgg naa wolof.', 'Dëgg naa ko.'],
+          ['Gis naa Aliw ak Omar.', 'Gis naa leen.'],
+          ['Xam naa sa jabar.', 'Xam naa ko.'],
+          ['Jaay nga mburu mi ak suukar si.', 'Jaay nga leen.'],
+          ['Raxas na tankam.', 'Raxas na ko.'],
+          ['Fóot nañu suñu sëer ak suñu darab.', 'Fóot nañu leen.'],
+          ['Omar jaay na fas wi.', 'Omar jaay na ko.'],
+          ['Nag wi lekk na dugub ji ak mboq mi.', 'Nag wi lekk na leen.'],
+          ['Ubbi naa bunt bi.', 'Ubbi naa ko.'],
+          ['Fàtte nga wolof.', 'Fàtte nga ko.'],
+          ['Réeeral nga xaalis bi ak caabi ji.', 'Réeeral nga leen.'],
+          ['Faj naa xale bi ak yaayam.', 'Faj naa leen.']
+        ]
+      },
+      {
+        title: 'IV. Poser la question : « Qu’est-ce que ? »',
+        instruction: 'Transformer les phrases en questions avec lan, selon les modèles du manuel.',
+        items: [
+          ['Lekk na gannaar.', 'Lan la lekk ?'],
+          ['Jàng na wolof.', 'Lan la jàng ?'],
+          ['Jënd na ay cuub.', 'Lan la jënd ?'],
+          ['Sànni na jën wi.', 'Lan la sànni ?'],
+          ['Lem na simisam.', 'Lan la lem ?'],
+          ['Ubbi na téere bi.', 'Lan la ubbi ?'],
+          ['For na lam bi.', 'Lan la for ?'],
+          ['Toj na kaas bi.', 'Lan la toj ?'],
+          ['Fóot na tubéy bi.', 'Lan la fóot ?'],
+          ['Jàng na téere bi.', 'Lan la jàng ?'],
+          ['Jënd na xar.', 'Lan la jënd ?'],
+          ['Omar a ngiy lekk gannaar.', 'Lan lay lekk ?'],
+          ['Omar a ngiy waxale kër.', 'Lan lay waxale ?'],
+          ['Yaa ngiy daaj pont.', 'Lan ngay daaj ?'],
+          ['Maa ngiy defar dàll.', 'Lan laay defar ?'],
+          ['Ñu ngiy jàng téere bi.', 'Lan lañuy jàng ?'],
+          ['Yeenay ngiy portale ay pice.', 'Lan ngeen di portale ?'],
+          ['Ñu ngiy fóot tubéy bi.', 'Lan lañuy fóot ?'],
+          ['Maa ngiy ubbi téere bi.', 'Lan laay ubbi ?'],
+          ['Yeena ngiy jàng wolof.', 'Lan ngeen di jàng ?'],
+          ['Bookar a ngiy lem simisam.', 'Lan lay lem ?'],
+          ['Yaa ngiy tàggat fas wi.', 'Lan ngay tàggat ?']
+        ]
+      },
+      {
+        title: 'V. Poser la question : « Où est-ce que ? »',
+        instruction: 'Transformer avec fan la / fan ngay / fan laay selon la personne et la forme verbale.',
+        items: [
+          ['Pierre Dumas a ngiy dem pàkku lujj.', 'Fan lay dem ?'],
+          ['Omar a ngiy dem Ndar.', 'Fan lay dem ?'],
+          ['Yaa ngiy xool ci suuf.', 'Fan ngay xool ?'],
+          ['Maa ngiy dugg ci néeg bi.', 'Fan laay dugg ?'],
+          ['Yeena ngiy toog ci basan bi.', 'Fan ngeen di toog ?'],
+          ['Mu ngiy dem ekool.', 'Fan lay dem ?'],
+          ['Maa ngiy xool ci kow.', 'Fan laay xool ?'],
+          ['Omar a ngiy dugg ci néeg bi.', 'Fan lay dugg ?'],
+          ['Yaa ngiy toog ci basan bi.', 'Fan ngay toog ?'],
+          ['Yeena ngiy dem tefes.', 'Fan ngeen di dem ?'],
+          ['Maa ngiy dem Kermel.', 'Fan laay dem ?']
+        ]
+      },
+      {
+        title: 'VI. Poser les questions « Quand ? », « Où ? », « Quoi ? »',
+        instruction: 'Transformer les phrases en questions avec kañ, fan ou lan.',
+        items: [
+          ['Omar dafa agsi ci timis.', 'Kañ la Omar agsi ?'],
+          ['Omar dafa dem sinemaa.', 'Fan la Omar dem ?'],
+          ['Omar dafa jënd muus.', 'Lan la Omar jënd ?'],
+          ['Muus mi dugg na ci néeg bi.', 'Fan la muus mi dugg ?'],
+          ['Pierre Dumas dem na Ndar ci suba.', 'Kañ la P. dem Ndar ou Fan la P. dem ci suba ?'],
+          ['Nappkat bi jàpp na sëdd.', 'Lan la nappkat bi jàpp ?'],
+          ['Suley dellu na Ndar ci ngoon.', 'Kañ la Suley dellu Ndar ? ou Fan la Suley dellu ci ngoon ?'],
+          ['Xale yi dem nañu ekool.', 'Fan la xale yi dem ?'],
+          ['Xale bi dafa bëgg sokolas.', 'Lan la xale bi bëgg ?'],
+          ['Omar agsi na ci guddi.', 'Kañ la Omar agsi ?'],
+          ['Omar sang na fas wi.', 'Lan la Omar sang ?'],
+          ['Xaj bi tëdd na ci lal bi.', 'Fan la xaj bi tëdd ?'],
+          ['Aliw nuyu na Pierre Dumas ci suba.', 'Kañ la Aliw nuyu P. ?']
+        ]
+      }
+    ],
+    notes: [
+      'Le manuel explique qu’il n’existe pas de verbe « être » autonome en wolof : l’affirmation d’identité utilise notamment -la, tandis que la négation utilise duma, doo, du, duñu, dungeen selon la personne.',
+      'Les formes -na sont résultatives avec les verbes d’action, mais peuvent exprimer un état présent avec des verbes comme dégg.',
+      'Les questions ouvertes se construisent notamment avec lan (quoi), fan (où) et kañ (quand). Les exercices restent séparés en six ensembles.',
+      'Le manuel présente les pronoms possessifs avec le présentatif a ngi, et les pronoms objets de troisième personne ko / leen.'
+    ]
+  },
 ];
