@@ -103,7 +103,7 @@ export const wolofSupplementaryLessons = [
       'Le wolof ne distingue pas le masculin du féminin dans les pronoms mu (« il/elle ») et ñu (« ils/elles »).',
       'Les exemples et les exercices sont conservés dans la convention orthographique latine du manuel. Certaines formes typographiques anciennes ont été normalisées uniquement lorsque la lecture était claire.'
     ]
-  }
+  },
   {
     id: 'wo-les-2',
     level: 'A0',
