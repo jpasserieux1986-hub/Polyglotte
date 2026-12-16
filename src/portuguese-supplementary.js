@@ -1472,5 +1472,201 @@ export const portugueseSupplementaryLessons = [
       "solution": "Ela não quer vinho, porque não pode beber."
     }
   ]
+},
+{
+  "id": "pt-les-13",
+  "sourceLessonNumber": 13,
+  "level": "A1",
+  "title": "Problèmes avec les maths",
+  "subtitle": "Parler de sa famille et de l’âge",
+  "sourcePages": {
+    "dialogue": [
+      213,
+      214
+    ],
+    "grammar": [
+      214
+    ],
+    "exercises": [
+      214,
+      215
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Quantos irmãos tens?",
+      "kouantouch iRmãouch tẽch",
+      "Combien [de] frères [et sœurs] as-tu ?"
+    ],
+    [
+      "",
+      "Nós somos dois irmãos e duas irmãs.",
+      "nôch sômouj dôjch iRmãouch i douäz iRmãch",
+      "Nous sommes deux frères et deux sœurs."
+    ],
+    [
+      "",
+      "O irmão e uma irmã são mais novos do que eu. A outra irmã é mais velha.",
+      "ou iRmãou i oumä iRmã sãou maïch nôvouch dou k éou à ôträ iRmã é maïch vélyä",
+      "Mon frère et une de mes sœurs sont plus jeunes que moi. L’autre sœur est plus âgée."
+    ],
+    [
+      "",
+      "E que idade têm?",
+      "i kè idadch tẽï",
+      "Et quel âge ont-ils ?"
+    ],
+    [
+      "",
+      "Este ano o meu irmão faz 16 (dezasseis) anos e a minha irmã mais nova faz 17 (dezassete).",
+      "échti änou ou méou iRmãou fäz dézässèj änouch i à mignä iRmã maïch nôvä fäz dézässèt",
+      "Cette année, mon frère aura 16 ans et ma sœur cadette aura 17 ans."
+    ],
+    [
+      "",
+      "E quantos anos tem a tua irmã mais velha?",
+      "i kouantouch änouch tẽ à touä iRmã maïch vélyä",
+      "Et quel âge a ta sœur aînée ?"
+    ],
+    [
+      "",
+      "Tem mais 6 (seis) anos do que eu. Eu tenho quase 23 (vinte e três) e ela tem 30 (trinta).",
+      "tẽ maïch séjch änouch dou k éou éou tẽ kouaz vint i tréz i élä tẽ trintä",
+      "Elle a six ans de plus que moi. J’ai presque 23 ans et elle en a 30."
+    ],
+    [
+      "",
+      "Tu tens quase 23, vocês têm 6 anos de diferença e ela já tem 30? Isso pode ser?",
+      "tou tẽch kouaz vint i tréz, vossech tẽï séjch änouch defferenssa i élä ja tẽ trintä issou pod ser",
+      "Tu as presque 23 ans, vous avez six ans d’écart et elle en a déjà 30 ? C’est possible ?"
+    ],
+    [
+      "",
+      "Espera. Estou confuso! Deixa-me pensar.",
+      "chpèRä chtô konfouzou déïchä-mè pẽssar",
+      "Attends. Je suis perdu ! Laisse-moi réfléchir (penser)."
+    ],
+    [
+      "",
+      "Não, não pode. Ela tem 29 (vinte e nove) anos, eu vou fazer 23.",
+      "nãou nãou pôd élä tẽ vint i nôv änouch éou vou fazéR vint i tréz",
+      "Non, ce n’est pas possible. Elle a 29 ans, je vais avoir 23 ans."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      5
+    ],
+    [
+      3,
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Il est important d’apprendre la variation associée aux mots irmão, « frère », et irmã, « sœur ». Il faut aussi souligner que l’on utilise irmãos pour parler de frères et sœurs de manière non définie, quand on ne sait pas si l’interlocuteur a des frères ou des sœurs."
+    },
+    {
+      "number": 2,
+      "text": "Voici la structure de comparaison : mais novo / velho (do que eu), « plus jeune / âgé (que moi) ». En fait, le mot do est optionnel : A Rita é mais velha (do) que tu, « Rita est plus âgée que toi ». Le second terme de comparaison peut aussi être omis : Nós somos mais novos, « Nous sommes plus jeunes »."
+    },
+    {
+      "number": 3,
+      "text": "Le verbe ter, « avoir », est irrégulier. Toutes les formes du présent de l’indicatif sont irrégulières, sauf la 1re personne du pluriel : eu tenho, tu tens, ele / ela tem, nós temos, vocês / eles / elas têm."
+    },
+    {
+      "number": 4,
+      "text": "Este ano, « cette année », est une expression qui permet de situer l’action dans le temps."
+    },
+    {
+      "number": 5,
+      "text": "Le verbe fazer, « faire », est irrégulier : faço, « je fais », et faz, « il / elle fait », sont les seules formes irrégulières au présent ; les autres formes suivent le modèle régulier. Vou fazer, « je vais faire / avoir », est un exemple de futur proche : ir conjugué + verbe principal à l’infinitif."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Vocês têm duas irmãs.",
+      "solution": "Vous avez deux sœurs."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Espera!",
+      "solution": "Attends !"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "A minha irmã é mais nova do que eu.",
+      "solution": "Ma sœur est plus jeune que moi."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "O meu tio também é mais velho do que tu.",
+      "solution": "Mon oncle est aussi plus âgé que toi."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Que idade têm vocês?",
+      "solution": "Quel âge avez-vous ?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Esta é … irmã.",
+      "translation": "Voici ma sœur.",
+      "solution": "Esta é a minha irmã."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "São mais … do que ela.",
+      "translation": "Vous êtes plus âgés qu’elle.",
+      "solution": "São mais velhos do que ela."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Quantas … eles …?",
+      "translation": "Combien de sœurs ont-ils ?",
+      "solution": "Quantas irmãs eles têm?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… 35 anos e … médicos.",
+      "translation": "Nous avons 35 ans et sommes médecins.",
+      "solution": "Temos 35 anos e somos médicos."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… gostam … vinho.",
+      "translation": "Ils n’aiment pas le vin.",
+      "solution": "Não gostam de vinho."
+    }
+  ]
 }
 ];
