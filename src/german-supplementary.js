@@ -558,5 +558,136 @@ export const germanSupplementaryLessons = [
       "solution": "Der Koffer ist sehr groß und er schließt gut."
     }
   ]
+},
+{
+  "id": "de-review-1",
+  "level": "A1",
+  "title": "Révision",
+  "subtitle": "Réviser la conjugaison, les articles et la négation",
+  "sourcePages": {
+    "dialogue": [
+      14
+    ],
+    "grammar": [
+      12,
+      13
+    ],
+    "exercises": []
+  },
+  "dialogue": [
+    [
+      "",
+      "Was machst du denn heute, Thomas?",
+      "",
+      "Que fais-tu donc aujourd’hui, Thomas ?"
+    ],
+    [
+      "",
+      "Ich gehe in die Stadt.",
+      "",
+      "Je vais en ville."
+    ],
+    [
+      "",
+      "Gehst du allein?",
+      "",
+      "[Y] vas-tu seul ?"
+    ],
+    [
+      "",
+      "Nein, Julia kommt mit.",
+      "",
+      "Non, Julia vient avec [moi]."
+    ],
+    [
+      "",
+      "Ihr habt Glück, ihr seid zusammen.",
+      "",
+      "Vous avez [de la] chance, vous êtes ensemble."
+    ],
+    [
+      "",
+      "Ich bin immer allein. Warum?",
+      "",
+      "[Moi], je suis toujours seul. Pourquoi ?"
+    ],
+    [
+      "",
+      "Also komm mit!",
+      "",
+      "Alors viens avec [nous] !"
+    ],
+    [
+      "",
+      "Ja, warum nicht.",
+      "",
+      "Oui, pourquoi pas."
+    ],
+    [
+      "",
+      "Was machen wir denn dort?",
+      "",
+      "Qu’allons-nous (donc) faire là-bas ?"
+    ],
+    [
+      "",
+      "Geschäfte ansehen, ein Bier trinken, oder zwei.",
+      "",
+      "Regarder [les] magasins, boire une bière, ou deux."
+    ],
+    [
+      "",
+      "Ach, ich habe kein Geld.",
+      "",
+      "Oh, je n’ai pas d’argent."
+    ],
+    [
+      "",
+      "Ich bleibe zu Haus und lerne Deutsch.",
+      "",
+      "Je reste à la maison et [j’]apprends [l’]allemand."
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Le verbe se conjugue, comme en français, avec trois personnes au singulier : ich, « je », du, « tu », et er / sie / es, « il / elle / ce » (neutre), et trois personnes au pluriel : wir, « nous », ihr, « vous », sie, « ils / elles ». Il y a trois différences capitales par rapport au français : à la 3e personne du singulier, l’existence du neutre es ; à la 3e personne du pluriel, sie représente tous les genres (masculin, féminin et neutre) ; la forme de politesse Sie, « vous », s’écrit avec une majuscule."
+    },
+    {
+      "number": 2,
+      "text": "À l’indicatif présent, la 1re personne du singulier se termine par -e, la 2e par -st et la 3e par -t. Au pluriel, les 1re et 3e personnes sont semblables à l’infinitif (comme la 3e personne du singulier), et la 2e personne se termine par -t. La 2e personne du pluriel, ihr, « vous », est utilisée quand on tutoie plusieurs personnes ; le vous de politesse est Sie."
+    },
+    {
+      "number": 3,
+      "text": "Un nom peut occuper plusieurs fonctions dans une phrase : sujet, complément d’objet direct ou indirect, ou complément de nom. À chacune de ces fonctions correspond un « cas ». Lorsque le nom est sujet, il se trouve au nominatif ; lorsqu’il est complément direct, il se trouve à l’accusatif. L’ensemble des cas s’appelle une déclinaison."
+    },
+    {
+      "number": 4,
+      "text": "Il y a trois genres en allemand (der, die, das). Au pluriel, il n’y a qu’un seul et même article (die) pour les trois genres. Au singulier, les articles indéfinis ein, « un », et négatif kein, « pas un / pas de », sont semblables au masculin et au neutre. Il n’y a ni article partitif (de, du, de la, des) ni article indéfini au pluriel : Ich trinke Bier, « Je bois [de la] bière » ; Er hat Freunde in Deutschland, « Il a [des] amis en Allemagne »."
+    },
+    {
+      "number": 5,
+      "text": "N’oubliez pas de retenir un nom avec son article : le genre d’un nom en allemand ne correspond malheureusement que très rarement à son genre en français (par exemple der Platz, « la place », die Zeit, « le temps », das Haus, « la maison »)."
+    },
+    {
+      "number": 6,
+      "text": "La négation de l’article indéfini se fait à l’aide de l’article négatif kein(e), « pas un(e), pas de, aucun(e) » : Hat er ein Haus?, « A-t-il une maison ? » — Nein, er hat kein Haus, « Non, il n’a pas de maison ». En revanche, la négation de l’article défini se fait à l’aide d’un seul mot, nicht, « ne… pas ». Nicht se place soit à la fin de la phrase, soit avant le mot (ou le groupe de mots) concerné par la négation : Ich mache die Übungen nicht, « Je ne fais pas les exercices » ; Der Platz ist nicht frei, « La place n’est pas libre »."
+    }
+  ],
+  "exercises": []
 }
 ];
