@@ -330,5 +330,151 @@ export const portugueseSupplementaryLessons = [
       "solution": "Agora estudo três línguas."
     }
   ]
+},
+{
+  "id": "pt-les-6",
+  "sourceLessonNumber": 6,
+  "level": "A1",
+  "title": "Mon ami Pedro",
+  "subtitle": "Présenter sa famille et faire connaissance",
+  "sourcePages": {
+    "dialogue": [
+      199
+    ],
+    "grammar": [
+      200
+    ],
+    "exercises": [
+      200
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Olá, Pedro! Esta é a minha mãe, Madalena.",
+      "olá pédRou. echtá é à migná mädäléné",
+      "Salut, Pedro ! Voici (celle-ci est la) ma mère, Madalena."
+    ],
+    [
+      "",
+      "Ouvi falar muito do amigo Pedro.",
+      "évi fälaR mouitou dou &migou pédRou",
+      "[J’]ai beaucoup entendu parler de toi (j’entendis beaucoup parler de l’ami Pedro)."
+    ],
+    [
+      "",
+      "Olá, Senhora Madalena. Muito prazer em conhecê-la.",
+      "olá segnôr mädäléné moui\"tou pRézéR gr kougnessélä",
+      "Bonjour (salut), madame Madalena. Enchanté de faire votre connaissance (beaucoup plaisir en connaître-la)."
+    ],
+    [
+      "",
+      "Pedro, podes tratar-me por tu.",
+      "pédRou péch tRataRm pour tou",
+      "Pedro, tu peux me tutoyer (traiter-moi par tu)."
+    ],
+    [
+      "",
+      "Vou tentar, Senhora Madalena... Madalena!",
+      "vô té'taR segnôRá mädälénä mädälénä",
+      "Je vais essayer, madame Madalena… Madalena !"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Ouvi, « j’entendis », est la forme du verbe ouvir, « entendre, écouter », à la 1re personne du singulier du passé simple."
+    },
+    {
+      "number": 2,
+      "text": "Comme en français et dans beaucoup d’autres langues, il est primordial de faire attention aux prépositions qui accompagnent les verbes : falar de, « parler de » ; tratar por, « traiter par / tutoyer »."
+    },
+    {
+      "number": 3,
+      "text": "En portugais, contrairement au français, on peut associer les formes d’adresse Senhor, « monsieur », et Senhora, « madame », avec les prénoms, surtout pour les femmes."
+    },
+    {
+      "number": 4,
+      "text": "Muito prazer em conhecê-la (quand on fait la connaissance d’une femme) / conhecê-lo (quand on fait la connaissance d’un homme) est une formule utilisée pour répondre à une présentation et peut se traduire par « enchanté de faire votre connaissance »."
+    },
+    {
+      "number": 5,
+      "text": "Vou tentar, « je vais essayer », est un exemple de l’emploi du futur proche en portugais : le verbe ir, « aller », conjugué, suivi du verbe principal à l’infinitif."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Esta é a minha mãe, Madalena.",
+      "solution": "Voici ma mère, Madalena."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Muito prazer em conhecê-la.",
+      "solution": "Enchanté de faire votre connaissance."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Ouvi falar muito do Pedro.",
+      "solution": "J’ai beaucoup entendu parler de Pedro."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Podes tratar-me por tu.",
+      "solution": "Tu peux me tutoyer."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Vou tentar, Senhora Madalena.",
+      "solution": "Je vais essayer, madame Madalena."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… Pedro.",
+      "translation": "Voici mon ami Pedro.",
+      "solution": "O meu amigo Pedro."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… falar muito … .",
+      "translation": "J’ai beaucoup entendu parler de Pedro.",
+      "solution": "Ouvi falar muito do Pedro."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O Pedro pode tratar … .",
+      "translation": "Pedro peut tutoyer la mère de son ami.",
+      "solution": "O Pedro pode tratar a mãe do amigo por tu."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "A Senhora Madalena é a mãe … .",
+      "translation": "Madame Madalena est la mère de son ami.",
+      "solution": "A Senhora Madalena é a mãe do amigo."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Senhor Silva, muito prazer em … .",
+      "translation": "Monsieur Silva, enchanté de vous connaître.",
+      "solution": "Senhor Silva, muito prazer em conhecê-lo."
+    }
+  ]
 }
 ];
