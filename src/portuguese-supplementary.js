@@ -39,6 +39,156 @@ export const portugueseSupplementaryLessons = [
   {direction:'pt-fr',prompt:'Aqui somos só três, mas lá trabalham quatro!',solution:'Ici, nous ne sommes que trois, mais là-bas elles sont quatre à travailler !'},
   {direction:'fr-pt',prompt:'Muito …, João.',translation:'Enchanté, João.',solution:'Muito prazer, João.'},
   {direction:'fr-pt',prompt:'Nós … a Isabel e a Sofia.',translation:'Nous sommes Isabel et Sofia.',solution:'Nós somos a Isabel e a Sofia.'}
- ]}
-
+ ]},
+{
+  "id": "pt-les-4",
+  "sourceLessonNumber": 4,
+  "level": "A1",
+  "title": "La petite Inês",
+  "subtitle": "Présenter une enfant et décrire son apparence et son état",
+  "sourcePages": {
+    "dialogue": [
+      196
+    ],
+    "grammar": [
+      196
+    ],
+    "exercises": [
+      196,
+      197
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Olá, Joana!",
+      "olá jouänä",
+      "Salut, Joana !"
+    ],
+    [
+      "",
+      "Bom dia, Senhor Gomes! Como está?",
+      "bõm diá segnôr gômch kômou chta",
+      "Bonjour (bon jour), monsieur Gomes. Comment allez-vous (il-est) ?"
+    ],
+    [
+      "",
+      "Bem, obrigado. Quem é esta menina pequena?",
+      "bäï óbRigadou käÿ é èchtä menina pekénë",
+      "Bien, merci (obligé). Qui est cette petite fille (fille petite) ?"
+    ],
+    [
+      "",
+      "É a minha filha Inês.",
+      "é ä migná filyá inéch",
+      "[C’]est (la) ma fille Inês."
+    ],
+    [
+      "",
+      "Inês, és muito bonita!",
+      "inéch èch moui\"tou bounitá",
+      "Inês, [tu] es très jolie !"
+    ],
+    [
+      "",
+      "Agora não abre a boca. Está muito envergonhada.",
+      "4gôR& ngou abR & bôkä chta moui\"tou é'veRgougnada",
+      "(Maintenant) [elle] n’ouvre [pas] la bouche. [Elle] est très timide."
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 2,
+      "text": "está, « il / elle est », correspond à la 3e personne du singulier du verbe estar, « être ». En portugais, le vouvoiement est exprimé à travers l’usage de la 3e personne du singulier, soit avec un sujet sous-entendu (Como está?, « Comment allez-vous ? », littéralement « comment est-il ? »), soit par la désignation de l’interlocuteur à la 3e personne : Como está o Senhor Gomes?, « Comment allez-vous, monsieur Gomes ? »."
+    },
+    {
+      "number": 3,
+      "text": "En portugais, il faut mettre un article défini avant les possessifs, contrairement au français : a minha filha, « ma fille »."
+    },
+    {
+      "number": 4,
+      "text": "Voici un bon exemple illustrant la différence entre ser et estar : A Inês é bonita mas agora está envergonhada. Inês est belle mais (maintenant) elle est timide. Être belle (avec ser en portugais) correspond à une qualité stable, tandis qu’être timide (avec estar en portugais) correspond ici à un état passager."
+    },
+    {
+      "number": 5,
+      "text": "Voilà la 3e personne du singulier du verbe régulier abrir, « ouvrir », en -ir (3e conjugaison) : abre, « elle ouvre »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Bom dia, como está?",
+      "solution": "Bonjour, comment allez-vous ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Quem é esta menina?",
+      "solution": "Qui est cette fille ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "És muito bonita.",
+      "solution": "Tu es très jolie."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "A minha filha está muito envergonhada.",
+      "solution": "Ma fille est très timide."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Agora a menina não abre a boca.",
+      "solution": "(Maintenant) la fille n’ouvre pas la bouche."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Como …, senhor Gomes?",
+      "translation": "Comment allez-vous, monsieur Gomes ?",
+      "solution": "Como está, senhor Gomes?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "É … filha.",
+      "translation": "C’est ma fille.",
+      "solution": "É a minha filha."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O João … envergonhado.",
+      "translation": "João est timide.",
+      "solution": "O João está envergonhado."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Quem é …?",
+      "translation": "Qui est le garçon ?",
+      "solution": "Quem é o menino?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ela … pequena.",
+      "translation": "Elle est petite.",
+      "solution": "Ela é pequena."
+    }
+  ]
+}
 ];
