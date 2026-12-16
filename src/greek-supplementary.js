@@ -720,7 +720,7 @@ export const greekSupplementaryLessons = [
     {
       "direction": "el-fr",
       "prompt": "Κάθεται και περιμένει.",
-      "solution": "Il est assis et il attend."
+      "solution": "Il est en train d’attendre."
     },
     {
       "direction": "el-fr",
@@ -744,19 +744,19 @@ export const greekSupplementaryLessons = [
     },
     {
       "direction": "fr-el",
-      "prompt": "Πού … ;",
+      "prompt": "… ;",
       "translation": "Où sont-ils assis ?",
       "solution": "Πού κάθονται;"
     },
     {
       "direction": "fr-el",
-      "prompt": "… ένα τραπεζάκι ελεύθερο.",
-      "translation": "Il n’y a pas de table libre.",
-      "solution": "Δεν έχει ένα τραπεζάκι ελεύθερο."
+      "prompt": "… έχει ένα τραπεζάκι ελεύθερο.",
+      "translation": "Il y a une petite table libre.",
+      "solution": "Εκεί κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο."
     },
     {
       "direction": "fr-el",
-      "prompt": "Τα πλοία … τώρα … στο λιμάνι.",
+      "prompt": "Τα … φτάνουν τώρα στο λιμάνι.",
       "translation": "Les bateaux arrivent maintenant au port.",
       "solution": "Τα πλοία φτάνουν τώρα στο λιμάνι."
     },
