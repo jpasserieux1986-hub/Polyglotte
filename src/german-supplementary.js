@@ -986,8 +986,8 @@ export const germanSupplementaryLessons = [
   "exercises": [
     {
       "direction": "de-fr",
-      "prompt": "Um wie viel Uhr fährt der Zug nach Hannover ab?",
-      "solution": "À quelle heure part le train pour Hanovre ?"
+      "prompt": "Um wie viel Uhr fährt der Zug nach Berlin ab?",
+      "solution": "À quelle heure part le train pour Berlin ?"
     },
     {
       "direction": "de-fr",
@@ -996,7 +996,7 @@ export const germanSupplementaryLessons = [
     },
     {
       "direction": "de-fr",
-      "prompt": "Gute Reise! Ruf mich von Berlin aus an!",
+      "prompt": "Gute Reise! Ruf mich von Berlin an!",
       "solution": "Bon voyage ! Appelle-moi de Berlin !"
     },
     {
@@ -1006,8 +1006,8 @@ export const germanSupplementaryLessons = [
     },
     {
       "direction": "de-fr",
-      "prompt": "Warte, ich nehme auch den Zug nach Hannover.",
-      "solution": "Attends, je prends aussi le train pour Hanovre."
+      "prompt": "Warte! Ich nehme auch den Zug nach Hannover.",
+      "solution": "Attends ! Je prends aussi le train pour Hanovre."
     },
     {
       "direction": "fr-de",
