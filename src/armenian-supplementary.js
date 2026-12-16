@@ -29,6 +29,99 @@ export const armenianSupplementaryLessons = [
   {direction:'fr-hy',prompt:'Այսօր … փայլում է։',translation:'Aujourd’hui, le soleil brille.',solution:'Այսօր արևը փայլում է։'},
   {direction:'fr-hy',prompt:'… զբոսնենք։',translation:'Promenons-nous ensemble.',solution:'Միասին զբոսնենք։'},
   {direction:'fr-hy',prompt:'… է։',translation:'C’est fête.',solution:'Տոն է։'}
- ]}
-
+ ]},
+{
+  "id": "hy-les-3",
+  "sourceLessonNumber": 3,
+  "level": "A1",
+  "title": "Près de la fontaine",
+  "subtitle": "Parler de l’eau et proposer de boire",
+  "sourcePages": {
+    "dialogue": [
+      316
+    ],
+    "grammar": [
+      316
+    ],
+    "exercises": [
+      316,
+      317
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Աղբյուրի ջուր։",
+      "Aghpiouri djour",
+      "De l’eau de source."
+    ],
+    [
+      "",
+      "Մաքուր ջուր։",
+      "Maqour djour",
+      "De l’eau propre."
+    ],
+    [
+      "",
+      "Սառը ջուր։",
+      "Sarre djour",
+      "De l’eau fraîche."
+    ],
+    [
+      "",
+      "Գնանք աղբյուրի մոտ։",
+      "Genanq_aghpiouri motd",
+      "Allons près de la fontaine."
+    ],
+    [
+      "",
+      "Աղբյուրի ջուր խմենք։",
+      "Aghpiouri djour Kheménq",
+      "Buvons de l’eau de source."
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Աղբյուրի մաքուր ջուր։",
+      "solution": "De l’eau de source propre."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Աղբյուրի մոտ։",
+      "solution": "Près de la fontaine."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ջուր խմենք։",
+      "solution": "Buvons de l’eau."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Մաքուր …։",
+      "translation": "De l’eau propre.",
+      "solution": "Մաքուր ջուր։ — Maqour djour"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… ջուր խմենք։",
+      "translation": "Buvons de l’eau fraîche.",
+      "solution": "Սառը ջուր խմենք։ — Sarre djour kheménq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Գնանք …։",
+      "translation": "Allons boire.",
+      "solution": "Գնանք խմենք։ — Genanq kheménq"
+    }
+  ]
+}
 ];
