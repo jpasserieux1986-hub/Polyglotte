@@ -666,7 +666,7 @@ export const armenianSupplementaryLessons = [
     },
     {
       "direction": "fr-hy",
-      "prompt": "Արամի …, Վարդանը։",
+      "prompt": "Արամի …։ Վարդանը։",
       "translation": "Le camarade d’Aram, Vartan.",
       "solution": "Արամի ընկերը, Վարդանը։ — Arami enkére, Vartane"
     },
