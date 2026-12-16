@@ -1034,5 +1034,187 @@ export const germanSupplementaryLessons = [
       "solution": "Wir nehmen den Zug um sechzehn Uhr fünf in drei Minuten."
     }
   ]
+},
+{
+  "id": "de-les-17",
+  "sourceLessonNumber": 17,
+  "level": "A1",
+  "title": "Les chiffres fatiguent",
+  "subtitle": "Parler des nombres, des heures et du sommeil",
+  "sourcePages": {
+    "dialogue": [
+      20,
+      21
+    ],
+    "grammar": [
+      20,
+      21
+    ],
+    "exercises": [
+      21,
+      22
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ein Jahr hat zwölf Monate.",
+      "",
+      "Une année compte douze mois."
+    ],
+    [
+      "",
+      "Ein Monat hat dreißig oder einunddreißig Tage.",
+      "",
+      "Un mois compte trente ou trente et un jours."
+    ],
+    [
+      "",
+      "Pro Tag schläft man acht Stunden.",
+      "",
+      "On dort huit heures par jour."
+    ],
+    [
+      "",
+      "Neunzig Jahre, das macht neunzigmal dreihundertfünfundsechzig Tage:",
+      "",
+      "Quatre-vingt-dix ans, ça fait quatre-vingt-dix fois trois cent soixante-cinq jours :"
+    ],
+    [
+      "",
+      "also zweiunddreißigtausendachthundertfünfzig, und man schläft …",
+      "",
+      "donc trente-deux mille huit cent cinquante, et on dort…"
+    ],
+    [
+      "",
+      "Mensch, bin ich müde!",
+      "",
+      "(Homme) je suis fatigué !"
+    ],
+    [
+      "",
+      "Ich zähle morgen weiter.",
+      "",
+      "Je continuerai à compter demain."
+    ],
+    [
+      "",
+      "Gute Nacht!",
+      "",
+      "Bonne nuit !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Die Zahl, « le chiffre, le nombre », est féminin en allemand. Pensez toujours à apprendre le nom avec son article ! Notez aussi que bezahlen ou zahlen, « payer », est une dérivation de Zahl, « nombre »."
+    },
+    {
+      "number": 2,
+      "text": "Machen, « faire », employé avec un adjectif, prend le sens de « rendre » : müde machen (littéralement « rendre fatigué »), « fatiguer » ; glücklich machen, « rendre heureux », etc."
+    },
+    {
+      "number": 3,
+      "text": "De 21 jusqu’à 99, on indique l’unité avant la dizaine et on les relie par und : einundzwanzig (« un-et-vingt »), fünfundachtzig (« cinq-et-quatre-vingts »)."
+    },
+    {
+      "number": 4,
+      "text": "Le pronom indéfini man, « on », s’emploie quand on ne peut / veut pas définir le sujet : Man macht das nicht, « On ne fait pas cela ». Attention, man ne peut en aucun cas remplacer wir, « nous », contrairement au « on » français."
+    },
+    {
+      "number": 5,
+      "text": "Stunde, « heure », indique une durée : Eine Stunde hat sechzig Minuten, « Une heure compte soixante minutes ». En revanche, die Uhr, « l’heure », qui signifie également « la montre, l’horloge », désigne une heure précise : um fünf Uhr, « à cinq heures ». Notez que Uhr reste au singulier, tandis que Stunde se met au pluriel à partir d’une heure et demie."
+    },
+    {
+      "number": 6,
+      "text": "Jahr, « l’an », der Monat, « le mois », die Stunde, « l’heure » : souvenez-vous que le pluriel est uniformément die : die Jahre, die Monate, die Stunden."
+    },
+    {
+      "number": 7,
+      "text": "Schlafen, « dormir », se conjugue comme fahren : ich schlafe, mais du schläfst, er / sie / es schläft."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Wir machen die Übungen morgen weiter.",
+      "solution": "Nous continuerons les exercices demain."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Ein Jahr hat zwölf Monate und dreihundertfünfundsechzig Tage.",
+      "solution": "Une année compte douze mois et trois cent soixante-cinq jours."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Man schläft zweihundertvierzig Stunden pro Monat.",
+      "solution": "On dort deux cent quarante heures par mois."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Kinder, ich zähle bis drei und dann schlaft ihr!",
+      "solution": "Les enfants, je compte jusqu’à trois et ensuite vous dormez !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Mensch, macht schnell, der Zug wartet nicht!",
+      "solution": "(Homme) dépêchez-vous, le train n’attend pas !"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Das … man nicht.",
+      "translation": "On ne fait pas cela.",
+      "solution": "Das macht man nicht."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Ich möchte gern … . Gute Nacht!",
+      "translation": "Je voudrais dormir. Bonne nuit !",
+      "solution": "Ich möchte gern schlafen. Gute Nacht!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Ein Tag hat … Stunden.",
+      "translation": "Un jour compte vingt-quatre heures.",
+      "solution": "Ein Tag hat vierundzwanzig Stunden."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Er schläft … Stunden pro Nacht und im Büro … er … .",
+      "translation": "Il dort douze heures par nuit et au bureau, il continue à dormir.",
+      "solution": "Er schläft zwölf Stunden pro Nacht und im Büro schläft er weiter."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Die Zahl sieben … Glück.",
+      "translation": "Le nombre sept porte chance.",
+      "solution": "Die Zahl sieben bringt Glück."
+    }
+  ]
 }
 ];
