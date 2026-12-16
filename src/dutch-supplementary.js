@@ -98,7 +98,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-3',level:'A1',title:'Le taxi',subtitle:'Indiquer une destination et demander l’arrêt',dialogue:[
   ['Chauffeur','Dag meneer.','dakh me-neer','Bonjour monsieur.'],
   ['Passagère','Goedendag mevrouw.','khout-en-dakh me-vraou','Bonjour madame.'],
-  ['Chauffeur','Waar moet u zijn?','vaar mout u zayn','Où allez-vous ?'],
+  ['Chauffeur','Waar moet u zijn?','vaar mout u zayn','Où allez-vous (*où devez-vous être ?*) ?'],
   ['Passagère','Ik woon in de Koningstraat, op nummer tien.','ik voon in de koo-ning-straat, op num-mer teen','J’habite rue du Roi, au numéro dix.'],
   ['Chauffeur','Oh nee, u kunt hier stoppen.','ooh nay, u kunt hier stop-pen','Ah non, vous pouvez vous arrêter ici.']
  ],grammar:[
@@ -231,7 +231,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-5',level:'A1',title:'Au cinéma',subtitle:'Proposer une sortie',dialogue:[
   ['Julia','Ik heb zin om vanavond uit te gaan.','ik hep zin om van-aa-vond euyt te khaan','J’ai envie de sortir ce soir.'],
   ['Thomas','Dat is een prima idee.','dat is eun pri-ma i-dee','C’est une très bonne idée.'],
-  ['Julia','Waar gaan we naartoe?','vaar khaan ve naar-too','Où allons-nous ?'],
+  ['Julia','Waar gaan we naartoe?','vaar khaan ve naar-too','Où allons-nous (*vers où allons-nous ?*) ?'],
   ['Thomas','Wil je naar de film?','vil ye naar de film','Veux-tu aller au cinéma ?'],
   ['Julia','Oké, leuk!','o-kee, leuk','D’accord, chouette !'],
   ['Thomas','Naar welke voorstelling?','naar vel-ke voor-stel-ling','À quelle séance ?']
@@ -297,7 +297,7 @@ export const dutchSupplementaryLessons = [
 ],notes:['Le groupe om… te + infinitif exprime ici le but ou l’activité désirée.']},
  {id:'nl-les-6',level:'A1',title:'Un jour de congé',subtitle:'Parler de ses projets et de ses possibilités',dialogue:[
   ['Thomas','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
-  ['Julia','Wat kan ik gaan doen?','vat kan ik khaan doon','Que puis-je faire ?'],
+  ['Julia','Wat kan ik gaan doen?','vat kan ik khaan doon','Que puis-je faire (*que puis-je aller faire ?*) ?'],
   ['Thomas','Een stukje fietsen?','eun stuk-ye fiet-sen','Faire un petit tour à vélo ?'],
   ['Julia','Of naar het strand gaan?','of naar et strand khaan','Ou aller à la plage ?'],
   ['Thomas','Of boodschappen doen?','of bood-skhap-pen doon','Ou faire des courses ?'],
@@ -421,7 +421,7 @@ export const dutchSupplementaryLessons = [
   }
 ],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
-  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
+  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner (*tu peux deviner trois fois*) !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
   ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
