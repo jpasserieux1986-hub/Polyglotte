@@ -302,5 +302,172 @@ export const greekSupplementaryLessons = [
       "solution": "Ο Νίκος τρέχει στην αποβάθρα."
     }
   ]
+},
+{
+  "id": "el-les-14",
+  "sourceLessonNumber": 14,
+  "level": "A1",
+  "title": "Révision",
+  "subtitle": "Réviser les salutations, les questions et le voyage en bateau",
+  "sourcePages": {
+    "dialogue": [
+      116,
+      117
+    ],
+    "grammar": [
+      115,
+      116
+    ],
+    "exercises": [
+      117
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Γεια σου Λίτσα! Τι κάνεις;",
+      "ya sou-litsa ti-kaniss",
+      "Salut Litsa ! Comment vas-tu ?"
+    ],
+    [
+      "",
+      "Καλά, εσύ;",
+      "kala essi",
+      "Bien, et toi ?"
+    ],
+    [
+      "",
+      "Καλά! Ευχαριστώ.",
+      "kala efharisto",
+      "Bien ! Merci."
+    ],
+    [
+      "",
+      "Τι κάνεις εδώ;",
+      "ti-kaniss édo",
+      "Que fais-tu ici ?"
+    ],
+    [
+      "",
+      "Περιμένω τον Νίκο μισή ώρα ήδη.",
+      "périméno ton-niko misi-ora-idhi",
+      "J’attends Nikos depuis déjà une demi-heure."
+    ],
+    [
+      "",
+      "Και πού είναι;",
+      "ke-pou-iné",
+      "Et où est-il ?"
+    ],
+    [
+      "",
+      "Δεν ξέρω και δεν απαντά στο τηλέφωνο.",
+      "dhen-kséro ke-dhen-apanda sto-tiléfono",
+      "Je ne sais pas et il ne répond pas au téléphone."
+    ],
+    [
+      "",
+      "Φεύγουμε ταξίδι μαζί στην Καλόνησο.",
+      "févgoumé taksidhi mazi stin-kalonisso",
+      "Nous partons ensemble en voyage à Kalonissos."
+    ],
+    [
+      "",
+      "Τι ώρα είναι τώρα;",
+      "ti-ora-iné tora",
+      "Quelle heure est-il maintenant ?"
+    ],
+    [
+      "",
+      "Είναι πέντε και μισή.",
+      "iné pénte ke-misi",
+      "Il est cinq heures et demie."
+    ],
+    [
+      "",
+      "Να ο Νίκος! Έρχεται!",
+      "na-o-nikos érkété",
+      "Voilà Nikos ! Il arrive !"
+    ],
+    [
+      "",
+      "Άντε, γρήγορα!",
+      "adé grigora",
+      "Allez, dépêche-toi !"
+    ],
+    [
+      "",
+      "Σε περιμένω αλλά το πλοίο μας δεν περιμένει.",
+      "sé-périméno ala to-plio-mas dhen-périméni",
+      "Je t’attends, mais notre bateau n’attend pas."
+    ],
+    [
+      "",
+      "Άντε, γεια σου Λίτσα, καλό ταξίδι!",
+      "adé ya-sou-litsa kalo-taksidhi",
+      "Allez, salut Litsa, bon voyage !"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Le grec possède quatre cas : le vocatif (pour interpeller quelqu’un), le nominatif (sujet), l’accusatif (complément d’objet direct) et le génitif (complément du nom ou possessif)."
+    },
+    {
+      "number": 2,
+      "text": "L’article défini se décline selon le genre, le nombre et le cas. Le nominatif singulier est ο (masculin), η (féminin), το (neutre) ; au pluriel, οι (masculin), οι (féminin) et τα (neutre). Le génitif pluriel est identique pour les trois genres."
+    },
+    {
+      "number": 3,
+      "text": "Nous avons rencontré trois types de pronoms personnels : le pronom sujet (εγώ, « je » ; εσύ, « tu » ; αυτός / αυτή / αυτό, « il / elle / ce »), le pronom complément d’objet (με, « me » ; σε, « te / toi ») et le pronom complément du nom qui sert de possessif (μου, « mon / ma » ; σου, « ton / ta » ; του, « son / sa » ; μας, « notre » ; σας, « votre »)."
+    },
+    {
+      "number": 4,
+      "text": "Les adjectifs s’accordent en genre et en nombre et, en grec, ils s’accordent aussi avec le cas du nom auquel ils se rapportent."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "έρχομαι, έρχεσαι, έρχεται",
+      "solution": "Je viens, tu viens, il / elle vient."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "κοιτάζω, δεν κοιτάζεις, κοιτάζει",
+      "solution": "Je regarde, tu ne regardes pas, il / elle regarde."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "ξέρω, δεν ξέρεις, δεν ξέρει",
+      "solution": "Je sais, tu ne sais pas, il / elle ne sait pas."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "πού είναι;",
+      "solution": "Où est-il / elle ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "σε περιμένω",
+      "solution": "Je t’attends."
+    }
+  ]
 }
 ];
