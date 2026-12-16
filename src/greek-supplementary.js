@@ -773,5 +773,151 @@ export const greekSupplementaryLessons = [
       "solution": "Δεν ξέρω πού κατοικείς."
     }
   ]
+},
+{
+  "id": "el-les-17",
+  "sourceLessonNumber": 17,
+  "level": "A1",
+  "title": "La commande",
+  "subtitle": "Commander une boisson au café",
+  "sourcePages": {
+    "dialogue": [
+      121,
+      122
+    ],
+    "grammar": [
+      122
+    ],
+    "exercises": [
+      123
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Έρχεται ο σερβιτόρος!",
+      "èrÇHèté o-sérvitoross",
+      "Le serveur arrive !"
+    ],
+    [
+      "",
+      "Τι θα πιείτε;",
+      "ti-THa-piité",
+      "Que voulez-vous boire ?"
+    ],
+    [
+      "",
+      "Λοιπόν: έναν ελληνικό καφέ γλυκό, ένα φραπέ και μια πορτοκαλάδα, παρακαλώ.",
+      "lipon énan éliniko kafé gliko éna frappé ke mia portokalada parakalo",
+      "Alors : un café grec sucré, un frappé et un jus d’orange, s’il vous plaît."
+    ],
+    [
+      "",
+      "Μετά από λίγη ώρα, ο σερβιτόρος τους φέρνει την παραγγελία και ένα ποτήρι νερό και λέει:",
+      "méta apo ligi ora o servitoros tous ferni tin paraggelia ke ena potiri nero ke lei",
+      "Peu de temps après, le serveur leur apporte la commande et un verre d’eau, et dit :"
+    ],
+    [
+      "",
+      "Ορίστε!",
+      "oriste",
+      "Voici !"
+    ],
+    [
+      "",
+      "Ο Κώστας πληρώνει και λέει:",
+      "o-kostas plironi ke lei",
+      "Kostas paie et dit :"
+    ],
+    [
+      "",
+      "Ευχαριστούμε.",
+      "efharistoume",
+      "Merci."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      4
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Dans θα πιείτε, « vous boirez », vous reconnaissez la racine πι- de πιω, « je bois », vue précédemment. Le futur du grec moderne est précédé de θα, issu de θέλω να, « je veux que ». Les terminaisons sont les mêmes qu’au présent."
+    },
+    {
+      "number": 2,
+      "text": "Le mot ο καφές, « le café », est un masculin en -ές ; à l’accusatif singulier, il devient τον καφέ."
+    },
+    {
+      "number": 3,
+      "text": "λίγο signifie « peu », « un peu ». L’adjectif se décline selon le genre : λίγος, λίγη, λίγο. Ici, λίγη ώρα signifie « un peu de temps »."
+    },
+    {
+      "number": 4,
+      "text": "τους, « à eux / leur », est un pronom personnel complément d’attribution. Cette forme est identique au complément du nom qui sert de possessif : το πλοίο τους, « leur bateau »."
+    },
+    {
+      "number": 5,
+      "text": "Ορίστε! est une expression employée par les commerçants pour accueillir les clients, lorsqu’ils apportent la commande ou rendent la monnaie. Elle peut se traduire par « voici », « tenez » ou « voilà », selon la situation."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Θέλετε να πιείτε κάτι;",
+      "solution": "Voulez-vous boire quelque chose ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Τι τους φέρνει ο σερβιτόρος;",
+      "solution": "Que leur apporte le serveur ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ο σερβιτόρος τους φέρνει τον ελληνικό καφέ, ένα ποτήρι νερό και μια πορτοκαλάδα.",
+      "solution": "Le serveur leur apporte le café grec, un verre d’eau et un jus d’orange."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Τι λέει ο Κώστας στο σερβιτόρο;",
+      "solution": "Que dit Kostas au serveur ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Σ’ ευχαριστώ.",
+      "solution": "Je te remercie."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Πού θα … ;",
+      "translation": "Où irons-nous ?",
+      "solution": "Πού θα πάμε;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Δεν … τι … .",
+      "translation": "Je ne sais pas ce qu’il veut.",
+      "solution": "Δεν ξέρω τι θέλει."
+    }
+  ]
 }
 ];
