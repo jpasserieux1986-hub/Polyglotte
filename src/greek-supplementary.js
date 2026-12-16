@@ -20,4 +20,23 @@ export const greekSupplementaryLessons = [
   {direction:'fr-el',prompt:'… στο πλοίο.',translation:'Nous t’attendons sur le bateau.',solution:'Σε περιμένουμε στο πλοίο.'},
   {direction:'fr-el',prompt:'Το τηλέφωνό του … .',translation:'Son téléphone ne répond pas.',solution:'Το τηλέφωνό του δεν απαντά.'}
  ]}
+
+,
+ {id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court',subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
+  ['','Λοιπόν, πού είναι ο Νίκος;','Lipón, pú íne o Níkos?','Alors, où est Nikos ?'],
+  ['','Είναι στο λιμάνι. Τρέχει.','Íne sto limáni. Tréchi.','Il est au port. Il court.'],
+  ['','Αχ! Ο Νίκος όλο τρέχει.','Ach! O Níkos ólo tréchi.','Ah ! Nikos est toujours en train de courir.'],
+  ['','Δεν ξέρω γιατί.','Dhen xéro yiatí.','Je ne sais pas pourquoi.'],
+  ['','Γιατί δεν κοιτάζει ποτέ το ρολόι του!','Yiatí dhen kitázi poté to rolói tou!','Parce qu’il ne regarde jamais sa montre !']
+ ],sourceNotes:[
+  {number:1,text:'Όλο, tout le temps, est un adverbe dérivé de l’adjectif όλος, tout.'},
+  {number:2,text:'Γιατί sert à la fois d’adverbe interrogatif « pourquoi ? » et de conjonction « parce que ». Précédé de l’article neutre το, το γιατί signifie « le pourquoi », la raison.'}
+ ],exercises:[
+  {direction:'el-fr',prompt:'Δεν ξέρω το γιατί.',solution:'Je ne connais pas la raison / Je ne sais pas pourquoi.'},
+  {direction:'el-fr',prompt:'Πού είναι το τηλέφωνό σου;',solution:'Où est ton téléphone ?'},
+  {direction:'el-fr',prompt:'Ξέρεις πού είναι;',solution:'Tu sais où il est ?'},
+  {direction:'el-fr',prompt:'Ο Κώστας δεν απαντά στο τηλέφωνο.',solution:'Kostas ne répond pas au téléphone.'},
+  {direction:'el-fr',prompt:'Καλό ταξίδι!',solution:'Bon voyage !'}
+ ]}
+
 ];
