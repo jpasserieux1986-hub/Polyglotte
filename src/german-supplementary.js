@@ -1390,5 +1390,134 @@ export const germanSupplementaryLessons = [
       "solution": "Bis bald! Viele Grüße, dein Thomas."
     }
   ]
+},
+{
+  "id": "de-les-19",
+  "sourceLessonNumber": 19,
+  "level": "A1",
+  "title": "Manger ? Oui, volontiers ! Mais quoi ?",
+  "subtitle": "Dire si l’on a faim ou soif et chercher à manger",
+  "sourcePages": {
+    "dialogue": [
+      24,
+      25
+    ],
+    "grammar": [
+      25
+    ],
+    "exercises": [
+      26
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Jetzt laufen wir schon zwei Stunden.",
+      "",
+      "Ça fait déjà deux heures que nous marchons (maintenant nous marchons déjà deux heures)."
+    ],
+    [
+      "",
+      "Sag mal, hast du keinen Hunger?",
+      "",
+      "Dis donc (fois), tu n’as pas faim ?"
+    ],
+    [
+      "",
+      "Doch, natürlich, und auch Durst.",
+      "",
+      "Si, bien sûr, et soif aussi."
+    ],
+    [
+      "",
+      "Also, was machen wir?",
+      "",
+      "Alors, qu’est-ce qu’on fait ?"
+    ],
+    [
+      "",
+      "Kaufen wir etwas zu essen!",
+      "",
+      "Achetons quelque chose à manger !"
+    ],
+    [
+      "",
+      "Wo denn? Hier gibt es keinen Supermarkt, keine Kneipe, nichts.",
+      "",
+      "Où ça (donc) ? Il n’y a pas de supermarché, pas de bistrot, rien."
+    ],
+    [
+      "",
+      "Suchen wir eine Tankstelle!",
+      "",
+      "Cherchons une station-service !"
+    ],
+    [
+      "",
+      "Wozu?",
+      "",
+      "Pour quoi [faire] ?"
+    ],
+    [
+      "",
+      "Dort finden wir sicher was.",
+      "",
+      "On trouvera certainement quelque chose."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      1
+    ],
+    [
+      4
+    ],
+    [
+      7
+    ],
+    [
+      7
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Dans les expressions sans article, on emploie la négation kein- : Zeit haben, « avoir le temps » ; keine Zeit haben, « ne pas avoir le temps » ; Hunger haben, « avoir faim » ; keinen Hunger haben, « ne pas avoir faim ». La terminaison -en de keinen indique que Hunger est masculin. Nous aurions eu kein s’il était neutre."
+    },
+    {
+      "number": 2,
+      "text": "Si, en réponse à une question négative, se traduit par doch : Heißen Sie nicht Sonja?, « Ne vous appelez-vous pas Sonja ? » — Doch, natürlich, ich bin Sonja, « Si, bien sûr, je suis Sonja ». En revanche, si (= tellement) suivi d’un adjectif ou d’un adverbe se traduit par so : Die Zeit vergeht so schnell, « Le temps passe si vite »."
+    },
+    {
+      "number": 3,
+      "text": "Durst, « soif », tout comme Hunger, « faim », est masculin : Er hat Durst, « Il a soif » ; Er hat keinen Durst, « Il n’a pas soif »."
+    },
+    {
+      "number": 4,
+      "text": "Zu devant un infinitif signifie « à », « de » ou « pour », suivant le cas : Wir haben keine Zeit zu schlafen, « Nous n’avons pas le temps de dormir » ; Sie haben nichts zu trinken, « Ils n’ont rien à boire »."
+    },
+    {
+      "number": 7,
+      "text": "Wozu signifie « pour quoi faire ? », « à quoi bon ? », « dans quel but ? ». On emploie souvent warum, « pourquoi », si l’on veut seulement savoir à quoi sert quelque chose ; wozu s’emploie lorsqu’on demande le but. Le mot zu devant un autre verbe est rejeté à la fin de la proposition."
+    }
+  ],
+  "exercises": []
 }
 ];
