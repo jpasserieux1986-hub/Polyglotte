@@ -857,8 +857,8 @@ export const portugueseSupplementaryLessons = [
     },
     {
       "direction": "pt-fr",
-      "prompt": "Onde fica a vossa casa?",
-      "solution": "Où se trouve votre maison ?"
+      "prompt": "Onde fica o vosso prédio?",
+      "solution": "Où se trouve votre immeuble ?"
     },
     {
       "direction": "pt-fr",
@@ -877,7 +877,7 @@ export const portugueseSupplementaryLessons = [
     },
     {
       "direction": "fr-pt",
-      "prompt": "Nós moramos … .",
+      "prompt": "Nós … aqui.",
       "translation": "Nous habitons ici.",
       "solution": "Nós moramos aqui."
     },
