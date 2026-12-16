@@ -1027,7 +1027,7 @@ export const portugueseSupplementaryLessons = [
     {
       "direction": "pt-fr",
       "prompt": "Estamos envergonhados!",
-      "solution": "Nous sommes gênés !"
+      "solution": "Nous sommes timides / gênés !"
     },
     {
       "direction": "pt-fr",
@@ -1051,9 +1051,9 @@ export const portugueseSupplementaryLessons = [
     },
     {
       "direction": "fr-pt",
-      "prompt": "Esta … é muito … .",
-      "translation": "Cette surprise est très bonne.",
-      "solution": "Esta surpresa é muito boa."
+      "prompt": "Esta … é muito … . Obrigado!",
+      "translation": "Cette surprise est très bonne. Merci ! (dit par un homme)",
+      "solution": "Esta surpresa é muito boa. Obrigado!"
     },
     {
       "direction": "fr-pt",
@@ -1075,7 +1075,7 @@ export const portugueseSupplementaryLessons = [
     },
     {
       "direction": "fr-pt",
-      "prompt": "Amanhã, … Pedro e … Inês um café … do almoço.",
+      "prompt": "Amanhã, … Pedro e … Inês … um café … do almoço.",
       "translation": "Demain, Pedro et Inês prennent un café après le déjeuner.",
       "solution": "Amanhã, o Pedro e a Inês tomam um café depois do almoço."
     }
