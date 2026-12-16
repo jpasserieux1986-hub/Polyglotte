@@ -341,5 +341,147 @@ export const portugueseSupplementaryLessons = [
       "solution": "Ela é pequena."
     }
   ]
+},
+{
+  "id": "pt-les-5",
+  "sourceLessonNumber": 5,
+  "level": "A1",
+  "title": "Au travail",
+  "subtitle": "Parler des langues que l’on connaît",
+  "sourcePages": {
+    "dialogue": [
+      197,
+      198
+    ],
+    "grammar": [
+      198
+    ],
+    "exercises": [
+      198
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Senhor Silva! Quantas línguas fala?",
+      "segnôR silvä kouëtäj Iigouäch fala",
+      "Monsieur Silva ! Combien [de] langues parlez[-vous] (il-parle) ?"
+    ],
+    [
+      "",
+      "Falo três línguas: português, inglês e um pouco de espanhol.",
+      "falo tréj Iigouäch pouRtouguéch Fgléz i ou\" pôkou d chp",
+      "[Je] parle trois langues : portugais, anglais et un peu d’(de) espagnol."
+    ],
+    [
+      "",
+      "Não sabe francês?",
+      "nãou\" sab fR&'sséch",
+      "[Vous] ne parlez (il-sait) [pas le] français ?"
+    ],
+    [
+      "",
+      "Estudei três anos, mas agora só sei escrever “Olá” e “Adeus” em francês.",
+      "chtoudäi {Réz änouj mäz agora chkRevéR ôla i ädéouch fR&'sséch",
+      "[Je l’]ai étudié (étudiai) [pendant] trois ans, mais aujourd’hui (maintenant) [je ne] sais (seulement je-sais) écrire [que] « salut » et « au revoir » (adieu) en français."
+    ],
+    [
+      "",
+      "Muito bem!",
+      "moui\"tou bar",
+      "Très bien !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 2,
+      "text": "Fala, « il / elle parle », est la forme de la 3e personne du singulier du verbe régulier falar, « parler ». Ici, nous voyons à nouveau que le vouvoiement est exprimé à travers l’usage de la 3e personne du singulier : Quantas línguas fala (o Senhor Silva)?, « Combien de langues parlez-vous (monsieur Silva) ? »."
+    },
+    {
+      "number": 3,
+      "text": "Le verbe saber, « savoir, connaître », se termine en -er (2e conjugaison), mais présente quelques irrégularités, comme la 1re personne du singulier : sei, « je sais ». On peut utiliser saber pour indiquer les connaissances que l’on a, mais aussi pour parler de nos aptitudes, comme parler des langues étrangères, conduire, nager, etc."
+    },
+    {
+      "number": 4,
+      "text": "Estudei, « j’étudiai », est la forme du verbe régulier estudar à la 1re personne du singulier du passé simple. En portugais, on utilise plus fréquemment le passé simple (la forme équivalente au passé composé du français est utilisée avec un sens tout particulier, que nous étudierons plus tard)."
+    },
+    {
+      "number": 5,
+      "text": "Escrever, « écrire », est un verbe régulier en -er (2e conjugaison)."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Quantas línguas fala? (vouvoiement)",
+      "solution": "Combien de langues parlez-vous ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Não falas espanhol?",
+      "solution": "Tu ne parles pas espagnol ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Sabe escrever em inglês? (vouvoiement)",
+      "solution": "Savez-vous écrire en anglais ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Agora falo um pouco de francês.",
+      "solution": "Aujourd’hui (maintenant), je parle un peu français."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Só sei falar português.",
+      "solution": "Je ne sais parler que portugais."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… francês?",
+      "translation": "Tu parles français ?",
+      "solution": "Falas francês?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Quantas … falas?",
+      "translation": "Combien de langues parles-tu ?",
+      "solution": "Quantas línguas falas?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Sei … em espanhol.",
+      "translation": "Je sais écrire « salut » en espagnol.",
+      "solution": "Sei escrever “Olá” em espanhol."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Falo … inglês.",
+      "translation": "Je ne parle qu’un peu anglais.",
+      "solution": "Falo só um pouco de inglês."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Agora estudo … .",
+      "translation": "Maintenant j’étudie trois langues.",
+      "solution": "Agora estudo três línguas."
+    }
+  ]
 }
 ];
