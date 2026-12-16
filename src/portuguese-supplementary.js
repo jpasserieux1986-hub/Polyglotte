@@ -555,5 +555,186 @@ export const portugueseSupplementaryLessons = [
     }
   ],
   "exercises": []
+},
+{
+  "id": "pt-les-8",
+  "sourceLessonNumber": 8,
+  "level": "A1",
+  "title": "Je n’ai jamais le temps !",
+  "subtitle": "Parler de son emploi du temps et proposer un café",
+  "sourcePages": {
+    "dialogue": [
+      203,
+      204
+    ],
+    "grammar": [
+      204
+    ],
+    "exercises": [
+      204,
+      205
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Olá, Rita! Tudo bem?",
+      "ôla ritá toudou bär",
+      "Bonjour, Rita ! Ça va ?"
+    ],
+    [
+      "",
+      "Sim, tudo bem.",
+      "sr toudou bar",
+      "Oui, ça va."
+    ],
+    [
+      "",
+      "Olha!, amanhã queres tomar um café depois do almoço ou às quatro horas?",
+      "ôlyã amagnã kèRch toumaR ou käfè depóij dou almôssou ôou ach kouatRou ôRách",
+      "Dis, demain veux-tu prendre un café après le déjeuner ou à quatre heures ?"
+    ],
+    [
+      "",
+      "Desculpa, mas não posso.",
+      "dechkoulpä mäj nou pôssou",
+      "Excuse-moi, mais je ne peux pas."
+    ],
+    [
+      "",
+      "Na hora do almoço, também ficamos a trabalhar. Nós temos muito trabalho.",
+      "nã ôRá dou almôssou támbãi fikämouz ä tRäbälyaR nôch témouj moui\\\"tou tRäbälyou",
+      "À l’heure du déjeuner, nous restons aussi travailler. Nous avons beaucoup de travail."
+    ],
+    [
+      "",
+      "E podes depois do trabalho?",
+      "i pôdch depóij dou tRäbälyou",
+      "Et peux-tu après le travail ?"
+    ],
+    [
+      "",
+      "Depois do trabalho, não posso beber café para não ter insónias.",
+      "depóij dou tRäbälyou nãou pôssou bébér käfè päRä nãou téR insôniäch",
+      "Après le travail, je ne peux pas boire de café pour ne pas avoir d’insomnies."
+    ],
+    [
+      "",
+      "E no fim de semana?",
+      "i nou fim d sémanä",
+      "Et le week-end ?"
+    ],
+    [
+      "",
+      "No fim de semana também não tenho tempo.",
+      "nou fim d sémanä támbãi nãou tégnou té\\\"pou",
+      "Le week-end, je n’ai pas de temps non plus."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      1
+    ],
+    [
+      5
+    ],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Depois signifie « après » et non « depuis ». En français, on utilise « après » suivi d’un groupe nominal, mais en portugais il faut ajouter la préposition de : depois do trabalho, « après le travail » (littéralement « après de-le travail »)."
+    },
+    {
+      "number": 2,
+      "text": "La préposition qui sert à indiquer l’heure est a, « à », qui devient às devant horas, « heures » (pluriel), et à devant hora (singulier) : às 4 horas, « à 4 heures » ; à 1 hora, « à 1 heure »."
+    },
+    {
+      "number": 3,
+      "text": "Le verbe poder, « pouvoir », est très utile. Au présent de l’indicatif, posso, « je peux », est la seule forme irrégulière ; les autres formes suivent la règle des verbes réguliers de la 2e conjugaison : (tu) podes, (ele / ela) pode, (nós) podemos, (vocês / eles / elas) podem."
+    },
+    {
+      "number": 4,
+      "text": "Attention à la structure ficar a + infinitif, qui peut être traduite par « être / continuer à faire quelque chose ». Le verbe ficar est conjugué, toujours suivi de a (mot invariable) et de l’infinitif du verbe principal de la phrase."
+    },
+    {
+      "number": 5,
+      "text": "Comme en français, para, « pour », peut être suivi d’un infinitif et indique le but."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Queres tomar um café amanhã depois do trabalho?",
+      "solution": "Veux-tu prendre un café demain après le travail ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Podes trabalhar durante o fim de semana?",
+      "solution": "Peux-tu travailler pendant le week-end ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Ela não bebe café para não ter insónias.",
+      "solution": "Elle ne boit pas de café pour ne pas avoir d’insomnies."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Nunca temos tempo!",
+      "solution": "Nous n’avons jamais le temps !"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "À hora do almoço, também trabalho.",
+      "solution": "À l’heure du déjeuner, je travaille aussi."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ela … café … do almoço.",
+      "translation": "Elle ne boit pas de café après le déjeuner.",
+      "solution": "Ela não bebe café depois do almoço."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… quero … café.",
+      "translation": "Je ne veux jamais boire de café.",
+      "solution": "Nunca quero beber café."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Olha, … de semana … tomar um café.",
+      "translation": "Tiens, le week-end je peux prendre un café.",
+      "solution": "Olha, no fim de semana posso tomar um café."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Desculpa, mas … não podes … .",
+      "translation": "Excuse-moi, mais maintenant tu ne peux pas parler.",
+      "solution": "Desculpa, mas agora não podes falar."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Temos tempo … estudar francês?",
+      "translation": "Nous avons le temps pour étudier le français ?",
+      "solution": "Temos tempo para estudar francês?"
+    }
+  ]
 }
 ];
