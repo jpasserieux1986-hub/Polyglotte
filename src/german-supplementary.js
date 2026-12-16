@@ -1518,7 +1518,63 @@ export const germanSupplementaryLessons = [
       "text": "Wozu signifie « pour quoi faire ? », « à quoi bon ? », « dans quel but ? ». On emploie souvent warum, « pourquoi », si l’on veut seulement savoir à quoi sert quelque chose ; wozu s’emploie lorsqu’on demande le but. Le mot zu devant un autre verbe est rejeté à la fin de la proposition."
     }
   ],
-  "exercises": []
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Hast du keinen Hunger? — Doch!",
+      "solution": "Tu n’as pas faim ? — Si !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Was gibt es heute zu essen?",
+      "solution": "Qu’est-ce qu’il y a à manger aujourd’hui ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Komm, kaufen wir etwas zu trinken!",
+      "solution": "Viens, achetons quelque chose à boire !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Ich warte schon eine Stunde, warum kommst du so spät?",
+      "solution": "J’attends déjà depuis une heure, pourquoi arrives-tu si tard ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Die Kneipe ist geschlossen, was machen wir jetzt?",
+      "solution": "Le bistro est fermé, qu’est-ce qu’on fait maintenant ?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Möchten Sie …? — Sicher!",
+      "translation": "Voulez-vous boire quelque chose ? — Certainement !",
+      "solution": "Möchten Sie etwas trinken? — Sicher!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Nein danke, ich habe … .",
+      "translation": "Non merci, je n’ai pas faim.",
+      "solution": "Nein danke, ich habe keinen Hunger."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Bleiben wir noch …! — Wozu? Hier gibt es … zu sehen.",
+      "translation": "Restons encore un jour ! — Pour quoi faire ? Ici, il n’y a rien à voir.",
+      "solution": "Bleiben wir noch einen Tag! — Wozu? Hier gibt es nichts zu sehen."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Gibt es hier …? Ich suche schon … .",
+      "translation": "N’y a-t-il pas de supermarché ici ? Ça fait deux heures que je cherche.",
+      "solution": "Gibt es hier keinen Supermarkt? Ich suche schon zwei Stunden."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Die Tankstelle ist nicht weit, dort finden wir … zu essen.",
+      "translation": "La station-service n’est pas loin, nous y trouverons quelque chose à manger.",
+      "solution": "Die Tankstelle ist nicht weit, dort finden wir etwas zu essen."
+    }
+  ]
 },
 {
   "id": "de-les-20",
