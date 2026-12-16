@@ -736,5 +736,175 @@ export const portugueseSupplementaryLessons = [
       "solution": "Temos tempo para estudar francês?"
     }
   ]
+},
+{
+  "id": "pt-les-9",
+  "sourceLessonNumber": 9,
+  "level": "A1",
+  "title": "Nouvelle maison à Lisbonne",
+  "subtitle": "Décrire son logement et situer un immeuble",
+  "sourcePages": {
+    "dialogue": [
+      205
+    ],
+    "grammar": [
+      206
+    ],
+    "exercises": [
+      206,
+      207
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Estão contentes com a vossa casa nova;",
+      "chtãou\" ko\"tértch ko\" à vèssä kazä nôvä",
+      "Vous êtes satisfaits de votre nouvelle maison ?"
+    ],
+    [
+      "",
+      "Estamos muito contentes!",
+      "chtämouj moui\"tou ko\"tértch",
+      "Nous sommes très contents !"
+    ],
+    [
+      "",
+      "Temos dois quartos, uma sala e uma cozinha muito grandes.",
+      "témouj dôjch kouaRtouz oumä salä i oumä kouzignã moui\"tou grändch",
+      "Nous avons deux chambres, un salon et une cuisine très grands."
+    ],
+    [
+      "",
+      "Onde fica a vossa casa?",
+      "o\"d fikä à vossä kazä",
+      "Où se trouve votre maison ?"
+    ],
+    [
+      "",
+      "Debaixo da ponte.",
+      "debaïchou dä pô\"t",
+      "Sous le pont."
+    ],
+    [
+      "",
+      "Debaixo da ponte?",
+      "debaïchou dä pô\"t",
+      "Sous le pont ?"
+    ],
+    [
+      "",
+      "Sim, moramos num prédio novo que fica por baixo da Ponte 25 de Abril, em Lisboa.",
+      "si mouRämouz nou\" prédyou nôvou k fikä pouR baïchou dä pô\"t vint i sink d äbRil em lizbôä",
+      "Oui, nous habitons dans un nouvel immeuble qui se trouve sous le pont du 25-Avril, à Lisbonne."
+    ],
+    [
+      "",
+      "Fico mais descansado!",
+      "fikou maïch dechkãssadou",
+      "Ça me rassure (je reste plus détendu) !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "En portugais, les adjectifs s’accordent en genre et en nombre avec le nom auquel ils se rapportent : contentes, « contentes », est au féminin pluriel parce qu’il se rapporte à vossa casa, « votre maison »."
+    },
+    {
+      "number": 2,
+      "text": "Onde fica?, « où se trouve ? », emploie le verbe ficar, « rester, se trouver ». On utilise également ficar pour situer un bâtiment ou un lieu."
+    },
+    {
+      "number": 3,
+      "text": "Num est la contraction de em + um, « dans un ». Por baixo de signifie « sous » (littéralement « par-dessous de »)."
+    },
+    {
+      "number": 4,
+      "text": "Descansado, « rassuré, détendu », est un adjectif qui s’accorde avec le sujet. Fico mais descansado signifie littéralement « je reste plus reposé »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Ela nunca fica descansada.",
+      "solution": "Elle n’est jamais rassurée."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Onde fica a vossa casa?",
+      "solution": "Où se trouve votre maison ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Vocês não estão contentes com o novo trabalho?",
+      "solution": "Vous n’êtes pas contents du nouveau travail ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "A casa tem três quartos.",
+      "solution": "La maison a trois chambres."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "O meu prédio fica por baixo da ponte.",
+      "solution": "Mon immeuble se trouve sous le pont."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Nós moramos … .",
+      "translation": "Nous habitons ici.",
+      "solution": "Nós moramos aqui."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "A … não é grande.",
+      "translation": "La cuisine n’est pas grande.",
+      "solution": "A cozinha não é grande."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "A sala não fica … do meu quarto.",
+      "translation": "Le salon ne se trouve pas sous ma chambre.",
+      "solution": "A sala não fica por baixo do meu quarto."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Eles … contentes!",
+      "translation": "Ils ne sont jamais contents !",
+      "solution": "Eles nunca estão contentes!"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "A ponte é muito … .",
+      "translation": "Le pont est très petit.",
+      "solution": "A ponte é muito pequena."
+    }
+  ]
 }
 ];
