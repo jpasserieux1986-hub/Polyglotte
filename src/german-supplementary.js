@@ -400,5 +400,175 @@ export const germanSupplementaryLessons = [
       "solution": "Er geht nach Hause und lernt Deutsch."
     }
   ]
+},
+{
+  "id": "de-les-12",
+  "sourceLessonNumber": 12,
+  "level": "A1",
+  "title": "C’est toi, Janina ?",
+  "subtitle": "Laisser un message sur un répondeur et rappeler quelqu’un",
+  "sourcePages": {
+    "dialogue": [
+      8,
+      9
+    ],
+    "grammar": [
+      8,
+      9
+    ],
+    "exercises": [
+      9,
+      10
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.",
+      "",
+      "Bonjour ! C’est le répondeur de Janina Fischer."
+    ],
+    [
+      "",
+      "Leider habe ich im Moment keine Zeit.",
+      "",
+      "Malheureusement, je ne suis pas libre pour le moment (n’ai-je au moment aucun temps)."
+    ],
+    [
+      "",
+      "Hinterlassen Sie bitte eine Nachricht.",
+      "",
+      "Laissez un message, s’il vous plaît !"
+    ],
+    [
+      "",
+      "Ich rufe zurück. Danke und bis bald!",
+      "",
+      "Je rappellerai (je rappelle retour). Merci et à bientôt !"
+    ],
+    [
+      "",
+      "Hallo, Janina, ich bin’s, Thorsten.",
+      "",
+      "Allô, Janina, c’est moi, Thorsten."
+    ],
+    [
+      "",
+      "Ich komme gern heute Abend mit.",
+      "",
+      "Je viendrai volontiers (avec plaisir) ce soir."
+    ],
+    [
+      "",
+      "Also bis später! Tschüs.",
+      "",
+      "Alors à plus tard ! Salut."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1,
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      1
+    ],
+    [
+      6
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "L’apostrophe marque l’élision d’une lettre, notamment du pronom es, « il / le / ce » (neutre) : Bist du’s? (littéralement « es-tu ce »). Depuis la dernière réforme de l’orthographe, l’apostrophe n’est même plus obligatoire et l’on peut attacher le s au mot qui le précède sans apostrophe : Bist dus? Notez aussi que, contrairement au français, sein, « être », est impersonnel dans cette expression ; il se conjugue avec le sujet : ich bin’s / ich bins, « c’est moi » ; er ist es (er ist’s / er ists), « c’est lui » ; wir sind es (wir sind’s / wir sinds), « c’est nous », etc."
+    },
+    {
+      "number": 2,
+      "text": "En allemand, on inverse le sujet et le verbe non seulement pour former un impératif : Lassen Sie!, « Laissez ! », ou pour une question : Bist du zu Haus?, « Es-tu à la maison ? », mais aussi dans une proposition affirmative, quand le sujet n’occupe pas la première place. Ainsi, on permet au verbe de toujours garder sa place habituelle en deuxième position : Leider bist du nicht zu Haus, « Malheureusement, tu n’es pas à la maison »."
+    },
+    {
+      "number": 3,
+      "text": "Ich habe Zeit, « j’ai [le] temps », ou ich habe keine Zeit, « je n’ai pas [le] temps », signifient aussi « je suis libre » ou « je ne suis pas libre ». Notez qu’il faut dire keine Zeit (avec -e) parce que Zeit est féminin : die Zeit."
+    },
+    {
+      "number": 4,
+      "text": "On emploie hinterlassen (littéralement « derrière-laisser »), « laisser », seulement quand on laisse définitivement quelque chose derrière : sie hinterlassen viel Geld, « ils laissent beaucoup d’argent (derrière eux) ». Autrement, « laisser » se traduit par lassen tout court : Lass die Kreditkarte zu Hause, wir müssen sparen!, « Laisse la carte de crédit à la maison, nous devons économiser ! »."
+    },
+    {
+      "number": 5,
+      "text": "Comme anrufen, « appeler par téléphone », zurückrufen, « rappeler », se détache de sa particule zurück lorsqu’il est conjugué. Tout seul, zurück signifie « [de] retour, en arrière ». En tant que particule séparable, il peut s’ajouter à beaucoup de verbes : zurückkommen, « revenir », zurückgehen, « retourner ». À chaque fois, zurück se sépare de son verbe de base dans toute la conjugaison : Wann kommst du zurück?, « Quand reviens-tu ? »."
+    },
+    {
+      "number": 6,
+      "text": "Ici, mit est la particule séparable du verbe mitkommen, « venir avec », « accompagner », et non la préposition mit. Une préposition est toujours suivie d’un nom : Ich trinke Tee mit Milch, « Je bois du thé avec du lait ». En revanche, une particule se trouve soit collée avant le verbe de base, soit à la fin de la phrase : Kommt ihr mit?, « Venez-vous avec [nous] ? » ; Nein, wir kommen nicht mit, « Non, nous ne venons pas avec [vous] »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Warum hast du keine Zeit?",
+      "solution": "Pourquoi n’as-tu pas le temps ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Wir gehen in die Stadt, kommt ihr mit?",
+      "solution": "Nous allons en ville, venez-vous avec nous ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Frau Fischer ist leider nicht zu Hause.",
+      "solution": "Madame Fischer n’est malheureusement pas à la maison."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Ich bleibe bis heute Abend, rufen Sie mich bitte zurück!",
+      "solution": "Je reste jusqu’à ce soir, rappelez-moi s’il vous plaît !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Sind Sie’s, Herr Spielberg? — Ja, ich bin’s.",
+      "solution": "Est-ce vous, monsieur Spielberg ? — Oui, c’est moi."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Hallo, Thomas, … …’s, Julia, … mich bitte … !",
+      "translation": "Allô, Thomas, c’est moi, Julia, rappelle-moi, s’il te plaît !",
+      "solution": "Hallo, Thomas, ich bin’s, Julia, ruf mich bitte zurück!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… … antwortet, … … nicht zu Hause.",
+      "translation": "C’est le répondeur qui répond, ils ne sont pas à la maison.",
+      "solution": "Der Anrufbeantworter antwortet, sie sind nicht zu Hause."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… hat sie Sonntag … … .",
+      "translation": "Malheureusement, elle n’a pas le temps dimanche.",
+      "solution": "Leider hat sie Sonntag keine Zeit."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… ein Bier trinken? — … komme ich … .",
+      "translation": "Viens-tu avec moi boire une bière ? — Je viens avec plaisir, bien sûr.",
+      "solution": "Kommst du mit ein Bier trinken? — Natürlich komme ich mit."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… Sie … eine Nachricht … . Tschüs und bis … !",
+      "translation": "Laissez un message, s’il vous plaît. Salut et à bientôt !",
+      "solution": "Hinterlassen Sie bitte eine Nachricht. Tschüs und bis bald!"
+    }
+  ]
 }
 ];
