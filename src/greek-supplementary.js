@@ -1236,5 +1236,139 @@ export const greekSupplementaryLessons = [
       "solution": "Το μικρό τραπεζάκι είναι κοντά σε ένα παράθυρο."
     }
   ]
+},
+{
+  "id": "el-les-20",
+  "sourceLessonNumber": 20,
+  "level": "A1",
+  "title": "Le voyage vers Kalonissos",
+  "subtitle": "Parler des escales et comparer les places",
+  "sourcePages": {
+    "dialogue": [
+      127,
+      128
+    ],
+    "grammar": [
+      128
+    ],
+    "exercises": [
+      128,
+      129
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Από τον Πειραιά τα πλοία δεν πηγαίνουν κατευθείαν στην Καλόνησο.",
+      "apo-ton-piréa ta-plia dhen-piyénoun katéfTHian stin-kalonisso",
+      "Du Pirée, les bateaux ne vont pas directement à Kalonissos."
+    ],
+    [
+      "",
+      "Κάνουν στάσεις σε άλλα νησιά όπως η Χίος.",
+      "kanoun stasiss sé-alla-nissia opos i-ÇHios",
+      "Ils font escale dans d’autres îles comme Chios."
+    ],
+    [
+      "",
+      "Μετά από δέκα ή δώδεκα ώρες φθάνουν στο λιμάνι της Καλόνησου.",
+      "méta-apo DHéka i DHodHéka oréss fTHanoun sto-limani tiss-kalonissou",
+      "Après dix ou douze heures, ils arrivent au port de Kalonissos."
+    ],
+    [
+      "",
+      "Κάποιοι επιβάτες κλείνουν μια καμπίνα.",
+      "kapÇHii épivatèss klinoun mnya-kabina",
+      "Certains passagers réservent une cabine."
+    ],
+    [
+      "",
+      "Οι καμπίνες όμως είναι πιο ακριβές από τις θέσεις στο κατάστρωμα.",
+      "i-kabiness omoss iné pÇHio-akrivèss apo-tiss-THéssiss sto-katastroma",
+      "Les cabines sont cependant plus chères que les places sur le pont."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Le pronom-adjectif indéfini κάποιος, « quelqu’un / certains », s’accorde en genre et en nombre : masculin κάποιος, féminin κάποια, neutre κάποιο. Il peut aussi être employé au pluriel."
+    },
+    {
+      "number": 2,
+      "text": "Κλείνω signifie « fermer », mais aussi « réserver » : κλείνω μια καμπίνα, « je réserve une cabine »."
+    },
+    {
+      "number": 3,
+      "text": "Dans le comparatif, από introduit le deuxième terme de la comparaison et est suivi de l’accusatif : ο Σταύρος είναι πιο μικρός από τον Νίκο, « Stavros est plus petit que Nikos »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Ποια θέση θέλεις: σε καμπίνα ή στο κατάστρωμα;",
+      "solution": "Quelle place veux-tu : dans une cabine ou sur le pont ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Η θέση σε καμπίνα είναι πολύ ακριβή.",
+      "solution": "Une place dans une cabine est très chère."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Τι να κάνουμε;",
+      "solution": "Que faire ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Αυτό το πλοίο κάνει στάση στη Χίο και σε άλλα νησιά.",
+      "solution": "Ce bateau fait escale à Chios et dans d’autres îles."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Σε λίγο φθάνουμε στο λιμάνι της Χίου.",
+      "solution": "Dans peu de temps, nous arrivons au port de Chios."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "… ή … ;",
+      "translation": "Vous arrivez ou vous partez ?",
+      "solution": "Έρχεστε ή φεύγετε;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Θα … … στην Πάτρα.",
+      "translation": "Nous ferons escale à Patras.",
+      "solution": "Θα κάνουμε στάση στην Πάτρα."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Θα πάμε στο … !",
+      "translation": "Nous irons sur le pont !",
+      "solution": "Θα πάμε στο κατάστρωμα!"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Είμαστε επιβάτες, αλλά δεν έχουμε … .",
+      "translation": "Nous sommes des passagers, mais nous n’avons pas de places.",
+      "solution": "Είμαστε επιβάτες, αλλά δεν έχουμε θέσεις."
+    }
+  ]
 }
 ];
