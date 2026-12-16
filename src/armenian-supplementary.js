@@ -1046,5 +1046,120 @@ export const armenianSupplementaryLessons = [
       "solution": "Բարի երեկո, սեղանն ազա՞տ է։ — Bari yéréko, séghann azatd é"
     }
   ]
+},
+{
+  "id": "hy-les-13",
+  "sourceLessonNumber": 13,
+  "level": "A1",
+  "title": "Au magasin de vêtements",
+  "subtitle": "Demander sa taille et choisir une robe",
+  "sourcePages": {
+    "dialogue": [
+      333
+    ],
+    "grammar": [
+      333
+    ],
+    "exercises": [
+      334
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։",
+      "Yés ketsankanayi amarrayin mi géghétsik zgéstd genél",
+      "Je désirerais acheter une jolie robe d’été. (Moi je-voudrais estivale une belle robe acheter.)"
+    ],
+    [
+      "",
+      "Խնդրեմ, իսկ ո՞րն է ձեր չափը։",
+      "Khentrém, isk vorn_é dzér tchapse",
+      "Je vous en prie, quelle est votre taille ? (Que-je-prie, mais quelle-la est votre taille-la ?)"
+    ],
+    [
+      "",
+      "Չափսը չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։",
+      "Tchapses tchegitdém, baïts kartzoum_ém, vor_aïs kapbouïtd zgéstdn_indz harmar_é",
+      "Je ne connais pas ma taille, mais je pense que cette robe bleue m’irait. (Taille-ma je-ne-sais-pas, mais à-penser suis, que cette bleue robe-la à-moi adaptée est.)"
+    ],
+    [
+      "",
+      "Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։",
+      "Doug lav tjachak ounéq, da mér_aménagéghétsik zgéstdn_é",
+      "Vous avez bon goût, c’est notre plus belle robe. (Vous bon goût avez, ça notre plus-belle robe-la est.)"
+    ],
+    [
+      "",
+      "Այո, բայց կարծես նաև ամենաթանկը։",
+      "Ayo, baïts kartzés nayév, aménatanke",
+      "Oui, mais on dirait aussi que c’est la plus chère ! (Oui, mais on dirait aussi plus-chère-la.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Ամառային գեղեցիկ զգեստ։",
+      "solution": "Une jolie robe d’été."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ձեր չափը ո՞րն է։",
+      "solution": "Quelle est votre taille ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Այս կապույտ զգեստն ինձ հարմար է։",
+      "solution": "Cette robe bleue m’irait."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Մեր ամենագեղեցիկ զգեստն է։",
+      "solution": "C’est notre plus jolie robe."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Կարծես թե ամենաթանկն է։",
+      "solution": "On dirait que c’est la plus chère."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ամենագեղեցիկ … է։",
+      "translation": "C’est la plus belle robe.",
+      "solution": "Ամենագեղեցիկ զգեստն է։ — Aménagéghétsik zgéstdn é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Դուք լավ … ունեք։",
+      "translation": "Vous avez bon goût.",
+      "solution": "Դուք լավ ճաշակ ունեք։ — Doug lav tjachak ounéq"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Կարծում եմ, որ այս … ինձ հարմար է։",
+      "translation": "Je pense que cette robe m’irait.",
+      "solution": "Կարծում եմ, որ այս զգեստն ինձ հարմար է։ — Kartzoum ém vor aïs zgéstdn indz harmar é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ես կցանկանայի մի … զգեստ։",
+      "translation": "Je désirerais une robe d’été.",
+      "solution": "Ես կցանկանայի մի ամառային զգեստ։ — Yés ketsankanayi mi amarrayin zgést"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ես ունեմ ամառային … զգեստ։",
+      "translation": "J’ai une robe d’été bleue.",
+      "solution": "Ես ունեմ ամառային կապույտ զգեստ։ — Yés ouném amarrayin kapbouïtd zgést"
+    }
+  ]
 }
 ];
