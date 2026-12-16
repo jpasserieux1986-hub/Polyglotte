@@ -382,3 +382,59 @@ body{background:#f7f9f8;color:#24352f}
     font-size: 14px;
   }
 }
+
+
+/* Dialogue : une réplique compacte, puis un espace avant la suivante.
+   Langue latine : original/français 10 pt, translittération 8 pt.
+   Alphabet non latin : original 14 pt, translittération 8 pt, français 10 pt. */
+.dialogue-list { display:flex; flex-direction:column; gap:0; }
+.dialogue-line { padding:0 !important; margin:0; border:0; }
+.dialogue-line + .dialogue-line { margin-top:12px; }
+.dialogue-line .line-meta {
+  display:flex; align-items:baseline; gap:8px;
+  margin:0 0 1px !important; line-height:1.25;
+}
+.dialogue-line .line-number, .dialogue-line .speaker { font-size:10px; line-height:1.25; }
+.dialogue-line .original-line, .dialogue-line-bilingual .original-line {
+  display:block; font-size:10px !important; line-height:1.35 !important;
+  margin:0 !important; padding:0 !important;
+}
+.dialogue-line .transliteration {
+  font-size:8px !important; line-height:1.3 !important;
+  margin:0 !important; padding:0 !important;
+}
+.dialogue-line .french-line, .dialogue-line-bilingual .french-line {
+  font-size:10px !important; line-height:1.35 !important;
+  margin:0 !important; padding:0 !important;
+}
+.dialogue-line .original-line:lang(ar),
+.dialogue-line .original-line:lang(he),
+.dialogue-line .original-line:lang(el),
+.dialogue-line .original-line:lang(ru),
+.dialogue-line .original-line:lang(ja),
+.dialogue-line .original-line:lang(zh-CN),
+.dialogue-line .original-line:lang(ka),
+.dialogue-line .original-line:lang(hy),
+.dialogue-line .original-line:lang(ps),
+.dialogue-line .original-line:lang(ti),
+.dialogue-line .original-line:lang(fa),
+.dialogue-line .original-line:lang(ur),
+.dialogue-line .original-line:lang(hi),
+.dialogue-line .original-line:lang(ko),
+.dialogue-line .original-line:lang(th) {
+  font-size:14px !important; line-height:1.45 !important;
+}
+@media (max-width:600px) {
+  .dialogue-line + .dialogue-line { margin-top:10px; }
+  .dialogue-line .original-line, .dialogue-line-bilingual .original-line,
+  .dialogue-line .french-line, .dialogue-line-bilingual .french-line { font-size:10px !important; }
+  .dialogue-line .transliteration { font-size:8px !important; }
+  .dialogue-line .original-line:lang(ar), .dialogue-line .original-line:lang(he),
+  .dialogue-line .original-line:lang(el), .dialogue-line .original-line:lang(ru),
+  .dialogue-line .original-line:lang(ja), .dialogue-line .original-line:lang(zh-CN),
+  .dialogue-line .original-line:lang(ka), .dialogue-line .original-line:lang(hy),
+  .dialogue-line .original-line:lang(ps), .dialogue-line .original-line:lang(ti),
+  .dialogue-line .original-line:lang(fa), .dialogue-line .original-line:lang(ur),
+  .dialogue-line .original-line:lang(hi), .dialogue-line .original-line:lang(ko),
+  .dialogue-line .original-line:lang(th) { font-size:14px !important; }
+}
