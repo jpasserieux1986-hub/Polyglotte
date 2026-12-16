@@ -1216,5 +1216,179 @@ export const germanSupplementaryLessons = [
       "solution": "Die Zahl sieben bringt Glück."
     }
   ]
+},
+{
+  "id": "de-les-18",
+  "sourceLessonNumber": 18,
+  "level": "A1",
+  "title": "Une carte postale de Munich",
+  "subtitle": "Décrire sa chambre et parler de ses projets",
+  "sourcePages": {
+    "dialogue": [
+      22,
+      23
+    ],
+    "grammar": [
+      22,
+      23
+    ],
+    "exercises": [
+      23,
+      24
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Liebe Mutti! Wie geht’s dir?",
+      "",
+      "Chère maman ! Comment vas-tu ?"
+    ],
+    [
+      "",
+      "Hier läuft alles fantastisch.",
+      "",
+      "Ici, tout va (va tout) à merveille (fantastiquement)."
+    ],
+    [
+      "",
+      "Mein Zimmer ist groß und schön und die Uni ist nicht weit.",
+      "",
+      "Ma chambre est grande et belle, et la fac n’est pas loin."
+    ],
+    [
+      "",
+      "Nächste Woche sehe ich meinen Professor.",
+      "",
+      "La semaine prochaine, je verrai mon professeur."
+    ],
+    [
+      "",
+      "Man sagt, er sieht gut aus und ist nett.",
+      "",
+      "On dit qu’il est beau (qu’il a l’air beau) et gentil."
+    ],
+    [
+      "",
+      "Ich bin ein bisschen aufgeregt.",
+      "",
+      "J’ai hâte de le connaître (je suis un peu excitée)."
+    ],
+    [
+      "",
+      "Viele liebe Grüße!",
+      "",
+      "Je t’embrasse (beaucoup de chères salutations) !"
+    ],
+    [
+      "",
+      "Deine Melanie",
+      "",
+      "(Ta) Melanie."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Laufen, « courir, marcher », se conjugue comme fahren : du läufst, er / sie / es läuft (voir leçon 17, note 7). On aurait pu dire : Hier geht alles gut, « ici tout va bien »."
+    },
+    {
+      "number": 2,
+      "text": "En allemand, l’adjectif épithète se place toujours devant le nom qu’il qualifie : nächste Woche, « la semaine prochaine ». Il prend alors une terminaison, ici -e : nette Kollegen, « de gentils collègues ». En revanche, l’adjectif attribut ne prend pas de terminaison : Die Kollegen sind nett, « Les collègues sont gentils »."
+    },
+    {
+      "number": 3,
+      "text": "Comme ein, « un », devient einen à l’accusatif masculin, mein, « mon », devient meinen : Ich sehe meinen Professor, « Je vois mon professeur »."
+    },
+    {
+      "number": 4,
+      "text": "Aussehen, « avoir l’air », vient de sehen, « voir ». Le e du radical devient ie aux 2e et 3e personnes du singulier et à l’impératif : du siehst müde aus, « tu as l’air fatigué » ; sie sieht gut aus, « elle est belle (elle a l’air bien) » ; Sieh mal!, « Regarde ! »."
+    },
+    {
+      "number": 5,
+      "text": "Viel, « beaucoup », employé comme adjectif, change de terminaison selon le nom : Er hat viel Gold, « Il a beaucoup d’or » ; sie haben viele Freunde, « ils ont beaucoup d’amis »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Frau Bachmann sieht heute sehr gut aus.",
+      "solution": "Mme Bachmann est très belle aujourd’hui (a l’air très bien)."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Wir fahren nächste Woche in Ferien.",
+      "solution": "Nous partons en vacances la semaine prochaine."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Wie geht es dir, Melanie?",
+      "solution": "Comment vas-tu, Melanie ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Wann siehst du deinen Professor das nächste Mal?",
+      "solution": "Quand verras-tu ton professeur la prochaine fois ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Das Hotel ist gut, die Zimmer sind schön.",
+      "solution": "L’hôtel est bien, les chambres sont belles."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Warum … du denn? Hast du keine Zeit?",
+      "translation": "Pourquoi cours-tu donc ? Tu n’as pas le temps ?",
+      "solution": "Warum läufst du denn? Hast du keine Zeit?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Nächste Woche … wir … Professor.",
+      "translation": "La semaine prochaine, nous allons voir le professeur.",
+      "solution": "Nächste Woche sehen wir den Professor."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Liebe Frau Spielberg, … geht es …?",
+      "translation": "Chère Mme Spielberg, comment allez-vous ?",
+      "solution": "Liebe Frau Spielberg, wie geht es Ihnen?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Du … müde …, schlaf … !",
+      "translation": "Tu as l’air fatigué, dors un peu !",
+      "solution": "Du siehst müde aus, schlaf ein bisschen!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Bis bald! … Grüße, … Thomas.",
+      "translation": "À bientôt ! Je t’embrasse (beaucoup de salutations), (ton) Thomas.",
+      "solution": "Bis bald! Viele Grüße, dein Thomas."
+    }
+  ]
 }
 ];
