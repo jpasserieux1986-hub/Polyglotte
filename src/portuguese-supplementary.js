@@ -19,4 +19,26 @@ export const portugueseSupplementaryLessons = [
   {direction:'fr-pt',prompt:'… de Lisboa?',translation:'Tu es de Lisbonne ?',solution:'És de Lisboa?'},
   {direction:'fr-pt',prompt:'Não … açoriana.',translation:'Je ne suis pas açorienne.',solution:'Não sou açoriana.'}
  ]}
+
+,
+ {id:'pt-les-3',sourceLessonNumber:3,level:'A1',title:'Les employées Ana',subtitle:'Présenter des personnes et accorder les mots',dialogue:[
+  ['','Este é o novo funcionário, o João.','','Voici le nouvel employé, João.'],
+  ['','Muito prazer, João. Bem-vindo!','','Enchanté, João. Bienvenue !'],
+  ['','Muito obrigado.','','Merci beaucoup (très obligé).'],
+  ['','Nós somos a Ana Cristina, a Ana Isabel e a Ana Sofia. Ele é o Nuno.','','Nous sommes Ana Cristina, Ana Isabel et Ana Sofia. Lui, c’est Nuno.'],
+  ['','Vocês são três Anas!','','Vous êtes trois Ana !'],
+  ['','Sim, aqui elas são só três Anas, mas lá trabalham quatro!','','Oui, ici elles sont seulement trois Ana, mais là-bas elles sont quatre à travailler !']
+ ],sourceNotes:[
+  {number:1,text:'En portugais comme en français, les noms, les adjectifs et les déterminants s’accordent en genre (masculin, féminin) et en nombre (singulier, pluriel). Bem-vindo est masculin ; bem-vinda est féminin. Funcionário signifie « employé » et funcionárias « employées ».'},
+  {number:2,text:'Muito prazer est une formule utilisée pour répondre à une présentation. Elle peut se traduire par « enchanté(e) » ; littéralement, l’expression signifie « beaucoup de plaisir ».'},
+  {number:3,text:'Trabalham, ils/elles travaillent, est une forme du verbe régulier trabalhar, travailler, à la 3e personne du pluriel.'}
+ ],exercises:[
+  {direction:'pt-fr',prompt:'Este é o novo funcionário, o João.',solution:'Voici le nouvel employé, João.'},
+  {direction:'pt-fr',prompt:'Eu sou a Ana. Muito prazer.',solution:'Je suis Ana. Enchantée.'},
+  {direction:'pt-fr',prompt:'Nós somos a Isabel e a Sofia.',solution:'Nous sommes Isabel et Sofia.'},
+  {direction:'pt-fr',prompt:'Aqui somos só três, mas lá trabalham quatro!',solution:'Ici, nous ne sommes que trois, mais là-bas elles sont quatre à travailler !'},
+  {direction:'fr-pt',prompt:'Muito …, João.',translation:'Enchanté, João.',solution:'Muito prazer, João.'},
+  {direction:'fr-pt',prompt:'Nós … a Isabel e a Sofia.',translation:'Nous sommes Isabel et Sofia.',solution:'Nós somos a Isabel e a Sofia.'}
+ ]}
+
 ];
