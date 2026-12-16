@@ -438,3 +438,44 @@ body{background:#f7f9f8;color:#24352f}
   .dialogue-line .original-line:lang(hi), .dialogue-line .original-line:lang(ko),
   .dialogue-line .original-line:lang(th) { font-size:14px !important; }
 }
+
+/* Refonte compacte : navigation haute et lecture façon livre */
+:root{color:#39352e;background:#f3efe6}body,.app-shell{background:#f3efe6}
+.topbar{height:56px;padding:0 clamp(16px,4vw,56px);background:#f8f6f0;border-bottom:1px solid #e5dfd2}
+.brand{font-size:13px;gap:8px;color:#4a5143}.brand-mark{font-size:23px;color:#7b8c70}.brand small{font-size:7px;letter-spacing:1.6px}
+.top-actions a{font-size:11px;color:#6b6a5d}
+.translation-bar{max-width:1180px;margin:10px auto 8px;padding:0 clamp(12px,4vw,42px);background:transparent;border:0}
+.translation-bar-heading{display:none}.translation-form{display:flex;align-items:center;gap:8px;background:#fbfaf6;border:1px solid #e5dfd2;border-radius:7px;padding:5px 7px}
+.translation-input{min-width:0;flex:1;border:0;background:transparent;padding:8px 10px;font:12px 'DM Sans';color:#484438;outline:none}
+.translation-submit{border:0;border-radius:5px;background:#687d60;color:white;padding:8px 12px;font:600 11px 'DM Sans';cursor:pointer}
+.translation-submit:disabled{opacity:.45}.translation-options-toggle{border:0;background:transparent;color:#77735f;font:11px 'DM Sans';padding:7px;cursor:pointer}
+.compact-status{width:7px;height:7px;min-width:7px;padding:0;border:0;margin:0 5px}.compact-status i{width:6px;height:6px}
+.translation-options{display:flex;align-items:center;gap:10px;padding:9px 12px;color:#716b5d;font-size:11px}
+.translation-options label{display:flex;align-items:center;gap:6px}.translation-options select{border:1px solid #e1dacd;border-radius:4px;background:#fbfaf6;padding:5px;color:#514b40;font:11px 'DM Sans'}
+.translation-offline-note{font-size:10px;margin:5px 0;color:#8a7763}
+.course-navigation{max-width:1180px;margin:0 auto;padding:10px clamp(12px,4vw,42px) 13px;display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.course-navigation label{display:flex;flex-direction:column;gap:4px;color:#847c6b;font-size:9px;font-weight:700;letter-spacing:.7px;text-transform:uppercase}
+.course-navigation select{min-width:115px;max-width:100%;border:1px solid #e2dacb;border-radius:5px;background:#fbfaf6;color:#494638;padding:9px 30px 9px 10px;font:12px 'DM Sans'}
+.course-navigation .lesson-picker{flex:1;min-width:180px}.course-navigation .lesson-picker select{width:100%}
+.course-navigation .native-name{margin-left:auto;align-self:center;color:#8b8877;font-size:13px}
+.workspace{max-width:1180px;margin:0 auto;padding:7px clamp(12px,4vw,42px) 28px;display:block;min-height:0}
+.workspace>.sidebar{display:none!important}.content{width:100%;max-width:100%;margin:0 auto}
+.breadcrumb{margin:2px 0 12px;font-size:8px;color:#a49b88}.lesson-heading{align-items:center}
+.lesson-heading h2{font-size:26px;color:#514b3d}.lesson-heading h2 span{background:#e8e7dc;color:#68765d}
+.lesson-number{font-size:30px;color:#879078}.tabs{margin:16px 0 14px;gap:4px;overflow-x:auto;scrollbar-width:thin}
+.tabs button{padding:10px 14px;white-space:nowrap;color:#817a6c}.tabs button.active{color:#596e50;border-color:#879578}
+.paper{background-color:#fbf8f0;background-image:repeating-linear-gradient(0deg,rgba(132,112,77,.018) 0px,rgba(132,112,77,.018) 1px,transparent 1px,transparent 4px);border:1px solid #e8dfce;border-radius:3px;padding:24px clamp(16px,3vw,30px);box-shadow:0 3px 14px rgba(67,54,32,.045);color:#403b31}
+.paper h3{color:#5d604c}.section-kicker{color:#8a8b70}.dialogue-line{border-bottom-color:#eee7d9}
+.line-number{color:#8b967b}.speaker{color:#766e5b}.original-line{color:#39372f}.french-line{color:#777064}.transliteration{color:#938b7b}
+.lesson-navigation{margin-top:14px}footer{padding:15px clamp(16px,4vw,56px);color:#9a9384;border-color:#e8e1d5}
+@media(max-width:760px){
+ .topbar{height:52px;padding:0 15px}.translation-bar{margin:8px auto 5px;padding:0 12px}
+ .translation-form{gap:4px}.translation-input{padding:8px 5px;font-size:11px}
+ .translation-submit{padding:8px 9px;font-size:10px}.translation-options-toggle{font-size:10px;padding:6px 4px}
+ .course-navigation{padding:8px 12px 10px;gap:7px}.course-navigation label{flex:1;min-width:0;font-size:8px}
+ .course-navigation select{min-width:0;width:100%;font-size:11px;padding:8px 5px}
+ .course-navigation .lesson-picker{flex:1 1 100%;min-width:0}.course-navigation .native-name{display:none}
+ .workspace{padding:5px 12px 22px}.lesson-heading h2{font-size:22px}.lesson-number{font-size:26px}
+ .tabs{margin:13px 0 12px}.tabs button{padding:9px 10px;font-size:10px}.paper{padding:18px 14px}
+ footer{gap:10px;flex-wrap:wrap;font-size:7px}
+}
