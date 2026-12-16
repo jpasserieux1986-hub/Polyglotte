@@ -476,5 +476,84 @@ export const portugueseSupplementaryLessons = [
       "solution": "Senhor Silva, muito prazer em conhecê-lo."
     }
   ]
+},
+{
+  "id": "pt-les-7",
+  "sourceLessonNumber": 7,
+  "level": "A1",
+  "title": "Révision",
+  "subtitle": "Réviser les verbes, les accords, la négation et les formes d’adresse",
+  "sourcePages": {
+    "dialogue": [
+      202
+    ],
+    "grammar": [
+      201,
+      202
+    ],
+    "exercises": []
+  },
+  "dialogue": [
+    [
+      "",
+      "Bom dia, Senhor Almeida! Como está o senhor?",
+      "",
+      "Bonjour, monsieur Almeida ! Comment allez-vous ?"
+    ],
+    [
+      "",
+      "Muito bem, obrigado. E a senhora Margarida?",
+      "",
+      "Très bien, merci. Et madame Margarida ?"
+    ],
+    [
+      "",
+      "Estou bem, obrigada.",
+      "",
+      "Je vais bien, merci."
+    ],
+    [
+      "",
+      "Este é o Fernando Santos, o novo funcionário.",
+      "",
+      "Voici Fernando Santos, le nouvel employé."
+    ],
+    [
+      "",
+      "Muito prazer. Sou a Margarida Henriques. Bem-vindo!",
+      "",
+      "Enchantée. Je suis Margarida Henriques. Bienvenue !"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": "2.1",
+      "text": "Il existe trois modèles de verbes réguliers : en -ar (modèle falar, 1re conjugaison), en -er (modèle escrever, 2e conjugaison) et en -ir (modèle abrir, 3e conjugaison). Le pronom personnel (je, tu, il / elle) n’est pas indispensable ; il est employé pour marquer une insistance. Pour l’instant, faisons attention aux trois premières personnes."
+    },
+    {
+      "number": "2.2",
+      "text": "Deux verbes auxiliaires très fréquents en portugais sont ser et estar. Ils peuvent être traduits par « être », faute de meilleure traduction. Leurs formes se distinguent selon les personnes : eu sou / estou ; tu és / estás ; ele / ela é / está ; nós somos / estamos ; vocês são / estão ; eles / elas são / estão."
+    },
+    {
+      "number": 3,
+      "text": "En portugais, comme en français, les noms, les adjectifs et les articles s’accordent en genre (masculin / féminin) et en nombre (singulier / pluriel). Exemple : o funcionário novo, « le nouvel employé » ; a funcionária nova, « la nouvelle employée » ; os funcionários novos, « les nouveaux employés » ; as funcionárias novas, « les nouvelles employées »."
+    },
+    {
+      "number": 4,
+      "text": "La phrase négative est très facile en portugais : il suffit d’ajouter não, « ne… pas », devant le verbe pour obtenir une phrase négative. Exemple : Ela é açoriana, « Elle est açoréenne » ; Ela não é açoriana, « Elle n’est pas açoréenne »."
+    },
+    {
+      "number": 5,
+      "text": "En portugais, il existe des formes d’adresse différentes pour le tutoiement et le vouvoiement. Le vouvoiement de politesse est exprimé par la 3e personne. Un verbe à la 3e personne peut donc avoir deux sens : fala, « il / elle parle » ou « vous parlez ». Le sujet peut être sous-entendu ou exprimé par o senhor, « monsieur », ou a senhora, « madame » ; c’est le contexte qui indique le sens."
+    }
+  ],
+  "exercises": []
 }
 ];
