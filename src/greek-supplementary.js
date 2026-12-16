@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode grec.
 export const greekSupplementaryLessons = [
- {id:'el-les-10',sourceLessonNumber:10,level:'A1',title:"Dans l’autobus",subtitle:"Arriver au port et attendre le bateau",dialogue:[
+{id:'el-les-10',sourceLessonNumber:10,level:'A1',title:"Dans l’autobus",subtitle:"Arriver au port et attendre le bateau",dialogue:[
   ['','Έρχομαι με το λεωφορείο.','Érchome me to leoforío.','J’arrive en bus.'],
   ['','Είμαι ήδη στο λιμάνι. Κι εσείς, πού είστε;','Íme ídi sto limáni. Ki esís, pú íste?','Je suis déjà au port. Et vous, où êtes-vous ?'],
   ['','Είμαστε στην αποβάθρα.','Ímaste stin apováthra.','Nous sommes sur le quai.'],
@@ -19,10 +19,8 @@ export const greekSupplementaryLessons = [
   {direction:'el-fr',prompt:'Ο Κώστας λέει «γρήγορα!» στο Νίκο στο τηλέφωνο.',solution:'Kostas dit « vite ! » à Nikos au téléphone.'},
   {direction:'fr-el',prompt:'… στο πλοίο.',translation:'Nous t’attendons sur le bateau.',solution:'Σε περιμένουμε στο πλοίο.'},
   {direction:'fr-el',prompt:'Το τηλέφωνό του … .',translation:'Son téléphone ne répond pas.',solution:'Το τηλέφωνό του δεν απαντά.'}
- ]}
-
-,
- {id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court',subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
+ ]},
+{id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court',subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
   ['','Λοιπόν, πού είναι ο Νίκος;','Lipón, pú íne o Níkos?','Alors, où est Nikos ?'],
   ['','Είναι στο λιμάνι. Τρέχει.','Íne sto limáni. Tréchi.','Il est au port. Il court.'],
   ['','Αχ! Ο Νίκος όλο τρέχει.','Ach! O Níkos ólo tréchi.','Ah ! Nikos est toujours en train de courir.'],
@@ -38,152 +36,6 @@ export const greekSupplementaryLessons = [
   {direction:'el-fr',prompt:'Ο Κώστας δεν απαντά στο τηλέφωνο.',solution:'Kostas ne répond pas au téléphone.'},
   {direction:'el-fr',prompt:'Καλό ταξίδι!',solution:'Bon voyage !'}
  ]},
-{
-  "id": "el-les-12",
-  "sourceLessonNumber": 12,
-  "level": "A1",
-  "title": "Les amis",
-  "subtitle": "Présenter des amis et parler de leurs déplacements",
-  "sourcePages": {
-    "dialogue": [
-      112
-    ],
-    "grammar": [
-      112
-    ],
-    "exercises": [
-      112,
-      113
-    ]
-  },
-  "dialogue": [
-    [
-      "",
-      "Η Λίτσα και ο Κώστας είναι φίλοι.",
-      "i-litsa k'-o-kostass iné fili",
-      "Litsa et Kostas sont amis."
-    ],
-    [
-      "",
-      "Μένουν στην Πάτρα.",
-      "ménoun stin-patra",
-      "Ils habitent à (dans-la) Patras."
-    ],
-    [
-      "",
-      "Ο Κώστας είναι ο φίλος του Νίκου.",
-      "o-kostass iné o-filoss tou-nikou",
-      "Kostas est l’ami de Nikos."
-    ],
-    [
-      "",
-      "Ο Νίκος μένει στην Αθήνα.",
-      "o-nikoz_méni stin-aTHina",
-      "Nikos habite à (dans-la) Athènes."
-    ],
-    [
-      "",
-      "Σήμερα οι τρεις φίλοι είναι στο πλοίο για την Καλόνησο.",
-      "siméra i-tris-fili iné sto-plio ya tin-galonisso",
-      "Aujourd’hui les trois amis sont sur le bateau pour (vers) Kalonissos."
-    ]
-  ],
-  "sourceRefs": [
-    [
-      1,
-      2
-    ],
-    [
-      1,
-      2
-    ],
-    [
-      2,
-      3
-    ],
-    [
-      4
-    ],
-    [
-      4
-    ]
-  ],
-  "sourceNotes": [
-    {
-      "number": 1,
-      "text": "Η Πάτρα, (la) Patras (accusatif : την Πάτρα ; génitif : της Πάτρας)."
-    },
-    {
-      "number": 2,
-      "text": "Vous avez reconnu le genre masculin de ο φίλος, l’ami, grâce à la terminaison -ος, mais surtout à l’article ο, le. Vous connaissez maintenant l’article masculin pluriel (nominatif) οι et la terminaison -οι des noms masculins en -ος."
-    },
-    {
-      "number": 3,
-      "text": "του, « du / de l’ », est l’article masculin singulier ο, « le », au génitif (cas du complément de nom) : ο φίλος, l’ami ; του φίλου, de l’ami. Il ne faut pas le confondre avec le pronom personnel au génitif (3e personne du singulier) του, « de lui / à lui », que nous avons vu précédemment et qui sert de possessif en grec : ο φίλος του, son ami."
-    },
-    {
-      "number": 4,
-      "text": "Η Καλόνησος, (la) Kalonissos : en grec, les noms de lieu (villes, îles...) sont cités avec l’article défini : η Πάτρα, Patras ; η Αθήνα, Athènes. L’article η nous indique que ce mot est au féminin malgré la terminaison -ος."
-    }
-  ],
-  "exercises": [
-    {
-      "direction": "el-fr",
-      "prompt": "Γιατί όλο κοιτάζει το ρολόι του;",
-      "solution": "Pourquoi regarde-t-il sans cesse (toujours) sa montre ?"
-    },
-    {
-      "direction": "el-fr",
-      "prompt": "Οι φίλοι μας είναι στην Καλόνησο.",
-      "solution": "Nos amis sont à Kalonissos."
-    },
-    {
-      "direction": "el-fr",
-      "prompt": "Πού μένει ο φίλος σας;",
-      "solution": "Où habite votre ami ?"
-    },
-    {
-      "direction": "el-fr",
-      "prompt": "Δεν είναι εδώ, είναι στην Πάτρα.",
-      "solution": "Il n’est pas ici, il est à Patras."
-    },
-    {
-      "direction": "el-fr",
-      "prompt": "Δεν είναι το πρώτο μάθημα.",
-      "solution": "Ce n’est pas la première leçon."
-    },
-    {
-      "direction": "fr-el",
-      "prompt": "Οι τρεις … μένουν … Αθήνα.",
-      "translation": "Les trois amis habitent à Athènes.",
-      "solution": "Οι τρεις φίλοι μένουν στην Αθήνα."
-    },
-    {
-      "direction": "fr-el",
-      "prompt": "… πλοίο … την Καλόνησο … .",
-      "translation": "Le bateau pour Kalonissos part.",
-      "solution": "Το πλοίο για την Καλόνησο φεύγει."
-    },
-    {
-      "direction": "fr-el",
-      "prompt": "… τρέχω.",
-      "translation": "Je cours sans cesse.",
-      "solution": "Όλο τρέχω."
-    },
-    {
-      "direction": "fr-el",
-      "prompt": "Ο φίλος του φίλου μου δεν έχει … .",
-      "translation": "L’ami de mon ami n’a pas de portable (téléphone).",
-      "solution": "Ο φίλος του φίλου μου δεν έχει κινητό."
-    },
-    {
-      "direction": "fr-el",
-      "prompt": "Είμαστε … εδώ.",
-      "translation": "Nous sommes déjà là.",
-      "solution": "Είμαστε ήδη εδώ."
-    }
-  ]
-},
 {
   "id": "el-les-12",
   "sourceLessonNumber": 12,
