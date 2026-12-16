@@ -689,5 +689,174 @@ export const germanSupplementaryLessons = [
     }
   ],
   "exercises": []
+},
+{
+  "id": "de-les-15",
+  "sourceLessonNumber": 15,
+  "level": "A1",
+  "title": "Excusez-moi, j’ai une question…",
+  "subtitle": "Demander son chemin et se repérer en ville",
+  "sourcePages": {
+    "dialogue": [
+      14,
+      15
+    ],
+    "grammar": [
+      14,
+      15
+    ],
+    "exercises": [
+      16
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Entschuldigen Sie bitte, ich habe eine Frage…",
+      "",
+      "Excusez-moi, s’il vous plaît, j’ai une question…"
+    ],
+    [
+      "",
+      "Wo ist bitte eine U-Bahn-Station?",
+      "",
+      "Où y a-t-il (est) une station de métro, s’il vous plaît ?"
+    ],
+    [
+      "",
+      "Aber hier gibt es keine U-Bahn, nur eine Straßenbahn.",
+      "",
+      "Mais il n’y a pas de métro ici, seulement un tramway (rue-train)."
+    ],
+    [
+      "",
+      "Ach so! Wo ist denn dann bitte die Straßenbahnhaltestelle?",
+      "",
+      "Ah bon ! Où est donc (alors) l’arrêt du tramway (rue-train-arrêt-endroit), s’il vous plaît ?"
+    ],
+    [
+      "",
+      "Also, da gehen Sie geradeaus und die zweite Straße rechts,",
+      "",
+      "Alors, vous allez (là allez vous) tout droit (droit-de) et [vous prenez] la deuxième rue [à] droite,"
+    ],
+    [
+      "",
+      "dann die erste Straße links und dort sehen Sie schon die Haltestelle.",
+      "",
+      "puis la première rue [à] gauche et là-bas, vous allez voir (voyez vous déjà) l’arrêt."
+    ],
+    [
+      "",
+      "Vielen Dank für die Auskunft.",
+      "",
+      "Merci beaucoup (beaucoup merci) pour le renseignement."
+    ],
+    [
+      "",
+      "Keine Ursache!",
+      "",
+      "Il n’y a pas de quoi (Aucune cause) !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      5
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Souvenez-vous qu’en allemand le pronom Sie placé après le verbe est indispensable pour former l’impératif de politesse : Entschuldigen Sie!, « Excusez-[moi] ! », Warten Sie!, « Attendez ! ». En revanche, les impératifs « tutoyés » se construisent sans pronom : entschuldige, « excuse[-moi] », et entschuldigt, « excusez[-moi] »."
+    },
+    {
+      "number": 2,
+      "text": "L’expression impersonnelle es gibt, « il y a », est plus fréquente en français qu’en allemand, où l’on emploie souvent sein, « être », ou d’autres verbes à la place : Ist hier keine U-Bahn-Station?, « N’y a-t-il pas de station de métro [par] ici ? ». Il s’agit de la 3e personne du singulier du verbe geben, « donner », qui est irrégulier parce qu’il modifie la voyelle du radical. Au présent, la modification n’intervient qu’aux 2e et 3e personnes du singulier : ich gebe, « je donne », mais du gibst, « tu donnes », er / sie / es gibt, « il / elle / ce donne ». Le pluriel est régulier."
+    },
+    {
+      "number": 3,
+      "text": "On inverse le sujet et le verbe non seulement pour formuler un impératif ou une question, mais aussi dans une proposition affirmative quand le sujet n’occupe pas la première place : Dann gehst du geradeaus, « Puis tu vas tout droit ». Ainsi, le verbe garde sa deuxième place."
+    },
+    {
+      "number": 5,
+      "text": "En général, links, « à gauche », et rechts, « à droite », s’emploient sans préposition en allemand : Links ist die Oper und rechts sehen Sie das Café Kranzler, « À gauche [c’]est l’opéra, et à droite vous voyez le café Kranzler »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Entschuldigen Sie, wo ist bitte die Oper?",
+      "solution": "Excusez-moi, où est l’opéra, s’il vous plaît ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Gehen Sie die zweite Straße links.",
+      "solution": "Prenez (allez) la deuxième rue à gauche."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Gibt es hier keine U-Bahn?",
+      "solution": "N’y a-t-il pas de métro ici ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Die Straßenbahnhaltestelle ist gleich rechts.",
+      "solution": "L’arrêt du tramway est tout de suite à droite."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Die U-Bahn-Station ist heute geschlossen.",
+      "solution": "La station de métro est fermée aujourd’hui."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Hier … …, aber … .",
+      "translation": "Ici, il n’y a pas de métro, mais un tramway.",
+      "solution": "Hier gibt es keine U-Bahn, aber eine Straßenbahn."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "… Sie …, ist …?",
+      "translation": "Excusez-moi, j’ai une question : où est un café ici ?",
+      "solution": "Entschuldigen Sie, eine Frage: Wo ist ein Café?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Sie gehen … und dann immer … .",
+      "translation": "Vous allez à droite et puis toujours tout droit.",
+      "solution": "Sie gehen rechts und dann immer geradeaus."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Vielen … für … .",
+      "translation": "Merci beaucoup pour le renseignement.",
+      "solution": "Vielen Dank für die Auskunft."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Gehen Sie … Straße …, die … ist gleich … .",
+      "translation": "Prenez la deuxième rue à gauche, l’opéra est tout de suite à droite.",
+      "solution": "Gehen Sie die zweite Straße links, die Oper ist gleich rechts."
+    }
+  ]
 }
 ];
