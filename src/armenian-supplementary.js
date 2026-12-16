@@ -563,5 +563,131 @@ export const armenianSupplementaryLessons = [
       "solution": "Արամը շատ ուրախ է։ — Arame chatd ourakh é"
     }
   ]
+},
+{
+  "id": "hy-les-9",
+  "sourceLessonNumber": 9,
+  "level": "A1",
+  "title": "Au téléphone",
+  "subtitle": "Demander si quelqu’un est à la maison et laisser un message",
+  "sourcePages": {
+    "dialogue": [
+      325
+    ],
+    "grammar": [
+      325
+    ],
+    "exercises": [
+      326
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ալլո՛, բարև ձեզ, Վարդանը տա՞նն է։",
+      "Allo, barév dzéz, Vartane tdann_é",
+      "Allô, bonjour, Vartan est-il à la maison ? (Allô, bonjour à-vous, Vartan-le à-la-maison est ?)"
+    ],
+    [
+      "",
+      "Բարև ձեզ, իսկ ո՞վ է հարցնում։",
+      "Barév dzéz, isk_ov_é hartsnoum",
+      "Bonjour, qui le demande ? (Bonjour à-vous, mais qui est à-demander ?)"
+    ],
+    [
+      "",
+      "Արամն է՝ Վարդանի ընկերը։",
+      "Aramn_é, Vartani enkére",
+      "C’est Aram, le camarade de Vartan. (Aram-le est, de-Vartan camarade-le.)"
+    ],
+    [
+      "",
+      "Ոչ, Արամ, Վարդանը տանը չէ։",
+      "Votch, Aram, Vartane tdane tché",
+      "Non, Aram, Vartan n’est pas à la maison. (Non, Aram, Vartan-le à-la-maison n’est-pas.)"
+    ],
+    [
+      "",
+      "Խնդրում եմ, ասացե՛ք իրեն, որ զանգահարել եմ։",
+      "Khentroum_ém, asatséq_irén, vor zangaharél_ém",
+      "Je vous en prie, dites-lui que j’ai téléphoné. (À-prier suis, dites à-lui, que téléphoné suis.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [
+      4
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 3,
+      "text": "Voici un nouveau signe de ponctuation, le point (։). Nous verrons bientôt dans quel cas il s’utilise."
+    },
+    {
+      "number": 4,
+      "text": "L’article défini (le, la, les) est remplacé, comme vous l’aurez remarqué, par la lettre ը en fin de mot. Il s’utilise même avec les noms propres de personne : Վարդանը, « le Vartan »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Ո՞վ է հարցնում։",
+      "solution": "Qui le demande ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Վարդանը տանը չէ։",
+      "solution": "Vartan n’est pas à la maison."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Վարդանի ընկեր, Արամը։",
+      "solution": "Le camarade de Vartan, Aram."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ասացե՛ք, որ զանգահարել եմ։",
+      "solution": "Dites que j’ai téléphoné."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ալլո՛, բարև ձեզ։",
+      "solution": "Allô, bonjour."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Վարդանը … է։",
+      "translation": "Vartan est à la maison.",
+      "solution": "Վարդանը տանն է։ — Vartane tdann é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Արամի …, Վարդանը։",
+      "translation": "Le camarade d’Aram, Vartan.",
+      "solution": "Արամի ընկերը, Վարդանը։ — Arami enkére, Vartane"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "…, ո՞վ է հարցնում։",
+      "translation": "Bonjour, qui le demande ?",
+      "solution": "Բարև ձեզ, ո՞վ է հարցնում։ — Barév dzéz, ov é hartsnoum"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ասացե՛ք իրեն, որ …։",
+      "translation": "Dites-lui que j’ai téléphoné.",
+      "solution": "Ասացե՛ք իրեն, որ զանգահարել եմ։ — Asatséq irén, vor zangaharél ém"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ալլո՛, Վարդանը …՞ է։",
+      "translation": "Allô, Vartan est-il à la maison ?",
+      "solution": "Ալլո՛, Վարդանը տա՞նն է։ — Allo, Vartane tdann é"
+    }
+  ]
 }
 ];
