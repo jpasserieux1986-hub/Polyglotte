@@ -919,5 +919,163 @@ export const greekSupplementaryLessons = [
       "solution": "Δεν ξέρω τι θέλει."
     }
   ]
+},
+{
+  "id": "el-les-18",
+  "sourceLessonNumber": 18,
+  "level": "A1",
+  "title": "Les langues étrangères",
+  "subtitle": "Dire quelles langues on parle et comprend",
+  "sourcePages": {
+    "dialogue": [
+      124,
+      125
+    ],
+    "grammar": [
+      124,
+      125
+    ],
+    "exercises": [
+      125
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Στο μπαρ κάθονται Έλληνες και μερικοί ξένοι τουρίστες.",
+      "sto-bar kaTHondè ëtinèss ke-mériki touristéss",
+      "Au bar sont assis des Grecs et quelques touristes étrangers."
+    ],
+    [
+      "",
+      "Ακούμε πολλές ξένες γλώσσες εδώ.",
+      "akoumé pollèss ksènéz_RHlosséss éDHo",
+      "On entend beaucoup de langues étrangères ici."
+    ],
+    [
+      "",
+      "Δε(ν) μου λες, πόσες γλώσσες μιλάς;",
+      "dhen-mou-les poses-RHlosses-milas",
+      "Dis-moi (ne me dis-tu pas), combien de langues parles-tu ?"
+    ],
+    [
+      "",
+      "Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.",
+      "tèssériss éllinika gallika anglika ke italika",
+      "Quatre : le grec, le français, l’anglais et l’italien."
+    ],
+    [
+      "",
+      "Αλήθεια, οι δυο ωραίες κοπέλες είναι Ιταλίδες, μιλάνε ιταλικά!",
+      "aliTHÇHya i-DHyo orèèss kopèlé italiDHéss milané italikka",
+      "D’ailleurs (en vérité), les deux jolies jeunes filles à côté de nous sont Italiennes, elles parlent italien."
+    ],
+    [
+      "",
+      "Α! Τώρα καταλαβαίνω γιατί σου αρέσουν οι ξένες γλώσσες…",
+      "a tora katalavéro yati sou-arésoun i-ksènèz-RHlosséss",
+      "Ah ! Maintenant je comprends pourquoi tu aimes les langues étrangères…"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Le substantif Έλληνες, « Grecs », a au nominatif singulier la terminaison -ας : Έλληνας. Un Français se dit ένας Γάλλος et un Italien ένας Ιταλός. Le féminin se forme à l’aide du suffixe -ίδα : μια Ελληνίδα, « une Grecque » ; μια Γαλλίδα, « une Française » ; μια Ιταλίδα, « une Italienne »."
+    },
+    {
+      "number": 2,
+      "text": "Δεν μου λες, « dis-moi [un peu] », signifie littéralement « tu ne me le dis pas ». Voici donc la 2e personne du singulier du verbe λέω, « je dis » : λέω, « je dis » ; λες, « tu dis » ; λέει, « il / elle dit »."
+    },
+    {
+      "number": 3,
+      "text": "μιλάς, « tu parles », est un verbe de la conjugaison de type 2, c’est-à-dire les verbes en -άω : μιλώ, « je parle » ; μιλάς, « tu parles » ; μιλά / μιλάει, « il / elle parle ». Les terminaisons des verbes en -ώ, -άς, -ά se présentent aussi sous les formes μιλάω, μιλάς, μιλάει."
+    },
+    {
+      "number": 4,
+      "text": "Τέσσερις, « quatre », et γλώσσες, « langues », s’accordent. Les nombres s’accordent et se déclinent selon le genre : ένας (masculin), μία (féminin), ένα (neutre) ; τρεις (masculin / féminin), τρία (neutre) ; τέσσερις (masculin / féminin), τέσσερα (neutre)."
+    },
+    {
+      "number": 5,
+      "text": "Pour dire que l’on aime quelque chose, on utilise une construction similaire à « quelque chose me plaît » : μου αρέσει (singulier) ou μου αρέσουν (pluriel)."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Ο Έλληνας τουρίστας κάθεται στο μπαρ.",
+      "solution": "Le touriste grec est assis au bar."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ο ξένος τουρίστας μιλά ελληνικά.",
+      "solution": "Le touriste étranger parle grec."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ποιος μιλά τρεις γλώσσες;",
+      "solution": "Qui parle trois langues ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Αυτή η κοπέλα είναι Ιταλίδα.",
+      "solution": "Cette jeune fille est Italienne."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Καταλαβαίνω ελληνικά, αλλά δεν τα μιλάω καλά.",
+      "solution": "Je comprends le grec, mais je ne le parle pas bien."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Καταλαβαίνεις … ;",
+      "translation": "Comprends-tu le grec ?",
+      "solution": "Καταλαβαίνεις ελληνικά;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Έχουμε … με … τουρίστες.",
+      "translation": "Nous avons un café avec des touristes grecs.",
+      "solution": "Έχουμε καφέ με Έλληνες τουρίστες."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Τι … ;",
+      "translation": "Qu’est-ce que tu racontes ?",
+      "solution": "Τι λες;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Γιατί δεν … ;",
+      "translation": "Pourquoi ça ne te plaît pas ?",
+      "solution": "Γιατί δεν σου αρέσει;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "… μιλάς;",
+      "translation": "Combien de langues parles-tu ?",
+      "solution": "Πόσες γλώσσες μιλάς;"
+    }
+  ]
 }
 ];
