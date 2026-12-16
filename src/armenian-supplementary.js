@@ -781,15 +781,9 @@ export const armenianSupplementaryLessons = [
     },
     {
       "direction": "fr-hy",
-      "prompt": "Սեդայի … է։",
-      "translation": "C’est l’anniversaire de Séda.",
-      "solution": "Սեդայի տարեդարձն է։ — Sédayi tdarédartsn é"
-    },
-    {
-      "direction": "fr-hy",
-      "prompt": "Լավ … է։",
-      "translation": "C’est un bel âge.",
-      "solution": "Լավ տարիք է։ — Lav tdariq é"
+      "prompt": "… լավ նվեր գնել։",
+      "translation": "Acheter un beau cadeau.",
+      "solution": "Պետք է մի լավ նվեր գնել։ — Pbétdq é mi lav nevér genél"
     },
     {
       "direction": "fr-hy",
@@ -799,9 +793,15 @@ export const armenianSupplementaryLessons = [
     },
     {
       "direction": "fr-hy",
-      "prompt": "Մի լավ … գնել։",
-      "translation": "Acheter un beau cadeau.",
-      "solution": "Մի լավ նվեր գնել։ — Mi lav nevér genél"
+      "prompt": "Լավ … է։",
+      "translation": "C’est un bel âge.",
+      "solution": "Լավ տարիք է։ — Lav tdariq é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Սեդայի … է։",
+      "translation": "C’est l’anniversaire de Séda.",
+      "solution": "Սեդայի տարեդարձն է։ — Sédayi tdarédartsn é"
     }
   ]
 }
