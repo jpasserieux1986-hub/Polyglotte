@@ -25,4 +25,28 @@ export const germanSupplementaryLessons = [
   {direction:'fr-de',prompt:'Das macht … acht Euro … .',translation:'Cela fait en tout huit euros cinquante.',solution:'Das macht zusammen acht Euro fünfzig.'},
   {direction:'fr-de',prompt:'Was machen wir? — Ich möchte gern … . Und du?',translation:'Que faisons-nous ? — J’aimerais boire une bière, et toi ?',solution:'Was machen wir? — Ich möchte gern ein Bier trinken. Und du?'}
  ]}
+
+,
+ {id:'de-les-10',sourceLessonNumber:10,level:'A1',title:'Ce n’est pas bête !',subtitle:'Parler du dimanche et des économies',dialogue:[
+  ['','Was machst du morgen, Anna?','','Que fais-tu demain, Anna ?'],
+  ['','Ich gehe mit Peter in die Stadt.','','Je vais en ville avec Peter.'],
+  ['','Was macht ihr denn dort?','','Qu’allez-vous donc faire là-bas ?'],
+  ['','Geschäfte ansehen.','','Regarder les magasins.'],
+  ['','Aber morgen ist Sonntag.','','Mais demain, c’est dimanche.'],
+  ['','Die Geschäfte sind geschlossen!','','Les magasins sont fermés !'],
+  ['','Glücklicherweise! Wir müssen sparen.','','Heureusement ! Nous devons économiser (épargner).']
+ ],sourceNotes:[
+  {number:1,text:'La seule différence entre le nom der Morgen, le matin, et l’adverbe morgen, demain, est la majuscule.'},
+  {number:2,text:'Le futur s’exprime souvent en allemand par un présent, du moment qu’il est suggéré par un adverbe ou par le contexte.'},
+  {number:3,text:'Attention, ici, il ne s’agit pas de la forme de politesse que l’on trouve avec Sie. Ihr, vous, est le pronom de du, tu, c’est-à-dire la 2e personne du pluriel, qui s’emploie pour s’adresser à plusieurs personnes que l’on tutoie.'},
+  {number:4,text:'Ansehen, regarder, est un verbe à particule séparable : la particule se place à la fin de la phrase. Le complément pluriel précède l’infinitif : Geschäfte ansehen, regarder les magasins ; Geld sparen, économiser de l’argent.'},
+  {number:5,text:'Geschäft signifie le magasin, la boutique ou l’affaire. Geschlossen, fermé, est le participe passé de schließen, fermer.'},
+  {number:6,text:'Glücklich, heureux, fait partie des rares adjectifs comportant une forme adverbiale. Celle-ci se construit en ajoutant -erweise à l’adjectif : glücklicherweise, heureusement.'}
+ ],exercises:[
+  {direction:'de-fr',prompt:'Was machen Sie Sonntag, Herr und Frau Bachmann?',solution:'Que faites-vous dimanche, monsieur et madame Bachmann ?'},
+  {direction:'de-fr',prompt:'Wir gehen in die Stadt, ein Bier trinken.',solution:'Nous allons en ville boire une bière.'},
+  {direction:'de-fr',prompt:'Das Café ist heute geschlossen.',solution:'Le café est fermé aujourd’hui.'},
+  {direction:'de-fr',prompt:'Was macht ihr morgen, Kinder?',solution:'Qu’allez-vous faire demain, les enfants ?'},
+  {direction:'de-fr',prompt:'Ihr spart nicht, das ist sehr dumm.',solution:'Vous n’économisez pas, c’est très bête.'}
+ ]}
 ];
