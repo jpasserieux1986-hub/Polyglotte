@@ -6,7 +6,7 @@ export const armenianSupplementaryLessons = [
   ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
   ['','Լավ եմ։','Lav ém','Je vais bien (bien je-suis).'],
   ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Vous-même, comment allez-vous ?']
- ],sourceNotes:[],exercises:[
+ ],sourceNotes:[],grammar:[],exercises:[
   {direction:'hy-fr',prompt:'Բարև։',solution:'Bonjour.'},
   {direction:'hy-fr',prompt:'Լավ եք։',solution:'Vous allez bien.'},
   {direction:'hy-fr',prompt:'Դուք լավ եք։',solution:'Vous, vous allez bien.'},
