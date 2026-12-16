@@ -689,5 +689,120 @@ export const armenianSupplementaryLessons = [
       "solution": "Ալլո՛, Վարդանը տա՞նն է։ — Allo, Vartane tdann é"
     }
   ]
+},
+{
+  "id": "hy-les-10",
+  "sourceLessonNumber": 10,
+  "level": "A1",
+  "title": "L’anniversaire",
+  "subtitle": "Demander l’âge et parler d’un cadeau",
+  "sourcePages": {
+    "dialogue": [
+      327
+    ],
+    "grammar": [
+      327
+    ],
+    "exercises": [
+      328
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Այսօր Սեդայի տարեդարձն է։",
+      "Aïsor Sédayi tdarédartsn_é",
+      "Aujourd’hui, c’est l’anniversaire de Séda. (Aujourd’hui de-Séda anniversaire-le est.)"
+    ],
+    [
+      "",
+      "Իսկապե՞ս, նա քանի՞ տարեկան է։",
+      "Iskapbés, na qani tdarékan_é",
+      "Vraiment, quel âge a-t-elle ? (Vraiment, elle combien annuelle est ?)"
+    ],
+    [
+      "",
+      "Սեդան քսանհինգ տարեկան է։",
+      "Sédan qsanhing tdarékan_é",
+      "Séda a vingt-cinq ans. (Séda-la vingt-cinq annuelle est.)"
+    ],
+    [
+      "",
+      "Ինչ լավ տարիք է։",
+      "Intch lav tdariq_é",
+      "Quel bel âge ! (Quel bon âge est !)"
+    ],
+    [
+      "",
+      "Այո, պետք է մի լավ նվեր գնել նրա համար։",
+      "Ayo, pbétdq_é mi lav nevér genél nera hamar",
+      "Oui, il faut lui acheter un beau cadeau. (Oui, nécessaire est un bon cadeau acheter à-elle pour.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Քսանհինգ տարեկան է։",
+      "solution": "Elle a vingt-cinq ans."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սեդան քանի՞ տարեկան է։",
+      "solution": "Quel âge a Séda ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Լավ տարիք է։",
+      "solution": "C’est un bel âge."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Պետք է մի լավ նվեր գնել։",
+      "solution": "Il faut acheter un beau cadeau."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սեդայի տարեդարձն է այսօր։",
+      "solution": "C’est l’anniversaire de Séda aujourd’hui."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Սեդան այսօր … տարեկան է։",
+      "translation": "Séda a aujourd’hui vingt-cinq ans.",
+      "solution": "Սեդան այսօր քսանհինգ տարեկան է։ — Sédan aïsor qsanhing tdarékan é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Սեդայի … է։",
+      "translation": "C’est l’anniversaire de Séda.",
+      "solution": "Սեդայի տարեդարձն է։ — Sédayi tdarédartsn é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Լավ … է։",
+      "translation": "C’est un bel âge.",
+      "solution": "Լավ տարիք է։ — Lav tdariq é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Քանի՞ … է։",
+      "translation": "Quel âge a-t-elle ?",
+      "solution": "Քանի՞ տարեկան է։ — Qani tdarékan é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Մի լավ … գնել։",
+      "translation": "Acheter un beau cadeau.",
+      "solution": "Մի լավ նվեր գնել։ — Mi lav nevér genél"
+    }
+  ]
 }
 ];
