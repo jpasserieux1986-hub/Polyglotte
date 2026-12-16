@@ -28,7 +28,7 @@ export const dutchSupplementaryLessons = [
   {direction:'fr-nl',prompt:'Complète : « Ça va ? » — Alles ___?',solution:'Alles goed?'},
   {direction:'fr-nl',prompt:'Complète : « Et toi ? » — ___ jou ook?',solution:'En met jou ook?'},
   {direction:'fr-nl',prompt:'Complète : « Mais bien sûr. » — Ja ___.',solution:'Ja hoor.'}
- ],notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
+ ],sourceNotes:[{"number":1,"text":"dag, bonjour, est la forme courte, et beaucoup plus habituelle, de goedendag. Elle s’utilise à n’importe quel moment de la journée. Le nom dag signifie « jour, journée »."},{"number":2,"text":"hoi, salut, est une salutation très courante, mais assez familière."},{"number":3,"text":"Alles goed?, Ça va ?, est la forme raccourcie de la phrase Gaat alles goed?, Tout va bien ? (littéralement « Tout va bien ? »)."},{"number":4,"text":"hoor, littéralement « écoute », est un de ces petits mots néerlandais difficiles à traduire, mais non dépourvus de sens. Il permet d’interpeller son interlocuteur et d’insister sur ce que l’on vient de dire. Comme traductions possibles figurent entre autres « sois, mais, hein »."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"5":[4]},notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
  {id:'nl-les-2',level:'A1',title:'Dans un café',subtitle:'Commander poliment',dialogue:[
   ['Client','Mag ik ’t bestellen?','mak ik et bestèl-len','Puis-je commander ?'],
   ['Serveur','Ja, zegt u het maar.','ya, zèkht u et maar','Oui, je vous écoute (dites-moi).'],
@@ -94,7 +94,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Complète : « Bonjour. » — ___.",
     solution: "Goedendag."
   }
-],notes:['Dans le dialogue original, la commande est « een koffie met appeltaart » ; l’expression est conservée et expliquée dans son contexte.']},
+],sourceNotes:[{"number":1,"text":"mag ik, puis-je, vient du verbe irrégulier mogen, pouvoir, avoir la permission. Ne vous inquiétez pas, très peu de verbes néerlandais sont irréguliers au présent de l’indicatif. Nous y reviendrons à la leçon 7."},{"number":2,"text":"Zegt u het maar, Je vous écoute, est une expression très courante dans les cafés et les commerces. Zegt u est la forme formelle de l’impératif du verbe zeggen, dire."},{"number":3,"text":"koffie, café, est le nom pour la boisson. Pour l’endroit, les Néerlandais utilisent le mot français café (accent aigu et vestige du français)."},{"number":4,"text":"slagroom, crème chantilly, est un mot composé de slag, du verbe slaan, battre, et du nom room, crème. La langue néerlandaise permet de construire très facilement des mots composés : la plupart du temps, il suffit de prendre les mots et de les accoler, comme dans appeltaart, tartelette aux pommes."},{"number":5,"text":"graag, littéralement « volontiers », est fréquemment utilisé pour adoucir un ordre ou une commande."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"3":[4],"4":[5]},notes:['Dans le dialogue original, la commande est « een koffie met appeltaart » ; l’expression est conservée et expliquée dans son contexte.']},
  {id:'nl-les-3',level:'A1',title:'Le taxi',subtitle:'Indiquer une destination et demander l’arrêt',dialogue:[
   ['Chauffeur','Dag meneer.','dakh me-neer','Bonjour monsieur.'],
   ['Passagère','Goedendag mevrouw.','khout-en-dakh me-vraou','Bonjour madame.'],
@@ -159,7 +159,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Complète : « Vous pouvez commander un café avec une tarte aux pommes. » — U kunt een koffie met appeltaart ___.",
     solution: "U kunt een koffie met appeltaart bestellen."
   }
-],notes:['Dans une phrase avec un verbe modal (kunnen, moeten), l’infinitif se place à la fin.']},
+],sourceNotes:[{"number":1,"text":"L’article défini de est du genre appelé « commun », qui regroupe en fait les noms masculins et féminins. Même si vous trouvez encore dans les dictionnaires les précisions m. (masculin) ou v. (féminin), les Néerlandais ne distinguent plus ces deux genres dans le langage courant."},{"number":2,"text":"Le verbe moeten, devoir, est un verbe régulier dont vous obtenez la forme de politesse au présent en enlevant la terminaison -en de l’infinitif : moet."},{"number":3,"text":"Le verbe wonen, habiter, est un verbe régulier. Vous obtenez la 1re personne du singulier de l’indicatif en enlevant la terminaison -en de l’infinitif : woon. Remarquez que le o redouble. Nous verrons pourquoi très bientôt."},{"number":4,"text":"Dans la phrase néerlandaise, le verbe conjugué (ici kunt, pouvez) occupe la deuxième place. Le deuxième verbe (ici stoppen, arrêter) est placé à la fin de la phrase."}],sourceRefs:{"0":[1],"2":[2],"3":[3],"4":[4]},notes:['Dans une phrase avec un verbe modal (kunnen, moeten), l’infinitif se place à la fin.']},
  {id:'nl-les-4',level:'A1',title:'Au foyer d’étudiants',subtitle:'Parler de son origine et de son logement',dialogue:[
   ['Thomas','Waar kom je vandaan?','vaar kom ye van-daan','D’où viens-tu ?'],
   ['Julia','Ik kom uit Argentinië.','ik kom euyt ar-khen-ti-nie','Je viens d’Argentine.'],
@@ -227,7 +227,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Complète : « Ça va très bien, tu sais. » — Het ___ is prima hoor.",
     solution: "Het is prima hoor."
   }
-],notes:['Le document distingue je (forme non accentuée) et jij (forme accentuée).']},
+],sourceNotes:[{"number":1,"text":"L’article défini het est du genre appelé « neutre ». Rappelez-vous que l’article défini de représente le genre « commun ». Rassurez-vous, le néerlandais ne connaît que deux articles définis, dont het est le moins fréquent."},{"number":2,"text":"Waar … vandaan, d’où, est composé de deux éléments et fait référence à une provenance, une origine. Le second élément vandaan, de, se place toujours à la fin de la phrase."},{"number":3,"text":"Ik kom, je viens, est la première personne du verbe komen, venir, au présent."},{"number":4,"text":"Jij, toi, est la variante accentuée de je, tu, le pronom personnel de la 2e personne. Cette variante fait ressortir le pronom personnel et s’emploie surtout dans des phrases elliptiques."},{"number":5,"text":"Ne confondez pas je avec je : avec le pronom personnel de la 2e personne, ici, nous avons affaire à l’adjectif possessif : je kamer, ta chambre."}],sourceRefs:{"0":[2],"1":[3],"2":[4],"4":[5],"5":[1]},notes:['Le document distingue je (forme non accentuée) et jij (forme accentuée).']},
  {id:'nl-les-5',level:'A1',title:'Au cinéma',subtitle:'Proposer une sortie',dialogue:[
   ['Julia','Ik heb zin om vanavond uit te gaan.','ik hep zin om van-aa-vond euyt te khaan','J’ai envie de sortir ce soir.'],
   ['Thomas','Dat is een prima idee.','dat is eun pri-ma i-dee','C’est une très bonne idée.'],
@@ -294,7 +294,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Complète : « Où est le foyer d’étudiants ? » — Waar is ___ studentenhuis?",
     solution: "Waar is het studentenhuis?"
   }
-],notes:['Le groupe om… te + infinitif exprime ici le but ou l’activité désirée.']},
+],sourceNotes:[{"number":1,"text":"La préposition naar, à (littéralement « vers »), est employée pour exprimer l’endroit vers lequel on se dirige. Elle accompagne généralement le verbe gaan, aller, qui est ici sous-entendu."},{"number":2,"text":"zin hebben om, avoir envie de, est toujours suivi de te, à, ici placé entre la particule uit et l’infinitif gaan. C’est une structure un peu compliquée, mais ne vous inquiétez pas, nous la reverrons dans les prochaines leçons."},{"number":3,"text":"prima, très bien, parfait, est invariable. On peut le rencontrer en tant qu’adverbe (rappelez-vous prima idee) ou en tant qu’adjectif : prima idee, très bonne idée."},{"number":4,"text":"waar … naartoe, où (littéralement « où … vers »), est tout comme waar … vandaan, d’où, composé de deux éléments, mais fait référence à un endroit vers lequel on se dirige. Souvenez-vous que waar, où, se réfère à l’endroit où l’on est."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"3":[4]},notes:['Le groupe om… te + infinitif exprime ici le but ou l’activité désirée.']},
  {id:'nl-les-6',level:'A1',title:'Un jour de congé',subtitle:'Parler de ses projets et de ses possibilités',dialogue:[
   ['Thomas','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
   ['Julia','Wat kan ik gaan doen?','vat kan ik khaan doon','Que puis-je faire (*que puis-je aller faire ?*) ?'],
@@ -361,7 +361,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Complète : « Que veux-tu faire ? » — Wat ___ je doen?",
     solution: "Wat wil je doen?"
   }
-],notes:['Le verbe blijven est irrégulier. Dans le verbe séparable thuisblijven, thuis se place à la fin : Ik blijf thuis.']},
+],sourceNotes:[{"number":1,"text":"L’adjectif épithète prend toujours un -e devant un nom indéfini du genre commun : vrije, libre, een vrije dag, un jour de congé."},{"number":2,"text":"Nous avons déjà rencontré ik heb, j’ai. C’est la 1re personne du singulier du verbe irrégulier hebben, avoir."},{"number":3,"text":"Kan est la 1re personne du singulier du verbe irrégulier kunnen, pouvoir, avoir la possibilité, que vous avez déjà rencontré dans la 3e leçon. Ne confondez pas avec le verbe mogen, pouvoir, avoir la permission."},{"number":4,"text":"Ik blijf, je reste, est la 1re personne du singulier du verbe blijven, rester à la maison, chez soi, un verbe à particule inséparable. La particule thuis est placée à la fin de la phrase. Notez que le néerlandais ne connaît pas de v en fin de mot. Le v de blijven se transforme par conséquent en f : ik blijf, je reste."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"3":[4]},notes:['Le verbe blijven est irrégulier. Dans le verbe séparable thuisblijven, thuis se place à la fin : Ik blijf thuis.']},
  {id:'nl-les-7',level:'A1',title:'Révision des six premières leçons',subtitle:'Prononciation, articles et conjugaison',dialogue:[
   ['Thomas','Goedendag.','khout-en-dakh','Bonjour.'],
   ['Julia','Dag. Alles goed?','dakh, al-les khout','Salut. Ça va ?'],
@@ -419,7 +419,7 @@ export const dutchSupplementaryLessons = [
     prompt: "Wil je; wilt u?",
     solution: "Veux-tu ? ; voulez-vous ?"
   }
-],notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
+],sourceNotes:[],sourceRefs:{},notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
   ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner (*tu peux deviner trois fois*) !'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
@@ -447,7 +447,7 @@ export const dutchSupplementaryLessons = [
   {direction:"fr-nl",prompt:"Comment puis-je commander un café ? — ___ kan ik een koffie bestellen?",solution:"Hoe kan ik een koffie bestellen?"},
   {direction:"fr-nl",prompt:"Thomas est très fort. — Thomas is ___ sterk.",solution:"Thomas is erg sterk."},
   {direction:"fr-nl",prompt:"Madame, d’où venez-vous ? — Mevrouw, waar komt u ___?",solution:"Mevrouw, waar komt u vandaan?"}
-],notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
+],sourceNotes:[{"number":1,"text":"Dans l’adjectif verliefd, amoureux/-euse, on retrouve l’adjectif très courant lief, gentil(le), cher, chère, mignon(ne), de la phrase 5."},{"number":2,"text":"N’oubliez pas qu’en néerlandais, l’infinitif est placé à la fin de la phrase."},{"number":3,"text":"Le pronom personnel accentué jij, tu (toi), fait ressortir le pronom personnel et porte ici un accent de phrase. Rappelez-vous qu’on n’ajoute pas de terminaison -t aux verbes qui contiennent déjà un -t dans l’infinitif : weten, savoir → jij weet, tu sais."},{"number":4,"text":"L’adjectif gelukkig, heureux/-euse, est ici utilisé comme nom, précédé de l’article défini de, la, et suivi d’un -e final."},{"number":5,"text":"Vous trouvez la 3e personne du singulier du verbe heten, s’appeler, en enlevant la terminaison -en et en appliquant les règles d’orthographe : heet, s’appelle."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"6":[4],"7":[5]},notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
   ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?'],
@@ -475,7 +475,7 @@ export const dutchSupplementaryLessons = [
   {direction:"fr-nl",prompt:"Complète : « Il fait trente degrés. » — Het is dertig ___.",solution:"Het is dertig graden."},
   {direction:"fr-nl",prompt:"Complète : « Quelle chaleur ! » — Wat een ___!",solution:"Wat een hitte!"},
   {direction:"fr-nl",prompt:"Complète : « Elle est encore à la maison. » — Ze is nog ___.",solution:"Ze is nog thuis."}
-],notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
+],sourceNotes:[{"number":1,"text":"L’exclamation wat een…, quel/quelle…, suivie d’un nom au singulier ou au pluriel exprime l’étonnement."},{"number":2,"text":"Les interjections nou, tiens, eh bien, alors, donc et zeg, dis (donc), servent à interpeller son interlocuteur ou bien à exprimer différents états d’âme comme l’étonnement, l’incertitude ou encore l’indignation. Le contexte et l’intonation vous indiqueront comment il faudra les interpréter. Elles peuvent également se combiner : nou zeg, comme tu dis / vous dites, eh bien."},{"number":3,"text":"Devant un nom indéfini, le néerlandais utilise la négation geen : Jullie hebben dorst, Vous avez soif ; Jullie hebben geen dorst, Vous n’avez pas soif."},{"number":4,"text":"L’adjectif épithète se place devant le nom. Il prend un -e final lorsqu’il est suivi d’un nom du genre commun, comme ici (de) dorst, (la) soif."},{"number":5,"text":"Souvenez-vous que le néerlandais connaît facilement des mots composés en accolant les noms ensemble. De koelbox, la glacière, est composé de koel, frais, et de box, le box."},{"number":6,"text":"Staat est la 3e personne du singulier du verbe staan, être, se trouver. Ce verbe a la particularité de faire référence à la station debout de l’homme et, par extension, à la position de certains objets."}],sourceRefs:{"0":[1],"1":[2],"3":[3],"4":[4],"5":[5],"6":[6]},notes:['Jawel est une réponse affirmative à une question négative : « si ». Ne pas le confondre avec ja, qui confirme simplement.']},
  {id:'nl-les-10',level:'A1',title:'Chez le marchand de légumes',subtitle:'Acheter des fruits et demander leur qualité',dialogue:[
   ['Marchand','Wie is er aan de beurt?','vie is er aan de beurt','C’est à qui le tour ?'],
   ['Cliente','Ik.','ik','Moi.'],
@@ -505,5 +505,5 @@ export const dutchSupplementaryLessons = [
   {direction:"fr-nl",prompt:"Veux-tu faire des courses chez le marchand de légumes ? — Wil je boodschappen gaan doen bij de ___?",solution:"Wil je boodschappen gaan doen bij de groenteman?"},
   {direction:"fr-nl",prompt:"Je peux rester à la maison aujourd’hui. — Ik ___ vandaag thuisblijven.",solution:"Ik kan vandaag thuisblijven."},
   {direction:"fr-nl",prompt:"Il est très grand et il s’appelle Erik. — ___ is erg groot en ___ Erik.",solution:"Hij is erg groot en heet Erik."}
-],notes:['Le pluriel de banaan est bananen ; celui de pruim est pruimen. Le démonstratif die peut remplacer le nom pour éviter une répétition.']}
+],sourceNotes:[{"number":1,"text":"L’expression Wie is er aan de beurt?, C’est à qui le tour ?, est souvent utilisée au même titre que l’expression Zegt u het maar, Je vous écoute."},{"number":2,"text":"La plupart des noms prennent -en au pluriel : de banaan, la banane, de bananen, les bananes. N’oubliez pas d’appliquer les règles d’orthographe ! Le a long est exprimé par deux a en syllabe fermée et par un seul a en syllabe ouverte. Quant à l’article défini au pluriel, il est très simple, puisqu’il n’en existe qu’un seul pour les deux genres : de, les."},{"number":3,"text":"Le pluriel de pruimen, les prunes, est formé en ajoutant -en à de pruim, la prune."},{"number":4,"text":"Dans le langage courant, le démonstratif de, celui-ci, ceux-là, celles-ci, remplace souvent le pronom personnel, ce qui permet de le mettre plus en valeur, surtout quand il est placé en tête de phrase. Vous l’avez d’ailleurs déjà rencontré dans la leçon précédente."},{"number":5,"text":"Niet duur, pas chères : devant un adjectif ou un adverbe, on utilise la négation niet."}],sourceRefs:{"0":[1],"2":[2],"4":[3],"5":[4],"7":[5]},notes:['Le pluriel de banaan est bananen ; celui de pruim est pruimen. Le démonstratif die peut remplacer le nom pour éviter une répétition.']}
 ];
