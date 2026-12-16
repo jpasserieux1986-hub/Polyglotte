@@ -306,3 +306,79 @@ body{background:#f7f9f8;color:#24352f}
  .tabs button{padding:11px 9px;font-size:11px}
  .lesson-heading h2{font-size:23px}
 }
+
+
+/* Compact dialogue layout and consistent typography across every language */
+.dialogue-list {
+  gap: 0;
+}
+.dialogue-line {
+  padding: 9px 0;
+}
+.dialogue-line .line-meta {
+  margin-bottom: 2px;
+}
+.dialogue-line .original-line {
+  font-size: 10px;
+  line-height: 1.35;
+  padding: 0;
+  margin: 0;
+}
+.dialogue-line .transliteration {
+  font-size: 8px;
+  line-height: 1.3;
+  margin: 0;
+}
+.dialogue-line .french-line {
+  font-size: 10px;
+  line-height: 1.35;
+  margin: 0;
+}
+/* Non-Latin writing systems: keep the source sentence larger. */
+.dialogue-line .original-line[dir="rtl"],
+.dialogue-line .original-line:lang(ar),
+.dialogue-line .original-line:lang(he),
+.dialogue-line .original-line:lang(el),
+.dialogue-line .original-line:lang(ru),
+.dialogue-line .original-line:lang(ja),
+.dialogue-line .original-line:lang(zh-CN),
+.dialogue-line .original-line:lang(ka),
+.dialogue-line .original-line:lang(hy),
+.dialogue-line .original-line:lang(ps),
+.dialogue-line .original-line:lang(ti) {
+  font-size: 14px;
+  line-height: 1.45;
+}
+.dialogue-line-bilingual .original-line {
+  font-size: 10px;
+}
+.dialogue-line-bilingual .french-line {
+  font-size: 10px;
+}
+@media (max-width: 600px) {
+  .dialogue-line {
+    padding: 8px 0;
+  }
+  .dialogue-line .original-line {
+    font-size: 10px;
+  }
+  .dialogue-line .transliteration {
+    font-size: 8px;
+  }
+  .dialogue-line .french-line {
+    font-size: 10px;
+  }
+  .dialogue-line .original-line[dir="rtl"],
+  .dialogue-line .original-line:lang(ar),
+  .dialogue-line .original-line:lang(he),
+  .dialogue-line .original-line:lang(el),
+  .dialogue-line .original-line:lang(ru),
+  .dialogue-line .original-line:lang(ja),
+  .dialogue-line .original-line:lang(zh-CN),
+  .dialogue-line .original-line:lang(ka),
+  .dialogue-line .original-line:lang(hy),
+  .dialogue-line .original-line:lang(ps),
+  .dialogue-line .original-line:lang(ti) {
+    font-size: 14px;
+  }
+}
