@@ -392,5 +392,171 @@ export const germanSupplementaryLessons = [
       "solution": "Hinterlassen Sie bitte eine Nachricht. Tschüs und bis bald!"
     }
   ]
+},
+{
+  "id": "de-les-13",
+  "sourceLessonNumber": 13,
+  "level": "A1",
+  "title": "Fin de vacances",
+  "subtitle": "Revenir d’une excursion et parler des bagages",
+  "sourcePages": {
+    "dialogue": [
+      10,
+      11
+    ],
+    "grammar": [
+      10,
+      11
+    ],
+    "exercises": [
+      12
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Wo seid ihr, Kinder?",
+      "",
+      "Où êtes-vous, [les] enfants ?"
+    ],
+    [
+      "",
+      "Kommt schnell, das Taxi wartet.",
+      "",
+      "Venez vite, le taxi attend."
+    ],
+    [
+      "",
+      "Wir sind fertig, aber der Koffer schließt nicht.",
+      "",
+      "Nous sommes prêts, mais la valise ne ferme pas."
+    ],
+    [
+      "",
+      "Wie ist das möglich?",
+      "",
+      "Comment est-ce possible ?"
+    ],
+    [
+      "",
+      "Zeigt mal!",
+      "",
+      "Faites voir (Montrez fois) !"
+    ],
+    [
+      "",
+      "Iiih, was ist das denn?",
+      "",
+      "Berk, [mais] qu’est-ce que c’est que ça (donc) ?"
+    ],
+    [
+      "",
+      "Vorsicht, das sind die Krabben, die leben noch!",
+      "",
+      "Attention, ce sont les crabes, ils (ceux-ci) sont encore vivants (vivent encore) !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      2
+    ],
+    [
+      4
+    ],
+    [
+      8
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Sein, « être », est un verbe irrégulier. La 2e personne du pluriel est : ihr seid, « vous êtes ». Rassurez-vous, c’est le seul verbe qui se conjugue de manière irrégulière à cette personne. Les autres formes du pluriel sont wir sind, « nous sommes », et sie sind, « ils / elles sont »."
+    },
+    {
+      "number": 2,
+      "text": "L’impératif de la 2e personne du pluriel se forme simplement en supprimant le pronom personnel : ihr kommt, « vous venez » ; Kommt!, « Venez ! ». Rappelez-vous en revanche que l’impératif de la forme de politesse serait : Kommen Sie!, « Venez ! »."
+    },
+    {
+      "number": 3,
+      "text": "Notez le -e intercalaire pour les 2e et 3e personnes du singulier et la 2e personne du pluriel : du wartest, « tu attends », er wartet, « il attend », ihr wartet, « vous attendez »."
+    },
+    {
+      "number": 4,
+      "text": "En allemand, il y a beaucoup de petits mots dont la seule fonction est de souligner une émotion, une injonction ou une question. Nous avons déjà rencontré mal, que l’on ajoute souvent à un impératif. Denn, en revanche, s’ajoute à une question pour souligner ou « adoucir » un étonnement (tout dépend du ton et du contexte). Denn peut se traduire par « donc », « alors », « mais », ou ne pas se traduire du tout — ce qui est souvent la meilleure solution : Wie heißen Sie denn?, « Comment vous appelez-vous ? »."
+    },
+    {
+      "number": 8,
+      "text": "Ici, die est le pronom démonstratif « ceux-ci / celles-ci / là ». La plupart des formes de ce pronom sont identiques à celles de l’article défini. Dans la langue courante, il est fréquemment employé à la place du pronom personnel : Die Kinder? Die sind nicht zu Hause, « Les enfants ? Ils ne sont pas à la maison » ; Klaus? Der ist nicht hier!, « Klaus ? Il n’est pas ici ! »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Wartet hier! Ich rufe ein Taxi.",
+      "solution": "Attendez ici ! J’appelle un taxi."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Sie haben Krabben? Zeigen Sie mal!",
+      "solution": "Vous avez des crabes ? Faites voir (Montrez fois) !"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Warum seid ihr noch nicht fertig, Kinder?",
+      "solution": "Pourquoi n’êtes-vous pas encore prêts, [les] enfants ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Vorsicht! Dort kommt eine Krabbe.",
+      "solution": "Attention ! Voilà un crabe (là-bas vient un crabe)."
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Das ist leider nicht möglich, wir haben keine Zeit.",
+      "solution": "Ce n’est malheureusement pas possible, nous n’avons pas le temps."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Kinder, warum seid ihr …? Wo ist Mama?",
+      "translation": "Les enfants, pourquoi êtes-vous seuls ? Où est maman ?",
+      "solution": "Kinder, warum seid ihr allein? Wo ist Mama?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Ich esse die Krabben nicht, die … noch.",
+      "translation": "Je ne mange pas les crabes, ils (ceux-ci) vivent encore.",
+      "solution": "Ich esse die Krabben nicht, die leben noch."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Macht schnell, das Taxi … gleich.",
+      "translation": "Faites vite, le taxi arrive tout de suite.",
+      "solution": "Macht schnell, das Taxi kommt gleich."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Was ist das …? Zeigt …!",
+      "translation": "Berk, qu’est-ce que c’est ? Faites voir (Montrez) !",
+      "solution": "Was ist das denn? Zeigt mal!"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Der Koffer ist sehr groß und er … gut.",
+      "translation": "La valise est très grande et elle ferme bien.",
+      "solution": "Der Koffer ist sehr groß und er schließt gut."
+    }
+  ]
 }
 ];
