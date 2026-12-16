@@ -1781,5 +1781,188 @@ export const portugueseSupplementaryLessons = [
     }
   ],
   "exercises": []
+},
+{
+  "id": "pt-les-15",
+  "sourceLessonNumber": 15,
+  "level": "A1",
+  "title": "Au restaurant italien",
+  "subtitle": "Choisir un restaurant et commander des pizzas",
+  "sourcePages": {
+    "dialogue": [
+      219
+    ],
+    "grammar": [
+      220
+    ],
+    "exercises": [
+      220
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Que restaurante preferem?",
+      "ke rechtaourãtch préféRẽ",
+      "Quel restaurant préférez-vous ?"
+    ],
+    [
+      "",
+      "Eu cá prefiro um restaurante de comida italiana.",
+      "éou ka pRéfiRou ou rechtaourãt d koumidä italiänä",
+      "Moi, je préfère un restaurant de cuisine italienne."
+    ],
+    [
+      "",
+      "Eu conheço o restaurante Pádua, que fica por baixo da casa de uma amiga.",
+      "éou kognéssou ou rechtaourãt padouä k fikä jaï pouR baïchou dä kazä d oumä amigä",
+      "Je connais le restaurant Padoue, qui se trouve juste en dessous de la maison d’une amie."
+    ],
+    [
+      "",
+      "Já cá estamos! O que vamos encomendar? Duas pizzas para nós quatro?",
+      "ja ka chtämouch ou k vamouz ẽkomẽdaR douä pizäz päRä nôch kouatRou",
+      "Nous y sommes déjà ! Qu’allons-nous commander ? Deux pizzas pour nous quatre ?"
+    ],
+    [
+      "",
+      "Sim. E com que ingredientes?",
+      "si e kõ kẽgrediẽtch",
+      "Oui. Et avec quels ingrédients ?"
+    ],
+    [
+      "",
+      "Prefiro tomate e queijo. Fiambre e chouriço nem por isso.",
+      "pRéfiRou toumat i kèïjou fiãbR i chôRissou nẽ pR issou",
+      "Je préfère la tomate et le fromage. Le jambon et le chorizo, pas vraiment."
+    ],
+    [
+      "",
+      "Oh! Temos os gostos todos ao contrário!",
+      "o témouz ouj gôchtouch tôdouz aou kõtRäRyou",
+      "Oh ! Nous avons des goûts complètement opposés !"
+    ],
+    [
+      "",
+      "Então encomendamos duas pizzas diferentes para a comida agradar a nós todos!",
+      "ẽtãou ẽkomẽdämouz douä pizäz difeRẽtch päRä ä koumidä ägRadaR a nôch tôdouz",
+      "Alors, commandons deux pizzas différentes pour que le repas plaise à tout le monde !"
+    ],
+    [
+      "",
+      "Por mim, parece-me bem! E vocês dois também concordam? Ainda bem!",
+      "pouR mim päRèss-mè bẽï i vôssèj dôjch tãbẽï kõkôRdãou aïndä bẽï",
+      "Pour moi, cela me paraît bien ! Et vous deux, vous êtes aussi d’accord ? Tant mieux !"
+    ],
+    [
+      "",
+      "Então vamos a isso!",
+      "ẽtãou vämouz a issou",
+      "Alors, allons-y !"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      1
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Certains mots peuvent être employés pour marquer l’emphase sans avoir de signification littérale. Par exemple, cá signifie la même chose que aqui, « ici », mais sert dans cette phrase à appuyer le point de vue du sujet : Eu cá prefiro..., « Moi, je préfère... ». L’adjectif contrário, « contraire », peut aussi fonctionner comme substantif dans l’expression ao contrário, « à l’envers / au contraire »."
+    },
+    {
+      "number": 2,
+      "text": "Le verbe agradar est le plus souvent employé dans le sens de « plaire », avec pour complément soit un pronom personnel, soit un groupe nominal introduit par la préposition a : A pizza agrada a nós todos, « La pizza nous plaît à tous » ; A pizza agrada-nos, « La pizza nous plaît »."
+    },
+    {
+      "number": 3,
+      "text": "Quelques pronoms personnels sujets présentent des formes différentes devant les prépositions : la 1re personne du singulier eu devient mim après por : por mim, « pour moi » ; à la 3e personne du pluriel, eles conserve sa forme : por eles, « pour eux ». Por mim, « pour moi », et parece-me, « cela me paraît », sont deux façons de donner son avis. Parecer peut aussi signifier « sembler » ou « ressembler »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Eu prefiro um restaurante de comida italiana.",
+      "solution": "Je préfère un restaurant de cuisine italienne."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Eu conheço um bom restaurante.",
+      "solution": "Je connais un bon restaurant."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Eu não gosto de fiambre.",
+      "solution": "Je n’aime pas le jambon."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Vamos encomendar uma pizza.",
+      "solution": "Nous allons commander une pizza."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Eles concordam.",
+      "solution": "Ils sont d’accord."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O que vamos …?",
+      "translation": "Qu’allons-nous commander ?",
+      "solution": "O que vamos encomendar?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Vocês … queijo e chouriço.",
+      "translation": "Vous préférez le fromage et le chorizo.",
+      "solution": "Vocês preferem queijo e chouriço."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Temos … muito … .",
+      "translation": "Nous avons des goûts très différents.",
+      "solution": "Temos gostos muito diferentes."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Por mim, …-me … .",
+      "translation": "Moi, ça me paraît bien.",
+      "solution": "Por mim, parece-me bem."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ainda … !",
+      "translation": "Tant mieux !",
+      "solution": "Ainda bem!"
+    }
+  ]
 }
 ];
