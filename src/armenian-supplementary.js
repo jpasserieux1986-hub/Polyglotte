@@ -14,4 +14,21 @@ export const armenianSupplementaryLessons = [
   {direction:'fr-hy',prompt:'Ինչպե՞ս …',translation:'Comment allez-vous ?',solution:'Ինչպե՞ս եք։'},
   {direction:'fr-hy',prompt:'Լավ …',translation:'Je vais bien.',solution:'Լավ եմ։'}
  ]}
+
+,
+ {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
+  ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
+  ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
+  ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
+  ['','Գնանք զբոսնենք։','Genanq zbosnéngq','Allons nous promener.'],
+  ['','Միասին գնանք։','Miasin genanq','Allons-y ensemble.']
+ ],sourceNotes:[],grammar:[],exercises:[
+  {direction:'hy-fr',prompt:'Տոն է այսօր։',solution:'Aujourd’hui c’est fête.'},
+  {direction:'hy-fr',prompt:'Այսօր լավ օր է։',solution:'Aujourd’hui c’est une bonne journée.'},
+  {direction:'hy-fr',prompt:'Միասին գնանք զբոսնենք։',solution:'Allons nous promener ensemble.'},
+  {direction:'fr-hy',prompt:'Այսօր … փայլում է։',translation:'Aujourd’hui, le soleil brille.',solution:'Այսօր արևը փայլում է։'},
+  {direction:'fr-hy',prompt:'… զբոսնենք։',translation:'Promenons-nous ensemble.',solution:'Միասին զբոսնենք։'},
+  {direction:'fr-hy',prompt:'… է։',translation:'C’est fête.',solution:'Տոն է։'}
+ ]}
+
 ];
