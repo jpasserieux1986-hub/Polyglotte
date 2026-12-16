@@ -411,4 +411,155 @@ export const wolofSupplementaryLessons = [
       'Le manuel présente les pronoms possessifs avec le présentatif a ngi, et les pronoms objets de troisième personne ko / leen.'
     ]
   },
+  {
+    id: 'wo-les-4',
+    level: 'A0',
+    title: 'Présentations',
+    subtitle: 'Dans la maison d’Omar Guissé — le séjour à Dakar',
+    sourcePages: '54–64',
+    dialogue: [
+      ['Pierre Dumas', 'Pierre Dumas jéli na baayam ak rakkam aeroport ba dellusi ci kër Omar.', 'Pierre Dumas est allé chercher son père et sa jeune sœur à l’aéroport et il est de retour chez Omar.'],
+      ['Narrateur', 'Mu ngiy wax ak Omar.', 'Il parle avec Omar.'],
+      ['Omar', 'Kii sa jabar la ?', 'C’est ta femme ?'],
+      ['Pierre', 'Déédéet, du suma jabar, suma rakk la ; Sófi la tudd.', 'Non, ce n’est pas ma femme, c’est ma jeune sœur ; elle s’appelle Sophie.'],
+      ['Omar', 'Ndax dégg na wolof ?', 'Est-ce qu’elle parle le wolof ?'],
+      ['Pierre', 'Déédéet !', 'Non !'],
+      ['Omar', 'Kii nak, kan la ?', 'Et celui-ci, qui est-ce ?'],
+      ['Pierre', 'Kii, suma baay la.', 'Celui-ci, c’est mon père.'],
+      ['Omar', 'Kii fi ñów daaw nak ?', 'Celui qui est venu l’année dernière alors ?'],
+      ['Pierre', 'Kooku, suma nijaay la.', 'Celui-là, c’était mon oncle.'],
+      ['Omar', 'Ndax dinañu fi yàgg ?', 'Est-ce qu’ils vont rester longtemps ici ?'],
+      ['Pierre', 'Waaw, dinañu fi am ñaari ayubés.', 'Oui, ils vont rester ici deux semaines.'],
+      ['Omar', 'Dinga leen yóbb(u) Ndar ?', 'Tu vas les emmener à Saint-Louis ?'],
+      ['Pierre', 'Waaw, dinaa leen yóbb(u) Ndar ak Pàkku Juuj ak Dagana.', 'Oui, je vais les emmener à Saint-Louis, au parc de Djoudj et à Dagana.'],
+      ['Omar', 'Dingeen fa yàgg ?', 'Vous allez rester longtemps là-bas ?'],
+      ['Pierre', 'Déédéet, ñaari fan rekk lañu fay am.', 'Non, nous n’y resterons que deux jours.'],
+      ['Omar', 'Kañ ngeen di dellusi Ndakaaru ?', 'Quand rentrerez-vous à Dakar ?'],
+      ['Pierre', 'Fii ak fukki fan lañu fiy dellusi.', 'Nous allons rentrer d’ici dix jours.'],
+      ['Omar', 'Baax na ! Demleen te ñów ak jàmm !', 'Bien ! Bon voyage !'],
+      ['Pierre', 'Neel Aliw ñu ngi koy téggu !', 'Dis au revoir à Aliou de notre part !'],
+      ['Omar', 'Dina ko dégg. Nuyuleen ma waa Ndar.', 'Je le lui dirai. Dites bonjour aux Saint-Louisiens de ma part.']
+    ],
+    grammar: [
+      ['Résultat d’une action : ba + verbe', 'lekk na ba noppi', 'Les conséquences ou les résultats d’une action s’expriment avec la forme ba + verbe : lekk na ba noppi (« il a mangé jusqu’à terminer », c’est-à-dire il a fini de manger). Xaар naa leen ba sonn (« je vous ai attendus jusqu’à être fatigué »).'],
+      ['Pronoms et adjectifs relatifs de classe humaine', 'kii ; kooku ; kan ?', 'Les mots qui désignent une personne, ainsi que les pronoms et adjectifs relatifs, démonstratifs et interrogatifs humains, commencent par k-. Pronoms : ki (« celui qui »), kii (« celui-ci »), ñi (« ceux qui »), ñii (« ceux-ci »), kooku (« celui-là »), ñooku (« ceux-là »), kan ? (« qui ? », singulier), ñan ? (« qui ? », pluriel). Adjectifs : nit kii (« cet homme-ci »), nit ñii (« ces hommes-ci »), nit kan ? (« quel homme ? »), nit ñan ? (« quels hommes ? »).'],
+      ['La particule ndax', 'Ndax dégg na wolof ?', 'Ndax (« est-ce que ») accompagne facultativement les questions fermées. Elle n’oriente pas la réponse comme mbaa ou xanaa.'],
+      ['Le futur affirmatif en dina', 'dinaa dem ; dinga dem ; dina dem', 'Formes du futur affirmatif : dinaa dem (« j’irai »), dinga dem (« tu iras »), dina dem (« il ira »), dinañu dem (« nous irons »), dinge(e)n dem (« vous irez »), dinañu dem (« ils iront »). Le manuel signale aussi dina ko dégg comme formule de fin de congé : « je le lui dirai / il l’entendra ».'],
+      ['Le futur négatif', 'duma dem ; doo dem ; du dem', 'Formes : duma dem (« je n’irai pas »), doo dem (« tu n’iras pas »), du dem (« il n’ira pas »), duñu dem (« nous n’irons pas »), dungeen dem (« vous n’irez pas »), duñu dem (« ils n’iront pas »). La conjugaison en duma, suivie d’un nom, se traduit au présent par « ne pas être ».'],
+      ['Exprimer la durée', 'Dinañu fi am ñaari ayubés.', 'Pour exprimer une durée, le manuel emploie notamment am (« avoir / rester ») avec un nombre et une unité : ñaari ayubés (« deux semaines »). À la question « Yàgg nga fi ? » (« es-tu ici depuis longtemps ? »), on répond par la durée écoulée ; à « Dinga fi yàgg ? » (« vas-tu rester ici longtemps ? »), on répond par la durée prévue.'],
+      ['Mobilité de la marque -y / -di', 'Ñaari fan lañuy am Ndar ; ñu ngi koy téggu', 'La marque -y/-di de l’inaccompli permet de situer l’action dans le présent ou le futur proche. Elle est mobile : elle s’accroche au mot grammatical le plus proche du verbe principal (pronom ou adverbe).'],
+      ['Deux verbes coordonnés par te', 'Demleen te ñów !', 'Avec la conjonction te qui relie deux prédicats, seul le premier verbe reçoit les marques aspectuelles ou modales.']
+    ],
+    vocabulary: [
+      ['jëli', 'aller chercher', 'verbe'], ['yàgg', 'durer, rester longtemps', 'verbe'], ['am', 'avoir', 'verbe'], ['yóbb(u)', 'emmener', 'verbe'], ['baax', 'être bien ; être bon', 'verbe'], ['ne', 'dire', 'verbe'], ['téggu', 'saluer (pour prendre congé)', 'verbe'],
+      ['ayoropoor (b)', 'aéroport', 'nom'], ['ayubés (b)', 'semaine', 'nom'], ['waa', 'les gens de', 'nom'], ['kooku', 'celui-là (personne)', 'pronom'], ['ñaar', 'deux', 'nombre'], ['ko', 'pronom objet singulier', 'pronom'], ['leen', 'pronom objet pluriel', 'pronom'], ['te', 'et (entre deux verbes ou deux propositions)', 'conjonction'],
+      ['waxtaan', 'bavarder, s’entretenir', 'mot supplémentaire'], ['waxale', 'marchander', 'mot supplémentaire'], ['waa kër (g)', 'les gens de la maison, la famille', 'mot supplémentaire'], ['waa Senegal', 'les Sénégalais', 'mot supplémentaire'], ['waasale (b)', 'soupirant', 'mot supplémentaire'], ['fan (w)', 'jour', 'mot supplémentaire'], ['bés (b)', 'jour', 'mot supplémentaire'], ['at (m)', 'année', 'mot supplémentaire'], ['weer (w)', 'mois', 'mot supplémentaire'],
+      ['benn', 'un', 'nombre'], ['ñaar (eel)', 'deuxième', 'nombre'], ['ñett (eel)', 'troisième', 'nombre'], ['ñeent (eel)', 'quatrième', 'nombre'], ['juróom(eel)', 'cinquième', 'nombre'], ['juróom benn(eel)', 'sixième', 'nombre'], ['juróom ñaar(eel)', 'septième', 'nombre'], ['juróom ñett(eel)', 'huitième', 'nombre'], ['juróom ñeent(eel)', 'neuvième', 'nombre'], ['fukk(eel)', 'dixième', 'nombre'],
+      ['11 — fukk ak benn', 'onze', 'nombre'], ['12 — fukk ak ñaar', 'douze', 'nombre'], ['13 — fukk ak ñett', 'treize', 'nombre'], ['14 — fukk ak ñeent', 'quatorze', 'nombre'], ['15 — fukk ak juróom', 'quinze', 'nombre'], ['16 — fukk ak juróom benn', 'seize', 'nombre'], ['17 — fukk ak juróom ñaar', 'dix-sept', 'nombre'], ['18 — fukk ak juróom ñett', 'dix-huit', 'nombre'], ['19 — fukk ak juróom ñeent', 'dix-neuf', 'nombre'], ['20 — ñaar fukk', 'vingt', 'nombre'], ['30 — fanweer', 'trente', 'nombre'], ['40 — ñeent fukk', 'quarante', 'nombre'], ['50 — juróom fukk', 'cinquante', 'nombre'], ['60 — juróom benn fukk', 'soixante', 'nombre'], ['70 — juróom ñaar fukk', 'soixante-dix', 'nombre'], ['80 — juróom ñett fukk', 'quatre-vingts', 'nombre'], ['90 — juróom ñeent fukk', 'quatre-vingt-dix', 'nombre'], ['100 — teeméer', 'cent', 'nombre'], ['200 — ñaari teeméer', 'deux cents', 'nombre'], ['300 — ñetti teeméer', 'trois cents', 'nombre'], ['400 — ñeenti teeméer', 'quatre cents', 'nombre'], ['500 — juróomi teeméer', 'cinq cents', 'nombre'], ['600 — juróom benn(i) teeméer', 'six cents', 'nombre'], ['700 — juróom ñaari teeméer', 'sept cents', 'nombre'], ['800 — juróom ñetti teeméer', 'huit cents', 'nombre'], ['900 — juróom ñeenti teeméer', 'neuf cents', 'nombre'], ['1 000 — junni', 'mille', 'nombre']
+    ],
+    exerciseGroups: [
+      {
+        title: 'I. Déplacement de la marque de l’inaccompli — objet direct singulier',
+        instruction: 'Remplacer le complément d’objet direct par le pronom singulier et déplacer la marque de l’inaccompli selon le modèle.',
+        items: [
+          ['Maa ngiy suqi gannaar gi.', 'Maa ngi koy suqi.'],
+          ['Yaa ngiy yàq kameraa bi.', 'Yaa ngi koy yàq.'],
+          ['Mu ngiy nax xale bi.', 'Mu ngi koy nax.'],
+          ['Yeena ngiy xool xaj bi.', 'Yeena ngi koy xool.'],
+          ['Mu ngiy ubbi bunt bi.', 'Mu ngi koy ubbi.'],
+          ['Maa ngiy lal lal bi.', 'Maa ngi koy lal.'],
+          ['Mu ngiy jàng bataaxal bi.', 'Mu ngi koy jàng.'],
+          ['Yaa ngiy romb foor bi.', 'Yaa ngi koy romb.'],
+          ['Maa ngiy nuyu sa jëkkër.', 'Maa ngi koy nuyu.'],
+          ['Yeena ngiy gor garab gi.', 'Yeena ngi koy gor.']
+        ]
+      },
+      {
+        title: 'II. Déplacement de la marque de l’inaccompli — objet direct pluriel',
+        instruction: 'Remplacer le complément pluriel par leen. Attention : avec un pronom pluriel, on trouve di au lieu de -y.',
+        items: [
+          ['Maa ngiy suqi gannaar yi.', 'Maa ngi leen di suqi.'],
+          ['Yaa ngiy yàq kameraa yi.', 'Yaa ngi leen di yàq.'],
+          ['Mu ngiy nax xale yi.', 'Mu ngi leen di nax.'],
+          ['Yeena ngiy xool xaj yi.', 'Yeena ngi leen di xool.'],
+          ['Mu ngiy ubbi bunt yi.', 'Mu ngi leen di ubbi.'],
+          ['Maa ngiy jàng bataaxal yi.', 'Maa ngi leen di jàng.'],
+          ['Yaa ngiy nuyu seen jëkkër.', 'Yaa ngi leen di nuyu.'],
+          ['Yeena ngiy gor garab yi.', 'Yeena ngi leen di gor.'],
+          ['Maa ngiy lal lal yi.', 'Maa ngi leen di lal.'],
+          ['Yaa ngiy romb woto yi.', 'Yaa ngi leen di romb.']
+        ]
+      },
+      {
+        title: 'III. Deux objets pronominalisés — deux objets singuliers',
+        instruction: 'Remplacer les deux compléments par des pronoms objets selon le modèle ; conserver leur ordre.',
+        items: [
+          ['Maa ngiy wax Musaa xibaar bi.', 'Maa ngi ko koy wax.'],
+          ['Mu ngiy laaj Omar caabi ji.', 'Mu ngi ko koy laaj.'],
+          ['Maa ngiy sant Omar liggéey bi.', 'Maa ngi ko koy sant.'],
+          ['Mu ngiy jàngal yaayam bataaxal bi.', 'Mu ngi ko koy jàngal.'],
+          ['Mu ngiy abal Abdu kameraam.', 'Mu ngi ko koy abal.'],
+          ['Maa ngiy jottali Omar xorom si.', 'Maa ngi ko koy jottali.'],
+          ['Yaa ngiy jox jaaykat bi xaalisam.', 'Yaa ngi ko koy jox.'],
+          ['Maa ngiy nettali Pierre film bi.', 'Maa ngi ko koy nettali.'],
+          ['Mu ngiy jox gannaar gi dugub ji.', 'Mu ngi ko koy jox.'],
+          ['Yeena ngiy ràbbal Pierre njoowaan.', 'Yeena ngi ko koy ràbbal.']
+        ]
+      },
+      {
+        title: 'IV. Deux objets pronominalisés — un objet pluriel et un singulier',
+        instruction: 'Lorsque deux pronoms objets se suivent, le pronom pluriel vient toujours en tête. Le manuel indique que « je les lui donne » et « je le leur donne » ne peuvent donc pas être distingués par l’ordre seul.',
+        items: [
+          ['Maa ngiy wax Musaa xibaar yi.', 'Maa ngi leen koy wax.'],
+          ['Mu ngiy laaj xale yi caabi ji.', 'Mu ngi leen koy laaj.'],
+          ['Maa ngiy jaay Omar téere yi.', 'Maa ngi leen koy jaay.'],
+          ['Mu ngiy jàngal ay waajuram bataaxal bi.', 'Mu ngi leen koy jàngal.'],
+          ['Mu ngiy abal Abdu téere yi.', 'Mu ngi leen koy abal.'],
+          ['Maa ngiy jox xale yi mango bi.', 'Maa ngi leen koy jox.'],
+          ['Yaa ngiy fóotal Astu ak Faatu darab bi.', 'Yaa ngi leen koy fóotal.'],
+          ['Maa ngiy nettali Pierre film yi.', 'Maa ngi leen koy nettali.'],
+          ['Mu ngiy jox gannaar yi cox mi.', 'Mu ngi leen koy jox.'],
+          ['Yeena ngiy ràbbal Pierre njoowaan yi.', 'Yeena ngi leen koy ràbbal.']
+        ]
+      },
+      {
+        title: 'V. Déplacement de la marque de l’inaccompli sur le pronom complément de lieu',
+        instruction: 'Déplacer la marque de l’inaccompli sur le pronom de lieu fay selon le modèle.',
+        items: [
+          ['Mu ngiy dem kër ga.', 'Mu ngi fay dem.'],
+          ['Mu ngiy koy dugal ci gaaras bi.', 'Mu ngi ko fay dugal.'],
+          ['« Express » a ngiy jaar Dakar dibeer.', 'Mu ngi fiy jaar dibeer.'],
+          ['Dafay jaay yoxos ca ja ba.', 'Dafa fay jaay yoxos.'],
+          ['Damay dajeek moom iniversite.', 'Dama fay dajeek moom.'],
+          ['Mu ngay dem ca wàll wale.', 'Mu nga fay dem.'],
+          ['Omar a ngiy seeti ca mbedd ma.', 'Omar a ngi fay seeti.'],
+          ['Musaa ngay fanaani ca jabaram.', 'Mu nga fay fanaani.'],
+          ['Maa ngiy jëmbët garab gi ci ëtt bi.', 'Maa ngi ko fiy jëmbët.'],
+          ['Maa ngiy dem kër Omar.', 'Maa ngi fay dem.']
+        ]
+      },
+      {
+        title: 'VI. Une action met fin à une précédente : verbe + ba + verbe',
+        instruction: 'Transformer selon le modèle : l’action finale indique que l’action précédente est terminée.',
+        items: [
+          ['Omar lekk na / noppi na.', 'Omar lekk na ba noppi.'],
+          ['Bookar jàngi na / wàcc na.', 'Bookar jàngi na ba wàcc.'],
+          ['Xaar naa leen / sonn naa.', 'Xaar naa leen ba sonn.'],
+          ['Sangu nga / pare nga.', 'Sangu nga ba pare.'],
+          ['Dipité yi dajé nañu / sotal nañu.', 'Dipité yi dajé nañu ba sotal.'],
+          ['Persida wax na / toog na.', 'Persida wax na ba toog.'],
+          ['Waxale nga / fey nga.', 'Waxale nga ba fey.'],
+          ['Jaay naa ko / wis naa ko.', 'Jaay naa ko ba wis ko.'],
+          ['Jënd ngeen piis bi / ñawlu ngeen ko.', 'Jënd ngeen piis bi ba ñawlu ko.'],
+          ['Jàng naa saar bi / mokkal naa ko.', 'Jàng naa saar bi ba mokkal ko.']
+        ]
+      }
+    ],
+    notes: [
+      'Le tableau des nombres du manuel est conservé jusqu’à 1 000, avec les formes intermédiaires indiquées.',
+      'Les exemples de pronoms objets suivent la règle donnée par le manuel : le pronom pluriel précède le singulier lorsque deux pronoms sont enchaînés.',
+      'La série sur le pronom locatif fay est conservée à part des cinq autres séries.',
+      'Certaines graphies sont difficiles à lire sur le scan ; les formes ont été reprises au plus près et seront signalées à la relecture plutôt que corrigées silencieusement.'
+    ]
+  },
 ];
