@@ -336,5 +336,117 @@ export const armenianSupplementaryLessons = [
       "solution": "Ունեմ շատ աշակերտներ։ — Ouném chatd achakértnér"
     }
   ]
+},
+{
+  "id": "hy-les-6",
+  "sourceLessonNumber": 6,
+  "level": "A1",
+  "title": "Erevan",
+  "subtitle": "Décrire la capitale et ses paysages",
+  "sourcePages": {
+    "dialogue": [
+      320,
+      321
+    ],
+    "grammar": [
+      320,
+      321
+    ],
+    "exercises": [
+      320,
+      321
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Երևանը Հայաստանի մայրաքաղաքն է։",
+      "Yérévane Hayastdani maïragaghaqn_é",
+      "Erevan est la capitale de l’Arménie. (Erevan-le d’Arménie capitale-la est.)"
+    ],
+    [
+      "",
+      "Երևանը գեղեցիկ քաղաք է։",
+      "Yérévane géghétsik qaghaq_é",
+      "Erevan est une belle ville. (Erevan-le belle ville est.)"
+    ],
+    [
+      "",
+      "Նրա փողոցները լայն են։",
+      "Nera poghotsnére laïn_én",
+      "Ses rues sont larges. (Ses rues-les large sont.)"
+    ],
+    [
+      "",
+      "Այնտեղ կան շատ այգիներ։",
+      "Aïntdégh kan chatd_aïginér",
+      "Là-bas, il y a beaucoup de jardins. (Là-bas il-y-a beaucoup jardins.)"
+    ],
+    [
+      "",
+      "Երևանին հաճախ ասում են վարդագույն քաղաք։",
+      "Yérévanin hatjakh_asoum_én vartagouïn qaghaq",
+      "On appelle souvent Erevan la ville rose. (À-Erevan-le souvent à-dire sont rose ville.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Հայաստանի մայրաքաղաքը։",
+      "solution": "La capitale de l’Arménie."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Փողոցները գեղեցիկ են։",
+      "solution": "Les rues sont belles."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Այգիները շատ են։",
+      "solution": "Les jardins sont nombreux."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Երևանը մայրաքաղաքն է։",
+      "solution": "Erevan est la capitale."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Երևանի փողոցները լայն են։",
+      "solution": "Les rues d’Erevan sont larges."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Երևանը … է։",
+      "translation": "Erevan est belle.",
+      "solution": "Երևանը գեղեցիկ է։ — Yérévane géghétsik é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Կան … այգիներ։",
+      "translation": "Il y a beaucoup de jardins.",
+      "solution": "Կան շատ այգիներ։ — Kan chatd aïginér"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Երևանի … լայն են։",
+      "translation": "Les rues d’Erevan sont larges.",
+      "solution": "Երևանի փողոցները լայն են։ — Yérévani poghotsnére laïn én"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Նրան ասում են …։",
+      "translation": "On l’appelle la ville rose.",
+      "solution": "Նրան ասում են վարդագույն քաղաք։ — Neran asoum én vartagouïn qaghaq"
+    }
+  ]
 }
 ];
