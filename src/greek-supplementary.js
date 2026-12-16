@@ -908,15 +908,21 @@ export const greekSupplementaryLessons = [
     },
     {
       "direction": "fr-el",
-      "prompt": "Πού θα … ;",
-      "translation": "Où irons-nous ?",
-      "solution": "Πού θα πάμε;"
+      "prompt": "Τι καφέ θέλετε να … ;",
+      "translation": "Quel café voulez-vous boire ?",
+      "solution": "Τι καφέ θέλετε να πιείτε;"
     },
     {
       "direction": "fr-el",
-      "prompt": "Δεν … τι … .",
-      "translation": "Je ne sais pas ce qu’il veut.",
-      "solution": "Δεν ξέρω τι θέλει."
+      "prompt": "… έναν ελληνικό … .",
+      "translation": "Je boirai un café grec.",
+      "solution": "Θα πιω έναν ελληνικό καφέ."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Ερχόμαστε … από λίγη … .",
+      "translation": "Nous arrivons peu de temps après.",
+      "solution": "Ερχόμαστε μετά από λίγη ώρα."
     }
   ]
 },
@@ -1048,33 +1054,33 @@ export const greekSupplementaryLessons = [
     },
     {
       "direction": "fr-el",
-      "prompt": "Καταλαβαίνεις … ;",
-      "translation": "Comprends-tu le grec ?",
-      "solution": "Καταλαβαίνεις ελληνικά;"
+      "prompt": "… αγγλικά;",
+      "translation": "Comprends-tu l’anglais ?",
+      "solution": "Καταλαβαίνεις αγγλικά;"
     },
     {
       "direction": "fr-el",
-      "prompt": "Έχουμε … με … τουρίστες.",
-      "translation": "Nous avons un café avec des touristes grecs.",
-      "solution": "Έχουμε καφέ με Έλληνες τουρίστες."
+      "prompt": "… μαζί με … τουρίστες.",
+      "translation": "Je voyage (ensemble) avec [des] touristes grecs.",
+      "solution": "Ταξιδεύω μαζί με Έλληνες τουρίστες."
     },
     {
       "direction": "fr-el",
-      "prompt": "Τι … ;",
-      "translation": "Qu’est-ce que tu racontes ?",
-      "solution": "Τι λες;"
+      "prompt": "… στο μπαρ … καφέ;",
+      "translation": "On va (allons-nous) au bar pour un café ?",
+      "solution": "Πάμε στο μπαρ για έναν καφέ;"
     },
     {
       "direction": "fr-el",
-      "prompt": "Γιατί δεν … ;",
-      "translation": "Pourquoi ça ne te plaît pas ?",
-      "solution": "Γιατί δεν σου αρέσει;"
+      "prompt": "… , βρε;",
+      "translation": "Qu’est-ce que tu racontes (dis), mon vieux ?",
+      "solution": "Τι λες, βρε;"
     },
     {
       "direction": "fr-el",
-      "prompt": "… μιλάς;",
-      "translation": "Combien de langues parles-tu ?",
-      "solution": "Πόσες γλώσσες μιλάς;"
+      "prompt": "… δεν … ;",
+      "translation": "Pourquoi [ça] ne te plaît pas ?",
+      "solution": "Γιατί δεν σ’ αρέσει;"
     }
   ]
 }
