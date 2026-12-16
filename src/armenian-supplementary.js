@@ -217,5 +217,111 @@ export const armenianSupplementaryLessons = [
       "solution": "Գնանք խմենք։ — Genanq kheménq"
     }
   ]
+},
+{
+  "id": "hy-les-4",
+  "sourceLessonNumber": 4,
+  "level": "A1",
+  "title": "Mon camarade",
+  "subtitle": "Décrire une personne et sa famille",
+  "sourcePages": {
+    "dialogue": [
+      317,
+      318
+    ],
+    "grammar": [
+      317
+    ],
+    "exercises": [
+      318
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ընկերս նկարիչ է։",
+      "Enkéres nekaritch_é",
+      "Mon camarade est peintre. (Camarade-mon peintre est.)"
+    ],
+    [
+      "",
+      "Նա ռուս է։",
+      "Na rrous_é",
+      "Il est Russe. (Lui russe est.)"
+    ],
+    [
+      "",
+      "Աչքերը կապույտ են։",
+      "Atchqére kapbouïtd_én",
+      "Il a les yeux bleus. (Yeux-les bleu sont.)"
+    ],
+    [
+      "",
+      "Կինը հայ է։",
+      "Kine haï_é",
+      "Son épouse est Arménienne. (Épouse-la arménienne est.)"
+    ],
+    [
+      "",
+      "Աշխատում ենք միասին։",
+      "Achkhatdoum_énq miasin",
+      "Nous travaillons ensemble. (À-travailler sommes ensemble.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [
+      2
+    ],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 2,
+      "text": "Une toute petite remarque grammaticale : en arménien, les adjectifs sont invariables ; c’est la raison pour laquelle l’adjectif « bleu » est au singulier dans la traduction mot à mot."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Նկարիչ ընկերս։",
+      "solution": "Mon camarade peintre."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ռուս է։",
+      "solution": "Il est Russe."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Հայ է։",
+      "solution": "Il est Arménien."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Աշխատում ենք։",
+      "solution": "Nous travaillons."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ընկերս … է։",
+      "translation": "Mon camarade est Russe.",
+      "solution": "Ընկերս ռուս է։ — Enkéres rrous é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Կինը … է։",
+      "translation": "Son épouse est Russe.",
+      "solution": "Կինը ռուս է։ — Kine rrous é"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Նա … է։",
+      "translation": "Il est peintre.",
+      "solution": "Նա նկարիչ է։ — Na nekaritch é"
+    }
+  ]
 }
 ];
