@@ -48,5 +48,181 @@ export const germanSupplementaryLessons = [
   {direction:'de-fr',prompt:'Das Café ist heute geschlossen.',solution:'Le café est fermé aujourd’hui.'},
   {direction:'de-fr',prompt:'Was macht ihr morgen, Kinder?',solution:'Qu’allez-vous faire demain, les enfants ?'},
   {direction:'de-fr',prompt:'Ihr spart nicht, das ist sehr dumm.',solution:'Vous n’économisez pas, c’est très bête.'}
- ]}
+ ]},
+{
+  "id": "de-les-11",
+  "sourceLessonNumber": 11,
+  "level": "A1",
+  "title": "Un message",
+  "subtitle": "Laisser un message et parler d’un rendez-vous",
+  "sourcePages": {
+    "dialogue": [
+      5,
+      6
+    ],
+    "grammar": [
+      5,
+      6
+    ],
+    "exercises": [
+      7
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Hallo Thorsten, hier ist Janina.",
+      "",
+      "Allô (Salut) Thorsten, c’est (ici est) Janina."
+    ],
+    [
+      "",
+      "Sag mal, wo bist du?",
+      "",
+      "Dis donc (fois), où es-tu ?"
+    ],
+    [
+      "",
+      "Wann kommst du nach Hause?",
+      "",
+      "Quand rentreras-tu (viens-tu à maison) ?"
+    ],
+    [
+      "",
+      "Dein Handy antwortet nicht.",
+      "",
+      "Ton portable ne répond pas."
+    ],
+    [
+      "",
+      "Ich habe zwei Plätze für die Oper heute Abend.",
+      "",
+      "J’ai deux places pour l’opéra ce (aujourd’hui) soir."
+    ],
+    [
+      "",
+      "Ruf mich schnell an!",
+      "",
+      "Appelle-moi vite !"
+    ],
+    [
+      "",
+      "Ich bleibe jetzt zu Hause.",
+      "",
+      "Je reste à la maison maintenant."
+    ],
+    [
+      "",
+      "Auf Wiederhören!",
+      "",
+      "Au revoir (Au ré-entendre) !"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [
+      1,
+      2
+    ],
+    [
+      7
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "En général, l’impératif de la 2e personne du singulier se forme sur le radical de l’infinitif auquel on peut ajouter un -e (mais c’est de moins en moins courant) : Sag(e)!, « Dis ! » ; Komm(e)!, « Viens ! »."
+    },
+    {
+      "number": 2,
+      "text": "Mal, « fois », pour le renforcer — disent les uns —, pour l’adoucir — disent les autres. Mal est d’ailleurs une forme abrégée de einmal, « une fois » (voir leçon 9, note 3)."
+    },
+    {
+      "number": 3,
+      "text": "Voici la 2e personne du singulier de sein, « être » : du bist, « tu es »."
+    },
+    {
+      "number": 5,
+      "text": "Pour les verbes dont le radical se termine par -t ou -d, un e vient s’intercaler entre le radical et la terminaison aux 2e et 3e personnes du singulier et à la 2e personne du pluriel : du antwortest, « tu réponds », er antwortet, « il répond », ihr antwortet, « vous répondez »."
+    },
+    {
+      "number": 6,
+      "text": "L’infinitif de ruf an!, « appelle ! », est anrufen, « appeler » (par téléphone), et non rufen qui veut dire appeler dans le sens de crier. La particule an se sépare du verbe de base rufen dans toute la conjugaison : ich rufe an, « j’appelle », du rufst an, etc. S’il y a d’autres éléments, ils se mettent entre le verbe de base et la particule qui se retrouve toujours à la fin de la phrase : Rufen Sie mich schnell an!, « Appelez-moi vite ! ». Notez aussi que l’accent porte sur la particule ! Nous reparlerons bientôt de cette histoire de particules."
+    },
+    {
+      "number": 7,
+      "text": "Das Haus, « la maison », die Häuser, « les maisons ». L’expression nach Hause ou nach Haus (le e est facultatif) est employée pour dire « à la maison / chez soi » quand on y va : Ich gehe nach Haus(e), « Je vais à la maison / chez moi ». En revanche, on dit zu Haus(e) quand on s’y trouve : ich bin zu Haus(e), « je suis à la maison / chez moi ». Il y a donc une différence entre le directionnel (le lieu où l’on va) et le locatif (le lieu où l’on se trouve). En effet, nach, « vers, à », est une préposition de mouvement. Cependant la locution zu Haus(e) est une exception, car généralement la préposition zu, « à », indique le mouvement."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "de-fr",
+      "prompt": "Warum sind die Kinder nicht zu Hause?",
+      "solution": "Pourquoi les enfants ne sont-ils pas à la maison ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Entschuldigung, bist du Julia oder bist du Anna?",
+      "solution": "Pardon, es-tu Julia ou es-tu Anna ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Haben Sie noch Plätze für die Oper morgen?",
+      "solution": "Avez-vous encore [des] places pour l’opéra demain ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Wann müssen wir nach Hause gehen?",
+      "solution": "Quand devons-nous rentrer (aller à la maison) ?"
+    },
+    {
+      "direction": "de-fr",
+      "prompt": "Ich bin im Büro, rufen Sie mich an!",
+      "solution": "Je suis au bureau, appelez-moi !"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Wo …? Das Handy … nicht.",
+      "translation": "Où es-tu ? Le portable ne répond pas.",
+      "solution": "Wo bist du? Das Handy antwortet nicht."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Sie … Thorsten …, aber er ist nicht … .",
+      "translation": "Elle appelle Thorsten, mais il n’est pas à la maison.",
+      "solution": "Sie ruft Thorsten an, aber er ist nicht zu Hause."
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Sag mal, hast du … von Janina?",
+      "translation": "Dis (fois), as-tu un message de Janina ?",
+      "solution": "Sag mal, hast du eine Nachricht von Janina?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Entschuldigung, ist … frei?",
+      "translation": "Pardon, la place est-elle libre ?",
+      "solution": "Entschuldigung, ist der Platz frei?"
+    },
+    {
+      "direction": "fr-de",
+      "prompt": "Er geht … und … Deutsch.",
+      "translation": "Il va à la maison et il apprend l’allemand.",
+      "solution": "Er geht nach Hause und lernt Deutsch."
+    }
+  ]
+}
 ];
