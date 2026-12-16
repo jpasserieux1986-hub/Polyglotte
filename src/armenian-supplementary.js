@@ -1161,5 +1161,139 @@ export const armenianSupplementaryLessons = [
       "solution": "Ես ունեմ ամառային կապույտ զգեստ։ — Yés ouném amarrayin kapbouïtd zgést"
     }
   ]
+},
+{
+  "id": "hy-les-15",
+  "sourceLessonNumber": 15,
+  "level": "A1",
+  "title": "Thé ou café ?",
+  "subtitle": "Commander une boisson et préciser la quantité de sucre",
+  "sourcePages": {
+    "dialogue": [
+      336,
+      337
+    ],
+    "grammar": [
+      336,
+      337
+    ],
+    "exercises": [
+      337
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ի՞նչ եք ցանկանում խմել, թեյ թե սուրճ։",
+      "Intch_éq tsankanoum khemél, téï té sourtj",
+      "Que désirez-vous boire, du thé ou du café ?"
+    ],
+    [
+      "",
+      "Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։",
+      "Sourtj, khentroum_ém, téï artén khemél_ém aïs_arravotd",
+      "Du café, s’il vous plaît, j’ai déjà bu du thé ce matin."
+    ],
+    [
+      "",
+      "Սուրճի շաքարո՞վ եք սիրում, թե առանց շաքարի։",
+      "Sourtje chaqarov_éq siroum, té arrants chaqari",
+      "Vous aimez le café avec ou sans sucre ?"
+    ],
+    [
+      "",
+      "Շատ քիչ շաքարով, շնորհակալություն։",
+      "Chatd qitch chaqarov, chenorhakaloutioun",
+      "Avec très peu de sucre, je vous remercie."
+    ],
+    [
+      "",
+      "Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դուք։",
+      "Kheménq, qani tdaq_é, yés sourtje tdaq_ém siroum, isk douq",
+      "Buvons-le tant qu’il est encore chaud ; moi, j’aime le café bien chaud, et vous ?"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 2,
+      "text": "Խնդրում եմ (khentroum ém), littéralement « je vous prie », veut aussi très souvent dire plus simplement « s’il vous plaît »."
+    },
+    {
+      "number": 3,
+      "text": "Շնորհակալություն (chenorhakaloutioun), « merci » en arménien, peut aussi être remplacé par մերսի (merci), une façon de s’exprimer plutôt populaire."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Ես թեյը տաք եմ սիրում։",
+      "solution": "J’aime le thé chaud."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Շնորհակալություն, քիչ շաքարով։",
+      "solution": "Merci, avec peu de sucre."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Շաքարո՞վ թե առանց շաքարի։",
+      "solution": "Avec ou sans sucre ?"
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Սուրճ խմել եմ այս առավոտ։",
+      "solution": "J’ai bu du café ce matin."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ի՞նչ եք ցանկանում։",
+      "solution": "Que désirez-vous ?"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Թեյ … խմել։",
+      "translation": "Désirez-vous boire du thé ?",
+      "solution": "Թեյ եք ցանկանում խմել։ — Téï éq tsankanoum khemél"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… արդեն խմել եմ։",
+      "translation": "J’ai déjà bu du café.",
+      "solution": "Սուրճ արդեն խմել եմ։ — Sourtj artén khemél ém"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Թեյն … եք սիրում։",
+      "translation": "Aimez-vous le thé sans sucre ?",
+      "solution": "Թեյն առանց շաքարի եք սիրում։ — Téïn arrants chaqari éq siroum"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Շաքարով, …։",
+      "translation": "Avec du sucre, merci.",
+      "solution": "Շաքարով, շնորհակալություն։ — Chaqarov, chenorhakaloutioun"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… եք ցանկանում։",
+      "translation": "Que désirez-vous ?",
+      "solution": "Ի՞նչ եք ցանկանում։ — Intch éq tsankanoum"
+    }
+  ]
 }
 ];
