@@ -227,5 +227,114 @@ export const armenianSupplementaryLessons = [
       "solution": "Նա նկարիչ է։ — Na nekaritch é"
     }
   ]
+},
+{
+  "id": "hy-les-5",
+  "sourceLessonNumber": 5,
+  "level": "A1",
+  "title": "L’enseignant",
+  "subtitle": "Parler de son métier et de ses élèves",
+  "sourcePages": {
+    "dialogue": [
+      319
+    ],
+    "grammar": [
+      319
+    ],
+    "exercises": [
+      320
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ես հայերենի ուսուցիչ եմ։",
+      "Yés hayéréni ousoutsitch_ém",
+      "Je suis professeur d’arménien. (Moi d’arménien enseignant je-suis.)"
+    ],
+    [
+      "",
+      "Հայերենը դժվար լեզու չէ։",
+      "Hayéréne dejvar lézou tché",
+      "L’arménien n’est pas une langue difficile. (Arménien-le difficile langue n’est-pas.)"
+    ],
+    [
+      "",
+      "Շատ աշակերտ չունեմ։",
+      "Chatd achakértd tchouném",
+      "Je n’ai pas beaucoup d’élèves. (Beaucoup élève je-n’ai-pas.)"
+    ],
+    [
+      "",
+      "Ամեն օր պարապում եմ նրանց հետ։",
+      "Amén_or pbarapboum_ém nerants hétd",
+      "J’étudie tous les jours avec eux. (Tout jour à-étudier suis d’eux avec.)"
+    ],
+    [
+      "",
+      "Եկե՛ք կարդանք միասին։",
+      "Yékéq kartanq miasin",
+      "Lisons ensemble. (Venez lisons ensemble.)"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [],
+  "exercises": [
+    {
+      "direction": "hy-fr",
+      "prompt": "Հայերենը դժվար չէ։",
+      "solution": "L’arménien n’est pas difficile."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Կարդանք միասին։",
+      "solution": "Lisons ensemble."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Ես ուսուցիչ եմ։",
+      "solution": "Je suis enseignant."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Պարապում եմ նրանց հետ։",
+      "solution": "J’étudie avec eux."
+    },
+    {
+      "direction": "hy-fr",
+      "prompt": "Հայերենի ուսուցիչ եմ։",
+      "solution": "Je suis professeur d’arménien."
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "… հայերեն։",
+      "translation": "Lisons en arménien.",
+      "solution": "Կարդանք հայերեն։ — Kartanq hayérén"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Հայերենի …։",
+      "translation": "Le professeur d’arménien.",
+      "solution": "Հայերենի ուսուցիչը։ — Hayéréni ousoutsitche"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ամեն օր … եմ։",
+      "translation": "J’étudie tous les jours.",
+      "solution": "Ամեն օր պարապում եմ։ — Amén or pbarapboum ém"
+    },
+    {
+      "direction": "fr-hy",
+      "prompt": "Ունեմ շատ …։",
+      "translation": "J’ai beaucoup d’élèves.",
+      "solution": "Ունեմ շատ աշակերտներ։ — Ouném chatd achakértnér"
+    }
+  ]
 }
 ];
