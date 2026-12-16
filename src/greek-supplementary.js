@@ -1083,5 +1083,158 @@ export const greekSupplementaryLessons = [
       "solution": "Γιατί δεν σ’ αρέσει;"
     }
   ]
+},
+{
+  "id": "el-les-19",
+  "sourceLessonNumber": 19,
+  "level": "A1",
+  "title": "Petites îles",
+  "subtitle": "Parler d’îles et demander leur nom",
+  "sourcePages": {
+    "dialogue": [
+      126
+    ],
+    "grammar": [
+      126
+    ],
+    "exercises": [
+      127
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Οι νέοι γυρίζουν στο κατάστρωμα.",
+      "i-nèï yirizoun sto-katastroma",
+      "Les jeunes retournent sur le pont."
+    ],
+    [
+      "",
+      "Για πες μου, ποια είναι εκείνα τα μικρά νησιά;",
+      "ya-pès-mou pÇH'a-iné ékina ta-mikra-nissÇH'a",
+      "Dis-moi voir, quelles sont ces petites îles-là ?"
+    ],
+    [
+      "",
+      "Δεν ξέρω πώς τα λένε.",
+      "dhen-kséro pos-ta-léné",
+      "Je ne sais pas comment elles s’appellent."
+    ],
+    [
+      "",
+      "Είναι πολύ μικρά νησιά όπου δεν υπάρχουν σπίτια.",
+      "iné poli-mikra-nissÇH'a opou dhen-iparÇHoun spitia",
+      "Ce sont de très petites îles où il n’y a pas de maisons."
+    ],
+    [
+      "",
+      "Δηλαδή δεν υπάρχει κανείς;",
+      "dhi-ladhi dhen-iparÇHi kaniss",
+      "C’est-à-dire qu’il n’y a personne ?"
+    ],
+    [
+      "",
+      "Ε, όχι! Αφού δεν έχουν νερό…",
+      "é, oÇHi! afou dhen-éÇHoun-nero",
+      "Eh non ! Puisqu’elles n’ont pas d’eau…"
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7,
+      8
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Οι νέοι, « les jeunes », est formé à partir de l’adjectif νέος, « jeune », employé comme nom. L’adjectif s’accorde avec le nom sous-entendu."
+    },
+    {
+      "number": 2,
+      "text": "Για πες μου, « dis-moi voir », est une expression familière. πες est l’impératif du verbe λέω, « dire », et μου est le pronom personnel complément indirect, « à moi »."
+    },
+    {
+      "number": 3,
+      "text": "Le démonstratif εκείνος, εκείνη, εκείνο désigne ce qui est éloigné, comme « celui-là / celle-là / cela » en français. Il peut être adjectif ou pronom démonstratif : εκείνο το νησί, « cette île-là »."
+    },
+    {
+      "number": 4,
+      "text": "Dans πώς τα λένε, « comment les appelle-t-on ? », τα est le pronom personnel complément d’objet direct neutre pluriel. Le verbe λένε est à la 3e personne du pluriel, avec une valeur indéfinie : « on les appelle »."
+    },
+    {
+      "number": 5,
+      "text": "Le verbe υπάρχει, « il existe / il y a », est au singulier ; au pluriel, on emploie υπάρχουν. Il s’accorde avec le sujet."
+    },
+    {
+      "number": 6,
+      "text": "Le pronom indéfini κανείς signifie « quelqu’un » ou « personne » selon le contexte. Dans une phrase négative, il correspond à « personne »."
+    },
+    {
+      "number": 7,
+      "text": "Αφού est une conjonction qui peut exprimer la cause, « puisque », ou le temps, « après que », selon le contexte."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "Γιατί μου φέρνεις τον καφέ σε μικρό ποτήρι;",
+      "solution": "Pourquoi m’apportes-tu le café dans un petit verre ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Κάθομαι σ’ ένα ελεύθερο τραπέζι.",
+      "solution": "Je m’assieds à une table libre."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ο φίλος μας γυρίζει στο νησί του.",
+      "solution": "Notre ami retourne dans son île."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ποια γλώσσα μιλάνε αυτοί οι τουρίστες;",
+      "solution": "Quelle langue parlent ces touristes ?"
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "Ξέρεις εκείνο το νησί;",
+      "solution": "Connais-tu cette île-là ?"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Σε ποιο νησί … ο φίλος σου;",
+      "translation": "Dans quelle île habite ton ami ?",
+      "solution": "Σε ποιο νησί μένει ο φίλος σου;"
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "… στην Αίγινα.",
+      "translation": "Il habite à Égine.",
+      "solution": "Μένει στην Αίγινα."
+    },
+    {
+      "direction": "fr-el",
+      "prompt": "Το μικρό τραπεζάκι είναι … σε ένα παράθυρο.",
+      "translation": "La petite table est près d’une fenêtre.",
+      "solution": "Το μικρό τραπεζάκι είναι κοντά σε ένα παράθυρο."
+    }
+  ]
 }
 ];
