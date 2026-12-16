@@ -1080,5 +1080,397 @@ export const portugueseSupplementaryLessons = [
       "solution": "Amanhã, o Pedro e a Inês tomam um café depois do almoço."
     }
   ]
+},
+{
+  "id": "pt-les-11",
+  "sourceLessonNumber": 11,
+  "level": "A1",
+  "title": "L’élève et la professeure",
+  "subtitle": "Se présenter et parler de sa profession",
+  "sourcePages": {
+    "dialogue": [
+      209
+    ],
+    "grammar": [
+      210
+    ],
+    "exercises": [
+      210,
+      211
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Boa noite! Estou aqui para o curso de português como língua estrangeira.",
+      "bôa nôit chtô aki para ou kourssou d pouRtouguéch kômou língua estrangeira",
+      "Bonsoir (bonne nuit) ! Je suis ici pour le cours de portugais (comme) langue étrangère."
+    ],
+    [
+      "",
+      "Ainda bem. Como se chama?",
+      "aïnda bãï kômou sé chamä",
+      "(Encore) bien / Tant mieux. Comment vous appelez-vous (se il-appelle) ?"
+    ],
+    [
+      "",
+      "Chamo-me Peter Adams.",
+      "chämoumè piter adamss",
+      "Je m’appelle Peter Adams."
+    ],
+    [
+      "",
+      "Muito prazer. Eu sou a Helena Mendes.",
+      "mouitou prazer eu sou a elena mendch",
+      "Enchantée (beaucoup plaisir). Je suis (la) Helena Mendes."
+    ],
+    [
+      "",
+      "O prazer é meu!",
+      "ou prazer é méou",
+      "Le plaisir est pour moi (mien) !"
+    ],
+    [
+      "",
+      "Qual é a sua profissão?",
+      "koual é à soua profission",
+      "Quelle est votre (la sa) profession ?"
+    ],
+    [
+      "",
+      "Era assistente administrativo, mas agora estou reformado",
+      "éra assistent administrativo mas agora chtô reformado",
+      "J’étais assistant administratif, mais maintenant je suis à la retraite (retraité, réformé, retiré)"
+    ],
+    [
+      "",
+      "e quero voltar a estudar português. E a senhora?",
+      "i kérou voltar a chtoudar portuguech i à senhora",
+      "et je veux reprendre l’étude du portugais (retourner à étudier portugais). Et vous, madame ?"
+    ],
+    [
+      "",
+      "Eu sou a sua nova professora de português.",
+      "éou sou à soua nova professora d portuguech",
+      "Je suis votre (la sa) nouvelle professeure de portugais."
+    ],
+    [
+      "",
+      "Que surpresa! Parece uma aluna.",
+      "ké surpresa parece ouma alouna",
+      "Quelle surprise ! On dirait que vous êtes une étudiante (elle-paraît une étudiante)."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      6
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Como signifie « comment » dans une question : Como se chama?, « Comment vous appelez-vous ? »."
+    },
+    {
+      "number": 2,
+      "text": "Voici une des formules habituelles permettant de demander le nom de quelqu’un : Como se chama?, « Comment vous appelez-vous ? ». Le verbe chamar, « appeler », peut être pronominal : Chamo-me Inês, « Je m’appelle Inês » ; Ela chama-se Inês, « Elle s’appelle Inês ». Le pronom réfléchi se place avant le verbe dans les phrases interrogatives et après le verbe dans les phrases affirmatives."
+    },
+    {
+      "number": 3,
+      "text": "O prazer é meu! est une formule équivalente à (Muito) prazer!, « Enchanté(e) ! ». On peut ajouter todo avant meu : O prazer é todo meu!, « Le plaisir est tout à moi ! », ou changer le possessif selon la personne : O prazer é nosso!, « Le plaisir est pour nous ! »."
+    },
+    {
+      "number": 4,
+      "text": "Qual est un pronom interrogatif qui signifie « quel / quelle ». Dans Qual é a sua profissão?, il est suivi du verbe ser et du nom profissão."
+    },
+    {
+      "number": 5,
+      "text": "La structure voltar a + infinitif peut être traduite par « reprendre à / recommencer à ». Le verbe voltar est conjugué, suivi de a (mot invariable) et de l’infinitif du verbe principal."
+    },
+    {
+      "number": 6,
+      "text": "Les noms et les adjectifs s’accordent en genre : o aluno, « l’élève » (masculin) ; a aluna, « l’élève » (féminin) ; o professor, « le professeur » ; a professora, « la professeure » ; assistente administrativo / assistente administrativa."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "Eles são professores de português como língua estrangeira.",
+      "solution": "Ils sont professeurs de portugais langue étrangère."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Qual é a vossa profissão?",
+      "solution": "Quelle est votre profession ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Como se chama a senhora?",
+      "solution": "Comment vous appelez-vous, madame ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Quero beber um café.",
+      "solution": "Je veux boire un café."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Ainda bem!",
+      "solution": "Tant mieux !"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Como …, o senhor?",
+      "translation": "Comment vous appelez-vous, monsieur ?",
+      "solution": "Como se chama, o senhor?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O prazer é … .",
+      "translation": "Le plaisir est pour moi.",
+      "solution": "O prazer é meu."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… estamos reformados.",
+      "translation": "À présent (maintenant), nous sommes à la retraite.",
+      "solution": "Agora estamos reformados."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "… professores.",
+      "translation": "On dirait des professeurs.",
+      "solution": "Parecem professores."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Amanhã … o curso de … .",
+      "translation": "Demain, nous avons le cours d’espagnol.",
+      "solution": "Amanhã temos o curso de espanhol."
+    }
+  ]
+},
+{
+  "id": "pt-les-12",
+  "sourceLessonNumber": 12,
+  "level": "A1",
+  "title": "Déjeuner avec mon oncle Joaquim",
+  "subtitle": "Commander un repas et parler de ce que l’on peut boire",
+  "sourcePages": {
+    "dialogue": [
+      211,
+      212
+    ],
+    "grammar": [
+      212
+    ],
+    "exercises": [
+      212,
+      213
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Tio! Gosta de sopa?",
+      "tiou gôchtä d sópa",
+      "[Mon] oncle, vous aimez [de la] soupe ?"
+    ],
+    [
+      "",
+      "Claro que sim! Podes trazer-me uma sopa.",
+      "kläRou k si pôdch tRäzéR-m oumä sópá",
+      "Bien sûr (certainement) que oui ! Tu peux m’apporter une soupe."
+    ],
+    [
+      "",
+      "O prato é bacalhau. O tio gosta?",
+      "ou pRatou é bäkälyaou ou tiou gôchtä",
+      "Le plat [principal] est [de la] morue. Vous aimez [ça] ?"
+    ],
+    [
+      "",
+      "Sobrinha, um bacalhau é sempre bem-vindo!",
+      "soubRignä ou bakalyaou é sépRé bã-vindou",
+      "[Ma] nièce, un [plat de] morue est toujours [le] bienvenu !"
+    ],
+    [
+      "",
+      "Também quer um pouco de vinho branco?",
+      "tambãï kèR ou pôkou d vignou bRãkou",
+      "Vous voulez aussi un peu de vin blanc ?"
+    ],
+    [
+      "",
+      "Durante uns meses só posso beber vinho de olhos fechados.",
+      "durant ou mézch só pôssou bebêR vignou d dlyouch fechadouch",
+      "Pendant quelques mois, je ne peux boire du vin que les yeux fermés."
+    ],
+    [
+      "",
+      "A médica disse-me: «Não pode nem ver vinho».",
+      "a médika disse-me nãou pôd nem ver vignou",
+      "Le médecin (femme) m’a dit : « Vous ne pouvez même pas voir de vin »."
+    ],
+    [
+      "",
+      "Este meu tio! Gosta bem de brincar!",
+      "échti méou tiou gôchtä bãï d bRinkar",
+      "Ce que vous êtes drôle, mon oncle ! Vous aimez bien plaisanter !"
+    ],
+    [
+      "",
+      "Bem! Não trago vinho, porque não pode beber, tio.",
+      "bãï nãou tRagou vignou pouRk nãou pôd bebêR tiou",
+      "Bon ! Je n’apporte pas de vin, parce que vous ne pouvez pas en boire, mon oncle."
+    ]
+  ],
+  "sourceRefs": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ]
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Pour la plupart des liens de parenté, le féminin est très facile à former : il suffit de mettre un a à la place du o. C’est le cas de tio / tia, « oncle / tante », sobrinho / sobrinha, « neveu / nièce »."
+    },
+    {
+      "number": 2,
+      "text": "En portugais, le verbe gostar, « aimer », exige la préposition de : O tio gosta da sobrinha, « L’oncle aime sa nièce »."
+    },
+    {
+      "number": 3,
+      "text": "Claro!, « bien sûr ! », et Claro que sim!, « bien sûr que oui ! », sont des expressions très fréquentes."
+    },
+    {
+      "number": 4,
+      "text": "Le verbe querer, « vouloir », se termine en -er (2e conjugaison), mais présente quelques irrégularités, comme à la 3e personne du singulier : ele quer, « il veut »."
+    },
+    {
+      "number": 5,
+      "text": "Le pluriel des noms se terminant par -s se forme à l’aide de -es : o mês, « le mois » ; os meses, « les mois ». Pensez à accorder également l’article : uns meses, « quelques mois »."
+    },
+    {
+      "number": 6,
+      "text": "Disse-me, « elle m’a dit » (littéralement « me dit »), est la forme du verbe dizer, « dire », à la 3e personne du singulier du passé simple. Comme en français, le discours direct peut être signalé avec deux points et des guillemets."
+    },
+    {
+      "number": 7,
+      "text": "Nem signifie « ni » et peut renforcer une négation : não pode nem ver vinho, « il ne peut même pas voir de vin »."
+    },
+    {
+      "number": 8,
+      "text": "Le verbe trazer, « apporter », appartient à la 2e conjugaison, mais présente quelques irrégularités, notamment à la 1re et à la 3e personne du singulier : eu trago, « j’apporte » ; ele traz, « il apporte »."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "pt-fr",
+      "prompt": "A tua sobrinha quer sopa?",
+      "solution": "Ta nièce veut de la soupe ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Tu gostas de bacalhau?",
+      "solution": "Tu aimes la morue ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "Qual é o prato amanhã?",
+      "solution": "Quel est le plat [principal] demain ?"
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "A médica disse: «O senhor não pode beber vinho».",
+      "solution": "Le médecin (femme) a dit : « Monsieur, vous ne pouvez pas boire de vin »."
+    },
+    {
+      "direction": "pt-fr",
+      "prompt": "O meu tio só sabe falar português.",
+      "solution": "Mon oncle ne parle que portugais."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O bacalhau e a … são sempre … .",
+      "translation": "La morue et la soupe sont toujours les bienvenues.",
+      "solution": "O bacalhau e a sopa são sempre bem-vindos."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Podes … o prato?",
+      "translation": "Tu peux apporter le plat ?",
+      "solution": "Podes trazer o prato?"
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ele bebe vinho de … … .",
+      "translation": "Il boit du vin les yeux fermés.",
+      "solution": "Ele bebe vinho de olhos fechados."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "O tio gosta muito … sua … .",
+      "translation": "L’oncle aime beaucoup sa nièce.",
+      "solution": "O tio gosta muito da sua sobrinha."
+    },
+    {
+      "direction": "fr-pt",
+      "prompt": "Ela não … vinho, … não pode … .",
+      "translation": "Elle ne veut pas de vin, parce qu’elle ne peut pas en boire.",
+      "solution": "Ela não quer vinho, porque não pode beber."
+    }
+  ]
 }
 ];
