@@ -145,7 +145,7 @@ export default function App(){
  const lessonOptionGroups=levelGroups.map(group=>({label:group.join(' – '),levels:group.filter(l=>availableLevels.includes(l)).map(l=>{
   const existing=Object.keys(lessonContent[languageId]?.[l]||{}).map(Number).filter(Number.isFinite).sort((a,b)=>a-b);
   const standardLessons=(existing.length?existing:[1,2,3,4,5]).map(n=>({key:'lesson:'+l+':'+n,level:l,lesson:n,supplementary:false,label:l+' – Leçon '+n}));
-  const bonuses=visibleSupplementaryLessons.filter(item=>item.level===l).map((item,index)=>({key:'supp:'+item.id,level:l,lesson:standardLessons.length+index+1,supplementary:true,id:item.id,label:l+' – '+(/révision/i.test(item.title)?'Révision':'Leçon '+(standardLessons.length+index+1))+' *'}));
+  const bonuses=visibleSupplementaryLessons.filter(item=>item.level===l).map((item,index)=>({key:'supp:'+item.id,level:l,lesson:item.sourceLessonNumber||standardLessons.length+index+1,supplementary:true,id:item.id,label:l+' – '+(/révision/i.test(item.title)?'Révision':'Leçon '+(item.sourceLessonNumber||standardLessons.length+index+1))+' *'}));
   return {level:l,options:[...standardLessons,...bonuses]};
  })})).filter(group=>group.levels.length);
  const lessonOptions=lessonOptionGroups.flatMap(group=>group.levels.flatMap(level=>level.options));
