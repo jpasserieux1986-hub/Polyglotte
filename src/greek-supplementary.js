@@ -1370,5 +1370,153 @@ export const greekSupplementaryLessons = [
       "solution": "Είμαστε επιβάτες, αλλά δεν έχουμε θέσεις."
     }
   ]
+},
+{
+  "id": "el-review-2",
+  "level": "A1",
+  "title": "Révision",
+  "subtitle": "Réviser les déclinaisons, les pronoms et les aspects verbaux",
+  "sourcePages": {
+    "dialogue": [
+      131
+    ],
+    "grammar": [
+      130,
+      131
+    ],
+    "exercises": [
+      131
+    ]
+  },
+  "dialogue": [
+    [
+      "",
+      "Ποιο λεωφορείο πάει προς τον Πειραιά;",
+      "pio leoforio pai pros ton pirea",
+      "Quel bus va au Pirée ?"
+    ],
+    [
+      "",
+      "Εκείνο το λεωφορείο. Αλλά γρήγορα, θα φύγει!",
+      "ekino to leoforio alla grigora tha figi",
+      "Ce bus-là. Mais vite, il part bientôt !"
+    ],
+    [
+      "",
+      "Ευχαριστούμε.",
+      "efharistoume",
+      "Merci !"
+    ],
+    [
+      "",
+      "Γεια σας! Δυο εισιτήρια για τον Πειραιά, παρακαλώ.",
+      "ya sas dyo isitiria ya ton pirea parakalo",
+      "Bonjour ! Deux billets pour le Pirée, s’il vous plaît."
+    ],
+    [
+      "",
+      "Ορίστε.",
+      "oriste",
+      "Je vous en prie."
+    ],
+    [
+      "",
+      "Έλα! Έχει θέσεις κοντά στο παράθυρο.",
+      "ela ehi thesis konta sto parathiro",
+      "Viens ! Il y a des places près de la fenêtre."
+    ],
+    [
+      "",
+      "Κανείς δεν κάθεται στις πίσω θέσεις, πάμε!",
+      "kanis den kathete stis piso thesis pame",
+      "Personne ne s’assied sur les sièges arrière, allons-y !"
+    ],
+    [
+      "",
+      "Τι γλώσσα μιλάνε αυτοί οι επιβάτες;",
+      "ti glossa milane afti i epivates",
+      "Quelle langue parlent ces passagers ?"
+    ],
+    [
+      "",
+      "Ιταλικά.",
+      "italika",
+      "L’italien."
+    ],
+    [
+      "",
+      "Μιλάς και ιταλικά;",
+      "milas ke italika",
+      "Tu parles aussi italien ?"
+    ],
+    [
+      "",
+      "Αφού η κοπέλα μου είναι Ιταλίδα…",
+      "afou i kopela mou ine italida",
+      "Puisque ma petite amie est italienne…"
+    ]
+  ],
+  "sourceRefs": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "sourceNotes": [
+    {
+      "number": 1,
+      "text": "Les noms féminins en -η, -ης et -α, -ας suivent des modèles de déclinaison différents. Au pluriel, les formes du nominatif et de l’accusatif sont généralement identiques ; le génitif pluriel prend la terminaison -ων."
+    },
+    {
+      "number": 2,
+      "text": "Les adjectifs terminés au masculin, féminin et neutre en -ος, -η, -ο ou -ος, -α, -ο suivent les mêmes modèles que les noms : ο ωραίος κόλπος, « le beau golfe » ; τους ξένους φίλους, « les amis étrangers » ; οι ξένες φίλες, « les amies étrangères »."
+    },
+    {
+      "number": 3,
+      "text": "Le pronom indéfini κάποιος, « quelqu’un / un certain », suit la déclinaison des adjectifs : masculin κάποιος, féminin κάποια, neutre κάποιο. De même, πόσος / πόση / πόσο, « combien », s’accorde avec le nom : Πόσες μέρες?, « Combien de jours ? »."
+    },
+    {
+      "number": 4,
+      "text": "Le grec moderne distingue deux thèmes verbaux : le thème présent, qui décrit une action continue ou répétée, et le thème aoriste, qui décrit une action momentanée. Cette opposition apparaît au futur, au subjonctif et à l’impératif ; au présent de l’indicatif, seul le thème présent est utilisé."
+    },
+    {
+      "number": 5,
+      "text": "Les préverbes θα et να sont respectivement les marques du futur et du subjonctif. Certains verbes ont deux thèmes distincts, tandis que quelques verbes auxiliaires comme έχω, « avoir », είμαι, « être », et θέλω, « vouloir », n’ont qu’un seul thème."
+    }
+  ],
+  "exercises": [
+    {
+      "direction": "el-fr",
+      "prompt": "ο Νίκος, του Νίκου",
+      "solution": "Nikos, de Nikos."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "το μάθημα, του μαθήματος",
+      "solution": "La leçon, de la leçon."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "το εισιτήριο είναι φθηνό, τα εισιτήρια είναι φθηνά",
+      "solution": "Le billet est bon marché, les billets sont bon marché."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "ωραία κοπέλα, ωραίες κοπέλες",
+      "solution": "Une jolie fille, de jolies filles."
+    },
+    {
+      "direction": "el-fr",
+      "prompt": "μερικοί ξένοι, μερικές κοπέλες, μερικά νησιά",
+      "solution": "Quelques étrangers, quelques filles, quelques îles."
+    }
+  ]
 }
 ];
