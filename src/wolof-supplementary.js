@@ -9,19 +9,19 @@ export const wolofSupplementaryLessons = [
     sourcePages: '18–26',
     dialogue: [
       ['Mamadou Diop', 'Salaamaalekum !', 'Bonjour !'],
-      ['Omar Guissé', 'Maalekum salaam ! Ah ! Mamadu ! Jóob !', 'Bonjour ! Ah ! Mamadou ! Diop !'],
+      ['Omar Guissé', 'Maalekum salaam ! Ah ! Mamadu ! Jóob !', 'Bonjour !'],
       ['Mamadou Diop', 'Gisé !', 'Guissé !'],
       ['Omar Guissé', 'Jóob !', 'Diop !'],
       ['Mamadou Diop', 'Gisé !', 'Guissé !'],
       ['Omar Guissé', 'Agsil ! Na nga def ?', 'Entre ! Comment vas-tu ?'],
-      ['Mamadou Diop', 'Maa ngi fii rekk.', 'Je suis ici seulement (ça va).'],
-      ['Omar Guissé', 'Sa yaram jàmm ?', 'Tu vas bien ? (litt. ton corps est en paix ?)'],
-      ['Mamadou Diop', 'Jàmm rekk.', 'Ça va ! (litt. seulement la paix.)'],
-      ['Omar Guissé', 'Ana waa kër ga ?', 'Comment va ta famille ? (litt. où sont les gens de la maison ?)'],
-      ['Mamadou Diop', 'Ñu nga fa.', 'Ils sont là-bas.'],
+      ['Mamadou Diop', 'Maa ngi fii rekk.', 'Ça va !'],
+      ['Omar Guissé', 'Sa yaram jàmm ?', 'Tu vas bien ?'],
+      ['Mamadou Diop', 'Jàmm rekk.', 'Ça va !'],
+      ['Omar Guissé', 'Ana waa kër ga ?', 'Comment va ta famille ?'],
+      ['Mamadou Diop', 'Ñu nga fa.', 'Tout le monde va bien !'],
       ['Omar Guissé', 'Naka sa jabar ?', 'Comment va ta femme ?'],
-      ['Mamadou Diop', 'Mu ngi sant Yàlla.', 'Elle va bien, grâce à Dieu (litt. elle est là en train de remercier Dieu).'],
-      ['Omar Guissé', 'Ñu ngi fi.', 'Ils sont ici.']
+      ['Mamadou Diop', 'Mu ngi sant Yàlla. Ana waa kër gi ?', 'Bien, grâce à Dieu. Et les tiens, ça va ?'],
+      ['Omar Guissé', 'Ñu ngi fi.', 'Ça va !']
     ],
     grammar: [
       ['L’impératif affirmatif', 'wax → waxal ! / waxleen !', 'Le manuel distingue trois types de terminaisons verbales. Pour les verbes à consonne finale, il donne -al au singulier et -leen au pluriel ; pour les verbes à -i, -u ou voyelle longue, -l / -leen ; pour les autres voyelles, -l / -leen. Exemples : indi → indil ! / indileen ! ; nuyu → nuyul ! / nuyuleen ! ; wo → wool ! / wooleen ! ; boole → booleel ! / booleleen !.'],
