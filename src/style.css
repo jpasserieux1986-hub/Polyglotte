@@ -479,3 +479,68 @@ body{background:#f7f9f8;color:#24352f}
  .tabs{margin:13px 0 12px}.tabs button{padding:9px 10px;font-size:10px}.paper{padding:18px 14px}
  footer{gap:10px;flex-wrap:wrap;font-size:7px}
 }
+
+/* Dialogues : langue à gauche, traduction française à droite */
+.dialogue-line.dialogue-line-bilingual {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 22px;
+  align-items: start;
+}
+.dialogue-line.dialogue-line-bilingual .line-meta {
+  grid-column: 1 / -1;
+}
+.dialogue-line.dialogue-line-bilingual .language-column {
+  grid-column: 1;
+  grid-row: 2;
+  min-width: 0;
+}
+.dialogue-line.dialogue-line-bilingual .original-line {
+  grid-column: auto;
+  margin: 0;
+}
+.dialogue-line.dialogue-line-bilingual .transliteration {
+  font-size: 10px !important;
+  line-height: 1.5;
+  margin: 2px 0 0;
+}
+.dialogue-line.dialogue-line-bilingual .french-line {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0;
+  font-size: 10px !important;
+  line-height: 1.55;
+}
+.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)) {
+  font-size: 10px !important;
+  line-height: 1.55;
+}
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ar),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(he),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(el),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ru),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ja),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(zh-CN),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ka),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(hy),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ps),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ti),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(fa),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ur),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(hi),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(ko),
+.dialogue-line.dialogue-line-bilingual .original-line:lang(th) {
+  font-size: 14px !important;
+  line-height: 1.55;
+}
+@media (max-width: 600px) {
+  .dialogue-line.dialogue-line-bilingual {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 12px;
+  }
+  .dialogue-line.dialogue-line-bilingual .original-line,
+  .dialogue-line.dialogue-line-bilingual .transliteration,
+  .dialogue-line.dialogue-line-bilingual .french-line {
+    overflow-wrap: anywhere;
+  }
+}
