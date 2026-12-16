@@ -562,4 +562,123 @@ export const wolofSupplementaryLessons = [
       'Certaines graphies sont difficiles à lire sur le scan ; les formes ont été reprises au plus près et seront signalées à la relecture plutôt que corrigées silencieusement.'
     ]
   },
+  {
+    id: 'wo-les-5',
+    level: 'A0',
+    title: 'En route pour le parc du Djoudj',
+    subtitle: 'Makka — Pierre Dumas, le berger et les invités',
+    sourcePages: '66–74',
+    dialogue: [
+      ['Pierre Dumas', 'Salaamaalekum !', 'Bonjour !'],
+      ['Le berger', 'Maalekum salaam !', 'Bonjour !'],
+      ['Pierre Dumas', 'Fii, fan la ?', 'Ici, c’est où ?'],
+      ['Le berger', 'Fii, Makka la !', 'Ici, c’est Makka !'],
+      ['Pierre Dumas', 'Pàkku Juuj sore na fi ?', 'Le parc du Djoudj, c’est loin d’ici ?'],
+      ['Le berger', 'Déédéet !', 'Non !'],
+      ['Pierre Dumas', 'Ana yoon wi ?', 'Par où est-ce ?'],
+      ['Le berger', 'Séen nga teen bale ?', 'Tu vois le puits là-bas ?'],
+      ['Pierre Dumas', 'Waaw ! teen bale ca suma kanam ?', 'Oui ! Le puits devant moi là-bas ?'],
+      ['Le berger', 'Foofa ngay jàdd, tállal ba àgg ca pàkk ba.', 'Tu tournes là-bas et tu continues jusqu’au parc.'],
+      ['Pierre Dumas', 'Jërëjëf !', 'Merci !'],
+      ['Le berger', 'Lii, lan la ?', 'Qu’est-ce que c’est que ça ?'],
+      ['Pierre Dumas', 'Lii, kamera la. Picc yi la suma baay di portale.', 'C’est une caméra ; mon père veut filmer les oiseaux.'],
+      ['Le berger', 'Ndax bëgg ngeen « guide » ?', 'Est-ce que vous avez besoin d’un guide ?'],
+      ['Pierre Dumas', 'Woto bi fees na.', 'Merci ! L’auto est pleine.'],
+      ['Le berger', 'Baax na ; foofa am na ay tablo ci yoon yi.', 'C’est bon ! Là-bas vous trouverez des panneaux indicateurs sur la route.']
+    ],
+    grammar: [
+      ['L’article indéfini pluriel ay', 'ay tablo ; ay gan', 'Ay est l’article indéfini pluriel, valable pour toutes les classes nominales.'],
+      ['Le déterminant benn', 'benn nit', 'Benn se construit à partir des dix indices de classes nominales. Le manuel renvoie au tableau des déterminants pour ses formes selon la classe.'],
+      ['Les interrogatifs fii / fan et lii / lan', 'Fii, fan la ? / Lii, lan la ?', 'Fii signifie « ici » et fan demande « où ? ». Lii signifie « ceci » et lan demande « quoi ? ». Comme l’indique l’indice k- pour les pronoms humains, l’indice f- forme les adverbes de lieu et l’indice l- les pronoms renvoyant à des objets non nommés.'],
+      ['Les déterminants : trois paramètres', 'classe + distance + position', 'Tout objet est déterminé par trois éléments : l’indice de classe (dix classes nominales : huit au singulier, deux au pluriel, auxquels s’ajoutent f- pour le lieu et n- pour la manière), la distance qui sépare le locuteur de l’interlocuteur, et la position de l’objet par rapport au locuteur et à l’interlocuteur.'],
+      ['Substituts de noms de lieu et de manière', 'fi / fa ; fii ; fale ; foofu ; foofale ; fan', 'Pour le lieu : formes simples fi/fa, démonstratifs fii, fale, foofu, foofale, interrogatif fan. Pour la manière : ni/na, nii, nale, noon(u), noonale, interrogatif nan.'],
+      ['Déterminants de proximité et d’éloignement', 'bii / bale ; boobu / boobale', 'Le tableau donne, pour chaque classe nominale, les formes simples, les démonstratifs proches (indice 1) et éloignés (indice 2), ainsi que les interrogatifs. Les formes sont reproduites dans le tableau de référence ci-dessous.'],
+      ['Déterminants « tout », « un » et « autre »', 'bépp ; benn ; beneen', 'Ces déterminants se construisent aussi à partir des dix indices de classes. Dans l’usage urbain contemporain, le manuel signale notamment bépp (« tout »), benn (« un »), beneen (« autre »), bépp nit (« tout homme ») et benn nit (« une personne »).'],
+      ['Substituts de noms', 'lépp ; beneen ; keneen ; fenn ; kenn', 'lépp = tout (totalité) ; beneen / yeneen = un autre / d’autres (non humain) ; keneen / ñeneen = un autre / d’autres (humain) ; fépp = partout ; feneen = ailleurs ; fenn = quelque part (ou « nulle part » avec un verbe négatif) ; neen = d’une autre manière ; kenn = quelqu’un (ou « personne » avec un verbe négatif) ; benn = un (chose ou personne) ; ñépp = tous (personnes).'],
+      ['Les formes en -na avec les verbes d’état', 'Sore na ; fees na ; baax na', 'Avec les verbes d’état, les formes en -na correspondent à un présent intemporel : sore na (« c’est loin »), fees na (« c’est plein »), baax na (« c’est bien »).']
+    ],
+    vocabulary: [
+      ['sàmm', 'veiller sur, garder', 'verbe'], ['wër', 'faire le tour, visiter', 'verbe'], ['taxaw', 's’arrêter, être arrêté, être debout', 'verbe'], ['laj', 'demander', 'verbe'], ['sore', 'être loin', 'verbe'], ['séen', 'apercevoir', 'verbe'], ['jàdd', 'tourner, changer de direction', 'verbe'], ['tállal', 'continuer, aller droit', 'verbe'], ['portale', 'photographier, filmer', 'verbe'], ['bëgg', 'vouloir', 'verbe'], ['fees', 'être plein, complet', 'verbe'],
+      ['sàmm (b)', 'berger', 'nom'], ['bunt (b)', 'porte, entrée', 'nom'], ['yoon (w)', 'chemin, route, fois', 'nom'], ['ndaje (j)', 'réunion, rencontre', 'nom'], ['teen (b)', 'puits', 'nom'], ['kanam (g)', 'visage', 'nom'], ['ci kanam', 'devant', 'expression'], ['picc (m)', 'oiseau', 'nom'], ['kamera (b)', 'caméra', 'nom'], ['woto (b)', 'auto', 'nom'], ['tablo (b)', 'panneau indicateur, tableau', 'nom'], ['pàkk (b)', 'parc', 'nom'],
+      ['jërëjëf', 'merci !', 'autre'], ['jëge', 'être proche', 'mot supplémentaire'], ['gannaw (g)', 'dos, derrière', 'mot supplémentaire'], ['ëtt (b)', 'cour', 'mot supplémentaire'], ['palanteer (b)', 'fenêtre', 'mot supplémentaire'], ['bir (b)', 'ventre', 'mot supplémentaire'], ['ci gannaw', 'derrière', 'expression'], ['ci ndeyjoor', 'à droite', 'expression'], ['ci càmmoñ', 'à gauche', 'expression'], ['ci biir', 'à l’intérieur', 'expression'], ['ci biti', 'dehors', 'expression'], ['ci wet', 'à côté', 'expression'], ['ci digg bi', 'au milieu', 'expression'], ['ci diggante', 'entre', 'expression']
+    ],
+    determinerTable: [
+      ['b', 'bi', 'ba', 'bii', 'bale', 'boobu', 'boobale', 'ban'],
+      ['l', 'li', 'la', 'lii', 'lale', 'loolu', 'loola(le)', 'lan'],
+      ['k', 'ki', 'ka', 'kii', 'kale', 'kooku', 'koola(le)', 'kan'],
+      ['w', 'wi', 'wa', 'wii', 'wale', 'woowu', 'woowa(le)', 'wan'],
+      ['m', 'mi', 'ma', 'mii', 'male', 'moomu', 'mooma(le)', 'man'],
+      ['s', 'si', 'sa', 'sii', 'sale', 'soosu', 'soosa(le)', 'san'],
+      ['j', 'ji', 'ja', 'jii', 'jale', 'jooju', 'jooja(le)', 'jan'],
+      ['g', 'gi', 'ga', 'gii', 'gale', 'goog(u)', 'googa(le)', 'gan'],
+      ['y', 'yi', 'ya', 'yii', 'yale', 'yooyu', 'yooyale', 'yan'],
+      ['ñ', 'ñi', 'ña', 'ñii', 'ñale', 'ñooyu', 'ñooñu', 'ñan']
+    ],
+    placeMannerTable: [
+      ['Lieu', 'fi / fa', 'fii', 'fale', 'foofu', 'foofale', 'fan'],
+      ['Manière', 'ni / na', 'nii', 'nale', 'noonu', 'noonale', 'nan']
+    ],
+    exerciseGroups: [
+      {
+        title: 'I. Questions sur l’identité (kan) et la qualité (lan)',
+        instruction: 'Le manuel distingue les questions sur l’identité (kan) et sur la qualité (lan). Pour une réponse de qualité, la réponse ne comporte pas d’article.',
+        items: [
+          ['Kii, kan la ? (jàngalekat bi)', 'Jàngalekat bi la.'],
+          ['Kii, lan la ? (wuude)', 'Wuude la.'],
+          ['Lii, lan la ? (kameraa)', 'Kameraa la.'],
+          ['Kii, lan la ? (cuubkat)', 'Cuubkat la.'],
+          ['Kii, lan la ? (Tubaab)', 'Tubaab la.'],
+          ['Fii, fan la ? (Ndar)', 'Ndar la.'],
+          ['Lii, lan la ? (batik)', 'Batik la.'],
+          ['Kii, kan la ? (suma jabar)', 'Suma jabar la.'],
+          ['Kii, kan la ? (Omar Gise)', 'Omar Gise la.'],
+          ['Fii, fan la ? (marse Sandaga)', 'Marse Sandaga la.'],
+          ['Lii, lan la ? (géjj)', 'Géjj la.'],
+          ['Kii, kan la ? (ganu Omar)', 'Ganu Omar la.']
+        ]
+      },
+      {
+        title: 'II. Transformer les questions sur l’identité, la qualité et le lieu',
+        instruction: 'Reprendre les noms et expressions du manuel et choisir la question adaptée : kan, lan ou fan.',
+        items: [
+          ['turist', 'Kii, kan la ?'],
+          ['Sumbé-Juuf', 'Fii, fan la ?'],
+          ['Soumbé-Dioune', 'Fii, fan la ?'],
+          ['suma xarit (mon ami)', 'Kii, kan la ?'],
+          ['yoxos (huîtres)', 'Lii, lan la ?'],
+          ['baykat (cultivateur)', 'Kii, kan la ?'],
+          ['Sófi (Sophie)', 'Kii, kan la ?'],
+          ['kër Abdu Juuf (la maison d’Abdou Diouf)', 'Fii, fan la ?'],
+          ['suma caabi woto (la clé de ma voiture)', 'Lii, lan la ?'],
+          ['sofooru taksi (chauffeur de taxi)', 'Kii, kan la ?'],
+          ['marse Tilléen (le marché Tillène)', 'Fii, fan la ?'],
+          ['sippax (crevette)', 'Lii, lan la ?']
+        ]
+      },
+      {
+        title: 'III. Le pronom de rappel',
+        instruction: 'Répondre en reprenant le nom par le pronom démonstratif approprié, selon les modèles du manuel.',
+        items: [
+          ['Ki fi añe démb, kan la ? (suma xarit)', 'Kooku, suma xarit la.'],
+          ['Fi ngeen nekk, fan la ? (ekool)', 'Foofu, ekool la.'],
+          ['Ki ma tascel, kan la ? (suma coro)', 'Kooku, suma coro la.'],
+          ['Fa ñu nekk, fan la ? (isin)', 'Foofa, isin la.'],
+          ['Li mu jàpp, lan la ? (jaan)', 'Loolu, jaan la.'],
+          ['La ñuy sànni, lan la ? (mbalit)', 'Loolu, mbalit la.'],
+          ['Ka mu wooyi, kan la ? (tantaam)', 'Kooka, tantaam la.'],
+          ['Ñi ngeen di nuyu, ñan lañu ? (sunuy xarit)', 'Ñooñu, sunuy xarit lañu.'],
+          ['Bi nga jënd, lan la ? (Renault)', 'Boobu, Renault la.'],
+          ['Ba nga jaay, lan la ? (Citroën)', 'Booba, Citroën la.'],
+          ['Yi ma gis fii, lan lañu ? (kanaara-kër)', 'Yooyu, kanaara-kër lañu.'],
+          ['Yi ma gis pàkku Juuj, lan lañu ? (kanaara-àll)', 'Yooyu, kanaara-àll lañu.']
+        ]
+      }
+    ],
+    notes: [
+      'Le tableau des déterminants reprend les dix classes nominales, les formes simples, les démonstratifs proches et éloignés et les interrogatifs. Les indices 1 et 2 du manuel signifient respectivement proche et éloigné.',
+      'Le manuel ajoute les indices f- (lieu) et n- (manière), ainsi que les formes démonstratives et interrogatives correspondantes.',
+      'Les pronoms de rappel renvoient à des personnes, des lieux, des objets et des animaux. Les deux exemples finaux distinguent les canards domestiques des canards sauvages.',
+      'Les tableaux de classes et les séries d’exercices sont maintenus séparément ; les formes difficiles à lire restent à contrôler lors de la relecture.'
+    ]
+  },
 ];
