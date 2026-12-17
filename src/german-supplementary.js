@@ -660,4 +660,76 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Was möchten Sie? Zwei Kilo Kartoffeln?',solution:'Que désirez-vous ? Deux kilos de pommes de terre ?'}
   ]
  }
+
+,
+ {
+  id:'de-les-25',sourceLessonNumber:25,level:'A1',title:'Votre agenda est-il aussi trop chargé ?',sourceTitle:'Ist Ihr Terminkalender auch zu voll?',subtitle:'Présenter son emploi du temps et ses rendez-vous',
+  sourcePages:{dialogue:[109,110,111,112],grammar:[109,110,111,112],exercises:[113,114]},
+  dialogue:[
+   ['','Ich bin Vertreter für Computer.','','Je suis représentant en ordinateurs.'],
+   ['','Am Montag fliege ich nach Barcelona.','','Lundi, je prends l’avion pour Barcelone.'],
+   ['','Dienstagnachmittag komme ich zurück.','','Mardi après-midi, je reviens.'],
+   ['','Mittwochvormittag haben wir eine Sitzung.','','Mercredi matin, nous avons une réunion.'],
+   ['','Donnerstag treffe ich Kunden.','','Jeudi, je rencontre des clients.'],
+   ['','Ich hoffe, ihre Maschinen funktionieren.','','J’espère que leurs machines fonctionnent.'],
+   ['','Am Freitag arbeite ich im Büro.','','Vendredi, je travaille au bureau.'],
+   ['','Und am Samstag repariere ich zu Hause den Computer.','','Et samedi, je répare l’ordinateur à la maison.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ihr avec une majuscule est le possessif de politesse (« votre, vos ») ; ihr avec une minuscule peut signifier « son/sa » pour une possesseure féminine ou « leur/leurs ». Le contexte permet de les distinguer.'},
+   {number:2,text:'Der Termin signifie « le rendez-vous » ou « la date fixée » ; der Kalender signifie « le calendrier ». Terminkalender désigne donc l’agenda dans lequel on note ses rendez-vous.'},
+   {number:3,text:'Les noms composés s’écrivent en un seul mot : Dienstagnachmittag est formé de Dienstag (« mardi ») et Nachmittag (« après-midi »). On trouve aussi Vormittag (« matinée »).'},
+   {number:4,text:'Les jours de la semaine sont masculins et s’emploient avec am pour indiquer le jour où une action a lieu : am Montag, am Dienstag, am Freitag. Am est la contraction de an dem.'},
+   {number:5,text:'Sitzung (« réunion ») est formé à partir du verbe sitzen (« être assis »). De nombreux noms d’action sont formés avec la terminaison féminine -ung : die Sitzung.'},
+   {number:6,text:'Treffen (« rencontrer ») est un verbe fort : du triffst, er/sie/es trifft. Au pluriel, la forme est régulière : wir treffen, ihr trefft, sie treffen.'},
+   {number:7,text:'Funktionieren et reparieren sont des verbes d’origine française ou latine terminés par -ieren. Ils suivent une conjugaison régulière et leur participe passé ne prend pas le préfixe ge-.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Am Dienstag fahren wir nach Berlin.',solution:'Mardi, nous allons à Berlin.'},
+   {direction:'de-fr',prompt:'Haben Sie nächste Woche Zeit? Am Mittwoch arbeite ich zu Hause.',solution:'Avez-vous du temps la semaine prochaine ? Mercredi, je travaille à la maison.'},
+   {direction:'de-fr',prompt:'Fliegen Sie Freitagvormittag nach München?',solution:'Allez-vous à Munich en avion vendredi matin ?'},
+   {direction:'de-fr',prompt:'Ich möchte bitte einen Termin mit Doktor Bachmann.',solution:'Je voudrais un rendez-vous avec le docteur Bachmann, s’il vous plaît.'},
+   {direction:'fr-de',prompt:'Was machen Sie …? — Ich habe … .',translation:'Que faites-vous samedi ? — J’ai une réunion.',solution:'Was machen Sie am Samstag? — Ich habe eine Sitzung.'},
+   {direction:'fr-de',prompt:'Klaus … Freitagabend aus Barcelona … .',translation:'Klaus revient vendredi soir de Barcelone.',solution:'Klaus kommt Freitagabend aus Barcelona zurück.'},
+   {direction:'fr-de',prompt:'Wann … Sie Ihre …? — … .',translation:'Quand rencontrez-vous vos clients ? — Mercredi matin.',solution:'Wann treffen Sie Ihre Kunden? — Mittwochvormittag.'},
+   {direction:'fr-de',prompt:'… Computer … nicht mehr, … ihn.',translation:'Son ordinateur ne fonctionne plus, elle le répare.',solution:'Ihr Computer funktioniert nicht mehr, sie repariert ihn.'},
+   {direction:'fr-de',prompt:'… ist mein … zu voll, aber … habe ich Zeit.',translation:'Mercredi, mon agenda est trop chargé, mais jeudi matin, j’ai du temps.',solution:'Mittwochvormittag ist mein Terminkalender zu voll, aber Donnerstagvormittag habe ich Zeit.'}
+  ]
+ },
+ {
+  id:'de-les-26',sourceLessonNumber:26,level:'A1',title:'Que faisons-nous ce soir, chéri ?',sourceTitle:'Was machen wir heute Abend, Liebling?',subtitle:'Proposer une sortie et parler de ses envies',
+  sourcePages:{dialogue:[115,116,117,118],grammar:[115,116,117,118],exercises:[117,118,119,120]},
+  dialogue:[
+   ['','Hast du Lust, ins Theater zu gehen?','','As-tu envie d’aller au théâtre ?'],
+   ['','Nein, ich finde Theater zu anstrengend.','','Non, je trouve le théâtre trop fatigant.'],
+   ['','Wir können einen Spaziergang machen.','','Nous pouvons faire une promenade.'],
+   ['','Ach nein, es regnet sicher bald.','','Ah non, il va sûrement pleuvoir bientôt.'],
+   ['','Wir nehmen einen Regenschirm mit.','','Nous emporterons un parapluie.'],
+   ['','Och, ich habe keine Lust.','','Oh, je n’ai pas envie.'],
+   ['','Dann bleiben wir zu Hause und lassen Pizzas kommen,','','Alors restons à la maison et faisons venir des pizzas,'],
+   ['','was meinst du?','','qu’en penses-tu ?'],
+   ['','Au ja, das ist eine gute Idee.','','Ah oui, c’est une bonne idée.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Liebling (« chéri, chérie ») est invariable et peut désigner une femme ou un homme.'},
+   {number:2,text:'Après des expressions comme Lust haben (« avoir envie »), Zeit haben (« avoir le temps ») ou sich freuen (« se réjouir »), l’infinitif complément est précédé de zu : Er hat Lust, eine Pizza zu essen (« Il a envie de manger une pizza »). Après un verbe modal comme können, l’infinitif se place sans zu.'},
+   {number:3,text:'Ins est la contraction de in + das : ins Theater (« au théâtre »).'},
+   {number:4,text:'Zu placé devant un adjectif signifie « trop » : zu anstrengend (« trop fatigant »).'},
+   {number:5,text:'Spaziergang est masculin : einen Spaziergang machen (« faire une promenade »).'},
+   {number:6,text:'Les verbes dont le radical se termine par -t ou -d peuvent prendre un -e- avant certaines terminaisons pour faciliter la prononciation.'},
+   {number:7,text:'Lassen signifie « laisser » ou « faire faire » : Sie lässt ihren Regenschirm zu Hause (« Elle laisse son parapluie à la maison ») ; Sie lässt ihren Computer reparieren (« Elle fait réparer son ordinateur »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Machen wir einen Spaziergang!',solution:'Faisons une promenade !'},
+   {direction:'de-fr',prompt:'Habt ihr keine Lust, ein Bier zu trinken?',solution:'Vous n’avez pas envie de boire une bière ?'},
+   {direction:'de-fr',prompt:'Lassen Sie bitte ein Taxi kommen.',solution:'Faites venir un taxi, s’il vous plaît.'},
+   {direction:'de-fr',prompt:'Es regnet und ich habe keinen Regenschirm!',solution:'Il pleut et je n’ai pas de parapluie !'},
+   {direction:'de-fr',prompt:'Einkaufen ist anstrengend!',solution:'Faire des courses est fatigant !'},
+   {direction:'fr-de',prompt:'… …, essen zu gehen? — Ja, …!',translation:'As-tu envie d’aller manger ? — Oui, volontiers !',solution:'Hast du Lust, essen zu gehen? — Ja, gern!'},
+   {direction:'fr-de',prompt:'Können wir nicht … … bleiben?',translation:'Ne pouvons-nous pas rester à la maison ?',solution:'Können wir nicht zu Hause bleiben?'},
+   {direction:'fr-de',prompt:'Sie hat … Zeit, ins Theater … gehen.',translation:'Elle n’a pas le temps d’aller au théâtre.',solution:'Sie hat keine Zeit, ins Theater zu gehen.'},
+   {direction:'fr-de',prompt:'… möchtest du … …, …?',translation:'Qu’aimerais-tu faire ce soir, chérie ?',solution:'Was möchtest du heute Abend, Liebling, machen?'},
+   {direction:'fr-de',prompt:'Es regnet … nicht mehr, wir brauchen … … .',translation:'Il ne pleut plus, nous n’avons pas besoin de parapluie.',solution:'Es regnet heute Abend nicht mehr, wir brauchen keinen Regenschirm.'}
+  ]
+ }
 ];
