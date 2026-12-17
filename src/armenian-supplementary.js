@@ -16,7 +16,7 @@ export const armenianSupplementaryLessons = [
  ]}
 
 ,
- {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Σήμερα",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
+ {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Այսօր",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
   ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
   ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
