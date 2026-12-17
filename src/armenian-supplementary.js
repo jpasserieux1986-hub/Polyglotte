@@ -551,4 +551,62 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Լուսանկարի կենտրոնում մայրս է։',solution:'Au centre de la photo se trouve ma mère.'},
 {direction:'hy-fr',prompt:'Եղբայրս ամուսնացած է։',solution:'Mon frère est marié.'}
 ]}
+
+,
+{id:'hy-les-32',sourceLessonNumber:32,level:'A1',title:'L’opéra',sourceTitle:'Օպերան',subtitle:'Parler d’un spectacle et de chanteurs',sourcePages:{dialogue:[377,378,379],grammar:[378,379],exercises:[379]},dialogue:[
+['','Կարո՞ղ ես ասել, թե որքան ժամանակ է, որ մենք օպերայում չենք եղել։','Karogh és asél, té vorqan jamanak é, vor ménq opérayoum tchéng yéghél','Peux-tu me dire depuis combien de temps nous ne sommes pas allés à l’opéra ?'],
+['','Եթե չեմ սխալվում, վերջին անգամ մենք օպերայում եղել ենք սրանից մի տարի առաջ՝ «Դավիթ Բեկ»-ի ներկայացման առիթով։ Ինչո՞ւ։','Yété tchém sekhalvoum, vértchin angam ménq opérayoum yéghél énq sranits mi dari arratch, «David Bek»-i nérkayatsman arritov. Intchou','Si je ne me trompe pas, la dernière fois que nous sommes allés à l’opéra, c’était il y a un an, à l’occasion de la représentation de « David Bek ». Pourquoi ?'],
+['','Բանն այն է, որ շուտով ներկայացվելու է «Անուշ»-ի նոր բեմադրությունը, և ես շատ եմ ուզում դա տեսնել։','Bann aïn é, vor choutdov nérkayatsvélou é «Anouch»-i nor bémadroutioune, yév yés chatd ém ouzoum da tdésnel','C’est que la nouvelle mise en scène d’« Anouch » va bientôt être présentée et j’aimerais beaucoup la voir.'],
+['','Իսկապե՞ս։ Իսկ ո՞վ է հանդես գալու գլխավոր հերոսուհու՝ Անուշի դերում։','Iskapés? Isk ov é handés galou glavvor hérosouhou, Anouchi déroum','Vraiment ? Et qui va jouer le rôle de l’héroïne principale, celui d’Anouch ?'],
+['','Որքան որ գիտեմ, երիտասարդ և տաղանդավոր մի երգչուհի է, ասում են նույնիսկ, թե բոլոր տոմսերը սպառված են արդեն։','Vorqan vor gitdém, yéritdasart yév tdaghandavor mi yérqtchouhi é, asoum én nouïnisk, té bolor tdomsére spbarrvatz én artén','Autant que je sache, c’est une jeune chanteuse talentueuse ; on dit même que tous les billets sont déjà vendus.'],
+['','Բայց այդ դեպքում մեր այս ողջ խոսակցությունը իզուր չէ՞։','Baïts aïd dépbqoum mér aïs voghtch khosaktsoutioune izour tché','Mais dans ce cas, toute notre conversation n’est-elle pas inutile ?']
+],sourceNotes:[
+{number:1,text:'Le passé composé de լինել (« être ») se construit avec եղել + auxiliaire : եղել ենք (« nous avons été »).'},
+{number:2,text:'Ներկայացում signifie « représentation / spectacle » ; բեմադրություն signifie « mise en scène ».'},
+{number:3,text:'Le futur proche / futur de présentation peut se former avec une construction en -վելու է : ներկայացվելու է (« va être présenté »).'},
+{number:4,text:'Հանդես գալ դերերում signifie « jouer un rôle ». Երգչուհի désigne une chanteuse.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Բոլոր տոմսերը սպառված են։',solution:'Tous les billets sont vendus.'},
+{direction:'hy-fr',prompt:'Երիտասարդ և տաղանդավոր երգչուհի է։',solution:'C’est une jeune chanteuse talentueuse.'},
+{direction:'hy-fr',prompt:'Նա հանդես է գալու գլխավոր դերում։',solution:'Elle va jouer le rôle principal.'},
+{direction:'hy-fr',prompt:'Շատ եմ ցանկանում տեսնել նոր բեմադրությունը։',solution:'J’aimerais beaucoup voir la nouvelle mise en scène.'},
+{direction:'hy-fr',prompt:'Սա նոր բեմադրություն է։',solution:'C’est une nouvelle mise en scène.'}
+]},
+{id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[382]},dialogue:[
+['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
+['','Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։','Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd','Oui, j’habite maintenant dans le centre-ville, près de la place de la République.'],
+['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ այգիները, խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: aïginére, khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les jardins, les magasins, la poste et le marché.']
+],sourceNotes:[
+{number:1,text:'Տեղափոխվել signifie « déménager / se déplacer ». Բնակվել signifie « habiter ».'},
+{number:2,text:'Քաղաքի կենտրոնում signifie « au centre de la ville » ; -ում marque ici le locatif.'},
+{number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'}
+],exercises:[]},
+{id:'hy-les-38',sourceLessonNumber:38,level:'A1',title:'Mes chaussures me font mal',sourceTitle:'Կոշիկներս ցավեցնում են',subtitle:'Demander son chemin dans un magasin et choisir des chaussures',sourcePages:{dialogue:[397,398,399],grammar:[397,398,399],exercises:[399]},dialogue:[
+['','Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։','Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine','Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?'],
+['','Եթե չեմ սխալվում, կոշիկեղենը երկրորդ հարկում է։','Yété tchém sekhalvoum, kochikéghéne yérkrot harkoum é','Si je ne me trompe pas, les chaussures se trouvent au deuxième étage.'],
+['','Երրորդում կահույքն է, չորրորդում՝ ամանեղենը…','Yérortoum kahouïqn é, tchorortoum amanéghéne','Au troisième étage, c’est le mobilier ; au quatrième, la vaisselle…'],
+['','Շնորհակալ եմ, տիկին, բայց ինձ միայն կոշիկներն են հետաքրքրում. սրանք ոտքերս այնպես են ցավեցնում։','Chenorhakal ém, tdikin, baïts indz miain kochiknérn én hétakrqroum, seranq votqéres aïn dés én tsavétsnoum','Merci, madame, mais seules les chaussures m’intéressent ; celles-ci me font tellement mal aux pieds !'],
+['','Բարձրացեք երկրորդ հարկ, այնտեղ շատ նուրբ և նորաձև արտասահմանյան կոշիկներ են վաճառում։','Bartsratséq yérkrort hark, aïntégh chatd nourp yév noradzév artdasahmanian kochiknér én vatjarroum','Montez au deuxième étage ; on y vend des chaussures étrangères très fines et à la mode.'],
+['','Ինձ ավելի շուտ մի զույգ ցածրակրունկ, լայն և հարմարավետ կոշիկ է պետք։','Indz avéli choutd mi zouïq tsatzrakerounk, laïn yév harmaravét kochik é pbétdq','Il me faudrait plutôt une paire de chaussures à talons bas, larges et confortables.'],
+['','Հասկանալի է, այդ դեպքում ես ձեզ խորհուրդ եմ տալիս գնալ դիմացի մարզական ապրանքների խանութը, այնտեղ կգտնեք, ինչ որ ձեզ պետք է։','Haskanali é, aïd dépbqoum yés dzéz khorhourt ém tdalis genal dimatsi marzakan apbrangnéri khanoute, aïntégh kgetdnéq intch vor dzéz pbétdq é','Je comprends ; dans ce cas, je vous conseille d’aller au magasin d’articles de sport en face. Vous y trouverez ce qu’il vous faut.'],
+['','Շնորհակալ եմ, տիկին, դուք ինձ փրկեցիք։','Chenorhakal ém, tdikin, douq indz perkétsiq','Merci, madame, vous m’avez sauvé !']
+],sourceNotes:[
+{number:1,text:'Բաժին signifie « rayon / département ». Հետաքրքրել signifie « intéresser » : ինձ կոշիկներն են հետաքրքրում (« ce sont les chaussures qui m’intéressent »).'},
+{number:2,text:'L’impératif poli s’emploie pour donner une instruction : բարձրացեք (« montez »).'},
+{number:3,text:'Մի զույգ signifie « une paire ». Հարմարավետ signifie « confortable ».'},
+{number:4,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Փրկել signifie « sauver ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Տիկին, դուք ինձ փրկեցիք։',solution:'Madame, vous m’avez sauvé.'},
+{direction:'hy-fr',prompt:'Այնտեղ կգտնեք այն, ինչ ձեզ պետք է։',solution:'Vous trouverez là-bas ce dont vous avez besoin.'},
+{direction:'hy-fr',prompt:'Մի զույգ լայն և հարմարավետ կոշիկ։',solution:'Une paire de chaussures larges et confortables.'},
+{direction:'hy-fr',prompt:'Արտասահմանյան կոշիկներ են վաճառում։',solution:'On vend des chaussures étrangères.'},
+{direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում կոշիկների բաժինը։',solution:'Où se trouve le rayon des chaussures ?'}
+]},
+{id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401],grammar:[400,401],exercises:[401]},dialogue:[
+['','Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։','Vartan, aïd dou és? Haziv tjanatchétsi','Vartan, c’est toi ? Je t’ai à peine reconnu.'],
+['','Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։','Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar','Hakop ! Tu n’as absolument pas changé. Comme je suis heureux que nous nous soyons rencontrés !']
+],sourceNotes:[
+{number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
+{number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'}
+],exercises:[]}
 ];
