@@ -1276,4 +1276,36 @@ exercises:[
  ],
  exercises:[]
 }
+
+,
+{
+ id:'pt-les-43',sourceLessonNumber:43,level:'A1',title:'Que signifie ce mot ?',sourceTitle:'O que significa esta palavra?',subtitle:'Demander le sens des mots et apprendre le vocabulaire',
+ sourcePages:{dialogue:[183,184,185],grammar:[185],exercises:[185]},
+ dialogue:[
+  ['','O que estás a fazer?','','Qu’est-ce que tu fais ?'],
+  ['','Estou a tentar compreender este texto sobre o corpo humano em português.','','J’essaie de comprendre ce texte sur le corps humain en portugais.'],
+  ['','Precisas de ajuda?','','As-tu besoin d’aide ?'],
+  ['','Sim, preciso muitíssimo de ajuda. A cada texto tem três palavras difíceis de compreender e estou cansada de tanto consultar o dicionário.','','Oui, j’ai énormément besoin d’aide. Dans chaque texte, il y a trois mots difficiles à comprendre et je suis fatiguée de consulter le dictionnaire sans arrêt.'],
+  ['','Que palavras não conheces?','','Quels mots ne connais-tu pas ?'],
+  ['','Por exemplo, qual é o significado de “coração”?','','Par exemple, quelle est la signification de « cœur » ?'],
+  ['','Quer dizer “heart”.','','Cela veut dire « heart ».'],
+  ['','E como se traduz “pulmões”?','','Et comment traduit-on « poumons » ?'],
+  ['','Em inglês diz-se “lungs”. Mas nunca aprendi o vocabulário do corpo humano em português.','','En anglais, on dit « lungs ». Mais je n’ai jamais appris le vocabulaire du corps humain en portugais.'],
+  ['','Sim, aprendi as palavras básicas: “cara”, “mão”, “braço”, “pé”, “perna”.','','Oui, j’ai appris les mots de base : « visage », « main », « bras », « pied », « jambe ».'],
+  ['','Ah, compreendo. Agora podes procurar na internet uma imagem com legendas em português, imprimir e pôr na parede.','','Ah, je comprends. Maintenant, tu peux chercher sur Internet une image légendée en portugais, l’imprimer et l’accrocher au mur.'],
+  ['','Há muitas imagens boas e assim podes ir vendo e memorizando o vocabulário.','','Il y a beaucoup de bonnes images et ainsi tu peux continuer à regarder et à mémoriser le vocabulaire.']
+ ],
+ sourceNotes:[
+  {number:1,text:'Muitíssimo est le superlatif absolu de muito (« très, beaucoup ») : preciso muitíssimo de ajuda (« j’ai énormément besoin d’aide »).'},
+  {number:2,text:'Palavras difíceis signifie « mots difficiles ». Difícil devient difíceis au pluriel.'},
+  {number:3,text:'Precisar de + nom ou infinitif signifie « avoir besoin de » : precisas de ajuda (« as-tu besoin d’aide ? »), preciso de estudar (« j’ai besoin d’étudier »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Como se diz “coração” em francês?',solution:'Comment dit-on « cœur » en français ?'},
+  {direction:'pt-fr',prompt:'Durante a semana vou memorizando o vocabulário do corpo humano.',solution:'Pendant la semaine, je mémorise peu à peu le vocabulaire du corps humain.'},
+  {direction:'pt-fr',prompt:'Encontrei esta imagem com legendas na internet.',solution:'J’ai trouvé cette image avec des légendes sur Internet.'},
+  {direction:'pt-fr',prompt:'Qual é o significado de “mão”?',solution:'Quelle est la signification de « main » ?'},
+  {direction:'pt-fr',prompt:'Os teus textos têm muitas palavras difíceis.',solution:'Tes textes contiennent beaucoup de mots difficiles.'}
+ ]
+}
 ];
