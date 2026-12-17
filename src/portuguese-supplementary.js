@@ -731,4 +731,69 @@ exercises:[
 {direction:'fr-pt',prompt:'Eu não tenho relógio.',translation:'Je n’ai pas de montre.',solution:'Eu não tenho relógio.'},
 {direction:'fr-pt',prompt:'São oito e um quarto.',translation:'Il est huit heures et quart.',solution:'São oito e um quarto.'},
 {direction:'fr-pt',prompt:'Procuro um lugar para estacionar.',translation:'Je cherche une place pour garer la voiture.',solution:'Procuro um lugar para estacionar.'}]}
+
+,
+{id:'pt-les-21-revision',sourceLessonNumber:21,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Expressions temporelles, heures, jours de la semaine et imparfait',
+sourcePages:{grammar:[83,84,85,86,87,88,89,90]},dialogue:[],
+sourceNotes:[
+{number:1,text:'Pour situer une action dans la journée, on emploie de madrugada (« à l’aube, au milieu de la nuit »), de manhã (« le matin »), ao meio-dia (« à midi »), à tarde (« l’après-midi »), à noite (« le soir, la nuit ») et à meia-noite (« à minuit »).'},
+{number:2,text:'Pour indiquer l’heure, on utilise ser : É meio-dia (« il est midi »), É meia-noite (« il est minuit »), São duas e quinze (« il est deux heures quinze »), São oito e um quarto (« il est huit heures et quart »).'},
+{number:3,text:'Les prépositions temporelles varient : de manhã (« le matin »), à tarde (« l’après-midi »), à noite (« le soir »), ao meio-dia (« à midi »), à meia-noite (« à minuit »).'},
+{number:4,text:'Les jours de la semaine : segunda-feira (lundi), terça-feira (mardi), quarta-feira (mercredi), quinta-feira (jeudi), sexta-feira (vendredi), sábado (samedi), domingo (dimanche). Os dias úteis désigne les jours ouvrables ; o fim de semana, le week-end.'},
+{number:5,text:'Pour situer une action dans le temps, on emploie notamment hoje (« aujourd’hui »), amanhã (« demain »), antigamente (« autrefois »), ainda (« encore »), já (« déjà »), depois (« ensuite »), desde (« depuis ») et durante (« pendant »).'},
+{number:6,text:'Le portugais européen exprime souvent une action en cours avec estar a + infinitif : Estou a pensar (« je suis en train de penser »), está a atrasar (« est en train de retarder »).'},
+{number:7,text:'L’imparfait de l’indicatif se forme avec les terminaisons -ava pour les verbes en -ar : chegava, chegavas, chegava, chegávamos, chegavam ; et -ia pour les verbes en -er/-ir : parecia, partia, etc.'},
+{number:8,text:'Les imparfaits irréguliers les plus fréquents sont ser → era, eras, era, éramos, eram et ter → tinha, tinhas, tinha, tínhamos, tinham.'},
+{number:9,text:'Les nombres ordinaux jusqu’à 39 : primeiro/a, segundo/a, terceiro/a, quarto/a, quinto/a, sexto/a, sétimo/a, oitavo/a, nono/a, décimo/a, décimo primeiro/a, décimo segundo/a, décimo terceiro/a, décimo quarto/a, décimo quinto/a, décimo sexto/a, décimo sétimo/a, décimo oitavo/a, décimo nono/a, vigésimo/a, vigésimo primeiro/a… trigésimo nono/a. Ils s’accordent en genre et en nombre.'},
+{number:10,text:'Les fractions se forment souvent avec meio/meia (« moitié »), um terço (« un tiers »), um quarto (« un quart »), um quinto (« un cinquième »), um sexto (« un sixième »), um sétimo (« un septième »), um oitavo (« un huitième »), um nono (« un neuvième »), um décimo (« un dixième »).'},
+{number:11,text:'Après une préposition, les pronoms personnels prennent des formes toniques : para mim, para ti, para ele/ela, para nós, para vocês, para eles/elas ; comigo, contigo, consigo, connosco, convosco.'}
+],
+exercises:[]},
+{id:'pt-les-21-revision-dialogue',sourceLessonNumber:21,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Acheter un billet d’avion pour les Açores',
+sourcePages:{dialogue:[91]},dialogue:[
+['','O que estás a fazer?','','Qu’est-ce que tu fais ?'],
+['','Estou a comprar uma viagem para Ponta Delgada.','','Je suis en train d’acheter un billet pour Ponta Delgada.'],
+['','Vou trabalhar nos Açores.','','Je vais travailler aux Açores.'],
+['','E quando é que vais?','','Et quand pars-tu ?'],
+['','Ainda não sei. Preciso de comprar uma viagem, mas estão todas muito caras.','','Je ne sais pas encore. Je dois acheter un billet, mais ils sont tous très chers.'],
+['','Se queres, posso ajudar-te a procurar. Olha, tens aqui uma viagem barata.','','Si tu veux, je peux t’aider à chercher. Regarde, voici un billet bon marché.'],
+['','Quais são as datas e as horas?','','Quelles sont les dates et les heures ?'],
+['','O avião parte de Lisboa este sábado às seis da manhã e chega a Ponta Delgada às sete e vinte e cinco.','','L’avion part de Lisbonne ce samedi à six heures du matin et arrive à Ponta Delgada à sept heures vingt-cinq.'],
+['','Gosto desta viagem e é barata. Vou comprá-la.','','J’aime bien ce voyage et il est bon marché. Je vais l’acheter.']
+],
+sourceNotes:[],exercises:[]},
+{id:'pt-les-22',sourceLessonNumber:22,level:'A1',title:'Les enfants et les choses sucrées',sourceTitle:'As crianças e as coisas doces',subtitle:'Parler des friandises et des conséquences du sucre',
+sourcePages:{dialogue:[92,93,94],grammar:[92,93,94],exercises:[93,94]},
+dialogue:[
+['','Avó, olha estes chocolates! São deliciosos!','','Grand-mère, regarde ces chocolats ! Ils sont délicieux !'],
+['','Está bem. Podemos comprar um.','','D’accord. Nous pouvons en acheter un.'],
+['','Olha! Estes são os sumos que eu queria levar. E também gosto muito daqueles bolos.','','Regarde ! Ce sont les jus de fruits que je voulais prendre. Et j’aime aussi beaucoup ces gâteaux.'],
+['','Não queres mais nada, meu netinho?','','Tu ne veux rien d’autre, mon petit-fils ?'],
+['','Também queria levar uns gelados.','','Je voudrais aussi prendre des glaces.'],
+['','Ó João! Tu queres somente coisas doces!','','Oh João ! Tu ne veux que des sucreries !'],
+['','Com tanto açúcar, vais ficar com problemas nos dentes!','','Avec autant de sucre, tu vas avoir des problèmes de dents !'],
+['','Depois tens de ir ao dentista.','','Ensuite, tu devras aller chez le dentiste.'],
+['','Ele tem lá uma máquina que faz muito barulho e faz doer…','','Il a là-bas une machine qui fait beaucoup de bruit et qui fait mal…'],
+['','Ai! Então só quero levar fruta…','','Aïe ! Alors je veux seulement prendre des fruits…']
+],
+sourceNotes:[
+{number:1,text:'Este/esta/estes/estas désigne ce qui est proche du locuteur ; esse/essa/esses/essas ce qui est proche de l’interlocuteur ; aquele/aquela/aqueles/aquelas ce qui est éloigné.'},
+{number:2,text:'Les diminutifs portugais se forment souvent avec -inho/-inha : neto → netinho (« petit-fils chéri »), bolo → bolinho. Ils expriment la petite taille ou l’affection.'},
+{number:3,text:'Doce signifie « sucré » comme adjectif et « friandise, douceur » comme nom. Coisas doces signifie « choses sucrées ».'},
+{number:4,text:'Tanto/tanta/tantos/tantas s’accorde avec le nom : tanto açúcar (« autant de sucre »), tantas coisas (« tant de choses »).'},
+{number:5,text:'Dentista, motorista et artista sont des noms de profession terminés par -ista ; la forme ne change pas selon le genre : o dentista, a dentista.'},
+{number:6,text:'Fazer + infinitif peut exprimer une conséquence : a máquina faz doer (« la machine fait mal, provoque une douleur »).'}
+],
+exercises:[
+{direction:'pt-fr',prompt:'Estas coisas doces são deliciosas.',solution:'Ces choses sucrées sont délicieuses.'},
+{direction:'pt-fr',prompt:'Prefiro um bom gelado.',solution:'Je préfère une bonne glace.'},
+{direction:'pt-fr',prompt:'Vamos levar aqueles sumos.',solution:'Nous allons prendre ces jus de fruits-là.'},
+{direction:'pt-fr',prompt:'Ela está com problemas nos dentes.',solution:'Elle a des problèmes aux dents.'},
+{direction:'pt-fr',prompt:'A minha neta era dentista.',solution:'Ma petite-fille était dentiste.'},
+{direction:'fr-pt',prompt:'Estes chocolates … deliciosos.',translation:'Ces chocolats ont l’air délicieux.',solution:'Estes chocolates parecem deliciosos.'},
+{direction:'fr-pt',prompt:'Eles … comprar bolos.',translation:'Ils voulaient acheter des gâteaux.',solution:'Eles queriam comprar bolos.'},
+{direction:'fr-pt',prompt:'A avó … cabelos brancos.',translation:'La grand-mère a des cheveux blancs.',solution:'A avó tem cabelos brancos.'},
+{direction:'fr-pt',prompt:'Podes … uma pizza.',translation:'Tu peux apporter une pizza.',solution:'Podes trazer uma pizza.'},
+{direction:'fr-pt',prompt:'Elas … a comprar um vestido novo.',translation:'Elles sont en train d’acheter une nouvelle robe.',solution:'Elas estão a comprar um vestido novo.'}
+]}
 ];
