@@ -443,4 +443,69 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Θα κάνουμε μια … στην Πάτρα.',translation:'Nous ferons une escale à Patras.',solution:'Θα κάνουμε μια στάση στην Πάτρα.'}
   ]
  }
+
+,
+ {
+  id:'el-les-21-revision',sourceLessonNumber:21,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Déclinaisons, adjectifs, pronoms et aspects verbaux',
+  sourcePages:{grammar:[67,68,69,70,71,72]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les noms grecs se répartissent en familles de déclinaison. Les masculins se terminent fréquemment par -ος ou -ας, les féminins par -η ou -α, et les neutres par -ο ou -ι. Les terminaisons varient selon le cas et le nombre.'},
+   {number:2,text:'Les articles définis et les noms se déclinent au nominatif, à l’accusatif et au génitif. Il faut apprendre ensemble le genre du nom, son article et ses principales terminaisons.'},
+   {number:3,text:'Les adjectifs s’accordent avec le nom en genre, en nombre et en cas. Les modèles courants comprennent les terminaisons masculines -ος, féminines -η ou -α et neutres -ο.'},
+   {number:4,text:'Κάποιος, κάποια, κάποιο signifie « quelqu’un, quelque, un certain » et se décline comme un adjectif. Πόσος, πόση, πόσο signifie « combien de » et s’accorde avec le nom.'},
+   {number:5,text:'Le grec distingue notamment le thème du présent (action continue, habituelle ou répétée) et le thème de l’aoriste (action envisagée comme ponctuelle ou globale). Cette opposition d’aspect se retrouve dans plusieurs modes et temps.'},
+   {number:6,text:'Le futur se forme avec θα suivi d’un verbe au présent ou à l’aoriste selon l’aspect voulu. Le subjonctif se construit avec να et le thème verbal correspondant ; le grec moderne n’emploie pas d’infinitif.'},
+   {number:7,text:'Les verbes peuvent être à la voix active ou à la voix médio-passive. Les terminaisons de la voix médio-passive ne correspondent pas toujours à un passif français : elles peuvent aussi exprimer un état ou une action qui concerne le sujet.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'el-les-21-revision-dialogue',sourceLessonNumber:21,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Prendre le bus pour le Pirée et parler des langues',
+  sourcePages:{dialogue:[71,72]},dialogue:[
+   ['','Ποιο λεωφορείο πάει προς Πειραιά;','Pio leoforío pái pros Pireá?','Quel bus va au Pirée ?'],
+   ['','Εκείνο το λεωφορείο. Αλλά γρήγορα, φεύγει!','Ekíno to leoforío. Allá grígora, févgi!','Ce bus-là. Mais vite, il part !'],
+   ['','Ευχαριστούμε.','Efcharistoúme.','Merci.'],
+   ['','Γεια σας, δύο εισιτήρια για τον Πειραιά, παρακαλώ.','Yia sas, dhío isitíria ya ton Pireá, parakaló.','Bonjour, deux billets pour le Pirée, s’il vous plaît.'],
+   ['','Ορίστε.','Oríste.','Voilà.'],
+   ['','Έχει θέσεις κοντά στο παράθυρο.','Échi thésis kondá sto paráthyro.','Il y a des places près de la fenêtre.'],
+   ['','Κανείς δεν κάθεται στις πίσω θέσεις, πάντα…','Kanís dhen káth ete stis píso thésis, pánda…','Personne ne s’assoit aux places du fond, toujours…'],
+   ['','Τι γλώσσα μιλάνε αυτοί οι επιβάτες;','Ti glóssa miláne aftí i epivátes?','Quelle langue parlent ces passagers ?'],
+   ['','Ιταλικά.','Italiká.','Italien.'],
+   ['','Μιλάς και ιταλικά;','Milás ke italiká?','Tu parles aussi italien ?'],
+   ['','Αφού η κοπέλα μου είναι Ιταλίδα…','Afoú i kopéla mou íne Italídha…','Puisque ma petite amie est italienne…']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'el-les-22',sourceLessonNumber:22,level:'A1',title:'Les îles de la mer Égée',sourceTitle:'Τα νησιά του Αιγαίου',subtitle:'Décrire un itinéraire maritime entre les îles',
+  sourcePages:{dialogue:[73,74,75,76],grammar:[73,74,75,76],exercises:[75,76]},
+  dialogue:[
+   ['','Η Καλόνησος βρίσκεται κοντά στην τουρκική ακτή.','I Kalónisos vrískete kondá stin tourkikí aktí.','Kalonissos se trouve près de la côte turque.'],
+   ['','Το φέρι μποτ περνά πρώτα μπροστά από το Σούνιο.','To féribót pern á próta brostá apó to Soúnio.','Le ferry passe d’abord devant le cap Sounion.'],
+   ['','Έπειτα περνά ανάμεσα από την Εύβοια και την Άνδρο','Épeta pern á anámesa apó tin Évia ke tin Ándro','Ensuite, il passe entre l’Eubée et Andros'],
+   ['','και συνεχίζει προς τη Χίο.','ke sinechízi pros ti Chío.','et continue vers Chios.'],
+   ['','Μετά από τη στάση στη Χίο, το φέρι πηγαίνει στην Καλόνησο.','Metá apó ti stá si sti Chío, to féri piyéni stin Kalóniso.','Après l’escale à Chios, le ferry va à Kalonissos.'],
+   ['','Η πρωτεύουσα της Καλόνησου ονομάζεται Λιμένας.','I protévousa tis Kalónisou onom ázete Liménas.','La capitale de Kalonissos s’appelle Liménas.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Βρίσκεται (« se trouve, est situé ») est une forme de βρίσκομαι, verbe à la voix médio-passive.'},
+   {number:2,text:'Το φέρι μποτ est un emprunt à l’anglais ferry-boat. Il désigne un bateau qui transporte des passagers et des véhicules.'},
+   {number:3,text:'Πρώτα signifie « d’abord » ; έπειτα (« ensuite ») et μετά (« après ») organisent la chronologie d’un itinéraire.'},
+   {number:4,text:'Μπροστά από signifie « devant » ; ανάμεσα από (« entre ») ; προς (« vers »). Ces expressions indiquent la position ou la direction.'},
+   {number:5,text:'Συνεχίζω signifie « continuer ». Au présent, la troisième personne du singulier est συνεχίζει.'},
+   {number:6,text:'Ονομάζεται signifie « s’appelle » ; il s’agit d’une forme médio-passive de ονομάζω (« nommer »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ο Λιμένας είναι η πρωτεύουσα της Καλόνησου.',solution:'Liménas est la capitale de Kalonissos.'},
+   {direction:'el-fr',prompt:'Πώς ονομάζεται αυτό το νησί;',solution:'Comment s’appelle cette île ?'},
+   {direction:'el-fr',prompt:'Ταξιδεύουν με το πλοίο από την Άνδρο στη Χίο.',solution:'Ils voyagent en bateau d’Andros à Chios.'},
+   {direction:'el-fr',prompt:'Από το κατάστρωμα βλέπουμε την τουρκική ακτή.',solution:'Du pont, nous voyons la côte turque.'},
+   {direction:'el-fr',prompt:'Το πλοίο μας περνά μπροστά από τις τουρκικές ακτές.',solution:'Notre bateau passe devant les côtes turques.'},
+   {direction:'fr-el',prompt:'Το πλοίο … … προς τη Χίο.',translation:'Le bateau va continuer vers Chios.',solution:'Το πλοίο θα συνεχίσει προς τη Χίο.'},
+   {direction:'fr-el',prompt:'… να κλείσεις … θέσεις;',translation:'Tu veux réserver des places ?',solution:'Θέλεις να κλείσεις τις θέσεις;'},
+   {direction:'fr-el',prompt:'Όχι, δεν … να … … τώρα.',translation:'Non, je ne veux pas réserver de places maintenant.',solution:'Όχι, δεν θέλω να κλείσω θέσεις τώρα.'},
+   {direction:'fr-el',prompt:'Δεν … … κανείς.',translation:'Personne ne viendra.',solution:'Δεν θα έρθει κανείς.'},
+   {direction:'fr-el',prompt:'… … περιμένει στο μπαρ.',translation:'Quelqu’un attend au bar.',solution:'Κάποιος σε περιμένει στο μπαρ.'}
+  ]
+ }
 ];
