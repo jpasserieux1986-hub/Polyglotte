@@ -489,4 +489,42 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… ist nicht weit, dort … wir … .',translation:'La station-service n’est pas loin, nous y trouverons quelque chose à manger.',solution:'Die Tankstelle ist nicht weit, dort finden wir etwas zu essen.'}
   ]
  }
+
+,
+ {
+  id:'de-les-20',sourceLessonNumber:20,level:'A1',title:'À la gare',sourceTitle:'Am Bahnhof',subtitle:'Parler d’une correspondance et se retrouver à la gare',
+  sourcePages:{dialogue:[85,87,88],grammar:[85,86,87,88],exercises:[87,88,89,90]},
+  dialogue:[
+   ['','Hallo Gabi! Ich bin am Bahnhof in Köln.','','Salut, Gabi ! Je suis à la gare, à Cologne.'],
+   ['','Ich habe den Anschluss nach Hamburg verpasst.','','J’ai manqué la correspondance pour Hambourg.'],
+   ['','Oh, das ist schade! Welchen Zug nimmst du denn jetzt?','','Oh, c’est dommage ! Quel train prends-tu donc maintenant ?'],
+   ['','Ich nehme den ICE um fünf vor sechs.','','Je prends l’ICE à six heures moins cinq.'],
+   ['','Kommst du mich abholen?','','Tu viens me chercher ?'],
+   ['','Natürlich hole ich dich ab.','','Bien sûr, je viendrai te chercher.'],
+   ['','Um wie viel Uhr kommt dein Zug genau an?','','À quelle heure arrive ton train exactement ?'],
+   ['','Ich glaube um zwanzig nach zehn.','','Je crois qu’il arrive à vingt-deux heures dix.'],
+   ['','Prima! Ich freue mich.','','Super ! Je suis ravi.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Der Bahnhof (« la gare ») est un mot composé de die Bahn (« le train, la voie ») et der Hof (« la cour »). Am est la contraction de an dem (« à la » dans cette expression).'},
+   {number:2,text:'Verpasst (« manqué, raté ») est le participe passé de verpassen. Dans le parfait, le participe passé se place à la fin de la phrase.'},
+   {number:3,text:'L’interrogatif welcher (« quel ? ») se décline comme l’article défini der, die, das. À l’accusatif masculin, il prend la terminaison -en : Welchen Zug nimmst du? (« Quel train prends-tu ? »).'},
+   {number:4,text:'L’heure peut s’exprimer avec nach (« après ») et vor (« avant ») dans la langue courante : Es ist zehn nach acht (« Il est huit heures dix ») ; Es ist zwanzig vor sieben (« Il est sept heures moins vingt »). Pour une heure précise, on emploie aussi um : um fünf vor sechs (« à six heures moins cinq »).'},
+   {number:5,text:'ICE est l’abréviation de Intercity Express, le train à grande vitesse allemand.'},
+   {number:6,text:'Abholen signifie « aller chercher, venir chercher ». C’est un verbe à particule séparable : Sie holt Thomas am Bahnhof ab (« Elle vient chercher Thomas à la gare »). Le complément d’objet se met à l’accusatif : Holen Sie mich ab? (« Venez-vous me chercher ? »).'},
+   {number:7,text:'Sich freuen (« se réjouir, être content ») est un verbe pronominal : ich freue mich (« je me réjouis »), du freust dich, er/sie/es freut sich. Le pronom réfléchi se décline selon la personne.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Peter kommt um zwanzig nach fünf in Köln an.',solution:'Peter arrive à Cologne à cinq heures vingt.'},
+   {direction:'de-fr',prompt:'Nehmen Sie den ICE um achtzehn Uhr fünf?',solution:'Prenez-vous l’ICE à dix-huit heures cinq ?'},
+   {direction:'de-fr',prompt:'Um wie viel Uhr kommt der nächste Zug aus Hamburg an?',solution:'À quelle heure arrive le prochain train de Hambourg ?'},
+   {direction:'de-fr',prompt:'Warten Sie am Bahnhof, ich hole Sie ab.',solution:'Attendez à la gare, je viendrai vous chercher.'},
+   {direction:'de-fr',prompt:'Ich komme um sechzehn Uhr in Hannover an.',solution:'J’arrive à Hanovre à seize heures.'},
+   {direction:'fr-de',prompt:'Um wie viel Uhr … du mich …?',translation:'À quelle heure viendras-tu me chercher ?',solution:'Um wie viel Uhr kommst du mich abholen?'},
+   {direction:'fr-de',prompt:'Ich glaube, es gibt zwei Züge … Bonn. … Zug nimmst du?',translation:'Je crois qu’il y a deux trains pour Bonn. Lequel prends-tu ?',solution:'Ich glaube, es gibt zwei Züge nach Bonn. Welchen Zug nimmst du?'},
+   {direction:'fr-de',prompt:'Schade, der ICE … … … fährt heute nicht … .',translation:'Dommage, l’ICE de sept heures quatre ne part pas aujourd’hui.',solution:'Schade, der ICE um sieben Uhr vier fährt heute nicht ab.'},
+   {direction:'fr-de',prompt:'Sie hat … …, sie kommt eine Stunde später … .',translation:'Elle a manqué la correspondance, elle arrive une heure plus tard.',solution:'Sie hat den Anschluss verpasst, sie kommt eine Stunde später an.'},
+   {direction:'fr-de',prompt:'Natürlich … wir dich … .',translation:'Bien sûr, nous viendrons te chercher à la gare.',solution:'Natürlich holen wir dich am Bahnhof ab.'}
+  ]
+ }
 ];
