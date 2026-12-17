@@ -194,38 +194,6 @@ export const portugueseSupplementaryLessons = [
 
 ,
  {
-   {
-  id:'pt-les-4',sourceLessonNumber:4,level:'A1',title:'La petite Inês',sourceTitle:'A pequena Inês',subtitle:'Présenter un enfant et décrire sa timidité',
-  sourcePages:{dialogue:[11,12],grammar:[11,12],exercises:[11,12]},
-  dialogue:[
-   ['','Olá, Joana!','','Salut, Joana !'],
-   ['','Bom dia, Senhor Gomes! Como está?','','Bonjour, monsieur Gomes ! Comment allez-vous ?'],
-   ['','Bem, obrigado. Quem é esta menina pequena?','','Bien, merci. Qui est cette petite fille ?'],
-   ['','É a minha filha Inês.','','C’est ma fille Inês.'],
-   ['','Inês, és muito bonita!','','Inês, tu es très jolie !'],
-   ['','Agora não abre a boca. Está muito envergonhada.','','Maintenant, elle n’ouvre plus la bouche. Elle est très timide.']
-  ],
-  sourceNotes:[
-   {number:1,text:'Gomes est un nom de famille portugais relativement fréquent.'},
-   {number:2,text:'Está est la troisième personne du singulier du verbe estar (« être »). En portugais, le vouvoiement avec o senhor ou a senhora se construit également à la troisième personne.'},
-   {number:3,text:'Envergonhada (« timide, gênée ») est un adjectif au féminin singulier, accordé avec Inês. Au masculin, on emploie envergonhado.'},
-   {number:4,text:'A minha filha signifie « ma fille ». L’article défini est généralement conservé devant le possessif en portugais européen : a minha, o meu, as minhas, os meus.'},
-   {number:5,text:'Não se place avant le verbe pour former la négation : não abre (« elle n’ouvre pas »).'}
-  ],
-  exercises:[
-   {direction:'pt-fr',prompt:'Bom dia, como está?',solution:'Bonjour, comment allez-vous ?'},
-   {direction:'pt-fr',prompt:'Quem é esta menina?',solution:'Qui est cette petite fille ?'},
-   {direction:'pt-fr',prompt:'És muito bonita.',solution:'Tu es très jolie.'},
-   {direction:'pt-fr',prompt:'A minha filha está muito envergonhada.',solution:'Ma fille est très timide.'},
-   {direction:'pt-fr',prompt:'Agora a menina não abre a boca.',solution:'Maintenant, la petite fille n’ouvre plus la bouche.'},
-   {direction:'fr-pt',prompt:'Como …, … Gomes?',translation:'Comment allez-vous, monsieur Gomes ?',solution:'Como está, Senhor Gomes?'},
-   {direction:'fr-pt',prompt:'É … … .',translation:'C’est ma fille.',solution:'É a minha filha.'},
-   {direction:'fr-pt',prompt:'O João … envergonhado.',translation:'João est timide.',solution:'O João está envergonhado.'},
-   {direction:'fr-pt',prompt:'Quem é … …?',translation:'Qui est le garçon ?',solution:'Quem é o rapaz?'},
-   {direction:'fr-pt',prompt:'… é … .',translation:'Elle est petite.',solution:'Ela é pequena.'}
-  ]
- },
- {
  id:'pt-les-5',sourceLessonNumber:5,level:'A1',title:'Au travail',sourceTitle:'No trabalho',subtitle:'Parler des langues que l’on connaît',
   sourcePages:{dialogue:[15,16],grammar:[15,16],exercises:[15,16]},
   dialogue:[
