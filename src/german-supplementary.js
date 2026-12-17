@@ -993,4 +993,71 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Wer den Kölner Dom … …, muss hier … .',translation:'Celui qui veut visiter la cathédrale de Cologne doit descendre ici.',solution:'Wer den Kölner Dom besichtigen will, muss hier aussteigen.'}
   ]
  }
+
+,
+ {
+  id:'de-les-34',sourceLessonNumber:34,level:'A1',title:'Ce qu’on a le droit et ce qu’on n’a pas le droit de faire',sourceTitle:'Was man darf und was man nicht darf',subtitle:'Exprimer les permissions et les interdictions',
+  sourcePages:{dialogue:[157,158,159,160],grammar:[157,158,159,160],exercises:[159,160]},
+  dialogue:[
+   ['','Man darf nicht bei Rot die Straße überqueren.','','On n’a pas le droit de traverser la rue au feu rouge.'],
+   ['','Man darf nicht betrunken Fahrrad fahren.','','On n’a pas le droit de faire du vélo en état d’ivresse.'],
+   ['','Man darf nicht sagen, dass jemand verrückt ist.','','On n’a pas le droit de dire que quelqu’un est fou.'],
+   ['','Aber man darf in Shorts spazieren gehen,','','Mais on a le droit de se promener en short,'],
+   ['','und man kann Sandalen mit Socken tragen!','','et on peut porter des sandales avec des chaussettes !'],
+   ['','Eigentlich darf man alles machen, was die anderen nicht stört.','','En fait, on peut faire tout ce qui ne gêne pas les autres.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Was peut être un pronom interrogatif (« quoi ? ») ou un pronom relatif (« ce que »). Dans Man darf alles machen, was die anderen nicht stört (« On peut faire tout ce qui ne gêne pas les autres »), il introduit une proposition relative.'},
+   {number:2,text:'Bei Rot signifie « au feu rouge ». Rot est ici un adjectif substantivé et prend donc une majuscule.'},
+   {number:3,text:'Fahrrad fahren signifie « faire du vélo ». Bet runken (« ivre ») est un adjectif ; on dit betrunken Fahrrad fahren (« faire du vélo en état d’ivresse »).'},
+   {number:4,text:'Dans une proposition subordonnée introduite par dass (« que »), le verbe conjugué se place à la fin : Man darf nicht sagen, dass jemand verrückt ist (« On n’a pas le droit de dire que quelqu’un est fou »).'},
+   {number:5,text:'Alles (« tout »), nichts (« rien »), etwas (« quelque chose ») et was peuvent introduire une proposition relative. Le verbe conjugué se place alors à la fin de la proposition.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Ihr dürft alles machen, was ihr wollt, Kinder.',solution:'Vous pouvez faire tout ce que vous voulez, les enfants.'},
+   {direction:'de-fr',prompt:'Es ist verboten, die Straße bei Rot zu überqueren.',solution:'Il est interdit de traverser la rue au feu rouge.'},
+   {direction:'de-fr',prompt:'Thomas hat weder Zeit noch Lust, Rad zu fahren.',solution:'Thomas n’a ni le temps ni l’envie de faire du vélo.'},
+   {direction:'de-fr',prompt:'Man darf die anderen nicht stören.',solution:'On n’a pas le droit de gêner les autres.'},
+   {direction:'de-fr',prompt:'Hallo, ist hier jemand?',solution:'Allô, y a-t-il quelqu’un ici ?'},
+   {direction:'fr-de',prompt:'Tragen Sie … …?',translation:'Portez-vous des sandales avec des chaussettes ?',solution:'Tragen Sie Sandalen mit Socken?'},
+   {direction:'fr-de',prompt:'… darfst du das nicht …, das ist … nach zehn Uhr.',translation:'Tu n’as pas le droit de le faire, ce n’est pas permis après dix heures.',solution:'Du darfst das nicht machen, das ist verboten nach zehn Uhr.'},
+   {direction:'fr-de',prompt:'Sagen Sie doch …, … stört mich … .',translation:'Mais dites ce que vous voulez, cela ne me gêne pas.',solution:'Sagen Sie doch, was Sie wollen, das stört mich nicht.'},
+   {direction:'fr-de',prompt:'Er ist … und … Fahrrad, das ist …!',translation:'Il est ivre et il fait du vélo, c’est interdit !',solution:'Er ist betrunken und fährt Fahrrad, das ist verboten!'},
+   {direction:'fr-de',prompt:'Bitte nicht …, … … kein Frühstück.',translation:'Ne pas déranger, s’il vous plaît, je ne veux pas de petit-déjeuner.',solution:'Bitte nicht stören, ich will kein Frühstück.'}
+  ]
+ },
+ {
+  id:'de-les-35-revision',sourceLessonNumber:35,level:'A1',title:'Révision',sourceTitle:'Wiederholung – Révision',subtitle:'Les verbes modaux, les adjectifs épithètes, les subordonnées et les jours de la semaine',
+  sourcePages:{grammar:[161,162,163,164]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les six verbes modaux sont können (« pouvoir, être capable de »), wollen (« vouloir »), sollen (« devoir, être censé »), müssen (« devoir, être obligé »), dürfen (« avoir le droit ») et mögen (« aimer bien »). Ils ont une conjugaison particulière : la voyelle du radical change souvent au singulier et la première et la troisième personne du singulier ne prennent pas de terminaison.'},
+   {number:2,text:'Müssen exprime une obligation ou une nécessité ; sollen exprime plutôt une obligation venant d’une autre personne ou une consigne. À la forme négative, müssen nicht signifie « ne pas être obligé », tandis que nicht dürfen signifie « ne pas avoir le droit ».'},
+   {number:3,text:'Ich möchte (« je voudrais ») exprime une demande ou un souhait ; ich mag (« j’aime bien ») exprime un goût ou une préférence : Ich mag Schokoladenkuchen (« J’aime le gâteau au chocolat »), Ich möchte Schokoladenkuchen (« Je voudrais du gâteau au chocolat »).'},
+   {number:4,text:'L’adjectif épithète se décline selon le genre, le nombre et le cas du nom. L’adjectif attribut, après sein, reste invariable : Der Hund ist süß (« Le chien est mignon »). Devant le nom, il prend une terminaison : der süße Hund (« le chien mignon »), eine süße Katze (« un chat mignon »).'},
+   {number:5,text:'Dans une proposition subordonnée introduite par une conjonction ou un pronom relatif, le verbe conjugué se place à la fin : Wir wissen, dass Sie Deutsch lernen (« Nous savons que vous apprenez l’allemand ») ; Können Sie uns sagen, warum Sie kein Bier mögen? (« Pouvez-vous nous dire pourquoi vous n’aimez pas la bière ? »).'},
+   {number:6,text:'Les jours de la semaine sont : Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag (ou Sonnabend) et Sonntag. Pour indiquer le jour, on emploie am : am Montag. Pour parler d’une habitude, on ajoute -s : montags (« le lundi / tous les lundis »). Le jour se divise en der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend et die Nacht.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-35-revision-dialogue',sourceLessonNumber:35,level:'A1',title:'Dialogue de révision',sourceTitle:'Ein netter Mann',subtitle:'Parler des chiens, des règles et des interdictions',
+  sourcePages:{dialogue:[165,166]},dialogue:[
+   ['','Sagen Sie mal, ist das Ihr Hund?','','Dites-moi, c’est votre chien ?'],
+   ['','Ja, das ist meiner, warum?','','Oui, c’est le mien, pourquoi ?'],
+   ['','Hunde dürfen nicht in den Dom.','','Les chiens n’ont pas le droit d’entrer dans la cathédrale.'],
+   ['','Aber mein Hund beißt nicht.','','Mais mon chien ne mord pas.'],
+   ['','Das macht keinen Unterschied: verboten ist verboten.','','Ça ne fait aucune différence : interdit, c’est interdit.'],
+   ['','Aber ich komme von weit und möchte den Dom besichtigen.','','Mais je viens de loin et je voudrais visiter la cathédrale.'],
+   ['','Das können Sie auch, aber ohne Ihren Hund.','','Vous le pouvez, mais sans votre chien.'],
+   ['','Sie haben keine Wahl.','','Vous n’avez pas le choix.'],
+   ['','Vielleicht können Sie ihn fünf Minuten nehmen?','','Peut-être pouvez-vous le prendre cinq minutes ?'],
+   ['','Sind Sie verrückt? Ich bin im Dienst!','','Vous êtes fou ? Je suis en service !'],
+   ['','Und er kennt mich nicht.','','Et il ne me connaît pas.'],
+   ['','Das macht nichts, er mag jeden. Danke.','','Ça ne fait rien, il aime tout le monde. Merci.'],
+   ['','Halt, halt, das ist nicht so einfach, warten Sie doch!','','Attendez, halte, ce n’est pas si simple, attendez donc !'],
+   ['','He, Sie da! Sprechen Sie leise!','','Hé, vous là ! Parlez doucement !'],
+   ['','Und Hunde sind hier verboten!','','Et les chiens sont interdits ici !']
+  ],
+  sourceNotes:[],exercises:[]
+ }
 ];
