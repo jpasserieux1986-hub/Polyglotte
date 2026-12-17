@@ -1590,4 +1590,37 @@ exercises:[
  ],
  exercises:[]
 }
+
+,
+{
+ id:'pt-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Comparatifs et superlatifs, futur simple, passé composé, réalisation graduelle, voix passive et expressions temporelles',
+ sourcePages:{grammar:[207,208,209,210,211,212,213,214]},
+ dialogue:[],
+ sourceNotes:[
+  {number:1,text:'Les comparatifs expriment la supériorité (mais… do que), l’égalité (tão… como) ou l’infériorité (menos… do que). Le superlatif relatif se forme notamment avec o/a mais ou o/a menos : o mais caro (« le plus cher »), a menos cara (« la moins chère »).'},
+  {number:2,text:'Le futur simple se forme en ajoutant les terminaisons -ei, -ás, -á, -emos, -ão à l’infinitif : encontrarei, encontrarás, encontrará, encontraremos, encontrarão. Certains verbes ont un radical irrégulier, par exemple fazer → farei, trazer → trarei, dizer → direi.'},
+  {number:3,text:'Le pretérito perfeito composto se forme avec ter au présent + participe passé. Il exprime notamment une action répétée ou qui se prolonge jusqu’au présent : Tenho trabalhado demasiado (« J’ai beaucoup trop travaillé / Je travaille trop depuis quelque temps »).'},
+  {number:4,text:'La réalisation graduelle peut s’exprimer avec estar ou ir + gérondif : vou estudando (« j’étudie progressivement, petit à petit »).'},
+  {number:5,text:'La voix passive se forme avec ser + participe passé : O Ricardo foi promovido (« Ricardo a été promu »). Le participe passé s’accorde avec le sujet de la phrase passive.'},
+  {number:6,text:'Les expressions temporelles permettent de situer précisément une action : quando (« quand »), antes de (« avant de »), depois de (« après »), logo que (« dès que »), enquanto (« pendant que »), até (« jusqu’à »).'}
+ ],
+ exercises:[]
+},
+{
+ id:'pt-les-49-revision-dialogue',sourceLessonNumber:49,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Choisir un hébergement pour un week-end',
+ sourcePages:{dialogue:[213,214]},
+ dialogue:[
+  ['','João, estou a procurar um alojamento local para o próximo fim de semana.','','João, je cherche un hébergement local pour le week-end prochain.'],
+  ['','Qual destes preferes?','','Lequel de ceux-ci préfères-tu ?'],
+  ['','Deixa-me ver.','','Laisse-moi voir.'],
+  ['','Eu gosto deste e desse. Podemos compará-los.','','J’aime celui-ci et celui-là. Nous pouvons les comparer.'],
+  ['','Concordo. São as melhores opções.','','Je suis d’accord. Ce sont les meilleures options.'],
+  ['','O alojamento “Casa do Café” é baratíssimo.','','L’hébergement « Casa do Café » est vraiment très bon marché.'],
+  ['','Mas só tem um quarto e este aqui tem dois quartos e duas casas de banho.','','Mais il n’a qu’une chambre et celui-ci a deux chambres et deux salles de bains.'],
+  ['','Sim. Por isso acho que vale mais reservar esse, o “Vizinho do Museu”.','','Oui. C’est pourquoi je pense qu’il vaut mieux réserver celui-là, le « Vizinho do Museu ».'],
+  ['','Ótimo! Então vou reservar na plataforma.','','Super ! Alors, je vais réserver sur la plateforme.'],
+  ['','O “Vizinho do Museu” para dois adultos e três crianças, por duas noites.','','Le « Vizinho do Museu » pour deux adultes et trois enfants, pour deux nuits.']
+ ],
+ sourceNotes:[],exercises:[]
+}
 ];
