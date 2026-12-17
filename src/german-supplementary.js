@@ -281,4 +281,64 @@ export const germanSupplementaryLessons = [
   {direction:'fr-de',prompt:'… schnell — kommt … gleich.',translation:'Faites vite, le taxi arrive tout de suite.',solution:'Macht schnell — kommt das Taxi gleich.'},
   {direction:'fr-de',prompt:'Iiih, … … denn? … mal!',translation:'Berk, qu’est-ce que c’est que ça ? Faites voir !',solution:'Iiih, was ist das denn? Zeigt mal!'}
  ]}
+
+,
+ {
+  id:'de-les-14',sourceLessonNumber:14,level:'A1',title:'Dialogue de révision',sourceTitle:'Warum bleibt er allein?',subtitle:'Parler de ses projets et de ses activités',
+  sourcePages:{dialogue:[59],grammar:[57,58]},
+  dialogue:[
+   ['','Was machst du denn heute, Thomas?','','Que fais-tu donc aujourd’hui, Thomas ?'],
+   ['','Ich gehe in die Stadt.','','Je vais en ville.'],
+   ['','Gehst du allein?','','Y vas-tu seul ?'],
+   ['','Nein, Julia kommt mit.','','Non, Julia vient avec moi.'],
+   ['','Ihr habt Glück, ihr seid zusammen.','','Vous avez de la chance, vous êtes ensemble.'],
+   ['','Ich bin immer allein. Warum?','','Je suis toujours seul. Pourquoi ?'],
+   ['','Also komm mit!','','Alors viens avec nous !'],
+   ['','Ja, warum nicht?','','Oui, pourquoi pas ?'],
+   ['','Was machen wir denn dort?','','Qu’allons-nous donc faire là-bas ?'],
+   ['','Geschäfte ansehen, ein Bier trinken, oder zwei …','','Regarder les magasins, boire une bière, ou deux…'],
+   ['','Ach, ich habe kein Geld.','','Ah, je n’ai pas d’argent.'],
+   ['','Ich bleibe zu Haus und lerne Deutsch.','','Je reste à la maison et j’apprends l’allemand.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Le tableau de révision reprend au présent les formes de kommen (« venir »), warten (« attendre »), haben (« avoir ») et sein (« être »), en distinguant les personnes du singulier et du pluriel.'},
+   {number:2,text:'Le pronom ihr correspond à la deuxième personne du pluriel familière (« vous » lorsque l’on s’adresse à plusieurs personnes que l’on tutoie). Il se distingue de Sie, pronom de politesse, qui se conjugue comme la troisième personne du pluriel.'},
+   {number:3,text:'Le manuel récapitule les articles définis, indéfinis et négatifs selon le genre (masculin, féminin, neutre) et le nombre. L’article négatif kein varie comme l’article indéfini ein : kein, keine, kein au singulier et keine au pluriel.'},
+   {number:4,text:'La négation allemande se construit notamment avec nicht (« ne… pas ») ou kein (« pas de / aucun »). Kein accompagne un nom précédé d’un article indéfini ou sans article ; nicht nie le verbe ou un autre élément de la phrase.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-15',sourceLessonNumber:15,level:'A1',title:'Excusez-moi, s’il vous plaît, j’ai une question…',sourceTitle:'Entschuldigen Sie bitte, ich habe eine Frage …',subtitle:'Demander son chemin et s’orienter en ville',
+  sourcePages:{dialogue:[59,60,61],grammar:[59,60,61],exercises:[63,64]},
+  dialogue:[
+   ['','Wo ist bitte eine U-Bahn-Station?','','Où est une station de métro, s’il vous plaît ?'],
+   ['','Aber hier gibt es keine U-Bahn, nur eine Straßenbahn.','','Mais ici, il n’y a pas de métro, seulement un tramway.'],
+   ['','Ach so! Wo ist denn dann bitte die Straßenbahnhaltestelle?','','Ah bon ! Où est donc l’arrêt du tramway, s’il vous plaît ?'],
+   ['','Also, da gehen Sie geradeaus und die zweite Straße rechts,','','Alors, allez tout droit et prenez la deuxième rue à droite,'],
+   ['','dann die erste Straße links und dort sehen Sie schon die Haltestelle.','','puis la première rue à gauche et là, vous verrez déjà l’arrêt.'],
+   ['','Vielen Dank für die Auskunft.','','Merci beaucoup pour le renseignement.'],
+   ['','Keine Ursache!','','Il n’y a pas de quoi !']
+  ],
+  sourceNotes:[
+   {number:1,text:'L’impératif de politesse se forme avec le verbe conjugué suivi du pronom Sie : Entschuldigen Sie! (« Excusez-moi ! »), Warten Sie! (« Attendez ! »).'},
+   {number:2,text:'U-Bahn est l’abréviation de Untergrundbahn (« chemin de fer souterrain », métro). Bahn peut désigner le train, la voie ou le chemin de fer. Straßenbahn signifie tramway ; Straße signifie « rue ».'},
+   {number:3,text:'L’expression impersonnelle es gibt signifie « il y a ». Elle utilise la troisième personne du singulier du verbe geben (« donner »), qui est irrégulier : ich gebe, du gibst, er gibt. À la négation, on emploie kein : Hier gibt es keine U-Bahn (« Ici, il n’y a pas de métro »).'},
+   {number:4,text:'En allemand, le sujet et le verbe s’inversent pour former une question. L’inversion apparaît aussi dans une proposition affirmative lorsque le sujet ne commence pas la phrase : Dann gehen Sie geradeaus (« Ensuite, vous allez tout droit »). Le verbe conjugué garde sa deuxième position.'},
+   {number:5,text:'Geradeaus (« tout droit ») est un mot composé de gerade et aus ; les deux éléments conservent leur accent, celui de aus étant dominant.'},
+   {number:6,text:'Links (« à gauche ») et rechts (« à droite ») s’emploient généralement sans préposition en allemand : links die Oper, « à gauche l’opéra » ; rechts sehen Sie das Café, « à droite vous voyez le café ». Les noms composés Straßenbahn-Haltestelle et U-Bahn-Station associent plusieurs noms.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Entschuldigen Sie, wo ist bitte die Oper?',solution:'Excusez-moi, où est l’opéra, s’il vous plaît ?'},
+   {direction:'de-fr',prompt:'Gehen Sie die zweite Straße links.',solution:'Prenez la deuxième rue à gauche.'},
+   {direction:'de-fr',prompt:'Gibt es hier keine U-Bahn?',solution:'N’y a-t-il pas de métro ici ?'},
+   {direction:'de-fr',prompt:'Die Straßenbahnhaltestelle ist gleich rechts.',solution:'L’arrêt du tramway est tout de suite à droite.'},
+   {direction:'de-fr',prompt:'Die U-Bahn-Station ist heute geschlossen.',solution:'La station de métro est fermée aujourd’hui.'},
+   {direction:'fr-de',prompt:'Hier … keine U-Bahn, aber … .',translation:'Il n’y a pas de métro, mais un tramway.',solution:'Hier gibt es keine U-Bahn, aber eine Straßenbahn.'},
+   {direction:'fr-de',prompt:'… hier ein Café?',translation:'Excusez-moi, j’ai une question : y a-t-il un café ici ?',solution:'Entschuldigen Sie, ich habe eine Frage: Gibt es hier ein Café?'},
+   {direction:'fr-de',prompt:'Sie gehen … und dann immer … .',translation:'Vous allez à droite et puis toujours tout droit.',solution:'Sie gehen rechts und dann immer geradeaus.'},
+   {direction:'fr-de',prompt:'Vielen … für … .',translation:'Merci beaucoup pour le renseignement.',solution:'Vielen Dank für die Auskunft.'},
+   {direction:'fr-de',prompt:'… Straße … links, die Oper … rechts.',translation:'La deuxième rue à gauche, l’opéra ensuite à droite.',solution:'Die zweite Straße links, die Oper gleich rechts.'}
+  ]
+}
 ];
