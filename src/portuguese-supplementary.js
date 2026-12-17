@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode portugais européen.
 export const portugueseSupplementaryLessons = [
- {id:'pt-les-2',sourceLessonNumber:2,level:'A1',title:"Açorienne à Lisbonne",subtitle:"Parler de son lieu d’habitation et de ses origines",dialogue:[
+ {id:'pt-les-2',sourceLessonNumber:2,level:'A1',title:"Açorienne à Lisbonne", sourceTitle:"A açoriana em Lisboa",subtitle:"Parler de son lieu d’habitation et de ses origines",dialogue:[
   ['','Moras em Lisboa?','','Habites-tu à Lisbonne ?'],
   ['','Sim, moro, mas não sou de cá.','','Oui, j’y habite, mais je ne suis pas d’ici (originaire d’ici).'],
   ['','De onde és?','','D’où es-tu ?'],
@@ -21,7 +21,7 @@ export const portugueseSupplementaryLessons = [
  ]}
 
 ,
- {id:'pt-les-3',sourceLessonNumber:3,level:'A1',title:'Les employées Ana',subtitle:'Présenter des personnes et accorder les mots',dialogue:[
+ {id:'pt-les-3',sourceLessonNumber:3,level:'A1',title:'Les employées Ana', sourceTitle:"As empregadas Ana",subtitle:'Présenter des personnes et accorder les mots',dialogue:[
   ['','Este é o novo funcionário, o João.','','Voici le nouvel employé, João.'],
   ['','Muito prazer, João. Bem-vindo!','','Enchanté, João. Bienvenue !'],
   ['','Muito obrigado.','','Merci beaucoup (très obligé).'],
@@ -44,7 +44,7 @@ export const portugueseSupplementaryLessons = [
   "id": "pt-les-4",
   "sourceLessonNumber": 4,
   "level": "A1",
-  "title": "La petite Inês",
+  "title": "La petite Inês", sourceTitle:"A pequena Inês",
   "subtitle": "Présenter une enfant et décrire son apparence et son état",
   "sourcePages": {
     "dialogue": [
