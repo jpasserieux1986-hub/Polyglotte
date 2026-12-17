@@ -1480,7 +1480,7 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'In den Bergen hat es die ganze Zeit geregnet.',solution:'À la montagne, il a plu tout le temps.'},
    {direction:'de-fr',prompt:'Diese Woche bin ich nicht rausgegangen.',solution:'Cette semaine, je ne suis pas sorti.'},
    {direction:'fr-de',prompt:'… kann man das … … .',translation:'Malheureusement, on ne peut pas le dire.',solution:'Leider kann man das nicht sagen.'},
-   {direction:'fr-de',prompt:'… sind … im Juni … .',translation:'Ils sont allés à la montagne en juin.',solution:'Sie sind in die Berge im Juni gefahren.'},
+   {direction:'fr-de',prompt:'… sind … im Juni … .',translation:'Ils sont allés à la montagne en juin.',solution:'Sie sind im Juni in die Berge gefahren.'},
    {direction:'fr-de',prompt:'Wo … … die Nacht …? Was … …?',translation:'Où as-tu passé la nuit ? Mais qu’est-ce qui s’est passé ?',solution:'Wo hast du die Nacht verbracht? Was ist passiert?'},
    {direction:'fr-de',prompt:'Kaum … …, sind sie wieder … .',translation:'À peine arrivés à la maison, ils sont repartis.',solution:'Kaum zu Hause angekommen, sind sie wieder gefahren.'},
    {direction:'fr-de',prompt:'… … war das Wetter …, aber in München … es nur … .',translation:'À la montagne, le temps était magnifique, mais à Munich, il n’a fait que pleuvoir.',solution:'In den Bergen war das Wetter herrlich, aber in München hat es nur geregnet.'}
