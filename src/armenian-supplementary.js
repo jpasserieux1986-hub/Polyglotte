@@ -204,14 +204,19 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Հաճույքով։',solution:'Avec plaisir.'},
 {direction:'hy-fr',prompt:'Շատ գեղեցիկ անուն է։',solution:'C’est un très joli nom.'},
 {direction:'hy-fr',prompt:'Արամը և Շուշանը ուրախ են։',solution:'Aram et Chouchan sont heureux.'},
-{direction:'hy-fr',prompt:'Ծանոթանանք։',solution:'Faisons connaissance.'}
+{direction:'hy-fr',prompt:'Ծանոթանանք։',solution:'Faisons connaissance.'},
+{direction:'fr-hy',prompt:'… Արամ է։',translation:'Mon nom est Aram.',solution:'Անունս Արամ է։'},
+{direction:'fr-hy',prompt:'… գեղեցիկ անուն է։',translation:'C’est un très joli nom.',solution:'Շատ գեղեցիկ անուն է։'},
+{direction:'fr-hy',prompt:'Շուշանը … է։',translation:'Chouchan est belle.',solution:'Շուշանը գեղեցիկ է։'},
+{direction:'fr-hy',prompt:'Իմ անունը Շուշան է, …՞։',translation:'Mon nom est Chouchan, et le vôtre ?',solution:'Իմ անունը Շուշան է, իսկ ձե՞րը։'},
+{direction:'fr-hy',prompt:'Արամը շատ … է։',translation:'Aram est très joyeux.',solution:'Արամը շատ ուրախ է։'}
 ]},
 {id:'hy-les-9',sourceLessonNumber:9,level:'A1',title:'Au téléphone',sourceTitle:'Հեռախոսի մոտ',subtitle:'Téléphoner et laisser un message',sourcePages:{dialogue:[325,326],grammar:[325],exercises:[326]},dialogue:[
 ['','Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։','Allo, barév dzez, Vartane tdann é','Allô, bonjour, Vartan est-il à la maison ?'],
-['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzez, isk ov é hartsnoum','Bonjour, qui le demande ?'],
-['','Արամն է՝ Վարդանի ընկերը։','Aramn é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
+['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzéz, isk ov é hartsnoum','Bonjour, qui le demande ?'],
+['','Արամն է՝ Վարդանի ընկերը։','Aramn_é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
 ['','Ո՛չ, Արամ, Վարդանը տանը չէ։','Votch, Aram, Vartane tdane tché','Non, Aram, Vartan n’est pas à la maison.'],
-['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél ém','Je vous en prie, dites-lui que j’ai téléphoné.']
+['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél_ém','Je vous en prie, dites-lui que j’ai téléphoné.']
 ],sourceNotes:[
 {number:1,text:'Après certaines consonnes, les consonnes sonores peuvent se prononcer sourdes ; c’est pourquoi Վարդան (Vardan) se prononce ici Vartan.'},
 {number:2,text:'Ով (ov) signifie « qui ». La particule interrogative se place sur la syllabe concernée.'},
@@ -221,9 +226,14 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Վարդանը տանը չէ։',solution:'Vartan n’est pas à la maison.'},
 {direction:'hy-fr',prompt:'Վարդանի ընկերը՝ Արամը։',solution:'Le camarade de Vartan, Aram.'},
 {direction:'hy-fr',prompt:'Ասացեք իրեն, որ զանգահարել եմ։',solution:'Dites-lui que j’ai téléphoné.'},
-{direction:'hy-fr',prompt:'Ալո՛, բարև ձեզ։',solution:'Allô, bonjour.'}
+{direction:'hy-fr',prompt:'Ալո՛, բարև ձեզ։',solution:'Allô, bonjour.'},
+{direction:'fr-hy',prompt:'Վարդանը … է։',translation:'Vartan est à la maison.',solution:'Վարդանը տանն է։'},
+{direction:'fr-hy',prompt:'Արամի …, Վարդանը։',translation:'Le camarade d’Aram, Vartan.',solution:'Արամի ընկերը՝ Վարդանը։'},
+{direction:'fr-hy',prompt:'… , ո՞վ է հարցնում։',translation:'Bonjour, qui le demande ?',solution:'Բարև ձեզ, ո՞վ է հարցնում։'},
+{direction:'fr-hy',prompt:'Ասացեք իրեն, որ … եմ։',translation:'Dites-lui que j’ai téléphoné.',solution:'Ասացեք իրեն, որ զանգահարել եմ։'},
+{direction:'fr-hy',prompt:'Ալո՛, Վարդանը … է։',translation:'Allô, Vartan est-il à la maison ?',solution:'Ալո՛, Վարդանը տանն է։'}
 ]},
-{id:'hy-les-10',sourceLessonNumber:10,level:'A1',title:'L’anniversaire',sourceTitle:'Տարեդարձը',subtitle:'Parler de l’âge et acheter un cadeau',sourcePages:{dialogue:[327,328],grammar:[327],exercises:[328]},dialogue:[
+{id:'hy-les-10',sourceLessonNumber:10,level:'A1',title:'L’anniversaire',sourceTitle:'Տարեդարձ',subtitle:'Parler de l’âge et acheter un cadeau',sourcePages:{dialogue:[327,328],grammar:[327],exercises:[328]},dialogue:[
 ['','Այսօր Սեդայի տարեդարձն է։','Aïsor Sédayi tdarédartsn é','Aujourd’hui, c’est l’anniversaire de Séda.'],
 ['','Իսկապե՞ս, նա քանի՞ տարեկան է։','Iskapés, na qani tdarékan é','Vraiment, quel âge a-t-elle ?'],
 ['','Սեդան քսանհինգ տարեկան է։','Sédan qsanhing tdarékan é','Séda a vingt-cinq ans.'],
@@ -238,7 +248,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Սեդան քանի՞ տարեկան է։',solution:'Quel âge a Séda ?'},
 {direction:'hy-fr',prompt:'Լավ տարիք է։',solution:'C’est un bel âge.'},
 {direction:'hy-fr',prompt:'Պետք է մի լավ նվեր գնել։',solution:'Il faut acheter un beau cadeau.'},
-{direction:'hy-fr',prompt:'Սեդայի տարեդարձն է այսօր։',solution:'C’est l’anniversaire de Séda aujourd’hui.'}
+{direction:'hy-fr',prompt:'Սեդայի տարեդարձն է այսօր։',solution:'C’est l’anniversaire de Séda aujourd’hui.'},
+{direction:'fr-hy',prompt:'Սեդան այսօր … տարեկան է։',translation:'Séda a aujourd’hui vingt-cinq ans.',solution:'Սեդան այսօր քսանհինգ տարեկան է։'},
+{direction:'fr-hy',prompt:'Լավ … գնել։',translation:'Acheter un beau cadeau.',solution:'Լավ նվեր գնել։'},
+{direction:'fr-hy',prompt:'Քանի՞ … է։',translation:'Quel âge a-t-elle ?',solution:'Քանի՞ տարեկան է։'},
+{direction:'fr-hy',prompt:'Լավ … է։',translation:'C’est un bel âge.',solution:'Լավ տարիք է։'},
+{direction:'fr-hy',prompt:'Սեդայի … է։',translation:'C’est l’anniversaire de Séda.',solution:'Սեդայի տարեդարձն է։'}
 ]},
 {id:'hy-les-11',sourceLessonNumber:11,level:'A1',title:'Au café',sourceTitle:'Սրճարանում',subtitle:'Commander une boisson et demander une table',sourcePages:{dialogue:[329,330],grammar:[329,330],exercises:[330]},dialogue:[
 ['','Բարի երեկո, այս սեղանն ազա՞տ է։','Bari yéréko, aïs séghann azatd é','Bonsoir, cette table est-elle libre ?'],
