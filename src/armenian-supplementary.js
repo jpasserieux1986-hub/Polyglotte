@@ -904,7 +904,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Երեկ ես հարսանիքի էի հրավիրված։',solution:'Hier, j’étais invité à un mariage.'},
 {direction:'hy-fr',prompt:'Գուցե չափազանցրել եք խմիչքը։',solution:'Peut-être avez-vous abusé de la boisson.'},
 {direction:'hy-fr',prompt:'Խմեցեք այս բաժակ հանքային ջուրը։',solution:'Buvez ce verre d’eau minérale.'},
-{direction:'hy-fr',prompt:'Ինձ մի դեղ տվեք գլխացավս հանգստացնելու համար։',solution:'Donnez-moi un médicament pour calmer mon mal de tête.'}
+{direction:'hy-fr',prompt:'Ինձ մի դեղ տվեք գլխացավս հանգստացնելու համար։',solution:'Donnez-moi un médicament pour calmer mon mal de tête.'},
+{direction:'fr-hy',prompt:'Ինձ մի … տվեք սրտխառնոցս և գլխացավս հանգստացնելու համար։',translation:'Donnez-moi un médicament pour calmer ma nausée et mon mal de tête.',solution:'Ինձ մի դեղ տվեք սրտխառնոցս և գլխացավս հանգստացնելու համար։'},
+{direction:'fr-hy',prompt:'Ես այնքան վատ եմ զգում ինձ, որ …։',translation:'Je me sens tellement mal que je ne peux aller nulle part.',solution:'Ես այնքան վատ եմ զգում ինձ, որ ոչ մի տեղ գնալ չեմ կարող։'},
+{direction:'fr-hy',prompt:'Առանց … դժվար է։',translation:'Sans ordonnance, c’est difficile.',solution:'Առանց դեղատոմսի դժվար է։'},
+{direction:'fr-hy',prompt:'Եթե պետք է, նրանք ինձ … հիվանդանոց։',translation:'Si nécessaire, ils me transporteront à l’hôpital.',solution:'Եթե պետք է, նրանք ինձ կփոխադրեն հիվանդանոց։'},
+{direction:'fr-hy',prompt:'Ոչ մի տեղ … չեմ կարող։',translation:'Je ne peux aller nulle part.',solution:'Ոչ մի տեղ գնալ չեմ կարող։'}
 ]}
 
 ,
@@ -1012,7 +1017,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես չեմ կարողանում մասնակցել զրույցին։',solution:'Je n’arrive pas à participer à la conversation.'},
 {direction:'hy-fr',prompt:'Ինքնաթիռում բժիշկ կա՞։',solution:'Y a-t-il un médecin dans l’avion ?'},
 {direction:'hy-fr',prompt:'Ուղևորներից մեկը մտնում է օդաչուների խցիկը։',solution:'Un des passagers entre dans la cabine de pilotage.'},
-{direction:'hy-fr',prompt:'Օդաչու կա՞ ուղևորների մեջ։',solution:'Y a-t-il un pilote parmi les passagers ?'}
+{direction:'hy-fr',prompt:'Օդաչու կա՞ ուղևորների մեջ։',solution:'Y a-t-il un pilote parmi les passagers ?'},
+{direction:'fr-hy',prompt:'Նա գնում է վիրաբույժի …։',translation:'Elle va chez le chirurgien.',solution:'Նա գնում է վիրաբույժի մոտ։'},
+{direction:'fr-hy',prompt:'Կինը խնդրում է, որ իրեն … կատարի։',translation:'La dame demande qu’il lui fasse une opération.',solution:'Կինը խնդրում է, որ իրեն վիրահատություն կատարի։'},
+{direction:'fr-hy',prompt:'Ես գնում եմ ծանոթներիս …։',translation:'Je vais chez mes connaissances.',solution:'Ես գնում եմ ծանոթներիս մոտ։'},
+{direction:'fr-hy',prompt:'Ինքնաթիռում … կա՞։',translation:'Y a-t-il un pilote dans l’avion ?',solution:'Ինքնաթիռում օդաչու կա՞։'},
+{direction:'fr-hy',prompt:'Մեկը մտնում է օդաչուների …։',translation:'Quelqu’un entre dans la cabine de pilotage.',solution:'Մեկը մտնում է օդաչուների խցիկը։'}
 ]},
 {id:'hy-les-47',sourceLessonNumber:47,level:'A1',title:'Bienvenue',sourceTitle:'Բարի գալուստ',subtitle:'Accueillir un visiteur et récupérer ses bagages',sourcePages:{dialogue:[426,427,428],grammar:[426,427],exercises:[428]},dialogue:[
 ['','Բարով եկաք Երևան, պարոն Հակոբյան։','Barov yéqaq Yérévan, pbaron Hakobian','Soyez le bienvenu à Erevan, monsieur Hakobian.'],
