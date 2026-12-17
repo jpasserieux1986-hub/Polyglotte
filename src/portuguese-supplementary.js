@@ -1030,4 +1030,28 @@ exercises:[
   {direction:'fr-pt',prompt:'É … um … .',translation:'Il faut se détendre un peu.',solution:'É preciso relaxar um pouco.'}
  ]
 }
+
+,
+{
+ id:'pt-les-31',sourceLessonNumber:31,level:'A1',title:'Il a mal au ventre',sourceTitle:'Está com dores de barriga',subtitle:'Prendre un rendez-vous médical et décrire une douleur',
+ sourcePages:{dialogue:[129,130,131,132],grammar:[131,132]},
+ dialogue:[
+  ['','Centro de Saúde de Peniche, boa tarde!','','Centre de santé de Peniche, bonjour !'],
+  ['','Boa tarde! Eu precisava de marcar uma consulta com o Doutor João Santos.','','Bonjour ! J’aurais besoin de prendre rendez-vous avec le docteur João Santos.'],
+  ['','Só há consultas para daqui a um mês e meio.','','Il n’y a de rendez-vous que dans un mois et demi.'],
+  ['','Daqui a um mês e meio? Ao meu filho dói-lhe a barriga há cinco dias e as dores estão cada vez mais fortes.','','Dans un mois et demi ? Mon fils a mal au ventre depuis cinq jours et les douleurs sont de plus en plus fortes.'],
+  ['','Lamento, mas não podemos fazer nada aqui no centro de saúde.','','Je suis désolé, mais nous ne pouvons rien faire ici au centre de santé.'],
+  ['','Pode ir às urgências do hospital ou marcar consulta no privado.','','Vous pouvez aller aux urgences de l’hôpital ou prendre rendez-vous dans le privé.'],
+  ['','O meu filho já foi às urgências, mas não quis esperar durante seis horas.','','Mon fils est déjà allé aux urgences, mais il n’a pas voulu attendre pendant six heures.'],
+  ['','Então tem de marcar uma consulta no privado.','','Alors, vous devez prendre rendez-vous dans le privé.'],
+  ['','Sabe em que hospital privado trabalha o médico?','','Savez-vous dans quel hôpital privé travaille le médecin ?'],
+  ['','Minha senhora, não sei. Pode procurar online porque a informação está toda na internet.','','Madame, je ne sais pas. Vous pouvez chercher en ligne, car toutes les informations sont sur Internet.']
+ ],
+ sourceNotes:[
+  {number:1,text:'Daqui a + période indique un délai à partir du moment présent : daqui a um mês e meio (« dans un mois et demi »).'},
+  {number:2,text:'Pour exprimer une douleur, le portugais emploie doer avec un pronom complément : dói-lhe a barriga (« il/elle a mal au ventre »), littéralement « le ventre lui fait mal ». Comparez : doem-lhe os olhos (« il/elle a mal aux yeux »).'},
+  {number:3,text:'Cada vez mais + adjectif indique une progression : as dores estão cada vez mais fortes (« les douleurs sont de plus en plus fortes »).'}
+ ],
+ exercises:[]
+}
 ];
