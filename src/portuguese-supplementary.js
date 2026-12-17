@@ -1221,4 +1221,34 @@ exercises:[
   {direction:'pt-fr',prompt:'Não deixes essa revisão para amanhã.',solution:'Ne remets pas cette révision à demain.'}
  ]
 }
+
+,
+{
+ id:'pt-les-39',sourceLessonNumber:39,level:'A1',title:'Es-tu déjà allé à Lisbonne ?',sourceTitle:'Já foste a Lisboa?',subtitle:'Parler des attractions touristiques et des villes',
+ sourcePages:{dialogue:[163,164,165],grammar:[163,164],exercises:[165]},
+ dialogue:[
+  ['','Mateus, estou a fazer planos para visitar Lisboa…','','Mateus, je suis en train de préparer un voyage pour visiter Lisbonne…'],
+  ['','Sabes quais são as principais atrações turísticas da cidade?','','Sais-tu quelles sont les principales attractions touristiques de la ville ?'],
+  ['','Nunca lá fui, mas sei que Lisboa tem muitas atrações: a Torre de Belém, pontes, museus, o Rossio…','','Je n’y suis jamais allé, mais je sais que Lisbonne a beaucoup d’attractions : la tour de Belém, des ponts, des musées, le Rossio…'],
+  ['','Sim, também já ouvi falar da Torre de Belém. É muito famosa.','','Oui, j’ai aussi entendu parler de la tour de Belém. Elle est très célèbre.'],
+  ['','Sim, e Lisboa ainda oferece aos turistas edifícios antigos, parques, salas de espetáculos, etc.','','Oui, et Lisbonne offre encore aux touristes des bâtiments anciens, des parcs, des salles de spectacle, etc.'],
+  ['','Sei que normalmente as pessoas gostam muito da cidade, pela sua luz especial.','','Je sais que les gens aiment généralement beaucoup cette ville, pour sa lumière particulière.'],
+  ['','Também já ouvi isso. Mas parece que não é tão internacional como Londres, por exemplo.','','J’ai aussi entendu cela. Mais elle ne semble pas aussi internationale que Londres, par exemple.'],
+  ['','Em Londres vivem muitos indianos, chineses, franceses, espanhóis, brasileiros, polacos, etc.','','À Londres vivent beaucoup d’Indiens, de Chinois, de Français, d’Espagnols, de Brésiliens, de Polonais, etc.'],
+  ['','Também ouvi falar dos elétricos amarelos de Lisboa.','','J’ai aussi entendu parler des tramways jaunes de Lisbonne.'],
+  ['','Parece que é um transporte típico e muito agradável para os turistas.','','Il paraît que c’est un moyen de transport typique et très agréable pour les touristes.']
+ ],
+ sourceNotes:[
+  {number:1,text:'Já + participe passé peut exprimer une expérience déjà vécue : Já foste a Lisboa? (« Es-tu déjà allé à Lisbonne ? »). Nunca + verbe exprime l’absence d’expérience : Nunca lá fui (« Je n’y suis jamais allé »).'},
+  {number:2,text:'L’adverbe lá reprend un lieu déjà mentionné et signifie ici « là-bas / y » : Lisboa tem muitas atrações; nunca lá fui (« Lisbonne a beaucoup d’attractions ; je n’y suis jamais allé »).'},
+  {number:3,text:'Tão… como exprime une comparaison d’égalité : não é tão internacional como Londres (« elle n’est pas aussi internationale que Londres »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Já foste à Madeira e aos Açores?',solution:'Es-tu déjà allé à Madère et aux Açores ?'},
+  {direction:'pt-fr',prompt:'Quais são os teus planos para o fim de semana?',solution:'Quels sont tes projets pour le week-end ?'},
+  {direction:'pt-fr',prompt:'O que podemos visitar em Lisboa?',solution:'Que pouvons-nous visiter à Lisbonne ?'},
+  {direction:'pt-fr',prompt:'Essas atrações turísticas são mesmo muito famosas.',solution:'Ces attractions touristiques sont vraiment très célèbres.'},
+  {direction:'pt-fr',prompt:'O Rossio fica em Lisboa.',solution:'Le Rossio se trouve à Lisbonne.'}
+ ]
+}
 ];
