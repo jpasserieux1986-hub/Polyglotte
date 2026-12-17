@@ -124,4 +124,56 @@ export const armenianSupplementaryLessons = [
     }
   ]
 }
+
+,
+{id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon camarade',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
+['','Նկարիչ ընկերս։','Nekaritch enkéres','Mon camarade est peintre.'],
+['','Ռուս է։','Rrous é','Il est Russe.'],
+['','Կապույտ աչքեր ունի։','Kapouït achkér ouni','Il a les yeux bleus.'],
+['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
+['','Աշխատում ենք միասին։','Achkhatdoum énq miasin','Nous travaillons ensemble.']
+],sourceNotes:[
+{number:1,text:'En arménien, l’adjectif est invariable : կապույտ (kapouït, « bleu ») garde la même forme, même lorsqu’il qualifie աչքեր (« yeux »).'},
+{number:2,text:'Հայ (haï) signifie « arménien ». Ռուս (rrous) signifie « russe ». L’expression հայ է signifie « il/elle est arménien(ne) ». '}
+],exercises:[
+{direction:'hy-fr',prompt:'Նկարիչ ընկերս։',solution:'Mon camarade est peintre.'},
+{direction:'hy-fr',prompt:'Ռուս է։',solution:'Il est Russe.'},
+{direction:'hy-fr',prompt:'Հայ է։',solution:'Il est Arménien.'},
+{direction:'hy-fr',prompt:'Աշխատում ենք։',solution:'Nous travaillons.'},
+{direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon camarade est Russe.',solution:'Ընկերս ռուս է։'}
+]},
+{id:'hy-les-5',sourceLessonNumber:5,level:'A1',title:'L’enseignant',sourceTitle:'Ուսուցիչը',subtitle:'Parler de son métier et de l’apprentissage',sourcePages:{dialogue:[319,320],grammar:[319,320],exercises:[320]},dialogue:[
+['','Ես հայերենի ուսուցիչ եմ։','Yés hayéréni ousoutsitch ém','Je suis professeur d’arménien.'],
+['','Հայերենը դժվար լեզու չէ։','Hayéréne dejvar lézou tché','L’arménien n’est pas une langue difficile.'],
+['','Շատ աշակերտ չունեմ։','Chatd achakértd tchouném','Je n’ai pas beaucoup d’élèves.'],
+['','Ամեն օր պարապում եմ նրանց հետ։','Amén or pbarapboum ém nerants hétd','J’étudie tous les jours avec eux.'],
+['','Եկեք կարդանք միասին։','Yékéq kartanq miasin','Lisons ensemble.']
+],sourceNotes:[
+{number:1,text:'L’arménien s’écrit globalement comme il se prononce : il faut prononcer les lettres écrites, voyelles comme consonnes.'},
+{number:2,text:'L’accent tonique se place généralement sur la dernière syllabe du mot, avant le է final lorsqu’il est présent.'},
+{number:3,text:'L’accent d’intonation peut marquer un mot mis en relief, une interpellation ou un ordre. Եկեք (yékéq, « venez ») en est un exemple.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Հայերենը դժվար չէ։',solution:'L’arménien n’est pas difficile.'},
+{direction:'hy-fr',prompt:'Կարդանք միասին։',solution:'Lisons ensemble.'},
+{direction:'hy-fr',prompt:'Ես ուսուցիչ եմ։',solution:'Je suis enseignant.'},
+{direction:'hy-fr',prompt:'Պարապում եմ նրանց հետ։',solution:'J’étudie avec eux.'},
+{direction:'hy-fr',prompt:'Հայերենի ուսուցիչ եմ։',solution:'Je suis professeur d’arménien.'}
+]},
+{id:'hy-les-6',sourceLessonNumber:6,level:'A1',title:'Erevan',sourceTitle:'Երևան',subtitle:'Décrire une ville et ses paysages',sourcePages:{dialogue:[320,321],grammar:[320,321],exercises:[321]},dialogue:[
+['','Երևանը Հայաստանի մայրաքաղաքն է։','Yérévane Hayastdani mairaqaghaqn é','Erevan est la capitale de l’Arménie.'],
+['','Երևանը գեղեցիկ քաղաք է։','Yérévane géghétsik kaghak é','Erevan est une belle ville.'],
+['','Նրա փողոցները լայն են։','Nera poghotsnére laïn én','Ses rues sont larges.'],
+['','Այնտեղ կան շատ այգիներ։','Aïntégh kan chatd aiginér','Là-bas, il y a beaucoup de jardins.'],
+['','Երևանին հաճախ ասում են վարդագույն քաղաք։','Yérévanin hatjakh asoum én vartagouïn kaghak','On appelle souvent Erevan la ville rose.']
+],sourceNotes:[
+{number:1,text:'Հայաստան (Hayastan) signifie « Arménie » ; Հայաստանի (Hayastani) signifie « de l’Arménie ». Երևանը (Yérévane) est la forme définie du nom de la ville.'},
+{number:2,text:'L’adjectif s’accorde peu ou pas en arménien : գեղեցիկ (géghétsik, « beau/belle ») garde la même forme.'},
+{number:3,text:'Այնտեղ (aïntégh) signifie « là-bas ». Կան (kan) signifie « il y a » au pluriel.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Հայաստանի մայրաքաղաքը։',solution:'La capitale de l’Arménie.'},
+{direction:'hy-fr',prompt:'Փողոցները գեղեցիկ են։',solution:'Les rues sont belles.'},
+{direction:'hy-fr',prompt:'Այգիները շատ են։',solution:'Les jardins sont nombreux.'},
+{direction:'hy-fr',prompt:'Երևանը մայրաքաղաքն է։',solution:'Erevan est la capitale.'},
+{direction:'hy-fr',prompt:'Երևանի փողոցները լայն են։',solution:'Les rues d’Erevan sont larges.'}
+]}
 ];
