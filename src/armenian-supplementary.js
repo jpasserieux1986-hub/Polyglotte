@@ -56,8 +56,7 @@ export const armenianSupplementaryLessons = [
       316
     ],
     "exercises": [
-      316,
-      317
+      316
     ]
   },
   "dialogue": [
@@ -120,24 +119,7 @@ export const armenianSupplementaryLessons = [
       "prompt": "Ջուր խմենք։",
       "solution": "Buvons de l’eau."
     },
-    {
-      "direction": "fr-hy",
-      "prompt": "Մաքուր …։",
-      "translation": "De l’eau propre.",
-      "solution": "Մաքուր ջուր։ — Maqour djour"
-    },
-    {
-      "direction": "fr-hy",
-      "prompt": "… ջուր խմենք։",
-      "translation": "Buvons de l’eau froide.",
-      "solution": "Սառը ջուր խմենք։ — Sarre djour kheménq"
-    },
-    {
-      "direction": "fr-hy",
-      "prompt": "Գնանք …։",
-      "translation": "Allons boire.",
-      "solution": "Գնանք խմենք։ — Genanq kheménq"
-    }
+
   ]
 }
 
