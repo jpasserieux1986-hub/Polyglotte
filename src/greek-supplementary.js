@@ -189,4 +189,34 @@ export const greekSupplementaryLessons = [
     }
   ]
 }
+
+,
+ {id:'el-les-13',sourceLessonNumber:13,level:'A1',title:'La mer',sourceTitle:'Η θάλασσα',subtitle:'Voyager en bateau et parler des passagers',
+  sourcePages:{dialogue:[35,36,37,38],grammar:[35,36,37,38],exercises:[37,38]},
+  dialogue:[
+   ['','Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο!','Tóra to plío dhen íne piá sto limáni, pléi pros to Aigaío!','Maintenant, le bateau n’est plus dans le port, il navigue vers la mer Égée !'],
+   ['','Οι φίλοι βρίσκονται στο κατάστρωμα.','I fíli vrískonde sto katástroma.','Les amis se trouvent sur le pont.'],
+   ['','Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.','Taxidhévoun mazí me állous epivátes se ikonomikí thési.','Ils voyagent avec d’autres passagers en classe économique,'],
+   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isit íria íne pio fthiná.','parce que les billets sont moins chers.'],
+   ['','Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.','To taxídhi ómos dhiarkí dódheka óres perípou.','Le voyage dure cependant environ douze heures.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Le grec possède plusieurs mots pour désigner la mer : η θάλασσα désigne la mer en général ; το πέλαγος désigne plutôt la haute mer ou une étendue maritime ; το Αιγαίο πέλαγος est la mer Égée. Le nom πέλαγος est neutre.'},
+   {number:2,text:'Το κατάστρωμα signifie « le pont » d’un bateau. C’est un nom neutre en -μα ; son pluriel est τα καταστρώματα.'},
+   {number:3,text:'Οι επιβάτες signifie « les passagers ». Le singulier est ο επιβάτης ; au nominatif pluriel, les noms masculins en -ης prennent généralement -ες.'},
+   {number:4,text:'Ταξιδεύω signifie « voyager ». À la troisième personne du pluriel, le présent se termine ici par -ουν : ταξιδεύουν (« ils voyagent »).'},
+   {number:5,text:'Το εισιτήριο (« le billet ») est un nom neutre ; son pluriel est τα εισιτήρια. L’adjectif φθηνός (« bon marché ») s’accorde avec le nom : φθηνά εισιτήρια (« des billets bon marché »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Οι δώδεκα επιβάτες βρίσκονται στο κατάστρωμα.',solution:'Douze passagers se trouvent sur le pont.'},
+   {direction:'el-fr',prompt:'Οι τρεις φίλοι ταξιδεύουν με φθηνά εισιτήρια.',solution:'Les trois amis voyagent avec des billets bon marché.'},
+   {direction:'el-fr',prompt:'Το ταξίδι δεν είναι φθηνό.',solution:'Le voyage n’est pas bon marché.'},
+   {direction:'el-fr',prompt:'Οι φίλοι μου μένουν στην Καλλονήσο.',solution:'Mes amis habitent à Kalonissos.'},
+   {direction:'el-fr',prompt:'Δεν ταξιδεύω πια στο κατάστρωμα.',solution:'Je ne voyage plus sur le pont.'},
+   {direction:'fr-el',prompt:'Οι … είναι ήδη εδώ.',translation:'Les passagers sont déjà ici.',solution:'Οι επιβάτες είναι ήδη εδώ.'},
+   {direction:'fr-el',prompt:'Πού είναι το πλοίο … την Πάτρα;',translation:'Où est le bateau pour Patras ?',solution:'Πού είναι το πλοίο για την Πάτρα;'},
+   {direction:'fr-el',prompt:'… μαζί στο λιμάνι.',translation:'Nous attendons ensemble au port.',solution:'Περιμένουμε μαζί στο λιμάνι.'},
+   {direction:'fr-el',prompt:'Ο Νίκος … στην αποβάθρα.',translation:'Nikos court sur le quai.',solution:'Ο Νίκος τρέχει στην αποβάθρα.'}
+  ]
+ }
 ];
