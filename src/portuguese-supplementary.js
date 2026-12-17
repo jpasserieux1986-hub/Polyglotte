@@ -961,4 +961,73 @@ exercises:[
   {direction:'fr-pt',prompt:'Temos de pagar … … .',translation:'Nous devons payer à la caisse.',solution:'Temos de pagar na caixa.'}
  ]
 }
+
+,
+{
+ id:'pt-les-29',sourceLessonNumber:29,level:'A1',title:'Un menu très étrange',sourceTitle:'Um menu muito estranho',subtitle:'Commander au restaurant et décrire des plats',
+ sourcePages:{dialogue:[123,124],grammar:[125,126],exercises:[125,126]},
+ dialogue:[
+  ['','Boa tarde! O menu de almoço tem entrada, sopa, prato de peixe ou de carne e sobremesa.','','Bonjour ! Le menu du déjeuner comprend une entrée, une soupe, un plat de poisson ou de viande et un dessert.'],
+  ['','Qual é a entrada e a sopa?','','Quelle est l’entrée et quelle est la soupe ?'],
+  ['','A entrada é melão no pão e a sopa é caldo-verde de cor roxa!','','L’entrée est du melon dans du pain et la soupe est un caldo-verde de couleur violette !'],
+  ['','Melão no pão? Caldo-verde de cor roxa? Que estranho!','','Du melon dans du pain ? Un caldo-verde violet ? Comme c’est étrange !'],
+  ['','Sim, este menu é bem invulgar. E a sopa tem um ingrediente surpresa.','','Oui, ce menu est vraiment insolite. Et la soupe contient un ingrédient surprise.'],
+  ['','E quais são os pratos principais e a sobremesa?','','Et quels sont les plats principaux et le dessert ?'],
+  ['','O peixe é sardinha com batatas fritas e a carne é cozido à portuguesa com fiambre. Para sobremesa temos arroz-doce com morangos.','','Le poisson est une sardine avec des frites et la viande est un pot-au-feu à la portugaise avec du jambon. En dessert, nous avons du riz au lait avec des fraises.'],
+  ['','É tudo muito invulgar! Eu vou comer carne. E a Rita?','','Tout cela est très insolite ! Je vais manger de la viande. Et Rita ?'],
+  ['','Eu cá prefiro a sardinha com batatas fritas.','','Moi, je préfère la sardine avec des frites.'],
+  ['','E para beber, o que vão querer?','','Et pour boire, que désirez-vous ?'],
+  ['','Só queremos água, por favor.','','Nous voudrions seulement de l’eau, s’il vous plaît.']
+ ],
+ sourceNotes:[
+  {number:1,text:'Pour indiquer une couleur, le portugais emploie souvent l’adjectif de couleur, mais on peut aussi utiliser l’expression de cor + adjectif : sopa de cor roxa (« soupe de couleur violette »), vestido roxo (« vêtement violet »).'},
+  {number:2,text:'En portugais, lorsqu’un verbe exprime une question de choix ou d’association, la préposition com peut être employée : peixe com batatas fritas (« poisson avec des frites »).'},
+  {number:3,text:'Le caldo-verde est une soupe portugaise traditionnelle préparée notamment avec du chou, des pommes de terre, de l’ail, du chorizo ou de la saucisse portugaise et de l’huile d’olive.'},
+  {number:4,text:'A gastronomia portuguesa est très riche et variée. Quelques verbes utiles pour parler des aliments : cozer (« cuire/bouillir »), fritar (« frire »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'O menu do almoço tem sopa e prato de peixe.',solution:'Le menu du déjeuner comprend une soupe et un plat de poisson.'},
+  {direction:'pt-fr',prompt:'Vamos pedir água.',solution:'Nous allons demander de l’eau.'},
+  {direction:'pt-fr',prompt:'Eu queria uma pizza de fiambre e queijo, por favor.',solution:'Je voudrais une pizza au jambon et au fromage, s’il vous plaît.'},
+  {direction:'pt-fr',prompt:'O meu neto não gosta muito de bolos de chocolate.',solution:'Mon petit-fils n’aime pas beaucoup les gâteaux au chocolat.'},
+  {direction:'pt-fr',prompt:'Ela almoçava ao meio-dia.',solution:'Elle déjeunait à midi.'},
+  {direction:'fr-pt',prompt:'A … é … .',translation:'L’entrée est du melon.',solution:'A entrada é melão.'},
+  {direction:'fr-pt',prompt:'A minha … prefere … … .',translation:'Ma fille préfère les frites.',solution:'A minha filha prefere batatas fritas.'},
+  {direction:'fr-pt',prompt:'Qual … o … principal?',translation:'Quel est le plat principal ?',solution:'Qual é o prato principal?'},
+  {direction:'fr-pt',prompt:'Podes … … sardinhas?',translation:'Peux-tu acheter des sardines ?',solution:'Podes comprar sardinhas?'},
+  {direction:'fr-pt',prompt:'A … não me … .',translation:'L’entrée ne me plaît pas.',solution:'A entrada não me agrada.'}
+ ]
+},
+{
+ id:'pt-les-30',sourceLessonNumber:30,level:'A1',title:'Une maison à la campagne',sourceTitle:'Uma casa no campo',subtitle:'Décrire une maison et son environnement',
+ sourcePages:{dialogue:[127,128],grammar:[128],exercises:[129]},
+ dialogue:[
+  ['','Vou passar este fim de semana em casa. Gosto muito de relaxar lá.','','Je vais passer ce week-end à la maison. J’aime beaucoup m’y détendre.'],
+  ['','Como é a tua casa?','','Comment est ta maison ?'],
+  ['','A minha casa tem seis assoalhadas, jardim e garagem. Só de pensar nela já relaxo.','','Ma maison comporte six pièces, un jardin et un garage. Rien que d’y penser, je me détends déjà.'],
+  ['','A sério? Tão grande?','','Vraiment ? Si grande ?'],
+  ['','Sim. E a decoração é muito bonita, é rústica.','','Oui. Et la décoration est très belle, elle est rustique.'],
+  ['','Por exemplo, os quartos têm mobiliário de madeira natural. Na sala o sofá tem uma grande colcha branca.','','Par exemple, les chambres ont des meubles en bois naturel. Dans le salon, le canapé a un grand plaid blanc.'],
+  ['','É num bairro com vivendas?','','Est-elle dans un quartier de maisons individuelles ?'],
+  ['','Não. Fica perto de uma serra.','','Non. Elle se trouve près d’une montagne.'],
+  ['','Que serra? Lisboeta é essa?','','Quelle montagne ? Elle est à Lisbonne, celle-là ?'],
+  ['','Não é em Lisboa! É a minha casa de campo na Beira!','','Ce n’est pas à Lisbonne ! C’est ma maison de campagne dans la Beira !']
+ ],
+ sourceNotes:[
+  {number:1,text:'A sério? est une expression qui peut être employée comme une question pour vérifier si quelque chose est vrai, ou comme une exclamation pour montrer que l’on est surpris.'},
+  {number:2,text:'Que est un mot interrogatif qui peut avoir plusieurs fonctions : Que serra? (« quelle montagne ? »), Que livro é esse? (« quel est ce livre ? »), Que contas são essas? (« quels sont ces comptes ? »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Onde fica o hotel?',solution:'Où se trouve l’hôtel ?'},
+  {direction:'pt-fr',prompt:'Quantas assoalhadas tem a tua casa?',solution:'Combien de pièces comporte ta maison ?'},
+  {direction:'pt-fr',prompt:'O quarto tem mobiliário de madeira.',solution:'La chambre a des meubles en bois.'},
+  {direction:'pt-fr',prompt:'Podem trazer-me o menu, por favor?',solution:'Pouvez-vous m’apporter le menu, s’il vous plaît ?'},
+  {direction:'pt-fr',prompt:'O bairro tem um jardim pequeno.',solution:'Le quartier a un petit jardin.'},
+  {direction:'fr-pt',prompt:'De que … é a …?',translation:'De quelle couleur est le canapé ?',solution:'De que cor é o sofá?'},
+  {direction:'fr-pt',prompt:'… na … .',translation:'J’habite à la campagne.',solution:'Moro na serra.'},
+  {direction:'fr-pt',prompt:'Como é a … da …?',translation:'Comment est la décoration de la maison ?',solution:'Como é a decoração da casa?'},
+  {direction:'fr-pt',prompt:'A …?',translation:'Vraiment ?',solution:'A sério?'},
+  {direction:'fr-pt',prompt:'É … um … .',translation:'Il faut se détendre un peu.',solution:'É preciso relaxar um pouco.'}
+ ]
+}
 ];
