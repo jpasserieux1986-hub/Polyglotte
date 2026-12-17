@@ -292,7 +292,7 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Թե՞… թե՞… permet de proposer une alternative : « ou… ou… ». Exemple : թեյ թե՞ սուրճ (« du thé ou du café ? »).'},
 {number:2,text:'Խնդրում եմ signifie littéralement « je vous prie » et s’emploie couramment pour dire « s’il vous plaît ».'},
 {number:3,text:'Շաքարով signifie « avec du sucre » ; առանց շաքարի signifie « sans sucre ». La postposition առանց se construit avec le nom au génitif.'},
-{number:4,text:'Շնորհակալություն signifie « merci ». Կանխ… [non utilisé]'}
+{number:4,text:'Շնորհակալություն signifie « merci » et s’emploie couramment pour remercier.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ես թեյը տաք եմ սիրում։',solution:'J’aime le thé chaud.'},
 {direction:'hy-fr',prompt:'Շնորհակալություն, քիչ շաքարով։',solution:'Merci, avec peu de sucre.'},
