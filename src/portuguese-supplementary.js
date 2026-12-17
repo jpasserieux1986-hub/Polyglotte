@@ -1054,4 +1054,53 @@ exercises:[
  ],
  exercises:[]
 }
+
+,
+{
+ id:'pt-les-32',sourceLessonNumber:32,level:'A1',title:'Comment trouver le chemin ?',sourceTitle:'Como encontrar o caminho?',subtitle:'Demander son chemin et utiliser un GPS',
+ sourcePages:{dialogue:[133,134,135],grammar:[134],exercises:[135]},
+ dialogue:[
+  ['','O meu marido é inacreditável! Nunca quer perguntar nada a ninguém na rua!','','Mon mari est incroyable ! Il ne veut jamais demander quoi que ce soit à qui que ce soit dans la rue !'],
+  ['','O meu também nunca pergunta. Prefere usar os mapas e o GPS, mas eu acho muito mais fácil perguntar.','','Le mien non plus ne demande jamais. Il préfère utiliser les cartes et le GPS, mais je trouve beaucoup plus facile de demander.'],
+  ['','Eu também prefiro perguntar. “Quem tem boca vai a Roma!”','','Moi aussi, je préfère demander. « Qui a une bouche va à Rome ! » (Qui ne demande rien ne trouve rien.)'],
+  ['','No outro dia, ele estava a conduzir e o GPS do carro estava desatualizado.','','L’autre jour, il conduisait et le GPS de la voiture n’était pas à jour.'],
+  ['','Então não conseguíamos encontrar a casa nova do primo dele.','','Alors, nous n’arrivions pas à trouver la nouvelle maison de son cousin.'],
+  ['','Já estou a ver o filme!','','Je vois d’ici le scénario !'],
+  ['','Por fim, convenci-o a deixar-me perguntar a uns senhores que encontrámos.','','Finalement, je l’ai convaincu de me laisser demander à des messieurs que nous avons rencontrés.'],
+  ['','E então?','','Et alors ?'],
+  ['','Então, eles explicaram-nos tudo e rapidamente chegámos à casa!','','Alors, ils nous ont tout expliqué et nous sommes rapidement arrivés à la maison !']
+ ],
+ sourceNotes:[
+  {number:1,text:'En portugais, les déterminants et les pronoms possessifs ont la même forme. Ainsi, o meu peut signifier « mon » devant un nom masculin ou « le mien » lorsqu’il est employé seul.'},
+  {number:2,text:'Estar a + infinitif exprime une action en cours en portugais européen : estava a conduzir (« il était en train de conduire »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'A boca dela está bastante vermelha!',solution:'Sa bouche est assez rouge !'},
+  {direction:'pt-fr',prompt:'Aquele italiano é de Roma.',solution:'Cet Italien est de Rome.'},
+  {direction:'pt-fr',prompt:'Qual é o teu passatempo preferido?',solution:'Quel est ton passe-temps préféré ?'},
+  {direction:'pt-fr',prompt:'Ninguém sabe isso.',solution:'Personne ne sait cela.'},
+  {direction:'pt-fr',prompt:'Estou a ver o filme.',solution:'Je suis en train de regarder le film.'}
+ ]
+},
+{
+ id:'pt-les-33',sourceLessonNumber:33,level:'A1',title:'Visitons tout !',sourceTitle:'Vamos visitar tudo!',subtitle:'Parler de visites et comparer des lieux',
+ sourcePages:{dialogue:[137,138,139],grammar:[138],exercises:[138,139]},
+ dialogue:[
+  ['','Joana, ainda bem que ontem fui contigo!','','Joana, je suis vraiment contente d’être venue avec toi hier !'],
+  ['','Nasci no Funchal, mas ainda não conhecia bem alguns dos bairros e museus que visitámos ontem.','','Je suis née à Funchal, mais je ne connaissais pas encore bien certains quartiers et musées que nous avons visités hier.'],
+  ['','Compreendo, Francisca! Tenho o mesmo problema com Viseu.','','Je comprends, Francisca ! J’ai le même problème avec Viseu.'],
+  ['','Eu nasci em Viseu, mas parece que já conheço melhor o Funchal do que Viseu.','','Je suis née à Viseu, mais j’ai l’impression de mieux connaître Funchal que Viseu.'],
+  ['','E ontem fui pela primeira vez à Livraria Esperança! Mais vale tarde do que nunca!','','Et hier, je suis allée pour la première fois à la librairie Esperança ! Mieux vaut tard que jamais !'],
+  ['','Já agora, na tua opinião, qual é o ponto turístico mais interessante do Funchal?','','Au fait, à ton avis, quel est le site touristique le plus intéressant de Funchal ?'],
+  ['','Os meus preferidos são a igreja no Monte, o Museu “Monte Palace” e o museu sobre a história madeirense.','','Mes préférés sont l’église de Monte, le musée « Monte Palace » et le musée consacré à l’histoire de Madère.'],
+  ['','Não consigo escolher só um.','','Je n’arrive pas à n’en choisir qu’un.'],
+  ['','Acho que o melhor é visitar tudo!','','Je pense que le mieux est de tout visiter !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Ainda bem que… est une expression qui signifie « heureusement que… » ou « je suis content(e) que… ». Ainda bem (« tant mieux ») exprime un soulagement ou une satisfaction.'},
+  {number:2,text:'Mais vale tarde do que nunca signifie « mieux vaut tard que jamais ». Vale est une forme du verbe valer (« valoir »).'},
+  {number:3,text:'Na tua opinião signifie « à ton avis ». Ponto turístico désigne un site ou un lieu touristique.'}
+ ],
+ exercises:[]
+}
 ];
