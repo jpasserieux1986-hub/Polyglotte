@@ -280,4 +280,42 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Մեր ամենագեղեցիկ զգեստն է։',solution:'C’est notre plus belle robe.'},
 {direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'}
 ]}
+
+,
+{id:'hy-les-15',sourceLessonNumber:15,level:'A1',title:'Thé ou café ?',sourceTitle:'Թեյ թե սուրճ',subtitle:'Commander une boisson et préciser ses goûts',sourcePages:{dialogue:[336,337],grammar:[336,337],exercises:[337]},dialogue:[
+['','Ի՞նչ եք ցանկանում խմել, թեյ թե՞ սուրճ։','Intch éq tsankanoum khemél, téï té sourtj','Que désirez-vous boire, du thé ou du café ?'],
+['','Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։','Sourtj, khentroum ém, téï artén khemél ém aïs arravotd','Du café, s’il vous plaît, j’ai déjà bu du thé ce matin.'],
+['','Սուրճը շաքարո՞վ եք սիրում, թե՞ առանց շաքարի։','Sourtje chaqarov éq siroum, té té arrants chagari','Vous aimez le café avec ou sans sucre ?'],
+['','Շատ քիչ շաքարով, շնորհակալություն։','Chatd qitch chagarov, chenorhakaloutioun','Avec très peu de sucre, merci.'],
+['','Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դո՞ւք։','Kheménq, qani tdaq é, yés sourtje tdaq ém siroum, isk douq','Buvons-le tant qu’il est chaud ; moi, je l’aime bien chaud, et vous ?']
+],sourceNotes:[
+{number:1,text:'Թե՞… թե՞… permet de proposer une alternative : « ou… ou… ». Exemple : թեյ թե՞ սուրճ (« du thé ou du café ? »).'},
+{number:2,text:'Խնդրում եմ signifie littéralement « je vous prie » et s’emploie couramment pour dire « s’il vous plaît ».'},
+{number:3,text:'Շաքարով signifie « avec du sucre » ; առանց շաքարի signifie « sans sucre ». La postposition առանց se construit avec le nom au génitif.'},
+{number:4,text:'Շնորհակալություն signifie « merci ». Կանխ… [non utilisé]'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ես թեյը տաք եմ սիրում։',solution:'J’aime le thé chaud.'},
+{direction:'hy-fr',prompt:'Շնորհակալություն, քիչ շաքարով։',solution:'Merci, avec peu de sucre.'},
+{direction:'hy-fr',prompt:'Շաքարո՞վ թե առանց շաքարի։',solution:'Avec ou sans sucre ?'},
+{direction:'hy-fr',prompt:'Սուրճ խմել եմ այս առավոտ։',solution:'J’ai bu du café ce matin.'},
+{direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'}
+]},
+{id:'hy-les-16',sourceLessonNumber:16,level:'A1',title:'Dans la boutique de souvenirs',sourceTitle:'Հուշանվերների խանութում',subtitle:'Acheter des bijoux et négocier un prix',sourcePages:{dialogue:[338,339],grammar:[338,339],exercises:[339]},dialogue:[
+['','Կարո՞ղ եք ինձ ցույց տալ այս գեղեցիկ ապարանջանը։','Karogh éq indz tsouïts tdal aïs géghétsik aparandjane','Pouvez-vous me montrer ce joli bracelet ?'],
+['','Արծաթյա ապարանջանի՞ մասին է խոսքը։','Artzatia aparandjani masin é khosqe','S’agit-il du bracelet en argent ?'],
+['','Այո, բայց ինձ դուր են գալիս նաև ականջօղերը, մատանին, վզնոցը, արծաթյա շղթան և…','Ayo, baïts indz dour én galis nayév akandjoghére, matdanin, veznotse, artzatia cheghtan yév…','Oui, mais j’aime aussi les boucles d’oreilles, la bague, le collier, la chaîne en argent et…'],
+['','Այդ դեպքում վերցրեք բոլորը։','Aïd dépbqoum vértsréq bolore','Dans ce cas, prenez tout !'],
+['','Համաձայն եմ, պայմանով, որ ինձ մատչելի մի գին առաջարկեք։','Hamadzayn ém, pbaïmanov, vor indz madtchéli mi gin arratcharkéq','Je suis d’accord, à condition que vous me fassiez un prix abordable.']
+],sourceNotes:[
+{number:1,text:'Կարո՞ղ եք… est une formule de demande polie : « pouvez-vous… ? ». Կարողանալ signifie « pouvoir, être capable de ».'},
+{number:2,text:'Ինձ դուր է գալիս signifie « cela me plaît » ; au pluriel, on emploie ինձ դուր են գալիս.'},
+{number:3,text:'Պայմանով, որ signifie « à condition que ». Մատչելի գին signifie « prix abordable ».'},
+{number:4,text:'Le mot ականջօղ (« boucle d’oreille ») est composé de ականջ (« oreille ») et օղ (« anneau/boucle »).'}
+],exercises:[
+{direction:'hy-fr',prompt:'Պայմանով, որ մատչելի գին առաջարկեք։',solution:'À condition que vous me proposiez un prix abordable.'},
+{direction:'hy-fr',prompt:'Այդ դեպքում վերցրեք մատանին։',solution:'Dans ce cas, prenez la bague.'},
+{direction:'hy-fr',prompt:'Դուր են գալիս նաև վզնոցը և ականջօղերը։',solution:'Le collier et les boucles d’oreilles me plaisent aussi.'},
+{direction:'hy-fr',prompt:'Ապարանջանի՞ մասին է խոսքը։',solution:'S’agit-il du bracelet ?'},
+{direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'}
+]}
 ];
