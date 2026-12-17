@@ -957,18 +957,19 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Տեղափոխվել signifie « déménager ». Տեղափոխվելու եմ exprime un projet ou une intention future.'},
 {number:3,text:'Աշխատանք առաջարկել signifie « proposer un emploi ». Համաձայնվել նշանակում է « accepter / être d’accord ».'},
 {number:4,text:'Խոստովանել signifie « avouer ». Դժվարությամբ signifie « avec difficulté » ; ափսոսանքով՝ « avec regret ».'},
-{number:5,text:'Բերումով signifie « grâce à / du fait de ». Առիթ ունենալ signifie « avoir l’occasion de ».'}
+{number:5,text:'Բերումով signifie « grâce à / du fait de ». Առիթ ունենալ signifie « avoir l’occasion de ».'},
+{number:6,text:'Le manuel indique « Gumri » dans l’exercice à trous sur le déménagement, alors que le dialogue et les autres exercices situent le déménagement à Erevan. Le corrigé conserve ici Gumri pour suivre la phrase de l’exercice.'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Մենք կհանդիպենք Երևանում։',solution:'Nous nous retrouverons à Erevan.'},
+{direction:'hy-fr',prompt:'Մենք կհանդիպենք Երևանում։',solution:'Nous nous rencontrerons à Erevan.'},
 {direction:'hy-fr',prompt:'Հուսով եմ, որ դու լավ ես։',solution:'J’espère que tu vas bien.'},
-{direction:'hy-fr',prompt:'Ինձ աշխատանք առաջարկեցին Երևանում։',solution:'On m’a proposé un emploi à Erevan.'},
+{direction:'hy-fr',prompt:'Կներեք, որ այսքան ուշացա։',solution:'Vous m’excuserez d’avoir autant tardé.'},
 {direction:'hy-fr',prompt:'Հաճախ առիթ կունենամ վերադառնալու։',solution:'J’aurai souvent l’occasion de revenir.'},
-{direction:'hy-fr',prompt:'Դժվարությամբ եմ բաժանվելու իմ բարեկամներից։',solution:'J’aurai du mal à me séparer de mes amis.'},
-{direction:'fr-hy',prompt:'Ինչի մասին …, վերջապես իրականանալու է։',translation:'Ce dont je rêvais va enfin se réaliser.',solution:'Ինչի մասին երազում էի, վերջապես իրականանալու է։'},
-{direction:'fr-hy',prompt:'Շուտով տեղափոխվելու … Երևան։',translation:'Je vais bientôt déménager à Erevan.',solution:'Շուտով տեղափոխվելու եմ Երևան։'},
+{direction:'hy-fr',prompt:'Դժվարությամբ եմ բաժանվելու իմ բարեկամներից։',solution:'Je vais avoir du mal à me séparer de mes amis.'},
+{direction:'fr-hy',prompt:'Ինչ որ … իրականանալու է։',translation:'Ce dont je rêvais va se réaliser.',solution:'Ինչ որ երազում էի, իրականանալու է։'},
+{direction:'fr-hy',prompt:'Շուտով տեղափոխվելու … Գյումրի։',translation:'Je vais bientôt déménager à Gumri.',solution:'Շուտով տեղափոխվելու եմ Գյումրի։'},
 {direction:'fr-hy',prompt:'Ինձ … առաջարկեցին Երևանում։',translation:'On m’a proposé un emploi à Erevan.',solution:'Ինձ աշխատանք առաջարկեցին Երևանում։'},
-{direction:'fr-hy',prompt:'Ես անմիջապես …։',translation:'J’ai immédiatement accepté.',solution:'Ես անմիջապես համաձայնվեցի։'},
-{direction:'fr-hy',prompt:'Դժվարությամբ եմ … Գյումրին։',translation:'J’aurai du mal à quitter Gumri.',solution:'Դժվարությամբ եմ թողնելու Գյումրին։'}
+{direction:'fr-hy',prompt:'Մենք անմիջապես …։',translation:'Nous avons aussitôt été d’accord.',solution:'Մենք անմիջապես համաձայնվեցինք։'},
+{direction:'fr-hy',prompt:'Ափսոսանքով եմ … Գյումրին։',translation:'Je vais quitter Gumri à regret.',solution:'Ափսոսանքով եմ թողնելու Գյումրին։'}
 ]},
 {id:'hy-les-44',sourceLessonNumber:44,level:'A1',title:'Je te la présenterai',sourceTitle:'Ես քեզ նրա հետ կծանոթացնեմ',subtitle:'Présenter une amie et parler de ses qualités',sourcePages:{dialogue:[416,417,418],grammar:[416,417],exercises:[418]},dialogue:[
 ['','Այսօր նամակ ստացա ընկերուհուցս։','Aïsor namak stdatsa enkérouhoutses','Aujourd’hui, j’ai reçu une lettre de mon amie.'],
