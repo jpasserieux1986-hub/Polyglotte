@@ -594,4 +594,70 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Die Pommes sind … …, nicht … … allein.',translation:'Les frites sont pour nous, pas pour toi seul.',solution:'Die Pommes sind für uns, nicht für dich allein.'}
   ]
  }
+
+,
+ {
+  id:'de-les-23',sourceLessonNumber:23,level:'A1',title:'Une bonne organisation',sourceTitle:'Eine gute Organisation',subtitle:'Organiser une fête et inviter ses proches',
+  sourcePages:{dialogue:[101,102,103,104],grammar:[101,102,103,104],exercises:[103,104,105,106]},
+  dialogue:[
+   ['','Möchtest du im Garten oder im Haus feiern?','','Veux-tu faire la fête au jardin ou à la maison ?'],
+   ['','Im Garten. Ich mag Gartenfeste.','','Au jardin. J’aime bien les fêtes au jardin.'],
+   ['','Gut! Wen laden wir ein?','','Bien ! Qui invitons-nous ?'],
+   ['','Klaus und seine Freundin, Sonja und ihren Mann, deine Schwester und ihre Familie, meine Brüder, das Orchester …','','Klaus et son amie, Sonja et son mari, ta sœur et sa famille, mes frères, l’orchestre…'],
+   ['','Wird das nicht zu viel?','','Cela ne fera pas trop ?'],
+   ['','Das wird teuer.','','Ça va coûter cher.'],
+   ['','Nein, das wird lustig.','','Non, ce sera amusant.'],
+   ['','Alle bringen etwas zu essen oder zu trinken mit.','','Tout le monde apportera quelque chose à manger ou à boire.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ich mag (« j’aime bien ») est la première personne du singulier du présent de l’indicatif de mögen. Vous connaissez aussi la forme de politesse möchte : ich möchte (« je voudrais »), du möchtest (« tu voudrais »).'},
+   {number:2,text:'Le pronom interrogatif wer (« qui ? ») se décline comme l’article défini masculin der. Lorsqu’il est complément d’objet direct, il prend la forme wen à l’accusatif : Wen laden wir ein? (« Qui invitons-nous ? »).'},
+   {number:3,text:'Son, sa se dit sein(e) pour un possesseur masculin ou neutre ; son, sa se dit ihr(e) pour un possesseur féminin ou pluriel. Le possessif s’accorde avec le nom possédé : seine Freundin (« son amie »), ihren Mann (« son mari »).'},
+   {number:4,text:'Werden (« devenir ») est un verbe irrégulier : ich werde, du wirst, er/sie/es wird. Employé avec un adjectif, il exprime un changement ou un état à venir : Das wird zu viel (« Cela fera trop »), Das wird teuer (« Cela va coûter cher »).'},
+   {number:5,text:'Lustig signifie « amusant, drôle ». Le manuel souligne que l’on peut l’employer pour annoncer une fête qui promet d’être agréable.'},
+   {number:6,text:'Mitbringen (« apporter avec soi ») est un verbe à particule séparable : Alle bringen etwas zu essen oder zu trinken mit (« Tout le monde apporte quelque chose à manger ou à boire »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Daniels Bruder ist neunzehn und seine Schwester dreiundzwanzig.',solution:'Le frère de Daniel a dix-neuf ans et sa sœur vingt-trois ans.'},
+   {direction:'de-fr',prompt:'Am fünften Mai feiern wir den Geburtstag von Anna.',solution:'Le 5 mai, nous fêtons l’anniversaire d’Anna.'},
+   {direction:'de-fr',prompt:'Klaus lädt Sonja und ihre Schwester ein.',solution:'Klaus invite Sonja et sa sœur.'},
+   {direction:'de-fr',prompt:'Wird das nicht zu viel?',solution:'Cela ne fera pas trop ?'},
+   {direction:'de-fr',prompt:'Sie sieht ihren Freund um fünfzehn Uhr im Café.',solution:'Elle voit son ami à quinze heures au café.'},
+   {direction:'fr-de',prompt:'… ladet ihr ein? Anna und … … und Thomas und … … .',translation:'Qui invitez-vous ? Anna et ses frères et Thomas et son amie.',solution:'Wen ladet ihr ein? Anna und ihre Brüder und Thomas und seine Freundin.'},
+   {direction:'fr-de',prompt:'… du … ein Fest … Garten oder … Haus?',translation:'Voudrais-tu une fête dans le jardin ou à la maison ?',solution:'Möchtest du ein Fest im Garten oder im Haus?'},
+   {direction:'fr-de',prompt:'Anna und Klaus … uns für Samstagabend …, es … sicher lustig.',translation:'Anna et Klaus nous invitent pour samedi soir, ce sera sûrement amusant.',solution:'Anna und Klaus laden uns für Samstagabend ein, es wird sicher lustig.'},
+   {direction:'fr-de',prompt:'Sie holt … Bruder und … Schwester … am Bahnhof ab.',translation:'Elle va chercher son frère et sa sœur à la gare.',solution:'Sie holt ihren Bruder und ihre Schwester am Bahnhof ab.'},
+   {direction:'fr-de',prompt:'Das Fest … nicht …, alle … etwas … .',translation:'La fête ne sera pas chère, tous apporteront quelque chose.',solution:'Das Fest wird nicht teuer, alle bringen etwas mit.'}
+  ]
+ },
+ {
+  id:'de-les-24',sourceLessonNumber:24,level:'A1',title:'Viens, allons faire des courses !',sourceTitle:'Komm, wir gehen einkaufen!',subtitle:'Faire les courses et payer à la caisse',
+  sourcePages:{dialogue:[105,106,107,108],grammar:[105,106,107,108],exercises:[107,108]},
+  dialogue:[
+   ['','Wir haben das Grillfleisch, die Kartoffeln und den Apfelsaft.','','Nous avons la viande à griller, les pommes de terre et le jus de pomme.'],
+   ['','Was brauchen wir noch?','','De quoi avons-nous encore besoin ?'],
+   ['','Nichts, das ist alles.','','Rien, c’est tout.'],
+   ['','Gut, dann gehen wir zahlen.','','Bien, alors allons payer.'],
+   ['','Halt, wir haben den Sekt vergessen.','','Stop, nous avons oublié le vin mousseux.'],
+   ['','Stimmt! Ich hole ihn.','','Exact ! Je vais le chercher.'],
+   ['','Okay, ich gehe schon mal an die Kasse und stehe Schlange.','','D’accord, je vais déjà à la caisse et je fais la queue.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Der Saft signifie « le jus » et der Apfel « la pomme ». Les deux noms se combinent dans Apfelsaft (« jus de pomme »). Le premier élément d’un nom composé détermine généralement le genre du mot.'},
+   {number:2,text:'Brauchen (« avoir besoin de ») s’emploie avec l’accusatif : Ich brauche etwas (« J’ai besoin de quelque chose »).'},
+   {number:3,text:'Der Sekt est un vin mousseux allemand, souvent servi pour célébrer un événement. Le mot français « champagne » désigne plus précisément le vin de Champagne.'},
+   {number:4,text:'Le participe passé de vergessen (« oublier ») est identique à l’infinitif : vergessen. Ce n’est pas toujours le cas : geschlossen vient de schließen (« fermer »), et vergessen est un verbe fort.'},
+   {number:5,text:'Holen signifie « aller chercher, venir chercher » : Ich hole Brot (« Je vais chercher du pain »). Abholen ajoute l’idée de venir chercher quelqu’un ou quelque chose à un endroit précis.'},
+   {number:6,text:'À l’accusatif, les pronoms personnels deviennent ihn (masculin), sie (féminin), es (neutre), sie (pluriel) : Ich hole ihn (« Je vais le chercher »).'},
+   {number:7,text:'An die Kasse (« à la caisse ») indique un déplacement vers la caisse ; an est suivi de l’accusatif. On dit aussi an das Meer (« au bord de la mer »).'},
+   {number:8,text:'Schlange stehen signifie « faire la queue ». Littéralement, l’expression évoque « être debout en serpent ».'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Sie brauchen Ferien, Herr Spielberg, das ist alles.',solution:'Vous avez besoin de vacances, monsieur Spielberg, c’est tout.'},
+   {direction:'de-fr',prompt:'Ich mag nicht Schlange stehen.',solution:'Je n’aime pas faire la queue.'},
+   {direction:'de-fr',prompt:'Sie kauft einmal pro Woche ein.',solution:'Elle fait ses courses une fois par semaine.'},
+   {direction:'de-fr',prompt:'Haben Sie keinen Sekt? — Doch, ich hole ihn.',solution:'Vous n’avez pas de vin mousseux ? — Si, je vais le chercher.'},
+   {direction:'de-fr',prompt:'Was möchten Sie? Zwei Kilo Kartoffeln?',solution:'Que désirez-vous ? Deux kilos de pommes de terre ?'}
+  ]
+ }
 ];
