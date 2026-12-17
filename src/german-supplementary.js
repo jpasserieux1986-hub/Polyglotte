@@ -1139,4 +1139,43 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Was … … ihm …?',translation:'Qu’est-ce que tu lui as dit ?',solution:'Was hast du ihm gesagt?'}
   ]
  }
+
+,
+ {
+  id:'de-les-38',sourceLessonNumber:38,level:'A1',title:'Chaque chose en son temps',sourceTitle:'Alles zu seiner Zeit',subtitle:'Chercher un costume et parler de mariage',
+  sourcePages:{dialogue:[177,178,179,180],grammar:[177,178,179,180],exercises:[179,180,181,182]},
+  dialogue:[
+   ['','Guten Tag, kann ich Ihnen helfen?','','Bonjour monsieur, puis-je vous aider ?'],
+   ['','Ja, ich suche einen festlichen Anzug.','','Oui, je cherche un costume de cérémonie.'],
+   ['','Schauen Sie mal, hier haben wir einen Smoking.','','Regardez, nous avons un smoking.'],
+   ['','Der Preis ist sehr günstig.','','Le prix est très intéressant.'],
+   ['','Nein, ich will keinen Smoking, ich habe nach einem Anzug gefragt!','','Non, je ne veux pas de smoking, j’ai demandé un costume !'],
+   ['','Darf ich fragen, für welche Gelegenheit?','','Puis-je vous demander pour quelle occasion ?'],
+   ['','Ich will heiraten.','','Je veux me marier.'],
+   ['','Oh, wann denn? Ich gratuliere.','','Oh, quand donc ? Mes félicitations.'],
+   ['','Was trägt denn Ihre zukünftige Frau?','','Que portera donc votre future épouse ?'],
+   ['','Ich weiß nicht, ich kenne sie noch nicht.','','Je ne sais pas, je ne la connais pas encore.'],
+   ['','Ich suche sie, wenn ich den Anzug habe.','','Je la chercherai quand j’aurai le costume.'],
+   ['','Eins nach dem anderen.','','Une chose après l’autre.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Heiraten signifie « épouser, se marier » : Er hat eine Frau geheiratet (« Il a épousé une femme »). Verheiratet sein signifie « être marié ».'},
+   {number:2,text:'Gratulieren (« féliciter ») se construit avec le datif : Ich gratuliere Ihnen zum Geburtstag (« Je vous félicite pour votre anniversaire »). Zum est la contraction de zu + dem.'},
+   {number:3,text:'Dans une proposition subordonnée introduite par wenn, le verbe conjugué se place à la fin : wenn ich den Anzug habe (« quand j’aurai le costume »).'},
+   {number:4,text:'Wenn peut avoir un sens temporel (« quand, chaque fois que ») ou conditionnel (« si »). Le verbe conjugué se place à la fin de la proposition subordonnée.'},
+   {number:5,text:'Eins nach dem anderen signifie « une chose après l’autre ». Eins est ici un pronom numéral substantivé, à distinguer de l’article ein.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Guten Abend, darf ich Ihnen meinen Mann vorstellen?',solution:'Bonsoir, puis-je vous présenter mon mari ?'},
+   {direction:'de-fr',prompt:'Wann heiraten Sie? Nächste Woche?',solution:'Quand vous mariez-vous ? La semaine prochaine ?'},
+   {direction:'de-fr',prompt:'Sie suchen einen Anzug? Für welche Gelegenheit?',solution:'Vous cherchez un costume ? Pour quelle occasion ?'},
+   {direction:'de-fr',prompt:'Sie haben mich nach dem Weg zur Oper gefragt.',solution:'Vous m’avez demandé le chemin pour aller à l’opéra.'},
+   {direction:'de-fr',prompt:'Liebling, ich gratuliere dir zum Geburtstag.',solution:'Chérie, je te souhaite un bon anniversaire.'},
+   {direction:'fr-de',prompt:'Ich weiß nicht …, …, … .',translation:'Je ne sais pas qui c’est, je ne le connais pas.',solution:'Ich weiß nicht, wer das ist, ich kenne ihn nicht.'},
+   {direction:'fr-de',prompt:'Darf ich Sie … … fragen und Sie einladen? — Nicht so …, eins … … .',translation:'Puis-je vous demander votre nom et vous inviter ? — Pas si vite, une chose après l’autre.',solution:'Darf ich Sie nach Ihrem Namen fragen und Sie einladen? — Nicht so schnell, eins nach dem anderen.'},
+   {direction:'fr-de',prompt:'Was … …? Kann ich … …?',translation:'Que cherchez-vous ? Puis-je vous aider ?',solution:'Was suchen Sie? Kann ich Ihnen helfen?'},
+   {direction:'fr-de',prompt:'Ich nehme … …, der Preis ist … .',translation:'Je prends le costume, le prix est intéressant.',solution:'Ich nehme den Anzug, der Preis ist günstig.'},
+   {direction:'fr-de',prompt:'… … Ihnen meine … … vorstellen?',translation:'Puis-je vous présenter ma future femme ?',solution:'Darf ich Ihnen meine zukünftige Frau vorstellen?'}
+  ]
+ }
 ];
