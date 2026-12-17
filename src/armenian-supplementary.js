@@ -30,7 +30,7 @@ export const armenianSupplementaryLessons = [
   ['','Գնանք զբոսնենք։','Genanq zbosnéng','Allons nous promener.'],
   ['','Միասին գնանք։','Miasin genanq','Allons-y ensemble.']
  ],sourceNotes:[
-{number:1,text:'ո (o) se prononce toujours « o ». ո (vo) se prononce également « o » lorsqu’il n’est pas en début de mot, comme dans տոն (tdon, « fête »).'},
+{number:1,text:'օ (o) se prononce toujours « o ». ո (vo) se prononce également « o » lorsqu’il n’est pas en début de mot, comme dans տոն (tdon, « fête »).'},
 {number:2,text:'Les traits de liaison de la translittération indiquent que la consonne finale du premier mot se rattache à la voyelle initiale du suivant.'},
 {number:3,text:'Entre plusieurs consonnes, un « e » d’appui peut être prononcé sans être écrit, pour faciliter l’articulation : գնանք (genanq, « allons »).'},
 {number:4,text:'գ (g) se prononce toujours comme un g dur. Dans la translittération, on n’ajoute pas de u après g.'}
@@ -145,7 +145,7 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon camarade',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
 ['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon camarade est peintre.'],
 ['','Նա ռուս է։','Na rrous_é','Il est Russe.'],
-['','Աչքերը կապույտ են։','Atchkéré kapouïtd_én','Il a les yeux bleus.'],
+['','Աչքերը կապույտ են։','Atchkéré kapbouïtd_én','Il a les yeux bleus.'],
 ['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
 ['','Աշխատում ենք միասին։','Achkhatdoum énq miasin','Nous travaillons ensemble.']
 ],sourceNotes:[
