@@ -716,4 +716,77 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Δεν … … .',translation:'Je n’ai pas d’appétit.',solution:'Δεν έχω όρεξη.'}
   ]
  }
+
+,
+ {
+  id:'el-les-30',sourceLessonNumber:30,level:'A1',title:'Le matin',sourceTitle:'Το πρωί',subtitle:'Se réveiller tôt et prendre le petit-déjeuner avant l’arrivée',
+  sourcePages:{dialogue:[103,104,105,106],grammar:[103,104],exercises:[105,106]},
+  dialogue:[
+   ['','Την άλλη μέρα, ο Νίκος ξυπνάει το πρωί.','Tin áll i méra, o Níkos xipnái to proí.','Le lendemain, Nikos se réveille le matin.'],
+   ['','Έξι και μισή και η Λίτσα κοιμάται ακόμα.','Éxi ke misí ke i Lítsa kimáte akóma.','Il est six heures et demie et Litsa dort encore.'],
+   ['','Άντε, παιδιά, σηκωθείτε!','Ánde, pedhiá, sikothéite!','Allez, les enfants, levez-vous !'],
+   ['','Πεινάω και θέλω να φάω.','Pin áo ke thélo na fáo.','J’ai faim et je veux manger.'],
+   ['','Ε, και; λέει ο Κώστας που ξυπνάει.','E, ke? léi o Kóstas pou xipnái.','Et alors ? dit Kostas qui se réveille.'],
+   ['','Και σε λίγο φθάνει το πλοίο στο Λιμένα.','Ke se lígo ftháni to plío sto Liména.','Et d’ici peu, le bateau arrive à Liménas.'],
+   ['','Πρέπει να πάρουμε πρωινό πριν φθάσουμε.','Prépi na pár oume proinó prin fthásoume.','Il faut prendre le petit-déjeuner avant d’arriver.'],
+   ['','Να, βρε παιδί, καλά. Μην ανησυχείς, δύο λεπτά κι’ ερχόμαστε.','Na, vre pedhí, kalá. Min anisichís, dhío leptá ki erchóm aste.','Ça va, ne t’inquiète pas, deux minutes et nous arrivons.'],
+   ['','Εντάξει, σας περιμένω κάτω.','Endáxi, sas periméno káto.','D’accord, je vous attends en bas.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ξυπνάω et ξυπνώ sont deux formes du même verbe (« se réveiller »). Κοιμάμαι (« dormir ») est un verbe à la voix médio-passive : η Λίτσα κοιμάται (« Litsa dort »).'},
+   {number:2,text:'Τα ξημερώματα signifie « à l’aube, au petit matin ». C’est un nom neutre pluriel qui désigne les premières heures du jour.'},
+   {number:3,text:'Les verbes en -ώ, -άς, -ά appartiennent à une conjugaison fréquente : ξυπνάω/ξυπνώ, ξυπνάς, ξυπνάει/ξυπνά ; πεινάω, πεινάς, πεινάει.'},
+   {number:4,text:'Πρέπει (« il faut, devoir ») est impersonnel et s’emploie à la troisième personne du singulier. Il est suivi de να et du subjonctif : Πρέπει να πάρουμε πρωινό (« Il faut que nous prenions le petit-déjeuner »).'},
+   {number:5,text:'Μην est la négation employée avec le subjonctif et l’impératif : Μην ανησυχείς! (« Ne t’inquiète pas ! »). Elle se distingue de δεν, employé avec l’indicatif.'},
+   {number:6,text:'Κάτω signifie « en bas, dessous » ; avec από, il peut signifier « sous » : κάτω από το τραπέζι (« sous la table »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Η ώρα είναι έξι και είκοσι λεπτά.',solution:'Il est six heures vingt.'},
+   {direction:'el-fr',prompt:'Τα παιδιά κοιμούνται ακόμα.',solution:'Les enfants dorment encore.'},
+   {direction:'el-fr',prompt:'Ναι, σε δέκα λεπτά θα ξυπνήσω.',solution:'Oui, dans dix minutes, je vais me réveiller.'},
+   {direction:'el-fr',prompt:'Πώς να ξυπνάω κάθε μέρα νωρίς το πρωί;',solution:'Comment vais-je me réveiller tous les jours tôt le matin ?'},
+   {direction:'el-fr',prompt:'Πρέπει να του μιλήσετε ανοιχτά.',solution:'Vous devez lui parler ouvertement.'},
+   {direction:'fr-el',prompt:'Σηκωθείτε, … …!',translation:'Levez-vous, il est tard !',solution:'Σηκωθείτε, αργά είναι!'},
+   {direction:'fr-el',prompt:'Πρέπει … … στις έξι.',translation:'Je dois partir à six heures.',solution:'Πρέπει να φύγω στις έξι.'},
+   {direction:'fr-el',prompt:'Τι ώρα να σας φέρω … …;',translation:'À quelle heure dois-je vous apporter le petit-déjeuner ?',solution:'Τι ώρα να σας φέρω το πρωινό;'},
+   {direction:'fr-el',prompt:'Το πλοίο που φεύγει τώρα, πότε …;',translation:'Le bateau qui part maintenant, quand arrive-t-il ?',solution:'Το πλοίο που φεύγει τώρα, πότε φθάνει;'},
+   {direction:'fr-el',prompt:'Φθάνει … … … .',translation:'Il arrive le lendemain matin.',solution:'Φθάνει την άλλη μέρα το πρωί.'}
+  ]
+ },
+ {
+  id:'el-les-31',sourceLessonNumber:31,level:'A1',title:'Le petit-déjeuner',sourceTitle:'Το πρωινό',subtitle:'Commander un petit-déjeuner au bar',
+  sourcePages:{dialogue:[105,106,107,108],grammar:[105,106,107,108],exercises:[107,108]},
+  dialogue:[
+   ['','Ο Νίκος μπαίνει στο μπαρ και κάθεται σ’ ένα τραπέζι.','O Níkos béni sto bar ke kátheta i se éna trapézi.','Nikos entre au bar et s’assied à une table.'],
+   ['','Ο σερβιτόρος λέει:','O servitóros léi:','Le serveur dit :'],
+   ['','Σας ακούω.','Sas akoúo.','Je vous écoute.'],
+   ['','Έναν καφέ με γάλα και έναν χυμό πορτοκάλι, παρακαλώ.','Énan kafé me gála ke énan chimó portokáli, parakaló.','Un café au lait et un jus d’orange, s’il vous plaît.'],
+   ['','Θέλετε να φάτε κάτι;','Thélete na fáte káti?','Vous souhaitez manger quelque chose ?'],
+   ['','Ναι, τι έχετε;','Ne, ti échete?','Oui, qu’avez-vous ?'],
+   ['','Έχουμε κρουασάν, ψωμί, βούτυρο και μαρμελάδα ή μέλι.','Échoume krouasán, psomí, voútiro ke marmeládha í méli.','Nous avons des croissants, du pain, du beurre et de la confiture ou du miel.'],
+   ['','Έχουμε και αυγά τηγανητά με μπέικον και φρυγανιές.','Échoume ke avgá tighanitá me béikon ke fryganiés.','Nous avons aussi des œufs au plat avec du bacon et des biscottes.'],
+   ['','Γιαούρτι δεν έχετε;','Yaoúrti dhen échete?','Vous n’avez pas de yaourt ?'],
+   ['','Μάλιστα, γιαούρτι με καρύδια και μέλι.','Málista, yaoúrti me karídhia ke méli.','Si, du yaourt avec des noix et du miel.'],
+   ['','Εντάξει, φέρτε μου και γιαούρτι.','Endáxi, férte mou ke yaoúrti.','D’accord, apportez-moi aussi du yaourt.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Χυμό πορτοκάλι (« jus d’orange ») s’emploie souvent sans από. On peut aussi dire χυμό από πορτοκάλι.'},
+   {number:2,text:'Μάλιστα est une réponse polie et affirmative, proche de « oui, certainement, bien sûr ». Elle peut être plus formelle que ναι.'},
+   {number:3,text:'Φέρνω signifie « apporter ». Le radical du présent est φέρν- ; le thème de l’aoriste est φερ- : έφερα. L’impératif pluriel est φέρτε (« apportez »).'},
+   {number:4,text:'Μαρμελάδα signifie « confiture », βούτυρο « beurre », μέλι « miel », καρύδια « noix », γιαούρτι « yaourt », φρυγανιά « biscotte ».'},
+   {number:5,text:'Les mots κρουασάν et μπέικον sont des emprunts. Le mot κρουασάν reste invariable ; μπέικον désigne le bacon.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ο Νίκος τρώει ένα γιαούρτι και πίνει τον καφέ του.',solution:'Nikos mange un yaourt et boit son café.'},
+   {direction:'el-fr',prompt:'Τρώω ψωμί με βούτυρο και μαρμελάδα κάθε μέρα.',solution:'Je mange du pain avec du beurre et de la confiture chaque jour.'},
+   {direction:'el-fr',prompt:'Φέρτε μου έναν καφέ με λίγο γάλα.',solution:'Apportez-moi un café avec un peu de lait.'},
+   {direction:'el-fr',prompt:'Έχετε χυμό πορτοκάλι; — Βεβαίως, εδώ είναι.',solution:'Avez-vous du jus d’orange ? — Bien sûr, le voici.'},
+   {direction:'el-fr',prompt:'Σήμερα το πρωί φεύγω νωρίς.',solution:'Ce matin, je pars tôt.'},
+   {direction:'fr-el',prompt:'Κάθε πρωί … … αργά.',translation:'Chaque matin, je me réveille tard.',solution:'Κάθε πρωί ξυπνάω αργά.'},
+   {direction:'fr-el',prompt:'Το πρωί … το … μου … .',translation:'Le matin, je prends mon petit-déjeuner à la hâte.',solution:'Το πρωί τρώω το πρωινό μου γρήγορα.'},
+   {direction:'fr-el',prompt:'Ποια … σ’ αρέσει πιο πολύ;',translation:'Quelle confiture préfères-tu ?',solution:'Ποια μαρμελάδα σ’ αρέσει πιο πολύ;'},
+   {direction:'fr-el',prompt:'Δεν υπάρχει … στη … .',translation:'Il n’y a pas d’atmosphère sur la lune.',solution:'Δεν υπάρχει ατμόσφαιρα στη σελήνη.'},
+   {direction:'fr-el',prompt:'Μήπως θέλεις … με …;',translation:'Peut-être veux-tu une biscotte avec du beurre ?',solution:'Μήπως θέλεις φρυγανιά με βούτυρο;'}
+  ]
+ }
 ];
