@@ -1251,4 +1251,29 @@ exercises:[
   {direction:'pt-fr',prompt:'O Rossio fica em Lisboa.',solution:'Le Rossio se trouve à Lisbonne.'}
  ]
 }
+
+,
+{
+ id:'pt-les-40',sourceLessonNumber:40,level:'A1',title:'Leur gendre est très optimiste',sourceTitle:'O genro deles é muito otimista',subtitle:'Parler de la famille et de la situation professionnelle',
+ sourcePages:{dialogue:[167,168,169],grammar:[168],exercises:[169]},
+ dialogue:[
+  ['','O Sr. Antunes, há tanto tempo que não o via!','','Monsieur Antunes, cela fait si longtemps que je ne vous avais pas vu !'],
+  ['','Pois é? Sr. Fonseca e D. Fernanda, há muito tempo. Como estão os vossos filhos e netos?','','En effet ! Monsieur Fonseca et madame Fernanda, cela fait longtemps. Comment vont vos enfants et petits-enfants ?'],
+  ['','Estão todos bem, obrigado.','','Ils vont tous bien, merci.'],
+  ['','Os nossos netos é que estão bastante preguiçosos, embora também tenham muitas qualidades, pois são carinhosos e sossegados.','','Ce sont nos petits-enfants qui sont assez paresseux, même s’ils ont aussi beaucoup de qualités, car ils sont affectueux et calmes.'],
+  ['','Já o nosso António continua muito trabalhador e sempre ocupado. E a vossa família?','','Quant à notre António, il reste très travailleur et toujours occupé. Et votre famille ?'],
+  ['','Estão todos bem. A Rita, a nossa nora, já encontrou emprego e a Sandra, a nossa filha mais velha, vai casar em breve.','','Tout le monde va bien. Rita, notre belle-fille, a déjà trouvé un emploi et Sandra, notre fille aînée, va bientôt se marier.'],
+  ['','O noivo é muito simpático e sério e nós estamos muito contentes com este casal.','','Le fiancé est très sympathique et sérieux et nous sommes très contents de ce couple.'],
+  ['','Que bom! Sabem quem está agora no desemprego?','','Comme c’est bien ! Savez-vous qui est actuellement au chômage ?'],
+  ['','O genro dos Rodrigues. Mas ele é muito otimista e acha que vai encontrar trabalho rapidamente.','','Le gendre des Rodrigues. Mais il est très optimiste et pense qu’il trouvera rapidement du travail.'],
+  ['','O que é que ele faz?','','Que fait-il comme métier ?'],
+  ['','Ele é jornalista, um jornalista otimista.','','Il est journaliste, un journaliste optimiste.']
+ ],
+ sourceNotes:[
+  {number:1,text:'O Sr. est l’abréviation de o senhor (« monsieur ») ; D. est l’abréviation de Dona, une forme de politesse employée devant le prénom.'},
+  {number:2,text:'Le vocabulaire de la famille : genro (« gendre »), nora (« belle-fille »), noivo (« fiancé »), netos (« petits-enfants »).'},
+  {number:3,text:'Embora (« bien que, même si ») introduit une concession et est suivi ici du subjonctif : embora tenham muitas qualidades (« bien qu’ils aient beaucoup de qualités »).'}
+ ],
+ exercises:[]
+}
 ];
