@@ -844,4 +844,42 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Wann … wir an? Ich möchte … … trinken.',translation:'Quand est-ce qu’on s’arrête ? J’aimerais boire un café.',solution:'Wann halten wir an? Ich möchte einen Kaffee trinken.'}
   ]
  }
+
+,
+ {
+  id:'de-les-30',sourceLessonNumber:30,level:'A1',title:'Le règlement, c’est le règlement',sourceTitle:'Dienst ist Dienst und Schnaps ist Schnaps',subtitle:'Parler des obligations professionnelles et des horaires',
+  sourcePages:{dialogue:[137,138,139,140,141,142],grammar:[137,138,139,140,141,142],exercises:[139,140,141,142]},
+  dialogue:[
+   ['','Ich bitte Sie, bleiben Sie doch noch ein wenig!','','Je vous en prie, restez donc encore un peu !'],
+   ['','Es ist nicht spät.','','Il n’est pas tard.'],
+   ['','Ich weiß, aber ich muss morgen früh aufstehen.','','Je sais, mais je dois me lever tôt demain.'],
+   ['','Warum müssen Sie denn so früh aufstehen?','','Pourquoi devez-vous donc vous lever si tôt ?'],
+   ['','Morgen ist Dienstag und dienstags kontrolliert mein Chef persönlich die Ankunftszeit.','','Demain, c’est mardi et, le mardi, mon patron contrôle personnellement l’heure d’arrivée.'],
+   ['','Aber nein, morgen ist nicht Dienstag, sondern Mittwoch.','','Mais non, demain, ce n’est pas mardi, mais mercredi.'],
+   ['','Sie können noch bleiben!','','Vous pouvez encore rester !'],
+   ['','Ach, Dienstag, Mittwoch oder Donnerstag, das ist dasselbe für meinen Chef.','','Ah, mardi, mercredi ou jeudi, c’est la même chose pour mon patron.'],
+   ['','Wissen Sie, für ihn ist jeder Tag „Dienstag“.','','Vous savez, pour lui, chaque jour est « jour de service ».']
+  ],
+  sourceNotes:[
+   {number:1,text:'Le proverbe Dienst ist Dienst und Schnaps ist Schnaps signifie littéralement « le service, c’est le service et le schnaps, c’est le schnaps ». Il rappelle que les obligations professionnelles restent distinctes des loisirs.'},
+   {number:2,text:'Wenig signifie « peu » ; ein wenig signifie « un peu ».'},
+   {number:3,text:'Müssen est un verbe modal qui exprime une obligation ou une nécessité : ich muss, du musst, er/sie/es muss ; au pluriel : wir müssen, ihr müsst, sie müssen.'},
+   {number:4,text:'Aufstehen (« se lever ») est un verbe à particule séparable : ich stehe auf, du stehst auf, er steht auf. La particule auf se place à la fin de la proposition.'},
+   {number:5,text:'Aber signifie « mais ». Après une proposition négative, sondern introduit l’opposition corrective : Morgen ist nicht Dienstag, sondern Mittwoch (« Demain, ce n’est pas mardi, mais mercredi »).'},
+   {number:6,text:'Dasselbe signifie « la même chose ». C’est un pronom démonstratif neutre ; il ne varie pas selon le genre de ce qui est comparé.'},
+   {number:7,text:'Jeder signifie « chaque, chacun » et se décline comme l’article défini : jeder Mann, jede Frau, jedes Kind.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Sonntags essen wir nicht zu Hause.',solution:'Le dimanche, nous ne mangeons pas à la maison.'},
+   {direction:'de-fr',prompt:'Jede Woche trifft sie einmal ihre Freundin.',solution:'Chaque semaine, elle rencontre son amie une fois.'},
+   {direction:'de-fr',prompt:'Es ist immer dasselbe, sie steht zu spät auf!',solution:'C’est toujours la même chose, elle se lève trop tard !'},
+   {direction:'de-fr',prompt:'Ich muss leider gehen, meine Frau wartet schon lange.',solution:'Je dois malheureusement partir, ma femme m’attend depuis longtemps.'},
+   {direction:'de-fr',prompt:'Trinken Sie nicht zu viel Schnaps!',solution:'Ne buvez pas trop de schnaps !'},
+   {direction:'fr-de',prompt:'… nach Hause gehen, es ist schon … und er hat um sechs Uhr … .',translation:'Il faut qu’il rentre, il est déjà tard et il prend son service à six heures.',solution:'Er muss nach Hause gehen, es ist schon spät und er hat um sechs Uhr Dienst.'},
+   {direction:'fr-de',prompt:'… dich, … noch … … . … ist ein Vergnügen … mich.',translation:'Je t’en prie, reste encore un peu, chaque minute est un plaisir pour moi.',solution:'Ich bitte dich, bleib noch ein wenig. Jede Minute ist ein Vergnügen für mich.'},
+   {direction:'fr-de',prompt:'Heute ist … …, … Donnerstag.',translation:'Aujourd’hui, on n’est pas mercredi, mais jeudi.',solution:'Heute ist nicht Mittwoch, sondern Donnerstag.'},
+   {direction:'fr-de',prompt:'Es ist immer …, … geht man … ins Büro und … trinkt man … und … .',translation:'C’est toujours la même chose : le matin, on va au bureau, et le soir, on boit de la bière et du schnaps.',solution:'Es ist immer dasselbe, morgens geht man ins Büro und abends trinkt man Bier und Schnaps.'},
+   {direction:'fr-de',prompt:'… bitte …, … … Sie … .',translation:'Levez-vous, s’il vous plaît, je dois vous contrôler.',solution:'Stehen Sie bitte auf, ich muss Sie kontrollieren.'}
+  ]
+ }
 ];
