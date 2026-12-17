@@ -1079,19 +1079,20 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ամեն տարի նույն օրը գնում ենք …։',translation:'Tous les ans, le même jour, nous allons à Tsitsernakaberd.',solution:'Ամեն տարի նույն օրը գնում ենք Ծիծեռնակաբերդ։'},
 {direction:'fr-hy',prompt:'Մարդկային հոծ խմբերը գնում են …։',translation:'Des groupes denses de personnes vont là-bas.',solution:'Մարդկային հոծ խմբերը գնում են այնտեղ։'}
 ]},
-{id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437],grammar:[436,437],exercises:[437]},dialogue:[
-['','Գնացքից ուշանում ենք, կարո՞ղ եք մեզ շտապ կայարան հասցնել։','Genatsqits ouchanoum énq, karogh éq méz shtap kayaran hasnél','Nous allons manquer le train ! Pouvez-vous nous conduire rapidement à la gare ?'],
-['','Չեմ խոստանում, բայց կաշխատեմ։','Tchém khostdanoum, baïts kachkhatém','Je ne vous le promets pas, mais j’essaierai.'],
-['','Համեցե՛ք, նստեցե՛ք։ Ձեր բախտից, այսօր երթևեկությունը թեթև է։','Hametséq, nestdétséq. Dzér bakhtits, aïsor yertévékoutioune tétév é','Prenez place ! Par chance, aujourd’hui la circulation est fluide.'],
-['','Ա՜հ, վերջապես կայարանի ճանապարհին ենք, հուսով եմ, որ ոչինչ չենք մոռացել։','Ah, vertchapbés kayarani chanaparhin énq, housov ém, vor votchintch tchéng moratsél','Ah, enfin nous sommes sur le chemin de la gare ; j’espère que nous n’avons rien oublié.'],
-['','Ամենակարևորը՝ արդուզարդիս պայուսակը վերցրել եմ։','Aménakarévoré, ardouzardis payousake vértsrél ém','Le plus important, j’ai pris ma trousse de toilette.'],
-['','Եթե ոչ, ստիպված կլինեինք տեղ հասնելիս ատամի խոզանակ, օճառ և օծանելիքներ գնել։','Yété votch, stdipvatz klinéinq tdégh hasnélis atami khozanak, otchar yév otsaneliqnér genél','Sinon, nous aurions été obligés d’acheter une brosse à dents, du savon et du parfum en arrivant.'],
-['','Իսկ տոմսերը, տոմսերը մո՞տդ են։','Isk tomsére, tomsére motd én','Mais les billets, les billets sont-ils sur toi ?'],
-['','Ինձ մոտ միայն իմ տոմսն է։','Indz motd miain im tomsn é','Je n’ai que mon billet.'],
-['','Իսկ անձնագիրդ պայուսակիդ մեջ չէ՞, ստուգի՛ր անմիջապես։','Isk andznagird payousakid métch tché? Stougir anmidjapés','Et ton passeport, il n’est pas dans ton sac ? Vérifie tout de suite !'],
-['','Չես սխալվում, տոմսս իսկապես պայուսակիս մեջ է՝ անձնագրիս հետ միասին։','Tchés sekhalvoum, tomses iskapbés payousakis métch é, andznagris hétd miasin','Tu ne te trompes pas, mon billet est bien dans mon sac avec mon passeport.'],
-['','Ահա՛, կայարանում ենք, ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ ունենք։','Aha, kayaranoum énq, votch miain tchéng ouchatsél, ail dérr qsan ropé él ounénq','Voilà, nous sommes à la gare ; non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes devant nous.'],
-['','Կարող ենք նույնիսկ մի-մի բաժակ գարեջուր խմել դիմացի սրճարանում։','Karogh énq nouïnisk mi-mi bajak garédjour khemél dimatsi sertjaranoum','Nous pouvons même boire chacun un verre de bière au café d’en face !']
+{id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437,
+{number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'}],grammar:[436,437],exercises:[437]},dialogue:[
+['','Գնացքից ուշանում ենք, կարո՞ղ եք մեզ շտապ կայարան հասցնել։','','Nous allons manquer le train ! Pouvez-vous nous conduire rapidement à la gare ?'],
+['','Չեմ խոստանում, բայց կաշխատեմ։','','Je ne vous le promets pas, mais j’essaierai.'],
+['','Համեցե՛ք, նստեցե՛ք։ Ձեր բախտից, այսօր երթևեկությունը թեթև է։','','Prenez place ! Par chance, aujourd’hui la circulation est fluide.'],
+['','Ա՜հ, վերջապես կայարանի ճանապարհին ենք, հուսով եմ, որ ոչինչ չենք մոռացել։','','Ah, enfin nous sommes sur le chemin de la gare ; j’espère que nous n’avons rien oublié.'],
+['','Ամենակարևորը՝ արդուզարդիս պայուսակը վերցրել եմ։','','Le plus important, j’ai pris ma trousse de toilette.'],
+['','Եթե ոչ, ստիպված կլինեինք տեղ հասնելիս ատամի խոզանակ, օճառ և օծանելիքներ գնել։','','Sinon, nous aurions été obligés d’acheter une brosse à dents, du savon et du parfum en arrivant.'],
+['','Իսկ տոմսերը, տոմսերը մո՞տդ են։','','Mais les billets, les billets sont-ils sur toi ?'],
+['','Ինձ մոտ միայն իմ տոմսն է։','','Je n’ai que mon billet.'],
+['','Իսկ անձնագիրդ պայուսակիդ մեջ չէ՞, ստուգի՛ր անմիջապես։','','Et ton passeport, il n’est pas dans ton sac ? Vérifie tout de suite !'],
+['','Չես սխալվում, տոմսս իսկապես պայուսակիս մեջ է՝ անձնագրիս հետ միասին։','','Tu ne te trompes pas, mon billet est bien dans mon sac avec mon passeport.'],
+['','Ահա՛, կայարանում ենք, ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ ունենք։','','Voilà, nous sommes à la gare ; non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes devant nous.'],
+['','Կարող ենք նույնիսկ մի-մի բաժակ գարեջուր խմել դիմացի սրճարանում։','','Nous pouvons même boire chacun un verre de bière au café d’en face !']
 ],sourceNotes:[
 {number:1,text:'Ուշանալ signifie « être en retard ». Գնացքից ուշանալ signifie « manquer / être en retard pour le train ».'},
 {number:2,text:'Ձեր բախտից signifie « par chance / grâce à votre chance ». Երթևեկություն signifie « circulation ».'},
@@ -1110,19 +1111,19 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore trente minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
 ]},
 {id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440,441]},dialogue:[
-['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Tchgitdém intch kerakour pbatdrastél aïsor','Je ne sais pas quel plat préparer aujourd’hui.'],
-['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','Chouchan, karogh és mi khorhourt tdal indz','Chouchan, peux-tu me donner un conseil ?'],
-['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat par cette chaleur.'],
-['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Hétévir im orinakin, yérékonére miain mirq ker yév ketdésnés, vor avéli kaïtdar ou yéritdasart kezgas kéz','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
-['','Ա՜խ, եթե կարողանայի…','Akh, yété karoghanayi','Ah, si seulement je le pouvais…'],
-['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի կշտանա։','Baïts intchpbés inqd él gitdés, amusines lav akhorjak ouni yév arrants tdaq tjachi tchi kchtana','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas rassasié sans repas chaud.'],
-['','Լավ միտք ունեմ, ե՛կ Պետրոսին անակնկալի բերենք։','Lav mitq ouném, yék Pétrosin anaknkali bérénq','J’ai une bonne idée, faisons une surprise à Pétros.'],
-['','Այս երեկո ճաշի փոխարեն նրա համար մրգով սալաթ պատրաստենք։','Aïs yéréko tjachi pokharén nera hamar mrgov salat pbatdrasténq','Ce soir, préparons-lui une salade de fruits à la place du repas.'],
-['','Գնանք շուկա և գնենք տանձ, խնձոր, ծիրան, դեղձ և խաղող։','Genanq chouka yév genénq tdandz, khendzor, tziran, déghdz yév khaghogh','Allons au marché acheter des poires, des pommes, des abricots, des pêches et du raisin.'],
-['','Սեխ և ձմերուկ էլ չմոռանանք։ Ափսոս, որ նարնջի և կեռասի ժամանակն արդեն անցել է։','Sekh yév dzmerouk él tchemorrananq. Apsos, vor narnji yév kérasi jamanakn artén antsél é','N’oublions pas non plus le melon et la pastèque. Dommage que la saison des oranges et des cerises soit déjà passée.'],
-['','Ճիշտ է, բայց կարելի է դեռ թարմ թուզ գտնել շուկայում։','Tchicht é, baïts karéli é dérr tarm touz ktdnél choukaïoum','C’est vrai, mais on peut encore trouver des figues fraîches au marché.'],
-['','Պետրոսը թուզ սիրում է՞։','Pétrose touz siroum é','Pétros aime-t-il les figues ?'],
-['','Սիրում է, այնուամենայնիվ նա ամենից շատ միս է սիրում, և… քանի որ գնալու ենք շուկա…','Siroum é, aïnouaménaïn na aménits chatd mis é siroum, yév… qani vor genalou énq chouka…','Oui, il les aime, mais il préfère la viande ; et puisque nous allons au marché…']
+['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','','Je ne sais pas quel plat préparer aujourd’hui.'],
+['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','','Chouchan, peux-tu me donner un conseil ?'],
+['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','','Je te conseillerais de ne pas préparer de plat par cette chaleur.'],
+['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
+['','Ա՜խ, եթե կարողանայի…','','Ah, si seulement je le pouvais…'],
+['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի կշտանա։','','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas rassasié sans repas chaud.'],
+['','Լավ միտք ունեմ, ե՛կ Պետրոսին անակնկալի բերենք։','','J’ai une bonne idée, faisons une surprise à Pétros.'],
+['','Այս երեկո ճաշի փոխարեն նրա համար մրգով սալաթ պատրաստենք։','','Ce soir, préparons-lui une salade de fruits à la place du repas.'],
+['','Գնանք շուկա և գնենք տանձ, խնձոր, ծիրան, դեղձ և խաղող։','','Allons au marché acheter des poires, des pommes, des abricots, des pêches et du raisin.'],
+['','Սեխ և ձմերուկ էլ չմոռանանք։ Ափսոս, որ նարնջի և կեռասի ժամանակն արդեն անցել է։','','N’oublions pas non plus le melon et la pastèque. Dommage que la saison des oranges et des cerises soit déjà passée.'],
+['','Ճիշտ է, բայց կարելի է դեռ թարմ թուզ գտնել շուկայում։','','C’est vrai, mais on peut encore trouver des figues fraîches au marché.'],
+['','Պետրոսը թուզ սիրում է՞։','','Pétros aime-t-il les figues ?'],
+['','Սիրում է, այնուամենայնիվ նա ամենից շատ միս է սիրում, և… քանի որ գնալու ենք շուկա…','','Oui, il les aime, mais il préfère la viande ; et puisque nous allons au marché…']
 ],sourceNotes:[
 {number:1,text:'Խորհուրդ տալ signifie « donner un conseil ». Խորհուրդ կտամ est le futur : « je conseillerai / je te conseillerais ».'},
 {number:2,text:'Հետևել իմ օրինակին signifie « suivre mon exemple ». L’impératif Հետևիր s’adresse à une personne que l’on tutoie.'},
@@ -1145,8 +1146,8 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Պետրոսը լավ … ունի։',translation:'Pétros a bon appétit.',solution:'Պետրոսը լավ ախորժակ ունի։'}
 ]},
 {id:'hy-les-52',sourceLessonNumber:52,level:'A1',title:'Quelle date sommes-nous aujourd’hui ?',sourceTitle:'Այսօր ամսի քանի՞սն է',subtitle:'Demander la date et compter les jours avant le salaire',sourcePages:{dialogue:[441],grammar:[441],exercises:[]},dialogue:[
-['','Այսօր ամսի քսանն է։','Aïsor amsi qsann é','Aujourd’hui, nous sommes le vingt du mois.'],
-['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','Ourémen mintchév achkhatavardz stdanalé dérr tdase or ounénq','Alors, il nous reste encore dix jours avant de toucher le salaire…']
+['','Այսօր ամսի քսանն է։','','Aujourd’hui, nous sommes le vingt du mois.'],
+['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','','Alors, il nous reste encore dix jours avant de toucher le salaire…']
 ],sourceNotes:[
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
 {number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
