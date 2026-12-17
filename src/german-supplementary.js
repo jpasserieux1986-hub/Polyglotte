@@ -1178,4 +1178,75 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… … Ihnen meine … … vorstellen?',translation:'Puis-je vous présenter ma future femme ?',solution:'Darf ich Ihnen meine zukünftige Frau vorstellen?'}
   ]
  }
+
+,
+ {
+  id:'de-les-39',sourceLessonNumber:39,level:'A1',title:'Les temps changent',sourceTitle:'Die Zeiten ändern sich',subtitle:'Parler de sa famille et écrire à ses proches',
+  sourcePages:{dialogue:[181,182,183,184],grammar:[181,182,183,184],exercises:[185,186]},
+  dialogue:[
+   ['','Wem schreibst du, wenn ich fragen darf?','','À qui écris-tu, si je peux te le demander ?'],
+   ['','Meinem Onkel in Amerika.','','À mon oncle en Amérique.'],
+   ['','Du hast einen Onkel in Amerika?','','Tu as un oncle en Amérique ?'],
+   ['','Klar, alle haben doch Verwandte dort.','','Évidemment, tout le monde a des parents là-bas.'],
+   ['','Außer mir, ich habe niemand dort.','','Sauf moi, je n’ai personne là-bas.'],
+   ['','Das ist wirklich Pech!','','Ce n’est vraiment pas de chance !'],
+   ['','Warum denn? Ich verstehe dich nicht.','','Pourquoi donc ? Je ne te comprends pas.'],
+   ['','Na, wem schickst du denn Briefe, wenn du Geld brauchst?','','Eh bien, à qui envoies-tu des lettres quand tu as besoin d’argent ?'],
+   ['','Kein Problem! Ich schreibe meiner Tante in China.','','Aucun problème ! J’écris à ma tante en Chine.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Wem est le datif du pronom interrogatif wer (« qui ? »). Le datif s’emploie notamment avec schreiben dans le sens de « écrire à quelqu’un » : Ich schreibe meinem Onkel (« J’écris à mon oncle »).'},
+   {number:2,text:'Der Verwandte (« le parent ») désigne un membre de la famille. C’est un nom masculin dérivé d’un adjectif ; son pluriel est die Verwandten.'},
+   {number:3,text:'Außer (« sauf, excepté ») est suivi du datif : außer mir (« sauf moi »), außer meinem Onkel (« sauf mon oncle »).'},
+   {number:4,text:'Wenn peut signifier « quand, chaque fois que » ou « si ». Il introduit une proposition subordonnée dans laquelle le verbe conjugué se place à la fin : wenn du Geld brauchst.'},
+   {number:5,text:'Le datif féminin singulier se termine toujours par -r pour les articles et les possessifs : meiner Tante (« à ma tante »), deiner Freundin (« à ton amie »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Sie ändert sich nicht mehr.',solution:'Elle ne change plus.'},
+   {direction:'de-fr',prompt:'Mein Onkel aus China verbringt immer seinen Urlaub in Europa.',solution:'Mon oncle de Chine passe toujours ses congés en Europe.'},
+   {direction:'de-fr',prompt:'Wem schreiben Sie? Ihrem Chef?',solution:'À qui écrivez-vous ? À votre patron ?'},
+   {direction:'de-fr',prompt:'Suchen Sie mich, wenn Sie Geld brauchen.',solution:'Cherchez-moi quand vous avez besoin d’argent.'},
+   {direction:'de-fr',prompt:'Alle außer mir haben Verwandte in Amerika.',solution:'Tout le monde a des parents en Amérique, sauf moi.'},
+   {direction:'fr-de',prompt:'Meine Tante … …, wenn … … .',translation:'Ma tante m’aide quand j’ai besoin d’argent.',solution:'Meine Tante hilft mir, wenn ich Geld brauche.'},
+   {direction:'fr-de',prompt:'… … unsere Ferien … China.',translation:'Nous passons nos vacances en Chine.',solution:'Wir verbringen unsere Ferien in China.'},
+   {direction:'fr-de',prompt:'… … nicht, was Sie sagen.',translation:'Je ne comprends pas ce que vous dites.',solution:'Ich verstehe nicht, was Sie sagen.'}
+  ]
+ },
+ {
+  id:'de-les-40',sourceLessonNumber:40,level:'A1',title:'L’achat d’une voiture',sourceTitle:'Der Autokauf',subtitle:'Parler d’une voiture, de son prix et de son achat',
+  sourcePages:{dialogue:[185,186,187,188],grammar:[185,186,187,188],exercises:[189,190]},
+  dialogue:[
+   ['','Guten Tag, Herr Fischer, haben Sie einen neuen Wagen?','','Bonjour, monsieur Fischer, vous avez une nouvelle voiture ?'],
+   ['','Ja, den habe ich letzten Monat gekauft.','','Oui, je l’ai achetée le mois dernier.'],
+   ['','Gefällt er Ihnen?','','Elle vous plaît ?'],
+   ['','Und wie! Der ist wirklich große Klasse!','','Et comment ! C’est vraiment le grand luxe !'],
+   ['','Den anderen Freunden gefällt er auch sehr gut.','','Elle plaît beaucoup aux autres amis.'],
+   ['','Der ist doch sicher sehr teuer, nicht wahr?','','Elle est sûrement très chère, n’est-ce pas ?'],
+   ['','Stimmt, er ist nicht billig.','','Effectivement, elle n’est pas bon marché.'],
+   ['','Aber ich habe den Wagen von meiner Frau verkauft.','','Mais j’ai vendu la voiture de ma femme.'],
+   ['','Und was macht Ihre Frau jetzt?','','Et que fait votre femme maintenant ?'],
+   ['','Sie hat ein neues Fahrrad gekriegt.','','Elle a eu un nouveau vélo.'],
+   ['','Das ist umweltfreundlicher.','','C’est plus écologique.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Gefallen signifie « plaire » et se construit avec le datif pour la personne à qui plaît la chose : Der Wagen gefällt mir (« La voiture me plaît »), Gefällt er Ihnen? (« Vous plaît-elle ? »).'},
+   {number:2,text:'Au datif pluriel, l’article défini devient den et le nom prend généralement -n : den anderen Freunden (« aux autres amis »).'},
+   {number:3,text:'Stimmen signifie « être juste, être exact » ; employé seul, Stimmt! signifie « C’est vrai !, Exact ! ».'},
+   {number:4,text:'Verkauft est le participe passé de verkaufen (« vendre »). Le verbe n’est pas à particule séparable.'},
+   {number:5,text:'Kriegen signifie « obtenir, recevoir » dans un registre courant : Sie hat ein neues Fahrrad gekriegt (« Elle a reçu un nouveau vélo »).'},
+   {number:6,text:'Umweltfreundlich (« écologique, respectueux de l’environnement ») est formé de Umwelt (« environnement ») et freundlich (« amical »). Le comparatif se forme avec -er : umweltfreundlicher (« plus écologique »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Ich finde den neuen Kollegen sehr nett, er gefällt mir.',solution:'Je trouve le nouveau collègue très gentil, il me plaît.'},
+   {direction:'de-fr',prompt:'Mir gefällt er auch, er gefällt allen.',solution:'Il me plaît aussi, il plaît à tout le monde.'},
+   {direction:'de-fr',prompt:'Wir haben unser Auto verkauft und ein Fahrrad gekauft.',solution:'Nous avons vendu notre voiture et acheté un vélo.'},
+   {direction:'de-fr',prompt:'Fahrräder sind umweltfreundlich, sie fahren ohne Benzin.',solution:'Les vélos sont écologiques, ils roulent sans essence.'},
+   {direction:'de-fr',prompt:'Er hat von seinen Eltern zum Geburtstag einen Anzug gekriegt.',solution:'Pour son anniversaire, il a reçu un costume de ses parents.'},
+   {direction:'fr-de',prompt:'Wo ist … Wagen? — … … ihn … .',translation:'Où est ta voiture ? — Je l’ai vendue.',solution:'Wo ist dein Wagen? — Ich habe ihn verkauft.'},
+   {direction:'fr-de',prompt:'Was … du … zum Geburtstag …?',translation:'Qu’est-ce qu’on t’a offert pour ton anniversaire ?',solution:'Was hast du zum Geburtstag gekriegt?'},
+   {direction:'fr-de',prompt:'Ihr Anzug … mir, Herr Berg. Wo … … …?',translation:'Votre costume me plaît, monsieur Berg. Où l’avez-vous acheté ?',solution:'Ihr Anzug gefällt mir, Herr Berg. Wo haben Sie ihn gekauft?'},
+   {direction:'fr-de',prompt:'Das ist … . — Das stimmt, das ist … … .',translation:'C’est cher. — C’est vrai, ce n’est pas bon marché.',solution:'Das ist teuer. — Das stimmt, das ist nicht billig.'},
+   {direction:'fr-de',prompt:'Bringen Sie … … meinen Freunden! Ich … … .',translation:'Apportez encore une bière à mes amis ! C’est moi qui paie.',solution:'Bringen Sie noch ein Bier meinen Freunden! Ich zahle.'}
+  ]
+ }
 ];
