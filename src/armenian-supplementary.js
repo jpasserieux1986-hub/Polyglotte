@@ -592,7 +592,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Բնությունը հատկապես գեղեցիկ է։',solution:'La nature est particulièrement belle.'},
 {direction:'hy-fr',prompt:'Մրգերը առատ են։',solution:'Les fruits sont abondants.'},
 {direction:'hy-fr',prompt:'Պետք է հետաձգեմ իմ գնալը մինչև գարուն։',solution:'Je dois repousser mon départ jusqu’au printemps.'},
-{direction:'hy-fr',prompt:'Ամանորի տոները կանցկացնենք միասին։',solution:'Nous passerons ensemble les fêtes du Nouvel An.'}
+{direction:'hy-fr',prompt:'Ամանորի տոները կանցկացնենք միասին։',solution:'Nous passerons ensemble les fêtes du Nouvel An.'},
+{direction:'fr-hy',prompt:'Ո՞ր … է ամենից ավելի հարմար։',translation:'Quelle est la saison la plus favorable ?',solution:'Ո՞ր եղանակն է ամենից ավելի հարմար։'},
+{direction:'fr-hy',prompt:'… հաճախ ես լինում Զանգեզուրում։',translation:'Tu te trouves souvent au Zanguézour.',solution:'Դու հաճախ ես լինում Զանգեզուրում։'},
+{direction:'fr-hy',prompt:'… հատկապես գեղեցիկ է։',translation:'La nature est particulièrement belle.',solution:'Բնությունը հատկապես գեղեցիկ է։'},
+{direction:'fr-hy',prompt:'Պետք է հետաձգեմ իմ գնալը մինչև …։',translation:'Il faut que je retarde mon départ jusqu’à l’été.',solution:'Պետք է հետաձգեմ իմ գնալը մինչև ամառ։'},
+{direction:'fr-hy',prompt:'Մրգերը … են։',translation:'Les fruits sont abondants.',solution:'Մրգերը առատ են։'}
 ]},
 {id:'hy-les-29',sourceLessonNumber:29,level:'A1',title:'Essayons de monter !',sourceTitle:'Փորձե՛ք բարձրանալ',subtitle:'Trouver une chambre d’hôtel et demander un aménagement',sourcePages:{dialogue:[370,371],grammar:[370,371],exercises:[371]},dialogue:[
 ['','Ներողություն, դուք ազատ սենյակ ունե՞ք։','Néroghoutioun, douq azatd séniak ounéq','Pardon, avez-vous des chambres libres ?'],
@@ -613,7 +618,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Մենք դեռ երեք օր այստեղ ենք։',solution:'Nous sommes encore ici pour trois jours.'},
 {direction:'hy-fr',prompt:'Վերելակը չի աշխատում։',solution:'L’ascenseur ne fonctionne pas.'},
 {direction:'hy-fr',prompt:'Ես կնոջս հետ եմ։',solution:'Je suis avec mon épouse.'},
-{direction:'hy-fr',prompt:'Այս եղանակին ազատ սենյակներ շատ կան։',solution:'À cette saison, il y a beaucoup de chambres libres.'}
+{direction:'hy-fr',prompt:'Այս եղանակին ազատ սենյակներ շատ կան։',solution:'À cette saison, il y a beaucoup de chambres libres.'},
+{direction:'fr-hy',prompt:'Ազատ … չունեմ։',translation:'Je n’ai pas de chambre libre.',solution:'Ազատ սենյակ չունեմ։'},
+{direction:'fr-hy',prompt:'Ես ձեզ համար … մի բան կանեմ։',translation:'Je ferai quelque chose pour vous.',solution:'Ես ձեզ համար մի բան կանեմ։'},
+{direction:'fr-hy',prompt:'… տեսնում եք։',translation:'Comme vous voyez.',solution:'Ինչպես տեսնում եք։'},
+{direction:'fr-hy',prompt:'… հարկում։',translation:'Au septième étage.',solution:'Յոթերորդ հարկում։'},
+{direction:'fr-hy',prompt:'Մինչև … սենյակ ազատվի։',translation:'Jusqu’à ce qu’une autre chambre se libère.',solution:'Մինչև որ ուրիշ սենյակ ազատվի։'}
 ]},
 {id:'hy-les-30',sourceLessonNumber:30,level:'A1',title:'Je ne peux pas aller à l’école',sourceTitle:'Դպրոց գնալ չեմ կարող',subtitle:'Parler de symptômes et de santé',sourcePages:{dialogue:[372,373,374],grammar:[373,374],exercises:[374]},dialogue:[
 ['','Ես այսօր դպրոց գնալ չեմ կարող, կոկորդս ցավում է, իսկ երբ փորձում եմ վեր կենալ, գլուխս է պտտվում։','Yés aïsor depbrots genal tchém karogh, kokortes tsavoum é, isk yérp portsoum ém vér kénal, geloukhes é pbetdetdvoum','Aujourd’hui, je ne peux pas aller à l’école : j’ai mal à la gorge et, quand j’essaie de me lever, j’ai la tête qui tourne.'],
