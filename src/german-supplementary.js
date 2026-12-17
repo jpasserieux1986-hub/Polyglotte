@@ -1486,4 +1486,80 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… … war das Wetter …, aber in München … es nur … .',translation:'À la montagne, le temps était magnifique, mais à Munich, il n’a fait que pleuvoir.',solution:'In den Bergen war das Wetter herrlich, aber in München hat es nur geregnet.'}
   ]
  }
+
+,
+ {
+  id:'de-les-47',sourceLessonNumber:47,level:'A1',title:'Dans l’antichambre du patron',sourceTitle:'Im Vorzimmer des Chefs',subtitle:'Prendre rendez-vous et patienter',
+  sourcePages:{dialogue:[223,224,225,226],grammar:[223,224,225,226],exercises:[225,226,227,228]},
+  dialogue:[
+   ['','Guten Tag, ich möchte bitte Herrn Doktor Hansen sprechen.','','Bonjour, je voudrais parler à monsieur le docteur Hansen.'],
+   ['','Ja, guten Tag, wen darf ich melden?','','Oui, bonjour, qui dois-je annoncer ?'],
+   ['','Ich bin Doktor Büchner von der Firma Schneider & Co.','','Je suis le docteur Büchner de la société Schneider & Co.'],
+   ['','Ich habe um 14 Uhr mit ihm eine Verabredung.','','J’ai un rendez-vous avec lui à 14 heures.'],
+   ['','Setzen Sie sich doch bitte! Ich bin gleich zurück.','','Asseyez-vous donc, s’il vous plaît ! Je reviens tout de suite.'],
+   ['','Herr Doktor Hansen, Doktor Büchner ist gerade gekommen.','','Monsieur le docteur Hansen, le docteur Büchner vient d’arriver.'],
+   ['','Oh, ich habe mein Vesperbrot noch nicht gegessen.','','Oh, je n’ai pas encore pris mon casse-croûte.'],
+   ['','Geben Sie mir noch eine Viertelstunde.','','Accordez-moi encore un quart d’heure.'],
+   ['','Herr Doktor Büchner, tut mir Leid, Herr Hansen ist noch nicht vom Mittagessen zurückgekommen.','','Docteur Büchner, je suis désolée, monsieur Hansen n’est pas encore revenu de déjeuner.'],
+   ['','Können Sie sich bitte einen Augenblick gedulden?','','Pourriez-vous patienter un moment, s’il vous plaît ?']
+  ],
+  sourceNotes:[
+   {number:1,text:'Des Chefs est le génitif de der Chef (« le patron »). Le génitif masculin et neutre se forme avec l’article des et une terminaison -s ou -es au nom : des Chefs, des Mannes.'},
+   {number:2,text:'Herr (« monsieur ») prend la forme Herrn aux cas obliques : Herrn Doktor Hansen. Le titre Doktor est conservé dans les formules d’adresse.'},
+   {number:3,text:'Sprechen peut signifier « parler à quelqu’un » ou « demander à voir quelqu’un ». Dans ce dernier sens, il est suivi d’un complément à l’accusatif : Ich möchte den Chef sprechen (« Je voudrais voir le patron »).'},
+   {number:4,text:'Sich setzen signifie « s’asseoir ». L’impératif de politesse est Setzen Sie sich! (« Asseyez-vous ! »).'},
+   {number:5,text:'Gerade signifie ici « à l’instant, tout juste » : Doktor Büchner ist gerade gekommen (« Le docteur Büchner vient d’arriver »).'},
+   {number:6,text:'Das Vesperbrot est une collation ou un casse-croûte, souvent pris dans l’après-midi.'},
+   {number:7,text:'Eine Viertelstunde signifie « un quart d’heure ». Viertel est un quart et Stunde une heure.'},
+   {number:8,text:'Sich gedulden signifie « patienter ». On peut dire Können Sie sich bitte einen Augenblick gedulden? (« Pourriez-vous patienter un instant ? »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Unsere Verabredung ist um 16 Uhr.',solution:'Notre rendez-vous est à 16 heures.'},
+   {direction:'de-fr',prompt:'Herr Büchner ist leider noch nicht da.',solution:'M. Büchner n’est malheureusement pas encore arrivé.'},
+   {direction:'de-fr',prompt:'Setzen Sie sich bitte, der Chef kommt gleich zurück.',solution:'Asseyez-vous, le patron revient tout de suite.'},
+   {direction:'de-fr',prompt:'Wen möchten Sie sprechen? Herrn Hansen?',solution:'Qui voulez-vous voir ? M. Hansen ?'},
+   {direction:'de-fr',prompt:'Gedulden Sie sich bitte eine Viertelstunde.',solution:'Patientez un quart d’heure, s’il vous plaît.'},
+   {direction:'fr-de',prompt:'Ich habe … … gewartet, … morgen … .',translation:'J’ai attendu un quart d’heure, je reviendrai demain matin.',solution:'Ich habe eine Viertelstunde gewartet, ich komme morgen zurück.'},
+   {direction:'fr-de',prompt:'Der Wagen … … ist noch nicht …, … … einen Moment!',translation:'La voiture du patron n’est pas encore arrivée, patientez un instant, s’il vous plaît !',solution:'Der Wagen des Chefs ist noch nicht angekommen, gedulden Sie sich bitte einen Moment!'},
+   {direction:'fr-de',prompt:'Kann ich bitte … … sprechen? — Tut mir …, er ist … … .',translation:'Puis-je parler à M. Schneider, s’il vous plaît ? — Je suis désolé, il vient de sortir.',solution:'Kann ich bitte Herrn Schneider sprechen? — Tut mir Leid, er ist gerade gegangen.'},
+   {direction:'fr-de',prompt:'Um wie viel Uhr … …? — Um … … .',translation:'À quelle heure est notre rendez-vous ? — À 15 heures.',solution:'Um wie viel Uhr ist unser Termin? — Um fünfzehn Uhr.'},
+   {direction:'fr-de',prompt:'… … doch, ich … … .',translation:'Asseyez-vous donc, je vous annonce tout de suite.',solution:'Setzen Sie sich doch, ich melde Sie gleich.'}
+  ]
+ },
+ {
+  id:'de-les-48',sourceLessonNumber:48,level:'A1',title:'Un samedi matin difficile',sourceTitle:'Ein schwieriger Samstagmorgen',subtitle:'Faire des courses et chercher une place pour se garer',
+  sourcePages:{dialogue:[227,228,229,230],grammar:[227,228,229,230],exercises:[231,232]},
+  dialogue:[
+   ['','Wo kommen nur alle diese Autos her?','','D’où peuvent bien venir toutes ces voitures ?'],
+   ['','Warum müssen alle Leute am Samstagmorgen einkaufen fahren?','','Pourquoi faut-il que tout le monde fasse ses courses le samedi matin ?'],
+   ['','Wahrscheinlich aus demselben Grund wie wir, Papa.','','Probablement pour la même raison que nous, papa.'],
+   ['','Werde nicht frech! Ich parke jetzt hier.','','Ne sois pas insolent ! Je me gare ici.'],
+   ['','Aber das geht nicht, das ist die Ausfahrt der Polizei.','','Mais ça ne va pas, c’est la sortie de la police.'],
+   ['','Das ist mir egal.','','Ça m’est égal.'],
+   ['','Samstags arbeiten die sowieso nicht, und wir sind in einer halben Stunde zurück.','','Le samedi, ils ne travaillent pas de toute façon, et nous serons de retour dans une demi-heure.'],
+   ['','Zehn Minuten später im Großmarkt.','','Dix minutes plus tard, à l’hypermarché.'],
+   ['','Der Besitzer des Fahrzeugs HH-DY-349 soll bitte sofort seinen Wagen wegfahren.','','Le propriétaire du véhicule HH-DY-349 est prié d’enlever sa voiture immédiatement.'],
+   ['','Sein Fahrzeug blockiert die Einfahrt der Polizeiwache.','','Son véhicule bloque l’entrée du commissariat.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Einkaufen gehen ou einkaufen fahren signifie « faire des courses ». Einkaufen est un verbe à particule séparable : wir kaufen ein.'},
+   {number:2,text:'Derselbe, dieselbe, dasselbe signifie « le même, la même chose ». Il s’accorde avec le nom : derselbe Grund (« la même raison »), dieselbe Sache (« la même chose »).'},
+   {number:3,text:'Frech signifie « insolent, effronté ». Werde nicht frech! signifie « Ne sois pas insolent ! ».'},
+   {number:4,text:'Die Ausfahrt signifie « la sortie » ; der Besitzer (« le propriétaire ») ; das Fahrzeug (« le véhicule »). Au génitif masculin ou neutre, l’article devient des et le nom prend généralement -s ou -es : des Fahrzeugs, des Besitzers.'},
+   {number:5,text:'Die Polizeiwache signifie « le commissariat, le poste de police ». Der Polizeiwagen désigne une voiture de police.'},
+   {number:6,text:'Sowieso signifie « de toute façon ». Eine halbe Stunde signifie « une demi-heure ».'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Hier dürfen Sie nicht parken, das ist eine Ausfahrt!',solution:'Ici, vous n’avez pas le droit de stationner, c’est une sortie !'},
+   {direction:'de-fr',prompt:'Werden Sie nicht frech, oder ich rufe die Polizei!',solution:'Ne soyez pas insolent, ou j’appelle la police !'},
+   {direction:'de-fr',prompt:'Die Freunde der Kinder kommen in einer halben Stunde.',solution:'Les amis des enfants viennent dans une demi-heure.'},
+   {direction:'de-fr',prompt:'Eine alte Frau ist die Besitzerin des Großmarkts.',solution:'Une vieille dame est la propriétaire de l’hypermarché.'},
+   {direction:'de-fr',prompt:'Samstags essen wir aus demselben Grund wie Sie zu Hause.',solution:'Tous les samedis, je reste à la maison pour la même raison que vous.'},
+   {direction:'fr-de',prompt:'Die Mutter … … … geht … .',translation:'La mère de mon amie fait ses courses le lundi.',solution:'Die Mutter meiner Freundin geht montags einkaufen.'},
+   {direction:'fr-de',prompt:'… … blockiert die … … .',translation:'La voiture de police bloque l’entrée de l’hypermarché.',solution:'Der Polizeiwagen blockiert die Einfahrt des Großmarkts.'},
+   {direction:'fr-de',prompt:'Sie haben … … … wie …? Das ist … … .',translation:'Ils ont la même voiture que nous ? Ça m’est égal.',solution:'Sie haben denselben Wagen wie wir? Das ist mir egal.'},
+   {direction:'fr-de',prompt:'Warum bist du so …? Du bist nicht … … Firma.',translation:'Pourquoi es-tu si insolent ? Tu n’es pas le patron de la société.',solution:'Warum bist du so frech? Du bist nicht der Chef der Firma.'},
+   {direction:'fr-de',prompt:'… … … ist … … im Supermarkt.',translation:'Le propriétaire du véhicule est probablement au supermarché.',solution:'Der Besitzer des Fahrzeugs ist wahrscheinlich im Supermarkt.'}
+  ]
+ }
 ];
