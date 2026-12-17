@@ -660,4 +660,60 @@ export const greekSupplementaryLessons = [
   ],
   exercises:[]
  }
+
+,
+ {
+  id:'el-les-28-revision-dialogue',sourceLessonNumber:28,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Organiser une sortie à la mer et proposer de venir chercher un ami',
+  sourcePages:{dialogue:[97,98]},dialogue:[
+   ['','Γεια σου Ελένη!','Yia sou Eléni!','Salut Hélène !'],
+   ['','Γεια σου Κώστα!','Yia sou Kósta!','Salut Kostas !'],
+   ['','Θα μείνετε στο σπίτι σήμερα;','Tha mín ete sto spíti símera?','Vous restez à la maison aujourd’hui ?'],
+   ['','Όχι, λέμε να πάμε στη θάλασσα.','Óchi, léme na páme sti thálassa.','Non, nous pensons aller à la mer.'],
+   ['','Ωραία! Θέλω πολύ να πάω στη θάλασσα.','Oréa! Thélo polí na páo sti thálassa.','Très bien ! J’aimerais beaucoup aller à la mer.'],
+   ['','Αλλά αφού δεν έχω αυτοκίνητο, πώς να πάω μόνος μου;','Allá afoú dhen écho aftokínito, pós na páo mónos mou?','Mais comme je n’ai pas de voiture, comment y aller tout seul ?'],
+   ['','Καλά, έχουμε ελεύθερες θέσεις.','Kalá, échoume eléftheres thésis.','Eh bien, nous avons des places libres.'],
+   ['','Τι ώρα θα πάτε;','Ti óra tha páte?','À quelle heure allez-vous ?'],
+   ['','Στις τέσσερις ή στις πέντε.','Stis tésseris í stis pénte.','À quatre heures ou à cinq heures.'],
+   ['','Δεν σου φαίνεται πως είναι λίγο αργά;','Dhen sou fé nete pos íne lígo argá?','Ça ne te semble pas un peu tard ?'],
+   ['','Πότε θέλεις να πας, στις τρεις;','Póte thélis na pas, stis tris?','Quand veux-tu y aller, à trois heures ?'],
+   ['','Να! Θα περάσετε από εδώ;','Na! Tha perásete apó edhó?','Oui ! Vous passerez par ici ?'],
+   ['','Καλά, θα έρθουμε να σε πάρουμε στις τρεις.','Kalá, tha érthoume na se pár oume stis tris.','D’accord, nous viendrons te prendre à trois heures.'],
+   ['','Ευχαριστώ, γεια σου!','Efcharistó, yia sou!','Merci, salut !'],
+   ['','Τα λέμε. Γεια!','Ta léme. Yia!','À tout à l’heure. Salut !']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'el-les-29',sourceLessonNumber:29,level:'A1',title:'Quelle atmosphère !',sourceTitle:'Τι ατμόσφαιρα!',subtitle:'Parler d’un repas et de l’ambiance au restaurant',
+  sourcePages:{dialogue:[99,100,101,102],grammar:[99,100,101,102],exercises:[101,102]},
+  dialogue:[
+   ['','Χωριάτικη σαλάτα και ντοματόσουπα… μήπως είστε χορτοφάγοι;','Choriátiki saláta ke domatósoupa… mípos íste chortofághi?','Salade grecque et soupe à la tomate… vous êtes peut-être végétariens ?'],
+   ['','Μη με κοροϊδεύεις άλλο, σε παρακαλώ.','Mi me koridhévis állo, se parakaló.','Arrête de te moquer de moi, s’il te plaît.'],
+   ['','Τα παιδιά πληρώνουν στο ταμείο, κάθονται και τρώνε.','Ta pedhiá plirónoun sto tamío, káth onde ke tróne.','Les enfants paient à la caisse, s’assoient et mangent.'],
+   ['','Είμαστε σχεδόν μόνοι μας.','Ímaste schedhón móni mas.','Nous sommes presque seuls.'],
+   ['','Έχετε ακούσει για το καινούριο εστιατόριο στη σελήνη;','Échete akoúsei ya to kenúrio estiatório sti selíni?','Vous avez entendu parler du nouveau restaurant sur la lune ?'],
+   ['','Όχι, τι μας λες τώρα;','Óchi, ti mas les tóra?','Non, qu’est-ce que tu nous racontes ?'],
+   ['','Το φαγητό είναι καταπληκτικό αλλά δεν έχει καθόλου ατμόσφαιρα… όπως εδώ!','To fagitó íne katapliktikó allá dhen échi kathólou atmósfera… ópos edhó!','Le repas est super, mais il n’y a pas du tout d’atmosphère… comme ici !'],
+   ['','Γελούν όλοι με την καρδιά τους.','Yeloún óli me tin kardiá tous.','Ils rient tous de bon cœur.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Χωριάτικος, χωριάτικη, χωριάτικο signifie « rustique, campagnard ». Χωριάτικη σαλάτα désigne la salade grecque traditionnelle.'},
+   {number:2,text:'Άλλο peut signifier « encore, davantage » ou « plus » dans une phrase négative : Μη με κοροϊδεύεις άλλο (« Ne te moque plus de moi »).'},
+   {number:3,text:'Μόνοι μας signifie « seuls, par nous-mêmes ». Le pronom possessif ou réfléchi μας renforce l’idée que l’on est seul avec soi-même.'},
+   {number:4,text:'Ακούω signifie « entendre, écouter ». Έχετε ακούσει est le parfait (« avez-vous entendu ? »), formé avec l’auxiliaire έχω et le participe.'},
+   {number:5,text:'Καινούριος, καινούρια, καινούριο signifie « nouveau ». Σελήνη signifie « lune ».'},
+   {number:6,text:'Γελώ (« rire ») se conjugue notamment γελώ, γελάς, γελά, γελάμε, γελάτε, γελούν. Με την καρδιά τους signifie « de bon cœur ».'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ποια καλοκαιρινά φαγητά σ’ αρέσουν πιο πολύ;',solution:'Quels plats d’été aimes-tu le plus ?'},
+   {direction:'el-fr',prompt:'Τρώμε σαλάτα κάθε μέρα.',solution:'Nous mangeons de la salade tous les jours.'},
+   {direction:'el-fr',prompt:'Πώς σου φαίνεται το καινούριο εστιατόριο;',solution:'Que penses-tu du nouveau restaurant ?'},
+   {direction:'el-fr',prompt:'Το φαγητό εκεί είναι καταπληκτικό.',solution:'La nourriture là-bas est incroyable.'},
+   {direction:'el-fr',prompt:'Ποιος κάθεται κοντά στο παράθυρο;',solution:'Qui est assis près de la fenêtre ?'},
+   {direction:'el-fr',prompt:'Πόσες φορές την ημέρα τηλεφωνείς στην κοπέλα σου;',solution:'Combien de fois par jour téléphones-tu à ta copine ?'},
+   {direction:'fr-el',prompt:'Όλο … να πληρώσει … .',translation:'Il veut tout le temps payer lui-même.',solution:'Όλο θέλει να πληρώσει αυτός.'},
+   {direction:'fr-el',prompt:'Το … είναι … .',translation:'Le repas est prêt.',solution:'Το φαγητό είναι έτοιμο.'},
+   {direction:'fr-el',prompt:'Δεν … … .',translation:'Je n’ai pas d’appétit.',solution:'Δεν έχω όρεξη.'}
+  ]
+ }
 ];
