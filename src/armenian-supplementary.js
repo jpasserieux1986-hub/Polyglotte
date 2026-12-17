@@ -924,4 +924,78 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
 {number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
 ],exercises:[]}
+
+,
+{id:'hy-les-7-revision',sourceLessonNumber:7,level:'A1',title:'Révision',sourceTitle:'Արտագրել',subtitle:'Reconnaître les lettres et recopier les phrases des premières leçons',sourcePages:{grammar:[322,323]},dialogue:[],sourceNotes:[
+{number:1,text:'Cette leçon est consacrée à l’apprentissage des caractères et à la copie de phrases déjà rencontrées. Les lettres ե (é/yé) et ո (o/vo) peuvent se prononcer différemment en début de mot.'},
+{number:2,text:'L’exercice Արտագրել signifie « recopier ». Les phrases sont volontairement présentées avec des lettres espacées afin de faciliter leur identification et leur liaison.'}
+],exercises:[]},
+{id:'hy-les-14-revision',sourceLessonNumber:14,level:'A1',title:'Révision',sourceTitle:'Համակարգը եռակի բաղաձայնների',subtitle:'Comprendre les trois séries de consonnes arméniennes',sourcePages:{grammar:[335,336]},dialogue:[],sourceNotes:[
+{number:1,text:'L’arménien possède trois séries de consonnes : sonores, intermédiaires et sourdes. Les consonnes intermédiaires se prononcent entre les consonnes sonores et sourdes correspondantes.'},
+{number:2,text:'Les cinq séries de consonnes intermédiaires sont illustrées dans le manuel par des paires telles que բ–պ, գ–կ, դ–տ, ձ–ց et ջ–չ.'},
+{number:3,text:'La distinction entre ces consonnes est essentielle pour la prononciation et pour reconnaître correctement les mots arméniens.'}
+],exercises:[]},
+{id:'hy-les-21-revision',sourceLessonNumber:21,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser la prononciation, la ponctuation et les structures vues',sourcePages:{grammar:[348,349]},dialogue:[],sourceNotes:[
+{number:1,text:'Le manuel récapitule les quatre consonnes liées au son r : խ (kh), հ (h), ռ (rr roulé) et ր (r plus courant).'},
+{number:2,text:'La ponctuation arménienne utilise notamment le վերջակետ ։ comme point final, le ստորակետ՝ comme virgule, le բութ՝ pour introduire une citation ou marquer une pause, ainsi que les signes d’intonation շեշտ, հարցական et բացականչական.'},
+{number:3,text:'Le suffixe -երեն (-érén) sert à former les noms de langues : հայերեն (« arménien »), ֆրանսերեն (« français »), անգլերեն (« anglais »).'},
+{number:4,text:'L’auxiliaire լինել se conjugue au présent : եմ (« je suis »), ես (« tu es »), է (« il/elle est »), ենք (« nous sommes »), եք (« vous êtes »), են (« ils/elles sont »).'},
+{number:5,text:'Le pluriel se forme notamment avec -եր pour les noms monosyllabiques et -ներ pour les autres. L’article défini se forme avec -ը/-ն au singulier et -երը/-ները au pluriel.'}
+],exercises:[]},
+{id:'hy-les-25',sourceLessonNumber:25,level:'A1',title:'Des mois et quatre saisons',sourceTitle:'Ամիսներ և չորս եղանակ',subtitle:'Apprendre les mois, les saisons et le vocabulaire des fruits',sourcePages:{dialogue:[359,360,361],grammar:[360],exercises:[361]},dialogue:[
+['','Մարտը տալիս է ձնծաղիկ։','Martde tdalis é dzentzaghik','Mars donne le perce-neige.'],
+['','Ապրիլը՝ կապույտ մանուշակ։','Apbrile, kapouïtd manouchak','Avril, la violette bleue.'],
+['','Մայիսին բացվում է վարդը։','Mayisin batsvoum é varte','En mai s’ouvre la rose.'],
+['','Սոխակը երգում է անուշ։','Sokhake yérqoum é anouch','Le rossignol chante gracieusement.'],
+['','Հունիսը մեզ խոտ է տալիս։','Hounise méz khotd é tdalis','Juin nous donne de l’herbe.'],
+['','Իսկ հուլիսը՝ առատ ցորեն։','Isk houlise, arratd tsorén','Et juillet, le blé en abondance.'],
+['','Օգոստոսը՝ տանձ ու խնձոր և ուրիշ շատ հասուն մրգեր։','Ogostdose, tdandz ou khendzor yév ourich chatd hasoun mergér','Août, la poire et la pomme, ainsi que beaucoup d’autres fruits mûrs.'],
+['','Սեպտեմբերը մեզ տալիս է խաղողի բոլոր տեսակը։','Sepbtdémbére méz tdalis é khaghoghi bolor tdésake','Septembre nous donne toutes sortes de raisins.'],
+['','Հոկտեմբերը՝ կարմիր գինին։','Hoktdémbére, karmir ginin','Octobre, le vin rouge.'],
+['','Նոյեմբերը՝ բողկն ու տակը։','Noyémbére, boghken ou tdake','Novembre, le radis et la betterave.'],
+['','Դեկտեմբերին ձյուն է գալիս։','Dékdembérin dzioun é galis','En décembre, il neige.'],
+['','Հունվարին ծածկում է սար ու ձոր։','Hounvarin tzatzkoum é sar ou dzor','En janvier, monts et vallées se couvrent de neige.'],
+['','Փետրվարին սկսվում են փոփոխակի ցուրտ ու տաք օրերը։','Pétdervarin skesvoum én popokhaki tsourtd ou tdaq orére','En février commencent les jours changeants, froids et chauds.'],
+['','Ահա, այսպես բոլոր տարին թավալվում է չորս շրջանում։','Aha, aispbés bolor tdarin tavalvoum é tchors cherdjanoum','Voilà comment toute l’année se déroule en quatre périodes.'],
+['','Այս պատճառով չորս ժամանակ չորս եղանակ է մեզ բերում։','Aïs pbadtjarrov tchors jamanak tchors yéghanak é méz béroum','C’est pourquoi quatre temps nous apportent les quatre saisons.']
+],sourceNotes:[
+{number:1,text:'Les mois de l’année : հունվար (janvier), փետրվար (février), մարտ (mars), ապրիլ (avril), մայիս (mai), հունիս (juin), հուլիս (juillet), օգոստոս (août), սեպտեմբեր (septembre), հոկտեմբեր (octobre), նոյեմբեր (novembre), դեկտեմբեր (décembre).'},
+{number:2,text:'Les saisons : գարուն (printemps), ամառ (été), աշուն (automne), ձմեռ (hiver).'},
+{number:3,text:'Սար ու ձոր signifie « monts et vallées ». La postposition ու (« et ») relie ici deux éléments complémentaires.'},
+{number:4,text:'Le complément instrumental peut exprimer le moyen, la manière ou la cause.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Վարդը բացվում է մայիսին։',solution:'La rose s’ouvre en mai.'},
+{direction:'hy-fr',prompt:'Հուլիսը տալիս է առատ ցորեն։',solution:'Juillet donne du blé en abondance.'},
+{direction:'hy-fr',prompt:'Հոկտեմբերը տալիս է կարմիր գինի։',solution:'Octobre donne du vin rouge.'},
+{direction:'hy-fr',prompt:'Ձյուն է գալիս դեկտեմբերին։',solution:'Il neige en décembre.'},
+{direction:'hy-fr',prompt:'Սոխակը երգում է։',solution:'Le rossignol chante.'}
+]},
+{id:'hy-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser les couleurs, les jours, les mois, les saisons et la déclinaison',sourcePages:{grammar:[368,369]},dialogue:[],sourceNotes:[
+{number:1,text:'Couleurs : սպիտակ (« blanc »), սև (« noir »), կարմիր (« rouge »), նարնջագույն (« orange »), դեղին (« jaune »), կանաչ (« vert »), կապույտ (« bleu »), մանուշակագույն (« violet »), վարդագույն (« rose »), մոխրագույն (« gris »).'},
+{number:2,text:'Jours de la semaine : երկուշաբթի (lundi), երեքշաբթի (mardi), չորեքշաբթի (mercredi), հինգշաբթի (jeudi), ուրբաթ (vendredi), շաբաթ (samedi), կիրակի (dimanche).'},
+{number:3,text:'La leçon récapitule les douze mois de l’année et les quatre saisons : գարուն, ամառ, աշուն, ձմեռ.'},
+{number:4,text:'Les noms arméniens se déclinent : les désinences indiquent notamment le cas direct, le génitif, le datif, l’instrumental et le locatif.'}
+],exercises:[]},
+{id:'hy-les-35-revision',sourceLessonNumber:35,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser les déclinaisons, les temps composés, le féminin et l’impératif négatif',sourcePages:{grammar:[386,387,388,389]},dialogue:[],sourceNotes:[
+{number:1,text:'Les déclinaisons extérieures ajoutent une désinence à la fin du mot ; les déclinaisons intérieures modifient une voyelle du radical dans certains cas.'},
+{number:2,text:'De nombreux temps de l’indicatif se forment avec une base verbale invariable et l’auxiliaire եմ (« être »). Le manuel présente notamment le passé composé, le plus-que-parfait et les formes de probabilité.'},
+{number:3,text:'Les adjectifs possessifs իմ (« mon/ma ») et քո (« ton/ta ») peuvent être remplacés par des suffixes possessifs attachés au nom : գլուխս (« ma tête »), գլուխդ (« ta tête »).'},
+{number:4,text:'Il n’existe pas de genre grammatical masculin/féminin pour les noms. Certains noms de personnes ont toutefois une forme féminine en -ուհի, par exemple երգիչ/երգչուհի (« chanteur/chanteuse »).'},
+{number:5,text:'L’interdiction se forme en faisant précéder l’impératif par մի : մի տուր (« ne donne pas »).'},
+{number:6,text:'Les diminutifs peuvent exprimer la familiarité ou l’affection, notamment avec les suffixes -իկ, -ուկ et -ակ.'},
+{number:7,text:'La leçon présente aussi le vocabulaire précis des liens de parenté : beau-père, belle-mère, tante paternelle ou maternelle, beau-frère, belle-sœur, etc.'}
+],exercises:[]},
+{id:'hy-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser les pronoms personnels, les démonstratifs, le concomitant et la conjugaison',sourcePages:{grammar:[409,410]},dialogue:[],sourceNotes:[
+{number:1,text:'Les pronoms personnels se déclinent en arménien selon les cas. Les formes varient notamment au cas direct, au génitif, au datif, à l’instrumental et au locatif.'},
+{number:2,text:'Les démonstratifs marquent différents degrés de proximité : սա (« ceci, près de moi »), դա (« cela, près de toi / dont tu parles »), նա (« cela, plus éloigné »).'},
+{number:3,text:'Les adverbes de lieu, de quantité et de manière dérivés des démonstratifs peuvent eux aussi se décliner : այստեղ (« ici »), այդտեղ (« là »), այնտեղ (« là-bas »).'},
+{number:4,text:'Le concomitant est un nom verbal formé en ajoutant -ով à l’infinitif. Il indique une action secondaire accomplie en même temps que l’action principale.'},
+{number:5,text:'Les deux groupes verbaux se conjuguent selon des règles comparables. La leçon récapitule les modes et les temps, dont le futur et le passé de probabilité, propres à l’arménien.'}
+],exercises:[]},
+{id:'hy-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser l’accord des adjectifs, l’alternance vocalique et les cas',sourcePages:{grammar:[433,434]},dialogue:[],sourceNotes:[
+{number:1,text:'Les noms arméniens n’ont pas de genre masculin ou féminin. L’adjectif est invariable et précède généralement le nom.'},
+{number:2,text:'L’alternance vocalique peut modifier ou faire disparaître certaines voyelles du radical lorsque le mot s’allonge par dérivation, déclinaison, conjugaison ou composition.'},
+{number:3,text:'La leçon propose un exercice récapitulatif de déclinaison : cas direct, génitif, datif, instrumental, locatif et ablatif.'},
+{number:4,text:'Les phrases de l’exercice sont tirées des leçons précédentes ; il s’agit de compléter les formes déclinées sans translittération.'}
+],exercises:[]}
 ];
