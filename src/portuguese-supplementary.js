@@ -1395,4 +1395,35 @@ exercises:[
   {direction:'pt-fr',prompt:'Não se põe o cotovelo em cima da mesa.',solution:'On ne pose pas le coude sur la table.'}
  ]
 }
+
+,
+{
+ id:'pt-les-41',sourceLessonNumber:41,level:'A1',title:'Une image vaut mille mots',sourceTitle:'Uma imagem vale mais do que mil palavras',subtitle:'Organiser une réunion et proposer une exposition',
+ sourcePages:{dialogue:[171,172,173,174],grammar:[174],exercises:[173,174]},
+ dialogue:[
+  ['','Então vamos começar a reunião de hoje.','','Alors, commençons la réunion d’aujourd’hui.'],
+  ['','Precisamos de decidir que atividades o centro cultural vai oferecer nos próximos meses.','','Nous devons décider quelles activités le centre culturel proposera au cours des prochains mois.'],
+  ['','Vamos ter alguns feriados, pelo que é importante preparar um programa com impacto. O que propõem?','','Nous aurons quelques jours fériés, il est donc important de préparer un programme marquant. Que proposez-vous ?'],
+  ['','Pode ser uma exposição de desenhos deste novo artista, o Miguel Fernandes.','','Cela pourrait être une exposition de dessins de ce nouvel artiste, Miguel Fernandes.'],
+  ['','Marina, mas ele ainda é pouco conhecido. Não nos interessa.','','Marina, mais il est encore peu connu. Cela ne nous intéresse pas.'],
+  ['','Interessa, sim. Ele fez a licenciatura numa escola muito boa dos Países Baixos.','','Si, cela nous intéresse. Il a fait sa licence dans une très bonne école des Pays-Bas.'],
+  ['','O que é que isso prova?','','Qu’est-ce que cela prouve ?'],
+  ['','Isso pode provar pouco, mas eu concordo com a Marina.','','Cela ne prouve peut-être pas grand-chose, mais je suis d’accord avec Marina.'],
+  ['','O Miguel Fernandes é um grande artista. Vejam as imagens que vos mostrei.','','Miguel Fernandes est un grand artiste. Regardez les images que je vous ai montrées.'],
+  ['','São ótimas! Já me convenceste!','','Elles sont superbes ! Tu m’as déjà convaincu !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Uma imagem vale mais do que mil palavras est un proverbe qui souligne l’importance de montrer ou de visualiser pour mieux faire comprendre une situation.'},
+  {number:2,text:'Pelo que introduit une conséquence : Vamos ter alguns feriados, pelo que é importante preparar um programa (« Nous aurons quelques jours fériés, c’est pourquoi il est important de préparer un programme »).'},
+  {number:3,text:'Pode ser… est une expression courante pour introduire une suggestion : Pode ser uma exposição (« Cela pourrait être une exposition »).'},
+  {number:4,text:'Já me convenceste signifie « tu m’as déjà convaincu ». Convencer quelqu’un se construit avec un complément direct : convencer-me, convencer-te, convencê-lo.'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Estas atrações turísticas são mais interessantes que aquela.',solution:'Ces attractions touristiques sont plus intéressantes que celle-là.'},
+  {direction:'pt-fr',prompt:'Quando eles terminaram de mostrar as imagens?',solution:'Quand ont-ils terminé de montrer les images ?'},
+  {direction:'pt-fr',prompt:'Eles fizeram licenciatura em Portugal e nos Países Baixos.',solution:'Ils ont fait leurs études de licence au Portugal et aux Pays-Bas.'},
+  {direction:'pt-fr',prompt:'Estas fotografias ficam na nossa reunião de hoje.',solution:'Ces photographies resteront dans notre réunion d’aujourd’hui.'},
+  {direction:'pt-fr',prompt:'O nosso programa de hoje tem de ser breve porque temos pouco tempo.',solution:'Notre programme d’aujourd’hui doit être bref parce que nous avons peu de temps.'}
+ ]
+}
 ];
