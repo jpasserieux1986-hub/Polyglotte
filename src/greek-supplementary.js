@@ -1117,4 +1117,75 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Θα της προσφέρω ένα καινούριο βιβλίο.',translation:'Je lui offrirai un nouveau livre.',solution:'Θα της προσφέρω ένα καινούριο βιβλίο.'}
   ]
  }
+
+,
+ {
+  id:'el-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Déclinaisons, comparatifs, verbes et expressions courantes',
+  sourcePages:{grammar:[149,150,151,152,153,154]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les noms et les adjectifs grecs se déclinent selon le genre, le nombre et le cas. Il faut notamment distinguer le nominatif, l’accusatif et le génitif, et accorder l’adjectif avec le nom.'},
+   {number:2,text:'Le comparatif de supériorité se forme couramment avec πιο + adjectif : πιο ωραίος (« plus beau »), πιο φθηνός (« moins cher » selon le contexte). Le superlatif relatif se forme avec l’article + πιο + adjectif : ο πιο ωραίος (« le plus beau »).'},
+   {number:3,text:'Les pronoms personnels faibles se placent généralement avant le verbe : μου, σου, του, της, μας, σας, τους. Ils peuvent indiquer le complément indirect ou le possessif selon leur position.'},
+   {number:4,text:'Φέρνω (« apporter ») se conjugue au présent et possède un impératif pluriel φέρτε (« apportez »). Avec un pronom complément, on dit φέρτε μου (« apportez-moi »), φέρτε μας (« apportez-nous »), φέρτε του (« apportez-lui »).'},
+   {number:5,text:'Le nom ελληνικός καφές (« café grec ») s’accorde et se décline : ο ελληνικός καφές, τον ελληνικό καφέ, του ελληνικού καφέ ; au pluriel, οι ελληνικοί καφέδες, τους ελληνικούς καφέδες, των ελληνικών καφέδων.'},
+   {number:6,text:'Κοιμάμαι (« dormir ») est un verbe à la voix médio-passive. Son futur ponctuel est θα κοιμηθώ, θα κοιμηθείς, θα κοιμηθεί, θα κοιμηθούμε, θα κοιμηθείτε, θα κοιμηθούν.'},
+   {number:7,text:'Γιατί δεν έρχεσαι; (« Pourquoi ne viens-tu pas ? ») peut recevoir la réponse Επειδή δεν θέλω (« Parce que je ne veux pas »). Επειδή introduit la cause.'}
+  ],
+  exercises:[
+   {direction:'fr-el',prompt:'Ένα μάθημα για έναν ξένο, μαθήματα για ξένους.',translation:'Un cours pour un étranger, des cours pour des étrangers.',solution:'Ένα μάθημα για έναν ξένο, μαθήματα για ξένους.'},
+   {direction:'fr-el',prompt:'Φέρτε μου, φέρτε μας, φέρτε του, φέρτε τους.',translation:'Apportez-moi, apportez-nous, apportez-lui, apportez-leur.',solution:'Φέρτε μου, φέρτε μας, φέρτε του, φέρτε τους.'},
+   {direction:'fr-el',prompt:'Ο ελληνικός καφές, τον ελληνικό καφέ, του ελληνικού καφέ.',translation:'Le café grec, le café grec (accusatif), du café grec.',solution:'Ο ελληνικός καφές, τον ελληνικό καφέ, του ελληνικού καφέ.'}
+  ]
+ },
+ {
+  id:'el-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Organiser des vacances en Chalcidique',
+  sourcePages:{dialogue:[155,156]},dialogue:[
+   ['','Για πες μου λοιπόν, τι θες να κάνουμε το καλοκαίρι;','Ya pes mou lipón, ti thes na kánoume to kalokéri?','Dis-moi donc, que veux-tu qu’on fasse cet été ?'],
+   ['','Λέω να πάμε στη Χαλκιδική.','Léo na páme sti Chalkidhikí.','J’ai l’intention d’aller en Chalcidique.'],
+   ['','Ξέρεις πως ο παππούς μου έχει ένα σπιτάκι πλάι στη θάλασσα;','Xéris pos o papoús mou échi éna spitáki plái sti thálassa?','Tu sais que mon grand-père a une petite maison au bord de la mer ?'],
+   ['','Γιατί όχι;','Yiatí óchi?','Pourquoi pas ?'],
+   ['','Ξέρεις, εκεί η θάλασσα είναι πολύ ωραία.','Xéris, ekí i thálassa íne polí oréa.','Tu sais, là-bas la mer est très belle.'],
+   ['','Ναι, το ξέρω…','Ne, to xéro…','Oui, je sais…'],
+   ['','Και θα έχουμε το αυτοκίνητο του παππού μου.','Ke tha échoume to aftokínito tou papoú mou.','Et nous aurons la voiture de mon grand-père.'],
+   ['','Καλά…','Kalá…','D’accord…'],
+   ['','Σ’ αρέσει πιο πολύ ο περίπατος στα βουνά;','S’ arési pio polí o perípatos sta vouná?','Tu préfères la promenade dans les montagnes ?'],
+   ['','Ε, όχι και τόσο…','E, óchi ke tóso…','Eh bien, pas tant que ça…'],
+   ['','Τι έχεις; Μυρίζομαι πως δεν σ’ αρέσει πολύ.','Ti échis? Myrízome pos dhen s’ arési polí.','Qu’y a-t-il ? Je me doute que ça ne te plaît pas beaucoup.'],
+   ['','Όχι, καλά, μ’ αρέσει…','Óchi, kalá, m’ arési…','Non, ça va, ça me plaît…'],
+   ['','Άντε, γιατί δεν μου λες την αλήθεια, ε;','Ánde, yiatí dhen mou les tin alíthia, e?','Allez, pourquoi ne me dis-tu pas la vérité, hein ?'],
+   ['','Μάλιστα ο παππούς σου και η γιαγιά σου θα έρθουν κι αυτοί, αλλά δεν τους ξέρω εγώ, και μήπως…','Málista o papoús sou ke i yayiá sou tha érthoun ki aftí, allá dhen tous xéro egó, ke mípos…','Bien sûr, ton grand-père et ta grand-mère viendront aussi, mais je ne les connais pas, et peut-être…'],
+   ['','Μπα, μην ανησυχείς! Δεν θα ’ρθουν, θα είμαστε μόνοι μας.','Ba, min anisichís! Dhen tha ’rthoun, tha ímaste móni mas.','Mais non, ne t’inquiète pas ! Ils ne viendront pas, nous serons seuls.'],
+   ['','Α, καλά! Πότε θα πάμε;','A, kalá! Póte tha páme?','Ah d’accord ! Quand partons-nous ?']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'el-les-43',sourceLessonNumber:43,level:'A1',title:'Un endroit magnifique',sourceTitle:'Ένα πανέμορφο σημείο',subtitle:'Marcher jusqu’à une clairière et admirer le paysage',
+  sourcePages:{dialogue:[157,158,159,160],grammar:[157,158,159,160],exercises:[159,160]},
+  dialogue:[
+   ['','Τα παιδιά βρίσκονται στην πλατεία του χωριού.','Ta pedhiá vrískonde stin platía tou chorioú.','Les enfants se trouvent sur la place du village.'],
+   ['','Από εκεί ξεκινούν με τα πόδια, με τον παππού τους για να δουν ένα πανέμορφο σημείο.','Apó ekí xekinoún me ta pódhia, me ton papoú tous ya na dhoun éna panémorfo simío.','De là, ils partent à pied avec leur grand-père pour voir un endroit magnifique.'],
+   ['','Ακολουθούν ένα μονοπάτι που περνάει ανάμεσα σε θάμνους.','Akolouthoún éna monopáti pou pern ái anámesa se thá mnous.','Ils suivent un sentier qui passe entre les buissons.'],
+   ['','Το μονοπάτι οδηγεί σ’ ένα ξέφωτο, μια μικρή πλατεία στο βουνό.','To monopáti odhighí s’ éna xéf oto, mia mikrí platía sto vounó.','Le sentier mène à une clairière, une petite place sur la montagne.'],
+   ['','Κάθονται σε μια πέτρα και απολαμβάνουν την ησυχία.','Káthonde se mia pétra ke apolamv ánoun tin isichía.','Ils s’assoient sur une pierre et profitent du calme.'],
+   ['','Η Λίτσα κοιτάζει τη θάλασσα.','I Lítsa kitázi ti thálassa.','Litsa regarde la mer.'],
+   ['','Τι όμορφη θέα!','Ti ómorfi théa!','Quelle belle vue !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Βρίσκομαι signifie « se trouver, être situé ». Ξεκινώ signifie « commencer, partir » ; με τα πόδια signifie « à pied ».'},
+   {number:2,text:'Ο θάμνος signifie « le buisson » ; son pluriel est οι θάμνοι. Περνάω (« passer ») peut prendre la forme περνάει à la troisième personne du singulier.'},
+   {number:3,text:'Το ξέφωτο signifie « la clairière ». Η πέτρα signifie « la pierre » ; απολαμβάνω signifie « profiter de, savourer » ; η ησυχία signifie « le calme, la tranquillité ».'},
+   {number:4,text:'Η θέα signifie « la vue, le panorama ». Τι όμορφη θέα! est une exclamation : « Quelle belle vue ! ».'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Είναι ένα μέρος που μου αρέσει πολύ.',solution:'C’est un endroit que j’aime beaucoup.'},
+   {direction:'el-fr',prompt:'Ο παππούς με τη γιαγιά πηγαίνουν στο βουνό.',solution:'Le grand-père et la grand-mère vont à la montagne.'},
+   {direction:'el-fr',prompt:'Το μονοπάτι περνάει ανάμεσα σε θάμνους.',solution:'Le sentier passe entre les buissons.'},
+   {direction:'el-fr',prompt:'Η θέα είναι πανέμορφη.',solution:'La vue est magnifique.'},
+   {direction:'el-fr',prompt:'Ξεκινάμε από την πλατεία του χωριού.',solution:'Nous partons de la place du village.'},
+   {direction:'fr-el',prompt:'Παίζουμε ποδόσφαιρο στην πλατεία του χωριού.',translation:'Nous jouons au football sur la place du village.',solution:'Παίζουμε ποδόσφαιρο στην πλατεία του χωριού.'},
+   {direction:'fr-el',prompt:'Παίζουμε στο βουνό.',translation:'Nous jouons à la montagne.',solution:'Παίζουμε στο βουνό.'},
+   {direction:'fr-el',prompt:'Είμαστε κουρασμένοι.',translation:'Nous sommes fatigués.',solution:'Είμαστε κουρασμένοι.'}
+  ]
+ }
 ];
