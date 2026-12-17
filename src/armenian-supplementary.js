@@ -128,8 +128,8 @@ export const armenianSupplementaryLessons = [
 ,
 {id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon camarade',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
 ['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon camarade est peintre.'],
-['','Ռուս է։','Rrous é','Il est Russe.'],
-['','Կապույտ աչքեր ունի։','Kapouït achkér ouni','Il a les yeux bleus.'],
+['','Նա ռուս է։','Na rrous_é','Il est Russe.'],
+['','Աչքերը կապույտ են։','Atchkéré kapouïtd_én','Il a les yeux bleus.'],
 ['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
 ['','Աշխատում ենք միասին։','Achkhatdoum énq miasin','Nous travaillons ensemble.']
 ],sourceNotes:[
@@ -164,7 +164,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Կարդանք …։',translation:'Lisons en arménien.',solution:'Կարդանք հայերեն։'},
 {direction:'fr-hy',prompt:'Հայերենի …։',translation:'Le professeur d’arménien.',solution:'Հայերենի ուսուցիչը։'},
 {direction:'fr-hy',prompt:'Ամեն օր … եմ։',translation:'J’étudie tous les jours.',solution:'Ամեն օր պարապում եմ։'},
-{direction:'fr-hy',prompt:'Ունեմ …։',translation:'J’ai beaucoup d’élèves.',solution:'Ունեմ շատ աշակերտ։'}
+{direction:'fr-hy',prompt:'Ունեմ …։',translation:'J’ai beaucoup d’élèves.',solution:'Ունեմ շատ աշակերտներ։'}
 ]},
 {id:'hy-les-6',sourceLessonNumber:6,level:'A1',title:'Erevan',sourceTitle:'Երևան',subtitle:'Décrire une ville et ses paysages',sourcePages:{dialogue:[320,321],grammar:[320,321],exercises:[321]},dialogue:[
 ['','Երևանը Հայաստանի մայրաքաղաքն է։','Yérévane Hayastdani maïraqaghaqn_é','Erevan est la capitale de l’Arménie.'],
