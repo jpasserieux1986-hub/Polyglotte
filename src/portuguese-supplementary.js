@@ -1426,4 +1426,34 @@ exercises:[
   {direction:'pt-fr',prompt:'O nosso programa de hoje tem de ser breve porque temos pouco tempo.',solution:'Notre programme d’aujourd’hui doit être bref parce que nous avons peu de temps.'}
  ]
 }
+
+,
+{
+ id:'pt-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Liens de parenté, nombres cardinaux et ordinaux, subjonctif présent et impératif',
+ sourcePages:{grammar:[175,176,177,178,179,180]},
+ dialogue:[],
+ sourceNotes:[
+  {number:1,text:'Le vocabulaire de la famille comprend notamment : o avô/a avó (« le grand-père/la grand-mère »), o pai/a mãe (« le père/la mère »), o filho/a filha (« le fils/la fille »), o irmão/a irmã (« le frère/la sœur »), o neto/a neta (« le petit-fils/la petite-fille »), o genro/a nora (« le gendre/la belle-fille »), o cunhado/a cunhada (« le beau-frère/la belle-sœur »), o tio/a tia (« l’oncle/la tante »), o sobrinho/a sobrinha (« le neveu/la nièce »), o primo/a prima (« le cousin/la cousine »).'},
+  {number:2,text:'Les nombres cardinaux se construisent jusqu’à um milhão. Quelques formes importantes : quarenta (40), cinquenta (50), cem (100), cento e um (101), duzentos (200), quinhentos (500), mil (1 000), dez mil (10 000), cem mil (100 000), um milhão (1 000 000).'},
+  {number:3,text:'Les nombres ordinaux indiquent le rang : quadragésimo/a (40e), quinquagésimo/a (50e), sexagésimo/a (60e), septuagésimo/a (70e), octogésimo/a (80e), nonagésimo/a (90e), centésimo/a (100e), milésimo/a (1 000e).'},
+  {number:4,text:'Le présent du subjonctif s’emploie notamment après certaines expressions de souhait, de nécessité, de doute ou d’émotion. Il se forme généralement à partir de la première personne du singulier du présent de l’indicatif, en remplaçant la terminaison -o par les terminaisons propres au subjonctif.'},
+  {number:5,text:'L’impératif permet de donner un ordre, un conseil ou une instruction. Les formes varient selon que l’on s’adresse à tu, você, nós ou vocês ; certaines formes positives et négatives se construisent différemment.'}
+ ],
+ exercises:[]
+},
+{
+ id:'pt-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Raconter un voyage et parler de sa famille',
+ sourcePages:{dialogue:[181,182]},
+ dialogue:[
+  ['','Na última semana, aproveitei os feriados e fui visitar os meus primos que vivem em Londres.','','La semaine dernière, j’ai profité des jours fériés et je suis allé rendre visite à mes cousins qui vivent à Londres.'],
+  ['','Que bom! Gostaste da tua viagem? O que viste em Londres?','','Super ! Tu as aimé ton voyage ? Qu’as-tu vu à Londres ?'],
+  ['','Sim, a minha viagem foi agradável e tive tempo para visitar alguns museus.','','Oui, mon voyage était agréable et j’ai eu le temps de visiter quelques musées.'],
+  ['','Mas fiquei muito cansado.','','Mais je suis devenu très fatigué.'],
+  ['','Porquê?','','Pourquoi ?'],
+  ['','Porque a casa dos meus primos é pequena e a família deles não é nada sossegada.','','Parce que la maison de mes cousins est petite et que leur famille n’est pas du tout tranquille.'],
+  ['','Quantas pessoas vivem na casa deles?','','Combien de personnes vivent chez eux ?'],
+  ['','Vivem dez pessoas.','','Dix personnes y vivent.']
+ ],
+ sourceNotes:[],exercises:[]
+}
 ];
