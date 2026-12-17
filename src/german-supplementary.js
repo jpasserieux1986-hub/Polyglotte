@@ -415,7 +415,6 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Ich möchte gern … …! Gute Nacht!',translation:'Je voudrais volontiers dormir. Bonne nuit !',solution:'Ich möchte gern schlafen. Gute Nacht!'},
    {direction:'fr-de',prompt:'Ein Tag hat … … .',translation:'Une journée compte vingt-quatre heures.',solution:'Ein Tag hat vierundzwanzig Stunden.'},
    {direction:'fr-de',prompt:'Er … … Stunden … Nacht und im Büro … … .',translation:'Il dort douze heures par nuit et au bureau, il continue à dormir.',solution:'Er schläft zwölf Stunden pro Nacht und im Büro schläft er weiter.'},
-   {direction:'fr-de',prompt:'Die Zahl … … Glück.',translation:'Le chiffre sept porte chance.',solution:'Die Zahl sieben bringt Glück.'}
   ]
  }
 
