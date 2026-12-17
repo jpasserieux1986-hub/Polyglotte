@@ -1018,4 +1018,39 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Κοίτα το … τι … είναι!',translation:'Regarde comme le poisson est gros !',solution:'Κοίτα το ψάρι τι μεγάλο είναι!'}
   ]
  }
+
+,
+ {
+  id:'el-les-39',sourceLessonNumber:39,level:'A1',title:'Nous sommes fatigués',sourceTitle:'Κουραστήκαμε!',subtitle:'Arriver au village et être accueilli par le grand-père',
+  sourcePages:{dialogue:[137,138,139,140],grammar:[137,138,139,140],exercises:[139,140,141]},
+  dialogue:[
+   ['','Η σκυλίτσα του μπάρμπα-Στέφανου, Γαία, άκουσε τις φωνές των παιδιών και άρχισε να γαυγίζει.','I skilítsa tou bárba-Stéfanou, Yaía, ákouse tis fonés ton pedhión ke árchise na ghavg hízi.','La chienne de l’oncle Stéphanos, Gaïa, a entendu les voix des enfants et s’est mise à aboyer.'],
+   ['','Ο παππούς και το σκυλάκι το πήραν για να τα συναντήσουν κάτω στο δρομάκι.','O papoús ke to skiláki to píran ya na ta sinantísoun káto sto dhr omáki.','Le grand-père et son petit chien sont venus à leur rencontre en bas sur le petit chemin.'],
+   ['','Γεια σας παιδιά, καλώς ήρθατε!','Yia sas pedhiá, kalós írthate!','Bonjour les enfants, soyez les bienvenus !'],
+   ['','Γεια σου παππού! Πώς τα πας;','Yia sou papoú! Pós ta pas?','Salut grand-père ! Comment vas-tu ?'],
+   ['','Καλά είμαι, κι εσείς;','Kalá íme, ki esís?','Je vais bien, et vous ?'],
+   ['','Καλώς σας βρήκαμε! απαντάνε η Λίτσα κι ο Κώστας.','Kalós sas vríkame! apandáne i Lítsa ki o Kóstas.','Nous sommes heureux de vous voir ! répondent Litsa et Kostas.'],
+   ['','Είμαστε κουρασμένοι!','Ímaste kourasméni!','Nous sommes fatigués !'],
+   ['','Ελάτε μέσα να πιείτε, να φάτε και να ξεκουραστείτε!','Eláte mésa na píite, na fáte ke na xekourastíte!','Entrez, venez boire, manger quelque chose et vous reposer !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Κουράζομαι signifie « se fatiguer ». Κουράστηκα est l’aoriste (« je me suis fatigué »). La voix médio-passive peut exprimer un changement d’état.'},
+   {number:2,text:'Η σκυλίτσα signifie « la petite chienne » ; σκύλος est « le chien ». Le suffixe -ίτσα forme ici un diminutif féminin.'},
+   {number:3,text:'Γαυγίζω signifie « aboyer ». Άρχισε να γαυγίζει signifie « elle a commencé à aboyer » ; άρχισε est l’aoriste de αρχίζω.'},
+   {number:4,text:'Καλώς ήρθατε est une formule d’accueil (« soyez les bienvenus »). Au singulier familier, on dit καλώς ήρθες.'},
+   {number:5,text:'Μπάρμπα-Στέφανε est un vocatif familier de μπάρμπα-Στέφανος (« l’oncle Stéphanos »). Le vocatif sert à interpeller une personne.'},
+   {number:6,text:'Πώς τα πας; est une expression idiomatique qui signifie « comment vas-tu ? », littéralement « comment vont les choses pour toi ? ».'},
+   {number:7,text:'Βρήκαμε est l’aoriste de βρίσκω (« trouver »). Le radical d’aoriste est βρηκ- : βρήκα, βρήκες, βρήκε, βρήκαμε, βρήκατε, βρήκαν.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ο παππούς τους δεν ακούει καλά.',solution:'Le grand-père n’entend pas bien.'},
+   {direction:'el-fr',prompt:'Μετά τη στροφή, υπάρχει ένα μονοπάτι που συνεχίζει προς τα κάτω.',solution:'Après le virage, il y a un sentier qui continue vers le bas.'},
+   {direction:'el-fr',prompt:'Πολλά λέγονται και πολλά ακούγονται.',solution:'Beaucoup de choses se disent et beaucoup s’entendent.'},
+   {direction:'el-fr',prompt:'Η Λίτσα με τη Σοφία συναντιούνται στην πλατεία του χωριού κάθε βράδυ και λένε.',solution:'Litsa et Sofia se rencontrent tous les soirs sur la place du village et discutent.'},
+   {direction:'el-fr',prompt:'Βρήκαμε τον μπάρμπα-Στέφανο στο δρόμο με τον γάιδαρό του.',solution:'Nous avons trouvé l’oncle Stéphanos sur la route avec son âne.'},
+   {direction:'fr-el',prompt:'Πόσο κοστίζει το …;',translation:'Combien coûte le morceau ?',solution:'Πόσο κοστίζει το κομμάτι;'},
+   {direction:'fr-el',prompt:'… μέσα!',translation:'Entrez !',solution:'Ελάτε μέσα!'},
+   {direction:'fr-el',prompt:'… τι σου λέω;',translation:'Tu entends ce que je te dis ?',solution:'Ακούς τι σου λέω;'}
+  ]
+ }
 ];
