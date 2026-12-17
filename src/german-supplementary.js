@@ -412,4 +412,43 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Die Zahl … … Glück.',translation:'Le chiffre sept porte chance.',solution:'Die Zahl sieben bringt Glück.'}
   ]
  }
+
+,
+ {
+  id:'de-les-18',sourceLessonNumber:18,level:'A1',title:'Une carte postale de Munich',sourceTitle:'Eine Postkarte aus München',subtitle:'Écrire à sa famille et parler de ses études',
+  sourcePages:{dialogue:[75,77,78],grammar:[75,77,78],exercises:[77,79,80]},
+  dialogue:[
+   ['','Liebe Mutti! Wie geht’s dir?','','Chère maman ! Comment vas-tu ?'],
+   ['','Hier läuft alles fantastisch.','','Ici, tout va à merveille.'],
+   ['','Mein Zimmer ist groß und schön und die Uni ist nicht weit.','','Ma chambre est grande et belle, et la fac n’est pas loin.'],
+   ['','Nächste Woche sehe ich meinen Professor.','','La semaine prochaine, je verrai mon professeur.'],
+   ['','Man sagt, er sieht gut aus und ist nett.','','On dit qu’il est beau et gentil.'],
+   ['','Ich bin ein bisschen aufgeregt.','','J’ai un peu le trac.'],
+   ['','Viele liebe Grüße!','','Je t’embrasse !'],
+   ['','Deine Melanie.','','Ta Mélanie.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Lieb (« cher ») vient du verbe lieben (« aimer »). Meine Liebe signifie « ma chère » et non « mon amour ».'},
+   {number:2,text:'Mutti est une abréviation familière de die Mutter (« la mère »), comme Vati est une abréviation de der Vater (« le père »).'},
+   {number:3,text:'Laufen (« marcher, courir, aller ») se conjugue comme fahren et schlafen : du läufst, er/sie/es läuft. On pourrait aussi dire Hier geht alles gut (« Ici, tout va bien »).'},
+   {number:4,text:'Uni est l’abréviation de die Universität (« l’université »).'},
+   {number:5,text:'En allemand, l’adjectif épithète se place toujours devant le nom qu’il qualifie : nächste Woche (« la semaine prochaine »). Il prend une terminaison selon le genre, le nombre et le cas du nom ; le manuel développe cette question dans les leçons suivantes.'},
+   {number:6,text:'Comme ein (« un »), mein (« mon ») devient meinen à l’accusatif masculin : meinen Professor (« mon professeur »).'},
+   {number:7,text:'Der Professor désigne un enseignant à l’université.'},
+   {number:8,text:'Aussehen (« avoir l’air, sembler ») est formé de sehen (« voir ») et de la particule séparable aus. Le radical de sehen devient ie aux deuxième et troisième personnes du singulier : du siehst, er/sie/es sieht. Exemples : Du siehst müde aus (« Tu as l’air fatigué ») ; Sie sieht gut aus (« Elle est belle / elle a bonne mine »).'},
+   {number:9,text:'Viel (« beaucoup ») est employé comme adjectif dans Er hat viel Geld (« Il a beaucoup d’argent »). Au pluriel, on trouve viele : Sie haben viele Freunde (« Ils ont beaucoup d’amis »). Le nom der Gruß (« le salut ») forme le pluriel die Grüße ; grüßen signifie « saluer ». '}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Frau Bachmann sieht heute sehr gut aus.',solution:'Mme Bachmann a très bonne mine aujourd’hui.'},
+   {direction:'de-fr',prompt:'Wir fahren nächste Woche in Ferien.',solution:'Nous partons en vacances la semaine prochaine.'},
+   {direction:'de-fr',prompt:'Wie geht es dir, Melanie?',solution:'Comment vas-tu, Mélanie ?'},
+   {direction:'de-fr',prompt:'Wann siehst du deinen Professor das nächste Mal?',solution:'Quand vois-tu ton professeur la prochaine fois ?'},
+   {direction:'de-fr',prompt:'Das Hotel ist gut, die Zimmer sind schön.',solution:'L’hôtel est bien, les chambres sont belles.'},
+   {direction:'fr-de',prompt:'Warum … … denn? Hast du … keine Zeit?',translation:'Pourquoi cours-tu donc ? Tu n’as pas le temps ?',solution:'Warum läufst du denn? Hast du keine Zeit?'},
+   {direction:'fr-de',prompt:'… … sehen wir … … .',translation:'La semaine prochaine, nous allons voir le professeur.',solution:'Nächste Woche sehen wir den Professor.'},
+   {direction:'fr-de',prompt:'… Frau Spielberg, … … es … Ihnen?',translation:'Chère Mme Spielberg, comment allez-vous ?',solution:'Liebe Frau Spielberg, wie geht es Ihnen?'},
+   {direction:'fr-de',prompt:'Du … müde …, schlaf … …!',translation:'Tu as l’air fatigué, dors un peu !',solution:'Du siehst müde aus, schlaf ein bisschen!'},
+   {direction:'fr-de',prompt:'Bis bald! … …, … Thomas.',translation:'À bientôt ! Je t’embrasse, Thomas.',solution:'Bis bald! Viele Grüße, dein Thomas.'}
+  ]
+ }
 ];
