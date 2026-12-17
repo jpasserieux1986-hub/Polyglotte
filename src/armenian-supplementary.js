@@ -399,14 +399,10 @@ export const armenianSupplementaryLessons = [
 ],exercises:[
 {direction:'hy-fr',prompt:'Դուք հայերեն լավ եք խոսում։',solution:'Vous parlez bien arménien.'},
 {direction:'hy-fr',prompt:'Շուտով ֆրանսերեն էլ կխոսեմ։',solution:'Bientôt, je parlerai aussi français.'},
-{direction:'hy-fr',prompt:'Իսկ անգլերեն գիտե՞ք։',solution:'Et connaissez-vous l’anglais ?'},
+{direction:'hy-fr',prompt:'Իսկ անգլերեն գիտե՞ք։',solution:'Mais connaissez-vous l’anglais ?'},
 {direction:'hy-fr',prompt:'Խոսել չեմ կարող։',solution:'Je ne peux pas parler.'},
 {direction:'hy-fr',prompt:'Ֆրանսերեն հասկանո՞ւմ եք։',solution:'Comprenez-vous le français ?'},
-{direction:'fr-hy',prompt:'Դուք անգլերեն … եք։',translation:'Comprenez-vous l’anglais ?',solution:'Դուք անգլերեն հասկանում եք։'},
-{direction:'fr-hy',prompt:'… չեմ կարող, հասկանում եմ։',translation:'Je ne peux pas le parler, je le comprends.',solution:'Խոսել չեմ կարող, հասկանում եմ։'},
-{direction:'fr-hy',prompt:'Ֆրանսերեն …՞։',translation:'Connaissez-vous le français ?',solution:'Ֆրանսերեն գիտե՞ք։'},
-{direction:'fr-hy',prompt:'Հուսով եմ, որ … էլ …։',translation:'J’espère que je parlerai aussi l’arménien.',solution:'Հուսով եմ, որ հայերեն էլ կխոսեմ։'},
-{direction:'fr-hy',prompt:'Ինչո՞ւ …։',translation:'Pourquoi pas.',solution:'Ինչո՞ւ չէ։'}
+
 ]},
 {id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343]},dialogue:[
 ['','Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։','Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste','Pardon, pouvez-vous me dire où se trouve la poste ?'],
