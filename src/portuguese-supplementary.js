@@ -897,4 +897,32 @@ exercises:[
   {direction:'fr-pt',prompt:'Os vizinhos … às duas horas e … .',translation:'Les voisins arrivent à deux heures et demie.',solution:'Os vizinhos chegam às duas horas e meia.'}
  ]
 }
+
+,
+{
+ id:'pt-les-26',sourceLessonNumber:26,level:'A1',title:'Je suis enrhumé !',sourceTitle:'Estou constipado!',subtitle:'Décrire des symptômes et parler des médicaments',
+ sourcePages:{dialogue:[109,110],grammar:[109,110],exercises:[111]},
+ dialogue:[
+  ['','De que te queixas?','','De quoi te plains-tu ?'],
+  ['','Ah, ai! Estou tão constipado! Tenho dores nos ouvidos, na garganta e no corpo todo.','','Ah, aïe ! Je suis tellement enrhumé ! J’ai mal aux oreilles, à la gorge et dans tout le corps.'],
+  ['','Tens o nariz bastante vermelho e estás quase sem voz. Tens febre?','','Tu as le nez très rouge et tu n’as presque plus de voix. Tu as de la fièvre ?'],
+  ['','Tenho muito frio, mas não tenho febre.','','J’ai très froid, mais je n’ai pas de fièvre.'],
+  ['','Tens medicamentos ou precisas de uma receita?','','As-tu des médicaments ou as-tu besoin d’une ordonnance ?'],
+  ['','Tenho medicamentos, mas não quero tomá-los.','','J’ai des médicaments, mais je ne veux pas les prendre.'],
+  ['','Pensa só no preço deles! Estão muito caros!','','Pense seulement à leur prix ! Ils sont très chers !'],
+  ['','Então aguenta a doença durante uns dias.','','Alors, supporte la maladie pendant quelques jours.'],
+  ['','És tão avarento! Não há paciência!','','Tu es tellement radin ! Il n’y a pas de patience !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Queixar-se de significa « se plaindre de ». C’est un verbe pronominal qui se construit avec la préposition de : queixa-se da febre (« il/elle se plaint de la fièvre »).'},
+  {number:2,text:'Muito peut modifier un adjectif ou un adverbe et signifie alors « très » : muito constipado (« très enrhumé »), muito caro (« très cher »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Aqui todos estão constipados.',solution:'Ici, tout le monde est enrhumé.'},
+  {direction:'pt-fr',prompt:'Ainda é cedo.',solution:'Il est encore tôt.'},
+  {direction:'pt-fr',prompt:'A que horas vais trabalhar?',solution:'À quelle heure vas-tu travailler ?'},
+  {direction:'pt-fr',prompt:'Os funcionários estão em greve.',solution:'Les employés sont en grève.'},
+  {direction:'pt-fr',prompt:'Só sei falar inglês e francês.',solution:'Je sais seulement parler anglais et français.'}
+ ]
+}
 ];
