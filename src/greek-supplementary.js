@@ -609,4 +609,38 @@ export const greekSupplementaryLessons = [
   ],
   exercises:[]
  }
+
+,
+ {
+  id:'el-les-27',sourceLessonNumber:27,level:'A1',title:'Bon appétit !',sourceTitle:'Καλή όρεξη!',subtitle:'Choisir un plat au restaurant',
+  sourcePages:{dialogue:[89,90,91,92],grammar:[89,90,91,92],exercises:[89,90,91,92]},
+  dialogue:[
+   ['','Έχει χωριάτικη σαλάτα;','Échi choriátiki saláta?','Y a-t-il de la salade grecque ?'],
+   ['','Ναι, κοίτα! Υπάρχει και μουσακάς.','Ne, kíta! Ip árchi ke mousakás.','Oui, regarde ! Il y a aussi de la moussaka.'],
+   ['','Θέλω να πάρω κρέας με πατάτες τηγανητές.','Thélo na páro kréas me patátes tighanités.','Je veux prendre de la viande avec des frites.'],
+   ['','Εγώ, αυτή τη φορά, θέλω μόνο ντοματόσουπα.','Egó, aftí ti forá, thélo móno domatósoupa.','Moi, cette fois-ci, je veux uniquement de la soupe à la tomate.'],
+   ['','Μπα! Καλοκαιριάτικα θέλεις να φας σούπα;','Ba! Kalokairiátika thé lis na fas soúpa?','Allons donc ! En plein été, tu veux manger de la soupe ?'],
+   ['','Εσύ δεν ξέρεις τίποτα, είναι καλοκαιρινή σούπα που σερβίρεται κρύα.','Esí dhen xéris típota, íne kalokeriní soúpa pou servírete kría.','Toi, tu n’y connais rien, c’est une soupe d’été qui se sert froide.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Χωριάτικος, χωριάτικη, χωριάτικο signifie « rustique, campagnard ». Χωριάτικη σαλάτα est la salade grecque traditionnelle.'},
+   {number:2,text:'Κοίτα! est l’impératif de κοιτάζω (« regarder ») : « Regarde ! ».'},
+   {number:3,text:'Παίρνω signifie « prendre ». Après να, le verbe peut prendre le thème de l’aoriste : να πάρω (« que je prenne »). Ne confondez pas le thème du présent et celui de l’aoriste.'},
+   {number:4,text:'Το κρέας (« la viande ») est un nom neutre dont le génitif est κρέατος et le pluriel τα κρέατα. Ο μουσακάς (« la moussaka ») est masculin.'},
+   {number:5,text:'Καλοκαιριάτικα est un adverbe qui signifie « en plein été, pendant l’été ». Il est dérivé de l’adjectif καλοκαιριάτικος.'},
+   {number:6,text:'Σερβίρεται (« est servi ») est une forme de la voix médio-passive du verbe σερβίρω (« servir »). Κρύα est le féminin de κρύος (« froid ») et s’accorde avec σούπα.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Οι τουρίστες μπαίνουν στο εστιατόριο.',solution:'Les touristes entrent dans le restaurant.'},
+   {direction:'el-fr',prompt:'Το εστιατόριο είναι κλειστό.',solution:'Le restaurant est fermé.'},
+   {direction:'el-fr',prompt:'Αφού δεν είστε έτοιμοι, φεύγω τώρα!',solution:'Puisque vous n’êtes pas prêts, je pars maintenant !'},
+   {direction:'el-fr',prompt:'Αργά ή γρήγορα θα γυρίσω.',solution:'Tôt ou tard, je reviendrai.'},
+   {direction:'el-fr',prompt:'Το τραπέζι είναι ήδη έτοιμο. Πότε θα φάμε;',solution:'La table est déjà prête. Quand mangerons-nous ?'},
+   {direction:'el-fr',prompt:'Γυρίζω γρήγορα στην καμπίνα μου.',solution:'Je retourne rapidement dans ma cabine.'},
+   {direction:'el-fr',prompt:'Ρίχνω νερό στα ποτήρια των παιδιών.',solution:'Je verse de l’eau dans les verres des enfants.'},
+   {direction:'fr-el',prompt:'Το ταμείο είναι … .',translation:'La caisse est fermée.',solution:'Το ταμείο είναι κλειστό.'},
+   {direction:'fr-el',prompt:'Η τραπεζαρία δεν είναι … .',translation:'La salle à manger n’est pas ouverte.',solution:'Η τραπεζαρία δεν είναι ανοιχτή.'},
+   {direction:'fr-el',prompt:'Η σαλάτα είναι … .',translation:'La salade est prête.',solution:'Η σαλάτα είναι έτοιμη.'}
+  ]
+ }
 ];
