@@ -5,7 +5,7 @@ export const armenianSupplementaryLessons = [
   ['','Բարև։','Barév','Bonjour.'],
   ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
   ['','Լավ եմ։','Lav ém','Je vais bien (bien je-suis).'],
-  ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Vous-même, comment allez-vous ?']
+  ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Et vous, comment allez-vous ?']
  ],sourceNotes:[
 {number:1,text:'En arménien, l’accent tonique porte sur la dernière syllabe du mot.'},
 {number:2,text:'La ligature և (yev) se prononce « év » dans Բարև (barév), car elle n’est pas au début du mot.'},
@@ -24,7 +24,7 @@ export const armenianSupplementaryLessons = [
 
 ,
  {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Այսօր",subtitle:'Parler de la journée et proposer une promenade',sourcePages:{dialogue:[314],grammar:[314],exercises:[315]},dialogue:[
-  ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
+  ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui, c’est un jour de fête.'],
   ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
   ['','Գնանք զբոսնենք։','Genanq zbosnéng','Allons nous promener.'],
@@ -77,13 +77,13 @@ export const armenianSupplementaryLessons = [
       "",
       "Սառը ջուր։",
       "Sarre djour",
-      "De l’eau fraîche."
+      "De l’eau froide."
     ],
     [
       "",
       "Գնանք աղբյուրի մոտ։",
       "Genanq_aghpiouri motd",
-      "Allons près de la fontaine."
+      "Allons près de la source."
     ],
     [
       "",
@@ -232,7 +232,7 @@ export const armenianSupplementaryLessons = [
 ['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzéz, isk ov é hartsnoum','Bonjour, qui le demande ?'],
 ['','Արամն է՝ Վարդանի ընկերը։','Aramn_é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
 ['','Ո՛չ, Արամ, Վարդանը տանը չէ։','Votch, Aram, Vartane tdane tché','Non, Aram, Vartan n’est pas à la maison.'],
-['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél_ém','Je vous en prie, dites-lui que j’ai téléphoné.']
+['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél_ém','S’il vous plaît, dites-lui que j’ai téléphoné.']
 ],sourceNotes:[
 {number:1,text:'Après certaines consonnes, les consonnes sonores peuvent se prononcer sourdes ; c’est pourquoi Վարդան (Vardan) se prononce ici Vartan.'},
 {number:2,text:'Ով (ov) signifie « qui ». La particule interrogative se place sur la syllabe concernée.'},
