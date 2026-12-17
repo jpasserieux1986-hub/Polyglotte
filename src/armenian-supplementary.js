@@ -829,7 +829,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Մենք մնալու ենք երկու շաբաթ։',solution:'Nous allons rester deux semaines.'},
 {direction:'hy-fr',prompt:'Որքա՞ն ժամանակ եք մնալու Երևանում։',solution:'Combien de temps allez-vous rester à Erevan ?'},
 {direction:'hy-fr',prompt:'Ուզում եմ անպայման Մատենադարանը տեսնել։',solution:'Je veux absolument voir le Maténadaran.'},
-{direction:'hy-fr',prompt:'Ես ճիշտ այդ կողմն եմ գնում։',solution:'Je vais justement de ce côté.'}
+{direction:'hy-fr',prompt:'Ես ճիշտ այդ կողմն եմ գնում։',solution:'Je vais justement de ce côté.'},
+{direction:'fr-hy',prompt:'Որտե՞ղ է … Մատենադարանը։',translation:'Où se trouve le Maténadaran ?',solution:'Որտե՞ղ է գտնվում Մատենադարանը։'},
+{direction:'fr-hy',prompt:'Ես … եմ գնում։',translation:'Je vais de ce côté.',solution:'Ես այդ կողմն եմ գնում։'},
+{direction:'fr-hy',prompt:'Ես ուզում եմ … գնալ …։',translation:'Je veux aller sans faute au musée.',solution:'Ես ուզում եմ անպայման գնալ թանգարան։'},
+{direction:'fr-hy',prompt:'Խորհուրդ կտամ գնալ նաև …։',translation:'Je conseillerais aussi d’aller au Musée de l’Histoire.',solution:'Խորհուրդ կտամ գնալ նաև Պատմության թանգարան։'},
+{direction:'fr-hy',prompt:'Ես կհետևեմ ձեր բոլոր …։',translation:'Je suivrai tous vos conseils.',solution:'Ես կհետևեմ ձեր բոլոր խորհուրդներին։'}
 ]}
 
 ,
