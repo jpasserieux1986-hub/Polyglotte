@@ -254,4 +254,20 @@ export const germanSupplementaryLessons = [
   {direction:'fr-de',prompt:'… Sie bitte … ! Tschüs und bis … !',translation:'Laissez un message, s’il vous plaît ! Salut et à bientôt !',solution:'Hinterlassen Sie bitte eine Nachricht! Tschüs und bis bald!'}
  ]}
 
+
+,
+ {id:'de-les-13',sourceLessonNumber:13,level:'A1',title:'Fin de vacances',subtitle:'Retrouver les enfants et découvrir une valise pleine de crabes',sourcePages:{dialogue:[10,11],grammar:[10,11]},dialogue:[
+  ['','Wo seid ihr, Kinder?','','Où êtes-vous, [les] enfants ?'],
+  ['','Kommt schnell, das Taxi wartet.','','Venez vite, le taxi attend.'],
+  ['','Wir sind fertig, aber der Koffer schließt nicht.','','Nous sommes prêts, mais la valise ne ferme pas.'],
+  ['','Wie ist das möglich?','','Comment est-ce possible ?'],
+  ['','Zeigt mal!','','Faites voir (montrez-moi) !'],
+  ['','Iiih, was ist das denn?','','Berk, mais qu’est-ce que c’est que ça (donc) ?'],
+  ['','Vorsicht, das sind die Krabben, die leben noch!','','Attention, ce sont les crabes, ils sont encore vivants (ils vivent encore) !']
+ ],sourceNotes:[
+  {number:1,text:'Sein (« être ») est un verbe irrégulier. Au présent, la 2e personne du pluriel est ihr seid (« vous êtes »), tandis que la 3e personne du pluriel est sie sind (« ils/elles sont »).'},
+  {number:2,text:'À l’impératif pluriel, on supprime le pronom personnel : ihr kommt devient Kommt! (« Venez ! »). La forme de politesse reprend l’impératif de la 3e personne du pluriel : Kommen Sie!'},
+  {number:3,text:'Au présent, certains verbes ajoutent un -e- entre le radical et la terminaison à la 2e personne du singulier lorsque le radical se termine notamment par -t : du wartest. Cette voyelle apparaît aussi à la 2e personne du pluriel : ihr wartet.'},
+  {number:4,text:'Dans une question, denn est une particule modale qui nuance la phrase. Selon le contexte, elle peut se traduire par « donc » : Was ist das denn? (« Qu’est-ce que c’est que ça, donc ? »).'}
+ ]}
 ];
