@@ -335,10 +335,10 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Die Straßenbahnhaltestelle ist gleich rechts.',solution:'L’arrêt du tramway est tout de suite à droite.'},
    {direction:'de-fr',prompt:'Die U-Bahn-Station ist heute geschlossen.',solution:'La station de métro est fermée aujourd’hui.'},
    {direction:'fr-de',prompt:'Hier … keine U-Bahn, aber … .',translation:'Il n’y a pas de métro, mais un tramway.',solution:'Hier gibt es keine U-Bahn, aber eine Straßenbahn.'},
-   {direction:'fr-de',prompt:'… hier ein Café?',translation:'Excusez-moi, j’ai une question : y a-t-il un café ici ?',solution:'Entschuldigen Sie, ich habe eine Frage: Gibt es hier ein Café?'},
+   {direction:'fr-de',prompt:'… …, ich habe … …, … hier ein Café?',translation:'Excusez-moi, j’ai une question : où est un café ici ?',solution:'Entschuldigen Sie, ich habe eine Frage, wo ist hier ein Café?'},
    {direction:'fr-de',prompt:'Sie gehen … und dann immer … .',translation:'Vous allez à droite et puis toujours tout droit.',solution:'Sie gehen rechts und dann immer geradeaus.'},
    {direction:'fr-de',prompt:'Vielen … für … .',translation:'Merci beaucoup pour le renseignement.',solution:'Vielen Dank für die Auskunft.'},
-   {direction:'fr-de',prompt:'… Straße … links, die Oper … rechts.',translation:'La deuxième rue à gauche, l’opéra ensuite à droite.',solution:'Die zweite Straße links, die Oper gleich rechts.'}
+   {direction:'fr-de',prompt:'Gehen Sie … … links, die Oper … rechts.',translation:'Prenez la deuxième rue à gauche, l’opéra est tout de suite à droite.',solution:'Gehen Sie die zweite Straße links, die Oper ist gleich rechts.'}
   ]
 }
 
