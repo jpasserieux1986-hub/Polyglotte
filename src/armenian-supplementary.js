@@ -467,13 +467,9 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Անպայման պետք է ուտեք։',solution:'Il faut absolument que vous mangiez !'},
 {direction:'hy-fr',prompt:'Հարիսա չեմ սիրում։',solution:'Je n’aime pas le harissa.'},
 {direction:'hy-fr',prompt:'Սկսենք այս թեթև ուտեստներից։',solution:'Commençons par ces entrées légères.'},
-{direction:'hy-fr',prompt:'Ճոխ սեղան եք պատրաստել։',solution:'Vous avez préparé une magnifique table.'},
+{direction:'hy-fr',prompt:'Ճոխ սեղան է պատրաստել։',solution:'Elle a préparé une magnifique table.'},
 {direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'},
-{direction:'fr-hy',prompt:'Թանկագին …։',translation:'Chers hôtes.',solution:'Թանկագին հյուրեր։'},
-{direction:'fr-hy',prompt:'Ի՜նչ … է։',translation:'Quelle magnifique table !',solution:'Ի՜նչ ճոխ սեղան է։'},
-{direction:'fr-hy',prompt:'Տեղավորվեցեք … շուրջը։',translation:'Prenez place autour de la table.',solution:'Տեղավորվեցեք սեղանի շուրջը։'},
-{direction:'fr-hy',prompt:'Ես … սիրում եմ։',translation:'Moi, j’aime le harissa.',solution:'Ես հարիսա սիրում եմ։'},
-{direction:'fr-hy',prompt:'Ողջ … չի քնել։',translation:'Elle n’a pas dormi de la nuit.',solution:'Ողջ գիշեր չի քնել։'}
+
 ]}
 
 ,
