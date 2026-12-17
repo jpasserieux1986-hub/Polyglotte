@@ -1109,16 +1109,16 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Տոմսերը … եմ։',translation:'J’ai pris les billets.',solution:'Տոմսերը վերցրել եմ։'},
 {direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore trente minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
 ]},
-{id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440]},dialogue:[
+{id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440,441]},dialogue:[
 ['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Tchgitdém intch kerakour pbatdrastél aïsor','Je ne sais pas quel plat préparer aujourd’hui.'],
 ['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','Chouchan, karogh és mi khorhourt tdal indz','Chouchan, peux-tu me donner un conseil ?'],
-['','Ես խորհուրդ կտամ այս շոգին տաք կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin tdaq kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat chaud par cette chaleur.'],
+['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat chaud par cette chaleur.'],
 ['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Hétévir im orinakin, yérékonére miain mirq ker yév ketdésnés, vor avéli kaïtdar ou yéritdasart kezgas kéz','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
 ['','Ա՜խ, եթե կարողանայի…','Akh, yété karoghanayi','Ah, si seulement je le pouvais…'],
-['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի բավարարվի։','Baïts intchpbés inqd él gitdés, amusines lav akhorjak ouni yév arrants tdaq tjachi tchi bavararvi','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas satisfait sans repas chaud.'],
+['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի կշտանա։','Baïts intchpbés inqd él gitdés, amusines lav akhorjak ouni yév arrants tdaq tjachi tchi kchtana','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas rassasié sans repas chaud.'],
 ['','Լավ միտք ունեմ, ե՛կ Պետրոսին անակնկալի բերենք։','Lav mitq ouném, yék Pétrosin anaknkali bérénq','J’ai une bonne idée, faisons une surprise à Pétros.'],
-['','Այս երեկո ճաշի փոխարեն նրա համար մրգով աղցան պատրաստենք։','Aïs yérékո tjachi pokharén nera hamar mrgov aghtsan pbatdrasténq','Ce soir, préparons-lui une salade de fruits à la place du repas.'],
-['','Գնանք շուկա և տանձ, խնձոր, ծիրան, դեղձ և խաղող գնենք։','Genanq chouka yév tdandz, khendzor, tziran, déghdz yév khaghogh genénq','Allons au marché acheter des poires, des pommes, des abricots, des pêches et du raisin.'],
+['','Այս երեկո ճաշի փոխարեն նրա համար մրգով սալաթ պատրաստենք։','Aïs yéréko tjachi pokharén nera hamar mrgov salat pbatdrasténq','Ce soir, préparons-lui une salade de fruits à la place du repas.'],
+['','Գնանք շուկա և գնենք տանձ, խնձոր, ծիրան, դեղձ և խաղող։','Genanq chouka yév genénq tdandz, khendzor, tziran, déghdz yév khaghogh','Allons au marché acheter des poires, des pommes, des abricots, des pêches et du raisin.'],
 ['','Սեխ և ձմերուկ էլ չմոռանանք։ Ափսոս, որ նարնջի և կեռասի ժամանակն արդեն անցել է։','Sekh yév dzmerouk él tchemorrananq. Apsos, vor narnji yév kérasi jamanakn artén antsél é','N’oublions pas non plus le melon et la pastèque. Dommage que la saison des oranges et des cerises soit déjà passée.'],
 ['','Ճիշտ է, բայց կարելի է դեռ թարմ թուզ գտնել շուկայում։','Tchicht é, baïts karéli é dérr tarm touz ktdnél choukaïoum','C’est vrai, mais on peut encore trouver des figues fraîches au marché.'],
 ['','Պետրոսը թուզ սիրում է՞։','Pétrose touz siroum é','Pétros aime-t-il les figues ?'],
@@ -1126,28 +1126,30 @@ export const armenianSupplementaryLessons = [
 ],sourceNotes:[
 {number:1,text:'Խորհուրդ տալ signifie « donner un conseil ». Խորհուրդ կտամ est le futur : « je conseillerai / je te conseillerais ».'},
 {number:2,text:'Հետևել իմ օրինակին signifie « suivre mon exemple ». L’impératif Հետևիր s’adresse à une personne que l’on tutoie.'},
-{number:3,text:'Փոխարեն signifie « à la place de ». Մրգով աղցան signifie « salade de fruits ».'},
+{number:3,text:'Փոխարեն signifie « à la place de ». Սալաթ signifie « salade » ; on peut aussi employer աղցան.'},
+{number:5,text:'Le manuel emploie սալաթ (« salade »), mais le mot աղցան est également possible.'},
+{number:6,text:'Գնանք (« allons ») et գնենք (« achetons ») sont des formes du subjonctif employées ici avec la valeur de l’impératif à la première personne du pluriel, qui n’existe pas comme forme impérative en arménien.'},
+{number:7,text:'Միրգ (« fruit »), տանձ (« poire ») et խնձոր (« pomme ») sont employés au singulier avec une valeur générale ; le français les traduit naturellement au pluriel.'},
 {number:4,text:'Ախորժակ ունենալ signifie « avoir de l’appétit ». Չի բավարարվի signifie « ne sera pas satisfait ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Կարո՞ղ ես ինձ մի խորհուրդ տալ։',solution:'Peux-tu me donner un conseil ?'},
-{direction:'hy-fr',prompt:'Չգիտեմ ինչ պատրաստել այսօր։',solution:'Je ne sais pas quoi préparer aujourd’hui.'},
-{direction:'hy-fr',prompt:'Հետևիր իմ օրինակին և կզգաս քեզ ավելի երիտասարդ։',solution:'Suis mon exemple et tu te sentiras plus jeune.'},
-{direction:'hy-fr',prompt:'Առանց տաք ճաշի նա չի բավարարվի։',solution:'Sans repas chaud, il ne sera pas satisfait.'},
-{direction:'hy-fr',prompt:'Պետրոսը լավ ախորժակ ունի։',solution:'Pétros a bon appétit.'}
+{direction:'hy-fr',prompt:'Պետրոսը ամենից շատ միս է սիրում։',solution:'C’est la viande que Pétros aime le plus.'},
+{direction:'hy-fr',prompt:'Կիրակի օրը գնացինք շուկա։',solution:'Dimanche, nous sommes allés au marché.'},
+{direction:'hy-fr',prompt:'Կարելի է թարմ խնձոր գտնել շուկայում։',solution:'On peut trouver des pommes fraîches au marché.'},
+{direction:'hy-fr',prompt:'Ափսոս, որ կեռասի ժամանակն անցել է։',solution:'Dommage que la saison des cerises soit déjà passée.'},
+{direction:'hy-fr',prompt:'Ճաշի փոխարեն նրա համար մրգով սալաթ պատրաստենք։',solution:'Au lieu du repas, préparons-lui une salade de fruits.'},
+{direction:'fr-hy',prompt:'Կարո՞ղ ես մի … տալ ինձ։',translation:'Peux-tu me donner un conseil ?',solution:'Կարո՞ղ ես մի խորհուրդ տալ ինձ։'},
+{direction:'fr-hy',prompt:'Չգիտեմ ինչ … այսօր։',translation:'Je ne sais pas quoi préparer aujourd’hui.',solution:'Չգիտեմ ինչ պատրաստել այսօր։'},
+{direction:'fr-hy',prompt:'Կտեսնես, որ ավելի … … քեզ։',translation:'Tu verras que tu te sentiras mieux.',solution:'Կտեսնես, որ ավելի լավ կզգաս քեզ։'},
+{direction:'fr-hy',prompt:'… տաք … նա չի բավարարվի։',translation:'Il ne sera pas satisfait sans repas chaud.',solution:'Առանց տաք ճաշի նա չի բավարարվի։'},
+{direction:'fr-hy',prompt:'Պետրոսը լավ … ունի։',translation:'Pétros a bon appétit.',solution:'Պետրոսը լավ ախորժակ ունի։'}
 ]},
-{id:'hy-les-52',sourceLessonNumber:52,level:'A1',title:'Quelle date sommes-nous aujourd’hui ?',sourceTitle:'Այսօր ամսի քանի՞սն է',subtitle:'Demander la date et compter les jours avant le salaire',sourcePages:{dialogue:[441],grammar:[441],exercises:[441]},dialogue:[
+{id:'hy-les-52',sourceLessonNumber:52,level:'A1',title:'Quelle date sommes-nous aujourd’hui ?',sourceTitle:'Այսօր ամսի քանի՞սն է',subtitle:'Demander la date et compter les jours avant le salaire',sourcePages:{dialogue:[441],grammar:[441],exercises:[]},dialogue:[
 ['','Այսօր ամսի քսանն է։','Aïsor amsi qsann é','Aujourd’hui, nous sommes le vingt du mois.'],
 ['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','Ourémen mintchév achkhatavardz stdanalé dérr tdase or ounénq','Alors, il nous reste encore dix jours avant de toucher le salaire…']
 ],sourceNotes:[
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
 {number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
-],exercises:[
-{direction:'fr-hy',prompt:'Այսօր … է։',translation:'Aujourd’hui, nous sommes le vingt.',solution:'Այսօր ամսի քսանն է։'},
-{direction:'fr-hy',prompt:'Չգիտեմ ինչ … այսօր։',translation:'Je ne sais pas quoi préparer aujourd’hui.',solution:'Չգիտեմ ինչ պատրաստել այսօր։'},
-{direction:'fr-hy',prompt:'Կտեսնես, որ ավելի …։',translation:'Tu verras, tu te sentiras mieux.',solution:'Կտեսնես, որ ավելի լավ կզգաս քեզ։'},
-{direction:'fr-hy',prompt:'Առանց տաք … նա չի բավարարվի։',translation:'Il ne sera pas satisfait sans repas chaud.',solution:'Առանց տաք ճաշի նա չի բավարարվի։'},
-{direction:'fr-hy',prompt:'Պետրոսը լավ … ունի։',translation:'Pétros a bon appétit.',solution:'Պետրոսը լավ ախորժակ ունի։'}
-]}
+],exercises:[]
 
 ,
 {id:'hy-les-7-revision',sourceLessonNumber:7,level:'A1',title:'Révision',sourceTitle:'Արտագրել',subtitle:'Reconnaître les lettres et recopier les phrases des premières leçons',sourcePages:{grammar:[322,323]},dialogue:[],sourceNotes:[
