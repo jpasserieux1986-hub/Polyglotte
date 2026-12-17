@@ -527,4 +527,71 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Natürlich … wir dich … .',translation:'Bien sûr, nous viendrons te chercher à la gare.',solution:'Natürlich holen wir dich am Bahnhof ab.'}
   ]
  }
+
+,
+ {
+  id:'de-les-21-revision',sourceLessonNumber:21,level:'A1',title:'Révision',sourceTitle:'Wiederholung – Révision',subtitle:'Les verbes forts, les particules séparables, l’accusatif et les nombres',
+  sourcePages:{grammar:[89,90,91,92,93,94]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les verbes forts se caractérisent par un changement de voyelle du radical au présent, principalement à la deuxième et à la troisième personne du singulier. Exemples : schlafen → du schläfst, er schläft ; laufen → du läufst, er läuft ; geben → du gibst, er gibt ; sehen → du siehst, er sieht ; nehmen → du nimmst, er nimmt.'},
+   {number:2,text:'L’impératif reprend le radical de l’infinitif et reçoit une terminaison selon la personne : deuxième personne du singulier Lern(e)! (« Apprends ! »), deuxième personne du pluriel Lernt! (« Apprenez ! »), forme de politesse Lernen Sie!, première personne du pluriel Lernen wir! (« Apprenons ! »). Certains verbes forts ont une forme particulière à l’impératif : Gib! (« Donne ! »), Nimm! (« Prends ! »), Sieh! (« Vois ! »).'},
+   {number:3,text:'Les verbes à particule séparable sont très fréquents en allemand. Dans une phrase conjuguée, la particule se place à la fin : Machen Sie bitte die Tür auf! (« Ouvrez la porte, s’il vous plaît ! »). À l’infinitif, les deux éléments sont réunis : aufmachen (« ouvrir »). La particule peut modifier fortement le sens du verbe : ausgeben signifie « dépenser ».'},
+   {number:4,text:'L’accusatif s’emploie notamment pour le complément d’objet direct. Au nominatif, l’article masculin est der/ein ; à l’accusatif, il devient den/einen. Les articles féminins, neutres et pluriels ne changent pas : die/eine, das/ein, die/—.'},
+   {number:5,text:'Les articles négatifs kein et les possessifs mein, dein, sein, ihr, unser, euer, ihr se déclinent comme l’article indéfini ein. Au masculin accusatif : keinen, meinen, deinen, seinen, etc.'},
+   {number:6,text:'Les nombres cardinaux : de 13 à 19, on place l’unité avant zehn (dreizehn, vierzehn, fünfzehn) ; de 20 à 90, on emploie les dizaines (zwanzig, dreißig, vierzig…) ; de 21 à 99, on dit l’unité puis la dizaine, reliées par und (einundzwanzig, zweiundzwanzig…). À partir de 100, on ajoute les centaines, puis les dizaines et unités.'},
+   {number:7,text:'Pour les nombres composés, les éléments s’écrivent généralement en un seul mot. Tausend et Million suivent leurs règles propres : tausend est invariable dans les nombres, tandis que Million est un nom qui prend le pluriel Millionen.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-22-revision',sourceLessonNumber:22,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Bahnhofsauskunft',subtitle:'Demander des renseignements sur les trains et les voies',
+  sourcePages:{dialogue:[95,96]},dialogue:[
+   ['','Guten Morgen, um wie viel Uhr fährt der nächste Zug nach Hamburg, bitte?','','Bonjour, à quelle heure part le prochain train pour Hambourg, s’il vous plaît ?'],
+   ['','Ein ICE fährt um dreizehn Uhr zweiunddreißig.','','Un ICE part à treize heures trente-deux.'],
+   ['','Was? In sechs Stunden? So spät?','','Quoi ? Dans six heures ? Si tard ?'],
+   ['','Gibt es keinen Zug heute Morgen?','','N’y a-t-il pas de train ce matin ?'],
+   ['','Doch, einen Schnellzug, aber der fährt in vier Minuten ab.','','Si, un train express, mais il part dans quatre minutes.'],
+   ['','Prima, den nehme ich.','','Super, je le prends.'],
+   ['','Sagen Sie schnell, welches Gleis?','','Dites vite, quelle voie ?'],
+   ['','Gleis zehn. Sie gehen rechts und dann immer geradeaus!','','Voie dix. Vous allez à droite et puis toujours tout droit !'],
+   ['','Vielen Dank! Sie sind sehr nett.','','Merci beaucoup ! Vous êtes très gentil.'],
+   ['','Keine Ursache, aber verpassen Sie nicht den Zug!','','Il n’y a pas de quoi, mais ne manquez pas le train !'],
+   ['','Laufen Sie! Die Zeit vergeht schnell!','','Courez ! Le temps passe vite !']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'de-les-22',sourceLessonNumber:22,level:'A1',title:'La fête d’anniversaire',sourceTitle:'Das Geburtstagsfest',subtitle:'Parler de la chaleur, de l’âge et organiser une fête',
+  sourcePages:{dialogue:[95,97,98],grammar:[95,97,98],exercises:[99,100]},
+  dialogue:[
+   ['','Was für eine Hitze!','','Quelle chaleur !'],
+   ['','Die Schüler haben Glück, sie haben hitzefrei.','','Les écoliers ont de la chance, ils ont congé à cause de la chaleur.'],
+   ['','Ja, wir sind zu alt, für uns ist das vorbei.','','Oui, nous sommes trop vieux, pour nous c’est fini.'],
+   ['','Sag mal, wie alt bist du eigentlich?','','Dis-moi, quel âge as-tu au fait ?'],
+   ['','Ich bin fünfundzwanzig, aber nicht mehr so lange.','','J’ai vingt-cinq ans, mais plus pour longtemps.'],
+   ['','Warum? Wann ist denn dein Geburtstag?','','Pourquoi ? Quand est donc ton anniversaire ?'],
+   ['','Am 4. August werde ich sechsundzwanzig.','','Le 4 août, j’aurai vingt-six ans.'],
+   ['','Mensch, das ist Samstag!','','Mais c’est samedi !'],
+   ['','Weißt du was, wir geben eine Geburtstagsparty für dich!','','Tu sais quoi, nous donnerons une fête d’anniversaire pour toi !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Was für eine… (« quelle… ! ») est une tournure exclamative construite avec l’interrogatif was für (« quel genre de… ») et un article indéfini : Was für eine Hitze! (« Quelle chaleur ! »). Au pluriel, il n’y a pas d’article : Was für Probleme hat er?'},
+   {number:2,text:'Zu placé devant un adjectif signifie « trop » : zu heiß (« trop chaud »).'},
+   {number:3,text:'Für (« pour ») est suivi de l’accusatif. Le pronom wir devient uns à l’accusatif : für uns (« pour nous »).'},
+   {number:4,text:'Les questions de mesure se forment avec wie, suivi de l’adjectif : Wie alt sind Sie? (« Quel âge avez-vous ? »), Wie groß ist er? (« Quelle taille fait-il ? »).'},
+   {number:5,text:'Pour indiquer l’âge, l’allemand emploie le verbe sein (« être »), et non haben (« avoir ») : Ich bin fünfundzwanzig Jahre alt (« J’ai vingt-cinq ans »), Er ist zwölf Jahre alt (« Il a douze ans »).'},
+   {number:6,text:'Les dates s’énoncent avec des nombres ordinaux. On emploie am devant la date : am vierten August (« le 4 août »), am fünfzehnten Mai (« le 15 mai »). Le nom du mois garde sa majuscule.'},
+   {number:7,text:'Werden signifie « devenir » et sert ici à exprimer un changement à venir : Am 4. August werde ich sechsundzwanzig (« Le 4 août, j’aurai vingt-six ans »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Weißt du was, ich trinke nicht mehr.',solution:'Tu sais quoi, je ne bois plus.'},
+   {direction:'de-fr',prompt:'Wie alt sind die Kinder?',solution:'Quel âge ont les enfants ?'},
+   {direction:'de-fr',prompt:'Am 19. August gebe ich eine Party, kommen Sie?',solution:'Le 19 août, je donne une soirée, vous venez ?'},
+   {direction:'de-fr',prompt:'Was für ein Geburtstagsfest und was für eine Hitze!',solution:'Quelle fête d’anniversaire et quelle chaleur !'},
+   {direction:'de-fr',prompt:'Wann gibt Thorsten eine Geburtstagsparty für Janina?',solution:'Quand Thorsten donnera-t-il une fête d’anniversaire à Janina ?'},
+   {direction:'fr-de',prompt:'… Tag! … haben wir …?',translation:'Quelle journée ! Pourquoi n’avons-nous pas congé avec cette chaleur ?',solution:'Was für ein Tag! Warum haben wir hitzefrei?'},
+   {direction:'fr-de',prompt:'Sie sind … … Schülerin? — Aber … … … .',translation:'Vous n’êtes plus écolière ? — Mais non, pour nous c’est fini !',solution:'Sie sind nicht mehr Schülerin? — Aber für uns ist das vorbei.'},
+   {direction:'fr-de',prompt:'Die Pommes sind … …, nicht … … allein.',translation:'Les frites sont pour nous, pas pour toi seul.',solution:'Die Pommes sind für uns, nicht für dich allein.'}
+  ]
+ }
 ];
