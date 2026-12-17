@@ -728,8 +728,8 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… …, essen zu gehen? — Ja, …!',translation:'As-tu envie d’aller manger ? — Oui, volontiers !',solution:'Hast du Lust, essen zu gehen? — Ja, gern!'},
    {direction:'fr-de',prompt:'Können wir nicht … … bleiben?',translation:'Ne pouvons-nous pas rester à la maison ?',solution:'Können wir nicht zu Hause bleiben?'},
    {direction:'fr-de',prompt:'Sie hat … Zeit, ins Theater … gehen.',translation:'Elle n’a pas le temps d’aller au théâtre.',solution:'Sie hat keine Zeit, ins Theater zu gehen.'},
-   {direction:'fr-de',prompt:'… möchtest du … …, …?',translation:'Qu’aimerais-tu faire ce soir, chérie ?',solution:'Was möchtest du heute Abend, Liebling, machen?'},
-   {direction:'fr-de',prompt:'Es regnet … nicht mehr, wir brauchen … … .',translation:'Il ne pleut plus, nous n’avons pas besoin de parapluie.',solution:'Es regnet heute Abend nicht mehr, wir brauchen keinen Regenschirm.'}
+   {direction:'fr-de',prompt:'… möchtest du … …, …?',translation:'Qu’aimerais-tu faire ce soir, chérie ?',solution:'Was möchtest du heute Abend machen, Liebling?'},
+   {direction:'fr-de',prompt:'Es regnet … nicht mehr, wir brauchen … … .',translation:'Il ne pleut plus, nous n’avons pas besoin de parapluie.',solution:'Es regnet nicht mehr, wir brauchen keinen Regenschirm.'}
   ]
  }
 ];
