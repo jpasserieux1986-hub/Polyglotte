@@ -827,7 +827,7 @@ export const armenianSupplementaryLessons = [
 ,
 {id:'hy-les-36',sourceLessonNumber:36,level:'A1',title:'Je suis de Buenos Aires',sourceTitle:'Ես Բուենոս Այրեսից եմ',subtitle:'Demander son chemin et conseiller des visites à Erevan',sourcePages:{dialogue:[390,391,392],grammar:[390,391,392],exercises:[392]},dialogue:[
 ['','Ներողություն, կարո՞ղ եք ասել, թե որտե՞ղ է գտնվում Մեսրոպ Մաշտոցի անվան Մատենադարանը։','Néroghoutioun, karogh éq asél, té vortdégh é getdnevoum Mésrop Machtotsi anvan Maténadarane','Pardon, pouvez-vous me dire où se trouve le Maténadaran Mesrop Machtots ?'],
-['','Եկեք ինձ հետ, ես ճիշտ այդ կողմն եմ գնում։ Դուք Երևանից չե՞ք։','Yékéq indz hétd, yés tchiсht aïd koghmn ém genoum. Douq Yérévanits tchéq','Venez avec moi, je vais justement de ce côté. Vous n’êtes pas d’Erevan ?'],
+['','Եկեք ինձ հետ, ես ճիշտ այդ կողմն եմ գնում։ Դուք Երևանից չե՞ք։','Yékéq indz hétd, yés tchicht aïd koghmn ém genoum. Douq Yérévanits tchéq','Venez avec moi, je vais justement de ce côté. Vous n’êtes pas d’Erevan ?'],
 ['','Ոչ, ես Բուենոս Այրեսից եմ, ծագումով՝ հայ։','Votch, yés Bouénos Aïrésits ém, tzagoumov haï','Non, je suis de Buenos Aires, d’origine arménienne.'],
 ['','Առաջին անգամն է, որ Երևանում եմ, և ուզում եմ անպայման լինել Մատենադարանում։','Arratchin angamn é, vor Yérévanoum ém, yév ouzoum ém anpbaïman linél Maténadaranoum','C’est la première fois que je suis à Erevan et je veux absolument visiter le Maténadaran.'],
 ['','Ես ձեզ խորհուրդ կտամ լինել նաև մեր Ազգային Պատկերասրահում։ Իսկ որքա՞ն ժամանակ եք մնալու այստեղ։','Yés dzéz khorhourt ketdam linél nayév mér Azgayin Patdkérasrahoum. Isk vorqan jamanak éq menalou aïstégh','Je vous conseillerais aussi de visiter notre Galerie nationale. Combien de temps comptez-vous rester ici ?'],
