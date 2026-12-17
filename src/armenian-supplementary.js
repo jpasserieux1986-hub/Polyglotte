@@ -341,21 +341,26 @@ export const armenianSupplementaryLessons = [
 ,
 {id:'hy-les-15',sourceLessonNumber:15,level:'A1',title:'Thé ou café ?',sourceTitle:'Թեյ թե սուրճ',subtitle:'Commander une boisson et préciser ses goûts',sourcePages:{dialogue:[336,337],grammar:[336,337],exercises:[337]},dialogue:[
 ['','Ի՞նչ եք ցանկանում խմել, թեյ թե՞ սուրճ։','Intch éq tsankanoum khemél, téï té sourtj','Que désirez-vous boire, du thé ou du café ?'],
-['','Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։','Sourtj, khentroum ém, téï artén khemél ém aïs arravotd','Du café, s’il vous plaît, j’ai déjà bu du thé ce matin.'],
-['','Սուրճը շաքարո՞վ եք սիրում, թե՞ առանց շաքարի։','Sourtje chaqarov éq siroum, té té arrants chagari','Vous aimez le café avec ou sans sucre ?'],
+['','Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։','Sourtj, khentroum_ém, téï artén khemél_ém aïs_arravotd','Du café, s’il vous plaît, j’ai déjà bu du thé ce matin.'],
+['','Սուրճը շաքարո՞վ եք սիրում, թե՞ առանց շաքարի։','Sourtje chaqarov_éq siroum, té arrants chaqari','Vous aimez le café avec ou sans sucre ?'],
 ['','Շատ քիչ շաքարով, շնորհակալություն։','Chatd qitch chagarov, chenorhakaloutioun','Avec très peu de sucre, merci.'],
-['','Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դո՞ւք։','Kheménq, qani tdaq é, yés sourtje tdaq ém siroum, isk douq','Buvons-le tant qu’il est chaud ; moi, je l’aime bien chaud, et vous ?']
+['','Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դո՞ւք։','Kheménq, qani tdaq_é, yés sourtje tdaq_ém siroum, isk douq','Buvons-le tant qu’il est chaud ; moi, je l’aime bien chaud, et vous ?']
 ],sourceNotes:[
-{number:1,text:'Թե՞… թե՞… permet de proposer une alternative : « ou… ou… ». Exemple : թեյ թե՞ սուրճ (« du thé ou du café ? »).'},
-{number:2,text:'Խնդրում եմ signifie littéralement « je vous prie » et s’emploie couramment pour dire « s’il vous plaît ».'},
-{number:3,text:'Շաքարով signifie « avec du sucre » ; առանց շաքարի signifie « sans sucre ». La postposition առանց se construit avec le nom au génitif.'},
-{number:4,text:'Շնորհակալություն signifie « merci » et s’emploie couramment pour remercier.'}
+{number:1,text:'L’arménien possède quatre lettres associées au son r : ր (r), ռ (rr), ղ (gh) et խ (kh). ր est le r le plus courant ; il se prononce sans roulement marqué, ou avec un roulement très léger.'},
+{number:2,text:'Խնդրում եմ (khentroum ém) signifie littéralement « je vous prie » et s’emploie couramment pour dire « s’il vous plaît ».'},
+{number:3,text:'Շնորհակալություն (chenorhakaloutioun) signifie « merci ». Dans un registre familier, on peut aussi employer մերսի (mersi).'},
+{number:4,text:'Առանց շաքարի signifie « sans sucre » ; շաքարով signifie « avec du sucre ». '}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ես թեյը տաք եմ սիրում։',solution:'J’aime le thé chaud.'},
 {direction:'hy-fr',prompt:'Շնորհակալություն, քիչ շաքարով։',solution:'Merci, avec peu de sucre.'},
 {direction:'hy-fr',prompt:'Շաքարո՞վ թե առանց շաքարի։',solution:'Avec ou sans sucre ?'},
 {direction:'hy-fr',prompt:'Սուրճ խմել եմ այս առավոտ։',solution:'J’ai bu du café ce matin.'},
-{direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'}
+{direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
+{direction:'fr-hy',prompt:'Թեյ … եք խմել։',translation:'Désirez-vous boire du thé ?',solution:'Թեյ ցանկանում եք խմել։'},
+{direction:'fr-hy',prompt:'… արդեն խմել եմ։',translation:'J’ai déjà bu du café.',solution:'Սուրճ արդեն խմել եմ։'},
+{direction:'fr-hy',prompt:'Թեյն … եք սիրում։',translation:'Aimez-vous le thé sans sucre ?',solution:'Թեյն առանց շաքարի եք սիրում։'},
+{direction:'fr-hy',prompt:'Շաքարով, …։',translation:'Avec du sucre, merci.',solution:'Շաքարով, շնորհակալություն։'},
+{direction:'fr-hy',prompt:'… եք ցանկանում։',translation:'Que désirez-vous ?',solution:'Ի՞նչ եք ցանկանում։'}
 ]},
 {id:'hy-les-16',sourceLessonNumber:16,level:'A1',title:'Dans la boutique de souvenirs',sourceTitle:'Հուշանվերների խանութում',subtitle:'Acheter des bijoux et négocier un prix',sourcePages:{dialogue:[338,339],grammar:[338,339],exercises:[339]},dialogue:[
 ['','Կարո՞ղ եք ինձ ցույց տալ այս գեղեցիկ ապարանջանը։','Karogh éq indz tsouïts tdal aïs géghétsik aparandjane','Pouvez-vous me montrer ce joli bracelet ?'],
