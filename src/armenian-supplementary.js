@@ -425,7 +425,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դրամատունը փողոցի անկյունի շենքն է։',solution:'La banque est le bâtiment à l’angle de la rue.'},
 {direction:'hy-fr',prompt:'Դիմացի մեծ սև շենքը։',solution:'Le grand bâtiment noir d’en face.'},
 {direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'},
-{direction:'fr-hy',prompt:'Կարո՞ղ եք ինձ …։',translation:'Pouvez-vous me dire où ?',solution:'Կարո՞ղ եք ինձ ասել որտե՞ղ։'},
+{direction:'fr-hy',prompt:'Կարո՞ղ եք ինձ …։',translation:'Pouvez-vous me dire où se trouve la poste ?',solution:'Կարո՞ղ եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։'},
 {direction:'fr-hy',prompt:'Այս փողոցի … է։',translation:'C’est le grand bâtiment de cette rue.',solution:'Այս փողոցի մեծ շենքն է։'},
 {direction:'fr-hy',prompt:'…, որտե՞ղ է գտնվում փոստը։',translation:'Pardon, où se trouve la poste ?',solution:'Ներողություն, որտե՞ղ է գտնվում փոստը։'},
 {direction:'fr-hy',prompt:'Դիմացի …։',translation:'Sur le trottoir d’en face.',solution:'Դիմացի մայթին։'}
@@ -478,8 +478,8 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-22',sourceLessonNumber:22,level:'A1',title:'Au magasin d’alimentation',sourceTitle:'Մթերային խանութում',subtitle:'Acheter du fromage et faire ses courses',sourcePages:{dialogue:[350,351,352],grammar:[351,352],exercises:[352]},dialogue:[
-['','Ես կուզենայի գնել կես կիլո շվեյցարական պանիր, մի լիտր կաթ և մի կիլո կարագ։','Yés kouzénayi genél kés kilo chvéitsarakan pbanir, mi litér kat yév mi kilo karaq','Je voudrais acheter un demi-kilo de gruyère, un litre de lait et un kilo de beurre.'],
-['','Շվեյցարական պանիր այսօր չունեմ։','Chvéitsarakan pbanir aïsor tchouném','Je n’ai pas de gruyère aujourd’hui.'],
+['','Ես կուզենայի գնել կես կիլո շվեյցարական պանիր, մի լիտր կաթ և մի կիլո կարագ։','Yés kouzénayi genél kés kilo chvéitsarakan pbanir, mi litér kat yév mi kilo karaq','Je voudrais acheter un demi-kilo de fromage suisse, un litre de lait et un kilo de beurre.'],
+['','Շվեյցարական պանիր այսօր չունեմ։','Chvéitsarakan pbanir aïsor tchouném','Je n’ai pas de fromage suisse aujourd’hui.'],
 ['','Դրա փոխարեն կարող եմ առաջարկել ձեզ մեր հայկական լոռին, որը շատ թարմ է, այսօր եմ ստացել։','Dera pokharén karogh ém arratcharkél dzéz mér haïkakan lorrin, vore chatd tarm é, aïsor ém stdatsél','En échange, je peux vous proposer notre lorri arménien, qui est très frais ; je l’ai reçu aujourd’hui.'],
 ['','Այդ դեպքում տվեք ինձ, խնդրում եմ, մի կտոր լոռի և մի կտոր էլ այս չանախից, եթե շատ աղի չէ։','Aïd dépbqoum tdevéq indz, khentroum ém, mi ketdor lorri yév mi ketdor él aïs tchanakhits, yété chatd aghi tché','Dans ce cas, donnez-moi, s’il vous plaît, un morceau de lorri et un morceau de ce tchanakh, s’il n’est pas trop salé.'],
 ['','Խնդրեմ, ահա ձեզ պանիր, կաթ և կարագ, ամեն ինչ այս տոպրակում է։','Khentrem, aha dzéz pbanir, kat yév karaq, amén intch aïs tdopbrakoum é','Je vous en prie, voici le fromage, le lait et le beurre ; tout est dans ce sac.'],
@@ -493,7 +493,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դրամապանակս մոռացել եմ վերցնել։',solution:'J’ai oublié de prendre mon porte-monnaie.'},
 {direction:'hy-fr',prompt:'Պանիրը, կաթը և կարագը այս տոպրակում են։',solution:'Le fromage, le lait et le beurre sont dans ce sac.'},
 {direction:'hy-fr',prompt:'Մի կտոր չանախ և մի կտոր լոռի։',solution:'Un morceau de tchanakh et un morceau de lorri.'},
-{direction:'hy-fr',prompt:'Շվեյցարական պանիրը այսօր շատ թարմ է։',solution:'Le gruyère est très frais aujourd’hui.'},
+{direction:'hy-fr',prompt:'Շվեյցարական պանիրը այսօր շատ թարմ է։',solution:'Le fromage suisse est très frais aujourd’hui.'},
 {direction:'hy-fr',prompt:'Այսօր ինչքա՞ն պետք է վճարեմ։',solution:'Combien dois-je payer aujourd’hui ?'},
 {direction:'fr-hy',prompt:'Կուզենայի … մի կիլո պանիր։',translation:'Je voudrais acheter un kilo de fromage.',solution:'Կուզենայի գնել մի կիլո պանիր։'},
 {direction:'fr-hy',prompt:'Այսօր … չանախ ունեմ։',translation:'Aujourd’hui, j’ai du tchanakh très frais.',solution:'Այսօր շատ թարմ չանախ ունեմ։'},
@@ -703,7 +703,7 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[382]},dialogue:[
 ['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
 ['','Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։','Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd','Oui, j’habite maintenant dans le centre-ville, près de la place de la République.'],
-['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les jardins, les magasins, la poste et le marché.'],
+['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les magasins, la poste et le marché.'],
 ['','Այո, ամեն ինչ ոտքիս տակ է և նույնիսկ աշխատանքի գնալու համար փոխադրամիջոցներից օգտվելու կարիք չունեմ։','Ayo, amén intch votqis tdak é yév nouïnisk achkhatdangi genalou hamar pokhadramidjotsnérits ogtvelou kariq tchouném','Oui, tout est à deux pas et je n’ai même plus besoin d’utiliser les transports en commun pour aller au travail.'],
 ['','Դա իսկապես մեծ առավելություն է։','Da iskapbés métz arravéloutioun é','C’est vraiment un grand avantage !'],
 ['','Իսկ քանի՞ սենյակ ունեք, ո՞ր հարկում է գտնվում ձեր բնակարանը։','Isk qani séniak ounéq? Vor harkoum é getdnevoum dzér benakarane','Combien avez-vous de pièces ? À quel étage se trouve votre logement ?'],
