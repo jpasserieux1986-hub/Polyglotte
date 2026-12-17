@@ -1498,7 +1498,7 @@ exercises:[
   ['','Na minha opinião, a Margarida não é menos ambiciosa do que ele.','','À mon avis, Margarida n’est pas moins ambitieuse que lui.'],
   ['','Mas a Margarida consegue encontrar um bom equilíbrio entre a sua vida de família e a profissional.','','Mais Margarida arrive à trouver un bon équilibre entre sa vie familiale et sa vie professionnelle.'],
   ['','Tenho medo de que o Ricardo acabe por ficar doente com esta vida.','','J’ai peur que Ricardo finisse par tomber malade avec cette vie.'],
-  ['','Caso isso aconteça, deves avisá-lo. Já sabes: quanto mais alto, maior a queda!','','Si cela arrive, tu dois le prévenir. Tu sais bien : plus on monte, plus dure est la chute !']
+  ['','Caso isso aconteça… Já sabes: quanto mais alto, maior a queda!','','Si cela arrive… Tu sais bien : plus on monte, plus dure est la chute !']
  ],
  sourceNotes:[
   {number:1,text:'Mais… do que exprime la comparaison de supériorité : mais ambicioso do que (« plus ambitieux que »). Tanto… como exprime l’égalité : trabalha tanto como ele (« il travaille autant que lui »).'},
