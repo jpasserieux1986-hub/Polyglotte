@@ -146,10 +146,10 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Նա … է։',translation:'Il est peintre.',solution:'Նա նկարիչ է։'}
 ]},
 {id:'hy-les-5',sourceLessonNumber:5,level:'A1',title:'L’enseignant',sourceTitle:'Ուսուցիչը',subtitle:'Parler de son métier et de l’apprentissage',sourcePages:{dialogue:[319,320],grammar:[319,320],exercises:[320]},dialogue:[
-['','Ես հայերենի ուսուցիչ եմ։','Yés hayéréni ousoutsitch ém','Je suis professeur d’arménien.'],
+['','Ես հայերենի ուսուցիչ եմ։','Yés hayéréni ousoutsitch_ém','Je suis professeur d’arménien.'],
 ['','Հայերենը դժվար լեզու չէ։','Hayéréne dejvar lézou tché','L’arménien n’est pas une langue difficile.'],
 ['','Շատ աշակերտ չունեմ։','Chatd achakértd tchouném','Je n’ai pas beaucoup d’élèves.'],
-['','Ամեն օր պարապում եմ նրանց հետ։','Amén or pbarapboum ém nerants hétd','J’étudie tous les jours avec eux.'],
+['','Ամեն օր պարապում եմ նրանց հետ։','Amén_or pbarapboum_ém nerants hétd','J’étudie tous les jours avec eux.'],
 ['','Եկեք կարդանք միասին։','Yékéq kartanq miasin','Lisons ensemble.']
 ],sourceNotes:[
 {number:1,text:'L’arménien s’écrit globalement comme il se prononce : il faut prononcer les lettres écrites, voyelles comme consonnes.'},
@@ -160,14 +160,18 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Կարդանք միասին։',solution:'Lisons ensemble.'},
 {direction:'hy-fr',prompt:'Ես ուսուցիչ եմ։',solution:'Je suis enseignant.'},
 {direction:'hy-fr',prompt:'Պարապում եմ նրանց հետ։',solution:'J’étudie avec eux.'},
-{direction:'hy-fr',prompt:'Հայերենի ուսուցիչ եմ։',solution:'Je suis professeur d’arménien.'}
+{direction:'hy-fr',prompt:'Հայերենի ուսուցիչ եմ։',solution:'Je suis professeur d’arménien.'},
+{direction:'fr-hy',prompt:'Կարդանք …։',translation:'Lisons en arménien.',solution:'Կարդանք հայերեն։'},
+{direction:'fr-hy',prompt:'Հայերենի …։',translation:'Le professeur d’arménien.',solution:'Հայերենի ուսուցիչը։'},
+{direction:'fr-hy',prompt:'Ամեն օր … եմ։',translation:'J’étudie tous les jours.',solution:'Ամեն օր պարապում եմ։'},
+{direction:'fr-hy',prompt:'Ունեմ …։',translation:'J’ai beaucoup d’élèves.',solution:'Ունեմ շատ աշակերտ։'}
 ]},
 {id:'hy-les-6',sourceLessonNumber:6,level:'A1',title:'Erevan',sourceTitle:'Երևան',subtitle:'Décrire une ville et ses paysages',sourcePages:{dialogue:[320,321],grammar:[320,321],exercises:[321]},dialogue:[
-['','Երևանը Հայաստանի մայրաքաղաքն է։','Yérévane Hayastdani mairaqaghaqn é','Erevan est la capitale de l’Arménie.'],
-['','Երևանը գեղեցիկ քաղաք է։','Yérévane géghétsik kaghak é','Erevan est une belle ville.'],
-['','Նրա փողոցները լայն են։','Nera poghotsnére laïn én','Ses rues sont larges.'],
-['','Այնտեղ կան շատ այգիներ։','Aïntégh kan chatd aiginér','Là-bas, il y a beaucoup de jardins.'],
-['','Երևանին հաճախ ասում են վարդագույն քաղաք։','Yérévanin hatjakh asoum én vartagouïn kaghak','On appelle souvent Erevan la ville rose.']
+['','Երևանը Հայաստանի մայրաքաղաքն է։','Yérévane Hayastdani maïraqaghaqn_é','Erevan est la capitale de l’Arménie.'],
+['','Երևանը գեղեցիկ քաղաք է։','Yérévane géghétsik qaghak_é','Erevan est une belle ville.'],
+['','Նրա փողոցները լայն են։','Nera poghotsnére laïn_én','Ses rues sont larges.'],
+['','Այնտեղ կան շատ այգիներ։','Aïntégh kan chatd_aïginér','Là-bas, il y a beaucoup de jardins.'],
+['','Երևանին հաճախ ասում են վարդագույն քաղաք։','Yérévanin hatjakh_asoum_én vartagouïn qaghak','On appelle souvent Erevan la ville rose.']
 ],sourceNotes:[
 {number:1,text:'Հայաստան (Hayastan) signifie « Arménie » ; Հայաստանի (Hayastani) signifie « de l’Arménie ». Երևանը (Yérévane) est la forme définie du nom de la ville.'},
 {number:2,text:'L’adjectif s’accorde peu ou pas en arménien : գեղեցիկ (géghétsik, « beau/belle ») garde la même forme.'},
@@ -177,7 +181,11 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Փողոցները գեղեցիկ են։',solution:'Les rues sont belles.'},
 {direction:'hy-fr',prompt:'Այգիները շատ են։',solution:'Les jardins sont nombreux.'},
 {direction:'hy-fr',prompt:'Երևանը մայրաքաղաքն է։',solution:'Erevan est la capitale.'},
-{direction:'hy-fr',prompt:'Երևանի փողոցները լայն են։',solution:'Les rues d’Erevan sont larges.'}
+{direction:'hy-fr',prompt:'Երևանի փողոցները լայն են։',solution:'Les rues d’Erevan sont larges.'},
+{direction:'fr-hy',prompt:'… գեղեցիկ է։',translation:'Erevan est belle.',solution:'Երևանը գեղեցիկ է։'},
+{direction:'fr-hy',prompt:'Կան … այգիներ։',translation:'Il y a beaucoup de jardins.',solution:'Կան շատ այգիներ։'},
+{direction:'fr-hy',prompt:'Երևանի փողոցները … են։',translation:'Les rues d’Erevan sont larges.',solution:'Երևանի փողոցները լայն են։'},
+{direction:'fr-hy',prompt:'Նրան ասում են … քաղաք։',translation:'On l’appelle la ville rose.',solution:'Նրան ասում են վարդագույն քաղաք։'}
 ]}
 
 ,
