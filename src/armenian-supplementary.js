@@ -604,7 +604,15 @@ export const armenianSupplementaryLessons = [
 ]},
 {id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401],grammar:[400,401],exercises:[401]},dialogue:[
 ['','Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։','Vartan, aïd dou és? Haziv tjanatchétsi','Vartan, c’est toi ? Je t’ai à peine reconnu.'],
-['','Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։','Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar','Hakop ! Tu n’as absolument pas changé. Comme je suis heureux que nous nous soyons rencontrés !']
+['','Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։','Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar','Hakop ! Tu n’as absolument pas changé. Comme je suis heureux que nous nous soyons rencontrés !'],
+['','Պատմի՛ր տեսնեմ, ինչպե՞ս ես, ամուսնացե՞լ ես, թե՞ ոչ, աշխատո՞ւմ ես, թե՞ ուսանում։','Phatdmir tdésném, intchpbés és? Amousnatsél és té votch? Achkhatoum és té ousanoum','Raconte-moi, comment vas-tu ? Es-tu marié ou non ? Travailles-tu ou fais-tu des études ?'],
+['','Այս տարի ավարտեցի համալսարանի պատմության բաժինը և այժմ դասավանդում եմ դպրոցում։','Aïs tdari avartdétsi hamalsarani pbatdmoutian bajine yév aïjm dasavandoum ém dépbrotsoum','Cette année, j’ai terminé la section histoire de l’université et j’enseigne maintenant dans une école.'],
+['','Իսկ ամուսնանալ չեմ շտապում։','Isk amousnanal tchém chtdapboum','Et je ne suis pas pressé de me marier.'],
+['','Իսկ դո՞ւ, ինչ մասնագիտություն ունես։ Իսկ քույրերդ, եղբայրներդ ի՞նչ են անում, ինչպե՞ս են։','Isk dou, intch masnagitdoutioun ounés? Isk qouiréred, yéghpairnéred intch én anoum? Intchpbés én?','Et toi, quel métier fais-tu ? Et tes sœurs, tes frères, que font-ils ? Comment vont-ils ?'],
+['','Ես օդաչու եմ։','Yés olatchou ém','Je suis pilote.'],
+['','Քույրերիցս մեկը լեզվաբան է, մյուսը՝ դերասանուհի։','Qouiréritses méke lézvaban é, miouse dérasanouhi','L’une de mes sœurs est linguiste, l’autre comédienne.'],
+['','Ավագ եղբայրս վարորդ է, իսկ փոքրը պատրաստվում է դառնալ ատամնաբույժ։','Avaq yéghpaïres varort é, isk poghre pbatdrastdvoum é darrnal atamnabouïj','Mon frère aîné est chauffeur et le plus jeune se prépare à devenir dentiste.'],
+['','Դե, իմ կողմից հաջողություն մաղթիր նրան, մեծ ընտանիքում մի ատամնաբույժ անհրաժեշտ է։','Déh, im koghmits hadjoghoutioun maghtir neran, métz entdaniqoum mi atamnabouïj anherajéchtd é','Alors, souhaite-lui bonne chance de ma part ; dans une grande famille, un dentiste est indispensable !']
 ],sourceNotes:[
 {number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
 {number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'}
@@ -676,5 +684,48 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Որքա՞ն ժամանակ եք մնալու Երևանում։',solution:'Combien de temps allez-vous rester à Erevan ?'},
 {direction:'hy-fr',prompt:'Ուզում եմ անպայման Մատենադարանը տեսնել։',solution:'Je veux absolument voir le Maténadaran.'},
 {direction:'hy-fr',prompt:'Ես ճիշտ այդ կողմն եմ գնում։',solution:'Je vais justement de ce côté.'}
+]}
+
+,
+{id:'hy-les-40',sourceLessonNumber:40,level:'A1',title:'Je ne mangerai rien !',sourceTitle:'Ոչինչ չեմ ուտի',subtitle:'Se préparer pour un dîner et parler de son apparence',sourcePages:{dialogue:[403,404,405],grammar:[403,404],exercises:[405]},dialogue:[
+['','Սարյանները մեզ ճաշի են սպասում ժամը ութին, իսկ դու դեռ չե՞ս հագնվել։','Sariannére méz tjachi én spasoum jame outin, isk dou dérr tchés haqnevél','Les Sarian nous attendent à dîner à huit heures, et tu n’es pas encore habillée !'],
+['','Ի՞նչ է, դու արդեն պատրա՞ստ ես։ Լավ կանեիր, որ սափրվեիր և վերնաշապիկդ փոխեիր։','Intch é, dou artén pbatdrast és? Lav kelinér, vor sapervéir yév vernachapiked pokhéir','Quoi, tu es déjà prêt ? Tu ferais bien de te raser et de changer de chemise.'],
+['','Սարյանները շատ բծախնդիր մարդիկ են, իսկ ես ոչ մի ներկայացանելի զգեստ չունեմ։','Sariannére chatd betzakhentir martik én, isk yés votch mi nérkayanali zgéstd tchouném','Les Sarian sont des gens très pointilleux, et je n’ai pas une seule robe présentable.'],
+['','Ամեն անգամ միևնույն պատմությունն է։','Amén angam miévnouïn phatdmoutiounn é','Chaque fois, c’est la même histoire.'],
+['','Բանն այն է, որ բոլոր զգեստներս նեղացել են։','Bann aïn é, vor bolor zgéstdnéres néghatsél én','Le problème, c’est que toutes mes robes ont rétréci.'],
+['','Թե՞ դու ես լայնացել։','Té dou és laïnatsél','Ou bien est-ce toi qui as grossi ?'],
+['','Եթե ամեն օր մարզանք անեիր և քիչ ուտեիր…','Yété amén or marzank anéir yév qitch outéir','Si tu faisais de la gymnastique tous les jours et si tu mangeais moins…'],
+['','Ուզում ես ասել, որ ես գեր եմ, որ ներկայացանելի չե՞մ։','Ouzoum és asél, vor yés gér ém, vor nérkayanali tchém','Tu veux dire que je suis grosse, que je ne suis pas présentable ?'],
+['','Այդ դեպքում մենակ գնա Սարյանների ճաշին, իսկ ես կմնամ տանը և ոչինչ չեմ ուտի։','Aïd dépbqoum ménak gena Sariannéri tjachin, isk yés kemenam tdane yév votchintch tchém outdi','Dans ce cas, va seule au dîner des Sarian ; moi, je resterai à la maison et je ne mangerai rien !']
+],sourceNotes:[
+{number:1,text:'Սպասել (« attendre ») se construit avec le datif : մեզ սպասում են (« ils nous attendent »).'},
+{number:2,text:'Le conditionnel passé permet d’exprimer un conseil ou un reproche atténué : լավ կանեիր (« tu ferais bien de… »).'},
+{number:3,text:'Նեղանալ signifie « se rétrécir » lorsqu’il s’agit d’un vêtement ; լայնանալ signifie « s’élargir ».'},
+{number:4,text:'La conditionnelle en եթե (« si ») peut introduire une hypothèse : եթե մարզանք անեիր և քիչ ուտեիր…'},
+{number:5,text:'Ոչինչ չեմ ուտի signifie « je ne mangerai rien » ; le futur négatif est construit avec չեմ.'}
+],exercises:[]},
+{id:'hy-les-45',sourceLessonNumber:45,level:'A1',title:'À la pharmacie',sourceTitle:'Դեղատանը',subtitle:'Expliquer un malaise et demander de l’aide',sourcePages:{dialogue:[419,420,421,422],grammar:[419,420,421],exercises:[422]},dialogue:[
+['','Խնդրում եմ, ինձ մի դեղ տվեք սրտխառնոցս և գլխացավս հանգստացնելու համար։','Khentroum ém, indz mi dégh tdevéq sertdkharmotses yév gelkhatsaves hangestdatsnelou hamar','S’il vous plaît, donnez-moi un médicament pour calmer ma nausée et mon mal de tête.'],
+['','Առանց դեղատոմսի դժվար է, ավելի լավ է, որ գնաք բժշկի։','Arrants déghatdomsi dejvar é, avéli lav é, vor genaq béjichki','Sans ordonnance, c’est difficile ; il vaut mieux que vous alliez chez un médecin.'],
+['','Գիտե՞ք, ոչ հեռու մի շատ լավ բուժման կենտրոն կա, գնացեք այնտեղ…','Gitdéq, votch hérrou mi chatd lav boutjman kentdron ka, genatséq aïntégh','Vous savez, il y a un très bon centre de soins non loin d’ici ; allez-y…'],
+['','Ես այնքան վատ եմ զգում ինձ, որ ոչ մի տեղ գնալ չեմ կարող։','Yés aïnqan vat ém ezgoum indz, vor votch mi tdégh genal tchém karogh','Je me sens tellement mal que je ne peux aller nulle part.'],
+['','Խնդրում եմ, շտապ օգնություն կանչեցեք, եթե պետք է, նրանք ինձ կտեղափոխեն հիվանդանոց…','Khentroum ém, chtdap ognoutioun kantchétséq, yété pbétdq é, neranq indz ketéghapokhén hivandanots','S’il vous plaît, appelez les secours ; si nécessaire, ils me transporteront à l’hôpital…'],
+['','Մի չափազանցրեք, նստեցեք այստեղ, հանգստացեք, խմեցեք այս մի բաժակ հանքային ջուրը և կտեսնեք, որ ավելի լավ կզգաք ձեզ։','Mi tchapazantsréq, nestdétséq aïstégh, hangestdatséq, khemétséq aïs mi bajak hangayin djoure yév ketdésnéq, vor avéli lav kezgaq dzéz','N’exagérez pas, asseyez-vous ici, reposez-vous, buvez ce verre d’eau minérale et vous verrez que vous vous sentirez mieux.'],
+['','Իմ կարծիքով դուք ձեր լյարդն եք մի թեթև վնասել։','Im kartziqov douq dzér liardn éq mi tétév venasél','À mon avis, vous avez légèrement abîmé votre foie.'],
+['','Գուցե չափազանցրե՞լ եք խմիչքը այս օրերին։','Goutsé tchapazantsrél éq khemitchqe aïs orérin','Peut-être avez-vous abusé de la boisson ces derniers jours ?'],
+['','Ճիշտն ասած, երեկ ես հարսանիքի էի հրավիրված և քաղաքավարության զոհ գնալով խմեցի բոլոր կենացները։','Tchichtn asatz, yérek yés harsaniqi éi heravirvatz yév qaghaqavaroutian zoh genalov khemétsi bolor kénatsnére','À vrai dire, hier j’étais invité à un mariage et, victime de la politesse, j’ai bu tous les toasts.'],
+['','Ի դեպ, կարծես արդեն սկսում եմ ինձ ավելի լավ զգալ։','I dépb, kartzés artén skesoum ém indz avéli lav ezgal','En fait, on dirait que je commence déjà à me sentir mieux !']
+],sourceNotes:[
+{number:1,text:'Դեղատոմս signifie « ordonnance ». Առանց դեղատոմսի signifie « sans ordonnance ».'},
+{number:2,text:'Հանգստացնել signifie « calmer / apaiser ». Սրտխառնոց (« nausée ») et գլխացավ (« mal de tête ») prennent ici un suffixe possessif.'},
+{number:3,text:'Չափազանցնել signifie « exagérer / abuser ». Չափազանցրեք est l’impératif poli négatif.'},
+{number:4,text:'Քաղաքավարության զոհ գնալ signifie littéralement « être victime de la politesse » : ici, boire les toasts par convenance.'},
+{number:5,text:'Կարծես signifie « on dirait que ». Զգալ signifie « sentir / se sentir ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Արդեն սկսում եմ ինձ ավելի լավ զգալ։',solution:'Je commence déjà à me sentir mieux.'},
+{direction:'hy-fr',prompt:'Երեկ ես հարսանիքի էի հրավիրված։',solution:'Hier, j’étais invité à un mariage.'},
+{direction:'hy-fr',prompt:'Գուցե չափազանցրել եք խմիչքը։',solution:'Peut-être avez-vous abusé de la boisson.'},
+{direction:'hy-fr',prompt:'Խմեցեք այս բաժակ հանքային ջուրը։',solution:'Buvez ce verre d’eau minérale.'},
+{direction:'hy-fr',prompt:'Ինձ մի դեղ տվեք գլխացավս հանգստացնելու համար։',solution:'Donnez-moi un médicament pour calmer mon mal de tête.'}
 ]}
 ];
