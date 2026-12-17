@@ -642,7 +642,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ի՞նչ դասեր ունես այսօր։',solution:'Quelles leçons as-tu aujourd’hui ?'},
 {direction:'hy-fr',prompt:'Ոչինչ պետք չէ, վաղը կլավանամ։',solution:'Ce n’est pas nécessaire, demain j’irai mieux.'},
 {direction:'hy-fr',prompt:'Գուցե պետք լինի բժիշկ կանչել։',solution:'Il faudra peut-être appeler un médecin.'},
-{direction:'hy-fr',prompt:'Դպրոց գնալ չեմ կարող, գլուխս պտտվում է։',solution:'Je ne peux pas aller à l’école, j’ai la tête qui tourne.'}
+{direction:'hy-fr',prompt:'Դպրոց գնալ չեմ կարող, գլուխս պտտվում է։',solution:'Je ne peux pas aller à l’école, j’ai la tête qui tourne.'},
+{direction:'fr-hy',prompt:'… ցավում է։',translation:'J’ai mal à la tête.',solution:'Գլուխս ցավում է։'},
+{direction:'fr-hy',prompt:'Փորձում եմ …։',translation:'J’essaie de me lever.',solution:'Փորձում եմ վեր կենալ։'},
+{direction:'fr-hy',prompt:'Ե՛կ, … չափենք։',translation:'Viens, prenons ta température !',solution:'Ե՛կ, տաքությունդ չափենք։'},
+{direction:'fr-hy',prompt:'Լվացվի՛ր, հագնվի՛ր և … դպրոց։',translation:'Lave-toi, habille-toi et cours à l’école !',solution:'Լվացվի՛ր, հագնվի՛ր և վազի՛ր դպրոց։'},
+{direction:'fr-hy',prompt:'… ցավում է։',translation:'J’ai mal à la gorge.',solution:'Կոկորդս ցավում է։'}
 ]},
 {id:'hy-les-31',sourceLessonNumber:31,level:'A1',title:'La photo de famille',sourceTitle:'Ընտանեկան լուսանկարը',subtitle:'Présenter les membres de sa famille',sourcePages:{dialogue:[375,376],grammar:[375,376],exercises:[376]},dialogue:[
 ['','Սա ձեր ընտանիքի լուսանկա՞րն է։','Sa dzér entdanigi lousankarn é','C’est la photo de votre famille ?'],
@@ -662,7 +667,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Նա կապված է մեր ընտանիքի հետ։',solution:'Elle est attachée à notre famille.'},
 {direction:'hy-fr',prompt:'Ո՞վ է ձեր քրոջ կողքին կանգնած։',solution:'Qui est debout à côté de votre sœur ?'},
 {direction:'hy-fr',prompt:'Լուսանկարի կենտրոնում մայրս է։',solution:'Au centre de la photo se trouve ma mère.'},
-{direction:'hy-fr',prompt:'Եղբայրս ամուսնացած է։',solution:'Mon frère est marié.'}
+{direction:'hy-fr',prompt:'Եղբայրս ամուսնացած է։',solution:'Mon frère est marié.'},
+{direction:'fr-hy',prompt:'… ընտանիքի լուսանկարն է։',translation:'C’est la photo de votre famille.',solution:'Սա ձեր ընտանիքի լուսանկարն է։'},
+{direction:'fr-hy',prompt:'Լուսանկարի …։',translation:'Au centre de la photo.',solution:'Լուսանկարի կենտրոնում։'},
+{direction:'fr-hy',prompt:'Որքա՜ն երիտասարդ են …։',translation:'Comme vos parents sont jeunes !',solution:'Որքա՜ն երիտասարդ են ձեր ծնողները։'},
+{direction:'fr-hy',prompt:'Նա … կանգնած է։',translation:'Elle est debout à côté de votre sœur.',solution:'Նա ձեր քրոջ կողքին կանգնած է։'},
+{direction:'fr-hy',prompt:'Եղբայրս … է ամուսնացել։',translation:'Mon frère s’est marié jeune.',solution:'Եղբայրս երիտասարդ է ամուսնացել։'}
 ]}
 
 ,
