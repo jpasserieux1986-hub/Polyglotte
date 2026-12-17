@@ -380,4 +380,67 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Γιατί … δεν …;',translation:'Pourquoi ça ne te plaît pas ?',solution:'Γιατί δεν σ’ αρέσει;'}
   ]
  }
+
+,
+ {
+  id:'el-les-19',sourceLessonNumber:19,level:'A1',title:'Petites îles',sourceTitle:'Μικρά νησιά',subtitle:'Parler de petites îles et de leurs habitants',
+  sourcePages:{dialogue:[61,62],grammar:[61,62,63,64],exercises:[63,64]},
+  dialogue:[
+   ['','Οι νέοι γυρίζουν στο κατάστρωμα.','I néi yirí zoun sto katástroma.','Les jeunes retournent sur le pont.'],
+   ['','Για πες μου, ποια είναι εκείνα τα μικρά νησιά;','Yia pes mou, pia íne ekína ta mikrá nisiá?','Dis-moi, quelles sont ces petites îles-là ?'],
+   ['','Δεν ξέρω πώς τα λένε.','Dhen xéro pós ta léne.','Je ne sais pas comment elles s’appellent.'],
+   ['','Είναι πολύ μικρά νησιά όπου δεν υπάρχουν σπίτια.','Íne polí mikrá nisiá ópou dhen ipárchoun spítia.','Ce sont de très petites îles où il n’y a pas de maisons.'],
+   ['','Δηλαδή δεν υπάρχει κανείς;','Dhiladhí dhen ipárchi kanís?','C’est-à-dire qu’il n’y a personne ?'],
+   ['','Ε, όχι! Αφού δεν έχουν νερό…','E, óchi! Afoú dhen échoun neró…','Ben non ! Puisqu’elles n’ont pas d’eau…']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ο νέος (« le jeune homme ») est masculin ; η νέα est féminin. Le pluriel οι νέοι peut désigner les jeunes gens.'},
+   {number:2,text:'Για πες μου est une tournure familière qui sert à encourager quelqu’un à répondre : « allez, dis-moi ». Για peut fonctionner comme particule exhortative.'},
+   {number:3,text:'Εκείνος, εκείνη, εκείνο signifie « celui-là, celle-là, cela ». Il s’accorde avec le nom et marque souvent une certaine distance : εκείνα τα μικρά νησιά (« ces petites îles-là »).'},
+   {number:4,text:'Υπάρχω signifie « exister ». Il s’emploie souvent dans la tournure impersonnelle υπάρχει (« il y a », singulier) et υπάρχουν (« il y a », pluriel).'},
+   {number:5,text:'Κανείς signifie « quelqu’un » dans une phrase affirmative et « personne » dans une phrase négative : δεν υπάρχει κανείς (« il n’y a personne »).'},
+   {number:6,text:'Αφού peut signifier « puisque, étant donné que » et introduit une explication ou une cause : Αφού δεν έχουν νερό… (« Puisqu’elles n’ont pas d’eau… »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Γιατί μου φέρνεις τον καφέ σε μικρό ποτήρι;',solution:'Pourquoi m’apportes-tu le café dans un petit verre ?'},
+   {direction:'el-fr',prompt:'Κάθισα σ’ ένα ελεύθερο τραπεζάκι.',solution:'Je me suis assis à une petite table libre.'},
+   {direction:'el-fr',prompt:'Ο φίλος μας γυρίζει στο νησί του.',solution:'Mon ami retourne dans son île.'},
+   {direction:'el-fr',prompt:'Ποια γλώσσα μιλάνε αυτοί οι τουρίστες;',solution:'Quelle langue parlent ces touristes ?'},
+   {direction:'el-fr',prompt:'Ξέρεις εκείνο το νησί;',solution:'Connais-tu cette île-là ?'},
+   {direction:'fr-el',prompt:'Σε ποιο … μένει ο φίλος σου;',translation:'Dans quelle île habite ton ami ?',solution:'Σε ποιο νησί μένει ο φίλος σου;'},
+   {direction:'fr-el',prompt:'Μένει … … .',translation:'Il habite à Égine.',solution:'Μένει στην Αίγινα.'},
+   {direction:'fr-el',prompt:'… τα παιδιά!',translation:'Voilà les enfants !',solution:'Να τα παιδιά!'},
+   {direction:'fr-el',prompt:'Πού …;',translation:'Où es-tu ?',solution:'Πού είσαι;'},
+   {direction:'fr-el',prompt:'Το … τραπεζάκι είναι κοντά σ’ ένα παράθυρο.',translation:'La petite table est près d’une fenêtre.',solution:'Το μικρό τραπεζάκι είναι κοντά σ’ ένα παράθυρο.'}
+  ]
+ },
+ {
+  id:'el-les-20',sourceLessonNumber:20,level:'A1',title:'Le voyage vers Kalonissos',sourceTitle:'Το ταξίδι στην Καλόνησο',subtitle:'Faire escale et réserver une cabine sur le bateau',
+  sourcePages:{dialogue:[63,64,65,66],grammar:[63,64,65,66],exercises:[65,66,67,68]},
+  dialogue:[
+   ['','Από τον Πειραιά τα πλοία δεν πηγαίνουν κατευθείαν στην Καλόνησο.','Apó ton Pireá ta plía dhen piyénoun katefthían stin Kalóniso.','Du Pirée, les bateaux ne vont pas directement à Kalonissos.'],
+   ['','Κάνουν στάσεις σε άλλα νησιά όπως στη Χίο.','Kánoun stáseis se áll a nisiá ópos sti Chío.','Ils font escale dans d’autres îles, comme à Chios.'],
+   ['','Μετά από δέκα ή δώδεκα ώρες φθάνουν στο λιμάνι της Καλόνησου.','Metá apó dhéka í dódheka óres fthánoun sto limáni tis Kalónisou.','Après dix ou douze heures, ils arrivent au port de Kalonissos.'],
+   ['','Κάποιοι επιβάτες κλείνουν μια καμπίνα.','Kápioi epivátes klínoun mia kabína.','Certains passagers réservent une cabine.'],
+   ['','Οι καμπίνες όμως είναι πιο ακριβές από τις θέσεις στο κατάστρωμα.','I kabínes ómos íne pio akrivés apó tis thésis sto katástroma.','Les cabines sont cependant plus chères que les places sur le pont.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Από signifie « de, depuis » et indique l’origine ou le point de départ. Από τον Πειραιά (« depuis le Pirée ») est suivi de l’accusatif.'},
+   {number:2,text:'Πηγαίνω signifie « aller ». Κατευθείαν signifie « directement ». Στάση signifie « arrêt, escale » ; son pluriel est στάσεις.'},
+   {number:3,text:'Κάποιος, κάποια, κάποιο signifie « quelqu’un, un certain, quelques ». Il s’accorde en genre et en nombre avec le nom : κάποιοι επιβάτες (« certains passagers »).'},
+   {number:4,text:'Κλείνω signifie « fermer », mais aussi « réserver » une place ou une cabine : κλείνω μια καμπίνα (« je réserve une cabine »).'},
+   {number:5,text:'Le comparatif de supériorité se forme avec πιο suivi de l’adjectif et από (« que ») : πιο ακριβές από (« plus cher que »). L’adjectif s’accorde avec le nom : οι καμπίνες είναι πιο ακριβές.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ποια θέση θέλεις; Σε καμπίνα ή στο κατάστρωμα;',solution:'Quelle place veux-tu ? Dans une cabine ou sur le pont ?'},
+   {direction:'el-fr',prompt:'Μια θέση σε καμπίνα είναι πολύ ακριβή.',solution:'Une place dans une cabine est très chère.'},
+   {direction:'el-fr',prompt:'Τι να κάνω; Αυτό το πλοίο κάνει στάση στη Χίο και σε άλλα νησιά.',solution:'Que faire ? Ce bateau fait escale à Chios et dans d’autres îles.'},
+   {direction:'el-fr',prompt:'Σε λίγο φθάνουμε στο λιμάνι της Χίου.',solution:'Dans peu de temps, nous arrivons au port de Chios.'},
+   {direction:'fr-el',prompt:'… ή …;',translation:'Vous partez ou vous arrivez ?',solution:'Φεύγετε ή φθάνετε;'},
+   {direction:'fr-el',prompt:'Είναι η ώρα … … .',translation:'C’est l’heure de vérité.',solution:'Είναι η ώρα της αλήθειας.'},
+   {direction:'fr-el',prompt:'Θα πάμε στο …!',translation:'Nous irons sur le pont !',solution:'Θα πάμε στο κατάστρωμα!'},
+   {direction:'fr-el',prompt:'Είμαστε …, αλλά δεν έχουμε … .',translation:'Nous sommes des passagers, mais nous n’avons pas de places.',solution:'Είμαστε επιβάτες, αλλά δεν έχουμε θέσεις.'},
+   {direction:'fr-el',prompt:'Θα κάνουμε μια … στην Πάτρα.',translation:'Nous ferons une escale à Patras.',solution:'Θα κάνουμε μια στάση στην Πάτρα.'}
+  ]
+ }
 ];
