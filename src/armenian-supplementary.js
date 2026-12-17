@@ -35,12 +35,12 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Entre plusieurs consonnes, un « e » d’appui peut être prononcé sans être écrit, pour faciliter l’articulation : գնանք (genanq, « allons »).'},
 {number:4,text:'գ (g) se prononce toujours comme un g dur. Dans la translittération, on n’ajoute pas de u après g.'}
 ],grammar:[],exercises:[
-  {direction:'hy-fr',prompt:'Տոն է այսօր։',solution:'Aujourd’hui c’est fête.'},
+  {direction:'hy-fr',prompt:'Տոն է այսօր։',solution:'Aujourd’hui, c’est un jour de fête.'},
   {direction:'hy-fr',prompt:'Այսօր լավ օր է։',solution:'Aujourd’hui c’est une bonne journée.'},
   {direction:'hy-fr',prompt:'Միասին գնանք զբոսնենք։',solution:'Allons nous promener ensemble.'},
   {direction:'fr-hy',prompt:'Այսօր … փայլում է։',translation:'Aujourd’hui, le soleil brille.',solution:'Այսօր արևը փայլում է։'},
   {direction:'fr-hy',prompt:'… զբոսնենք։',translation:'Promenons-nous ensemble.',solution:'Միասին զբոսնենք։'},
-  {direction:'fr-hy',prompt:'… է։',translation:'C’est fête.',solution:'Տոն է։'}
+  {direction:'fr-hy',prompt:'… է։',translation:'C’est un jour de fête.',solution:'Տոն է։'}
  ]},
 {
   "id": "hy-les-3",
@@ -142,8 +142,8 @@ export const armenianSupplementaryLessons = [
 }
 
 ,
-{id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon camarade',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
-['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon camarade est peintre.'],
+{id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon ami',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
+['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon ami est peintre.'],
 ['','Նա ռուս է։','Na rrous_é','Il est Russe.'],
 ['','Աչքերը կապույտ են։','Atchkéré kapbouïtd_én','Il a les yeux bleus.'],
 ['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
@@ -153,11 +153,11 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'L’adjectif arménien est invariable : կապույտ (kapouït, « bleu ») conserve la même forme devant աչքերը (atchkéré, « les yeux »).'},
 {number:3,text:'Հայ (haï) signifie « arménien » et ռուս (rrous) « russe ». Le manuel montre notamment les structures Ընկերս ռուս է (« Mon camarade est Russe ») et Կինը հայ է (« Son épouse est Arménienne »).'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Նկարիչ ընկերս։',solution:'Mon camarade est peintre.'},
+{direction:'hy-fr',prompt:'Նկարիչ ընկերս։',solution:'Mon ami est peintre.'},
 {direction:'hy-fr',prompt:'Ռուս է։',solution:'Il est Russe.'},
 {direction:'hy-fr',prompt:'Հայ է։',solution:'Il est Arménien.'},
 {direction:'hy-fr',prompt:'Աշխատում ենք։',solution:'Nous travaillons.'},
-{direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon camarade est Russe.',solution:'Ընկերս ռուս է։'},
+{direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon ami est Russe.',solution:'Ընկերս ռուս է։'},
 {direction:'fr-hy',prompt:'… ռուս է։',translation:'Son épouse est Russe.',solution:'Կինը ռուս է։'},
 {direction:'fr-hy',prompt:'Նա … է։',translation:'Il est peintre.',solution:'Նա նկարիչ է։'}
 ]},
@@ -328,7 +328,7 @@ export const armenianSupplementaryLessons = [
 ],exercises:[
 {direction:'hy-fr',prompt:'Ամառային գեղեցիկ զգեստ։',solution:'Une jolie robe d’été.'},
 {direction:'hy-fr',prompt:'Ձեր չափսը ո՞րն է։',solution:'Quelle est votre taille ?'},
-{direction:'hy-fr',prompt:'Այս կապույտ զգեստն ինձ հարմար է։',solution:'Cette robe bleue m’irait.'},
+{direction:'hy-fr',prompt:'Այս կապույտ զգեստն ինձ հարմար է։',solution:'Cette robe bleue me va.'},
 {direction:'hy-fr',prompt:'Մեր ամենագեղեցիկ զգեստն է։',solution:'C’est notre plus belle robe.'},
 {direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'},
 {direction:'fr-hy',prompt:'Ամենագեղեցիկ … է։',translation:'C’est la plus belle robe.',solution:'Ամենագեղեցիկ զգեստն է։'},
