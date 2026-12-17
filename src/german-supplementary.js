@@ -655,7 +655,7 @@ export const germanSupplementaryLessons = [
  },
  {
   id:'de-les-24',sourceLessonNumber:24,level:'A1',title:'Viens, allons faire des courses !',sourceTitle:'Komm, wir gehen einkaufen!',subtitle:'Faire les courses et payer à la caisse',
-  sourcePages:{dialogue:[105,106,107,108],grammar:[105,106,107,108],exercises:[107,108]},
+  sourcePages:{dialogue:[105,106,107,108],grammar:[105,106,107,108],exercises:[107,108,109]},
   dialogue:[
    ['','Wir haben das Grillfleisch, die Kartoffeln und den Apfelsaft.','','Nous avons la viande à griller, les pommes de terre et le jus de pomme.'],
    ['','Was brauchen wir noch?','','De quoi avons-nous encore besoin ?'],
@@ -680,7 +680,12 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Ich mag nicht Schlange stehen.',solution:'Je n’aime pas faire la queue.'},
    {direction:'de-fr',prompt:'Sie kauft einmal pro Woche ein.',solution:'Elle fait ses courses une fois par semaine.'},
    {direction:'de-fr',prompt:'Haben Sie keinen Sekt? — Doch, ich hole ihn.',solution:'Vous n’avez pas de vin mousseux ? — Si, je vais le chercher.'},
-   {direction:'de-fr',prompt:'Was möchten Sie? Zwei Kilo Kartoffeln?',solution:'Que désirez-vous ? Deux kilos de pommes de terre ?'}
+   {direction:'de-fr',prompt:'Was möchten Sie? Zwei Kilo Kartoffeln?',solution:'Que désirez-vous ? Deux kilos de pommes de terre ?'},
+   {direction:'fr-de',prompt:'Warum hast du … … vergessen und nicht … …?',translation:'Pourquoi as-tu oublié les pommes de terre et pas la bière ?',solution:'Warum hast du die Kartoffeln vergessen und nicht das Bier?'},
+   {direction:'fr-de',prompt:'… brauchen Sie? — …, danke.',translation:'De quoi avez-vous besoin ? — De rien, merci.',solution:'Was brauchen Sie? — Nichts, danke.'},
+   {direction:'fr-de',prompt:'Sie geht … …, und … … noch schnell den Sekt.',translation:'Elle va à la caisse et il va encore vite chercher le vin mousseux.',solution:'Sie geht an die Kasse, und er holt noch schnell den Sekt.'},
+   {direction:'fr-de',prompt:'Ich möchte bitte … … und das ist … .',translation:'Je voudrais un jus d’orange, s’il vous plaît, et c’est tout.',solution:'Ich möchte bitte einen Orangensaft und das ist alles.'},
+   {direction:'fr-de',prompt:'Wann geht ihr …? Ich brauche … zu trinken.',translation:'Quand allez-vous faire des courses ? Il me faut quelque chose à boire.',solution:'Wann geht ihr einkaufen? Ich brauche etwas zu trinken.'}
   ]
  }
 
