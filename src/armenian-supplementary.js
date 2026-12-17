@@ -286,7 +286,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
 {direction:'hy-fr',prompt:'Սառը գարեջուր և սուրճ։',solution:'De la bière fraîche et du café.'},
 {direction:'hy-fr',prompt:'Այսօր սուրճ չունենք։',solution:'Aujourd’hui, nous n’avons pas de café.'},
-{direction:'hy-fr',prompt:'Սառը հանքային ջուր է։',solution:'C’est de l’eau minérale fraîche.'}
+{direction:'hy-fr',prompt:'Սառը հանքային ջուր է։',solution:'C’est de l’eau minérale fraîche.'},
+{direction:'fr-hy',prompt:'Հանքային … ունե՞ք։',translation:'Avez-vous de l’eau minérale ?',solution:'Հանքային ջուր ունե՞ք։'},
+{direction:'fr-hy',prompt:'Այսօր … ունենք։',translation:'Aujourd’hui, nous avons de la bière fraîche.',solution:'Այսօր սառը գարեջուր ունենք։'},
+{direction:'fr-hy',prompt:'Սուրճ և մի … սառը գարեջուր։',translation:'Du café et une bouteille de bière fraîche.',solution:'Սուրճ և մի շիշ սառը գարեջուր։'},
+{direction:'fr-hy',prompt:'… , ի՞նչ եք ցանկանում։',translation:'Asseyez-vous, que désirez-vous ?',solution:'Նստեցեք, ի՞նչ եք ցանկանում։'},
+{direction:'fr-hy',prompt:'Բարի երեկո, … ազատ է։',translation:'Bonsoir, la table est-elle libre ?',solution:'Բարի երեկո, սեղանն ազատ է։'}
 ]},
 {id:'hy-les-12',sourceLessonNumber:12,level:'A1',title:'La réunion',sourceTitle:'Ժողովը',subtitle:'Dire l’heure et parler du début d’une réunion',sourcePages:{dialogue:[331,332],grammar:[331],exercises:[332]},dialogue:[
 ['','Ժամը քանի՞սն է։','Jame qanisn é','Quelle heure est-il ?'],
@@ -303,7 +308,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Տասն է։',solution:'Il est dix heures.'},
 {direction:'hy-fr',prompt:'Ժողովը պետք է սկսվի։',solution:'La réunion doit commencer.'},
 {direction:'hy-fr',prompt:'Ժամը տասն անց կես է։',solution:'Il est dix heures et demie.'},
-{direction:'hy-fr',prompt:'Հուսով եմ։',solution:'J’espère.'}
+{direction:'hy-fr',prompt:'Հուսով եմ։',solution:'J’espère.'},
+{direction:'fr-hy',prompt:'… հուսով եմ, որ նա տանն է։',translation:'Aujourd’hui, j’espère qu’il est à la maison.',solution:'Այսօր հուսով եմ, որ նա տանն է։'},
+{direction:'fr-hy',prompt:'Ժամը տասն … անց կեսին։',translation:'À dix heures et demie.',solution:'Ժամը տասն անց կեսին։'},
+{direction:'fr-hy',prompt:'Մեր … պետք է սկսվի։',translation:'Notre réunion doit commencer.',solution:'Մեր ժողովը պետք է սկսվի։'},
+{direction:'fr-hy',prompt:'Ժամը … է։',translation:'Il est dix heures.',solution:'Ժամը տասն է։'},
+{direction:'fr-hy',prompt:'… չենք ծեծելու։',translation:'Nous ne battrons pas de l’eau.',solution:'Ջուր չենք ծեծելու։'}
 ]},
 {id:'hy-les-13',sourceLessonNumber:13,level:'A1',title:'Au magasin de vêtements',sourceTitle:'Հագուստեղենի խանութում',subtitle:'Acheter une robe et demander conseil',sourcePages:{dialogue:[333,334],grammar:[333,334],exercises:[334]},dialogue:[
 ['','Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։','Yés ketsankanayi amarrayin mi géghétsik zgéstd genél','Je désirerais acheter une jolie robe d’été.'],
