@@ -786,11 +786,11 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'L’impératif sert à donner des consignes : համբերի՛ր (« patiente »), մի հեռացիր (« ne t’éloigne pas »), նայիր (« regarde »).'},
 {number:4,text:'Կերակրել signifie « nourrir ». Ժամանակն է (« c’est le moment / il est l’heure de ») est suivi d’un infinitif.'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Պետք է շուտ տուն վերադառնանք։',solution:'Il faut vite rentrer à la maison.'},
-{direction:'hy-fr',prompt:'Արդեն շան կերակրելու ժամանակն է։',solution:'Il est déjà l’heure de nourrir le chien.'},
-{direction:'hy-fr',prompt:'Վագրերը և գայլերը վտանգավոր կենդանիներ են։',solution:'Les tigres et les loups sont des animaux dangereux.'},
-{direction:'hy-fr',prompt:'Որտե՞ղ են աղվեսները։',solution:'Où sont les renards ?'},
-{direction:'hy-fr',prompt:'Տես, սա փիղն է։',solution:'Regarde, c’est l’éléphant.'},
+{direction:'hy-fr',prompt:'Պետք է տուն վերադառնանք։',solution:'Il faut que nous retournions à la maison.'},
+{direction:'hy-fr',prompt:'Շան կերակրելու ժամանակն է արդեն։',solution:'Il est déjà temps de nourrir le chien.'},
+{direction:'hy-fr',prompt:'Վագրերը և գայլերը այստեղ են։',solution:'Les tigres et les loups sont là.'},
+{direction:'hy-fr',prompt:'Առյուծները վտանգավոր կենդանիներ են։',solution:'Les lions sont des animaux dangereux.'},
+{direction:'hy-fr',prompt:'Արջերը և աղվեսները որտե՞ղ են։',solution:'Où sont les ours et les renards ?'},
 {direction:'fr-hy',prompt:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս … անունը։',translation:'Maman, comment s’appelle cet animal ?',solution:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս կենդանու անունը։'},
 {direction:'fr-hy',prompt:'Երկարավիզ կենդանու անունը … է։',translation:'Le nom de l’animal au long cou, c’est la girafe.',solution:'Երկարավիզ կենդանու անունը ընձուղտ է։'},
 {direction:'fr-hy',prompt:'Առյուծները, վագրերը, … վանդակների մեջ են։',translation:'Les lions, les tigres et les loups sont dans des cages.',solution:'Առյուծները, վագրերը, գայլերը վանդակների մեջ են։'},
