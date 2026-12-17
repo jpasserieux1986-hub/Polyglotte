@@ -693,7 +693,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Երիտասարդ և տաղանդավոր երգչուհի է։',solution:'C’est une jeune chanteuse talentueuse.'},
 {direction:'hy-fr',prompt:'Նա հանդես է գալու գլխավոր դերում։',solution:'Elle va jouer le rôle principal.'},
 {direction:'hy-fr',prompt:'Շատ եմ ցանկանում տեսնել նոր բեմադրությունը։',solution:'J’aimerais beaucoup voir la nouvelle mise en scène.'},
-{direction:'hy-fr',prompt:'Սա նոր բեմադրություն է։',solution:'C’est une nouvelle mise en scène.'}
+{direction:'hy-fr',prompt:'Սա նոր բեմադրություն է։',solution:'C’est une nouvelle mise en scène.'},
+{direction:'fr-hy',prompt:'Մենք … չենք եղել։',translation:'Nous n’avons pas été à l’opéra.',solution:'Մենք օպերայում չենք եղել։'},
+{direction:'fr-hy',prompt:'Որքա՞ն ժամանակ է, որ չենք եղել …։',translation:'Combien de temps cela fait-il que nous n’avons pas été là-bas ?',solution:'Որքա՞ն ժամանակ է, որ չենք եղել այնտեղ։'},
+{direction:'fr-hy',prompt:'Շուտով ներկայացվելու է …։',translation:'Bientôt, on va présenter un nouveau spectacle.',solution:'Շուտով ներկայացվելու է նոր բեմադրությունը։'},
+{direction:'fr-hy',prompt:'Անուշը գլխավոր … է։',translation:'Anouch est l’héroïne principale.',solution:'Անուշը գլխավոր հերոսուհին է։'},
+{direction:'fr-hy',prompt:'Այս ողջ խոսակցությունը … է։',translation:'Toute cette conversation est inutile.',solution:'Այս ողջ խոսակցությունը իզուր է։'}
 ]},
 {id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[382]},dialogue:[
 ['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
@@ -712,7 +717,10 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Բնակարանս գտնվում է երրորդ հարկում։',solution:'Mon appartement se trouve au troisième étage.'},
 {direction:'hy-fr',prompt:'Փոխադրամիջոցներից օգտվելու կարիք չունեմ։',solution:'Je n’ai pas besoin d’utiliser les transports en commun.'},
 {direction:'hy-fr',prompt:'Ամեն օր գնում եմ աշխատանքի։',solution:'Je vais au travail tous les jours.'},
-{direction:'hy-fr',prompt:'Փոստը և շուկան մոտ են։',solution:'La poste et le marché sont proches.'}
+{direction:'hy-fr',prompt:'Փոստը և շուկան մոտ են։',solution:'La poste et le marché sont proches.'},
+{direction:'fr-hy',prompt:'Նոր … ենք տեղափոխվել։',translation:'Nous avons déménagé dans un nouveau logement.',solution:'Նոր բնակարան ենք տեղափոխվել։'},
+{direction:'fr-hy',prompt:'Բնակվում եմ …։',translation:'J’habite dans le centre-ville.',solution:'Բնակվում եմ քաղաքի կենտրոնում։'},
+{direction:'fr-hy',prompt:'Ամեն բան մոտ է …։',translation:'Tout est proche de là-bas.',solution:'Ամեն բան մոտ է այնտեղից։'}
 ]},
 {id:'hy-les-38',sourceLessonNumber:38,level:'A1',title:'Mes chaussures me font mal',sourceTitle:'Կոշիկներս ցավեցնում են',subtitle:'Demander son chemin dans un magasin et choisir des chaussures',sourcePages:{dialogue:[397,398,399],grammar:[397,398,399],exercises:[399]},dialogue:[
 ['','Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։','Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine','Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?'],
@@ -771,7 +779,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Արդեն շան կերակրելու ժամանակն է։',solution:'Il est déjà l’heure de nourrir le chien.'},
 {direction:'hy-fr',prompt:'Վագրերը և գայլերը վտանգավոր կենդանիներ են։',solution:'Les tigres et les loups sont des animaux dangereux.'},
 {direction:'hy-fr',prompt:'Որտե՞ղ են աղվեսները։',solution:'Où sont les renards ?'},
-{direction:'hy-fr',prompt:'Տես, սա փիղն է։',solution:'Regarde, c’est l’éléphant.'}
+{direction:'hy-fr',prompt:'Տես, սա փիղն է։',solution:'Regarde, c’est l’éléphant.'},
+{direction:'fr-hy',prompt:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս … անունը։',translation:'Maman, comment s’appelle cet animal ?',solution:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս կենդանու անունը։'},
+{direction:'fr-hy',prompt:'Երկարավիզ կենդանու անունը … է։',translation:'Le nom de l’animal au long cou, c’est la girafe.',solution:'Երկարավիզ կենդանու անունը ընձուղտ է։'},
+{direction:'fr-hy',prompt:'Առյուծները, վագրերը, … վանդակների մեջ են։',translation:'Les lions, les tigres et les loups sont dans des cages.',solution:'Առյուծները, վագրերը, գայլերը վանդակների մեջ են։'},
+{direction:'fr-hy',prompt:'Համբերի՛ր և մի՛ …։',translation:'Patiente et ne t’éloigne pas !',solution:'Համբերի՛ր և մի՛ հեռացիր։'},
+{direction:'fr-hy',prompt:'Նրանց կողքին … է։',translation:'À côté d’eux, c’est l’éléphant.',solution:'Նրանց կողքին փիղն է։'}
 ]},
 {id:'hy-les-37',sourceLessonNumber:37,level:'A1',title:'Je préparerai le repas',sourceTitle:'Ճաշը ես կպատրաստեմ',subtitle:'Partager les tâches à la maison et préparer le dîner',sourcePages:{dialogue:[393,394,395],grammar:[393,394,395],exercises:[395]},dialogue:[
 ['','Աննա, եթե դեմ չես, այսօր երեկոյան ճաշը ես կպատրաստեմ։','Anna, yété dém tchés, aïsor yérékoyan jache yés kepbatdrastém','Anna, si tu n’y vois pas d’inconvénient, ce soir je préparerai le repas.'],
