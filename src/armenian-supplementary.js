@@ -198,6 +198,11 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Անունս (anounes) signifie « mon nom » ; le suffixe possessif est attaché au nom.'},
 {number:3,text:'Իսկ (isk) signifie « et / quant à », et permet ici de retourner poliment la question : իսկ ձե՞րը (« et le vôtre ? »).'}
 ],exercises:[
+{direction:'hy-fr',prompt:'Շուշանը գեղեցիկ անուն է։',solution:'Chouchan est un joli prénom.'},
+{direction:'hy-fr',prompt:'Իմ անունը Արամ է։',solution:'Je m’appelle Aram.'},
+{direction:'hy-fr',prompt:'Հաճույքով։',solution:'Avec plaisir.'},
+{direction:'hy-fr',prompt:'Արամը և Շուշանը ուրախ են։',solution:'Aram et Chouchan sont heureux.'},
+{direction:'hy-fr',prompt:'Ծանոթանանք։',solution:'Faisons connaissance.'},
 {direction:'fr-hy',prompt:'… Արամ է։',translation:'Mon nom est Aram.',solution:'Անունս Արամ է։'},
 {direction:'fr-hy',prompt:'… գեղեցիկ անուն է։',translation:'C’est un très joli nom.',solution:'Շատ գեղեցիկ անուն է։'},
 {direction:'fr-hy',prompt:'Շուշանը … է։',translation:'Chouchan est belle.',solution:'Շուշանը գեղեցիկ է։'},
