@@ -931,7 +931,7 @@ export const armenianSupplementaryLessons = [
 {number:4,text:'Արձակուրդ signifie « vacances ». Հիանալի signifie « merveilleux / magnifique ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Քո արձակուրդը հիանալի է անցել։',solution:'Tes vacances se sont merveilleusement bien passées.'},
-{direction:'hy-fr',prompt:'Ես արևի տակ էի արևայրուք ընդունում։',solution:'Je bronzais au soleil.'},
+{direction:'hy-fr',prompt:'Ես էլ այդպես լավ կսևանամ։',solution:'Je bronzerai aussi bien [que toi].'},
 {direction:'hy-fr',prompt:'Մյուս տարի միասին գնանք Սևան։',solution:'L’année prochaine, allons ensemble à Sevan.'},
 {direction:'hy-fr',prompt:'Կղզու բարձունքներից դիտում էի տեսարանը։',solution:'Depuis les hauteurs de l’île, je contemplais le panorama.'},
 {direction:'hy-fr',prompt:'Ես լողանում էի և նավակով զբոսնում։',solution:'Je nageais et me promenais en barque.'},
