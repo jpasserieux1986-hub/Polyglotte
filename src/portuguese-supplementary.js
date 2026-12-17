@@ -350,7 +350,13 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-10',sourceLessonNumber:10,level:'A1',title:'Joyeux anniversaire !',sourceTitle:'Parabéns a você!',subtitle:'Souhaiter un anniversaire et offrir un cadeau',
   sourcePages:{dialogue:[33,34,35,36],grammar:[33,34,35,36],exercises:[35,36]},
   dialogue:[
-   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…'],
+   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…',
+   {direction:'fr-pt',prompt:'Esta surpresa é muito … . Obrigado!',translation:'Cette surprise est très bonne. Merci !',solution:'Esta surpresa é muito boa. Obrigado!'},
+   {direction:'fr-pt',prompt:'A data do meu aniversário é um … .',translation:'La date de mon anniversaire est un secret.',solution:'A data do meu aniversário é um segredo.'},
+   {direction:'fr-pt',prompt:'As surpresas não são … .',translation:'Les surprises ne sont pas nécessaires.',solution:'As surpresas não são necessárias.'},
+   {direction:'fr-pt',prompt:'Ela … três línguas.',translation:'Elle parle déjà trois langues.',solution:'Ela já fala três línguas.'},
+   {direction:'fr-pt',prompt:'Amanhã o Pedro e a Inês … um café depois do almoço.',translation:'Demain, Pedro et Inês prennent un café après le déjeuner.',solution:'Amanhã o Pedro e a Inês tomam um café depois do almoço.'}
+ ],
    ['','Obrigada! Por favor, não cantes! Fico envergonhada.','','Merci ! S’il te plaît, ne chante pas ! Je suis gênée.'],
    ['','Que surpresa! Como sabes a data do meu aniversário?','','Quelle surprise ! Comment connais-tu la date de mon anniversaire ?'],
    ['','É segredo! Aqui tens um presente.','','C’est un secret ! Tiens, voici un cadeau.'],
@@ -378,6 +384,118 @@ export const portugueseSupplementaryLessons = [
    {direction:'fr-pt',prompt:'Por favor, … inglês.',translation:'S’il te plaît, étudie l’anglais.',solution:'Por favor, estuda inglês.'},
    {direction:'fr-pt',prompt:'Muitos …!',translation:'Toutes mes félicitations !',solution:'Muitos parabéns!'},
    {direction:'fr-pt',prompt:'Faço anos no dia … de maio.',translation:'Mon anniversaire est le 25 mai.',solution:'Faço anos no dia 25 de maio.'}
+  ]
+ }
+
+,
+ {
+  id:'pt-les-11',sourceLessonNumber:11,level:'A1',title:'L’élève et la professeure',sourceTitle:'O aluno e a professora',subtitle:'Se présenter et parler de sa profession',
+  sourcePages:{dialogue:[37,38,39,40],grammar:[37,38,39,40],exercises:[39,40]},
+  dialogue:[
+   ['','Boa noite! Estou aqui para o curso de português como língua estrangeira.','','Bonsoir ! Je suis ici pour le cours de portugais comme langue étrangère.'],
+   ['','Ainda bem. Como se chama?','','Tant mieux. Comment vous appelez-vous ?'],
+   ['','Chamo-me Peter Adams.','','Je m’appelle Peter Adams.'],
+   ['','Muito prazer. Eu sou a Helena Mendes.','','Enchantée. Je suis Helena Mendes.'],
+   ['','O prazer é meu!','','Le plaisir est pour moi !'],
+   ['','Qual é a sua profissão?','','Quelle est votre profession ?'],
+   ['','Era assistente administrativo, mas agora estou reformado','', 'J’étais assistant administratif, mais maintenant je suis à la retraite'],
+   ['','e quero voltar a estudar português. E a senhora?','','et je veux reprendre l’étude du portugais. Et vous, madame ?'],
+   ['','Eu sou a sua nova professora de português.','','Je suis votre nouvelle professeure de portugais.'],
+   ['','Que surpresa! Parece uma aluna.','','Quelle surprise ! Vous ressemblez à une étudiante.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Como signifie ici « en tant que, comme » : português como língua estrangeira (« portugais comme langue étrangère »).'},
+   {number:2,text:'Chamar-se signifie « s’appeler ». Como se chama? est la forme de politesse ; Chamo-me Peter Adams signifie « Je m’appelle Peter Adams ».'},
+   {number:3,text:'O prazer é meu est une formule équivalente à « le plaisir est pour moi ». On peut ajouter todo : O prazer é todo meu!'},
+   {number:4,text:'Era est l’imparfait de ser ; estou reformado utilise estar pour décrire un état actuel. Voltar a + infinitif signifie « reprendre, recommencer à ».'},
+   {number:5,text:'Professor/professora et aluno/aluna varient selon le genre. Professora est féminin de professor ; aluna est féminin de aluno.'},
+   {number:6,text:'Parece uma aluna signifie « elle ressemble à une étudiante ». Parecer (« sembler, ressembler ») se construit ici avec un complément nominal.'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Eles são professores de português como língua estrangeira.',solution:'Ils sont professeurs de portugais comme langue étrangère.'},
+   {direction:'pt-fr',prompt:'Qual é a vossa profissão?',solution:'Quelle est votre profession ?'},
+   {direction:'pt-fr',prompt:'Como se chama a senhora?',solution:'Comment vous appelez-vous, madame ?'},
+   {direction:'pt-fr',prompt:'Quero beber um café.',solution:'Je veux boire un café.'},
+   {direction:'pt-fr',prompt:'Ainda bem!',solution:'Tant mieux !'},
+   {direction:'fr-pt',prompt:'Como …, o senhor?',translation:'Comment vous appelez-vous, monsieur ?',solution:'Como se chama, o senhor?'},
+   {direction:'fr-pt',prompt:'O … é … .',translation:'Le plaisir est pour moi.',solution:'O prazer é meu.'},
+   {direction:'fr-pt',prompt:'Agora … reformados.',translation:'À présent, nous sommes à la retraite.',solution:'Agora estamos reformados.'},
+   {direction:'fr-pt',prompt:'… professores.',translation:'On dirait des professeurs.',solution:'Parecem professores.'},
+   {direction:'fr-pt',prompt:'Amanhã temos o curso de … .',translation:'Demain, nous avons le cours d’espagnol.',solution:'Amanhã temos o curso de espanhol.'}
+  ]
+ },
+ {
+  id:'pt-les-12',sourceLessonNumber:12,level:'A1',title:'Déjeuner avec mon oncle Joaquim',sourceTitle:'Almoço com o meu tio Joaquim',subtitle:'Commander un repas et parler de ses goûts',
+  sourcePages:{dialogue:[41,42,43,44],grammar:[41,42,43,44],exercises:[43,44]},
+  dialogue:[
+   ['','Tio, gostas de sopa?','','Mon oncle, aimes-tu la soupe ?'],
+   ['','Claro que sim! Podes trazer-me uma sopa.','','Bien sûr ! Tu peux m’apporter une soupe.'],
+   ['','O prato é bacalhau. O tio gosta?','','Le plat principal est de la morue. Vous aimez ?'],
+   ['','Sobrinha, um bacalhau é sempre bem-vindo!','','Ma nièce, une morue est toujours la bienvenue !'],
+   ['','Também quer um pouco de vinho branco?','','Vous voulez aussi un peu de vin blanc ?'],
+   ['','Durante uns meses só posso beber vinho de olhos fechados.','','Pendant quelques mois, je ne peux boire du vin qu’avec les yeux fermés.'],
+   ['','A médica disse-me: “Não pode nem ver vinho.”','','La médecin m’a dit : « Vous ne pouvez même pas voir de vin. »'],
+   ['','Este meu tio! Gosta bem de brincar!','','Ah, mon oncle ! Vous aimez bien plaisanter !'],
+   ['','Bem! Não trago vinho, porque não pode beber, tio.','','Bon ! Je n’apporte pas de vin, puisque vous ne pouvez pas boire, mon oncle.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Gostar de signifie « aimer, apprécier » et se construit avec la préposition de : gostas de sopa? (« aimes-tu la soupe ? »).'},
+   {number:2,text:'Tio signifie « oncle », sobrinha « nièce ». Les termes de parenté sont souvent accompagnés d’un possessif : o meu tio, a minha sobrinha.'},
+   {number:3,text:'Bacalhau désigne la morue et, par extension, de nombreux plats portugais préparés avec ce poisson. C’est un ingrédient emblématique de la cuisine portugaise.'},
+   {number:4,text:'Querer (« vouloir ») est irrégulier : quero, queres, quer, queremos, querem. Quer est la troisième personne du singulier.'},
+   {number:5,text:'Disse-me signifie « m’a dit ». Disse est le pretérito perfeito de dizer (« dire ») ; le pronom me est placé après le verbe.'},
+   {number:6,text:'Nem signifie « même pas, ni ». Não pode nem ver vinho est une expression humoristique : « il ne peut même pas voir de vin ».'},
+   {number:7,text:'Trazer signifie « apporter ». À la première personne du singulier du présent, on dit trago ; à la troisième personne, traz.'},
+   {number:8,text:'Brincar signifie « jouer, plaisanter ». Gostar de brincar signifie « aimer plaisanter ».'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'A tua sobrinha quer sopa?',solution:'Ta nièce veut-elle de la soupe ?'},
+   {direction:'pt-fr',prompt:'Tu gostas de bacalhau?',solution:'Tu aimes la morue ?'},
+   {direction:'pt-fr',prompt:'Qual é o prato amanhã?',solution:'Quel est le plat de demain ?'},
+   {direction:'pt-fr',prompt:'A médica disse: “O senhor não pode beber vinho.”',solution:'La médecin a dit : « Monsieur, vous ne pouvez pas boire de vin. »'},
+   {direction:'pt-fr',prompt:'O meu tio só sabe falar português.',solution:'Mon oncle ne sait parler que portugais.'},
+   {direction:'fr-pt',prompt:'O bacalhau e a sopa são sempre … .',translation:'La morue et la soupe sont toujours les bienvenues.',solution:'O bacalhau e a sopa são sempre bem-vindos.'},
+   {direction:'fr-pt',prompt:'Podes … o prato?',translation:'Tu peux apporter le plat ?',solution:'Podes trazer o prato?'},
+   {direction:'fr-pt',prompt:'Ele bebe vinho de olhos … .',translation:'Il boit du vin les yeux fermés.',solution:'Ele bebe vinho de olhos fechados.'},
+   {direction:'fr-pt',prompt:'O meu tio … muito da sua sobrinha.',translation:'Mon oncle aime beaucoup sa nièce.',solution:'O meu tio gosta muito da sua sobrinha.'},
+   {direction:'fr-pt',prompt:'Ela não quer vinho, porque não pode … .',translation:'Elle ne veut pas de vin, parce qu’elle ne peut pas en boire.',solution:'Ela não quer vinho, porque não pode beber.'}
+  ]
+ },
+ {
+  id:'pt-les-13',sourceLessonNumber:13,level:'A1',title:'Problèmes avec les mathématiques',sourceTitle:'Problemas com a matemática',subtitle:'Parler de sa famille et comparer les âges',
+  sourcePages:{dialogue:[45,46,47,48],grammar:[45,46,47,48],exercises:[47,48]},
+  dialogue:[
+   ['','Quantos irmãos tens?','','Combien de frères et sœurs as-tu ?'],
+   ['','Nós somos dois irmãos e duas irmãs.','','Nous sommes deux frères et deux sœurs.'],
+   ['','O irmão e uma irmã são mais novos do que eu. A outra irmã é mais velha.','','Mon frère et une de mes sœurs sont plus jeunes que moi. L’autre sœur est plus âgée.'],
+   ['','E que idade têm?','','Et quel âge ont-ils ?'],
+   ['','Este ano o meu irmão faz dezasseis anos e a minha irmã mais nova faz dezassete.','','Cette année, mon frère aura seize ans et ma sœur cadette aura dix-sept ans.'],
+   ['','E quantos anos tem a tua irmã mais velha?','','Et quel âge a ta sœur aînée ?'],
+   ['','Tem mais seis anos do que eu. Eu tenho quase vinte e três e ela tem trinta.','','Elle a six ans de plus que moi. J’ai presque vingt-trois ans et elle en a trente.'],
+   ['','Tu tens quase vinte e três, vocês têm seis anos de diferença e ela já tem trinta? Isso pode ser?','','Tu as presque vingt-trois ans, vous avez six ans de différence et elle a déjà trente ans ? C’est possible ?'],
+   ['','Espera. Estou confuso! Deixa-me pensar.','','Attends. Je suis perdu ! Laisse-moi réfléchir.'],
+   ['','Não, não pode. Ela tem vinte e nove anos, eu vou fazer vinte e três.','','Non, ce n’est pas possible. Elle a vingt-neuf ans, je vais avoir vingt-trois ans.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Irmão signifie « frère » et irmã « sœur ». Au pluriel : irmãos et irmãs. Pour parler de frères et sœurs sans préciser le sexe, on peut employer irmãos.'},
+   {number:2,text:'Mais novo/mais nova signifie « plus jeune » ; mais velho/mais velha signifie « plus âgé ». Le comparatif se forme avec mais + adjectif + do que.'},
+   {number:3,text:'Fazer anos signifie « avoir son anniversaire, prendre un an ». O meu irmão faz dezasseis anos (« mon frère a seize ans »).'},
+   {number:4,text:'Pour demander ou indiquer l’âge, on emploie ter : Que idade tens? (« Quel âge as-tu ? »), tenho vinte e três anos (« j’ai vingt-trois ans »).'},
+   {number:5,text:'Diferença de idade signifie « différence d’âge ». Ter seis anos de diferença signifie « avoir six ans d’écart ».'},
+   {number:6,text:'Espera! est l’impératif de esperar (« attendre »). Deixa-me pensar signifie « laisse-moi réfléchir » ; le pronom me est attaché à l’impératif affirmatif.'},
+   {number:7,text:'Vou fazer vinte e três anos est une construction de futur proche : ir au présent + infinitif fazer.'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Vocês têm duas irmãs.',solution:'Vous avez deux sœurs.'},
+   {direction:'pt-fr',prompt:'Espera!',solution:'Attends !'},
+   {direction:'pt-fr',prompt:'A minha irmã é mais nova do que eu.',solution:'Ma sœur est plus jeune que moi.'},
+   {direction:'pt-fr',prompt:'O meu tio é também mais velho do que tu.',solution:'Mon oncle est aussi plus âgé que toi.'},
+   {direction:'pt-fr',prompt:'Qual é a idade que têm vocês?',solution:'Quel âge avez-vous ?'},
+   {direction:'fr-pt',prompt:'O bacalhau … bem-vindo.',translation:'La morue est la bienvenue.',solution:'O bacalhau é bem-vindo.'},
+   {direction:'fr-pt',prompt:'…! Estou confuso!',translation:'Attends ! Je suis perdu !',solution:'Espera! Estou confuso!'},
+   {direction:'fr-pt',prompt:'A minha irmã é mais … do que eu.',translation:'Ma sœur est plus jeune que moi.',solution:'A minha irmã é mais nova do que eu.'},
+   {direction:'fr-pt',prompt:'O meu tio é também mais … do que tu.',translation:'Mon oncle est aussi plus âgé que toi.',solution:'O meu tio é também mais velho do que tu.'},
+   {direction:'fr-pt',prompt:'Que idade têm vocês?',translation:'Quel âge avez-vous ?',solution:'Que idade têm vocês?'}
   ]
  }
 ];
