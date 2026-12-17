@@ -318,4 +318,78 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ապարանջանի՞ մասին է խոսքը։',solution:'S’agit-il du bracelet ?'},
 {direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'}
 ]}
+
+,
+{id:'hy-les-17',sourceLessonNumber:17,level:'A1',title:'Autant tu connais de langues…',sourceTitle:'Քանի լեզու գիտես…',subtitle:'Parler des langues que l’on comprend et que l’on parle',sourcePages:{dialogue:[340,341],grammar:[340,341],exercises:[341]},dialogue:[
+['','Դուք հայերեն հասկանո՞ւմ եք։','Douq hayérén haskanoum éq','Comprenez-vous l’arménien ?'],
+['','Մի քիչ հասկանում եմ, բայց խոսել չեմ կարող։','Mi qitch haskanoum ém, baïts khosél tchém karogh','Je le comprends un peu, mais je ne peux pas le parler.'],
+['','Իսկ ֆրանսերեն և անգլերեն գիտե՞ք։','Isk fransérén yév anglérén gitdéq','Mais connaissez-vous le français et l’anglais ?'],
+['','Այո, և հուսով եմ, որ շուտով հայերեն էլ կխոսեմ։','Ayo, yév housov ém, vor choutdov hayérén él kekhosém','Oui, et j’espère que je parlerai bientôt l’arménien aussi.'],
+['','Ինչո՞ւ չէ, մեզ մոտ ասում են՝ «Քանի լեզու գիտես, այնքան էլ մարդ ես»։','Intchou tché, mez mot asoum én: qani lézou gitdés, aïnqan él mart és','Pourquoi pas ? Chez nous, on dit : « Autant tu connais de langues, autant de fois tu es quelqu’un ! »']
+],sourceNotes:[
+{number:1,text:'Հայերեն (hayérén) signifie « en arménien ». Le suffixe -երեն (-érén) sert à former les noms de langues : ֆրանսերեն (« français »), անգլերեն (« anglais »).'},
+{number:2,text:'Հասկանալ signifie « comprendre » ; խոսել՝ « parler ». Չեմ կարող (« je ne peux pas ») se construit avec le verbe կարողանալ (« pouvoir »).'},
+{number:3,text:'Հուսով եմ signifie « j’espère ». Շուտով signifie « bientôt ».'},
+{number:4,text:'Ասում են signifie littéralement « ils disent » et s’emploie comme « on dit ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Դուք հայերեն լավ եք խոսում։',solution:'Vous parlez bien arménien.'},
+{direction:'hy-fr',prompt:'Շուտով ֆրանսերեն էլ կխոսեմ։',solution:'Bientôt, je parlerai aussi français.'},
+{direction:'hy-fr',prompt:'Իսկ անգլերեն գիտե՞ք։',solution:'Et connaissez-vous l’anglais ?'},
+{direction:'hy-fr',prompt:'Խոսել չեմ կարող։',solution:'Je ne peux pas parler.'},
+{direction:'hy-fr',prompt:'Ֆրանսերեն հասկանո՞ւմ եք։',solution:'Comprenez-vous le français ?'}
+]},
+{id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343]},dialogue:[
+['','Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։','Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste','Pardon, pouvez-vous me dire où se trouve la poste ?'],
+['','Փոստն այս փողոցի ձախ անկյունի մեծ սև շենքն է։','Postn aïs poghotsi dzakh ankiouni métz sév chéngn é','La poste est le grand bâtiment noir à l’angle gauche de cette rue.'],
+['','Իսկ դրամատո՞ւնը։','Isk dramatdoune','Et la banque ?'],
+['','Դրամատունը գտնվում է դիմացի մայթին, հանրակառքի կանգառի կողքին։','Dramatdoune getdnevoum é dimatsi maïtin, hanrakarrqi kangarri koghqin','La banque se trouve sur le trottoir d’en face, près de l’arrêt de bus.'],
+['','Շնորհակալ եմ։ Եթե կարելի է, ևս մի հարց՝ մետրոյի կայանն այստեղից շա՞տ հեռու է։','Chenorhakal ém. Yété karéli é, yévés mi harts: métdroyi kayann aïstéghits chatd hérrou é','Merci. Si c’est possible, encore une question : la station de métro est-elle très loin d’ici ?']
+],sourceNotes:[
+{number:1,text:'Որտե՞ղ signifie « où ». Il s’emploie pour demander un lieu ou une position, et non un déplacement.'},
+{number:2,text:'Գտնվել նշանակում է « se trouver ». Գտնվում է signifie « se trouve ».'},
+{number:3,text:'Կողքին signifie « à côté de / près de ». Դիմացի մայթին signifie « sur le trottoir d’en face ».'},
+{number:4,text:'L’article défini se forme avec -ը ou -ն selon le contexte phonétique : փոստը, փոստն։'}
+],exercises:[
+{direction:'hy-fr',prompt:'Մետրոյի կայանը հեռու չէ։',solution:'La station de métro n’est pas loin.'},
+{direction:'hy-fr',prompt:'Դիմացի մայթին գտնվում է հանրակառքի կանգառը։',solution:'L’arrêt de bus se trouve sur le trottoir d’en face.'},
+{direction:'hy-fr',prompt:'Դրամատունը փողոցի անկյունի շենքն է։',solution:'La banque est le bâtiment à l’angle de la rue.'},
+{direction:'hy-fr',prompt:'Դիմացի մեծ սև շենքը։',solution:'Le grand bâtiment noir d’en face.'},
+{direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'}
+]},
+{id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[346]},dialogue:[
+['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
+['','Հակոբի հետ նույն տան մեջ ապրում են նաև նրա ծնողները։','Hakopi hétd nouïn tdan métch apbroum én nayév nera tzenoghnére','Les parents de Hakop vivent aussi dans la même maison.'],
+['','Պապիկը և տատիկը չեն աշխատում, նրանք թոշակառու են։','Pbabike yév tdatdike tchéng achkhatdoum, nerang tochakarrou én','Le grand-père et la grand-mère ne travaillent pas ; ils sont à la retraite.'],
+['','Հակոբը ճարտարապետ է, իսկ նրա կինը բժիշկուհի է։','Hakobe tjartdarapbétd é, isk nera kine bejechkouhi é','Hakop est architecte et sa femme est médecin.'],
+['','Փոքր տղան մանկապարտեզ է գնում, իսկ աղջիկները արդեն դպրոցական են։','Poqer tdeghan mankapbartdéz é genoum, isk aghtchiknére artén dépbrotsakan én','Le petit garçon va à la maternelle et les filles sont déjà écolières.']
+],sourceNotes:[
+{number:1,text:'Le prénom employé comme sujet prend généralement l’article défini : Հակոբը (Hakobe).'},
+{number:2,text:'Le pluriel se forme notamment avec -եր ou -ներ selon la structure du nom : աղջիկ → աղջիկներ (« fille → filles »).'},
+{number:3,text:'Après un nombre, le nom peut rester au singulier en arménien. La traduction littérale conserve parfois cette forme.'},
+{number:4,text:'Թոշակառու signifie « retraité ». Ճարտարապետ signifie « architecte » et բժիշկուհի « médecin » au féminin.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Երկու տղա և մի աղջիկ։',solution:'Deux garçons et une fille.'},
+{direction:'hy-fr',prompt:'Նույն տան մեջ են ապրում։',solution:'Ils habitent dans la même maison.'},
+{direction:'hy-fr',prompt:'Նրանք չեն աշխատում։',solution:'Ils ne travaillent pas.'},
+{direction:'hy-fr',prompt:'Նրա կինը բժիշկուհի է։',solution:'Sa femme est médecin.'},
+{direction:'hy-fr',prompt:'Գնում է մանկապարտեզ։',solution:'Il va à la maternelle.'}
+]},
+{id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347]},dialogue:[
+['','Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։','Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje','Chers invités, je vous en prie, prenez place autour de la table.'],
+['','Ի՜նչ ճոխ սեղան եք պատրաստել։','Intch tjokh séghan éq pbatdrastdél','Quelle magnifique table vous avez préparée !'],
+['','Եկե՛ք սկսենք այս թեթև ուտեստներից, բայց տեղ պահեք հարիսայի համար։','Yékéq skesénq aïs tétév outdéstdéghénits, baïts tdégh pbahéq harisayi hamar','Commençons par ces légères entrées, mais gardez de la place pour le harissa.'],
+['','Ափսո՜ս, ես հարիսա չեմ սիրում։','Apsos, yés harisa tchém siroum','Quel dommage ! Moi, je n’aime pas le harissa.'],
+['','Ինչպե՞ս թե, կինս ողջ գիշեր չի քնել, հարիսա է պատրաստել, անպայման պետք է ուտե՛ք։','Intchbés té, kines voghtch gichér tchi qenél, harisa é pbatdrastdél, anpbaïman pbétdq é outéq','Comment ça ? Mon épouse n’a pas dormi de la nuit pour préparer le harissa ; il faut absolument que vous en mangiez !'],
+['','Ասացվածքն ասում է. «Հարիսա ուտելը հեշտ է, հարելը՝ դժվար»։','Asatsvatzqn asoum é: harisa outdéle héchtd é, haréle dejvar','Le dicton dit : « Manger le harissa est facile ; le mélanger est plus difficile. »']
+],sourceNotes:[
+{number:1,text:'L’impératif permet d’inviter ou de donner un conseil : տեղավորվեցեք (« prenez place »), պահեք (« gardez »), ուտեք (« mangez »).'},
+{number:2,text:'Le signe d’exclamation se place sur la dernière syllabe du mot prononcé avec une intonation exclamative.'},
+{number:3,text:'Le harissa arménien est un plat traditionnel à base de viande et de blé concassé, cuit longuement jusqu’à obtenir une texture homogène.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Անպայման պետք է ուտեք։',solution:'Il faut absolument que vous mangiez !'},
+{direction:'hy-fr',prompt:'Հարիսա չեմ սիրում։',solution:'Je n’aime pas le harissa.'},
+{direction:'hy-fr',prompt:'Սկսենք այս թեթև ուտեստներից։',solution:'Commençons par ces entrées légères.'},
+{direction:'hy-fr',prompt:'Ճոխ սեղան եք պատրաստել։',solution:'Vous avez préparé une magnifique table.'},
+{direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'}
+]}
 ];
