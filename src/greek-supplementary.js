@@ -197,7 +197,7 @@ export const greekSupplementaryLessons = [
    ['','Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο!','Tóra to plío dhen íne piá sto limáni, pléi pros to Aigaío!','Maintenant, le bateau n’est plus dans le port, il navigue vers la mer Égée !'],
    ['','Οι φίλοι βρίσκονται στο κατάστρωμα.','I fíli vrískonde sto katástroma.','Les amis se trouvent sur le pont.'],
    ['','Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.','Taxidhévoun mazí me állous epivátes se ikonomikí thési.','Ils voyagent avec d’autres passagers en classe économique,'],
-   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isit íria íne pio fthiná.','parce que les billets sont moins chers.'],
+   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isitíria íne pio fthiná.','parce que les billets sont moins chers.'],
    ['','Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.','To taxídhi ómos dhiarkí dódheka óres perípou.','Le voyage dure cependant environ douze heures.']
   ],
   sourceNotes:[
@@ -283,6 +283,101 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Το τηλέφωνο δεν είναι … .',translation:'Le téléphone n’est pas bon marché.',solution:'Το τηλέφωνο δεν είναι φθηνό.'},
    {direction:'fr-el',prompt:'Ο Νίκος … στα … με … φίλους.',translation:'Nikos voyage dans les îles avec des amis.',solution:'Ο Νίκος ταξιδεύει στα νησιά με φίλους.'},
    {direction:'fr-el',prompt:'Το ταξίδι … τρεις … .',translation:'Le voyage dure trois heures.',solution:'Το ταξίδι διαρκεί τρεις ώρες.'}
+  ]
+ }
+
+,
+ {
+  id:'el-les-16',sourceLessonNumber:16,level:'A1',title:'Qui veut un café ?',sourceTitle:'Ποιος θέλει έναν καφέ;',subtitle:'Commander une boisson et trouver une place au café',
+  sourcePages:{dialogue:[49,50],grammar:[49,50],exercises:[51,52]},
+  dialogue:[
+   ['','Παιδιά, πάμε να πιούμε κάτι.','Pedhiá, páme na píoume káti.','Les amis, allons boire quelque chose.'],
+   ['','Θέλω να πιω έναν καφέ, εσείς;','Thélo na pio énan kafé, esís?','Je voudrais boire un café, et vous ?'],
+   ['','Κι εγώ. Άντε, πάμε!','Ki egó. Ánde, páme!','Moi aussi. Allez, allons-y !'],
+   ['','Ο Κώστας και οι φίλοι του φθάνουν στο μπαρ.','O Kóstas ke i fíli tou fthánoun sto bar.','Kostas et ses amis arrivent au bar.'],
+   ['','Πού καθόμαστε;','Pú kathóm aste?','Où nous asseyons-nous ?'],
+   ['','Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.','Ekí, kondá sto paráthyro échi éna trapezáki eléfthero.','Là, près de la fenêtre, il y a une petite table libre.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Παιδιά est le vocatif pluriel de παιδί (« enfant »). On l’emploie pour s’adresser familièrement à un groupe, comme « les amis » ou « les enfants » en français.'},
+   {number:2,text:'Le grec moderne n’a pas d’infinitif. Après θέλω (« vouloir »), on emploie να suivi d’un verbe au subjonctif : θέλω να πιω (« je veux boire »).'},
+   {number:3,text:'Καθόμαστε est une forme de la voix médio-passive du verbe κάθομαι (« être assis, s’asseoir »). La forme est identique au présent pour l’action de s’asseoir et la position assise.'},
+   {number:4,text:'Το τραπεζάκι (« la petite table ») est le diminutif de το τραπέζι (« la table »). Le suffixe -άκι forme souvent des diminutifs neutres.'},
+   {number:5,text:'Κοντά signifie « près de ». Παράθυρο signifie « fenêtre » ; κοντά στο παράθυρο (« près de la fenêtre ») utilise la contraction de σε + το.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Κάθεται και περιμένει.',solution:'Il est assis et il attend.'},
+   {direction:'el-fr',prompt:'Θέλεις να πιεις κάτι;',solution:'Veux-tu boire quelque chose ?'},
+   {direction:'el-fr',prompt:'Ναι, πάμε να πιούμε.',solution:'Oui, allons boire.'},
+   {direction:'el-fr',prompt:'Είσαι ελεύθερος σήμερα;',solution:'Es-tu libre aujourd’hui ?'},
+   {direction:'el-fr',prompt:'Όχι, βρε παιδί μου.',solution:'Non, mon cher.'},
+   {direction:'fr-el',prompt:'Πού …;',translation:'Où sont-ils assis ?',solution:'Πού κάθονται;'},
+   {direction:'fr-el',prompt:'Δεν … ένα τραπεζάκι … .',translation:'Il n’y a pas de petite table libre.',solution:'Δεν έχει ένα τραπεζάκι ελεύθερο.'},
+   {direction:'fr-el',prompt:'Τα πλοία … τώρα στο λιμάνι.',translation:'Les bateaux arrivent maintenant au port.',solution:'Τα πλοία φθάνουν τώρα στο λιμάνι.'},
+   {direction:'fr-el',prompt:'Είμαι … στο … .',translation:'Je suis près de la fenêtre.',solution:'Είμαι κοντά στο παράθυρο.'},
+   {direction:'fr-el',prompt:'Δεν ξέρω … … .',translation:'Je ne sais pas où tu t’assieds.',solution:'Δεν ξέρω πού κάθεσαι.'}
+  ]
+ },
+ {
+  id:'el-les-17',sourceLessonNumber:17,level:'A1',title:'La commande',sourceTitle:'Η παραγγελία',subtitle:'Commander un café et remercier le serveur',
+  sourcePages:{dialogue:[51,52,53,54,55,56],grammar:[51,52,53,54],exercises:[55,56]},
+  dialogue:[
+   ['','Έρχεται ο σερβιτόρος.','Érchete o servitóros.','Le garçon arrive.'],
+   ['','Τι θα πιείτε;','Ti tha píite?','Que voulez-vous boire ?'],
+   ['','Λοιπόν, έναν ελληνικό καφέ μεγάλο, φραπέ και μια πορτοκαλάδα, παρακαλώ.','Lipón, énan ellinikó kafé megálo, frappé ke mia portokaládha, parakaló.','Alors, un grand café grec, un frappé et un jus d’orange, s’il vous plaît.'],
+   ['','Μετά από λίγη ώρα, ο σερβιτόρος φέρνει την παραγγελία και ένα ποτήρι νερό και λέει:','Metá apó líghi óra, o servitóros férni tin paraggelía ke éna potíri neró ke léi:','Après quelques instants, le garçon apporte la commande et un verre d’eau, et dit :'],
+   ['','Ορίστε!','Oríste!','Voilà !'],
+   ['','Ο Κώστας πληρώνει και λέει:','O Kóstas pliróni ke léi:','Kostas paie et dit :'],
+   ['','Ευχαριστούμε.','Efcharistoúme.','Merci.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ο σερβιτόρος (« le serveur ») est masculin ; la forme féminine est η σερβιτόρα (« la serveuse »). Le mot est un emprunt à l’italien servitore. Le grec possède aussi το γκαρσόνι, emprunté au français « garçon ».'},
+   {number:2,text:'Τι θα πιείτε; signifie « Que voulez-vous boire ? ». Θα marque ici une action envisagée ou souhaitée ; le verbe qui suit est au subjonctif, introduit par να lorsqu’il est exprimé.'},
+   {number:3,text:'Καφές (« café ») est masculin. À l’accusatif singulier, il devient καφέ : έναν καφέ (« un café »). Le grec distingue le café grec, ελληνικός καφές, et le frappé, φραπέ.'},
+   {number:4,text:'Λίγη ώρα signifie « un peu de temps ». Λίγος, λίγη, λίγο s’accorde avec le nom ; λίγο peut aussi fonctionner comme adverbe.'},
+   {number:5,text:'Ορίστε est une formule très courante : « voilà », « tenez », « je vous en prie ». Elle s’emploie notamment lorsqu’on apporte quelque chose ou qu’on présente un objet.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Θέλετε να πιείτε κάτι;',solution:'Voulez-vous boire quelque chose ?'},
+   {direction:'el-fr',prompt:'Τι τους φέρνει ο σερβιτόρος;',solution:'Que leur apporte le garçon ?'},
+   {direction:'el-fr',prompt:'Ο σερβιτόρος τους φέρνει τον ελληνικό καφέ, ένα ποτήρι νερό και μια πορτοκαλάδα.',solution:'Le garçon leur apporte le café grec, un verre d’eau et un jus d’orange.'},
+   {direction:'el-fr',prompt:'Τι λέει ο Κώστας στον σερβιτόρο;',solution:'Que dit Kostas au garçon ?'},
+   {direction:'el-fr',prompt:'Ευχαριστούμε.',solution:'Nous vous remercions.'},
+   {direction:'fr-el',prompt:'… καφέ θέλετε να πιείτε;',translation:'Quel café voulez-vous boire ?',solution:'Τι καφέ θέλετε να πιείτε;'},
+   {direction:'fr-el',prompt:'… … ελληνικό καφέ.',translation:'Je boirai un café grec.',solution:'Θα πιω ελληνικό καφέ.'},
+   {direction:'fr-el',prompt:'Ερχόμαστε … … … ώρα.',translation:'Nous arrivons peu de temps après.',solution:'Ερχόμαστε μετά από λίγη ώρα.'}
+  ]
+ },
+ {
+  id:'el-les-18',sourceLessonNumber:18,level:'A1',title:'Les langues étrangères',sourceTitle:'Οι ξένες γλώσσες',subtitle:'Parler des langues que l’on comprend et que l’on parle',
+  sourcePages:{dialogue:[57,58,59,60],grammar:[57,58,59,60],exercises:[59,60]},
+  dialogue:[
+   ['','Στο μπαρ κάθονται Έλληνες και μερικοί ξένοι τουρίστες.','Sto bar káthonde Éllines ke merikí xéni tourístes.','Au bar sont assis des Grecs et quelques touristes étrangers.'],
+   ['','Ακούμε πολλές ξένες γλώσσες εδώ.','Akoúme pollés xénes glósses edhó.','On entend beaucoup de langues étrangères ici.'],
+   ['','Δεν μου λες, πόσες γλώσσες μιλάς;','Dhen mou les, p óses glósses milás?','Dis-moi, combien de langues parles-tu ?'],
+   ['','Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.','Tésseris: elliniká, galliká, angliká ke italiká.','Quatre : le grec, le français, l’anglais et l’italien.'],
+   ['','Αλήθεια, οι δύο ωραίες κοπέλες είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles sont italiennes, elles parlent italien.'],
+   ['','Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…','A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…','Ah ! Maintenant, je comprends pourquoi tu aimes les langues étrangères…']
+  ],
+  sourceNotes:[
+   {number:1,text:'Έλληνας (« un Grec ») a pour pluriel Έλληνες. Les noms de nationalité prennent une majuscule en grec. L’adjectif ελληνικός signifie « grec » : ελληνικά désigne aussi la langue grecque.'},
+   {number:2,text:'Δεν μου λες est une expression familière qui signifie littéralement « ne me dis-tu pas ? », mais s’emploie comme « dis-moi ».'},
+   {number:3,text:'Μιλάω (« parler ») se conjugue au présent : μιλάω, μιλάς, μιλάει, μιλάμε, μιλάτε, μιλάνε. On rencontre aussi la forme contractée μιλώ.'},
+   {number:4,text:'Les nombres s’accordent avec le genre : ένας (masculin), μία (féminin), ένα (neutre) ; τρεις pour le masculin et le féminin, τρία pour le neutre ; τέσσερις pour le masculin et le féminin, τέσσερα pour le neutre.'},
+   {number:5,text:'Les noms des langues sont souvent employés au neutre pluriel : ελληνικά, γαλλικά, αγγλικά, ιταλικά. Ils peuvent être employés comme noms ou comme adverbes de langue.'},
+   {number:6,text:'Σ’ αρέσουν signifie « tu aimes » lorsque le sujet est pluriel : αρέσω (« plaire ») se construit avec la personne qui éprouve le goût au datif et la chose aimée comme sujet : Μου αρέσουν οι γλώσσες (« J’aime les langues »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ο Έλληνας τουρίστας κάθεται στο μπαρ.',solution:'Le touriste grec est assis au bar.'},
+   {direction:'el-fr',prompt:'Ο ξένος τουρίστας μιλάει ελληνικά.',solution:'Le touriste étranger parle grec.'},
+   {direction:'el-fr',prompt:'Ποια μιλάει τρεις γλώσσες;',solution:'Qui parle trois langues ?'},
+   {direction:'el-fr',prompt:'Αυτή η κοπέλα είναι Ιταλίδα.',solution:'Cette jeune fille est italienne.'},
+   {direction:'el-fr',prompt:'Καταλαβαίνεις ελληνικά αλλά δεν τα μιλάς καλά.',solution:'Tu comprends le grec, mais tu ne le parles pas bien.'},
+   {direction:'fr-el',prompt:'… αγγλικά;',translation:'Comprends-tu l’anglais ?',solution:'Καταλαβαίνεις αγγλικά;'},
+   {direction:'fr-el',prompt:'… μαζί με … τουρίστες.',translation:'Je voyage avec des touristes grecs.',solution:'Ταξιδεύω μαζί με Έλληνες τουρίστες.'},
+   {direction:'fr-el',prompt:'… στο μπαρ … καφέ;',translation:'On va au bar pour un café ?',solution:'Πάμε στο μπαρ για έναν καφέ;'},
+   {direction:'fr-el',prompt:'… , βρε;',translation:'Qu’est-ce que tu racontes, mon vieux ?',solution:'Τι λες, βρε;'},
+   {direction:'fr-el',prompt:'Γιατί … δεν …;',translation:'Pourquoi ça ne te plaît pas ?',solution:'Γιατί δεν σ’ αρέσει;'}
   ]
  }
 ];
