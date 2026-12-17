@@ -653,4 +653,28 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես չեմ կարող ֆուտբոլը կիսատ թողնել։',solution:'Je ne peux pas laisser le match en plan.'},
 {direction:'hy-fr',prompt:'Ես դեռ հեռուստացույցով ֆուտբոլն եմ դիտում։',solution:'Je regarde encore le football à la télévision.'}
 ]}
+
+,
+{id:'hy-les-36',sourceLessonNumber:36,level:'A1',title:'Je suis de Buenos Aires',sourceTitle:'Ես Բուենոս Այրեսից եմ',subtitle:'Demander son chemin et conseiller des visites à Erevan',sourcePages:{dialogue:[390,391,392],grammar:[390,391,392],exercises:[392]},dialogue:[
+['','Ներողություն, կարո՞ղ եք ասել, թե որտե՞ղ է գտնվում Մեսրոպ Մաշտոցի անվան Մատենադարանը։','Néroghoutioun, karogh éq asél, té vortdégh é getdnevoum Mésrop Machtotsi anvan Maténadarane','Pardon, pouvez-vous me dire où se trouve le Maténadaran Mesrop Machtots ?'],
+['','Եկեք ինձ հետ, ես ճիշտ այդ կողմն եմ գնում։ Դուք Երևանից չե՞ք։','Yékéq indz hétd, yés tchiсht aïd koghmn ém genoum. Douq Yérévanits tchéq','Venez avec moi, je vais justement de ce côté. Vous n’êtes pas d’Erevan ?'],
+['','Ոչ, ես Բուենոս Այրեսից եմ, ծագումով՝ հայ։','Votch, yés Bouénos Aïrésits ém, tzagoumov haï','Non, je suis de Buenos Aires, d’origine arménienne.'],
+['','Առաջին անգամն է, որ Երևանում եմ, և ուզում եմ անպայման լինել Մատենադարանում։','Arratchin angamn é, vor Yérévanoum ém, yév ouzoum ém anpbaïman linél Maténadaranoum','C’est la première fois que je suis à Erevan et je veux absolument visiter le Maténadaran.'],
+['','Ես ձեզ խորհուրդ կտամ լինել նաև մեր Ազգային Պատկերասրահում։ Իսկ որքա՞ն ժամանակ եք մնալու այստեղ։','Yés dzéz khorhourt ketdam linél nayév mér Azgayin Patdkérasrahoum. Isk vorqan jamanak éq menalou aïstégh','Je vous conseillerais aussi de visiter notre Galerie nationale. Combien de temps comptez-vous rester ici ?'],
+['','Մնալու եմ երկու շաբաթ։','Menalou ém yérkou chapat','Je compte rester deux semaines.'],
+['','Չմոռանաք ուրեմն այցելել նաև Պատմության և Ժամանակակից Արվեստի թանգարանները, Սպորտային Համալիրը և Մարտիրոս Սարյանի տուն-թանգարանը։','Tchemorranaq ourémen aitsélél nayév Patdmoutian yév Jamanakakits Arvéstdi tangarannére, Sportayin Hamalire yév Martiros Sariani tdoun-tangarane','N’oubliez donc pas de visiter aussi les musées d’Histoire et d’Art moderne, le complexe sportif et la maison-musée de Martiros Sarian.'],
+['','Շատ բարի, խոստանում եմ հետևել ձեր բոլոր խորհուրդներին։','Chatd bari, khostdanoum ém hétdévél dzér bolor khorhourtnérin','Très bien, je vous promets de suivre tous vos conseils.']
+],sourceNotes:[
+{number:1,text:'Ծագումով signifie « d’origine ». Ծագումով հայ նշանակում է « d’origine arménienne ».'},
+{number:2,text:'Անվան signifie « du nom de » ; Մեսրոպ Մաշտոցի անվան Մատենադարան : « le Maténadaran du nom de Mesrop Machtots ».'},
+{number:3,text:'Խորհուրդ տալ signifie « conseiller ». Խորհուրդ կտամ est le futur : « je conseillerai / je vous conseillerais ».'},
+{number:4,text:'Մնալու եմ est une forme de futur exprimant l’intention : « je vais rester / je compte rester ».'},
+{number:5,text:'Հետևել + datif signifie « suivre ». Հետևել ձեր խորհուրդներին : « suivre vos conseils ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Չմոռանանք այցելել Պատմության թանգարանը։',solution:'N’oublions pas de visiter le musée d’Histoire.'},
+{direction:'hy-fr',prompt:'Մենք մնալու ենք երկու շաբաթ։',solution:'Nous allons rester deux semaines.'},
+{direction:'hy-fr',prompt:'Որքա՞ն ժամանակ եք մնալու Երևանում։',solution:'Combien de temps allez-vous rester à Erevan ?'},
+{direction:'hy-fr',prompt:'Ուզում եմ անպայման Մատենադարանը տեսնել։',solution:'Je veux absolument voir le Maténadaran.'},
+{direction:'hy-fr',prompt:'Ես ճիշտ այդ կողմն եմ գնում։',solution:'Je vais justement de ce côté.'}
+]}
 ];
