@@ -1060,4 +1060,83 @@ export const germanSupplementaryLessons = [
   ],
   sourceNotes:[],exercises:[]
  }
+
+,
+ {
+  id:'de-les-36',sourceLessonNumber:36,level:'A1',title:'Un beau parti',sourceTitle:'Eine gute Partie',subtitle:'Parler d’un homme, de sa réputation et de ses qualités',
+  sourcePages:{dialogue:[167,168,169,170],grammar:[167,168,169,170],exercises:[169,170,171,172]},
+  dialogue:[
+   ['','Guck mal, Claudia, kennst du den Mann dort?','','Regarde, Claudia, connais-tu cet homme là-bas ?'],
+   ['','Den da? Den großen blonden?','','Celui-là ? Le grand blond ?'],
+   ['','Ja, den. Sprich doch nicht so laut!','','Oui, lui. Mais ne parle pas si fort !'],
+   ['','Er soll schrecklich reich sein.','','On dit qu’il est terriblement riche.'],
+   ['','Woher weißt du das?','','Comment le sais-tu ?'],
+   ['','Ich habe es gestern gehört.','','Je l’ai entendu dire hier.'],
+   ['','Wo denn?','','Où ça ?'],
+   ['','Zwei Mädchen haben im Supermarkt über ihn geredet.','','Deux filles ont parlé de lui au supermarché.'],
+   ['','Und was haben sie gesagt?','','Et qu’est-ce qu’elles ont dit ?'],
+   ['','Sie finden, dass er eine interessante Beute ist: reich, ledig, ein bisschen alt, aber nicht zu hässlich.','','Elles trouvent que c’est un gibier intéressant : riche, célibataire, un peu vieux, mais pas trop moche.'],
+   ['','He, warte! Wohin willst du denn?','','Hé, attends ! Où veux-tu donc aller ?']
+  ],
+  sourceNotes:[
+   {number:1,text:'Sprich! est l’impératif singulier de sprechen (« parler »). Le verbe est fort : du sprichst, er/sie/es spricht.'},
+   {number:2,text:'Sollen peut remplacer « on dit que » lorsqu’il rapporte une information entendue : Er soll schrecklich reich sein (« On dit qu’il est terriblement riche »). Il ne s’agit pas ici d’une obligation.'},
+   {number:3,text:'Woher (« d’où ? ») pose une question sur la provenance ou la source d’une information. Il se distingue de wo (« où ? »), qui indique un lieu.'},
+   {number:4,text:'Gehört est le participe passé de hören (« entendre »). Le parfait se construit avec l’auxiliaire haben et le participe passé placé à la fin : Ich habe es gestern gehört.'},
+   {number:5,text:'Über ihn reden signifie « parler de lui ». Über est ici une préposition suivie de l’accusatif : ihn est le pronom accusatif masculin.'},
+   {number:6,text:'Beute signifie « proie, gibier ». L’expression eine interessante Beute est volontairement ironique pour décrire un homme considéré comme un bon parti.'},
+   {number:7,text:'Wohin (« où ? », avec idée de direction) indique le lieu vers lequel on se dirige. Il se distingue de wo (« où ? », position).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Kennen Sie die Frau dort?',solution:'Connaissez-vous la dame là-bas ?'},
+   {direction:'de-fr',prompt:'Seine Frau soll viel Geld haben.',solution:'On dit que sa femme a beaucoup d’argent.'},
+   {direction:'de-fr',prompt:'Wohin gehen wir heute Abend? Ins Theater oder in die Oper?',solution:'Où allons-nous ce soir ? Au théâtre ou à l’opéra ?'},
+   {direction:'de-fr',prompt:'Was hast du gesagt? Warum sprichst du so leise?',solution:'Qu’as-tu dit ? Pourquoi parles-tu si doucement ?'},
+   {direction:'de-fr',prompt:'Haben Sie gehört, wohin er fährt?',solution:'Avez-vous entendu où il va ?'},
+   {direction:'fr-de',prompt:'… wissen Sie das? Ich … nichts … .',translation:'D’où savez-vous cela ? Je n’ai rien entendu.',solution:'Woher wissen Sie das? Ich habe nichts gehört.'},
+   {direction:'fr-de',prompt:'… Sie mal! Das ist … … .',translation:'Regardez ! C’est une bonne proie.',solution:'Gucken Sie mal! Das ist eine gute Beute.'},
+   {direction:'fr-de',prompt:'… … über alles … .',translation:'Nous avons parlé de tout.',solution:'Wir haben über alles geredet.'},
+   {direction:'fr-de',prompt:'Warten Sie …! … … wollen Sie denn?',translation:'Mais attendez ! Où voulez-vous donc aller ?',solution:'Warten Sie doch! Wohin wollen Sie denn?'}
+  ]
+ },
+ {
+  id:'de-les-37',sourceLessonNumber:37,level:'A1',title:'Un beau parti (suite)',sourceTitle:'Eine gute Partie (Fortsetzung)',subtitle:'Suivre une rencontre et présenter quelqu’un',
+  sourcePages:{dialogue:[171,172,173,174],grammar:[171,172,173,174],exercises:[175,176]},
+  dialogue:[
+   ['','Sie geht wirklich hin.','','Elle y va vraiment.'],
+   ['','Das darf nicht wahr sein!','','Ce n’est pas croyable !'],
+   ['','Und jetzt spricht sie ihn sogar an!','','Et maintenant, elle l’aborde même !'],
+   ['','Was kann sie ihm sagen?','','Que peut-elle lui dire ?'],
+   ['','Er lacht, er bietet ihr einen Platz an.','','Il rit, il lui offre une place.'],
+   ['','Sie setzt sich neben ihn, ganz nah!','','Elle s’assoit à côté de lui, tout près !'],
+   ['','Sie ist total übergeschnappt.','','Elle est complètement folle.'],
+   ['','Sie unterhalten sich, er sieht hierher.','','Ils bavardent, il regarde par ici.'],
+   ['','Was mache ich nur? Sie winken mir.','','Qu’est-ce que je fais ? Ils me font signe.'],
+   ['','Ich muss zu ihnen gehen.','','Il faut que j’y aille.'],
+   ['','Hallo, Anja, darf ich dir meinen Vater vorstellen?','','Salut, Anja, puis-je te présenter mon père ?'],
+   ['','Er wohnt in Brasilien und verbringt seinen Urlaub in Europa.','','Il habite au Brésil et passe ses congés en Europe.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Hin indique un mouvement vers un lieu éloigné du locuteur. Il peut correspondre au français « y » : Sie geht hin (« Elle y va »).'},
+   {number:2,text:'Ihn est l’accusatif masculin de er (« il ») ; ihm est le datif masculin. Le verbe ansprechen (« aborder, adresser la parole ») est à particule séparable : Sie spricht ihn an.'},
+   {number:3,text:'Bieten (« offrir, proposer ») se construit avec un complément au datif pour la personne et un complément à l’accusatif pour la chose : Er bietet ihr einen Platz an (« Il lui offre une place »).'},
+   {number:4,text:'Sich setzen signifie « s’asseoir ». Neben (« à côté de ») est suivi de l’accusatif lorsqu’il y a déplacement : Sie setzt sich neben ihn (« Elle s’assoit à côté de lui »).'},
+   {number:5,text:'Sich unterhalten signifie « bavarder, converser ». Winken (« faire signe ») se construit avec le datif : Sie winken mir (« Ils me font signe »).'},
+   {number:6,text:'Zu suivi du datif indique ici la direction vers une personne : zu ihnen gehen (« aller vers eux »). Ihnen est le datif pluriel de sie.'},
+   {number:7,text:'Vorstellen signifie « présenter » lorsqu’il est employé avec une personne au datif et la personne présentée à l’accusatif : Darf ich dir meinen Vater vorstellen? (« Puis-je te présenter mon père ? »).'},
+   {number:8,text:'Verbringen signifie « passer » du temps. Der Urlaub (« les congés, les vacances ») s’emploie au singulier ; die Ferien (« les vacances ») est toujours au pluriel.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Hallo, Thomas, wohin gehst du?',solution:'Salut, Thomas, où vas-tu ?'},
+   {direction:'de-fr',prompt:'Kann ich dir etwas zu trinken anbieten?',solution:'Puis-je te proposer quelque chose à boire ?'},
+   {direction:'de-fr',prompt:'Anja, kannst du bitte herkommen?',solution:'Anja, peux-tu venir ici, s’il te plaît ?'},
+   {direction:'de-fr',prompt:'Wo verbringen Sie Ihre Ferien? In Europa oder in Brasilien?',solution:'Où passez-vous vos vacances ? En Europe ou au Brésil ?'},
+   {direction:'de-fr',prompt:'Der Chef winkt mir, das darf nicht wahr sein!',solution:'Le patron me fait signe, ce n’est pas possible !'},
+   {direction:'fr-de',prompt:'Darf ich … meine Freundin …?',translation:'Puis-je te présenter mon amie ?',solution:'Darf ich dir meine Freundin vorstellen?'},
+   {direction:'fr-de',prompt:'Sie winken …, du musst …!',translation:'Ils te font signe, il faut que tu y ailles !',solution:'Sie winken dir, du musst hingehen!'},
+   {direction:'fr-de',prompt:'… spricht nur noch Deutsch, sie ist … .',translation:'Elle ne parle plus qu’allemand, elle est folle.',solution:'Sie spricht nur noch Deutsch, sie ist übergeschnappt.'},
+   {direction:'fr-de',prompt:'Warum … … sich nicht? … ist frei.',translation:'Pourquoi ne vous asseyez-vous pas ? La place est libre.',solution:'Warum setzen Sie sich nicht? Der Platz ist frei.'},
+   {direction:'fr-de',prompt:'Was … … ihm …?',translation:'Qu’est-ce que tu lui as dit ?',solution:'Was hast du ihm gesagt?'}
+  ]
+ }
 ];
