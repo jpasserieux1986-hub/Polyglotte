@@ -728,4 +728,75 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Խմեցեք այս բաժակ հանքային ջուրը։',solution:'Buvez ce verre d’eau minérale.'},
 {direction:'hy-fr',prompt:'Ինձ մի դեղ տվեք գլխացավս հանգստացնելու համար։',solution:'Donnez-moi un médicament pour calmer mon mal de tête.'}
 ]}
+
+,
+{id:'hy-les-41',sourceLessonNumber:41,level:'A1',title:'Le lac Sevan',sourceTitle:'Սևանա լիճը',subtitle:'Raconter ses vacances et proposer un séjour',sourcePages:{dialogue:[406,407,408],grammar:[406,407],exercises:[408]},dialogue:[
+['','Գոհա՛ր, որտե՞ղ ես այսպես սևացել։','Gohar, vortdégh és aispbés sévatsél','Gohar, où as-tu bronzé comme ça ?'],
+['','Սևանում։ Ես համարյա մեկ ամիս անցկացրել եմ հանգստյան տանը։','Sévanoum. Yés hamaria mék amis antskatsrél ém hangestdian tdane','À Sevan. J’ai passé presque un mois dans une maison de repos.'],
+['','Մե՞կ ամիս։ Իսկ չձանձրացա՞ր։','Mék amis? Isk tchedzandzratsar','Un mois ! Et tu ne t’es pas ennuyée ?'],
+['','Ամենևին, ժամանակն անցավ աննկատելի։','Aménévin, jamanakn antsav annekatdéli','Pas du tout, le temps a passé sans que je m’en rende compte.'],
+['','Առավոտյան արթնանում էի ուշ և մարզանքից ու նախաճաշից հետո ամբողջ օրն անցկացնում էի լճի ափին։','Arravotdian artnanoum éi ouch yév marzangits yév nakhatjachits hétdo amboghich orn antskatsnoum éi letchi apin','Le matin, je me réveillais tard et, après la gymnastique et le petit-déjeuner, je passais toute la journée au bord du lac.'],
+['','Սևանում էի արևի տակ, լողանում էի, զբոսնում նավակով կամ էլ կարդում։','Sévanoum éi arévi tdak, loghanoum éi, zbosnoum navakov kam él kartoum','Je bronzais au soleil, je nageais, je me promenais en barque ou je lisais.'],
+['','Երբեմն էլ մագլցում էի կղզու բարձունքների վրա, դեպի եկեղեցիները, և այնտեղից դիտում հիասքանչ տեսարանը։','Yérpémen él mageltsoum éi keghzou bartsoungnéri vera, dépbi yékéghétsinére, yév aïntéghits ditdoum hiasqantch tdésarane','Parfois, je grimpais aussi sur les hauteurs de l’île, vers les églises, et de là je contemplais le magnifique panorama.'],
+['','Ինչպես տեսնում եմ, քո արձակուրդը հիանալի է անցել։','Intchpbés tdésnoum ém, qo artsakourte hianali é antsél','Comme je vois, tes vacances se sont merveilleusement bien passées.'],
+['','Մյուս տարի էլ միասին գնանք Սևան, համաձա՞յն ես։','Mious tdari él miasin genanq Sévan, hamadzayn és','L’année prochaine, allons ensemble à Sevan, d’accord ?'],
+['','Բայց արդյո՞ք ես էլ այդպես լավ կսևանամ։','Baïts artiog yés él aïdpbés lav kesévanam','Mais est-ce que je bronzerai aussi bien ?']
+],sourceNotes:[
+{number:1,text:'Le passé en -ում էի exprime une action habituelle ou répétée dans le passé : արթնանում էի (« je me réveillais »), անցկացնում էի (« je passais »).'},
+{number:2,text:'Անցկացնել signifie « passer (du temps) ». Հանգստյան տուն signifie « maison de repos / centre de vacances ».'},
+{number:3,text:'Լճի ափին signifie « au bord du lac ». Արևի տակ signifie « au soleil ».'},
+{number:4,text:'Արձակուրդ signifie « vacances ». Հիանալի signifie « merveilleux / magnifique ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Քո արձակուրդը հիանալի է անցել։',solution:'Tes vacances se sont merveilleusement bien passées.'},
+{direction:'hy-fr',prompt:'Ես արևի տակ էի արևայրուք ընդունում։',solution:'Je bronzais au soleil.'},
+{direction:'hy-fr',prompt:'Մյուս տարի միասին գնանք Սևան։',solution:'L’année prochaine, allons ensemble à Sevan.'},
+{direction:'hy-fr',prompt:'Կղզու բարձունքներից դիտում էի տեսարանը։',solution:'Depuis les hauteurs de l’île, je contemplais le panorama.'},
+{direction:'hy-fr',prompt:'Ես լողանում էի և նավակով զբոսնում։',solution:'Je nageais et me promenais en barque.'}
+]},
+{id:'hy-les-43',sourceLessonNumber:43,level:'A1',title:'La lettre de Gohar',sourceTitle:'Գոհարի նամակը',subtitle:'Annoncer un déménagement et parler de ses projets',sourcePages:{dialogue:[412,413,414,415],grammar:[412,413,414],exercises:[414,415]},dialogue:[
+['','Այն, ինչի մասին երազում էի, վերջապես իրականանալու է։','Aïn, intchi masin yerazoum éi, vertchapbés irakananalou é','Ce dont je rêvais va enfin se réaliser.'],
+['','Չգիտեմ՝ կհավատա՞ս, թե ոչ, բայց շուտով Երևան եմ տեղափոխվելու։','Tchgitdém, kehavatás té votch, baïts choutdov Yérévan ém tdéghapokhvelou','Je ne sais pas si tu vas me croire, mais je vais bientôt déménager à Erevan !'],
+['','Սրանից մի քանի օր առաջ ինձ աշխատանք առաջարկեցին երևանյան մի ամսագրում։','Sranits mi qani or arratch indz achkhatdanq arratcharkétsin yérévanian mi amsagroum','Il y a quelques jours, on m’a proposé un emploi dans un magazine d’Erevan.'],
+['','Ես, իհարկե, անմիջապես համաձայնվեցի։','Yés, iharké, anmidjapbés hamadzaynvétsi','Bien sûr, j’ai immédiatement accepté.'],
+['','Սիրելի Լուսիկ, այնքան ուրախ եմ, որ շուտով տեսնելու եմ քեզ և մյուս հարազատներիս։','Siréli Lousik, aïnqan ourakh ém, vor choutdov tdésnélou ém kéz yév mious harazatnéris','Chère Lousik, je suis tellement heureuse de te revoir bientôt, ainsi que mes autres proches.'],
+['','Խոստովանում եմ, սակայն, որ դժվարությամբ եմ թողնելու Գյումրին, որն արդեն հարազատ է դարձել ինձ համար։','Khostdovanoum ém, sakayn, vor dejvaroutiamp ém toghnelou Gioumrin, vor artén harazat é dartsel indz hamar','J’avoue cependant que j’aurai du mal à quitter Gumri, qui m’est devenue très chère.'],
+['','Ափսոսանքով եմ բաժանվելու նաև իմ գյումրեցի բարեկամներից։','Apsosankov ém bajanvelou nayév im gioumrétsi barékamnérits','Je vais aussi me séparer avec regret de mes amis de Gumri.'],
+['','Բայց ես ինձ մխիթարում եմ ասելով, թե աշխատանքիս բերումով հաճախ առիթ կունենամ վերադառնալու այստեղ։','Baïts yés indz mekhitaroum ém asélov, té achkhatdangis béroumov hatjakh arrit kounénam véradarrnalou aïstégh','Mais je me console en me disant que, grâce à mon travail, j’aurai souvent l’occasion de revenir ici.'],
+['','Սիրելի Լուսիկ, հուսով եմ, որ դու լավ ես։','Siréli Lousik, housov ém, vor dou lav és','Chère Lousik, j’espère que tu vas bien.'],
+['','Մինչ հանդիպում Երևանում, քո Գոհար։','Mintchév handipoum Yérévanoum, qo Gohar','En attendant de nous retrouver à Erevan, ta Gohar.']
+],sourceNotes:[
+{number:1,text:'Երազել signifie « rêver ». Իրականանալ signifie « se réaliser » ; իրականանալու է exprime ici un événement futur.'},
+{number:2,text:'Տեղափոխվել signifie « déménager ». Տեղափոխվելու եմ exprime un projet ou une intention future.'},
+{number:3,text:'Աշխատանք առաջարկել signifie « proposer un emploi ». Համաձայնվել նշանակում է « accepter / être d’accord ».'},
+{number:4,text:'Խոստովանել signifie « avouer ». Դժվարությամբ signifie « avec difficulté » ; ափսոսանքով՝ « avec regret ».'},
+{number:5,text:'Բերումով signifie « grâce à / du fait de ». Առիթ ունենալ signifie « avoir l’occasion de ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Մենք կհանդիպենք Երևանում։',solution:'Nous nous retrouverons à Erevan.'},
+{direction:'hy-fr',prompt:'Հուսով եմ, որ դու լավ ես։',solution:'J’espère que tu vas bien.'},
+{direction:'hy-fr',prompt:'Ինձ աշխատանք առաջարկեցին Երևանում։',solution:'On m’a proposé un emploi à Erevan.'},
+{direction:'hy-fr',prompt:'Հաճախ առիթ կունենամ վերադառնալու։',solution:'J’aurai souvent l’occasion de revenir.'},
+{direction:'hy-fr',prompt:'Դժվարությամբ եմ բաժանվելու իմ բարեկամներից։',solution:'J’aurai du mal à me séparer de mes amis.'}
+]},
+{id:'hy-les-44',sourceLessonNumber:44,level:'A1',title:'Je te la présenterai',sourceTitle:'Ես քեզ նրա հետ կծանոթացնեմ',subtitle:'Présenter une amie et parler de ses qualités',sourcePages:{dialogue:[416,417,418],grammar:[416,417],exercises:[418]},dialogue:[
+['','Այսօր նամակ ստացա ընկերուհուցս։','Aïsor namak stdatsa enkérouhoutses','Aujourd’hui, j’ai reçu une lettre de mon amie.'],
+['','Նա գրում է, որ շուտով Երևան է տեղափոխվելու։','Na geroum é, vor choutdov Yérévan é tdéghapokhvelou','Elle m’écrit qu’elle va bientôt déménager à Erevan.'],
+['','Խոսքը Գյումրիի ընկերուհուդ մասին է։ Ի դեպ, ի՞նչ է նրա անուն-ազգանունը, ի՞նչ մասնագիտություն ունի։','Khosqe Gioumrii enkérouhoud masin é. I dépb, intch é nera anoun-azganoune? Intch masnagitdoutioun ouni','Tu parles de ton amie de Gumri ? Au fait, comment s’appelle-t-elle et quel métier fait-elle ?'],
+['','Ընկերուհուս անուն-ազգանունը Գոհար Սիմոնյան է, նա աշխատում է իբրև լրագրող և միաժամանակ գրքեր է գրում։','Enkérouhous anoun-azganoune Gohar Simonian é, na achkhatoum é ibrev leragrogh yév miajamanak kergér é geroum','Mon amie s’appelle Gohar Simonian ; elle est journaliste et écrit aussi des livres.'],
+['','Իսկապե՞ս։ Իսկ Գոհարը ամուսնացա՞ծ է, գեղեցի՞կ է, քանի՞ տարեկան է արդյոք։','Iskapés? Isk Gohare amousnatsatz é? Géghétsik é? Qani tdarékan é artiog','Vraiment ? Et Gohar est-elle mariée ? Est-elle jolie ? Quel âge a-t-elle ?'],
+['','Ա՜հ, գիտեի, որ նա քեզ կհետաքրքրեր, չէ՞ որ դու էլ գրող ես։','Ah, gitéi, vor na kéz kehétdaqrqrer, tché vor dou él gerogh és','Ah, je savais qu’elle t’intéresserait, n’es-tu pas écrivain toi aussi ?'],
+['','Գոհարը գեղեցիկ է, ամուսնացած չէ և ունի նույն տարիքը, ինչ որ ես։','Gohare géghétsik é, amousnatsatz tché yév ouni nouïn tdarike, intch vor yés','Gohar est jolie, elle n’est pas mariée et elle a le même âge que moi.'],
+['','Եթե ուզում ես, ես քեզ նրա հետ կծանոթացնեմ, երբ որ նա Երևան կտեղափոխվի։','Yété ouzoum és, yés kéz nera hétd ketzanotatsném, yérp vor na Yérévan ketdéghapokhvi','Si tu veux, je te la présenterai lorsqu’elle déménagera à Erevan.'],
+['','Դե, ի՞նչ ասեմ։ Եթե Գոհարը ոչ միայն գրքեր է գրում, այլ նաև երիտասարդ է ու սիրուն, ապա ինձ համար իսկապես շատ հաճելի կլինի ծանոթանալ նրա հետ։','Déh, intch asém? Yété Gohare votch miain kergér é geroum, ail nayév yéritdasart é ou siroun, apba indz hamar iskapbés chatd hatjéli kelini tzanotanal nera hétd','Eh bien, que dire ? Si Gohar écrit non seulement des livres, mais qu’en plus elle est jeune et jolie, je serai vraiment très heureux de faire sa connaissance.']
+],sourceNotes:[
+{number:1,text:'Ընկերուհի signifie « amie » au féminin. Ընկերուհուցս signifie « de la part de mon amie ».'},
+{number:2,text:'Իբրև signifie « en tant que ». Միաժամանակ signifie « en même temps ».'},
+{number:3,text:'Կծանոթացնեմ est une forme causative : « je te ferai faire connaissance avec elle / je te la présenterai ».'},
+{number:4,text:'Le conditionnel sert à exprimer une hypothèse : հաճելի կլինի (« ce serait agréable »).'}
+],exercises:[
+{direction:'hy-fr',prompt:'Գոհարը գրքեր է գրում։',solution:'Gohar écrit des livres.'},
+{direction:'hy-fr',prompt:'Նա երիտասարդ է և գեղեցիկ։',solution:'Elle est jeune et jolie.'},
+{direction:'hy-fr',prompt:'Չեմ թաքցնում, որ ինձ համար շատ հաճելի կլինի։',solution:'Je ne cache pas que ce sera très agréable pour moi.'},
+{direction:'hy-fr',prompt:'Ես քեզ նրա հետ կծանոթացնեմ։',solution:'Je te la présenterai.'},
+{direction:'hy-fr',prompt:'Նա շուտով Երևան է տեղափոխվելու։',solution:'Elle va bientôt déménager à Erevan.'}
+]}
 ];
