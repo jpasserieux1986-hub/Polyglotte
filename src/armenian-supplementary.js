@@ -425,10 +425,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դրամատունը փողոցի անկյունի շենքն է։',solution:'La banque est le bâtiment à l’angle de la rue.'},
 {direction:'hy-fr',prompt:'Դիմացի մեծ սև շենքը։',solution:'Le grand bâtiment noir d’en face.'},
 {direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'},
-{direction:'fr-hy',prompt:'Կարո՞ղ եք ինձ …։',translation:'Pouvez-vous me dire où se trouve la poste ?',solution:'Կարո՞ղ եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։'},
-{direction:'fr-hy',prompt:'Այս փողոցի … է։',translation:'C’est le grand bâtiment de cette rue.',solution:'Այս փողոցի մեծ շենքն է։'},
-{direction:'fr-hy',prompt:'…, որտե՞ղ է գտնվում փոստը։',translation:'Pardon, où se trouve la poste ?',solution:'Ներողություն, որտե՞ղ է գտնվում փոստը։'},
-{direction:'fr-hy',prompt:'Դիմացի …։',translation:'Sur le trottoir d’en face.',solution:'Դիմացի մայթին։'}
+
 ]},
 {id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[346]},dialogue:[
 ['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
