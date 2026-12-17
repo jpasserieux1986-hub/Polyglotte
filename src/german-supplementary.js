@@ -838,6 +838,31 @@ export const germanSupplementaryLessons = [
   sourceNotes:[],exercises:[]
  },
  {
+  id:'de-les-29-revision-dialogue',sourceLessonNumber:29,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Geburtstagsparty von Melanie',subtitle:'Faire connaissance lors d’une fête et parler de ses collègues',
+  sourcePages:{dialogue:[131]},
+  dialogue:[
+   ['','Guten Abend, ich bin Sonja, eine Freundin von Melanie.','','Bonsoir, je suis Sonja, une amie de Mélanie.'],
+   ['','Die Party ist super, finden Sie nicht?','','La soirée est super, vous ne trouvez pas ?'],
+   ['','Stimmt, aber was für eine Hitze!','','C’est vrai, mais quelle chaleur !'],
+   ['','Ach, ich glaube, es regnet bald.','','Hélas, je crois qu’il va bientôt pleuvoir.'],
+   ['','Möchten Sie etwas trinken?','','Vous voulez boire quelque chose ?'],
+   ['','Au ja, das ist eine gute Idee.','','Oh oui, c’est une bonne idée.'],
+   ['','Warten Sie, ich hole ein Glas Sekt für Sie.','','Attendez, je vais chercher un verre de vin mousseux pour vous.'],
+   ['','Ich komme gleich zurück.','','Je reviens tout de suite.'],
+   ['','Hallo, wo sind Sie? Hier ist Ihr Sekt!','','Coucou, où êtes-vous ? Voici votre vin mousseux !'],
+   ['','Vielen Dank. Sie trinken keinen?','','Merci beaucoup. Vous n’en prenez pas ?'],
+   ['','Nein, ich fahre, ich trinke Apfelsaft.','','Non, je conduis, je bois du jus de pomme.'],
+   ['','Sind Sie der Bruder von Melanie?','','Vous êtes le frère de Mélanie ?'],
+   ['','Nein, ich bin ihr Kollege, wir arbeiten zusammen.','','Non, je suis son collègue, nous travaillons ensemble.'],
+   ['','Ach, Sie sind das, jetzt verstehe ich.','','Ah, c’est vous, maintenant je comprends.'],
+   ['','Was verstehen Sie?','','Qu’est-ce que vous comprenez ?'],
+   ['','Melanie findet ihren Kollegen sehr nett.','','Mélanie trouve son collègue très sympa.'],
+   ['','Ach wirklich? Das ist lustig.','','Ah vraiment ? C’est drôle.'],
+   ['','Sie findet ihre Freundin auch prima …','','Elle trouve son amie aussi très chouette…']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
   id:'de-les-29',sourceLessonNumber:29,level:'A1',title:'On ne peut pas toujours avoir de la chance',sourceTitle:'Man kann nicht immer Glück haben',subtitle:'Tomber en panne et parler de la jauge à essence',
   sourcePages:{dialogue:[131,133,134],grammar:[133,134],exercises:[135,136]},
   dialogue:[
