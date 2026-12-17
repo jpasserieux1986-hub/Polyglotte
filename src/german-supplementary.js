@@ -1249,4 +1249,41 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Bringen Sie … … …! Ich … … .',translation:'Apportez encore une bière à mes amis ! C’est moi qui paie.',solution:'Bringen Sie meinen Freunden noch ein Bier! Ich zahle.'}
   ]
  }
+
+,
+ {
+  id:'de-les-41',sourceLessonNumber:41,level:'A1',title:'La ville de Dresde vaut le voyage',sourceTitle:'Die Stadt Dresden ist eine Reise wert',subtitle:'Demander conseil et découvrir une ville',
+  sourcePages:{dialogue:[191,192,193,194],grammar:[191,192,193,194],exercises:[193,194,195,196]},
+  dialogue:[
+   ['','Wir möchten Deutschland besser kennenlernen.','','Nous voudrions mieux connaître l’Allemagne.'],
+   ['','Wohin sollen wir fahren?','','Où devons-nous aller ?'],
+   ['','Kannst du uns einen Rat geben?','','Peux-tu nous donner un conseil ?'],
+   ['','Sicher! Ihr müsst unbedingt nach Dresden fahren.','','Certainement ! Il faut absolument que vous alliez à Dresde.'],
+   ['','Wo liegt das denn?','','Ça se trouve où donc ?'],
+   ['','Im Osten. Dresden ist die Hauptstadt von Sachsen.','','À l’est. Dresde est la capitale de la Saxe.'],
+   ['','Und was gibt es dort zu sehen?','','Et qu’y a-t-il à voir là-bas ?'],
+   ['','Viel. Es ist eine alte Barockstadt mit langer Geschichte.','','Beaucoup de choses. C’est une vieille ville baroque avec une longue histoire.'],
+   ['','Ich schwöre euch, die Reise lohnt sich.','','Je vous jure, le voyage en vaut la peine.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Wert sein signifie « valoir » : Die Reise ist eine Reise wert (« Le voyage vaut le déplacement »). L’expression Die Reise lohnt sich signifie « le voyage en vaut la peine ».'},
+   {number:2,text:'Der Rat signifie « le conseil ». Einen Rat geben (« donner un conseil ») se construit avec l’accusatif pour le conseil et le datif pour la personne : Ich gebe euch einen Rat (« Je vous donne un conseil »).'},
+   {number:3,text:'Im est la contraction de in + dem. Pour situer un lieu dans une région, on emploie le datif : im Osten (« à l’est »), im Westen (« à l’ouest »).'},
+   {number:4,text:'Wohin demande une destination (« où va-t-on ? ») ; wo demande un lieu où l’on se trouve (« où est-ce ? »). Wohin fahren Sie? (« Où allez-vous ? ») ; Wo liegt Dresden? (« Où se trouve Dresde ? »).'},
+   {number:5,text:'Liegen signifie « se trouver, être situé ». Dresden liegt im Osten von Deutschland (« Dresde se trouve à l’est de l’Allemagne »).'},
+   {number:6,text:'Sich lohnen signifie « en valoir la peine » : Die Reise lohnt sich (« Le voyage en vaut la peine »). Le verbe est pronominal.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Ich möchte München besser kennenlernen.',solution:'Je voudrais mieux connaître Munich.'},
+   {direction:'de-fr',prompt:'Du musst unbedingt in den Englischen Garten gehen.',solution:'Tu dois absolument aller au jardin anglais.'},
+   {direction:'de-fr',prompt:'Wo liegt Sachsen? — Im Osten von Deutschland.',solution:'Où se trouve la Saxe ? — À l’est de l’Allemagne.'},
+   {direction:'de-fr',prompt:'Ich gebe euch einen Rat, erzählt mir keine Geschichten!',solution:'Je vous donne un conseil, ne me racontez pas d’histoires !'},
+   {direction:'de-fr',prompt:'Was gibt es denn hier zu sehen?',solution:'Qu’y a-t-il donc à voir ici ?'},
+   {direction:'fr-de',prompt:'… … ein gutes Restaurant, können … …?',translation:'Nous cherchons un bon restaurant, pouvez-vous nous donner un conseil ?',solution:'Wir suchen ein gutes Restaurant, können Sie uns einen Rat geben?'},
+   {direction:'fr-de',prompt:'Das … … nicht, … … … zu sehen.',translation:'Ça ne vaut pas la peine, il n’y a rien à voir.',solution:'Das lohnt sich nicht, es gibt nichts zu sehen.'},
+   {direction:'fr-de',prompt:'… fahren Sie? Nach Dresden? … liegt … denn?',translation:'Où allez-vous ? À Dresde ? Ça se trouve où ?',solution:'Wohin fahren Sie? Nach Dresden? Wo liegt das denn?'},
+   {direction:'fr-de',prompt:'… … von Deutschland, das ist … … von Sachsen.',translation:'À l’est de l’Allemagne, c’est la capitale de la Saxe.',solution:'Im Osten von Deutschland, das ist die Hauptstadt von Sachsen.'},
+   {direction:'fr-de',prompt:'Warum … du …? Das ist … … .',translation:'Pourquoi l’as-tu acheté ? Ça ne vaut rien.',solution:'Warum hast du es gekauft? Das ist nichts wert.'}
+  ]
+ }
 ];
