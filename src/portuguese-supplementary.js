@@ -1308,4 +1308,33 @@ exercises:[
   {direction:'pt-fr',prompt:'Os teus textos têm muitas palavras difíceis.',solution:'Tes textes contiennent beaucoup de mots difficiles.'}
  ]
 }
+
+,
+{
+ id:'pt-les-44',sourceLessonNumber:44,level:'A1',title:'Qui est ce garçon ?',sourceTitle:'Quem é aquele rapaz?',subtitle:'Décrire une personne et exprimer son intérêt',
+ sourcePages:{dialogue:[187,188,189],grammar:[189],exercises:[189]},
+ dialogue:[
+  ['','Aquele rapaz é muito giro!','','Ce garçon est vraiment beau !'],
+  ['','Qual rapaz?','','Quel garçon ?'],
+  ['','Aquele de pelo moreno, cabelo castanho ondulado, olhos verdes, nariz e lábios bem desenhados… Quem será ele?','','Celui qui a le teint mat, les cheveux châtains ondulés, les yeux verts, le nez et les lèvres bien dessinés… Qui peut-il bien être ?'],
+  ['','Por essa descrição, vejo que estás mesmo interessada em saber quem é!','','À cette description, je vois que tu es vraiment intéressée de savoir qui il est !'],
+  ['','Mas ainda não compreendi de quem estás a falar.','','Mais je n’ai toujours pas compris de qui tu parles.'],
+  ['','Falo do rapaz que está no hall de entrada, ao lado da Francisca, de fato preto e gravata verde.','','Je parle du garçon qui est dans le hall d’entrée, à côté de Francisca, en costume noir et cravate verte.'],
+  ['','Será possível conhecê-lo?','','Serait-il possible de faire sa connaissance ?'],
+  ['','Rapariga, tem juízo! Não sonhes com coisas impossíveis. É o namorado da chefe.','','Ma fille, sois raisonnable ! Ne rêve pas de choses impossibles. C’est le petit ami de la patronne.'],
+  ['','Ah, afinal não é assim tão giro, é até mesmo um pouco feio.','','Ah, finalement, il n’est pas si beau que ça, il est même un peu laid.'],
+  ['','Até me fazes rir!','','Tu me fais rire !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Seria est le conditionnel du verbe ser (« être »), à la première ou à la troisième personne du singulier selon le sujet. Il permet ici de formuler une question polie ou hypothétique : Seria possível…? (« Serait-il possible… ? »).'},
+  {number:2,text:'Afinal signifie « finalement, en fait ». Até mesmo renforce une affirmation : até mesmo um pouco feio (« même un peu laid »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Pergunto-me quem serão aqueles funcionários.',solution:'Je me demande qui peuvent bien être ces employés.'},
+  {direction:'pt-fr',prompt:'O nosso primo tem pelo moreno e cabelos castanhos.',solution:'Notre cousin a le teint mat et les cheveux châtains.'},
+  {direction:'pt-fr',prompt:'Estou muito interessada nesse museu.',solution:'Je suis très intéressée par ce musée.'},
+  {direction:'pt-fr',prompt:'Vais comprar um vestido verde?',solution:'Vas-tu acheter une robe verte ?'},
+  {direction:'pt-fr',prompt:'O rapaz que está à entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'}
+ ]
+}
 ];
