@@ -508,4 +508,65 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'… … περιμένει στο μπαρ.',translation:'Quelqu’un attend au bar.',solution:'Κάποιος σε περιμένει στο μπαρ.'}
   ]
  }
+
+,
+ {
+  id:'el-les-23',sourceLessonNumber:23,level:'A1',title:'Le bateau et l’autocar',sourceTitle:'Το πλοίο και το λεωφορείο',subtitle:'Voyager jusqu’au village en bateau puis en bus',
+  sourcePages:{dialogue:[77,78],grammar:[77,78],exercises:[77,78]},
+  dialogue:[
+   ['','Ο Νίκος πηγαίνει στο χωριό κάθε εποχή,','O Níkos piyéni sto chorió káthe epოხí,','Nikos va au village à chaque saison,'],
+   ['','δηλαδή κάθε τρεις μήνες.','diladhí káthe tris mínes.','c’est-à-dire tous les trois mois.'],
+   ['','Παίρνει το πλοίο από τον Πειραιά,','Pérni to plío apó ton Pireá,','Il prend le bateau depuis le Pirée,'],
+   ['','συνήθως ταξιδεύει με ένα εισιτήριο οικονομικής θέσης.','siníthos taxidhévi me éna isit írio ikonomikís thésis.','habituellement, il voyage avec un billet de classe économique.'],
+   ['','Δεν έχει αυτοκίνητο και όταν φθάνει στο λιμάνι της Καλόνησου, παίρνει το λεωφορείο','Dhen échi aftokínito ke ótan ftháni sto limáni tis Kalónisou, pérni to leoforío','Il n’a pas de voiture et, quand il arrive au port de Kalonissos, il prend l’autocar'],
+   ['','και φτάνει στο χωριό, μετά από μισή ώρα περίπου.','ke ft áni sto chorió, metá apó misí óra perípou.','et arrive au village environ une demi-heure plus tard.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Τρεις (« trois ») s’emploie avec les noms masculins et féminins ; τρία avec les noms neutres : τρεις μήνες (« trois mois »), τρία παιδιά (« trois enfants »).'},
+   {number:2,text:'Παίρνω signifie « prendre », mais peut aussi vouloir dire « prendre un moyen de transport » : παίρνω το πλοίο (« je prends le bateau »), παίρνω το λεωφορείο (« je prends le bus »).'},
+   {number:3,text:'Συνήθως signifie « habituellement, généralement ». C’est un adverbe qui exprime la fréquence.'},
+   {number:4,text:'Φθάνω signifie « arriver ». Au présent : φθάνω, φθάνεις, φθάνει, φθάνουμε, φθάνετε, φθάνουν. On rencontre aussi la variante φτάνω.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Θα πηγαίνεις στο χωριό κάθε μήνα;',solution:'Iras-tu au village chaque mois ?'},
+   {direction:'el-fr',prompt:'Ναι, κάθε δύο μήνες.',solution:'Oui, tous les deux mois.'},
+   {direction:'el-fr',prompt:'Τον παίρνεις;',solution:'Tu le prends ?'},
+   {direction:'el-fr',prompt:'Μ’ αρέσουν πολύ οι τουρίστες.',solution:'J’aime beaucoup les touristes.'},
+   {direction:'el-fr',prompt:'Δεν παίρνω το ταξί, είναι πολύ ακριβό.',solution:'Je ne prends pas le taxi, il est très cher.'},
+   {direction:'fr-el',prompt:'Τα πλοία … στα … κάθε … .',translation:'Les bateaux vont dans les îles chaque jour.',solution:'Τα πλοία πηγαίνουν στα νησιά κάθε μέρα.'},
+   {direction:'fr-el',prompt:'… το λεωφορείο … … είναι πολύ … .',translation:'Je prends l’autocar parce qu’il est très bon marché.',solution:'Παίρνω το λεωφορείο γιατί είναι πολύ φθηνό.'},
+   {direction:'fr-el',prompt:'… κάνει …;',translation:'Combien cela coûte-t-il à peu près ?',solution:'Πόσο κάνει περίπου;'},
+   {direction:'fr-el',prompt:'… … πω κάτι.',translation:'Je vais te dire quelque chose.',solution:'Θα σου πω κάτι.'},
+   {direction:'fr-el',prompt:'Τι ώρα … στο λιμάνι;',translation:'À quelle heure arrivons-nous au port ?',solution:'Τι ώρα φθάνουμε στο λιμάνι;'}
+  ]
+ },
+ {
+  id:'el-les-24',sourceLessonNumber:24,level:'A1',title:'Le soir',sourceTitle:'Το βράδυ',subtitle:'Décrire la nuit et les lumières sur la mer',
+  sourcePages:{dialogue:[79,80,81,82],grammar:[79,80,81,82],exercises:[81,82]},
+  dialogue:[
+   ['','Το βράδυ κάνει δροσιά.','To vrádhi káni dhrosiá.','Le soir, il fait frais.'],
+   ['','Τα άστρα λάμπουν στον ουρανό.','Ta ástra láboun ston ouranó.','Les étoiles brillent dans le ciel.'],
+   ['','Νυχτώνει κι οι παραλίες δεν φαίνονται πια από μακριά.','Nichtóni ki i paralíes dhen fé n onde pia apó makriá.','Il fait nuit et les côtes ne se voient plus de loin.'],
+   ['','Μόνο στο σκοτάδι αστράφτουν τα φώτα των κοντινών πόλεων και χωριών','Móno sto skotá dhi astráftoun ta fóta ton kondhinón póleon ke chorión','Seules dans l’obscurité scintillent les lumières des villes et villages proches'],
+   ['','και τα φώτα των άλλων πλοίων.','ke ta fóta ton állon plíon.','et les lumières des autres bateaux.'],
+   ['','Οι νέοι κοιτάζουν προς τα κάτω τη μαύρη θάλασσα και τις άσπρες κορυφές των κυμάτων.','I néi kitázoun pros ta káto ti mávri thálassa ke tis ás pres korifés ton kimáton.','Les jeunes regardent en bas la mer noire et les crêtes blanches des vagues.'],
+   ['','Αύριο θα είναι στην Καλόνησο.','Ávrio tha íne stin Kalóniso.','Demain, ils seront à Kalonissos.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Το βράδυ signifie « le soir, la soirée ». Βράδυ est neutre ; son pluriel est βράδια : τα βράδια (« les soirs »).'},
+   {number:2,text:'Κάνει δροσιά signifie « il fait frais ». Δροσιά désigne la fraîcheur de l’air.'},
+   {number:3,text:'Το άστρο (« l’étoile ») forme le pluriel τα άστρα. Λάμπω signifie « briller » ; au pluriel : λάμπουν (« elles brillent »).'},
+   {number:4,text:'Νυχτώνει signifie « la nuit tombe, il fait nuit ». Φαίνονται (« ils/elles apparaissent, sont visibles ») est une forme de la voix médio-passive du verbe φαίνομαι.'},
+   {number:5,text:'Κοιτάζω signifie « regarder ». Η κορυφή (« le sommet, la crête ») et το κύμα (« la vague ») sont des noms neutres ou féminins ; le pluriel de κύμα est κύματα.'},
+   {number:6,text:'Αύριο signifie « demain ». Le futur se forme avec θα suivi du verbe : θα είναι (« ils seront »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ποια είναι η πιο κοντινή πόλη;',solution:'Quelle est la ville la plus proche ?'},
+   {direction:'el-fr',prompt:'Πώς περνάτε τις ώρες σας;',solution:'Comment passez-vous vos heures ?'},
+   {direction:'el-fr',prompt:'Βγαίνεις έξω;',solution:'Sors-tu ?'},
+   {direction:'el-fr',prompt:'Τα φώτα των πόλεων φαίνονται από μακριά.',solution:'Les lumières des villes sont visibles de loin.'},
+   {direction:'el-fr',prompt:'Οι νέοι κοιτάζουν τη θάλασσα.',solution:'Les jeunes regardent la mer.'},
+   {direction:'el-fr',prompt:'Αύριο θα είναι στην Καλόνησο.',solution:'Demain, ils seront à Kalonissos.'}
+  ]
+ }
 ];
