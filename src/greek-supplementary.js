@@ -1274,7 +1274,13 @@ export const greekSupplementaryLessons = [
   id:'el-les-46',sourceLessonNumber:46,level:'A1',title:'Les étudiants et les réseaux sociaux',sourceTitle:'Οι φοιτητές και τα κοινωνικά δίκτυα',subtitle:'Parler des études à l’étranger et de la colocation',
   sourcePages:{dialogue:[169,170,171,172],grammar:[169,170,171,172],exercises:[171,172]},
   dialogue:[
-   ['','Ο Νίκος σπουδάζει Νομικά στην Αθήνα αλλά του χρόνου θα σπουδάσει στο εξωτερικό.','O Níkos spoudházi Nomiká stin Athína allá tou chrónou tha spoudhásei sto exoterikó.','Nikos étudie le droit à Athènes, mais l’année prochaine il étudiera à l’étranger.'],
+   ['','Ο Νίκος σπουδάζει Νομικά στην Αθήνα αλλά του χρόνου θα σπουδάσει στο εξωτερικό.','O Níkos spoudházi Nomiká stin Athína allá tou chrónou tha spoudhásei sto exoterikó.','Nikos étudie le droit à Athènes, mais l’année prochaine il étudiera à l’étranger.',
+   {direction:'el-fr',prompt:'Ένας χρόνος περνάει τόσο γρήγορα.',solution:'Une année passe si vite.'},
+   {direction:'el-fr',prompt:'Μοιραζόμαστε το ίδιο διαμέρισμα.',solution:'Nous partageons le même appartement.'},
+   {direction:'el-fr',prompt:'Δηλαδή, μένετε μαζί;',solution:'C’est-à-dire, vous habitez ensemble ?'},
+   {direction:'el-fr',prompt:'Πόσος χρόνος μας μένει;',solution:'Combien de temps nous reste-t-il ?'},
+   {direction:'el-fr',prompt:'Μου αρέσουν τα νομικά.',solution:'J’aime les études de droit.'}
+ ],
    ['','Συμμετέχει στο πρόγραμμα ανταλλαγής φοιτητών Εράσμους και θα πάει στη Λυών.','Simmetéchi sto prógramma andallaghís fititón Érasmous ke tha pái sti Lión.','Il participe au programme d’échange Erasmus et ira à Lyon.'],
    ['','Εκεί θα συγκατοικήσει με τον ξάδελφό του, που σπουδάζει ήδη στη Λυών εδώ και δύο χρόνια.','Ekí tha singatik ísi me ton xádhel fó tou, pou spoudházi ídhi sti Lión edhó ke dhío chrónia.','Là, il habitera en colocation avec son cousin, qui étudie déjà à Lyon depuis deux ans.'],
    ['','Αφού δεν έχουν πολλά λεφτά, μερικοί φοιτητές μοιράζονται ένα διαμέρισμα κατά τη διάρκεια των σπουδών τους.','Afoú dhen échoun pollá leftá, merikí fitités mirázonde éna dhiamérisma katá ti dhiárkia ton spoudhón tous.','Puisqu’ils n’ont pas beaucoup d’argent, certains étudiants partagent un appartement pendant leurs études.'],
@@ -1339,6 +1345,109 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'… το ταξίδι.',translation:'J’ai pris plaisir à faire ce voyage.',solution:'Ευχαριστήθηκα το ταξίδι.'},
    {direction:'fr-el',prompt:'Στην Ελλάδα οι ελιές δίνουν … … .',translation:'En Grèce, les oliviers donnent une bonne huile.',solution:'Στην Ελλάδα οι ελιές δίνουν καλό λάδι.'},
    {direction:'fr-el',prompt:'Πρέπει να έχεις … με τα παιδιά.',translation:'Tu dois avoir de la patience avec les enfants.',solution:'Πρέπει να έχεις υπομονή με τα παιδιά.'}
+  ]
+ }
+
+,
+ {
+  id:'el-les-48',sourceLessonNumber:48,level:'A1',title:'Le père Jean, le potier (chanson)',sourceTitle:'Ο μπάρμπα-Γιάννης ο Κανατάς',subtitle:'Chanson traditionnelle autour du potier et de ses cruches',
+  sourcePages:{dialogue:[177,178,179,180]},dialogue:[
+   ['','Μπάρμπα-Γιάννη με τις στάμνες','Bárba-Yánni me tis stámnes','Père Jean, avec tes cruches']
+  ],
+  sourceNotes:[
+   {number:1,text:'Cette leçon présente une chanson traditionnelle consacrée à Barba-Giannis, un potier ambulant reconnaissable à ses cruches et à ses pots. Le texte complet de la chanson n’est pas reproduit ici ; le court extrait conserve le titre et le thème de la leçon.'},
+   {number:2,text:'Η στάμνα désigne une cruche en terre cuite ; το σταμνάκι est son diminutif. Ο κανατάς est le potier ou le marchand de cruches.'},
+   {number:3,text:'Να χαρείς est une forme de subjonctif aoriste de χαίρομαι (« se réjouir »). Χαίρε! est une formule de salutation (« salut ! »).'},
+   {number:4,text:'Φορείς est une forme de φορώ (« porter, avoir sur soi »). Le verbe suit généralement le modèle de la deuxième conjugaison.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Αυτός ο υπάλληλος είναι τελειομανής στη δουλειά.',solution:'Cet employé est perfectionniste dans son travail.'},
+   {direction:'el-fr',prompt:'Χαίρομαι πολύ που σας συναντώ.',solution:'Je suis très heureux de vous rencontrer.'},
+   {direction:'el-fr',prompt:'Κυρίες και κύριοι, καλώς ήρθατε!',solution:'Mesdames et messieurs, bienvenue !'},
+   {direction:'el-fr',prompt:'Έχουμε μια πολύ ωραία ελληνική ταινία για τον…',solution:'Nous avons un très bon film grec sur…'},
+   {direction:'el-fr',prompt:'Έχω πολύ δουλειά αυτή τη στιγμή και πρέπει να φύγω νωρίτερα από το σπίτι.',solution:'J’ai beaucoup de travail en ce moment et je dois partir de la maison plus tôt.'},
+   {direction:'fr-el',prompt:'Κάποιος σε περιμένει … .',translation:'Quelqu’un t’attend dehors.',solution:'Κάποιος σε περιμένει έξω.'},
+   {direction:'fr-el',prompt:'… ακούς τι σου λένε!',translation:'N’écoute pas ce qu’ils te disent !',solution:'Μην ακούς τι σου λένε!'},
+   {direction:'fr-el',prompt:'Πρόσεχε, … μου!',translation:'Attention, ma petite dame !',solution:'Πρόσεχε, κυρά μου!'}
+  ]
+ },
+ {
+  id:'el-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Déclinaisons et conjugaison des verbes au passé',
+  sourcePages:{grammar:[181,182,183,184,185,186,187,188]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les déclinaisons grecques peuvent conserver le même nombre de syllabes ou en ajouter une au génitif et au pluriel. Il faut distinguer les noms qui gardent leur accent sur la même syllabe de ceux dont l’accent se déplace.'},
+   {number:2,text:'Les noms masculins, féminins et neutres suivent plusieurs modèles de déclinaison. Les noms en -ας, -ης, -ος, -α, -η, -ο ou -μα ont des terminaisons propres ; l’article permet d’identifier le genre et le cas.'},
+   {number:3,text:'Le grec moderne distingue l’imparfait (action passée continue, habituelle ou en cours) et l’aoriste (action passée envisagée globalement ou ponctuellement). L’imparfait correspond souvent à « je faisais », l’aoriste à « je fis / j’ai fait ».'},
+   {number:4,text:'Les verbes de type 1 forment généralement leur imparfait avec un augment et des terminaisons spécifiques. L’aoriste sigmatique se forme souvent avec -σα : γράφω → έγραψα, αγγίζω → άγγιξα.'},
+   {number:5,text:'Les verbes de type 2 en -ώ ont des formes particulières à l’imparfait et à l’aoriste. Exemples : ρωτάω/ρωτώ → ρωτούσα (imparfait), ρώτησα (aoriste) ; φορώ → φορούσα, φόρεσα ; περνώ → περνούσα, πέρασα.'},
+   {number:6,text:'Les auxiliaires είμαι et έχω ont un imparfait irrégulier : ήμουν (« j’étais ») et είχα (« j’avais »). Ces formes sont très fréquentes dans les récits au passé.'},
+   {number:7,text:'De nombreux verbes ont un aoriste asigmatique ou irrégulier : έρχομαι → ήρθα, λέω → είπα, βλέπω → είδα, τρώω → έφαγα, καταλαβαίνω → κατάλαβα, πηγαίνω/πάω → πήγα, δίνω → έδωσα, φεύγω → έφυγα, βρίσκω → βρήκα, μπαίνω → μπήκα, βγαίνω → βγήκα, βάζω → έβαλα, αφήνω → άφησα, κλείνω → έκλεισα.'},
+   {number:8,text:'Pour maîtriser le passé, il faut apprendre ensemble le présent, l’imparfait et l’aoriste de chaque verbe, en repérant les changements de radical et les augmentations.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'el-les-49-revision-dialogue',sourceLessonNumber:49,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Retrouver des amis sur la place pour prendre un ouzo',
+  sourcePages:{dialogue:[187,188]},dialogue:[
+   ['','Είναι ώρα για ουζάκι, έτσι δεν είναι;','Íne óra ya ouzáki, étsi dhen íne?','C’est l’heure de l’ouzo, n’est-ce pas ?'],
+   ['','Ναι. Άντε, πάμε κάτω στην πλατεία!','Ne. Ánde, páme káto stin platía!','Oui. Allez, descendons sur la place !'],
+   ['','Ναι, καλά. Πάρε λοιπόν τον Γιάννη και τον Νίκο τηλέφωνο και πες τους ότι τους περιμένουμε κάτω στην πλατεία.','Ne, kalá. P áre lipón ton Yánni ke ton Níko tiléfono ke pes tous óti tous periménoume káto stin platía.','Très bien. Appelle donc Yannis et Nikos et dis-leur que nous les attendons en bas sur la place.'],
+   ['','Πω πω. Κοίτα την αυλή!','Po po. Kíta tin avlí!','Oh là là ! Regarde la terrasse !'],
+   ['','Είναι ήδη γεμάτη κόσμο!','Íne ídhi yemáti kósmo!','Elle est déjà bondée !'],
+   ['','Εκεί έχει μήπως κάποιο τραπεζάκι…','Ekí échi mípos ká pio trapezáki…','Là, il y a peut-être une petite table…'],
+   ['','Είναι ελεύθερο το τραπεζάκι;','Íne eléfthero to trapezáki?','La petite table est-elle libre ?'],
+   ['','Ναι. Ορίστε, τι θα πάρετε;','Ne. Oríste, ti tha párete?','Oui. Voilà, que prendrez-vous ?'],
+   ['','Εγώ θα ήθελα καραφάκι.','Egó tha íthela karafáki.','Je voudrais une petite carafe.'],
+   ['','Κι εγώ, ουζάκι, παρακαλώ.','Ki egó, ouzáki, parakaló.','Et moi, un ouzo, s’il vous plaît.'],
+   ['','Θα φάτε κάτι;','Tha fáte káti?','Vous mangerez quelque chose ?'],
+   ['','Όχι τώρα, περιμένουμε φίλους.','Óchi tóra, periménoume fí lous.','Pas maintenant, nous attendons des amis.'],
+   ['','Αλλά βάλε μας ελιές και λίγη φέτα πριν αρχίσουμε, παρακαλώ.','Allá vále mas eliés ke líghi féta prin archísoume, parakaló.','Mais apporte-nous des olives et un peu de feta avant que nous commencions, s’il te plaît.'],
+   ['','Εντάξει.','Endáxi.','Entendu.']
+  ],
+  sourceNotes:[],exercises:[
+   {direction:'fr-el',prompt:'Φεύγω, θα φύγω, θα φύγεις, θα φύγει, θα φύγουμε, θα φύγετε, θα φύγουν.',translation:'Je pars, je partirai, tu partiras, il/elle partira, nous partirons, vous partirez, ils/elles partiront.',solution:'Φεύγω, θα φύγω, θα φύγεις, θα φύγει, θα φύγουμε, θα φύγετε, θα φύγουν.'},
+   {direction:'fr-el',prompt:'Κάποιος περνάει, κάποιος περνούσε, κάποιος πέρασε.',translation:'Quelqu’un passe, quelqu’un passait, quelqu’un est passé.',solution:'Κάποιος περνάει, κάποιος περνούσε, κάποιος πέρασε.'},
+   {direction:'fr-el',prompt:'Παίρνω κάτι, έπαιρνα κάτι, πήρα κάτι.',translation:'Je prends quelque chose, je prenais quelque chose, j’ai pris quelque chose.',solution:'Παίρνω κάτι, έπαιρνα κάτι, πήρα κάτι.'},
+   {direction:'fr-el',prompt:'Βρίσκω κάτι, βρίσκουμε κάτι.',translation:'Je trouve quelque chose, nous trouvons quelque chose.',solution:'Βρίσκω κάτι, βρίσκουμε κάτι.'},
+   {direction:'fr-el',prompt:'Βρίσκω κάτι, βρήκαμε κάτι.',translation:'Je trouve quelque chose, nous avons trouvé quelque chose.',solution:'Βρίσκω κάτι, βρήκαμε κάτι.'},
+   {direction:'fr-el',prompt:'Βρίσκομαι εκεί, βρίσκεται εκεί, βρίσκονται εκεί.',translation:'Je me trouve là, il/elle se trouve là, ils/elles se trouvent là.',solution:'Βρίσκομαι εκεί, βρίσκεται εκεί, βρίσκονται εκεί.'},
+   {direction:'fr-el',prompt:'Βρίσκομαι εδώ, βρισκόταν εδώ.',translation:'Je me trouve ici, il/elle se trouvait ici.',solution:'Βρίσκομαι εδώ, βρισκόταν εδώ.'}
+  ]
+ },
+ {
+  id:'el-les-50',sourceLessonNumber:50,level:'A1',title:'Le savoureux repas de la grand-mère',sourceTitle:'Το νόστιμο φαγητό της γιαγιάς',subtitle:'Préparer la table et servir un repas traditionnel',
+  sourcePages:{dialogue:[189,190,191,192],grammar:[189,190,191,192],exercises:[191,192]},
+  dialogue:[
+   ['','Δεν πεινάτε παιδιά;','Dhen pináte pedhiá?','Vous n’avez pas faim, les enfants ?'],
+   ['','Ναι, πεινάμε.','Ne, pináme.','Si, nous avons faim.'],
+   ['','Από τη στιγμή που έμαθα ότι θα έρθετε, σκέφτηκα να ετοιμάσω μια σπανακόπιτα.','Apó ti stighmí pou ématha óti tha érthete, skéftika na etimáso mia spanakópita.','Dès que j’ai appris que vous viendriez, j’ai pensé préparer une tourte aux épinards.'],
+   ['','Καλά έκανες γιαγιά, αφού μ’ αρέσει πολύ.','Kalá ékanes yayiá, afoú m’ arési polí.','Tu as bien fait, grand-mère, puisque j’aime beaucoup ça.'],
+   ['','Άντε, στρώστε το τραπέζι!','Ánde, str óste to trapézi!','Allez, mettez la table !'],
+   ['','Τα παιδιά σηκώνονται.','Ta pedhiá sikónonde.','Les enfants se lèvent.'],
+   ['','Πάνε στην κουζίνα να φέρουν τα πιάτα, μαχαιροπίρουνα και τα ποτήρια.','Páne stin kouzína na fér oun ta piáta, macheropírouna ke ta potíria.','Ils vont à la cuisine chercher les assiettes, les couverts et les verres.'],
+   ['','Η γιαγιά πάει και φέρνει πετσέτες από την ντουλάπα.','I yayiá pái ke férni petsétes apó tin ndoulápa.','La grand-mère va chercher des serviettes dans l’armoire.'],
+   ['','Κι ο παππούς φέρνει το σταμνί με το νερό κι ένα μπουκάλι κρασί.','Ki o papoús férni to stamn í me to neró ki éna boukáli krasí.','Et le grand-père apporte la cruche d’eau et une bouteille de vin.'],
+   ['','Η ρετσίνα που συνοδεύει συνήθως το φαγητό είναι ένα παραδοσιακό ελληνικό άσπρο κρασί.','I retsína pou sinodhévi siníthos to fagitó íne éna paradhosiakó ellinikó áspro krasí.','La retsina qui accompagne habituellement le repas est un vin blanc grec traditionnel.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Έμαθα est l’aoriste de μαθαίνω (« apprendre, découvrir »). Σκέφτηκα est l’aoriste de σκέφτομαι (« penser »).'},
+   {number:2,text:'Η σπανακόπιτα est une tourte grecque aux épinards. Le mot est composé de σπανάκι (« épinards ») et πίτα (« tourte, tarte »).'},
+   {number:3,text:'Στρώνω το τραπέζι signifie « mettre la table ». L’impératif pluriel est στρώστε : Άντε, στρώστε το τραπέζι!'},
+   {number:4,text:'Σηκώνομαι signifie « se lever ». Σηκώνονται est la troisième personne du pluriel au présent de la voix médio-passive.'},
+   {number:5,text:'Τα μαχαιροπίρουνα désigne les couverts (couteaux et fourchettes). Le mot est composé de μαχαίρι (« couteau ») et πιρούνι (« fourchette »).'},
+   {number:6,text:'Φέρνω signifie « apporter ». Le grand-père apporte la cruche d’eau : φέρνει το σταμνί με το νερό.'},
+   {number:7,text:'Το σταμνί est une cruche ou un grand récipient en terre cuite. Η ρετσίνα est un vin grec traditionnel aromatisé à la résine.'},
+   {number:8,text:'Συνήθως signifie « habituellement ». Παραδοσιακός, παραδοσιακή, παραδοσιακό signifie « traditionnel ».'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Τι λες; Θα γυρίσουμε με τα πόδια;',solution:'Qu’en penses-tu ? Nous rentrerons à pied ?'},
+   {direction:'el-fr',prompt:'Μπορείς σε παρακαλώ να στρώσεις το τραπέζι;',solution:'Peux-tu s’il te plaît mettre la table ?'},
+   {direction:'el-fr',prompt:'Πήρα ταξί για να με πάει στο σταθμό.',solution:'J’ai pris un taxi pour qu’il me conduise à la gare.'},
+   {direction:'el-fr',prompt:'Ποιος σε συνοδεύει όταν βγαίνεις αργά το βράδυ;',solution:'Qui t’accompagne quand tu sors tard le soir ?'},
+   {direction:'el-fr',prompt:'Το καλοκαίρι συνήθως δεν ανάβουν φωτιά, μόνο κατά τους κρύους μήνες του χρόνου.',solution:'En été, ils ne font généralement pas de feu, seulement pendant les mois froids de l’année.'},
+   {direction:'fr-el',prompt:'Ποιους καφέδες … πιο πολύ;',translation:'Quels cafés préfères-tu ?',solution:'Ποιους καφέδες προτιμάς πιο πολύ;'},
+   {direction:'fr-el',prompt:'… … στο σπιτάκι.',translation:'Je suis entré dans la maisonnette.',solution:'Μπήκα μέσα στο σπιτάκι.'},
+   {direction:'fr-el',prompt:'Πώς μπορεί να κοιμάται … τόσο λίγο;',translation:'Comment peut-il dormir si peu ?',solution:'Πώς μπορεί να κοιμάται τόσο λίγο;'}
   ]
  }
 ];
