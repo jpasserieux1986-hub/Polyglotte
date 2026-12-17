@@ -1098,14 +1098,14 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Ստիպված կլինեինք est une forme conditionnelle : « nous aurions été obligés ».'},
 {number:4,text:'Մի-մի exprime une distribution : մի-մի բաժակ (« un verre chacun »).'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Կարող եք մեզ հասցնել կայարան։',solution:'Pouvez-vous nous conduire à la gare ?'},
-{direction:'hy-fr',prompt:'Ձեր բախտից այսօր երթևեկությունը թեթև է։',solution:'Par chance, aujourd’hui la circulation est fluide.'},
-{direction:'hy-fr',prompt:'Մենք գնացքից ուշանում ենք։',solution:'Nous allons manquer le train.'},
-{direction:'hy-fr',prompt:'Պայուսակիս մեջ են անձնագիրս և տոմսս։',solution:'Mon passeport et mon billet sont dans mon sac.'},
-{direction:'hy-fr',prompt:'Եթե ոչ, ստիպված կլինեինք գնել։',solution:'Sinon, nous aurions été obligés d’acheter.'},
+{direction:'hy-fr',prompt:'Կարող ենք դիմացի սրճարանում գարեջուր խմել։',solution:'Nous pouvons boire de la bière au café d’en face.'},
+{direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Ma carte d’identité et mon billet sont dans mon sac.'},
+{direction:'hy-fr',prompt:'Ինձ մոտ միայն քո տոմսն է։',solution:'Sur moi, je n’ai que ton billet.'},
+{direction:'hy-fr',prompt:'Տեղ հասնելուն պես ատամի խոզանակ, օճառ և օծանելիքներ կգնենք։',solution:'Aussitôt arrivés, nous achèterons des brosses à dents, du savon et des parfums.'},
+{direction:'hy-fr',prompt:'Արդուզարդիս պայուսակը վերցրել եմ։',solution:'J’ai pris mon sac de toilette.'},
 {direction:'fr-hy',prompt:'Կարո՞ղ եք մեզ … հասցնել։',translation:'Pouvez-vous nous conduire à la gare ?',solution:'Կարո՞ղ եք մեզ կայարան հասցնել։'},
 {direction:'fr-hy',prompt:'Ձեր բախտից այսօր երթևեկությունը … է։',translation:'Par chance, aujourd’hui la circulation est fluide.',solution:'Ձեր բախտից այսօր երթևեկությունը թեթև է։'},
-{direction:'fr-hy',prompt:'Կայարանի … ենք։',translation:'Nous sommes sur le chemin de la gare.',solution:'Կայարանի ճանապարհին ենք։'},
+{direction:'fr-hy',prompt:'… ճանապարհին …։',translation:'Nous sommes sur le chemin de la gare.',solution:'Կայարանի ճանապարհին ենք։'},
 {direction:'fr-hy',prompt:'Տոմսերը … եմ։',translation:'J’ai pris les billets.',solution:'Տոմսերը վերցրել եմ։'},
 {direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore trente minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
 ]},
