@@ -378,7 +378,10 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Այդ դեպքում վերցրեք մատանին։',solution:'Dans ce cas, prenez la bague.'},
 {direction:'hy-fr',prompt:'Դուր են գալիս նաև վզնոցը և ականջօղերը։',solution:'Le collier et les boucles d’oreilles me plaisent aussi.'},
 {direction:'hy-fr',prompt:'Ապարանջանի՞ մասին է խոսքը։',solution:'S’agit-il du bracelet ?'},
-{direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'}
+{direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'},
+{direction:'fr-hy',prompt:'Կարո՞ղ եք … այս մատանին։',translation:'Pouvez-vous montrer cette bague ?',solution:'Կարո՞ղ եք ցույց տալ այս մատանին։'},
+{direction:'fr-hy',prompt:'… վզնոցի մասին է։',translation:'Il s’agit du collier.',solution:'Խոսքը վզնոցի մասին է։'},
+{direction:'fr-hy',prompt:'Մատանին և …։',translation:'La bague et le bracelet.',solution:'Մատանին և ապարանջանը։'}
 ]}
 
 ,
@@ -398,7 +401,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Շուտով ֆրանսերեն էլ կխոսեմ։',solution:'Bientôt, je parlerai aussi français.'},
 {direction:'hy-fr',prompt:'Իսկ անգլերեն գիտե՞ք։',solution:'Et connaissez-vous l’anglais ?'},
 {direction:'hy-fr',prompt:'Խոսել չեմ կարող։',solution:'Je ne peux pas parler.'},
-{direction:'hy-fr',prompt:'Ֆրանսերեն հասկանո՞ւմ եք։',solution:'Comprenez-vous le français ?'}
+{direction:'hy-fr',prompt:'Ֆրանսերեն հասկանո՞ւմ եք։',solution:'Comprenez-vous le français ?'},
+{direction:'fr-hy',prompt:'Դուք անգլերեն … եք։',translation:'Comprenez-vous l’anglais ?',solution:'Դուք անգլերեն հասկանում եք։'},
+{direction:'fr-hy',prompt:'… չեմ կարող, հասկանում եմ։',translation:'Je ne peux pas le parler, je le comprends.',solution:'Խոսել չեմ կարող, հասկանում եմ։'},
+{direction:'fr-hy',prompt:'Ֆրանսերեն …՞։',translation:'Connaissez-vous le français ?',solution:'Ֆրանսերեն գիտե՞ք։'},
+{direction:'fr-hy',prompt:'Հուսով եմ, որ … էլ …։',translation:'J’espère que je parlerai aussi l’arménien.',solution:'Հուսով եմ, որ հայերեն էլ կխոսեմ։'},
+{direction:'fr-hy',prompt:'Ինչո՞ւ …։',translation:'Pourquoi pas.',solution:'Ինչո՞ւ չէ։'}
 ]},
 {id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343]},dialogue:[
 ['','Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։','Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste','Pardon, pouvez-vous me dire où se trouve la poste ?'],
@@ -416,7 +424,11 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դիմացի մայթին գտնվում է հանրակառքի կանգառը։',solution:'L’arrêt de bus se trouve sur le trottoir d’en face.'},
 {direction:'hy-fr',prompt:'Դրամատունը փողոցի անկյունի շենքն է։',solution:'La banque est le bâtiment à l’angle de la rue.'},
 {direction:'hy-fr',prompt:'Դիմացի մեծ սև շենքը։',solution:'Le grand bâtiment noir d’en face.'},
-{direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'}
+{direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'},
+{direction:'fr-hy',prompt:'Կարո՞ղ եք ինձ …։',translation:'Pouvez-vous me dire où ?',solution:'Կարո՞ղ եք ինձ ասել որտե՞ղ։'},
+{direction:'fr-hy',prompt:'Այս փողոցի … է։',translation:'C’est le grand bâtiment de cette rue.',solution:'Այս փողոցի մեծ շենքն է։'},
+{direction:'fr-hy',prompt:'…, որտե՞ղ է գտնվում փոստը։',translation:'Pardon, où se trouve la poste ?',solution:'Ներողություն, որտե՞ղ է գտնվում փոստը։'},
+{direction:'fr-hy',prompt:'Դիմացի …։',translation:'Sur le trottoir d’en face.',solution:'Դիմացի մայթին։'}
 ]},
 {id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[346]},dialogue:[
 ['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
