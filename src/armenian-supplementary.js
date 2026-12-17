@@ -538,11 +538,12 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Տեղ ապահովել signifie « réserver une place ». Օդանավում (« dans l’avion ») utilise une forme locative pour situer l’action.'},
 {number:2,text:'Մասնակցել նշանակում է « participer ». Գիտաժողովի (« à un colloque ») est au datif.'},
 {number:3,text:'Մինչև signifie « jusqu’à ». Les jours de la semaine se construisent notamment avec երկուշաբթի (lundi), երեքշաբթի (mardi), չորեքշաբթի (mercredi), հինգշաբթի (jeudi), ուրբաթ (vendredi), շաբաթ (samedi), կիրակի (dimanche).'},
-{number:4,text:'Le causatif permet d’exprimer le fait de faire faire une action. Il se distingue de la forme simple du verbe.'}
+{number:4,text:'Le causatif permet d’exprimer le fait de faire faire une action. Il se distingue de la forme simple du verbe.'},
+{number:5,text:'Շաբաթ signifie à la fois « samedi » et « semaine ». Le mot vient de sabbat ; il désigne le septième jour de la semaine dans la tradition religieuse. Les jours երկուշաբթի, երեքշաբթի, չորեքշաբթի et հինգշաբթի signifient littéralement « deuxième, troisième, quatrième et cinquième jour ». Ուրբաթ (« vendredi ») est lié à l’idée de préparation au sabbat. Dans l’usage civil arménien, le lundi est considéré comme le premier jour de la semaine et le dimanche comme jour de repos.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Թռիչքը ժամը քանիսի՞ն է։',solution:'À quelle heure est le vol ?'},
 {direction:'hy-fr',prompt:'Գուցե դեռ կհասցնեմ։',solution:'Peut-être y arriverai-je encore.'},
-{direction:'hy-fr',prompt:'Գիտաժողովը կտևի մինչև երեքշաբթի կամ չորեքշաբթի։',solution:'Le colloque durera jusqu’à mardi ou mercredi.'},
+{direction:'hy-fr',prompt:'Գիտաժողովը կշարունակվի մինչև երեքշաբթի կամ չորեքշաբթի։',solution:'Le colloque continuera jusqu’à mardi ou mercredi.'},
 {direction:'hy-fr',prompt:'Ես հրավիրված եմ Երևան։',solution:'Je suis invité à Erevan.'},
 {direction:'hy-fr',prompt:'Այսօր ի՞նչ օր է։',solution:'Quel jour sommes-nous aujourd’hui ?'},
 {direction:'fr-hy',prompt:'Օդանավում մի տեղ …։',translation:'Réserver une place dans l’avion.',solution:'Օդանավում մի տեղ ապահովել։'},
