@@ -219,4 +219,70 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Ο Νίκος … στην αποβάθρα.',translation:'Nikos court sur le quai.',solution:'Ο Νίκος τρέχει στην αποβάθρα.'}
   ]
  }
+
+,
+ {
+  id:'el-les-14-revision',sourceLessonNumber:14,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Prononciation, déclinaisons, pronoms, adjectifs et verbes',
+  sourcePages:{grammar:[39,40,41,42]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'La prononciation grecque repose sur l’accent tonique, qui doit être placé sur la syllabe accentuée. Les combinaisons de voyelles peuvent former des diphtongues ou se prononcer séparément selon la présence du tréma.'},
+   {number:2,text:'Les noms grecs se répartissent en trois genres : masculin, féminin et neutre. L’article défini se décline selon le genre, le nombre et le cas. Au singulier, on distingue le nominatif (sujet), l’accusatif (complément d’objet direct) et le génitif (complément du nom ou complément indirect).'},
+   {number:3,text:'Au pluriel, les formes de l’article varient également selon le genre et le cas. Le neutre conserve notamment το au nominatif et à l’accusatif singulier, et τα au nominatif et à l’accusatif pluriel.'},
+   {number:4,text:'Le ν final de certains articles et pronoms peut disparaître devant certaines consonnes, mais il est conservé devant une voyelle et devant plusieurs consonnes dites fortes. La méthode présente les règles de maintien ou de disparition du ν dans les formes τον, την et δεν.'},
+   {number:5,text:'Les pronoms personnels peuvent être sujets, compléments d’objet ou compléments du nom et possessifs. Les formes faibles comme μου, σου, του, της, μας, σας et τους se placent généralement près du verbe.'},
+   {number:6,text:'Les adjectifs qualificatifs s’accordent avec le nom en genre, en nombre et en cas. Leurs terminaisons dépendent de la classe de déclinaison ; les formes masculine, féminine et neutre doivent être apprises ensemble.'},
+   {number:7,text:'Les verbes se répartissent en deux grands types de conjugaison selon la place de l’accent et la terminaison de la première personne du singulier. Il faut distinguer la voix active et la voix médio-passive ; certains verbes se conjuguent principalement à la voix médio-passive.'},
+   {number:8,text:'La voix médio-passive peut exprimer une action subie, mais aussi une action qui concerne le sujet lui-même ou un état. Elle ne correspond donc pas toujours à une forme passive française.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'el-les-15-revision-dialogue',sourceLessonNumber:15,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Retrouver un ami au port avant le départ du bateau',
+  sourcePages:{dialogue:[43,44]},dialogue:[
+   ['','Γεια σου Λίτσα! Τι κάνεις;','Yia sou Lítsa! Ti kánis?','Salut Litsa ! Comment vas-tu ?'],
+   ['','Καλά, εσύ;','Kalá, esí?','Bien, et toi ?'],
+   ['','Καλά! Ευχαριστώ.','Kalá! Efcharistó.','Bien ! Merci.'],
+   ['','Τι κάνεις εδώ;','Ti kánis edhó?','Qu’est-ce que tu fais ici ?'],
+   ['','Περιμένω τον Νίκο μισή ώρα ήδη.','Periméno ton Níko misí óra ídhi.','J’attends Nikos depuis déjà une demi-heure.'],
+   ['','Και πού είναι;','Ke pú íne?','Et où est-il ?'],
+   ['','Δεν ξέρω και δεν απαντά στο τηλέφωνο.','Dhen xéro ke dhen apandá sto tiléfono.','Je ne sais pas et il ne répond pas au téléphone.'],
+   ['','Φεύγουμε ταξίδι μαζί στην Καλόνησο.','Févghoume taxídhi mazí stin Kalóniso.','Nous partons ensemble en voyage à Kalonissos.'],
+   ['','Τι ώρα είναι τώρα;','Ti óra íne tóra?','Quelle heure est-il maintenant ?'],
+   ['','Είναι πέντε και μισή.','Íne pénte ke misí.','Il est cinq heures et demie.'],
+   ['','Να ο Νίκος! Έρχεται!','Na o Níkos! Érchete!','Ah, voilà Nikos ! Il arrive !'],
+   ['','Άντε, γρήγορα!','Ánde, grígora!','Allez, vite !'],
+   ['','Σε περιμένω αλλά το πλοίο μας δεν περιμένει.','Se periméno allá to plío mas dhen periméni.','Je t’attends, mais notre bateau ne nous attend pas.'],
+   ['','Άντε, γεια σου Λίτσα, καλό ταξίδι!','Ánde, ya sou Lítsa, kaló taxídhi!','Allez, salut Litsa, bon voyage !']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'el-les-15',sourceLessonNumber:15,level:'A1',title:'Le golfe Saronique',sourceTitle:'Ο Σαρωνικός κόλπος',subtitle:'Observer les îles depuis le pont du bateau',
+  sourcePages:{dialogue:[43,44,45,46],grammar:[45,46],exercises:[47,48]},
+  dialogue:[
+   ['','Από το κατάστρωμα βλέπουμε τα νησιά του Σαρωνικού κόλπου.','Apó to katástroma vlépoume ta nisiá tou Saronikoú kólpou.','Du pont, nous voyons les îles du golfe Saronique.'],
+   ['','Ξέρεις ποια είναι αυτά τα νησιά;','Xéris pia íne aftá ta nisiá?','Sais-tu quelles sont ces îles ?'],
+   ['','Λοιπόν, βλέπω καλά τη Σαλαμίνα και την Αίγινα.','Lipón, vlépo kalá ti Salamína ke tin Égina.','Eh bien, je vois bien Salamine et Égine.'],
+   ['','Ναι, είναι μεγάλα νησιά.','Ne, íne megála nisiá.','Oui, ce sont de grandes îles.'],
+   ['','Αλλά την Ύδρα δεν τη βλέπουμε. Γιατί;','Allá tin Ídhra dhen ti vlépoume. Yiatí?','Mais nous ne voyons pas Hydra. Pourquoi ?'],
+   ['','Γιατί είναι πίσω από τα βουνά πέρα-πέρα.','Yiatí íne píso apó ta vouná péra-péra.','Parce qu’elle est derrière les montagnes, tout au fond.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ποιος, ποια, ποιο signifie « qui ? » ou « lequel, laquelle ? ». Cet adjectif interrogatif se décline selon le genre, le nombre et le cas du nom : ποια νησιά (« quelles îles ? »), ποιος φίλος (« quel ami ? »).'},
+   {number:2,text:'Αυτός, αυτή, αυτό signifie « celui-ci, celle-ci, ceci » ou « ce, cette ». Il s’accorde avec le nom : αυτά τα νησιά (« ces îles »).'},
+   {number:3,text:'Καλός, καλή, καλό signifie « bon, bonne ». Au neutre pluriel, on emploie καλά : μεγάλα νησιά (« de grandes îles »). L’adjectif s’accorde avec le nom.'},
+   {number:4,text:'Le grec n’emploie pas toujours un pronom sujet explicite : βλέπουμε signifie déjà « nous voyons ». Le pronom personnel peut être ajouté pour insister sur le sujet.'},
+   {number:5,text:'Πίσω από signifie « derrière » et se construit avec l’accusatif. Πέρα-πέρα renforce l’idée d’éloignement : « tout au fond, très loin ».'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Ο φίλος μας μένει στο βουνό.',solution:'Notre ami habite à la montagne.'},
+   {direction:'el-fr',prompt:'Ποια βουνά είναι αυτά;',solution:'Quelles sont ces montagnes ?'},
+   {direction:'el-fr',prompt:'Δεν βλέπουμε όλα τα νησιά του Σαρωνικού.',solution:'Nous ne voyons pas toutes les îles du golfe Saronique.'},
+   {direction:'el-fr',prompt:'Πού είναι τα μεγάλα νησιά; Εδώ ή πιο πέρα;',solution:'Où sont les grandes îles ? Ici ou plus loin ?'},
+   {direction:'el-fr',prompt:'Οι επιβάτες δίνουν τα εισιτήρια για την Πάτρα.',solution:'Les passagers donnent les billets pour Patras.'},
+   {direction:'fr-el',prompt:'Το τηλέφωνο δεν είναι … .',translation:'Le téléphone n’est pas bon marché.',solution:'Το τηλέφωνο δεν είναι φθηνό.'},
+   {direction:'fr-el',prompt:'Ο Νίκος … στα … με … φίλους.',translation:'Nikos voyage dans les îles avec des amis.',solution:'Ο Νίκος ταξιδεύει στα νησιά με φίλους.'},
+   {direction:'fr-el',prompt:'Το ταξίδι … τρεις … .',translation:'Le voyage dure trois heures.',solution:'Το ταξίδι διαρκεί τρεις ώρες.'}
+  ]
+ }
 ];
