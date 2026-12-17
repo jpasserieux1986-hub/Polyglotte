@@ -771,4 +771,77 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Vielen Dank, ich möchte … … . — Ich … …, ich bin … .',translation:'Merci beaucoup, je ne voudrais pas de dessert. — Moi non plus, je suis rassasié.',solution:'Vielen Dank, ich möchte keinen Nachtisch. — Ich auch nicht, ich bin satt.'}
   ]
  }
+
+,
+ {
+  id:'de-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Wiederholung – Révision',subtitle:'Les pronoms à l’accusatif, les possessifs, les interrogatifs et les dates',
+  sourcePages:{grammar:[125,126,127,128,129,130]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les pronoms personnels à l’accusatif : ich → mich, du → dich, er → ihn, sie → sie, es → es ; au pluriel, wir → uns, ihr → euch, sie → sie. Le pronom de politesse Sie ne change pas.'},
+   {number:2,text:'Les pronoms possessifs se déclinent selon le possesseur et le nom possédé : mein (« mon »), dein (« ton »), sein (« son », possesseur masculin ou neutre), ihr (« son », possesseur féminin), unser (« notre »), euer (« votre »), ihr (« leur »). La forme de politesse Ihr s’écrit avec une majuscule.'},
+   {number:3,text:'Les interrogatifs wer (« qui ? »), wen (« qui ? » à l’accusatif), welcher/welche/welches (« quel, quelle ? ») se déclinent. Wer est employé au nominatif ; wen pour le complément d’objet direct : Wen treffen Sie? (« Qui rencontrez-vous ? »).'},
+   {number:4,text:'Les nombres ordinaux se forment généralement avec -te de 1 à 19 et avec -ste à partir de 20. Quelques formes sont irrégulières : der erste (« le premier »), der dritte (« le troisième »), der siebte (« le septième »).'},
+   {number:5,text:'Pour donner une date, on emploie les nombres ordinaux. Une date précise se construit avec am (contraction de an + dem) : Heute ist Dienstag, der 25. Mai (« Aujourd’hui, nous sommes mardi 25 mai ») ; Wann ist Ihr Geburtstag? — Am 3. September (« Quand est votre anniversaire ? — Le 3 septembre »). Les mois prennent une majuscule : Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-29-revision',sourceLessonNumber:29,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Geburtstagsparty von Melanie',subtitle:'Faire connaissance lors d’une fête et parler de ses proches',
+  sourcePages:{dialogue:[131,132]},dialogue:[
+   ['','Guten Abend, ich bin Sonja, eine Freundin von Melanie.','','Bonsoir, je suis Sonja, une amie de Mélanie.'],
+   ['','Die Party ist super, finden Sie nicht?','','La soirée est super, vous ne trouvez pas ?'],
+   ['','Stimmt, aber was für eine Hitze!','','C’est vrai, mais quelle chaleur !'],
+   ['','Ach, ich glaube, es regnet bald.','','Ah, je crois qu’il va bientôt pleuvoir.'],
+   ['','Möchten Sie etwas trinken?','','Vous voulez boire quelque chose ?'],
+   ['','Au ja, das ist eine gute Idee.','','Ah oui, c’est une bonne idée.'],
+   ['','Warten Sie, ich hole ein Glas Sekt für Sie.','','Attendez, je vais chercher un verre de vin mousseux pour vous.'],
+   ['','Ich komme gleich zurück.','','Je reviens tout de suite.'],
+   ['','Hallo, wo sind Sie? Hier ist Ihr Sekt!','','Coucou, où êtes-vous ? Voici votre verre de mousseux !'],
+   ['','Vielen Dank. Sie trinken keinen?','','Merci beaucoup. Vous n’en prenez pas ?'],
+   ['','Nein, ich fahre, ich trinke Apfelsaft.','','Non, je conduis, je bois du jus de pomme.'],
+   ['','Sind Sie der Bruder von Melanie?','','Vous êtes le frère de Mélanie ?'],
+   ['','Nein, ich bin ihr Kollege, wir arbeiten zusammen.','','Non, je suis son collègue, nous travaillons ensemble.'],
+   ['','Ach, Sie sind das, jetzt verstehe ich.','','Ah, c’est vous, maintenant je comprends.'],
+   ['','Was verstehen Sie?','','Que comprenez-vous ?'],
+   ['','Melanie findet ihren Kollegen sehr nett.','','Mélanie trouve son collègue très gentil.'],
+   ['','Ach wirklich? Das ist lustig.','','Ah vraiment ? C’est drôle.'],
+   ['','Sie findet ihre Freundin auch prima.','','Elle trouve son amie super aussi.']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'de-les-29',sourceLessonNumber:29,level:'A1',title:'On ne peut pas toujours avoir de la chance',sourceTitle:'Man kann nicht immer Glück haben',subtitle:'Tomber en panne et parler de la jauge à essence',
+  sourcePages:{dialogue:[131,133,134],grammar:[133,134],exercises:[135,136]},
+  dialogue:[
+   ['','Sag mal, ist es noch weit?','','Dis donc, c’est encore loin ?'],
+   ['','Nein, vielleicht noch fünfzehn Kilometer.','','Non, peut-être encore quinze kilomètres.'],
+   ['','Gott sei Dank, die Benzinuhr ist auf null.','','Dieu merci, la jauge à essence est sur zéro.'],
+   ['','Seit wann? Schon lange?','','Depuis quand ? Depuis longtemps ?'],
+   ['','Ungefähr zwanzig Kilometer.','','À peu près vingt kilomètres.'],
+   ['','Dann können wir es theoretisch schaffen.','','Alors nous pouvons théoriquement y arriver.'],
+   ['','Warum hältst du denn an?','','Mais pourquoi t’arrêtes-tu donc ?'],
+   ['','Es ist Schluss, wir haben kein Benzin mehr.','','C’est fini, nous n’avons plus d’essence.'],
+   ['','Verflixt, das ist der Unterschied zwischen theoretisch und praktisch.','','Zut alors, c’est la différence entre la théorie et la pratique.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Die Benzinuhr se décompose en die Uhr (« la montre, l’horloge ») et das Benzin (« l’essence ») ; le nom composé est féminin.'},
+   {number:2,text:'Au pluriel, les noms masculins ou neutres terminés par -er ne changent souvent pas : der Kilometer, die Kilometer ; der Vater, die Väter. Pour les unités de mesure, on trouve notamment zwanzig Kilometer (« vingt kilomètres »).'},
+   {number:3,text:'Schaffen peut signifier « réussir à, arriver à faire quelque chose ». Dans es schaffen, le pronom es reprend l’action ou le résultat : Wir können es schaffen (« Nous pouvons y arriver »).'},
+   {number:4,text:'Halten (« arrêter, s’arrêter ») est un verbe fort : du hältst, er/sie/es hält. À l’impératif, on dit Halt! (« Arrête ! »).'},
+   {number:5,text:'Der Schluss signifie « la fin ». Schluss sein signifie que quelque chose est terminé : Es ist Schluss (« C’est fini »).'},
+   {number:6,text:'Verflixt est une interjection familière exprimant l’agacement, proche de Mist! (« Zut ! »). Le manuel rappelle qu’elle peut aussi être employée comme adjectif.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Schaffen Sie das allein oder brauchen Sie Hilfe?',solution:'Y arrivez-vous seul(e) ou avez-vous besoin d’aide ?'},
+   {direction:'de-fr',prompt:'Seit wann funktioniert die Benzinuhr nicht mehr?',solution:'Depuis quand la jauge à essence ne fonctionne-t-elle plus ?'},
+   {direction:'de-fr',prompt:'Theoretisch kann er das, aber praktisch ist er zu dumm.',solution:'Théoriquement, il le peut, mais en pratique il est trop bête.'},
+   {direction:'de-fr',prompt:'Halten Sie bitte an, ich möchte einen Kaffee trinken.',solution:'Arrêtez-vous, s’il vous plaît, je voudrais boire un café.'},
+   {direction:'de-fr',prompt:'Der Unterschied zwischen „Mist“ und „verflixt“ ist nicht sehr groß.',solution:'La différence entre « zut » et « fichtre » n’est pas très grande.'},
+   {direction:'fr-de',prompt:'Gott sei …, es ist … … .',translation:'Dieu merci, ce n’est plus loin.',solution:'Gott sei Dank, es ist nicht mehr weit.'},
+   {direction:'fr-de',prompt:'Verflixt, ich habe … …, hier ist … … .',translation:'Zut alors, je n’ai plus d’essence, et il n’y a pas de station-service ici.',solution:'Verflixt, ich habe kein Benzin mehr, hier ist keine Tankstelle.'},
+   {direction:'fr-de',prompt:'Lass mich, … das allein … .',translation:'Laisse-moi, je peux y arriver seul.',solution:'Lass mich, ich kann das allein schaffen.'},
+   {direction:'fr-de',prompt:'… lernen Sie Deutsch? — Noch …, ungefähr … vier Wochen.',translation:'Depuis quand apprenez-vous l’allemand ? — Pas encore longtemps, à peu près depuis quatre semaines.',solution:'Seit wann lernen Sie Deutsch? — Noch nicht lange, ungefähr seit vier Wochen.'},
+   {direction:'fr-de',prompt:'Wann … wir an? Ich möchte … … trinken.',translation:'Quand est-ce qu’on s’arrête ? J’aimerais boire un café.',solution:'Wann halten wir an? Ich möchte einen Kaffee trinken.'}
+  ]
+ }
 ];
