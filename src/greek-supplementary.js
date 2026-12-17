@@ -569,4 +569,44 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Αύριο θα είναι στην Καλόνησο.',solution:'Demain, ils seront à Kalonissos.'}
   ]
  }
+
+,
+ {
+  id:'el-les-25',sourceLessonNumber:25,level:'A1',title:'Le dîner sur le bateau',sourceTitle:'Το δείπνο στο πλοίο',subtitle:'Décrire le restaurant et le service à bord',
+  sourcePages:{dialogue:[83,84,85,86],grammar:[83,84,85,86]},dialogue:[
+   ['','Το πλοίο διαθέτει εστιατόριο και σερβίς.','To plío dhiathéti estiatório ke servís.','Le bateau dispose d’un restaurant et d’un self-service.'],
+   ['','Σερβίρει πιάτα ελληνικής, αλλά και διεθνούς κουζίνας.','Servíri piáta ellinikís, allá ke dhiethnoús kouzínas.','On y sert des plats de cuisine grecque, mais aussi internationale.'],
+   ['','Στην τραπεζαρία υπάρχουν πολλά τραπέζια','Stin trapezaría ipárchoun pollá trapézia','Dans la salle à manger, il y a beaucoup de tables'],
+   ['','που έχουν τέσσερις ή οκτώ καρέκλες.','pou échoun tésseris í októ karékles.','qui ont quatre ou huit chaises.'],
+   ['','Σε κάθε τραπέζι βρίσκουμε μια καράφα νερό, αλάτι, πιπέρι, λάδι και ξίδι.','Se káthe trapézi vrískoume mia kárafa neró, aláti, pipéri, ládhi ke xídhi.','À chaque table, on trouve une carafe d’eau, du sel, du poivre, de l’huile et du vinaigre.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Διαθέτω signifie « disposer de, avoir à sa disposition ». Il se construit avec un complément d’objet direct : Το πλοίο διαθέτει εστιατόριο (« Le bateau dispose d’un restaurant »).'},
+   {number:2,text:'Σερβίς est un emprunt au français « service » et désigne ici le self-service.'},
+   {number:3,text:'Η τραπεζαρία signifie « la salle à manger ». Le nom est dérivé de το τραπέζι (« la table »).'},
+   {number:4,text:'Που est un pronom relatif invariable (« qui, que »). Il ne faut pas le confondre avec πού, adverbe interrogatif (« où ? »), qui porte un accent.'},
+   {number:5,text:'Καρέκλα signifie « chaise » ; καράφα « carafe » ; αλάτι « sel » ; πιπέρι « poivre » ; λάδι « huile » ; ξίδι « vinaigre ». Ces mots sont utiles pour décrire ce que l’on trouve sur une table.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'el-les-26',sourceLessonNumber:26,level:'A1',title:'Quand ferme-t-il ?',sourceTitle:'Πότε κλείνει;',subtitle:'Entrer au self-service et prendre un plateau',
+  sourcePages:{dialogue:[87,88],grammar:[87,88]},dialogue:[
+   ['','Το σελφ σέρβις είναι ανοιχτό ή κλειστό;','To self-sérvis íne anichtó í klistó?','Le self-service est-il ouvert ou fermé ?'],
+   ['','Είναι αργά και κλείνει σε λίγο.','Íne argá ke klíni se lígo.','Il est tard et il ferme bientôt.'],
+   ['','Οι νέοι μπαίνουν στην τραπεζαρία σελφ σέρβις.','I néi bé nun stin trapezaría self-sérvis.','Les jeunes entrent dans la salle du self-service.'],
+   ['','Παίρνουν στα γρήγορα ένα δίσκο','Pérnoun sta grígora éna dhísko','Ils prennent rapidement un plateau'],
+   ['','και βάζουν επάνω ένα μαχαίρι, ένα πιρούνι και ένα κουτάλι.','ke vázoun epáno éna machéri, éna piroúni ke éna koutáli.','et y posent un couteau, une fourchette et une cuillère.'],
+   ['','Τα πιάτα με σαλάτες και τυριά είναι έτοιμα.','Ta piáta me salátes ke tiriá íne étima.','Les assiettes avec les salades et les fromages sont déjà prêtes.'],
+   ['','Τα ποτήρια και οι χαρτοπετσέτες βρίσκονται κοντά στο ταμείο.','Ta potíria ke i chartopetsétes vrískonde kondá sto tamío.','Les verres et les serviettes en papier se trouvent près de la caisse.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ανοιχτός, ανοιχτή, ανοιχτό signifie « ouvert » ; κλειστός, κλειστή, κλειστό « fermé ». Ces adjectifs s’accordent avec le nom.'},
+   {number:2,text:'Αργά est un adverbe qui signifie « tard, lentement » selon le contexte. Αργός est l’adjectif (« lent »). Σε λίγο signifie « bientôt, dans peu de temps ».'},
+   {number:3,text:'Μπαίνω (« entrer ») et βάζω (« mettre, poser ») sont irréguliers à l’aoriste : μπαίνω → μπήκα ; βάζω → έβαλα.'},
+   {number:4,text:'Το πιάτο signifie « l’assiette » et peut aussi désigner le plat que l’on sert. Le pluriel est τα πιάτα.'},
+   {number:5,text:'Η χαρτοπετσέτα signifie « la serviette en papier » ; το ταμείο signifie « la caisse ».'}
+  ],
+  exercises:[]
+ }
 ];
