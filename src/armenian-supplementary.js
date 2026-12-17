@@ -228,7 +228,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Արամը շատ … է։',translation:'Aram est très joyeux.',solution:'Արամը շատ ուրախ է։'}
 ]},
 {id:'hy-les-9',sourceLessonNumber:9,level:'A1',title:'Au téléphone',sourceTitle:'Հեռախոսի մոտ',subtitle:'Téléphoner et laisser un message',sourcePages:{dialogue:[325,326],grammar:[325],exercises:[326]},dialogue:[
-['','Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։','Allo, barév dzez, Vartane tdann é','Allô, bonjour, Vartan est-il à la maison ?'],
+['','Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։','Allo, barév dzéz, Vartane tdann_é','Allô, bonjour, Vartan est-il à la maison ?'],
 ['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzéz, isk ov é hartsnoum','Bonjour, qui le demande ?'],
 ['','Արամն է՝ Վարդանի ընկերը։','Aramn_é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
 ['','Ո՛չ, Արամ, Վարդանը տանը չէ։','Votch, Aram, Vartane tdane tché','Non, Aram, Vartan n’est pas à la maison.'],
@@ -250,15 +250,15 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ալո՛, Վարդանը … է։',translation:'Allô, Vartan est-il à la maison ?',solution:'Ալո՛, Վարդանը տանն է։'}
 ]},
 {id:'hy-les-10',sourceLessonNumber:10,level:'A1',title:'L’anniversaire',sourceTitle:'Տարեդարձ',subtitle:'Parler de l’âge et acheter un cadeau',sourcePages:{dialogue:[327,328],grammar:[327],exercises:[328]},dialogue:[
-['','Այսօր Սեդայի տարեդարձն է։','Aïsor Sédayi tdarédartsn é','Aujourd’hui, c’est l’anniversaire de Séda.'],
-['','Իսկապե՞ս, նա քանի՞ տարեկան է։','Iskapés, na qani tdarékan é','Vraiment, quel âge a-t-elle ?'],
-['','Սեդան քսանհինգ տարեկան է։','Sédan qsanhing tdarékan é','Séda a vingt-cinq ans.'],
-['','Ինչ լավ տարիք է։','Intch lav tdariq é','Quel bel âge !'],
-['','Այո, պետք է մի լավ նվեր գնել նրա համար։','Ayo, pbétdq é mi lav nevér genél nera hamar','Oui, il faut lui acheter un beau cadeau.']
+['','Այսօր Սեդայի տարեդարձն է։','Aïsor Sédayi tdarédartsn_é','Aujourd’hui, c’est l’anniversaire de Séda.'],
+['','Իսկապե՞ս, նա քանի՞ տարեկան է։','Iskapés, na qani tdarékan_é','Vraiment, quel âge a-t-elle ?'],
+['','Սեդան քսանհինգ տարեկան է։','Sédan qsanhing tdarékan_é','Séda a vingt-cinq ans.'],
+['','Ինչ լավ տարիք է։','Intch lav tdariq_é','Quel bel âge !'],
+['','Այո, պետք է մի լավ նվեր գնել նրա համար։','Ayo, pbétdq_é mi lav nevér genél nera hamar','Oui, il faut lui acheter un beau cadeau.']
 ],sourceNotes:[
-{number:1,text:'Տարեդարձ (tdarédarts) signifie « anniversaire ». Տարեկան (tdarékan) signifie « âgé de… ans » lorsqu’il est employé avec un nombre.'},
-{number:2,text:'Պետք է (pbétdq é) exprime la nécessité : « il faut / on doit ».'},
-{number:3,text:'Նրա համար (nera hamar) signifie « pour lui / pour elle ». Նվեր (nevér) signifie « cadeau ».'}
+{number:1,text:'Dans տարեդարձ (tdarédarts, « anniversaire »), la consonne sonore dz devient ts en fin de mot après r.'},
+{number:2,text:'Dans la translittération, les consonnes կ et ք sont distinguées par k et q ; on évite la lettre c française, qui pourrait être lue comme s.'},
+{number:3,text:'Au milieu d’un mot, même après une consonne, ք (q) reste aspiré, comme dans քսանհինգ (qsanhing, « vingt-cinq »). Պետք է (pbétdq é) exprime la nécessité.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Քսանհինգ տարեկան է։',solution:'Elle a vingt-cinq ans.'},
 {direction:'hy-fr',prompt:'Սեդան քանի՞ տարեկան է։',solution:'Quel âge a Séda ?'},
