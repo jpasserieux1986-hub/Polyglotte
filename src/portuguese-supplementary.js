@@ -620,7 +620,7 @@ sourceNotes:[
 {number:6,text:'Castanho signifie « marron », louro « blond » et liso « lisse, raide ». Les adjectifs s’accordent avec le nom.'},
 {number:7,text:'Até aos doze anos signifie « jusqu’à l’âge de douze ans ». Era est l’imparfait de ser.'},
 {number:8,text:'Menos… do que forme le comparatif d’infériorité ; parecido com signifie « ressemblant à ».'},
-{number:9,text:'Estar a brincar signifie « être en train de plaisanter ». Parecer signifie « sembler, paraître ».'],
+{number:9,text:'Estar a brincar signifie « être en train de plaisanter ». Parecer signifie « sembler, paraître ».'},
 exercises:[
 {direction:'pt-fr',prompt:'É uma foto de família.',solution:'C’est une photo de famille.'},
 {direction:'pt-fr',prompt:'Morávamos em Moçambique.',solution:'Nous habitions au Mozambique.'},
