@@ -953,4 +953,69 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Κάθε μέρα … … .',translation:'Chaque jour, il va se promener.',solution:'Κάθε μέρα πάει περίπατο.'}
   ]
  }
+
+,
+ {
+  id:'el-les-37',sourceLessonNumber:37,level:'A1',title:'L’olivier et la vigne',sourceTitle:'Ελαιώνας και αμπελώνας',subtitle:'Suivre le sentier jusqu’aux vignes et à la source',
+  sourcePages:{dialogue:[129,130,131,132],grammar:[129,130,131,132],exercises:[131,132]},
+  dialogue:[
+   ['','Κάποια στιγμή το μονοπάτι βγάζει σ’ έναν αμπελώνα','Kápia stighmí to monopáti vgházi s’ énan ambelóna','À un certain moment, le sentier débouche dans une vigne'],
+   ['','και από ’κει μπορεί κανείς να δει τη γαλάζια θάλασσα.','ke apó ’ki borí kanís na dhi ti galázia thálassa.','et de là, on peut voir la mer bleue.'],
+   ['','Να ωραίο μέρος για να μείνεις!','Na oréo méros ya na mínis!','Voilà un bel endroit où habiter !'],
+   ['','Το μονοπάτι συνεχίζει ανάμεσα στον ελαιώνα.','To monopáti sinechízi anámesa ston eleóna.','Le sentier se poursuit au milieu des oliviers.'],
+   ['','Μετά από είκοσι λεπτά ο ανηφορικός δρόμος τελειώνει.','Metá apó íkosi leptá o aniforikós dh rómos telióni.','Vingt minutes plus tard, le chemin en montée se termine.'],
+   ['','Τελικά φαίνονται πλέον τα σπίτια','Teliká fé n onde pléon ta spítia','Enfin, les maisons apparaissent'],
+   ['','και μπορεί να ακούσει κανείς την πηγή της Ζωοδόχου κάτω από τα δέντρα.','ke borí na akoúsei kanís tin pigí tis Zoodóchou káto apó ta dhéndra.','et l’on peut entendre la source de Zoodokhos sous les arbres.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ο αμπελώνας signifie « la vigne, le vignoble » ; το αμπέλι désigne la vigne comme plante. Ο ελαιώνας est une oliveraie.'},
+   {number:2,text:'Βγάζω signifie « faire sortir », mais dans le contexte d’un chemin, το μονοπάτι βγάζει σε… signifie « le sentier débouche sur… ».'},
+   {number:3,text:'Μπορεί κανείς signifie « on peut, quelqu’un peut ». Κανείς est ici un pronom indéfini général.'},
+   {number:4,text:'Συνεχίζω signifie « continuer ». Συνεχίζεται est la forme médio-passive : Το μονοπάτι συνεχίζεται (« Le sentier se poursuit »).'},
+   {number:5,text:'Πλέον signifie « désormais, maintenant, à présent ». Τελικά signifie « finalement, enfin ».'},
+   {number:6,text:'Η πηγή signifie « la source » (d’eau). Ζωοδόχος est ici un nom propre ; κάτω από signifie « sous, en dessous de ».'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Είναι αργά πια!',solution:'Il est tard maintenant !'},
+   {direction:'el-fr',prompt:'Κοίτα το μπλε χρώμα της θάλασσας!',solution:'Regarde la couleur bleue de la mer !'},
+   {direction:'el-fr',prompt:'Είναι ένα ωραίο μέρος για να μείνεις.',solution:'C’est un bel endroit où séjourner.'},
+   {direction:'el-fr',prompt:'Πού είναι η πηγή;',solution:'Où est la source ?'},
+   {direction:'el-fr',prompt:'Ο πιο απλός τρόπος να πας στο χωριό είναι με λεωφορείο.',solution:'Le moyen le plus simple d’aller au village est le bus.'},
+   {direction:'fr-el',prompt:'Η στάση … δύο χιλιόμετρα από εδώ.',translation:'L’arrêt se trouve à deux kilomètres d’ici.',solution:'Η στάση απέχει δύο χιλιόμετρα από εδώ.'},
+   {direction:'fr-el',prompt:'… πάει στην Αθήνα μαζί σου;',translation:'Qui va à Athènes avec toi ?',solution:'Ποιος πάει στην Αθήνα μαζί σου;'},
+   {direction:'fr-el',prompt:'Το μονοπάτι … από … .',translation:'Le sentier continue par là.',solution:'Το μονοπάτι συνεχίζεται από εκεί.'}
+  ]
+ },
+ {
+  id:'el-les-38',sourceLessonNumber:38,level:'A1',title:'Les animaux du village',sourceTitle:'Τα ζώα του χωριού',subtitle:'Observer les animaux autour des maisons',
+  sourcePages:{dialogue:[133,134,135,136],grammar:[133,134,135,136],exercises:[135,136]},
+  dialogue:[
+   ['','Ήρθαμε!','Írthame!','Nous sommes arrivés !'],
+   ['','Κότες και κατσίκες περνάνε ανάμεσα στα σπιτάκια και τα καλυβάκια.','Kótes ke katsíkes pernáne anámesa sta spitákia ke ta kalivákia.','Des poules et des chèvres passent entre les petites maisons et les petites cabanes.'],
+   ['','Πάνω σ’ ένα σκαλοπάτι τρεις γάτες τρώνε κομμάτια ψαριού.','Páno s’ éna skalopáti tris gátes tróne kommátia psarioú.','Sur une marche, trois chats mangent des morceaux de poisson.'],
+   ['','Ελάτε να δείτε, ένα γαϊδουράκι!','Eláte na dhíte, éna yaidhouráki!','Venez voir, un petit âne !'],
+   ['','Είναι του παππού σου;','Íne tou papoú sou?','Il est à ton grand-père ?'],
+   ['','Ναι, Ψαρός τον λένε.','Ne, Psarós ton léne.','Oui, il s’appelle Psaros.'],
+   ['','Πω πω, κοίτα τι ωραίος!','Po po, kíta ti oréos!','Oh là là, regarde comme il est mignon !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ήρθαμε (« nous sommes arrivés ») est l’aoriste de έρχομαι (« venir »), verbe irrégulier. Le présent et l’aoriste ont des radicaux différents.'},
+   {number:2,text:'Η κότα signifie « la poule » ; η κατσίκα « la chèvre ». Το σπιτάκι est le diminutif de σπίτι (« maison ») et το καλυβάκι celui de καλύβα (« cabane »). Le suffixe -άκι forme souvent des diminutifs neutres.'},
+   {number:3,text:'Το σκαλοπάτι signifie « la marche, la marche d’escalier ». Η γάτα (« le chat ») a pour pluriel οι γάτες. Το ψάρι (« le poisson ») a pour génitif ψαριού.'},
+   {number:4,text:'Το γαϊδουράκι (« le petit âne ») est le diminutif de ο γάιδαρος. Le suffixe -άκι donne un nom neutre.'},
+   {number:5,text:'Ψαρός est le nom de l’âne. Il est construit sur une racine liée à ψάρι (« poisson ») ; la note culturelle du manuel explique son origine.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Πού θα πάμε το καλοκαίρι;',solution:'Où irons-nous en été ?'},
+   {direction:'el-fr',prompt:'Θα πάμε στο εξοχικό μας και θα μείνουμε μερικές μέρες.',solution:'Nous irons dans notre maison de campagne et nous y resterons quelques jours.'},
+   {direction:'el-fr',prompt:'Το σπιτάκι βρίσκεται πλάι στο κύμα.',solution:'La petite maison se trouve au bord des vagues.'},
+   {direction:'el-fr',prompt:'Πότε ξεκινάμε;',solution:'Quand partons-nous ?'},
+   {direction:'el-fr',prompt:'Ξεκινάμε αύριο νωρίς το πρωί.',solution:'Nous partons demain tôt le matin.'},
+   {direction:'fr-el',prompt:'Είμαι από … .',translation:'Je suis d’ici.',solution:'Είμαι από εδώ.'},
+   {direction:'fr-el',prompt:'Τρώω ένα κομμάτι … .',translation:'Je mange un morceau de pain.',solution:'Τρώω ένα κομμάτι ψωμί.'},
+   {direction:'fr-el',prompt:'Το καλυβάκι είναι στην … του βουνού.',translation:'La cabane est au sommet de la montagne.',solution:'Το καλυβάκι είναι στην κορυφή του βουνού.'},
+   {direction:'fr-el',prompt:'Δύο … κοιμούνται στα … .',translation:'Deux petits chats dorment sur les marches.',solution:'Δύο γατάκια κοιμούνται στα σκαλοπάτια.'},
+   {direction:'fr-el',prompt:'Κοίτα το … τι … είναι!',translation:'Regarde comme le poisson est gros !',solution:'Κοίτα το ψάρι τι μεγάλο είναι!'}
+  ]
+ }
 ];
