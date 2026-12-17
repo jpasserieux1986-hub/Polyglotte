@@ -276,4 +276,108 @@ export const portugueseSupplementaryLessons = [
   ],
   sourceNotes:[],exercises:[]
  }
+
+,
+ {
+  id:'pt-les-8',sourceLessonNumber:8,level:'A1',title:'Je n’ai jamais le temps !',sourceTitle:'Nunca tenho tempo!',subtitle:'Proposer un rendez-vous et expliquer ses contraintes',
+  sourcePages:{dialogue:[25,26,27,28],grammar:[25,26,27,28],exercises:[27,28]},
+  dialogue:[
+   ['','Olá, Rita! Tudo bem?','','Salut, Rita ! Tout va bien ?'],
+   ['','Sim, tudo bem.','','Oui, tout va bien.'],
+   ['','Olha, amanhã queres tomar um café depois do almoço às quatro horas?','','Tiens, demain, veux-tu prendre un café après le déjeuner à 16 heures ?'],
+   ['','Desculpa, mas não posso.','','Excuse-moi, mais je ne peux pas.'],
+   ['','Na hora do almoço, também ficamos a trabalhar. Nós temos muito trabalho.','','À l’heure du déjeuner, nous restons aussi travailler. Nous avons beaucoup de travail.'],
+   ['','E podes depois do trabalho?','','Et peux-tu après le travail ?'],
+   ['','Depois do trabalho, não posso beber café para não ter insónias.','','Après le travail, je ne peux pas boire de café pour ne pas avoir d’insomnies.'],
+   ['','E no fim de semana?','','Et le week-end ?'],
+   ['','No fim de semana também não tenho tempo. Desculpa!','','Le week-end non plus, je n’ai pas le temps. Désolée !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Olha! est l’impératif de olhar (« regarder ») et s’emploie familièrement comme « tiens, écoute ». Desculpa! est l’impératif familier de desculpar (« excuser »).'},
+   {number:2,text:'Depois de signifie « après ». Devant un article défini, de se contracte : de + o = do, de + a = da. Ainsi, depois do trabalho (« après le travail »).'},
+   {number:3,text:'Pour indiquer l’heure, on emploie à : às quatro horas (« à quatre heures »). Às est la contraction de a + as.'},
+   {number:4,text:'Ficar a + infinitif exprime une action qui se prolonge ou se poursuit : ficamos a trabalhar (« nous restons travailler »).'},
+   {number:5,text:'Poder (« pouvoir ») est irrégulier au présent : posso, podes, pode, podemos, podem.'},
+   {number:6,text:'Para + infinitif exprime le but. Para não ter insónias signifie « pour ne pas avoir d’insomnies ».'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Amanhã queres tomar um café depois do almoço?',solution:'Demain, veux-tu prendre un café après le déjeuner ?'},
+   {direction:'pt-fr',prompt:'Podes no fim de semana?',solution:'Peux-tu pendant le week-end ?'},
+   {direction:'pt-fr',prompt:'Ela não bebe café para não ter insónias.',solution:'Elle ne boit pas de café pour ne pas avoir d’insomnies.'},
+   {direction:'pt-fr',prompt:'Nós nunca temos tempo!',solution:'Nous n’avons jamais le temps !'},
+   {direction:'pt-fr',prompt:'Na hora do almoço também fico a trabalhar.',solution:'À l’heure du déjeuner, je reste aussi travailler.'},
+   {direction:'fr-pt',prompt:'Ela não bebe café … do … .',translation:'Elle ne boit pas de café après le déjeuner.',solution:'Ela não bebe café depois do almoço.'},
+   {direction:'fr-pt',prompt:'… quero … café.',translation:'Je ne veux jamais boire de café.',solution:'Nunca quero beber café.'},
+   {direction:'fr-pt',prompt:'No fim de semana, não … … um café.',translation:'Le week-end, je ne peux pas prendre un café.',solution:'No fim de semana, não posso tomar um café.'},
+   {direction:'fr-pt',prompt:'Desculpa, mas … não … falar.',translation:'Excuse-moi, mais maintenant tu ne peux pas parler.',solution:'Desculpa, mas agora não podes falar.'},
+   {direction:'fr-pt',prompt:'… tempo … estudar … francês?',translation:'Avons-nous le temps d’étudier le français ?',solution:'Temos tempo para estudar francês?'}
+  ]
+ },
+ {
+  id:'pt-les-9',sourceLessonNumber:9,level:'A1',title:'Nouvelle maison à Lisbonne',sourceTitle:'Casa nova em Lisboa',subtitle:'Décrire un logement et demander où il se trouve',
+  sourcePages:{dialogue:[29,30,31,32],grammar:[29,30,31,32],exercises:[31,32]},
+  dialogue:[
+   ['','Estão contentes com a vossa casa nova?','','Êtes-vous contents de votre nouvelle maison ?'],
+   ['','Estamos muito contentes!','','Nous sommes très contents !'],
+   ['','Temos dois quartos, uma sala e uma cozinha muito grandes.','','Nous avons deux chambres, un salon et une cuisine très grands.'],
+   ['','Onde fica a vossa casa?','','Où se trouve votre maison ?'],
+   ['','Debaixo da ponte.','','Sous le pont.'],
+   ['','Debaixo da ponte?','','Sous le pont ?'],
+   ['','Sim, moramos num prédio novo que fica abaixo da Ponte 25 de Abril, em Lisboa.','','Oui, nous habitons dans un immeuble neuf qui se trouve sous le pont du 25 Avril, à Lisbonne.'],
+   ['','Fico mais descansado!','','Ça me rassure, je suis plus tranquille !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Contente/contente(s) s’accorde avec le sujet. Vossa signifie « votre » lorsqu’on s’adresse à plusieurs personnes ou dans certaines formes de politesse.'},
+   {number:2,text:'Quarto signifie « chambre » ; sala (« salon, pièce ») ; cozinha (« cuisine »). Les adjectifs grandes s’accordent avec les noms féminins sala et cozinha.'},
+   {number:3,text:'Ficar signifie « se trouver, rester » et peut aussi exprimer un changement d’état. Onde fica a vossa casa? signifie « Où se trouve votre maison ? ».'},
+   {number:4,text:'Debaixo de signifie « sous ». Abaixo de signifie « en dessous de ». Ponte signifie « pont » ; prédio signifie « immeuble ».'},
+   {number:5,text:'Mais + adjectif forme le comparatif de supériorité : mais descansado (« plus tranquille, plus rassuré »).'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Ela nunca fica descansada.',solution:'Elle n’est jamais tranquille.'},
+   {direction:'pt-fr',prompt:'Onde fica o vosso prédio?',solution:'Où se trouve votre immeuble ?'},
+   {direction:'pt-fr',prompt:'Vocês não estão contentes com o novo trabalho?',solution:'Vous n’êtes pas contents de votre nouveau travail ?'},
+   {direction:'pt-fr',prompt:'A casa tem três quartos.',solution:'La maison a trois chambres.'},
+   {direction:'pt-fr',prompt:'O meu prédio fica por baixo da ponte.',solution:'Mon immeuble se trouve sous le pont.'},
+   {direction:'fr-pt',prompt:'Nós … aqui.',translation:'Nous habitons ici.',solution:'Nós moramos aqui.'},
+   {direction:'fr-pt',prompt:'A cozinha não … grande.',translation:'La cuisine n’est pas grande.',solution:'A cozinha não é grande.'},
+   {direction:'fr-pt',prompt:'A sala não fica … … meu quarto.',translation:'Le salon ne se trouve pas sous ma chambre.',solution:'A sala não fica por baixo do meu quarto.'},
+   {direction:'fr-pt',prompt:'Eles … estão contentes.',translation:'Ils ne sont jamais contents.',solution:'Eles nunca estão contentes.'},
+   {direction:'fr-pt',prompt:'A ponte é muito … .',translation:'Le pont est très petit.',solution:'A ponte é muito pequena.'}
+  ]
+ },
+ {
+  id:'pt-les-10',sourceLessonNumber:10,level:'A1',title:'Joyeux anniversaire !',sourceTitle:'Parabéns a você!',subtitle:'Souhaiter un anniversaire et offrir un cadeau',
+  sourcePages:{dialogue:[33,34,35,36],grammar:[33,34,35,36],exercises:[35,36]},
+  dialogue:[
+   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…'],
+   ['','Obrigada! Por favor, não cantes! Fico envergonhada.','','Merci ! S’il te plaît, ne chante pas ! Je suis gênée.'],
+   ['','Que surpresa! Como sabes a data do meu aniversário?','','Quelle surprise ! Comment connais-tu la date de mon anniversaire ?'],
+   ['','É segredo! Aqui tens um presente.','','C’est un secret ! Tiens, voici un cadeau.'],
+   ['','Muito obrigada! Não era preciso nada.','','Merci beaucoup ! Il ne fallait pas.'],
+   ['','E tu? Quando fazes anos?','','Et toi ? Quand fêtes-tu ton anniversaire ?'],
+   ['','Faço este mês, em maio, no dia seis.','','Je fête mon anniversaire ce mois-ci, en mai, le six.'],
+   ['','Mas é já amanhã!','','Mais c’est déjà demain !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Você est une forme de politesse qui se conjugue à la troisième personne du singulier. La formule Parabéns a você est très connue dans la chanson d’anniversaire.'},
+   {number:2,text:'Nesta est la contraction de em + esta ; neste est em + este. Les démonstratifs este/esta/isto désignent ce qui est proche du locuteur.'},
+   {number:3,text:'Por favor signifie « s’il te plaît, s’il vous plaît ». Não cantes est une forme de l’impératif négatif, construite avec le subjonctif présent.'},
+   {number:4,text:'Fazer anos signifie « avoir son anniversaire » : faço anos (« c’est mon anniversaire »), fazes anos (« c’est ton anniversaire »).'},
+   {number:5,text:'Não era preciso signifie « il ne fallait pas, ce n’était pas nécessaire ». Era est l’imparfait de ser.'},
+   {number:6,text:'Hoje signifie « aujourd’hui » et amanhã « demain ». On indique la date avec no dia : no dia seis (« le six »).'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Estamos envergonhados!',solution:'Nous sommes gênés !'},
+   {direction:'pt-fr',prompt:'O presente é uma surpresa.',solution:'Le cadeau est une surprise.'},
+   {direction:'pt-fr',prompt:'Por favor, estuda inglês.',solution:'S’il te plaît, étudie l’anglais.'},
+   {direction:'pt-fr',prompt:'Muitos parabéns!',solution:'Toutes mes félicitations !'},
+   {direction:'pt-fr',prompt:'Faço anos no dia 25 de maio.',solution:'Mon anniversaire est le 25 mai.'},
+   {direction:'fr-pt',prompt:'Estamos …!',translation:'Nous sommes gênés !',solution:'Estamos envergonhados!'},
+   {direction:'fr-pt',prompt:'O presente é uma … .',translation:'Le cadeau est une surprise.',solution:'O presente é uma surpresa.'},
+   {direction:'fr-pt',prompt:'Por favor, … inglês.',translation:'S’il te plaît, étudie l’anglais.',solution:'Por favor, estuda inglês.'},
+   {direction:'fr-pt',prompt:'Muitos …!',translation:'Toutes mes félicitations !',solution:'Muitos parabéns!'},
+   {direction:'fr-pt',prompt:'Faço anos no dia … de maio.',translation:'Mon anniversaire est le 25 mai.',solution:'Faço anos no dia 25 de maio.'}
+  ]
+ }
 ];
