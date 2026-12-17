@@ -46,7 +46,7 @@ export const armenianSupplementaryLessons = [
   "id": "hy-les-3",
   "sourceLessonNumber": 3,
   "level": "A1",
-  "title": "Près de la fontaine", sourceTitle:"Աղբյուրի մոտ",
+  "title": "Près de la source", sourceTitle:"Աղբյուրի մոտ",
   "subtitle": "Parler de l’eau et proposer de boire",
   "sourcePages": {
     "dialogue": [
@@ -101,7 +101,7 @@ export const armenianSupplementaryLessons = [
   ],
   "sourceNotes": [
     {"number":1,"text":"Après ղ (gh), բ (b) se prononce p."},
-    {"number":2,"text":"Il faut bien rouler le r dans սառը (sarre, « fraîche »)."},
+    {"number":2,"text":"Il faut bien rouler le r dans սառը (sarre, « froide »)."},
     {"number":3,"text":"La voyelle ու (ou) est une lettre à part entière dans l’alphabet arménien réformé. Elle provient historiquement de ո (vo) et ի (hioun) ; lorsqu’elle est initiale, seule la première partie prend la majuscule."}
   ],
   "exercises": [
@@ -113,7 +113,7 @@ export const armenianSupplementaryLessons = [
     {
       "direction": "hy-fr",
       "prompt": "Աղբյուրի մոտ։",
-      "solution": "Près de la fontaine."
+      "solution": "Près de la source."
     },
     {
       "direction": "hy-fr",
@@ -129,7 +129,7 @@ export const armenianSupplementaryLessons = [
     {
       "direction": "fr-hy",
       "prompt": "… ջուր խմենք։",
-      "translation": "Buvons de l’eau fraîche.",
+      "translation": "Buvons de l’eau froide.",
       "solution": "Սառը ջուր խմենք։ — Sarre djour kheménq"
     },
     {
