@@ -757,7 +757,18 @@ export const armenianSupplementaryLessons = [
 ],sourceNotes:[
 {number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
 {number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'}
-],exercises:[]}
+],exercises:[
+{direction:'hy-fr',prompt:'Հաջողություն եմ մաղթում նրան։',solution:'Je lui souhaite du succès.'},
+{direction:'hy-fr',prompt:'Պատրաստվում է ատամնաբույժ դառնալ։',solution:'Il se prépare à devenir dentiste.'},
+{direction:'hy-fr',prompt:'Քույրերիցս մեկը դերասանուհի է։',solution:'L’une de mes sœurs est comédienne.'},
+{direction:'hy-fr',prompt:'Դու բոլորովին չես փոխվել։',solution:'Tu n’as pas du tout changé.'},
+{direction:'hy-fr',prompt:'Ես քեզ հազիվ ճանաչեցի։',solution:'Je t’ai à peine reconnu.'},
+{direction:'fr-hy',prompt:'Շատ … եմ, որ հանդիպեցինք։',translation:'Je suis très heureux que nous nous soyons rencontrés.',solution:'Շատ ուրախ եմ, որ հանդիպեցինք։'},
+{direction:'fr-hy',prompt:'Հակոբ, դու … թե ոչ։',translation:'Hakop, tu es marié ou non ?',solution:'Հակոբ, դու ամուսնացե՞լ ես, թե՞ ոչ։'},
+{direction:'fr-hy',prompt:'Այս տարի ավարտեցի համալսարանի … բաժինը։',translation:'Cette année, j’ai terminé la section histoire de l’université.',solution:'Այս տարի ավարտեցի համալսարանի պատմության բաժինը։'},
+{direction:'fr-hy',prompt:'Այժմ … եմ դպրոցում։',translation:'J’enseigne actuellement dans une école.',solution:'Այժմ դասավանդում եմ դպրոցում։'},
+{direction:'fr-hy',prompt:'Քույրերդ և եղբայրներդ …։',translation:'Tes sœurs et tes frères, que font-ils et comment vont-ils ?',solution:'Քույրերդ և եղբայրներդ ինչ են անում, ինչպե՞ս են։'}
+]}
 
 ,
 {id:'hy-les-34',sourceLessonNumber:34,level:'A1',title:'Dans le jardin zoologique',sourceTitle:'Կենդանաբանական այգում',subtitle:'Parler des animaux au zoo',sourcePages:{dialogue:[383,384,385],grammar:[383,384,385],exercises:[385]},dialogue:[
@@ -859,7 +870,18 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Նեղանալ signifie « se rétrécir » lorsqu’il s’agit d’un vêtement ; լայնանալ signifie « s’élargir ».'},
 {number:4,text:'La conditionnelle en եթե (« si ») peut introduire une hypothèse : եթե մարզանք անեիր և քիչ ուտեիր…'},
 {number:5,text:'Ոչինչ չեմ ուտի signifie « je ne mangerai rien » ; le futur négatif est construit avec չեմ.'}
-],exercises:[]},
+],exercises:[
+{direction:'hy-fr',prompt:'Այդ դեպքում ես կմնամ տանը։',solution:'Dans ce cas, je resterai à la maison.'},
+{direction:'hy-fr',prompt:'Ուզում ես ասել, որ ներկայացանալի չեմ։',solution:'Tu veux dire que je ne suis pas présentable ?'},
+{direction:'hy-fr',prompt:'Բոլոր զգեստներս նեղացել են։',solution:'Toutes mes robes ont rétréci.'},
+{direction:'hy-fr',prompt:'Նրանք շատ բծախնդիր մարդիկ են։',solution:'Ce sont des gens très pointilleux.'},
+{direction:'hy-fr',prompt:'Լավ կլիներ, որ սափրվեիր։',solution:'Tu ferais bien de te raser.'},
+{direction:'fr-hy',prompt:'Միևնույն … է։',translation:'C’est la même histoire.',solution:'Միևնույն պատմությունն է։'},
+{direction:'fr-hy',prompt:'Նրանք մեզ … ժամը ութին։',translation:'Ils nous attendent à huit heures.',solution:'Նրանք մեզ սպասում են ժամը ութին։'},
+{direction:'fr-hy',prompt:'Դու դեռ …։',translation:'Toi, tu n’es pas encore habillé.',solution:'Դու դեռ չես հագնվել։'},
+{direction:'fr-hy',prompt:'Պետք է ամեն օր …։',translation:'Il faut faire de la gymnastique tous les jours.',solution:'Պետք է ամեն օր մարզանք անել։'},
+{direction:'fr-hy',prompt:'Այդ դեպքում … ճաշին։',translation:'Dans ce cas, va au dîner tout seul.',solution:'Այդ դեպքում մենակ գնա ճաշին։'}
+]},
 {id:'hy-les-45',sourceLessonNumber:45,level:'A1',title:'À la pharmacie',sourceTitle:'Դեղատանը',subtitle:'Expliquer un malaise et demander de l’aide',sourcePages:{dialogue:[419,420,421,422],grammar:[419,420,421],exercises:[422]},dialogue:[
 ['','Խնդրում եմ, ինձ մի դեղ տվեք սրտխառնոցս և գլխացավս հանգստացնելու համար։','Khentroum ém, indz mi dégh tdevéq sertdkharmotses yév gelkhatsaves hangestdatsnelou hamar','S’il vous plaît, donnez-moi un médicament pour calmer ma nausée et mon mal de tête.'],
 ['','Առանց դեղատոմսի դժվար է, ավելի լավ է, որ գնաք բժշկի։','Arrants déghatdomsi dejvar é, avéli lav é, vor genaq béjichki','Sans ordonnance, c’est difficile ; il vaut mieux que vous alliez chez un médecin.'],
