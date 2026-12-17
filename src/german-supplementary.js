@@ -225,4 +225,33 @@ export const germanSupplementaryLessons = [
     }
   ]
 }
+,
+ {id:'de-les-12',sourceLessonNumber:12,level:'A1',title:"C’est toi, Janina ?",subtitle:'Laisser un message et rappeler quelqu’un',dialogue:[
+  ['','Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.','','Bonjour ! C’est le répondeur de Janina Fischer.'],
+  ['','Leider habe ich im Moment keine Zeit.','','Malheureusement, je ne suis pas libre pour le moment (je n’ai aucun temps).'],
+  ['','Hinterlassen Sie bitte eine Nachricht!','','Laissez un message, s’il vous plaît !'],
+  ['','Ich rufe zurück. Danke und bis bald!','','Je vous rappellerai. Merci et à bientôt !'],
+  ['','Hallo, Janina, ich bin’s, Thorsten.','','Allô, Janina, c’est Thorsten.'],
+  ['','Ich komme gern heute Abend mit.','','Je viendrai volontiers avec toi ce soir.'],
+  ['','Also bis später! Tschüs.','','Alors à plus tard ! Salut.']
+ ],sourceNotes:[
+  {number:1,text:'Dans Bist du’s ?, l’apostrophe marque l’élision d’une lettre, notamment le e du pronom es : Bist du es? devient Bist du’s? (« C’est toi ? »).'},
+  {number:2,text:'En allemand, le sujet et le verbe s’inversent pour former une question (Bist du zu Haus?) mais aussi dans une proposition affirmative lorsque le sujet n’occupe pas la première place. Le verbe conjugué garde sa deuxième position : Leider bist du nicht zu Hause.'},
+  {number:3,text:'Haben Zeit signifie « avoir le temps » : Ich habe Zeit, j’ai le temps ; ich habe keine Zeit, je n’ai pas le temps. Zeit est féminin : die Zeit.'},
+  {number:4,text:'Hinterlassen signifie « laisser » lorsqu’on laisse quelque chose derrière soi. Dans le dialogue, Hinterlassen Sie bitte eine Nachricht! signifie « Laissez un message, s’il vous plaît ! ».'},
+  {number:5,text:'Dans zurückrufen, « rappeler (par téléphone) », la particule séparable zurück se détache du verbe lorsqu’il est conjugué : Ich rufe zurück. Elle se retrouve à la fin de la phrase.'},
+  {number:6,text:'Mitkommen signifie « accompagner, venir avec ». Mit est ici une particule séparable et non une préposition ; elle se place à la fin de la phrase : Ich komme gern mit.'}
+ ],exercises:[
+  {direction:'de-fr',prompt:'Warum hast du keine Zeit?',solution:'Pourquoi n’as-tu pas le temps ?'},
+  {direction:'de-fr',prompt:'Wir gehen in die Stadt, kommt ihr mit?',solution:'Nous allons en ville, venez-vous avec nous ?'},
+  {direction:'de-fr',prompt:'Frau Fischer ist leider nicht zu Hause.',solution:'Mme Fischer n’est malheureusement pas à la maison.'},
+  {direction:'de-fr',prompt:'Ich bleibe bis heute Abend hier, rufen Sie mich bitte zurück!',solution:'Je reste ici jusqu’à ce soir, rappelez-moi, s’il vous plaît !'},
+  {direction:'de-fr',prompt:'Sind Sie’s, Herr Spielberg? — Ja, ich bin’s.',solution:'C’est vous, monsieur Spielberg ? — Oui, c’est moi.'},
+  {direction:'fr-de',prompt:'Hallo, Thomas, … …’s, Julia, … mich bitte … !',translation:'Allô, Thomas, c’est moi, Julia, rappelle-moi, s’il te plaît !',solution:'Hallo, Thomas, ich bin’s, Julia, ruf mich bitte zurück!'},
+  {direction:'fr-de',prompt:'… … ist nicht zu Hause.',translation:'C’est le répondeur, ils ne sont pas à la maison.',solution:'Der Anrufbeantworter — sie sind nicht zu Hause.'},
+  {direction:'fr-de',prompt:'… — … hat sie Sonntag … … .',translation:'Malheureusement, elle n’a pas le temps dimanche.',solution:'Leider — keine Zeit — hat sie Sonntag keine Zeit.'},
+  {direction:'fr-de',prompt:'… du mit? — … ich mit.',translation:'Viens-tu avec moi boire une bière ? — Bien sûr.',solution:'Kommst du mit? — Natürlich komme ich mit.'},
+  {direction:'fr-de',prompt:'… Sie bitte … ! Tschüs und bis … !',translation:'Laissez un message, s’il vous plaît ! Salut et à bientôt !',solution:'Hinterlassen Sie bitte eine Nachricht! Tschüs und bis bald!'}
+ ]}
+
 ];
