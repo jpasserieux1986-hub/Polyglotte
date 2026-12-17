@@ -498,4 +498,73 @@ export const portugueseSupplementaryLessons = [
    {direction:'fr-pt',prompt:'Que idade têm vocês?',translation:'Quel âge avez-vous ?',solution:'Que idade têm vocês?'}
   ]
  }
+
+,
+ {
+  id:'pt-les-14-revision',sourceLessonNumber:14,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Pronoms, verbes, accords, questions et nombres',
+  sourcePages:{grammar:[49,50,51,52,53,54,55]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les verbes réguliers se répartissent en trois conjugaisons : -ar (falar), -er (escrever) et -ir (abrir). Au présent, les terminaisons varient selon les personnes. Au pluriel : nós falamos/escrevemos/abrimos ; vocês falam/escrevem/abrem ; eles/elas falam/escrevem/abrem.'},
+   {number:2,text:'Plusieurs verbes fréquents sont irréguliers : ter (tenho, tens, tem, temos, têm), querer (quero, queres, quer, queremos, querem), poder (posso, podes, pode, podemos, podem), fazer (faço, fazes, faz, fazemos, fazem) et trazer (trago, trazes, traz, trazemos, trazem).'},
+   {number:3,text:'Ser et estar sont deux auxiliaires essentiels. Ser exprime notamment une identité ou une caractéristique ; estar décrit souvent un état ou une situation. Présent : sou/és/é/somos/são ; estou/estás/está/estamos/estão.'},
+   {number:4,text:'Les noms portugais ont un genre grammatical. Les terminaisons -o et -a sont fréquentes pour le masculin et le féminin, mais il existe des exceptions : o dia est masculin, a mão est féminin.'},
+   {number:5,text:'Les noms de personnes et les adjectifs peuvent varier en genre : funcionário/funcionária, professor/professora, português/portuguesa, francês/francesa. Certains noms ont une forme identique au masculin et au féminin.'},
+   {number:6,text:'Le pluriel se forme souvent en ajoutant -s : casa/casas, novo/novos. Les mots terminés par -r ou -z prennent généralement -es ; les mots en -m changent -m en -ns ; les mots en -ão ont plusieurs pluriels possibles.'},
+   {number:7,text:'Les questions peuvent être formées par la seule intonation, sans inversion : Eles têm 30 anos? (« Ils ont 30 ans ? »). Avec un mot interrogatif, celui-ci se place en tête : Quando fazes anos? (« Quand fêtes-tu ton anniversaire ? »).'},
+   {number:8,text:'Les principaux mots interrogatifs sont quem (« qui »), onde (« où »), quando (« quand »), como (« comment »), que/qual (« quel »), quantos/quantas (« combien de ») et porque (« pourquoi »).'},
+   {number:9,text:'Les nombres cardinaux jusqu’à 39 : zero, um/uma, dois/duas, três, quatro, cinco, seis, sete, oito, nove, dez, onze, doze, treze, catorze, quinze, dezasseis, dezassete, dezoito, dezanove, vinte, vinte e um/uma, vinte e dois/duas, vinte e três, vinte e quatro, vinte e cinco, vinte e seis, vinte e sete, vinte e oito, vinte e nove, trinta, trinta e um/uma, trinta e dois/duas, trinta e três, trinta e quatro, trinta e cinco, trinta e seis, trinta e sete, trinta e oito, trinta e nove.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'pt-les-14-revision-dialogue',sourceLessonNumber:14,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Parler de sa maison, de sa famille et de son oncle',
+  sourcePages:{dialogue:[55,56]},dialogue:[
+   ['','Gostas da tua casa nova?','','Tu aimes ta nouvelle maison ?'],
+   ['','Sim, estou contente com a casa. Tem quatro quartos.','','Oui, je suis satisfait de la maison. Elle dispose de quatre chambres.'],
+   ['','Tem quatro quartos?','','Quatre chambres ?'],
+   ['','Sim, nós somos muitos.','','Oui, nous sommes nombreux.'],
+   ['','Quem mora na tua casa de Lisboa?','','Qui habite dans ta maison à Lisbonne ?'],
+   ['','Moramos eu, os meus irmãos e um tio que está em Lisboa.','','J’y habite avec mes frères et sœurs et un oncle qui est à Lisbonne.'],
+   ['','Que idade tem o teu tio?','','Quel âge a ton oncle ?'],
+   ['','Ele já tem trinta anos, é mais velho do que nós.','','Il a déjà trente ans, il est plus âgé que nous.'],
+   ['','É professor de português como língua estrangeira.','','Il est professeur de portugais comme langue étrangère.'],
+   ['','Tem muito trabalho, nem tem tempo para tomar um café com os sobrinhos.','','Il a beaucoup de travail, il n’a même pas le temps de prendre un café avec ses neveux.']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'pt-les-15',sourceLessonNumber:15,level:'A1',title:'Au restaurant italien',sourceTitle:'No restaurante italiano',subtitle:'Choisir un restaurant et commander des pizzas',
+  sourcePages:{dialogue:[57,58,59,60],grammar:[57,58,59,60],exercises:[59,60]},
+  dialogue:[
+   ['','Que restaurante preferem?','','Quel restaurant préférez-vous ?'],
+   ['','Eu cá prefiro um restaurante de comida italiana.','','Moi, je préfère un restaurant de cuisine italienne.'],
+   ['','Eu conheço o restaurante Pádua, que fica já por baixo da casa de uma amiga.','','Je connais le restaurant Padoue, qui se trouve juste en dessous de la maison d’une amie.'],
+   ['','Já cá estamos! O que vamos encomendar? Duas pizzas para nós quatro?','','Nous y sommes ! Qu’allons-nous commander ? Deux pizzas pour nous quatre ?'],
+   ['','Sim. E com que ingredientes?','','Oui. Et avec quels ingrédients ?'],
+   ['','Prefiro tomate e queijo. Fiambre e chouriço, nem por isso.','','Je préfère la tomate et le fromage. Le jambon et le chorizo, pas tellement.'],
+   ['','Oh! Temos os gostos todos ao contrário!','','Oh ! Nous avons des goûts complètement opposés !'],
+   ['','Então encomendamos duas pizzas diferentes, para a comida agradar a todos!','','Alors commandons deux pizzas différentes, pour que le repas plaise à tout le monde !'],
+   ['','Por mim, parece-me bem. E vocês dois também concordam? Ainda bem!','','Pour ma part, cela me semble bien. Et vous deux, vous êtes d’accord aussi ? Tant mieux !'],
+   ['','Então vamos a isso!','','Alors, allons-y !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Eu cá est une expression qui met l’accent sur le point de vue du locuteur : « moi, en ce qui me concerne ». Por mim a un sens proche : « pour ma part ».'},
+   {number:2,text:'Contrário signifie « contraire, opposé ». Ao contrário signifie « à l’inverse, à l’opposé ».'},
+   {number:3,text:'Agradar signifie « plaire ». Il se construit généralement avec un complément introduit par a : A pizza agrada a todos (« La pizza plaît à tout le monde »).'},
+   {number:4,text:'Parece-me bem signifie « cela me semble bien ». Parecer peut être accompagné d’un pronom complément : parece-me (« cela me semble »).'},
+   {number:5,text:'Encomendar signifie « commander » (un plat, un repas). Fiambre signifie « jambon » ; chouriço est une saucisse fumée portugaise.'}
+  ],
+  exercises:[
+   {direction:'pt-fr',prompt:'Eu prefiro um restaurante de comida italiana.',solution:'Je préfère un restaurant de cuisine italienne.'},
+   {direction:'pt-fr',prompt:'Eu conheço um bom restaurante.',solution:'Je connais un bon restaurant.'},
+   {direction:'pt-fr',prompt:'Eu não gosto de fiambre.',solution:'Je n’aime pas le jambon.'},
+   {direction:'pt-fr',prompt:'Vamos encomendar uma pizza.',solution:'Nous allons commander une pizza.'},
+   {direction:'pt-fr',prompt:'Eles concordam.',solution:'Ils sont d’accord.'},
+   {direction:'fr-pt',prompt:'O que vamos …?',translation:'Qu’allons-nous commander ?',solution:'O que vamos encomendar?'},
+   {direction:'fr-pt',prompt:'Vocês … queijo e chouriço.',translation:'Vous préférez le fromage et le chorizo.',solution:'Vocês preferem queijo e chouriço.'},
+   {direction:'fr-pt',prompt:'Temos gostos muito … .',translation:'Nous avons des goûts très différents.',solution:'Temos gostos muito diferentes.'},
+   {direction:'fr-pt',prompt:'Por mim, …-me bem.',translation:'Pour moi, ça me semble bien.',solution:'Por mim, parece-me bem.'},
+   {direction:'fr-pt',prompt:'Ainda …!',translation:'Tant mieux !',solution:'Ainda bem!'}
+  ]
+ }
 ];
