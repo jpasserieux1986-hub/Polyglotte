@@ -1301,4 +1301,44 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Κάθε χρόνο δημοσιεύει μερικά βιβλία.',solution:'Chaque année, il publie quelques livres.'}
   ]
  }
+
+,
+ {
+  id:'el-les-47',sourceLessonNumber:47,level:'A1',title:'Les nouvelles',sourceTitle:'Τα νέα',subtitle:'Parler de ses études, de ses projets et de la situation économique',
+  sourcePages:{dialogue:[173,174,175,176],grammar:[173,174,175,176],exercises:[175,176]},
+  dialogue:[
+   ['','Για πες μου για σένα! Τα νέα σου;','Ya pes mou ya séna! Ta néa sou?','Dis-moi donc, et toi, quelles nouvelles ?'],
+   ['','Ο μπαμπάς μας είπε ότι θα πας στη Λυών.','O babás mas ípe óti tha pas sti Lión.','Ton père nous a dit que tu allais aller à Lyon.'],
+   ['','Σωστά, ήμουν υποψήφιος και με πήραν με εξετάσεις.','Sostá, ímoun ipopsífios ke me píran me exetásis.','Exactement, j’étais candidat et j’ai été pris après un examen.'],
+   ['','Πράγματι, με τη δύσκολη οικονομική κατάσταση στη χώρα μας,','Prágmati, me ti dhískoli ikonomikí katástasi sti chóra mas,','C’est vrai, avec la situation économique difficile dans notre pays,'],
+   ['','αναγνωρίζω ότι είμαι τυχερός που μπορώ να συνεχίσω τις σπουδές μου.','anagh norízo óti íme ticherós pou boró na sinechíso tis spoudhés mou.','je reconnais que j’ai de la chance de pouvoir continuer mes études.'],
+   ['','Και τι λέει η Βάσω;','Ke ti léi i Vásso?','Et que dit Vasso ?'],
+   ['','Ευχαριστήθηκε και θα κάνει λίγη υπομονή.','Eftichist íke ke tha káni líghi ipomoní.','Elle est contente et elle fera preuve d’un peu de patience.'],
+   ['','Ένας χρόνος περνάει τόσο γρήγορα.','Énas chrónos pern ái tóso grígora.','Une année passe si vite.'],
+   ['','Αμέ! Σε ξέρουμε και το παραξέρουμε, παιδί μου.','Amé! Se xéroume ke to paraxéroume, pedhí mou.','Ah ! Nous te connaissons et nous te connaissons très bien, mon enfant.'],
+   ['','Και γελάνε όλοι με την καρδιά τους.','Ke yeláne óli me tin kardiá tous.','Et tous rient de bon cœur.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Τα νέα signifie « les nouvelles ». Για πες μου est une formule familière qui signifie « allez, raconte-moi ».'},
+   {number:2,text:'Ήμουν est l’imparfait de είμαι (« être »). Il sert à décrire un état ou une situation dans le passé : ήμουν υποψήφιος (« j’étais candidat »).'},
+   {number:3,text:'Με πήραν (« ils m’ont pris, ils m’ont accepté ») est l’aoriste de παίρνω. Dans ce contexte, il signifie « j’ai été admis ».'},
+   {number:4,text:'Οικονομική κατάσταση signifie « situation économique ». Δύσκολος, δύσκολη, δύσκολο signifie « difficile ».'},
+   {number:5,text:'Αναγνωρίζω signifie « reconnaître, admettre ». Τυχερός, τυχερή, τυχερό signifie « chanceux ».'},
+   {number:6,text:'Ευχαριστιέμαι signifie « être content, se réjouir ». Ευχαριστήθηκε est l’aoriste de la voix médio-passive : « elle s’est réjouie, elle a été contente ».'},
+   {number:7,text:'Κάνω υπομονή signifie « être patient, prendre son mal en patience ». Υπομονή est le nom « patience ».'},
+   {number:8,text:'Παραξέρω signifie « savoir très bien, connaître parfaitement ». Le préfixe παρα- renforce ici le sens du verbe.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Είναι καλή κοπέλα, ευχαριστιέμαι όταν τη βλέπω.',solution:'C’est une gentille fille, je suis toujours content quand je la vois.'},
+   {direction:'el-fr',prompt:'Λένε ότι η οικονομική κατάσταση είναι δύσκολη εκεί.',solution:'On dit que la situation économique est difficile là-bas.'},
+   {direction:'el-fr',prompt:'Ο ελαιώνας του παππού είναι παλιός αλλά δίνει καλές ελιές κάθε χρόνο.',solution:'L’oliveraie du grand-père est vieille, mais elle donne de bonnes olives chaque année.'},
+   {direction:'el-fr',prompt:'Τι κάνεις στον ελεύθερο χρόνο σου;',solution:'Que fais-tu pendant ton temps libre ?'},
+   {direction:'el-fr',prompt:'Πρέπει να κάνεις υπομονή!',solution:'Tu dois faire preuve de patience !'},
+   {direction:'fr-el',prompt:'Γιατί είσαι …;',translation:'Pourquoi es-tu candidat ?',solution:'Γιατί είσαι υποψήφιος;'},
+   {direction:'fr-el',prompt:'Δεν βγήκε ο … … μου.',translation:'Mon chiffre porte-bonheur n’est pas sorti.',solution:'Δεν βγήκε ο τυχερός αριθμός μου.'},
+   {direction:'fr-el',prompt:'… το ταξίδι.',translation:'J’ai pris plaisir à faire ce voyage.',solution:'Ευχαριστήθηκα το ταξίδι.'},
+   {direction:'fr-el',prompt:'Στην Ελλάδα οι ελιές δίνουν … … .',translation:'En Grèce, les oliviers donnent une bonne huile.',solution:'Στην Ελλάδα οι ελιές δίνουν καλό λάδι.'},
+   {direction:'fr-el',prompt:'Πρέπει να έχεις … με τα παιδιά.',translation:'Tu dois avoir de la patience avec les enfants.',solution:'Πρέπει να έχεις υπομονή με τα παιδιά.'}
+  ]
+ }
 ];
