@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode arménien.
 export const armenianSupplementaryLessons = [
- {id:'hy-les-1',sourceLessonNumber:1,level:'A1',title:'Bonjour',subtitle:'Premiers échanges et salutations',dialogue:[
+ {id:'hy-les-1',sourceLessonNumber:1,level:'A1',title:'Bonjour', sourceTitle:"Բարև",subtitle:'Premiers échanges et salutations',dialogue:[
   ['','Բարև ձեզ։','Barév dzez','Bonjour (à vous).'],
   ['','Բարև։','Barév','Bonjour.'],
   ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
@@ -16,7 +16,7 @@ export const armenianSupplementaryLessons = [
  ]}
 
 ,
- {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
+ {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Σήμερα",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
   ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
   ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
@@ -34,7 +34,7 @@ export const armenianSupplementaryLessons = [
   "id": "hy-les-3",
   "sourceLessonNumber": 3,
   "level": "A1",
-  "title": "Près de la fontaine",
+  "title": "Près de la fontaine", sourceTitle:"Աղբյուրի մոտ",
   "subtitle": "Parler de l’eau et proposer de boire",
   "sourcePages": {
     "dialogue": [
