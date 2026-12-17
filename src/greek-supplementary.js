@@ -197,7 +197,7 @@ export const greekSupplementaryLessons = [
   dialogue:[
    ['','Η Λίτσα και ο Κώστας είναι φίλοι.','I Lítsa ke o Kóstas íne fíli.','Litsa et Kostas sont amis.'],
    ['','Μένουν στην Πάτρα.','Ménoun stin Pátra.','Ils habitent à Patras.'],
-   ['','Ο Κώστας είναι ο φίλος του Νίκου.','O Kóstas íne o fílos tou Ní kou.','Kostas est l’ami de Nikos.'],
+   ['','Ο Κώστας είναι ο φίλος του Νίκου.','O Kóstas íne o fílos tou Níkou.','Kostas est l’ami de Nikos.'],
    ['','Ο Νίκος μένει στην Αθήνα.','O Níkos méni stin Athína.','Nikos habite à Athènes.'],
    ['','Σήμερα οι τρεις φίλοι είναι στο πλοίο για την Καλόνησο.','Símera i tris fíli íne sto plío ya tin Kalóniso.','Aujourd’hui, les trois amis sont sur le bateau pour Kalonissos.']
   ],
