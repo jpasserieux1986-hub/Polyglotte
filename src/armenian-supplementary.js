@@ -1141,7 +1141,13 @@ export const armenianSupplementaryLessons = [
 ],sourceNotes:[
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
 {number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
-],exercises:[]}
+],exercises:[
+{direction:'fr-hy',prompt:'Այսօր … է։',translation:'Aujourd’hui, nous sommes le vingt.',solution:'Այսօր ամսի քսանն է։'},
+{direction:'fr-hy',prompt:'Չգիտեմ ինչ … այսօր։',translation:'Je ne sais pas quoi préparer aujourd’hui.',solution:'Չգիտեմ ինչ պատրաստել այսօր։'},
+{direction:'fr-hy',prompt:'Կտեսնես, որ ավելի …։',translation:'Tu verras, tu te sentiras mieux.',solution:'Կտեսնես, որ ավելի լավ կզգաս քեզ։'},
+{direction:'fr-hy',prompt:'Առանց տաք … նա չի բավարարվի։',translation:'Il ne sera pas satisfait sans repas chaud.',solution:'Առանց տաք ճաշի նա չի բավարարվի։'},
+{direction:'fr-hy',prompt:'Պետրոսը լավ … ունի։',translation:'Pétros a bon appétit.',solution:'Պետրոսը լավ ախորժակ ունի։'}
+]}
 
 ,
 {id:'hy-les-7-revision',sourceLessonNumber:7,level:'A1',title:'Révision',sourceTitle:'Արտագրել',subtitle:'Reconnaître les lettres et recopier les phrases des premières leçons',sourcePages:{grammar:[322,323]},dialogue:[],sourceNotes:[
