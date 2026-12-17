@@ -619,11 +619,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Վերելակը չի աշխատում։',solution:'L’ascenseur ne fonctionne pas.'},
 {direction:'hy-fr',prompt:'Ես կնոջս հետ եմ։',solution:'Je suis avec mon épouse.'},
 {direction:'hy-fr',prompt:'Այս եղանակին ազատ սենյակներ շատ կան։',solution:'À cette saison, il y a beaucoup de chambres libres.'},
-{direction:'fr-hy',prompt:'Ազատ … չունեմ։',translation:'Je n’ai pas de chambre libre.',solution:'Ազատ սենյակ չունեմ։'},
-{direction:'fr-hy',prompt:'Ես ձեզ համար … մի բան կանեմ։',translation:'Je ferai quelque chose pour vous.',solution:'Ես ձեզ համար մի բան կանեմ։'},
-{direction:'fr-hy',prompt:'… տեսնում եք։',translation:'Comme vous voyez.',solution:'Ինչպես տեսնում եք։'},
-{direction:'fr-hy',prompt:'… հարկում։',translation:'Au septième étage.',solution:'Յոթերորդ հարկում։'},
-{direction:'fr-hy',prompt:'Մինչև … սենյակ ազատվի։',translation:'Jusqu’à ce qu’une autre chambre se libère.',solution:'Մինչև որ ուրիշ սենյակ ազատվի։'}
+
 ]},
 {id:'hy-les-30',sourceLessonNumber:30,level:'A1',title:'Je ne peux pas aller à l’école',sourceTitle:'Դպրոց գնալ չեմ կարող',subtitle:'Parler de symptômes et de santé',sourcePages:{dialogue:[372,373,374],grammar:[373,374],exercises:[374]},dialogue:[
 ['','Ես այսօր դպրոց գնալ չեմ կարող, կոկորդս ցավում է, իսկ երբ փորձում եմ վեր կենալ, գլուխս է պտտվում։','Yés aïsor depbrots genal tchém karogh, kokortes tsavoum é, isk yérp portsoum ém vér kénal, geloukhes é pbetdetdvoum','Aujourd’hui, je ne peux pas aller à l’école : j’ai mal à la gorge et, quand j’essaie de me lever, j’ai la tête qui tourne.'],
