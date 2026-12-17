@@ -341,4 +341,36 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… Straße … links, die Oper … rechts.',translation:'La deuxième rue à gauche, l’opéra ensuite à droite.',solution:'Die zweite Straße links, die Oper gleich rechts.'}
   ]
 }
+
+,
+ {
+  id:'de-les-16',sourceLessonNumber:16,level:'A1',title:'Pourquoi le temps passe-t-il si vite ?',sourceTitle:'Warum vergeht die Zeit so schnell?',subtitle:'Parler des horaires de train et prendre congé',
+  sourcePages:{dialogue:[65,67],grammar:[65,66,67],exercises:[67,68]},
+  dialogue:[
+   ['','Um wie viel Uhr fährt dein Zug ab?','','À quelle heure part ton train ?'],
+   ['','In drei Minuten, um sechzehn Uhr achtzehn, Gleis zwölf.','','Dans trois minutes, à seize heures dix-huit, voie douze.'],
+   ['','Das ist hier.','','C’est ici.'],
+   ['','Komm, steig schnell ein!','','Viens, monte vite !'],
+   ['','Achtung an Gleis zwölf, die Türen schließen.','','Attention, voie douze, les portes se ferment.'],
+   ['','Der Zug nach Hannover fährt ab.','','Le train pour Hanovre part.'],
+   ['','Gute Reise! Und vergiss nicht: ich liebe dich!','','Bon voyage ! Et n’oublie pas : je t’aime !'],
+   ['','Warte, gib mir noch einen Kuss!','','Attends, donne-moi encore un baiser !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Fahren signifie « aller » en train, en voiture, etc., mais pas à pied. Abfahren signifie « partir » ; la particule séparable ab exprime ici l’éloignement. Au présent, le a du radical devient ä aux deuxième et troisième personnes du singulier : du fährst, er/sie/es fährt.'},
+   {number:2,text:'De treize à dix-neuf, les nombres se composent de l’unité suivie de zehn : dreizehn, vierzehn, fünfzehn, etc. Pour indiquer une heure précise, on emploie um : um sechzehn Uhr achtzehn (« à seize heures dix-huit »).'},
+   {number:3,text:'Einsteigen signifie « monter dans » un véhicule. Il s’agit d’un verbe à particule séparable : Komm, steig schnell ein! (« Viens, monte vite ! »). La particule porte l’accent. Le contraire est aussteigen (« descendre d’un véhicule »).'},
+   {number:4,text:'L’impératif de la deuxième personne du singulier est généralement identique au radical : komm! (« viens ! »), steig ein! (« monte ! »). On peut parfois ajouter un -e final, mais cette forme est de moins en moins courante.'},
+   {number:5,text:'Vergessen (« oublier ») est irrégulier : la voyelle du radical se change en i aux deuxième et troisième personnes du singulier et à l’impératif du singulier : du vergisst, er vergisst, vergiss!'},
+   {number:6,text:'Le pronom du (« tu ») devient dich (« te ») lorsqu’il est complément d’objet direct à l’accusatif : Ich liebe dich (« je t’aime »).'},
+   {number:7,text:'Pour les verbes dont le radical se termine par -t ou -d, le -e est obligatoire à l’impératif du singulier : warte! (« attends ! »), antworte! (« réponds ! »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Um wie viel Uhr fährt der Zug nach Berlin ab?',solution:'À quelle heure part le train pour Berlin ?'},
+   {direction:'de-fr',prompt:'Thomas hat einen Platz für die Oper heute Abend.',solution:'Thomas a une place pour l’opéra ce soir.'},
+   {direction:'de-fr',prompt:'Gute Reise! Ruf mich von Berlin aus an!',solution:'Bon voyage ! Appelle-moi de Berlin !'},
+   {direction:'de-fr',prompt:'Gibst du mir noch einen Kuss?',solution:'Tu me donnes encore un baiser ?'},
+   {direction:'de-fr',prompt:'Warte, ich nehme auch den Zug nach Hannover.',solution:'Attends, moi aussi je prends le train pour Hanovre.'}
+  ]
+ }
 ];
