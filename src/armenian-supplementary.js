@@ -1112,7 +1112,7 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440,441]},dialogue:[
 ['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Tchgitdém intch kerakour pbatdrastél aïsor','Je ne sais pas quel plat préparer aujourd’hui.'],
 ['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','Chouchan, karogh és mi khorhourt tdal indz','Chouchan, peux-tu me donner un conseil ?'],
-['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat chaud par cette chaleur.'],
+['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat par cette chaleur.'],
 ['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Hétévir im orinakin, yérékonére miain mirq ker yév ketdésnés, vor avéli kaïtdar ou yéritdasart kezgas kéz','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
 ['','Ա՜խ, եթե կարողանայի…','Akh, yété karoghanayi','Ah, si seulement je le pouvais…'],
 ['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի կշտանա։','Baïts intchpbés inqd él gitdés, amusines lav akhorjak ouni yév arrants tdaq tjachi tchi kchtana','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas rassasié sans repas chaud.'],
@@ -1126,11 +1126,12 @@ export const armenianSupplementaryLessons = [
 ],sourceNotes:[
 {number:1,text:'Խորհուրդ տալ signifie « donner un conseil ». Խորհուրդ կտամ est le futur : « je conseillerai / je te conseillerais ».'},
 {number:2,text:'Հետևել իմ օրինակին signifie « suivre mon exemple ». L’impératif Հետևիր s’adresse à une personne que l’on tutoie.'},
-{number:3,text:'Փոխարեն signifie « à la place de ». Սալաթ signifie « salade » ; on peut aussi employer աղցան.'},
+{number:3,text:'Փոխարեն signifie « à la place de ».'},
+{number:4,text:'Ախորժակ ունենալ signifie « avoir de l’appétit ». Չի կշտանա signifie « ne sera pas rassasié ».'},
 {number:5,text:'Le manuel emploie սալաթ (« salade »), mais le mot աղցան est également possible.'},
 {number:6,text:'Գնանք (« allons ») et գնենք (« achetons ») sont des formes du subjonctif employées ici avec la valeur de l’impératif à la première personne du pluriel, qui n’existe pas comme forme impérative en arménien.'},
 {number:7,text:'Միրգ (« fruit »), տանձ (« poire ») et խնձոր (« pomme ») sont employés au singulier avec une valeur générale ; le français les traduit naturellement au pluriel.'},
-{number:4,text:'Ախորժակ ունենալ signifie « avoir de l’appétit ». Չի բավարարվի signifie « ne sera pas satisfait ».'}
+
 ],exercises:[
 {direction:'hy-fr',prompt:'Պետրոսը ամենից շատ միս է սիրում։',solution:'C’est la viande que Pétros aime le plus.'},
 {direction:'hy-fr',prompt:'Կիրակի օրը գնացինք շուկա։',solution:'Dimanche, nous sommes allés au marché.'},
