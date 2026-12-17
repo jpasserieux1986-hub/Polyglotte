@@ -1637,4 +1637,46 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Ich brauche …, … in Spanien eine Reise … .',translation:'J’ai besoin de l’espagnol pour faire un voyage en Espagne.',solution:'Ich brauche Spanisch, um in Spanien eine Reise zu machen.'}
   ]
  }
+
+,
+ {
+  id:'de-les-51',sourceLessonNumber:51,level:'A1',title:'Une émission de radio',sourceTitle:'Eine Radiosendung',subtitle:'Présenter un écrivain célèbre et raconter sa vie',
+  sourcePages:{dialogue:[245,246,247,248,249,250],grammar:[245,246,247,248],exercises:[249,250]},
+  dialogue:[
+   ['','Guten Abend, meine Damen und Herren!','','Bonsoir, mesdames et messieurs !'],
+   ['','Herzlich willkommen bei unserer Sendung „Berühmte Deutsche“.','','Bienvenue dans notre émission « Les Allemands célèbres ».'],
+   ['','Wir möchten Ihnen heute einen bedeutenden Dichter vorstellen.','','Aujourd’hui, nous aimerions vous présenter un poète très important.'],
+   ['','Er ist im Jahre 1749 in Frankfurt geboren.','','Il est né à Francfort en 1749.'],
+   ['','Er hat in Straßburg und Leipzig studiert.','','Il a étudié le droit à Strasbourg et à Leipzig.'],
+   ['','Mit seinem ersten Roman „Die Leiden des jungen Werther“ ist er berühmt geworden.','','Avec son premier roman « Les Souffrances du jeune Werther », il est devenu célèbre.'],
+   ['','Aber sein Lebenswerk war „Faust“.','','Mais l’œuvre de sa vie a été « Faust ».'],
+   ['','Er hatte viel Einfluss auf seine Generation und die Generationen danach.','','Il a eu beaucoup d’influence sur sa génération et les générations suivantes.'],
+   ['','Die deutsche Klassik hat mit ihm aufgehört.','','Le classicisme allemand s’est arrêté avec lui.'],
+   ['','Er ist am 22. März 1830 in Weimar gestorben.','','Il est mort à Weimar le 22 mars 1830.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Bei est une préposition toujours suivie du datif. Elle peut signifier « chez, auprès de » ou « dans le cadre de » : bei unserer Sendung (« dans notre émission »).'},
+   {number:2,text:'Lorsque l’adjectif n’est pas précédé d’un article au nominatif pluriel, il prend généralement la terminaison -e : berühmte Deutsche (« des Allemands célèbres »). Avec l’article défini, il prend -en : die berühmten Deutschen.'},
+   {number:3,text:'Der Dichter signifie « le poète » ou, dans un sens plus large, « l’écrivain ». Le nom est masculin.'},
+   {number:4,text:'Im Jahre (ou im Jahr) signifie « en l’année ». Le -e final de Jahre est facultatif dans cette expression.'},
+   {number:5,text:'Geboren (« né ») est le participe passé employé pour indiquer la naissance : Er ist 1749 geboren (« Il est né en 1749 »).'},
+   {number:6,text:'Studieren (« étudier ») est un verbe terminé par -ieren ; son participe passé est studiert, sans ge-. Geworden est le participe passé irrégulier de werden (« devenir »).'},
+   {number:7,text:'Das Lebenswerk signifie « l’œuvre d’une vie ». Lebens- est formé à partir de Leben (« la vie ») et Werk (« l’œuvre »).'},
+   {number:8,text:'Einfluss signifie « influence » et se construit avec auf suivi de l’accusatif : Einfluss auf seine Generation (« influence sur sa génération »).'},
+   {number:9,text:'Aufgehört est le participe passé de aufhören (« s’arrêter, cesser »), verbe à particule séparable.'},
+   {number:10,text:'Gestorben est le participe passé de sterben (« mourir »), verbe fort. Au parfait, il se construit avec sein : Er ist gestorben (« Il est mort »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Darf ich mich vorstellen? Ich bin Thomas Büchner.',solution:'Puis-je me présenter ? Je suis Thomas Büchner.'},
+   {direction:'de-fr',prompt:'Ihre Kinder sind groß geworden!',solution:'Vos enfants ont grandi !'},
+   {direction:'de-fr',prompt:'Wann sind Sie geboren? Am ersten April?',solution:'Quand êtes-vous né ? Le 1er avril ?'},
+   {direction:'de-fr',prompt:'Es hat drei Wochen nicht aufgehört zu regnen.',solution:'Il n’a pas arrêté de pleuvoir depuis trois semaines.'},
+   {direction:'de-fr',prompt:'Ich lerne eine Viertelstunde Deutsch und danach gehe ich essen.',solution:'J’apprends l’allemand pendant un quart d’heure et ensuite je vais manger.'},
+   {direction:'fr-de',prompt:'… … in unserer Stadt!',translation:'Bienvenue dans notre ville !',solution:'Herzlich willkommen in unserer Stadt!'},
+   {direction:'fr-de',prompt:'Diese Radiosendung war … … .',translation:'Cette émission de radio était très intéressante.',solution:'Diese Radiosendung war sehr interessant.'},
+   {direction:'fr-de',prompt:'Dieser Mann ist … … und … … … .',translation:'Cet homme est très important et il a beaucoup d’influence.',solution:'Dieser Mann ist sehr bedeutend und hat viel Einfluss gehabt.'},
+   {direction:'fr-de',prompt:'Meine Großmutter ist 1917 … und 1998 … .',translation:'Ma grand-mère est née en 1917 et elle est morte en 1998.',solution:'Meine Großmutter ist 1917 geboren und 1998 gestorben.'},
+   {direction:'fr-de',prompt:'Guten Abend, Herr Hansen, darf ich … … … vorstellen?',translation:'Bonsoir, monsieur Hansen, puis-je vous présenter ma femme ?',solution:'Guten Abend, Herr Hansen, darf ich Ihnen meine Frau vorstellen?'}
+  ]
+ }
 ];
