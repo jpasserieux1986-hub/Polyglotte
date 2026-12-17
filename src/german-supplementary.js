@@ -732,4 +732,43 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Es regnet … nicht mehr, wir brauchen … … .',translation:'Il ne pleut plus, nous n’avons pas besoin de parapluie.',solution:'Es regnet nicht mehr, wir brauchen keinen Regenschirm.'}
   ]
  }
+
+,
+ {
+  id:'de-les-27',sourceLessonNumber:27,level:'A1',title:'Alors, c’est bon ?',sourceTitle:'Na, schmeckt’s?',subtitle:'Au restaurant : commenter le repas et refuser le dessert',
+  sourcePages:{dialogue:[119,121,122],grammar:[121,122],exercises:[123,124]},
+  dialogue:[
+   ['','Sehr gut! Das Essen ist wirklich ausgezeichnet.','','Très bon ! Le repas est vraiment excellent.'],
+   ['','Ja, die Vorspeisen schmecken köstlich.','','Oui, les entrées sont délicieuses.'],
+   ['','Und die Hauptspeisen sind noch besser.','','Et les plats principaux sont encore meilleurs.'],
+   ['','Aber ich finde die Portionen zu groß.','','Mais je trouve les portions trop grosses.'],
+   ['','Ich auch, ich bin schon total satt.','','Moi aussi, je n’ai déjà plus faim du tout.'],
+   ['','Wie bitte? Wollt ihr keinen Nachtisch?','','Comment ? Vous ne voulez pas de dessert ?'],
+   ['','Der Schokoladenkuchen schmeckt hier gut!','','Le gâteau au chocolat est bon ici !'],
+   ['','Nein danke, ich kann nicht mehr.','','Non merci, je n’en peux plus.'],
+   ['','Ich auch nicht, ich nehme auch keinen.','','Moi non plus, je n’en prends pas.'],
+   ['','Ich verstehe euch nicht.','','Je ne vous comprends pas.'],
+   ['','Der Nachtisch ist das Beste!','','Le dessert, c’est ce qu’il y a de meilleur !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Die Vorspeise signifie « l’entrée » et der Nachtisch « le dessert » (littéralement, le plat d’après). Nachtisch est masculin parce que le dernier élément du nom composé, Tisch (« table »), est masculin.'},
+   {number:2,text:'Die Hauptspeise désigne le plat principal. Haupt signifie « principal » et Speise « plat, nourriture ». Dans les noms composés, le dernier élément détermine le genre.'},
+   {number:3,text:'Satt signifie « rassasié ». La question Sind Sie satt? (« Êtes-vous rassasié ? ») peut recevoir une réponse négative avec nicht mehr (« ne… plus »).'},
+   {number:4,text:'Auch nicht signifie « moi non plus / non plus » et se place dans une phrase négative : Ich auch nicht (« Moi non plus »). Ne confondez pas cette expression avec auch (« aussi ») dans une phrase affirmative.'},
+   {number:5,text:'Euch est la forme accusative du pronom ihr (« vous », pluriel familier). Le verbe verstehen (« comprendre ») prend ici un complément d’objet direct : Ich verstehe euch nicht (« Je ne vous comprends pas »).'},
+   {number:6,text:'Das Beste (« le meilleur ») est un adjectif substantivé au neutre. Il désigne ici ce qu’il y a de meilleur dans le repas.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Schmeckt der Apfelkuchen gut?',solution:'Le gâteau aux pommes est-il bon ?'},
+   {direction:'de-fr',prompt:'Guten Tag, entschuldigen Sie, verstehen Sie Deutsch?',solution:'Bonjour, excusez-moi, comprenez-vous l’allemand ?'},
+   {direction:'de-fr',prompt:'Nein, danke, wir nehmen keinen Nachtisch.',solution:'Non merci, nous ne prenons pas de dessert.'},
+   {direction:'de-fr',prompt:'Das schmeckt köstlich, ich möchte bitte ein bisschen mehr.',solution:'C’est délicieux, je voudrais encore un peu, s’il vous plaît.'},
+   {direction:'de-fr',prompt:'Ich nehme keine Vorspeise, und du?',solution:'Je ne prends pas d’entrée, et toi ?'},
+   {direction:'fr-de',prompt:'Frau Spielberg, … … Schokoladenkuchen schmeckt wirklich … .',translation:'Mme Spielberg, votre gâteau au chocolat est vraiment excellent.',solution:'Frau Spielberg, Ihr Schokoladenkuchen schmeckt wirklich ausgezeichnet.'},
+   {direction:'fr-de',prompt:'… … sind hier …, ich nehme … zwei.',translation:'Les entrées sont ce qu’il y a de meilleur ici, j’en prends deux.',solution:'Die Vorspeisen sind hier das Beste, ich nehme gleich zwei.'},
+   {direction:'fr-de',prompt:'Warum … … nicht essen, Kinder? … … nicht?',translation:'Pourquoi ne voulez-vous pas manger, les enfants ? Ce n’est pas bon ?',solution:'Warum esst ihr nicht, Kinder? Schmeckt es nicht?'},
+   {direction:'fr-de',prompt:'… versteht sie nicht, … sind klein, aber … findet sie … .',translation:'Il ne la comprend pas, les portions sont petites, mais elle les trouve trop grosses.',solution:'Er versteht sie nicht, die Portionen sind klein, aber sie findet sie zu groß.'},
+   {direction:'fr-de',prompt:'Vielen Dank, ich möchte … … . — Ich … …, ich bin … .',translation:'Merci beaucoup, je ne voudrais pas de dessert. — Moi non plus, je suis rassasié.',solution:'Vielen Dank, ich möchte keinen Nachtisch. — Ich auch nicht, ich bin satt.'}
+  ]
+ }
 ];
