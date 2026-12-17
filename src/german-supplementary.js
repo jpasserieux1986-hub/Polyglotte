@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode allemand.
 export const germanSupplementaryLessons = [
- {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
+ {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
   ['','Bitte, wir möchten zahlen.','','S’il vous plaît, nous voudrions payer.'],
   ['','Wie viel macht alles zusammen, bitte?','','Combien (comment beaucoup) ça fait en tout (tout ensemble), s’il vous plaît ?'],
   ['','Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,','','Oui, alors une bière, une petite cafetière de café et deux saucisses à griller avec des frites,'],
@@ -27,7 +27,7 @@ export const germanSupplementaryLessons = [
  ]}
 
 ,
- {id:'de-les-10',sourceLessonNumber:10,level:'A1',title:'Ce n’est pas bête !',subtitle:'Parler du dimanche et des économies',dialogue:[
+ {id:'de-les-10',sourceLessonNumber:10,level:'A1',title:'Ce n’est pas bête !', sourceTitle:"Das ist nicht dumm!",subtitle:'Parler du dimanche et des économies',dialogue:[
   ['','Was machst du morgen, Anna?','','Que fais-tu demain, Anna ?'],
   ['','Ich gehe mit Peter in die Stadt.','','Je vais en ville avec Peter.'],
   ['','Was macht ihr denn dort?','','Qu’allez-vous donc faire là-bas ?'],
@@ -53,7 +53,7 @@ export const germanSupplementaryLessons = [
   "id": "de-les-11",
   "sourceLessonNumber": 11,
   "level": "A1",
-  "title": "Un message",
+  "title": "Un message", sourceTitle:"Eine Nachricht",
   "subtitle": "Laisser un message et parler d’un rendez-vous",
   "sourcePages": {
     "dialogue": [
@@ -226,7 +226,7 @@ export const germanSupplementaryLessons = [
   ]
 }
 ,
- {id:'de-les-12',sourceLessonNumber:12,level:'A1',title:"C’est toi, Janina ?",subtitle:'Laisser un message et rappeler quelqu’un',dialogue:[
+ {id:'de-les-12',sourceLessonNumber:12,level:'A1',title:"C’est toi, Janina ?", sourceTitle:"Bist du es, Janina?",subtitle:'Laisser un message et rappeler quelqu’un',dialogue:[
   ['','Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.','','Bonjour ! C’est le répondeur de Janina Fischer.'],
   ['','Leider habe ich im Moment keine Zeit.','','Malheureusement, je ne suis pas libre pour le moment (je n’ai aucun temps).'],
   ['','Hinterlassen Sie bitte eine Nachricht!','','Laissez un message, s’il vous plaît !'],
@@ -256,7 +256,7 @@ export const germanSupplementaryLessons = [
 
 
 ,
- {id:'de-les-13',sourceLessonNumber:13,level:'A1',title:'Fin de vacances',subtitle:'Retrouver les enfants et découvrir une valise pleine de crabes',sourcePages:{dialogue:[10,11],grammar:[10,11]},dialogue:[
+ {id:'de-les-13',sourceLessonNumber:13,level:'A1',title:'Fin de vacances', sourceTitle:"Ferienende",subtitle:'Retrouver les enfants et découvrir une valise pleine de crabes',sourcePages:{dialogue:[10,11],grammar:[10,11]},dialogue:[
   ['','Wo seid ihr, Kinder?','','Où êtes-vous, [les] enfants ?'],
   ['','Kommt schnell, das Taxi wartet.','','Venez vite, le taxi attend.'],
   ['','Wir sind fertig, aber der Koffer schließt nicht.','','Nous sommes prêts, mais la valise ne ferme pas.'],
