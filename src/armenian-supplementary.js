@@ -313,7 +313,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ժամը տասն … անց կեսին։',translation:'À dix heures et demie.',solution:'Ժամը տասն անց կեսին։'},
 {direction:'fr-hy',prompt:'Մեր … պետք է սկսվի։',translation:'Notre réunion doit commencer.',solution:'Մեր ժողովը պետք է սկսվի։'},
 {direction:'fr-hy',prompt:'Ժամը … է։',translation:'Il est dix heures.',solution:'Ժամը տասն է։'},
-{direction:'fr-hy',prompt:'… չենք ծեծելու։',translation:'Nous ne battrons pas de l’eau.',solution:'Ջուր չենք ծեծելու։'}
+{direction:'fr-hy',prompt:'… չենք ծեծելու։',translation:'Nous ne parlerons pas pour ne rien dire (litt. « nous ne battrons pas de l’eau »).',solution:'Ջուր չենք ծեծելու։'}
 ]},
 {id:'hy-les-13',sourceLessonNumber:13,level:'A1',title:'Au magasin de vêtements',sourceTitle:'Հագուստեղենի խանութում',subtitle:'Acheter une robe et demander conseil',sourcePages:{dialogue:[333,334],grammar:[333,334],exercises:[334]},dialogue:[
 ['','Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։','Yés ketsankanayi amarrayin mi géghétsik zgéstd genél','Je désirerais acheter une jolie robe d’été.'],
