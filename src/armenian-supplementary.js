@@ -1068,11 +1068,11 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Ինքնատիպ signifie « original / singulier ». Կառույց signifie « construction / édifice ».'},
 {number:4,text:'Կազմված է signifie « est constitué de ». Շրջանակի ձևով signifie « en forme de cercle ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Հուշարձանի կենտրոնում վառվում է անմար կրակը։',solution:'Au centre du monument brûle la flamme éternelle.'},
-{direction:'hy-fr',prompt:'Նրանք գնում են Ծիծեռնակաբերդ։',solution:'Ils vont à Tsitsernakaberd.'},
-{direction:'hy-fr',prompt:'Ամեն տարի այս նույն օրը։',solution:'Chaque année, ce même jour.'},
-{direction:'hy-fr',prompt:'Մարդկային հոծ խմբերը ուղղվում են դեպի հուշարձանը։',solution:'Des groupes denses de personnes se dirigent vers le monument.'},
-{direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'Ce n’est qu’une partie du monument.'},
+{direction:'hy-fr',prompt:'Հուշարձանի կենտրոնում վառվում է անմար կրակը։',solution:'Au milieu du monument brûle la flamme éternelle.'},
+{direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'C’est seulement une partie du monument.'},
+{direction:'hy-fr',prompt:'Մյուս մասը կազմված է տասներկու կառույցներից։',solution:'L’autre partie est constituée de douze constructions.'},
+{direction:'hy-fr',prompt:'Մի կոթող է երևում բլրի վրա։',solution:'On aperçoit une stèle sur la colline.'},
+{direction:'hy-fr',prompt:'Ճարտարապետական ինքնատիպ կառույց է։',solution:'C’est une œuvre architecturale originale.'},
 {direction:'fr-hy',prompt:'… մեզ հետ։',translation:'Venez avec nous !',solution:'Եկե՛ք մեզ հետ։'},
 {direction:'fr-hy',prompt:'Ո՞ւր են գնում այս բոլոր …։',translation:'Où vont tous ces gens ?',solution:'Ո՞ւր են գնում այս բոլոր մարդիկ։'},
 {direction:'fr-hy',prompt:'Վաղ առավոտից մենք արդեն … ենք։',translation:'Dès le matin très tôt, nous sommes déjà prêts.',solution:'Վաղ առավոտից մենք արդեն պատրաստ ենք։'},
