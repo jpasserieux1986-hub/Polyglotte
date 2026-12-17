@@ -1013,28 +1013,28 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Վիրահատվել signifie « être opéré ». Le suffixe -վել forme ici une construction passive ou réfléchie.'},
 {number:4,text:'Բարձրախոս signifie « haut-parleur » ; օդաչու՝ « pilote » ; ուղևոր՝ « passager ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Նա գնում է վիրաբույժի մոտ։',solution:'Elle va chez le chirurgien.'},
-{direction:'hy-fr',prompt:'Ես չեմ կարողանում մասնակցել զրույցին։',solution:'Je n’arrive pas à participer à la conversation.'},
-{direction:'hy-fr',prompt:'Ինքնաթիռում բժիշկ կա՞։',solution:'Y a-t-il un médecin dans l’avion ?'},
-{direction:'hy-fr',prompt:'Ուղևորներից մեկը մտնում է օդաչուների խցիկը։',solution:'Un des passagers entre dans la cabine de pilotage.'},
-{direction:'hy-fr',prompt:'Օդաչու կա՞ ուղևորների մեջ։',solution:'Y a-t-il un pilote parmi les passagers ?'},
-{direction:'fr-hy',prompt:'Նա գնում է վիրաբույժի …։',translation:'Elle va chez le chirurgien.',solution:'Նա գնում է վիրաբույժի մոտ։'},
-{direction:'fr-hy',prompt:'Կինը խնդրում է, որ իրեն … կատարի։',translation:'La dame demande qu’il lui fasse une opération.',solution:'Կինը խնդրում է, որ իրեն վիրահատություն կատարի։'},
-{direction:'fr-hy',prompt:'Ես գնում եմ ծանոթներիս …։',translation:'Je vais chez mes connaissances.',solution:'Ես գնում եմ ծանոթներիս մոտ։'},
-{direction:'fr-hy',prompt:'Ինքնաթիռում … կա՞։',translation:'Y a-t-il un pilote dans l’avion ?',solution:'Ինքնաթիռում օդաչու կա՞։'},
+{direction:'hy-fr',prompt:'Հնչում է բարձրախոսի ձայնը։',solution:'La voix du haut-parleur résonne.'},
+{direction:'hy-fr',prompt:'Ոչ մի անգամ չեմ վիրահատվել։',solution:'Je ne me suis jamais fait opérer.'},
+{direction:'hy-fr',prompt:'Պատմելու բան չունեմ։',solution:'Je n’ai rien à raconter.'},
+{direction:'hy-fr',prompt:'Չեմ կարողանում մասնակցել զրույցին։',solution:'Je n’arrive pas à participer à la conversation.'},
+{direction:'hy-fr',prompt:'Ուղևորների մեջ բժիշկ կա՞։',solution:'Y a-t-il un médecin parmi les passagers ?'},
+{direction:'fr-hy',prompt:'Նա գնում է … մոտ։',translation:'Elle va chez le chirurgien.',solution:'Նա գնում է վիրաբույժի մոտ։'},
+{direction:'fr-hy',prompt:'Կինը խնդրում է, որ իրեն … կատարի։',translation:'La dame lui demande de lui faire une opération.',solution:'Կինը խնդրում է, որ իրեն վիրահատություն կատարի։'},
+{direction:'fr-hy',prompt:'Ես գնում եմ ծանոթներիս …։',translation:'Je vais chez mes amies (connaissances).',solution:'Ես գնում եմ ծանոթներիս մոտ։'},
+{direction:'fr-hy',prompt:'Ինքնաթիռի … կա՞։',translation:'Y a-t-il un pilote dans l’avion ?',solution:'Ինքնաթիռի օդաչու կա՞։'},
 {direction:'fr-hy',prompt:'Մեկը մտնում է օդաչուների …։',translation:'Quelqu’un entre dans la cabine de pilotage.',solution:'Մեկը մտնում է օդաչուների խցիկը։'}
 ]},
 {id:'hy-les-47',sourceLessonNumber:47,level:'A1',title:'Bienvenue',sourceTitle:'Բարի գալուստ',subtitle:'Accueillir un visiteur et récupérer ses bagages',sourcePages:{dialogue:[426,427,428],grammar:[426,427],exercises:[428]},dialogue:[
 ['','Բարով եկաք Երևան, պարոն Հակոբյան։','Barov yéqaq Yérévan, pbaron Hakobian','Soyez le bienvenu à Erevan, monsieur Hakobian.'],
 ['','Ինչպե՞ս ճամփորդեցիք, ինչպե՞ս անցավ ձեր թռիչքը։','Intchpbés tjamporétsiq? Intchpbés antsav dzér territchqe','Comment avez-vous voyagé ? Comment s’est passé votre vol ?'],
-['','Շնորհակալ եմ։ Ճիշտ է, եղան փոքրիկ անհարմարություններ, եղանակը նպաստավոր չէր, բայց ընդհանուր առմամբ ամեն ինչ լավ անցավ։','Chenorhakal ém. Tchicht é, yéghan poqrik anharmaroutiounnér, yéghanake népbastavor tchér, baïts enthanour arrmamp amén intch lav antsav','Merci. C’est vrai, il y a eu quelques petits désagréments, le temps n’était pas favorable, mais dans l’ensemble tout s’est bien passé.'],
+['','Շնորհակալ եմ։ Ճիշտ է, եղան փոքրիկ անհարմարություններ, եղանակը նպաստավոր չէր, բայց ընդհանուր առմամբ ամեն ինչ լավ անցավ։','Chenorhakal ém. Tchicht é, yéghan poqrik anharmaroutiounnér, yéghanake népbastavor tchér, baïts enthanour arrmamp amén intch lav antsav','Merci. C’est vrai, il y a eu quelques petits désagréments, il faisait mauvais temps, mais dans l’ensemble tout s’est bien passé.'],
 ['','Իսկ որտե՞ղ են ձեր իրերը։','Isk vortdégh én dzér irére','Mais où sont vos affaires ?'],
 ['','Ամենակարևորը՝ պայուսակս մոտս է, նրա մեջ են բոլոր թղթերս։','Aménakarévoré, payousakes motd é, nera métch én bolor teghtéres','Le plus important, c’est que mon sac est près de moi ; tous mes papiers sont dedans.'],
 ['','Իսկ ճամպրուկիս համար, ըստ երևույթին, պետք է սպասել։','Isk tjampbroukis hamar, éstd yérévoutin, pbétdq é spasél','Quant à ma valise, apparemment, il faut attendre.'],
 ['','Ա՜հ, ճամպրուկների հարցը մեզ մոտ երբեմն շատ երկար է տևում։','Ah, tjampbrouknéri hartse méz motd yérpémen chatd yérkar é tdévoum','Ah, le problème des valises prend parfois beaucoup de temps chez nous.'],
 ['','Ոչինչ, կսպասենք։','Votchintch, kespasénq','Ce n’est pas grave, nous attendrons.'],
 ['','Ես այնքան ուրախ եմ Երևանում գտնվելու համար, որ ամեն ինչի համաձայն եմ։','Yés aïnqan ourakh ém Yérévanoum getdnelou hamar, vor amén intchi hamadzayn ém','Je suis tellement heureux de me trouver à Erevan que je suis d’accord avec tout.'],
-['','Մենք նույնպես շատ ուրախ ենք, պարոն Հակոբյան։ Մեր Արևելքի դպրոցի ուսանողները անհամբեր սպասում են ձեր դասախոսություններին։','Ménq nouïnpbés chatd ourakh énq, pbaron Hakobian. Mér Arévélqi dépbrotsi ousanoghnére anhambér spasoum én dzér dasakhosoutiounnérin','Nous sommes également très heureux, monsieur Hakobian. Les étudiants de notre école orientale attendent vos conférences avec impatience.']
+['','Մենք նույնպես շատ ուրախ ենք, պարոն Հակոբյան։ Մեր Արևելքի դպրոցի ուսանողները անհամբեր սպասում են ձեր դասախոսություններին։','Ménq nouïnpbés chatd ourakh énq, pbaron Hakobian. Mér Arévélqi dépbrotsi ousanoghnére anhambér spasoum én dzér dasakhosoutiounnérin','Nous sommes également très heureux, monsieur Hakobian. Les étudiants de notre École de commerce attendent vos conférences avec impatience.']
 ],sourceNotes:[
 {number:1,text:'Բարով եկաք est une formule d’accueil signifiant « bienvenue ». Բարով եկաք Երևան : « soyez le bienvenu à Erevan ».'},
 {number:2,text:'Ընդհանուր առմամբ signifie « dans l’ensemble ». Առմամբ est une forme instrumentale.'},
@@ -1048,9 +1048,9 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Բոլոր թղթերս պայուսակիս մեջ են։',solution:'Tous mes papiers sont dans mon sac.'},
 {direction:'fr-hy',prompt:'Ինչպե՞ս ճամփորդեցիք, …։',translation:'Avez-vous fait bon voyage, Monsieur Hakopian ?',solution:'Ինչպե՞ս ճամփորդեցիք, պարոն Հակոբյան։'},
 {direction:'fr-hy',prompt:'Ինչպե՞ս անցավ ձեր …։',translation:'Comment s’est passé votre vol ?',solution:'Ինչպե՞ս անցավ ձեր թռիչքը։'},
-{direction:'fr-hy',prompt:'Ընդհանուր առմամբ …։',translation:'D’une façon générale, tout s’est bien passé.',solution:'Ընդհանուր առմամբ շատ լավ անցավ։'},
+{direction:'fr-hy',prompt:'Ընդհանուր առմամբ շատ լավ …։',translation:'D’une façon générale, ça s’est très bien passé.',solution:'Ընդհանուր առմամբ շատ լավ անցավ։'},
 {direction:'fr-hy',prompt:'Եղանակը … չէր։',translation:'Le temps n’était pas favorable.',solution:'Եղանակը նպաստավոր չէր։'},
-{direction:'fr-hy',prompt:'Պայուսակս և ճամպրուկս … են։',translation:'Mon sac et ma valise sont près de moi.',solution:'Պայուսակս և ճամպրուկս մոտս են։'}
+{direction:'fr-hy',prompt:'… և … մոտս են։',translation:'Mon sac et ma valise sont près de moi.',solution:'Պայուսակս և ճամպրուկս մոտս են։'}
 ]},
 {id:'hy-les-48',sourceLessonNumber:48,level:'A1',title:'Aujourd’hui, c’est le 24 avril',sourceTitle:'Այսօր Ապրիլի 24-ն է',subtitle:'Demander où se rend la foule et évoquer une commémoration',sourcePages:{dialogue:[429,430,431,432],grammar:[429,430,431],exercises:[431,432]},dialogue:[
 ['','Կարո՞ղ եք ասել, թե ո՞ւր են գնում այս բոլոր մարդիկ՝ խումբ-խումբ, ծաղկեփնջերը ձեռքներին։','Karogh éq asél, té our én genoum aïs bolor martik, khoumb-khoumb, tzaghképendjére dzérrqnérin','Pouvez-vous me dire où va toute cette foule, par groupes, avec des bouquets de fleurs à la main ?'],
