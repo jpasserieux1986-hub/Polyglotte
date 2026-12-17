@@ -519,7 +519,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դու չես սխալվում։',solution:'Tu ne te trompes pas.'},
 {direction:'hy-fr',prompt:'Անձրևը երկար է տևում։',solution:'La pluie dure longtemps.'},
 {direction:'hy-fr',prompt:'Անձրևը սկսվեց, նոր զգեստս թրջվելու է։',solution:'La pluie a commencé, ma robe neuve va être trempée.'},
-{direction:'hy-fr',prompt:'Սև-սև ամպերը ծածկել են ողջ երկինքը։',solution:'Les nuages tout noirs ont couvert tout le ciel.'}
+{direction:'hy-fr',prompt:'Սև-սև ամպերը ծածկել են ողջ երկինքը։',solution:'Les nuages tout noirs ont couvert tout le ciel.'},
+{direction:'fr-hy',prompt:'Անձրևը … չի ուշանալու։',translation:'La pluie ne va pas tarder.',solution:'Անձրևը չի ուշանալու։'},
+{direction:'fr-hy',prompt:'Այսօր … դուրս գալու օր չէր։',translation:'Aujourd’hui, ce n’était pas un jour pour sortir.',solution:'Այսօր դուրս գալու օր չէր։'},
+{direction:'fr-hy',prompt:'… պատսպարվենք։',translation:'Allons nous abriter.',solution:'Եկե՛ք պատսպարվենք։'},
+{direction:'fr-hy',prompt:'Անձրևը սկսում է …։',translation:'La pluie commence à s’intensifier.',solution:'Անձրևը սկսում է ուժգնանալ։'},
+{direction:'fr-hy',prompt:'Քանի-քանի գույն ունի …։',translation:'Que de couleurs a l’arc-en-ciel !',solution:'Քանի-քանի գույն ունի ծիածանը։'}
 ]},
 {id:'hy-les-24',sourceLessonNumber:24,level:'A1',title:'Le vol Erevan–Athènes',sourceTitle:'Երևան-Աթենք թռիչքը',subtitle:'Réserver un vol et parler d’un colloque',sourcePages:{dialogue:[356,357,358],grammar:[356,357],exercises:[357,358]},dialogue:[
 ['','Կարո՞ղ եք ինձ համար մի տեղ ապահովել Երևան-Աթենք օդանավում։','Karogh éq indz hamar mi tdégh apbahovél Yérévan-Aténg otanavoum','Pouvez-vous me réserver une place dans l’avion Erevan–Athènes ?'],
