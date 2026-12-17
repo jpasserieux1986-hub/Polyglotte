@@ -925,4 +925,40 @@ exercises:[
   {direction:'pt-fr',prompt:'Só sei falar inglês e francês.',solution:'Je sais seulement parler anglais et français.'}
  ]
 }
+
+,
+{
+ id:'pt-les-27',sourceLessonNumber:27,level:'A1',title:'Nous partageons l’addition !',sourceTitle:'Dividimos a conta!',subtitle:'Partager une addition et parler du pourboire',
+ sourcePages:{dialogue:[111,112],grammar:[112,113],exercises:[112,113]},
+ dialogue:[
+  ['','Então vamos pedir e dividir a conta?','','Alors, nous allons demander l’addition et partager ?'],
+  ['','Não dividimos. Eu ofereço-te o almoço.','','Nous ne partageons pas. Je t’offre le déjeuner.'],
+  ['','Não, não, vamos dividir.','','Non, non, nous allons partager.'],
+  ['','OK, vamos pedir a conta e já vemos.','','D’accord, demandons l’addition et nous verrons.'],
+  ['','Já cá está a conta. Não tenho moedas, mas deixo aqui esta nota para pagar metade.','','Voilà l’addition. Je n’ai pas de pièces, mais je laisse ici ce billet pour payer la moitié.'],
+  ['','O troco fica como gorjeta porque o empregado foi simpático e o serviço excelente, não achas?','','La monnaie sera pour le pourboire, parce que le serveur a été sympathique et le service excellent, tu ne trouves pas ?'],
+  ['','Concordo com uma boa gorjeta. Não precisas de ir à casa de banho?','','Je suis d’accord pour laisser un bon pourboire. Tu n’as pas besoin d’aller aux toilettes ?'],
+  ['','Sim, volto já!','','Oui, je reviens tout de suite !'],
+  ['','Já cá estás! Olha, paguei na caixa com multibanco. Guarda o teu dinheiro. Na próxima, pagas tu.','','Te voilà déjà ! Écoute, j’ai payé à la caisse avec la carte bancaire. Garde ton argent. La prochaine fois, c’est toi qui paies.'],
+  ['','Oh! OK, obrigado!','','Oh ! D’accord, merci !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Dividir a conta signifie « partager l’addition ». Conta désigne ici l’addition au restaurant ; pedir a conta signifie « demander l’addition ».'},
+  {number:2,text:'Troco signifie « monnaie rendue » ; gorjeta signifie « pourboire ». Deixar uma gorjeta signifie « laisser un pourboire ».'},
+  {number:3,text:'Multibanco est le nom portugais du réseau et du système de paiement par carte et distributeurs automatiques. Pagar com multibanco signifie payer par carte.'},
+  {number:4,text:'Na próxima est une ellipse de « la prochaine fois » : na próxima [vez].'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'A casa tem uma cozinha grande e duas casas de banho.',solution:'La maison a une grande cuisine et deux salles de bains.'},
+  {direction:'pt-fr',prompt:'Tens moedas ou só tens notas?',solution:'Tu as des pièces ou seulement des billets ?'},
+  {direction:'pt-fr',prompt:'Aos sábados vamos ao mercado português.',solution:'Le samedi, nous allons au marché portugais.'},
+  {direction:'pt-fr',prompt:'Vou pagar com multibanco.',solution:'Je vais payer par carte bancaire.'},
+  {direction:'pt-fr',prompt:'O empregado estava a fazer a conta.',solution:'Le serveur était en train de faire l’addition.'},
+  {direction:'fr-pt',prompt:'Já … já.',translation:'Je reviens tout de suite.',solution:'Já volto já.'},
+  {direction:'fr-pt',prompt:'O Pedro … sempre boas gorjetas.',translation:'Pedro laissait toujours de bons pourboires.',solution:'O Pedro deixava sempre boas gorjetas.'},
+  {direction:'fr-pt',prompt:'O serviço daquele restaurante é … …!',translation:'Le service de ce restaurant-là est si bon !',solution:'O serviço daquele restaurante é tão bom!'},
+  {direction:'fr-pt',prompt:'Queremos … a conta.',translation:'Nous voulions partager l’addition.',solution:'Queremos dividir a conta.'},
+  {direction:'fr-pt',prompt:'Temos de pagar … … .',translation:'Nous devons payer à la caisse.',solution:'Temos de pagar na caixa.'}
+ ]
+}
 ];
