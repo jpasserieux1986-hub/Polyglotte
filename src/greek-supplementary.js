@@ -1188,4 +1188,45 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Είμαστε κουρασμένοι.',translation:'Nous sommes fatigués.',solution:'Είμαστε κουρασμένοι.'}
   ]
  }
+
+,
+ {
+  id:'el-les-44',sourceLessonNumber:44,level:'A1',title:'La chère grand-mère',sourceTitle:'Η αγαπημένη γιαγιά',subtitle:'Accueillir sa grand-mère et présenter ses amis',
+  sourcePages:{dialogue:[159,160,161,162,163,164],grammar:[159,160,161,162],exercises:[163,164]},
+  dialogue:[
+   ['','Να η γιαγιά! Έρχεται.','Na i yayiá! Érchete.','Voilà grand-mère ! Elle arrive.'],
+   ['','Γεια σου γιαγιά! Τι κάνεις;','Yia sou yayiá! Ti kánis?','Bonjour grand-mère ! Comment vas-tu ?'],
+   ['','Καλώς τον! Έλα να σε φιλήσω!','Kalós ton! Éla na se filíso!','Sois le bienvenu ! Viens que je t’embrasse !'],
+   ['','Τι κάνεις; Από πότε έχεις να μας γράψεις;','Ti kánis? Apó póte échis na mas grápsis?','Comment ça va ? Depuis combien de temps ne nous as-tu pas écrit ?'],
+   ['','Ούτε μας πήρες τηλέφωνο! λέει ο παππούς.','Oúte mas píres tiléfono! léi o papoús.','Tu ne nous as même pas téléphoné ! dit le grand-père.'],
+   ['','Οι σπουδές και οι εξετάσεις μας απασχολούν πολύ τον Ιούνιο.','I spoudhés ke i exetásis mas apaschol oún polí ton Ioúnio.','Les études et les examens nous occupent beaucoup en juin.'],
+   ['','Εντάξει χρυσό μου, το ξέρουμε… χάρη στους γονείς σου.','Endáxi chrysó mou, to xéroume… chári stous gonís sou.','Ne t’en fais pas, mon trésor, nous le savons bien… grâce à tes parents.'],
+   ['','Να σου συστήσω τους φίλους μου: η Λίτσα και ο Κώστας.','Na sou sistíso tous fí lous mou: i Lítsa ke o Kóstas.','Que je te présente mes amis : Litsa et Kostas.'],
+   ['','Αγόρι μου, έχεις αφήσει την κοπέλα σου στην Αθήνα;','Agóri mou, échis afísi tin kopéla sou stin Athína?','Mon petit, tu as laissé ta petite amie à Athènes ?'],
+   ['','Ναι, η Βάσω είναι καινούρια στη δουλειά και πρέπει να δουλεύει πολύ, καημένη.','Ne, i Vásso íne kenúria sti dhoul iá ke prépi na dhoul évi polí, kaiméni.','Oui, Vasso est nouvelle dans son travail et elle doit beaucoup travailler, la pauvre.'],
+   ['','Αλλά θα έχει άδεια και το Σαββατοκύριακο θα έρθει.','Allá tha échi ádhia ke to Savvatokíriako tha érthi.','Mais elle aura des congés et elle viendra ce week-end.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Καλώς est un adverbe qui signifie « bien ». Dans les formules d’accueil, on dit καλώς ήρθες (familier singulier) ou καλώς ήρθατε (pluriel ou politesse).'},
+   {number:2,text:'Από πότε έχεις να μας γράψεις; est une construction qui demande depuis combien de temps une action n’a pas été faite. Έχω να + verbe signifie ici « cela fait combien de temps que tu ne nous as pas écrit ? ».'},
+   {number:3,text:'Παίρνω τηλέφωνο signifie « téléphoner ». Πήρες est l’aoriste de παίρνω : πήρα, πήρες, πήρε, πήραμε, πήρατε, πήραν.'},
+   {number:4,text:'Απασχολώ signifie « occuper, prendre du temps ». Οι σπουδές (« les études ») et οι εξετάσεις (« les examens ») sont des noms féminins au pluriel.'},
+   {number:5,text:'Χάρη σε signifie « grâce à » et se construit avec l’accusatif : χάρη στους γονείς σου (« grâce à tes parents »).'},
+   {number:6,text:'Συστήνω signifie « présenter quelqu’un ». Να σου συστήσω… (« Permets-moi de te présenter… ») est une formule courante.'},
+   {number:7,text:'Αφήνω signifie « laisser ». Έχεις αφήσει est le parfait : « tu as laissé ». La forme de participe est αφήσει.'},
+   {number:8,text:'Άδεια signifie « congé » ou « permission ». Σαββατοκύριακο (« week-end ») est un nom neutre composé de Σάββατο (« samedi ») et Κυριακή (« dimanche »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Παιδιά, να σας συστήσω την κοπέλα μου.',solution:'Les amis, je vous présente ma copine.'},
+   {direction:'el-fr',prompt:'Πρέπει ο καινούργιος υπάλληλος να συστηθεί στους άλλους.',solution:'Il faut que le nouvel employé se présente aux autres.'},
+   {direction:'el-fr',prompt:'Συναντώ την κοπέλα κάθε μέρα στη στάση του λεωφορείου.',solution:'Je rencontre la jeune fille tous les jours à l’arrêt d’autobus.'},
+   {direction:'el-fr',prompt:'Για πες μου τα νέα!',solution:'Raconte-moi les nouvelles !'},
+   {direction:'el-fr',prompt:'Είναι ώρα να πάμε να κοιμηθούμε.',solution:'Il est temps d’aller se coucher.'},
+   {direction:'fr-el',prompt:'Πού … τη βαλίτσα σου;',translation:'Où as-tu laissé ta valise ?',solution:'Πού άφησες τη βαλίτσα σου;'},
+   {direction:'fr-el',prompt:'Δεν … τι ώρα είναι;',translation:'Tu ne vois pas l’heure qu’il est ?',solution:'Δεν βλέπεις τι ώρα είναι;'},
+   {direction:'fr-el',prompt:'… … εδώ;',translation:'Tu es nouvelle ici ?',solution:'Είσαι νέα εδώ;'},
+   {direction:'fr-el',prompt:'… … ελληνικά;',translation:'Tu comprends le grec ?',solution:'Καταλαβαίνεις ελληνικά;'},
+   {direction:'fr-el',prompt:'Μπορώ να … … … …;',translation:'Je peux te confier les enfants pour un moment ?',solution:'Μπορώ να σου αφήσω τα παιδιά για λίγο;'}
+  ]
+ }
 ];
