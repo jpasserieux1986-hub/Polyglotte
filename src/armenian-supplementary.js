@@ -1225,10 +1225,16 @@ export const armenianSupplementaryLessons = [
 {number:4,text:'Le concomitant est un nom verbal formé en ajoutant -ով à l’infinitif. Il indique une action secondaire accomplie en même temps que l’action principale.'},
 {number:5,text:'Les deux groupes verbaux se conjuguent selon des règles comparables. La leçon récapitule les modes et les temps, dont le futur et le passé de probabilité, propres à l’arménien.'}
 ],exercises:[]},
-{id:'hy-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser l’accord des adjectifs, l’alternance vocalique et les cas',sourcePages:{grammar:[433,434]},dialogue:[],sourceNotes:[
+{id:'hy-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser l’accord des adjectifs, l’alternance vocalique et les cas',sourcePages:{grammar:[433,434],exercises:[433,434]},dialogue:[],sourceNotes:[
 {number:1,text:'Les noms arméniens n’ont pas de genre masculin ou féminin. L’adjectif est invariable et précède généralement le nom.'},
 {number:2,text:'L’alternance vocalique peut modifier ou faire disparaître certaines voyelles du radical lorsque le mot s’allonge par dérivation, déclinaison, conjugaison ou composition.'},
 {number:3,text:'La leçon propose un exercice récapitulatif de déclinaison : cas direct, génitif, datif, instrumental, locatif et ablatif.'},
 {number:4,text:'Les phrases de l’exercice sont tirées des leçons précédentes ; il s’agit de compléter les formes déclinées sans translittération.'}
-],exercises:[]}
+],exercises:[
+{direction:'fr-hy',prompt:'Ինձ … առաջարկեցին։',translation:'On m’a proposé un travail.',solution:'Ինձ աշխատանք առաջարկեցին։'},
+{direction:'fr-hy',prompt:'… հարցը երկար է տևում։',translation:'Le problème des valises dure longtemps.',solution:'Ճամպրուկների հարցը երկար է տևում։'},
+{direction:'fr-hy',prompt:'Ավելի լավ է, որ գնաք …։',translation:'Il est préférable que vous alliez chez le médecin.',solution:'Ավելի լավ է, որ գնաք բժշկի։'},
+{direction:'fr-hy',prompt:'Գյումրեցիների իմ …։',translation:'De mes amis de Gumri (Gumrétsis).',solution:'Գյումրեցիների իմ բարեկամներից։'},
+{direction:'fr-hy',prompt:'Ես … կբաժանվեմ։',translation:'Je vais me séparer avec regrets.',solution:'Ես ափսոսանքով կբաժանվեմ։'},
+{direction:'fr-hy',prompt:'Երևանյան մի …։',translation:'Dans un mensuel érévanais.',solution:'Երևանյան մի ամսագրում։'}]}
 ];
