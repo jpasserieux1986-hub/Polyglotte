@@ -451,4 +451,42 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Bis bald! … …, … Thomas.',translation:'À bientôt ! Je t’embrasse, Thomas.',solution:'Bis bald! Viele Grüße, dein Thomas.'}
   ]
  }
+
+,
+ {
+  id:'de-les-19',sourceLessonNumber:19,level:'A1',title:'Manger ? Oui, volontiers ! Mais quoi ?',sourceTitle:'Essen? Ja gern! Aber was?',subtitle:'Parler de la faim, de la soif et chercher quelque chose à manger',
+  sourcePages:{dialogue:[79,81,82],grammar:[81,82],exercises:[83,84]},
+  dialogue:[
+   ['','Jetzt laufen wir schon zwei Stunden.','','Cela fait déjà deux heures que nous marchons.'],
+   ['','Sag mal, hast du keinen Hunger?','','Dis donc, tu n’as pas faim ?'],
+   ['','Doch, natürlich, und auch Durst.','','Si, bien sûr, et soif aussi.'],
+   ['','Also, was machen wir?','','Alors, qu’est-ce qu’on fait ?'],
+   ['','Kaufen wir etwas zu essen!','','Achetons quelque chose à manger !'],
+   ['','Wo denn? Hier gibt es keinen Supermarkt, keine Kneipe, nichts.','','Où ça ? Ici, il n’y a pas de supermarché, pas de bistrot, rien.'],
+   ['','Suchen wir eine Tankstelle!','','Cherchons une station-service !'],
+   ['','Wozu?','','Pour quoi faire ?'],
+   ['','Dort finden wir sicher was.','','Là-bas, nous trouverons certainement quelque chose.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Dans certaines expressions sans article, on emploie la négation kein : Zeit haben (« avoir le temps »), keine Zeit haben (« ne pas avoir le temps »), Hunger haben (« avoir faim »), keinen Hunger haben (« ne pas avoir faim »). Hunger est masculin ; à l’accusatif, on emploie keinen Hunger.'},
+   {number:2,text:'Doch s’emploie pour répondre positivement à une question négative. À la question Haben Sie keinen Hunger? (« Vous n’avez pas faim ? »), on répond Doch! (« Si ! »).'},
+   {number:3,text:'Durst (« soif »), comme Hunger (« faim »), est masculin : Er hat Durst (« Il a soif »), Er hat keinen Durst (« Il n’a pas soif »).'},
+   {number:4,text:'Zu suivi d’un infinitif signifie notamment « à » ou « pour » : Wir haben keine Zeit zu schlafen (« Nous n’avons pas le temps de dormir ») ; Sie haben nichts zu trinken (« Ils n’ont rien à boire »).'},
+   {number:5,text:'Tankstelle (« station-service ») est un nom composé. Le nom Stelle signifie « endroit, emplacement » et tanken signifie « faire le plein ». Le nom composé est féminin : die Tankstelle.'},
+   {number:6,text:'Es gibt (« il y a ») est suivi de l’accusatif : Es gibt hier keinen Supermarkt (« Il n’y a pas de supermarché ici »). Supermarkt est masculin et Kneipe (« bistrot ») est féminin.'},
+   {number:7,text:'Wozu signifie « pour quoi faire ? », et demande le but d’une action. Il ne faut pas le confondre avec warum (« pourquoi ? »), qui demande la raison.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Hast du keinen Hunger? — Doch!',solution:'Tu n’as pas faim ? — Si !'},
+   {direction:'de-fr',prompt:'Was gibt es heute zu essen?',solution:'Qu’est-ce qu’il y a à manger aujourd’hui ?'},
+   {direction:'de-fr',prompt:'Komm, kaufen wir etwas zu trinken!',solution:'Viens, achetons quelque chose à boire !'},
+   {direction:'de-fr',prompt:'Ich warte schon eine Stunde, warum kommst du so spät?',solution:'Je t’attends depuis une heure, pourquoi viens-tu si tard ?'},
+   {direction:'de-fr',prompt:'Die Kneipe ist geschlossen, was machen wir jetzt?',solution:'Le bistrot est fermé, qu’allons-nous faire maintenant ?'},
+   {direction:'fr-de',prompt:'Möchten Sie …? — …!',translation:'Voulez-vous boire quelque chose ? — Certainement !',solution:'Möchten Sie etwas trinken? — Sicher!'},
+   {direction:'fr-de',prompt:'Nein …, ich habe … .',translation:'Non merci, je n’ai pas faim.',solution:'Nein danke, ich habe keinen Hunger.'},
+   {direction:'fr-de',prompt:'Bleiben wir noch …! — …? Hier … nichts … .',translation:'Restons encore un jour ! — Pour quoi faire ? Ici, il n’y a rien à voir.',solution:'Bleiben wir noch einen Tag! — Wozu? Hier gibt es nichts zu sehen.'},
+   {direction:'fr-de',prompt:'Gibt es hier …? Ich suche schon … .',translation:'N’y a-t-il pas de supermarché ici ? Cela fait deux heures que je cherche.',solution:'Gibt es hier keinen Supermarkt? Ich suche schon zwei Stunden.'},
+   {direction:'fr-de',prompt:'… ist nicht weit, dort … wir … .',translation:'La station-service n’est pas loin, nous y trouverons quelque chose à manger.',solution:'Die Tankstelle ist nicht weit, dort finden wir etwas zu essen.'}
+  ]
+ }
 ];
