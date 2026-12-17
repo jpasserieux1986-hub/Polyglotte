@@ -1588,7 +1588,13 @@ exercises:[
   {number:2,text:'Quebrar a rotina signifie « casser la routine » ; mudar de ares signifie « changer d’air ». Trocar uma coisa por outra signifie « échanger une chose contre une autre ».'},
   {number:3,text:'Provavelmente est un adverbe signifiant « probablement ». Estar a precisar de + nom/infinitif exprime un besoin : estás a precisar de férias (« tu as besoin de vacances »).'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'fr-pt',prompt:'… eles … razão.',translation:'Ils ont peut-être raison.',solution:'Talvez eles tenham razão.'},
+  {direction:'fr-pt',prompt:'Não tens … de …?',translation:'Tu n’as pas envie de ne rien faire ?',solution:'Não tens vontade de fazer nada?'},
+  {direction:'fr-pt',prompt:'Então porque estás tão …?',translation:'Alors pourquoi es-tu aussi fatiguée ?',solution:'Então porque estás tão cansada?'},
+  {direction:'fr-pt',prompt:'… o fim de semana … para visitar …',translation:'Ils ont profité du long week-end pour visiter…',solution:'Aproveitaram o fim de semana prolongado para visitar…'},
+  {direction:'fr-pt',prompt:'A sua nova … é tudo … rotineira.',translation:'Sa nouvelle vie est tout sauf routinière.',solution:'A sua nova vida é tudo menos rotineira.'}
+ ]
 }
 
 ,
