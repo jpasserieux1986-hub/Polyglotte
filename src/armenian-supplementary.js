@@ -575,12 +575,22 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[382]},dialogue:[
 ['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
 ['','Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։','Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd','Oui, j’habite maintenant dans le centre-ville, près de la place de la République.'],
-['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ այգիները, խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: aïginére, khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les jardins, les magasins, la poste et le marché.']
+['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ այգիները, խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: aïginére, khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les jardins, les magasins, la poste et le marché.'],
+['','Այո, ամեն ինչ ոտքիս տակ է և նույնիսկ աշխատանքի գնալու համար փոխադրամիջոցներից օգտվելու կարիք չունեմ։','Ayo, amén intch votqis tdak é yév nouïnisk achkhatdangi genalou hamar pokhadramidjotsnérits ogtvelou kariq tchouném','Oui, tout est à deux pas et je n’ai même plus besoin d’utiliser les transports en commun pour aller au travail.'],
+['','Դա իսկապես մեծ առավելություն է։','Da iskapbés métz arravéloutioun é','C’est vraiment un grand avantage !'],
+['','Իսկ քանի՞ սենյակ ունեք, ո՞ր հարկում է գտնվում ձեր բնակարանը։','Isk qani séniak ounéq? Vor harkoum é getdnevoum dzér benakarane','Combien avez-vous de pièces ? À quel étage se trouve votre logement ?'],
+['','Բնակարանս գտնվում է երրորդ հարկում, ունեմ երկու սենյակ և, որ կարևորն է, հյուրասենյակիս լուսամուտները նայում են դեպի հրապարակ։','Benakarans getdnevoum é yérort harkoum, ouném yérkou séniak yév, vor karévoré, hiouraséniakis lousamoutnére naïoum én dépbi herapbarak','Mon appartement se trouve au troisième étage, j’ai deux pièces et, ce qui est important, les fenêtres du salon donnent sur la place.']
 ],sourceNotes:[
 {number:1,text:'Տեղափոխվել signifie « déménager / se déplacer ». Բնակվել signifie « habiter ».'},
 {number:2,text:'Քաղաքի կենտրոնում signifie « au centre de la ville » ; -ում marque ici le locatif.'},
 {number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'}
-],exercises:[]},
+],exercises:[
+{direction:'hy-fr',prompt:'Պատուհանները նայում են դեպի հրապարակ։',solution:'Les fenêtres donnent sur la place.'},
+{direction:'hy-fr',prompt:'Բնակարանս գտնվում է երրորդ հարկում։',solution:'Mon appartement se trouve au troisième étage.'},
+{direction:'hy-fr',prompt:'Փոխադրամիջոցներից օգտվելու կարիք չունեմ։',solution:'Je n’ai pas besoin d’utiliser les transports en commun.'},
+{direction:'hy-fr',prompt:'Ամեն օր գնում եմ աշխատանքի։',solution:'Je vais au travail tous les jours.'},
+{direction:'hy-fr',prompt:'Փոստը և շուկան մոտ են։',solution:'La poste et le marché sont proches.'}
+]},
 {id:'hy-les-38',sourceLessonNumber:38,level:'A1',title:'Mes chaussures me font mal',sourceTitle:'Կոշիկներս ցավեցնում են',subtitle:'Demander son chemin dans un magasin et choisir des chaussures',sourcePages:{dialogue:[397,398,399],grammar:[397,398,399],exercises:[399]},dialogue:[
 ['','Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։','Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine','Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?'],
 ['','Եթե չեմ սխալվում, կոշիկեղենը երկրորդ հարկում է։','Yété tchém sekhalvoum, kochikéghéne yérkrot harkoum é','Si je ne me trompe pas, les chaussures se trouvent au deuxième étage.'],
