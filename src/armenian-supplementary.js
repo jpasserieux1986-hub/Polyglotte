@@ -379,9 +379,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Դուր են գալիս նաև վզնոցը և ականջօղերը։',solution:'Le collier et les boucles d’oreilles me plaisent aussi.'},
 {direction:'hy-fr',prompt:'Ապարանջանի՞ մասին է խոսքը։',solution:'S’agit-il du bracelet ?'},
 {direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'},
-{direction:'fr-hy',prompt:'Կարո՞ղ եք … այս մատանին։',translation:'Pouvez-vous montrer cette bague ?',solution:'Կարո՞ղ եք ցույց տալ այս մատանին։'},
-{direction:'fr-hy',prompt:'… վզնոցի մասին է։',translation:'Il s’agit du collier.',solution:'Խոսքը վզնոցի մասին է։'},
-{direction:'fr-hy',prompt:'Մատանին և …։',translation:'La bague et le bracelet.',solution:'Մատանին և ապարանջանը։'}
+
 ]}
 
 ,
