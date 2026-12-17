@@ -276,7 +276,7 @@ export const armenianSupplementaryLessons = [
 ['','Այո, համեցեք նստեցեք, ի՞նչ եք ցանկանում։','Ayo, hamétséq nestdétséq, intch éq tsankanoum','Oui, asseyez-vous, je vous en prie. Que désirez-vous ?'],
 ['','Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։','Mi chich sarre garédjour yév mi bajak sourtj','Une bouteille de bière froide et une tasse de café.'],
 ['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière froide.'],
-['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière fraîche dans un café ? Avez-vous au moins de l’eau minérale froide ?']
+['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière froide dans un café ? Avez-vous au moins de l’eau minérale froide ?']
 ],sourceNotes:[
 {number:1,text:'L’article défini en fin de mot peut prendre une forme différente devant un mot qui commence par une voyelle.'},
 {number:2,text:'Համեցեք (hamétséq) est une formule polie pour inviter quelqu’un à entrer, s’asseoir ou se servir.'},
