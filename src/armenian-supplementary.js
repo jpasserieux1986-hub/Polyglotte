@@ -837,7 +837,7 @@ export const armenianSupplementaryLessons = [
 {number:5,text:'Հետևել + datif signifie « suivre ». Հետևել ձեր խորհուրդներին : « suivre vos conseils ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Չմոռանանք այցելել Պատմության թանգարանը։',solution:'N’oublions pas de visiter le musée d’Histoire.'},
-{direction:'hy-fr',prompt:'Մենք մնալու ենք երկու շաբաթ։',solution:'Nous allons rester deux semaines.'},
+{direction:'hy-fr',prompt:'Մենք մնալու ենք վեց օր։',solution:'Nous allons rester six jours.'},
 {direction:'hy-fr',prompt:'Որքա՞ն ժամանակ եք մնալու Երևանում։',solution:'Combien de temps allez-vous rester à Erevan ?'},
 {direction:'hy-fr',prompt:'Ուզում եմ անպայման Մատենադարանը տեսնել։',solution:'Je veux absolument voir le Maténadaran.'},
 {direction:'hy-fr',prompt:'Ես ճիշտ այդ կողմն եմ գնում։',solution:'Je vais justement de ce côté.'},
