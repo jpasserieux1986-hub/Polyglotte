@@ -8,9 +8,9 @@ export const armenianSupplementaryLessons = [
   ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Vous-même, comment allez-vous ?']
  ],sourceNotes:[
 {number:1,text:'En arménien, l’accent tonique porte sur la dernière syllabe du mot.'},
-{number:2,text:'La lettre յ (yé) se prononce exceptionnellement « é » dans ձեզ (dzez) ; elle se prononce généralement « yé » en début de mot et « é » ailleurs.'},
+{number:2,text:'La ligature և (yev) se prononce « év » dans Բարև (barév), car elle n’est pas au début du mot.'},
 {number:3,text:'Dans les groupes de consonnes, il faut prononcer toutes les consonnes. La lettre փ (p aspiré) a une valeur intermédiaire entre p et b.'},
-{number:4,text:'La lettre յ (yé) se lit « é » dans եք (éq), bien qu’elle se prononce généralement « yé » en début de mot.'},
+{number:4,text:'La lettre ե (yé) se prononce exceptionnellement « é » dans եք (éq) ; elle se prononce généralement « yé » en début de mot et « é » dans les autres cas.'},
 {number:5,text:'Les phrases arméniennes se terminent par le signe ։, y compris les phrases interrogatives.'},
 {number:6,text:'Le signe interrogatif ՞ se place généralement sur la voyelle de la dernière syllabe du mot interrogatif.'}
 ],grammar:[],exercises:[
@@ -189,8 +189,8 @@ export const armenianSupplementaryLessons = [
 ['','Այնտեղ կան շատ այգիներ։','Aïntégh kan chatd_aïginér','Là-bas, il y a beaucoup de jardins.'],
 ['','Երևանին հաճախ ասում են վարդագույն քաղաք։','Yérévanin hatjakh_asoum_én vartagouïn qaghak','On appelle souvent Erevan la ville rose.']
 ],sourceNotes:[
-{number:1,text:'Հայաստան (Hayastan) signifie « Arménie » ; Հայաստանի (Hayastani) signifie « de l’Arménie ». Երևանը (Yérévane) est la forme définie du nom de la ville.'},
-{number:2,text:'L’adjectif s’accorde peu ou pas en arménien : գեղեցիկ (géghétsik, « beau/belle ») garde la même forme.'},
+{number:1,text:'La consonne հ (h) doit toujours être prononcée comme une consonne à part entière, y compris au début du mot.'},
+{number:2,text:'Dans la translittération, l’accent aigu distingue les valeurs de e et de é ; il faut veiller à ne pas les confondre.'},
 {number:3,text:'Այնտեղ (aïntégh) signifie « là-bas ». Կան (kan) signifie « il y a » au pluriel.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հայաստանի մայրաքաղաքը։',solution:'La capitale de l’Arménie.'},
