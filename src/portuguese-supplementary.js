@@ -1103,4 +1103,35 @@ exercises:[
  ],
  exercises:[]
 }
+
+,
+{
+ id:'pt-les-34',sourceLessonNumber:34,level:'A1',title:'Une question de prononciation',sourceTitle:'Uma questão de pronúncia',subtitle:'Parler des accents régionaux et réagir avec tact',
+ sourcePages:{dialogue:[141,142,143,144],grammar:[143,144],exercises:[143,144]},
+ dialogue:[
+  ['','Pai, esta senhora é adulta, mas ela fala mal português.','','Papa, cette dame est adulte, mais elle parle mal portugais.'],
+  ['','Filha, não podes dizer isso. A senhora não fala mal português.','','Ma fille, tu ne peux pas dire cela. Cette dame ne parle pas mal portugais.'],
+  ['','Ela só tem uma pronúncia diferente, porque não é daqui.','','Elle a seulement une prononciation différente, parce qu’elle n’est pas d’ici.'],
+  ['','Minha Senhora, peço desculpa pelos comentários da minha filha.','','Madame, je vous prie de m’excuser pour les remarques de ma fille.'],
+  ['','Não há problema. É só uma criança curiosa e inteligente.','','Il n’y a pas de problème. C’est simplement une enfant curieuse et intelligente.'],
+  ['','A minha pronúncia algarvia é mesmo muito evidente.','','Mon accent de l’Algarve est vraiment très marqué.'],
+  ['','Só vim morar para Coimbra há pouco tempo.','','Je ne suis venue habiter à Coimbra que depuis peu de temps.'],
+  ['','A minha filha acha a pronúncia estranha porque só conhece pessoas de Coimbra.','','Ma fille trouve cette prononciation étrange parce qu’elle ne connaît que des personnes de Coimbra.'],
+  ['','Não faz mal. Olha, minha linda, dou-te este pacotinho de frutos secos.','','Ce n’est pas grave. Tiens, ma jolie, je te donne ce petit sachet de fruits secs.'],
+  ['','Filha, agradece à senhora!','','Ma fille, remercie la dame !'],
+  ['','Obrigada!','','Merci !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Peço desculpa (« je vous prie de m’excuser ») est une formule de politesse. Desculpa peut être une forme du verbe desculpar ou un nom féminin signifiant « excuse ».'},
+  {number:2,text:'Agradecer a alguém signifie « remercier quelqu’un » : agradece à senhora (« remercie la dame »). Le verbe agradecer se construit avec la préposition a.'},
+  {number:3,text:'Não faz mal (« ce n’est pas grave ») est une expression courante pour minimiser un problème ou rassurer quelqu’un.'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'A pronúncia algarvia dela é bastante evidente.',solution:'Son accent de l’Algarve est assez marqué.'},
+  {direction:'pt-fr',prompt:'És da Madeira? Ou és de Coimbra?',solution:'Tu es de Madère ? Ou de Coimbra ?'},
+  {direction:'pt-fr',prompt:'Gosto muito de crianças inteligentes.',solution:'J’aime beaucoup les enfants intelligents.'},
+  {direction:'pt-fr',prompt:'Dou-te este livro de capa branca.',solution:'Je te donne ce livre à couverture blanche.'},
+  {direction:'pt-fr',prompt:'Quero agradecer pelo teu presente.',solution:'Je veux te remercier pour ton cadeau.'}
+ ]
+}
 ];
