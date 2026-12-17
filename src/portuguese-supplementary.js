@@ -1165,4 +1165,60 @@ exercises:[
  ],
  sourceNotes:[],exercises:[]
 }
+
+,
+{
+ id:'pt-les-35-revision',sourceLessonNumber:35,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Expressions de lieu et passé simple',
+ sourcePages:{grammar:[145,146,147,148]},
+ dialogue:[],
+ sourceNotes:[
+  {number:1,text:'Pour exprimer une localisation, le portugais em s’emploie notamment avec les villes et les pays : em Coimbra (« à Coimbra »), em Lisboa (« à Lisbonne »). Les prépositions de lieu varient selon le mouvement ou la position : vir de (« venir de »), ir a (« aller à »), chegar a (« arriver à »).'},
+  {number:2,text:'Le verbe haver s’emploie notamment dans há + durée pour indiquer le temps écoulé depuis un événement : há pouco tempo (« il y a peu de temps »).'},
+  {number:3,text:'Le pretérito perfeito simples (passé simple / prétérit) sert à présenter une action passée et achevée. Il est fréquent dans les récits et se distingue de l’imparfait, qui décrit un contexte ou une habitude passée.'}
+ ],
+ exercises:[]
+},
+{
+ id:'pt-les-35-revision-dialogue',sourceLessonNumber:35,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Parler de son travail et de ses loisirs',
+ sourcePages:{dialogue:[151]},
+ dialogue:[
+  ['','Ontem trabalhei até às onze da noite. Só depois do trabalho é que fui comer uma sopa.','','Hier, j’ai travaillé jusqu’à onze heures du soir. Ce n’est qu’après le travail que je suis allé manger une soupe.'],
+  ['','Ui! Deves estar cansado!','','Ouh là ! Tu dois être fatigué !'],
+  ['','Estou mesmo!','','C’est bien le cas !'],
+  ['','Estou com muito trabalho e nem tenho tempo para estar com a família.','','J’ai énormément de travail et je n’ai même pas le temps d’être avec ma famille.'],
+  ['','Tens de fazer alguma coisa para relaxar.','','Tu dois faire quelque chose pour te détendre.'],
+  ['','Gostas de fazer desporto?','','Tu aimes faire du sport ?'],
+  ['','Sim, gosto bastante de fazer desporto em parques e jardins.','','Oui, j’aime beaucoup faire du sport dans les parcs et les jardins.']
+ ],
+ sourceNotes:[],exercises:[]
+},
+{
+ id:'pt-les-36',sourceLessonNumber:36,level:'A1',title:'Ne remets pas à demain ce que tu peux faire aujourd’hui',sourceTitle:'Não deixes para amanhã o que podes fazer hoje',subtitle:'Parler de ses devoirs et organiser son travail',
+ sourcePages:{dialogue:[151,152,153,154],grammar:[153,154],exercises:[153,154]},
+ dialogue:[
+  ['','Ui! Estou muito cansado, mas ainda tenho tanto para estudar.','','Ouh là ! Je suis très fatigué, mais j’ai encore tellement à étudier.'],
+  ['','O que te falta fazer?','','Qu’est-ce qu’il te reste à faire ?'],
+  ['','Bem, tenho de acabar a revisão das últimas aulas de Matemática, fazer a minha parte do trabalho de Português e preparar-me para o teste de Inglês.','','Eh bien, je dois terminer la révision des derniers cours de mathématiques, faire ma partie du travail de portugais et me préparer au contrôle d’anglais.'],
+  ['','Como te vais preparar para o teste de Inglês?','','Comment vas-tu te préparer au contrôle d’anglais ?'],
+  ['','Vou estudar a gramática e o vocabulário das últimas aulas.','','Je vais étudier la grammaire et le vocabulaire des derniers cours.'],
+  ['','Já leste os textos sobre a História europeia?','','As-tu déjà lu les textes sur l’histoire européenne ?'],
+  ['','Ainda não, mas fica para amanhã. Amanhã posso ler os textos e fazer os resumos.','','Pas encore, mais ce sera pour demain. Demain, je pourrai lire les textes et faire les résumés.'],
+  ['','Se queres um conselho, faz os resumos de História ainda hoje.','','Si tu veux un conseil, fais les résumés d’histoire dès aujourd’hui.'],
+  ['','Não deixes para amanhã o que podes fazer hoje.','','Ne remets pas à demain ce que tu peux faire aujourd’hui.'],
+  ['','Mas estou tão cansado!','','Mais je suis tellement fatigué !'],
+  ['','Compreendo, mas é melhor já agora. Depois podes emprestar-me os teus resumos de História e os apontamentos de Inglês?','','Je comprends, mais autant le faire maintenant. Ensuite, peux-tu me prêter tes résumés d’histoire et tes notes d’anglais ?']
+ ],
+ sourceNotes:[
+  {number:1,text:'La construction faltar + pronom complément indique ce qu’il reste à faire : O que te falta fazer? (« Qu’est-ce qu’il te reste à faire ? »).'},
+  {number:2,text:'Après une proposition conditionnelle introduite par se, le portugais emploie ici le présent de l’indicatif : Se queres um conselho, faz os resumos (« Si tu veux un conseil, fais les résumés »).'},
+  {number:3,text:'Não deixes para amanhã o que podes fazer hoje est un proverbe portugais : « Ne remets pas à demain ce que tu peux faire aujourd’hui ». Deixar para amanhã signifie « remettre à demain ». '}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Já acabámos os resumos de História.',solution:'Nous avons déjà terminé les résumés d’histoire.'},
+  {direction:'pt-fr',prompt:'O que te resta fazer?',solution:'Qu’est-ce qu’il te reste à faire ?'},
+  {direction:'pt-fr',prompt:'Estou um pouco cansado.',solution:'Je suis un peu fatigué.'},
+  {direction:'pt-fr',prompt:'Qual foi a tua nota de Matemática?',solution:'Quelle a été ta note en mathématiques ?'},
+  {direction:'pt-fr',prompt:'Não deixes essa revisão para amanhã.',solution:'Ne remets pas cette révision à demain.'}
+ ]
+}
 ];
