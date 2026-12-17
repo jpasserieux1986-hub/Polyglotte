@@ -20,7 +20,7 @@ export const armenianSupplementaryLessons = [
   ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
   ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
-  ['','Գնանք զբոսնենք։','Genanq zbosnéngq','Allons nous promener.'],
+  ['','Գնանք զբոսնենք։','Genanq zbosnéng','Allons nous promener.'],
   ['','Միասին գնանք։','Miasin genanq','Allons-y ensemble.']
  ],sourceNotes:[],grammar:[],exercises:[
   {direction:'hy-fr',prompt:'Տոն է այսօր։',solution:'Aujourd’hui c’est fête.'},
@@ -127,20 +127,23 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon camarade',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
-['','Նկարիչ ընկերս։','Nekaritch enkéres','Mon camarade est peintre.'],
+['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon camarade est peintre.'],
 ['','Ռուս է։','Rrous é','Il est Russe.'],
 ['','Կապույտ աչքեր ունի։','Kapouït achkér ouni','Il a les yeux bleus.'],
 ['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
 ['','Աշխատում ենք միասին։','Achkhatdoum énq miasin','Nous travaillons ensemble.']
 ],sourceNotes:[
-{number:1,text:'En arménien, l’adjectif est invariable : կապույտ (kapouït, « bleu ») garde la même forme, même lorsqu’il qualifie աչքեր (« yeux »).'},
-{number:2,text:'Հայ (haï) signifie « arménien ». Ռուս (rrous) signifie « russe ». L’expression հայ է signifie « il/elle est arménien(ne) ». '}
+{number:1,text:'L’arménien peut faire entendre un « e » d’appui entre deux consonnes, notamment dans enkéres (« mon camarade ») et nékaritch (« peintre »). La voyelle finale է (é) ne porte pas l’accent tonique.'},
+{number:2,text:'L’adjectif arménien est invariable : կապույտ (kapouït, « bleu ») conserve la même forme devant աչքերը (atchkéré, « les yeux »).'},
+{number:3,text:'Հայ (haï) signifie « arménien » et ռուս (rrous) « russe ». Le manuel montre notamment les structures Ընկերս ռուս է (« Mon camarade est Russe ») et Կինը հայ է (« Son épouse est Arménienne »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Նկարիչ ընկերս։',solution:'Mon camarade est peintre.'},
 {direction:'hy-fr',prompt:'Ռուս է։',solution:'Il est Russe.'},
 {direction:'hy-fr',prompt:'Հայ է։',solution:'Il est Arménien.'},
 {direction:'hy-fr',prompt:'Աշխատում ենք։',solution:'Nous travaillons.'},
-{direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon camarade est Russe.',solution:'Ընկերս ռուս է։'}
+{direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon camarade est Russe.',solution:'Ընկերս ռուս է։'},
+{direction:'fr-hy',prompt:'… կինը է։',translation:'Son épouse est Russe.',solution:'Կինը ռուս է։'},
+{direction:'fr-hy',prompt:'Նա … է։',translation:'Il est peintre.',solution:'Նա նկարիչ է։'}
 ]},
 {id:'hy-les-5',sourceLessonNumber:5,level:'A1',title:'L’enseignant',sourceTitle:'Ուսուցիչը',subtitle:'Parler de son métier et de l’apprentissage',sourcePages:{dialogue:[319,320],grammar:[319,320],exercises:[320]},dialogue:[
 ['','Ես հայերենի ուսուցիչ եմ։','Yés hayéréni ousoutsitch ém','Je suis professeur d’arménien.'],
