@@ -142,7 +142,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Հայ է։',solution:'Il est Arménien.'},
 {direction:'hy-fr',prompt:'Աշխատում ենք։',solution:'Nous travaillons.'},
 {direction:'fr-hy',prompt:'Ընկերս … է։',translation:'Mon camarade est Russe.',solution:'Ընկերս ռուս է։'},
-{direction:'fr-hy',prompt:'… կինը է։',translation:'Son épouse est Russe.',solution:'Կինը ռուս է։'},
+{direction:'fr-hy',prompt:'… ռուս է։',translation:'Son épouse est Russe.',solution:'Կինը ռուս է։'},
 {direction:'fr-hy',prompt:'Նա … է։',translation:'Il est peintre.',solution:'Նա նկարիչ է։'}
 ]},
 {id:'hy-les-5',sourceLessonNumber:5,level:'A1',title:'L’enseignant',sourceTitle:'Ուսուցիչը',subtitle:'Parler de son métier et de l’apprentissage',sourcePages:{dialogue:[319,320],grammar:[319,320],exercises:[320]},dialogue:[
