@@ -1045,7 +1045,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ուսանողները անհամբեր սպասում են։',solution:'Les étudiants attendent avec impatience.'},
 {direction:'hy-fr',prompt:'Մենք ուրախ ենք, որ Երևանում ենք։',solution:'Nous sommes heureux d’être à Erevan.'},
 {direction:'hy-fr',prompt:'Ճամպրուկների հարցը շատ երկար է տևում։',solution:'Le problème des valises prend beaucoup de temps.'},
-{direction:'hy-fr',prompt:'Բոլոր թղթերս պայուսակիս մեջ են։',solution:'Tous mes papiers sont dans mon sac.'}
+{direction:'hy-fr',prompt:'Բոլոր թղթերս պայուսակիս մեջ են։',solution:'Tous mes papiers sont dans mon sac.'},
+{direction:'fr-hy',prompt:'Ինչպե՞ս ճամփորդեցիք, …։',translation:'Avez-vous fait bon voyage, Monsieur Hakopian ?',solution:'Ինչպե՞ս ճամփորդեցիք, պարոն Հակոբյան։'},
+{direction:'fr-hy',prompt:'Ինչպե՞ս անցավ ձեր …։',translation:'Comment s’est passé votre vol ?',solution:'Ինչպե՞ս անցավ ձեր թռիչքը։'},
+{direction:'fr-hy',prompt:'Ընդհանուր առմամբ …։',translation:'D’une façon générale, tout s’est bien passé.',solution:'Ընդհանուր առմամբ շատ լավ անցավ։'},
+{direction:'fr-hy',prompt:'Եղանակը … չէր։',translation:'Le temps n’était pas favorable.',solution:'Եղանակը նպաստավոր չէր։'},
+{direction:'fr-hy',prompt:'Պայուսակս և ճամպրուկս … են։',translation:'Mon sac et ma valise sont près de moi.',solution:'Պայուսակս և ճամպրուկս մոտս են։'}
 ]},
 {id:'hy-les-48',sourceLessonNumber:48,level:'A1',title:'Aujourd’hui, c’est le 24 avril',sourceTitle:'Այսօր Ապրիլի 24-ն է',subtitle:'Demander où se rend la foule et évoquer une commémoration',sourcePages:{dialogue:[429,430,431,432],grammar:[429,430,431],exercises:[431,432]},dialogue:[
 ['','Կարո՞ղ եք ասել, թե ո՞ւր են գնում այս բոլոր մարդիկ՝ խումբ-խումբ, ծաղկեփնջերը ձեռքներին։','Karogh éq asél, té our én genoum aïs bolor martik, khoumb-khoumb, tzaghképendjére dzérrqnérin','Pouvez-vous me dire où va toute cette foule, par groupes, avec des bouquets de fleurs à la main ?'],
@@ -1067,7 +1072,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Նրանք գնում են Ծիծեռնակաբերդ։',solution:'Ils vont à Tsitsernakaberd.'},
 {direction:'hy-fr',prompt:'Ամեն տարի այս նույն օրը։',solution:'Chaque année, ce même jour.'},
 {direction:'hy-fr',prompt:'Մարդկային հոծ խմբերը ուղղվում են դեպի հուշարձանը։',solution:'Des groupes denses de personnes se dirigent vers le monument.'},
-{direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'Ce n’est qu’une partie du monument.'}
+{direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'Ce n’est qu’une partie du monument.'},
+{direction:'fr-hy',prompt:'… մեզ հետ։',translation:'Venez avec nous !',solution:'Եկե՛ք մեզ հետ։'},
+{direction:'fr-hy',prompt:'Ո՞ւր են գնում այս բոլոր …։',translation:'Où vont tous ces gens ?',solution:'Ո՞ւր են գնում այս բոլոր մարդիկ։'},
+{direction:'fr-hy',prompt:'Վաղ առավոտից մենք արդեն … ենք։',translation:'Dès le matin très tôt, nous sommes déjà prêts.',solution:'Վաղ առավոտից մենք արդեն պատրաստ ենք։'},
+{direction:'fr-hy',prompt:'Ամեն տարի նույն օրը գնում ենք …։',translation:'Tous les ans, le même jour, nous allons à Tsitsernakaberd.',solution:'Ամեն տարի նույն օրը գնում ենք Ծիծեռնակաբերդ։'},
+{direction:'fr-hy',prompt:'Մարդկային հոծ խմբերը գնում են …։',translation:'Des groupes denses de personnes vont là-bas.',solution:'Մարդկային հոծ խմբերը գնում են այնտեղ։'}
 ]},
 {id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437],grammar:[436,437],exercises:[437]},dialogue:[
 ['','Գնացքից ուշանում ենք, կարո՞ղ եք մեզ շտապ կայարան հասցնել։','Genatsqits ouchanoum énq, karogh éq méz shtap kayaran hasnél','Nous allons manquer le train ! Pouvez-vous nous conduire rapidement à la gare ?'],
@@ -1092,7 +1102,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ձեր բախտից այսօր երթևեկությունը թեթև է։',solution:'Par chance, aujourd’hui la circulation est fluide.'},
 {direction:'hy-fr',prompt:'Մենք գնացքից ուշանում ենք։',solution:'Nous allons manquer le train.'},
 {direction:'hy-fr',prompt:'Պայուսակիս մեջ են անձնագիրս և տոմսս։',solution:'Mon passeport et mon billet sont dans mon sac.'},
-{direction:'hy-fr',prompt:'Եթե ոչ, ստիպված կլինեինք գնել։',solution:'Sinon, nous aurions été obligés d’acheter.'}
+{direction:'hy-fr',prompt:'Եթե ոչ, ստիպված կլինեինք գնել։',solution:'Sinon, nous aurions été obligés d’acheter.'},
+{direction:'fr-hy',prompt:'Կարո՞ղ եք մեզ … հասցնել։',translation:'Pouvez-vous nous conduire à la gare ?',solution:'Կարո՞ղ եք մեզ կայարան հասցնել։'},
+{direction:'fr-hy',prompt:'Ձեր բախտից այսօր երթևեկությունը … է։',translation:'Par chance, aujourd’hui la circulation est fluide.',solution:'Ձեր բախտից այսօր երթևեկությունը թեթև է։'},
+{direction:'fr-hy',prompt:'Կայարանի … ենք։',translation:'Nous sommes sur le chemin de la gare.',solution:'Կայարանի ճանապարհին ենք։'},
+{direction:'fr-hy',prompt:'Տոմսերը … եմ։',translation:'J’ai pris les billets.',solution:'Տոմսերը վերցրել եմ։'},
+{direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore trente minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
 ]},
 {id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440]},dialogue:[
 ['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Tchgitdém intch kerakour pbatdrastél aïsor','Je ne sais pas quel plat préparer aujourd’hui.'],
