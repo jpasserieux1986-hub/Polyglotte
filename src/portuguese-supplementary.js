@@ -1337,4 +1337,62 @@ exercises:[
   {direction:'pt-fr',prompt:'O rapaz que está à entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'}
  ]
 }
+
+,
+{
+ id:'pt-les-37',sourceLessonNumber:37,level:'A1',title:'L’invitation à une fête',sourceTitle:'O convite para uma festa',subtitle:'Laisser un message et inviter des proches',
+ sourcePages:{dialogue:[155,156,157,158],grammar:[157,158],exercises:[157,158]},
+ dialogue:[
+  ['','Neste momento, não posso atender a chamada. Depois do sinal, pode gravar a sua mensagem.','','En ce moment, je ne peux pas répondre à l’appel. Après le signal, vous pouvez enregistrer votre message.'],
+  ['','Olha, a Joana não atende.','','Écoute, Joana ne répond pas.'],
+  ['','Então deixa uma mensagem.','','Alors, laisse un message.'],
+  ['','Olá, Joana. Sou o Pedro.','','Bonjour, Joana. C’est Pedro.'],
+  ['','Vamos convidar-vos, a ti e ao Rui, para um jantar no sábado da próxima semana.','','Nous voudrions vous inviter, toi et Rui, à dîner samedi prochain.'],
+  ['','Venham festejar connosco o aniversário do Miguellito e também de uma cunhada nossa.','','Venez fêter avec nous l’anniversaire de Miguellito et aussi celui d’une de nos belles-sœurs.'],
+  ['','Diz o lugar e a hora.','','Dis le lieu et l’heure.'],
+  ['','Vai ser em nossa casa, às 20h (vinte horas).','','Ce sera chez nous, à 20 heures.'],
+  ['','Por favor, deem-nos a vossa resposta logo que possível. Telefonem-me ou enviem-me uma mensagem. Até breve!','','S’il vous plaît, donnez-nous votre réponse dès que possible. Appelez-moi ou envoyez-moi un message. À bientôt !'],
+  ['','Já está. Agora telefonamos aos primos?','','Voilà, c’est fait. Maintenant, téléphonons aux cousins ?']
+ ],
+ sourceNotes:[
+  {number:1,text:'O pronome vos est un pronom personnel complément de deuxième personne du pluriel : convidar-vos (« vous inviter »), deem-nos (« donnez-nous »).'},
+  {number:2,text:'Venham est l’impératif de politesse / la forme de troisième personne du pluriel du verbe vir (« venir ») : Venham festejar connosco (« Venez fêter avec nous »).'},
+  {number:3,text:'Logo que possível signifie « dès que possible ». Até breve est une formule pour prendre congé (« à bientôt »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Deixe uma mensagem depois do sinal.',solution:'Laissez un message après le signal.'},
+  {direction:'pt-fr',prompt:'Hoje festejamos o aniversário do meu pai.',solution:'Aujourd’hui, nous fêtons l’anniversaire de mon père.'},
+  {direction:'pt-fr',prompt:'Vou enviar uma mensagem à minha mãe.',solution:'Je vais envoyer un message à ma mère.'},
+  {direction:'pt-fr',prompt:'A quem telefonaram?',solution:'À qui avez-vous téléphoné ?'},
+  {direction:'pt-fr',prompt:'Eles convidaram-nos para um jantar.',solution:'Ils nous ont invités à dîner.'}
+ ]
+},
+{
+ id:'pt-les-38',sourceLessonNumber:38,level:'A1',title:'Les bonnes manières à table',sourceTitle:'Boa educação à mesa',subtitle:'Parler du comportement des enfants à table',
+ sourcePages:{dialogue:[159,160,161,162],grammar:[161,162],exercises:[161,162]},
+ dialogue:[
+  ['','Meninos, estamos à mesa. Comportem-se!','','Les enfants, nous sommes à table. Tenez-vous bien !'],
+  ['','Ó mãe, eu estou a portar-me bem. Os primos é que se estão a portar mal.','','Mais maman, moi je me tiens bien. Ce sont les cousins qui se comportent mal.'],
+  ['','Ricardo, não se fala com a boca cheia, nem se acusa os outros.','','Ricardo, on ne parle pas la bouche pleine et on n’accuse pas les autres.'],
+  ['','Sim, meninos, têm de se comportar.','','Oui, les enfants, vous devez vous tenir correctement.'],
+  ['','Ricardo, a faca é na mão direita e o garfo na mão esquerda. Vê como te estou a mostrar.','','Ricardo, le couteau se tient dans la main droite et la fourchette dans la main gauche. Regarde comment je te le montre.'],
+  ['','Tio, é assim?','','Tonton, c’est comme ça ?'],
+  ['','Sim, muito bem. Francisco e Paula, estejam sossegados!','','Oui, très bien. Francisco et Paula, restez tranquilles !'],
+  ['','Não se canta nem se brinca à mesa, não se põe o cotovelo em cima da mesa e não se suja a toalha…','','On ne chante pas et on ne joue pas à table, on ne met pas le coude sur la table et on ne salit pas la nappe…'],
+  ['','Ah… já entornei o meu vinho!','','Ah… j’ai renversé mon vin !'],
+  ['','Tio, pode-se entornar o vinho?','','Tonton, est-ce qu’on peut renverser le vin ?']
+ ],
+ sourceNotes:[
+  {number:1,text:'Comportar-se bem/mal signifie « bien/mal se comporter ». En portugais européen, le pronom se est souvent omis lorsque le contexte permet de comprendre qu’il s’agit d’un emploi pronominal.'},
+  {number:2,text:'L’expression é que sert à mettre en relief une partie de la phrase : Os primos é que se estão a portar mal (« Ce sont les cousins qui se comportent mal »).'},
+  {number:3,text:'Le pronom você peut être omis lorsque le verbe conjugué indique déjà la personne. Il s’emploie avec la troisième personne du singulier.'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Falta-lhe estudar inglês.',solution:'Il lui reste à étudier l’anglais.'},
+  {direction:'pt-fr',prompt:'Meninos, estejam sossegados.',solution:'Les enfants, restez tranquilles.'},
+  {direction:'pt-fr',prompt:'Eles entornaram a água toda.',solution:'Ils ont renversé toute l’eau.'},
+  {direction:'pt-fr',prompt:'Os primos portaram-se mal à mesa.',solution:'Les cousins se sont mal comportés à table.'},
+  {direction:'pt-fr',prompt:'Não se põe o cotovelo em cima da mesa.',solution:'On ne pose pas le coude sur la table.'}
+ ]
+}
 ];
