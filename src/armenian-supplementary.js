@@ -985,7 +985,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Նա երիտասարդ է և գեղեցիկ։',solution:'Elle est jeune et jolie.'},
 {direction:'hy-fr',prompt:'Չեմ թաքցնում, որ ինձ համար շատ հաճելի կլինի։',solution:'Je ne cache pas que ce sera très agréable pour moi.'},
 {direction:'hy-fr',prompt:'Ես քեզ նրա հետ կծանոթացնեմ։',solution:'Je te la présenterai.'},
-{direction:'hy-fr',prompt:'Նա շուտով Երևան է տեղափոխվելու։',solution:'Elle va bientôt déménager à Erevan.'}
+{direction:'hy-fr',prompt:'Նա շուտով Երևան է տեղափոխվելու։',solution:'Elle va bientôt déménager à Erevan.'},
+{direction:'fr-hy',prompt:'Նամակ … ընկերուհուցս։',translation:'J’ai reçu une lettre de mon amie.',solution:'Նամակ ստացա ընկերուհուցս։'},
+{direction:'fr-hy',prompt:'Խոսքը … ընկերուհուդ մասին է։',translation:'Il s’agit de ton amie de Gumri.',solution:'Խոսքը Գյումրիի ընկերուհուդ մասին է։'},
+{direction:'fr-hy',prompt:'Ի՞նչ մասնագիտություն …։',translation:'Quel métier fait-elle ?',solution:'Ի՞նչ մասնագիտություն ունի։'},
+{direction:'fr-hy',prompt:'Գոհարը աշխատում է … լրագրող։',translation:'Gohar travaille en tant que journaliste.',solution:'Գոհարը աշխատում է իբրև լրագրող։'},
+{direction:'fr-hy',prompt:'Գիտեի, որ նա քեզ …։',translation:'Je savais qu’elle t’intéresserait.',solution:'Գիտեի, որ նա քեզ կհետաքրքրեր։'}
 ]}
 
 ,
