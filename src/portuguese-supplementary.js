@@ -1052,7 +1052,18 @@ exercises:[
   {number:2,text:'Pour exprimer une douleur, le portugais emploie doer avec un pronom complément : dói-lhe a barriga (« il/elle a mal au ventre »), littéralement « le ventre lui fait mal ». Comparez : doem-lhe os olhos (« il/elle a mal aux yeux »).'},
   {number:3,text:'Cada vez mais + adjectif indique une progression : as dores estão cada vez mais fortes (« les douleurs sont de plus en plus fortes »).'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'fr-pt',prompt:'Nós queremos marcar uma consulta.',translation:'Nous voulons prendre un rendez-vous.',solution:'Nós queremos marcar uma consulta.'},
+  {direction:'fr-pt',prompt:'Esses dentistas só trabalham no hospital privado.',translation:'Ces dentistes travaillent uniquement dans un hôpital privé.',solution:'Esses dentistas só trabalham no hospital privado.'},
+  {direction:'fr-pt',prompt:'Onde ficam as urgências do centro de saúde?',translation:'Où se trouvent les urgences du centre de santé ?',solution:'Onde ficam as urgências do centro de saúde?'},
+  {direction:'fr-pt',prompt:'Dói-me muito a garganta e tenho febre.',translation:'J’ai très mal à la gorge et j’ai de la fièvre.',solution:'Dói-me muito a garganta e tenho febre.'},
+  {direction:'fr-pt',prompt:'Tens medicamentos para as dores de barriga?',translation:'As-tu des médicaments contre les maux de ventre ?',solution:'Tens medicamentos para as dores de barriga?'},
+  {direction:'fr-pt',prompt:'A professora está constipada.',translation:'La professeure est enrhumée.',solution:'A professora está constipada.'},
+  {direction:'fr-pt',prompt:'O … já é muito … .',translation:'Le médecin est déjà très âgé.',solution:'O médico já é muito velho.'},
+  {direction:'fr-pt',prompt:'O meu … parece gostar … vizinho.',translation:'Mon neveu semble aimer le nouveau voisin.',solution:'O meu sobrinho parece gostar do novo vizinho.'},
+  {direction:'fr-pt',prompt:'Ele … ao … há duas … .',translation:'Il est allé à l’hôpital il y a deux semaines.',solution:'Ele foi ao hospital há duas semanas.'},
+  {direction:'fr-pt',prompt:'… , mas não … .',translation:'Je suis désolé, mais je ne peux pas vous aider.',solution:'Lamento, mas não posso ajudar.'}
+ ]
 }
 
 ,
