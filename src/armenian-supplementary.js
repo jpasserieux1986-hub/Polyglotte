@@ -442,15 +442,11 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Après un nombre, le nom peut rester au singulier en arménien. La traduction littérale conserve parfois cette forme.'},
 {number:4,text:'Թոշակառու signifie « retraité ». Ճարտարապետ signifie « architecte » et բժիշկուհի « médecin » au féminin.'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Երկու տղա և մի աղջիկ։',solution:'Deux garçons et une fille.'},
-{direction:'hy-fr',prompt:'Նույն տան մեջ են ապրում։',solution:'Ils habitent dans la même maison.'},
-{direction:'hy-fr',prompt:'Նրանք չեն աշխատում։',solution:'Ils ne travaillent pas.'},
-{direction:'hy-fr',prompt:'Նրա կինը բժիշկուհի է։',solution:'Sa femme est médecin.'},
-{direction:'hy-fr',prompt:'Գնում է մանկապարտեզ։',solution:'Il va à la maternelle.'},
 {direction:'fr-hy',prompt:'… տղա և … աղջիկ։',translation:'Deux garçons et une fille.',solution:'Երկու տղա և մի աղջիկ։'},
 {direction:'fr-hy',prompt:'Նույն … են ապրում։',translation:'Ils habitent dans la même maison.',solution:'Նույն տան մեջ են ապրում։'},
 {direction:'fr-hy',prompt:'Նրանք չեն …։',translation:'Ils ne travaillent pas.',solution:'Նրանք չեն աշխատում։'},
-{direction:'fr-hy',prompt:'Նրա կինը … է։',translation:'Sa femme est médecin.',solution:'Նրա կինը բժիշկուհի է։'}
+{direction:'fr-hy',prompt:'Նրա կինը … է։',translation:'Sa femme est médecin.',solution:'Նրա կինը բժիշկուհի է։'},
+{direction:'fr-hy',prompt:'… է գնում։',translation:'Il va à la maternelle.',solution:'Մանկապարտեզ է գնում։'}
 ]},
 {id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347]},dialogue:[
 ['','Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։','Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje','Chers invités, je vous en prie, prenez place autour de la table.'],
