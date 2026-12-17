@@ -36,7 +36,12 @@ export const greekSupplementaryLessons = [
   {direction:'el-fr',prompt:'Πού είναι το τηλέφωνό σου;',solution:'Où est ton téléphone ?'},
   {direction:'el-fr',prompt:'Ξέρεις πού είναι;',solution:'Tu sais où il est ?'},
   {direction:'el-fr',prompt:'Ο Κώστας δεν απαντά στο τηλέφωνο.',solution:'Kostas ne répond pas au téléphone.'},
-  {direction:'el-fr',prompt:'Καλό ταξίδι!',solution:'Bon voyage !'}
+  {direction:'el-fr',prompt:'Καλό ταξίδι!',solution:'Bon voyage !'},
+  {direction:'fr-el',prompt:'Είμαστε … .',translation:'Nous sommes sur le port.',solution:'Είμαστε στο λιμάνι.'},
+  {direction:'fr-el',prompt:'… εκεί.',translation:'Vous êtes là.',solution:'Είστε εκεί.'},
+  {direction:'fr-el',prompt:'… στο λιμάνι.',translation:'Je ne suis pas sur le port.',solution:'Δεν είμαι στο λιμάνι.'},
+  {direction:'fr-el',prompt:'… στο πλοίο.',translation:'Nous t’attendons sur le bateau.',solution:'Σε περιμένουμε στο πλοίο.'},
+  {direction:'fr-el',prompt:'Το τηλέφωνό … δεν … .',translation:'Son téléphone ne répond pas.',solution:'Το τηλέφωνό του δεν απαντά.'}
  ]},
 {
   "id": "el-les-12",
