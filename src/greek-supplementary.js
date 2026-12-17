@@ -885,4 +885,72 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Δεν υπάρχει στάση … .',translation:'Il n’y a pas d’arrêt près d’ici.',solution:'Δεν υπάρχει στάση κοντά.'}
   ]
  }
+
+,
+ {
+  id:'el-les-35-revision',sourceLessonNumber:35,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Pronoms personnels et conjugaisons des verbes',
+  sourcePages:{grammar:[121,122,123,124]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Les pronoms personnels de troisième personne sont αυτός (masculin), αυτή (féminin) et αυτό (neutre). Ils se déclinent selon le genre, le nombre et le cas : αυτός, αυτή, αυτό au nominatif ; αυτόν, αυτή(ν), αυτό à l’accusatif ; αυτού, αυτής, αυτού au génitif.'},
+   {number:2,text:'Les formes faibles des pronoms personnels, comme τον, την, το, του, της, τους, se placent généralement avant le verbe. Elles peuvent représenter un complément d’objet direct ou indirect selon la forme.'},
+   {number:3,text:'La première conjugaison regroupe les verbes dont la première personne du singulier se termine en -ω : ρωτάω/ρωτώ (« demander »), οδηγώ (« conduire »). La deuxième conjugaison regroupe notamment des verbes en -ώ, avec des formes accentuées sur la terminaison.'},
+   {number:4,text:'À la voix médio-passive, les verbes de deuxième conjugaison présentent des terminaisons particulières et l’accent peut se déplacer sur le radical. Il faut distinguer les groupes en -άμαι et en -ιέμαι.'},
+   {number:5,text:'Πάω/πηγαίνω (« aller ») est un verbe irrégulier. Au présent, on trouve notamment πάω, πας, πάει, πάμε, πάτε, πάνε ; son aoriste est πήγα.'},
+   {number:6,text:'Τρώω (« manger ») est également irrégulier : τρώω, τρως, τρώει, τρώμε, τρώτε, τρώνε ; son aoriste est έφαγα.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'el-les-35-revision-dialogue',sourceLessonNumber:35,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Préparer un voyage et choisir des sacs',
+  sourcePages:{dialogue:[125,126]},dialogue:[
+   ['','Καλημέρα σας!','Kaliméra sas!','Bonjour !'],
+   ['','Καλημέρα σας! Ορίστε!','Kaliméra sas! Oríste!','Bonjour ! Voilà !'],
+   ['','Φεύγουμε σε τρεις μέρες στην Ιταλία, ετοιμαζόμαστε για ταξίδι.','Févghoume se tris méres stin Italía, etimazóm aste ya taxídhi.','Nous partons en Italie dans trois jours, nous préparons le voyage.'],
+   ['','Τα παιδιά μας όλο ταξιδεύουν μαζί, αλλά πάνε με βαλίτσες.','Ta pedhiá mas ólo taxidhévoun mazí, allá páne me valítses.','Nos enfants voyagent tout le temps, mais ils prennent des valises.'],
+   ['','Λέμε να πάρουμε κι εμείς σακίδια.','Léme na pár oume ki emis sakídhia.','Nous pensons prendre des sacs à dos, nous aussi.'],
+   ['','Πόσες μέρες θα μείνετε;','Pó ses méres tha mín ete?','Combien de jours resterez-vous ?'],
+   ['','Λίγες μέρες, πέντε περίπου.','Líghes méres, pénte perípou.','Quelques jours, cinq environ.'],
+   ['','Πάμε στο εξοχικό σπίτι ενός φίλου.','Páme sto exochikó spíti enós fí l ou.','Nous allons dans la maison de campagne d’un ami.'],
+   ['','Εντάξει, καλά θα κάνετε να πάτε.','Endáxi, kalá tha kán ete na páte.','D’accord, vous ferez bien d’y aller.'],
+   ['','Αυτά εδώ είναι καταπληκτικά για να πηγαίνετε στην κορυφή του βουνού.','Aftá edhó íne katapliktiká ya na piyénete stin korifí tou vounoú.','Ceux-ci sont excellents pour aller jusqu’au sommet de la montagne.'],
+   ['','Μπα, μήπως έχετε κάτι πιο φθηνό;','Ba, mípos éch ete káti pio fthinó?','Euh, n’auriez-vous pas quelque chose de moins cher ?'],
+   ['','Μάλιστα, από ’κει παρακαλώ.','Málista, apó ’ki parakaló.','Bien sûr, par ici, s’il vous plaît.'],
+   ['','Αυτά είναι πιο φθηνά και αρέσουν σε όλους.','Aftá íne pio fthiná ke arésoun se ólous.','Ceux-ci sont moins chers et plaisent à tout le monde.'],
+   ['','Καλά, λοιπόν ας τα πάρουμε.','Kalá, lipón as ta pár oume.','Très bien, alors prenons-les.'],
+   ['','Ευχαριστώ και καλό ταξίδι!','Efcharistó ke kaló taxídhi!','Merci et bon voyage !'],
+   ['','Ευχαριστούμε, γεια σας!','Efcharistoúme, yia sas!','Merci, au revoir !']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'el-les-36',sourceLessonNumber:36,level:'A1',title:'Le sentier',sourceTitle:'Το μονοπάτι',subtitle:'Suivre un chemin de montagne et parler d’entraînement',
+  sourcePages:{dialogue:[127,128,129,130],grammar:[127,128,129,130],exercises:[129,130]},
+  dialogue:[
+   ['','Οι νέοι κατεβαίνουν από το λεωφορείο και παίρνουν τις βαλίτσες και τους σάκους τους.','I néi katevénoun apó to leoforío ke pérnoun tis valítses ke tous sákous tous.','Les jeunes descendent du bus et prennent leurs valises et leurs sacs.'],
+   ['','Από εδώ και πέρα, συνεχίζουν ακολουθώντας ένα ανηφορικό μονοπάτι ανάμεσα στον ελαιώνα.','Apó edhó ke péra, sinechízoun akolouthóntas éna aniforikó monopáti anámesa ston eleóna.','À partir d’ici, ils continuent en suivant un sentier en montée au milieu des oliviers.'],
+   ['','Πού μας πηγαίνεις, βρε Νίκο;','Pú mas piyénis, vre Níko?','Où nous emmènes-tu, Nikos ?'],
+   ['','Είναι ένας ωραίος περίπατος, δεν είναι;','Íne énas oréos perípatos, dhen íne?','C’est une belle promenade, n’est-ce pas ?'],
+   ['','Καλή προπόνηση θες να πεις;','Kalí proponísi thes na pis?','Bel entraînement, tu veux dire ?'],
+   ['','Σωστά! Εδώ στα βουνά θα ’χεις ευκαιρία να κάνεις προπόνηση.','Sostá! Edhó sta vouná tha ’chis efkería na kánis proponísi.','Exactement ! Ici, dans les montagnes, tu auras l’occasion de t’entraîner.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ο ελαιώνας signifie « l’oliveraie, le champ d’oliviers ». On rencontre aussi το ελαιόδεντρο (« l’olivier »), composé de ελιά (« olive ») et δέντρο (« arbre »).'},
+   {number:2,text:'Ανηφορικός signifie « en montée ». Μονοπάτι signifie « sentier » ; ανάμεσα σε signifie « entre, au milieu de ».'},
+   {number:3,text:'Πηγαίνω peut signifier « aller » mais aussi « conduire quelqu’un quelque part » dans certaines constructions : Πού μας πηγαίνεις; (« Où nous emmènes-tu ? »).'},
+   {number:4,text:'Περίπατος signifie « promenade » et προπόνηση « entraînement ». Ευκαιρία signifie « occasion, opportunité ».'},
+   {number:5,text:'Θα ’χεις est la forme familière contractée de θα έχεις (« tu auras »). Elle est courante à l’oral.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Δεν μπορώ να μεταφέρω όλες τις βαλίτσες μου.',solution:'Je ne peux pas transporter toutes mes valises.'},
+   {direction:'el-fr',prompt:'Είναι από τους πρώτους δέκα γιατί κάνει προπόνηση κάθε μέρα.',solution:'Il est parmi les dix premiers parce qu’il s’entraîne tous les jours.'},
+   {direction:'el-fr',prompt:'Δεν πεινάω άλλο.',solution:'Je n’ai plus faim.'},
+   {direction:'el-fr',prompt:'Στο σελφ σέρβις το αλάτι και το πιπέρι βρίσκονται στο τραπέζι.',solution:'Au self-service, le sel et le poivre sont sur la table.'},
+   {direction:'el-fr',prompt:'Με την πρώτη ευκαιρία, θα έρθει να μας δει.',solution:'À la première occasion, il viendra nous voir.'},
+   {direction:'fr-el',prompt:'Την … μέρα, η προπόνηση … .',translation:'Le lendemain, son entraînement continue.',solution:'Την επόμενη μέρα, η προπόνηση συνεχίζεται.'},
+   {direction:'fr-el',prompt:'Θα γυρίσω με τα … .',translation:'Je rentrerai à pied.',solution:'Θα γυρίσω με τα πόδια.'},
+   {direction:'fr-el',prompt:'Το μονοπάτι … … στο βουνό.',translation:'Le sentier nous conduit sur la montagne.',solution:'Το μονοπάτι μας οδηγεί στο βουνό.'},
+   {direction:'fr-el',prompt:'Το πλοίο … και … από το λιμάνι.',translation:'Le bateau se met en route et sort du port.',solution:'Το πλοίο ξεκινάει και βγαίνει από το λιμάνι.'},
+   {direction:'fr-el',prompt:'Κάθε μέρα … … .',translation:'Chaque jour, il va se promener.',solution:'Κάθε μέρα πάει περίπατο.'}
+  ]
+ }
 ];
