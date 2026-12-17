@@ -194,10 +194,10 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Այնտեղ (aïntégh) signifie « là-bas ». Կան (kan) signifie « il y a » au pluriel.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հայաստանի մայրաքաղաքը։',solution:'La capitale de l’Arménie.'},
-{direction:'hy-fr',prompt:'Փողոցները գեղեցիկ են։',solution:'Les rues sont belles.'},
-{direction:'hy-fr',prompt:'Այգիները շատ են։',solution:'Les jardins sont nombreux.'},
-{direction:'hy-fr',prompt:'Երևանը մայրաքաղաքն է։',solution:'Erevan est la capitale.'},
-{direction:'hy-fr',prompt:'Երևանի փողոցները լայն են։',solution:'Les rues d’Erevan sont larges.'},
+{direction:'hy-fr',prompt:'Երևանը գեղեցիկ քաղաք է։',solution:'Erevan est une belle ville.'},
+{direction:'hy-fr',prompt:'Նրա փողոցները լայն են։',solution:'Ses rues sont larges.'},
+{direction:'hy-fr',prompt:'Այնտեղ կան շատ այգիներ։',solution:'Là-bas, il y a beaucoup de jardins.'},
+{direction:'hy-fr',prompt:'Երևանին հաճախ ասում են վարդագույն քաղաք։',solution:'On appelle souvent Erevan la ville rose.'},
 {direction:'fr-hy',prompt:'… գեղեցիկ է։',translation:'Erevan est belle.',solution:'Երևանը գեղեցիկ է։'},
 {direction:'fr-hy',prompt:'Կան … այգիներ։',translation:'Il y a beaucoup de jardins.',solution:'Կան շատ այգիներ։'},
 {direction:'fr-hy',prompt:'Երևանի փողոցները … են։',translation:'Les rues d’Erevan sont larges.',solution:'Երևանի փողոցները լայն են։'},
