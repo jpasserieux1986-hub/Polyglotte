@@ -566,9 +566,9 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Խաշած signifie « bouilli/cuit à l’eau » ; խաշած ձու signifie « œuf dur ». Առանց աղի signifie « sans sel ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Գայանեն ոչինչ չի ուտում։',solution:'Gayané ne mange rien.'},
-{direction:'hy-fr',prompt:'Մոռանանք մեզ հետ հաց վերցնել։',solution:'N’oublions pas d’emporter du pain.'},
+{direction:'hy-fr',prompt:'Չմոռանանք մեզ հետ գլխարկ վերցնել։',solution:'N’oublions pas de prendre des chapeaux avec nous.'},
 {direction:'hy-fr',prompt:'Աղը չմոռանանք։',solution:'N’oublions pas le sel.'},
-{direction:'hy-fr',prompt:'Գնանք խոտերի վրա նախաճաշելու։',solution:'Allons déjeuner sur l’herbe.'},
+{direction:'hy-fr',prompt:'Գնանք խոտերի վրա նստենք։',solution:'Allons nous asseoir sur l’herbe.'},
 {direction:'hy-fr',prompt:'Հաճելի ժամանակ կանցկացնենք այնտեղ։',solution:'Nous passerons un agréable moment là-bas.'},
 {direction:'fr-hy',prompt:'Լավ … է դրսում։',translation:'Il fait beau temps dehors.',solution:'Լավ եղանակ է դրսում։'},
 {direction:'fr-hy',prompt:'Մեկնենք քաղաքից …։',translation:'Partons hors de la ville.',solution:'Մեկնենք քաղաքից դուրս։'},
