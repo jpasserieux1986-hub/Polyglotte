@@ -789,4 +789,100 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Μήπως θέλεις … με …;',translation:'Peut-être veux-tu une biscotte avec du beurre ?',solution:'Μήπως θέλεις φρυγανιά με βούτυρο;'}
   ]
  }
+
+,
+ {
+  id:'el-les-32',sourceLessonNumber:32,level:'A1',title:'Arrivée dans l’île',sourceTitle:'Άφιξη στο νησί',subtitle:'Débarquer et rejoindre la gare routière',
+  sourcePages:{dialogue:[109,110,111,112],grammar:[109,110,111,112],exercises:[111,112]},
+  dialogue:[
+   ['','Μετά από ένα ταξίδι δώδεκα ωρών, οι επιβάτες ετοιμάζονται να αποβιβαστούν.','Metá apó éna taxídhi dódheka orón, i epivátes etimázonde na apovivastoún.','Après un voyage de douze heures, les passagers se préparent à débarquer.'],
+   ['','Το πλοίο κάνει μανούβρα για να προσεγγίσει το λιμάνι.','To plío káni manoúvra ya na prosegh ísi to limáni.','Le bateau manœuvre pour s’approcher du port.'],
+   ['','Μετά από λίγο τα παιδιά βγαίνουν σ’ ένα δρόμο γεμάτο από κόσμο και διασχίζουν την πλατεία.','Metá apó lígo ta pedhiá vghénoun s’ éna dh rómo yemáto apó kósmo ke dhi aschízoun tin platía.','Après un moment, les enfants débouchent dans une rue pleine de monde et traversent la place.'],
+   ['','Ο πρωινός ήλιος είναι ήδη ζεστός.','O proinós ílios íne ídhi zestós.','Le soleil matinal est déjà chaud.'],
+   ['','Τα παιδιά, κουβαλώντας ένα σακίδιο, μια τσάντα','Ta pedhiá, kouvalóntas éna sakídhio, mia tsánta','Les enfants, portant un sac à dos, un sac'],
+   ['','ή τραβώντας τη βαλίτσα τους, φθάνουν στον σταθμό λεωφορείων.','í travóntas ti valítsa tous, fthánoun ston stathmó leoforíon.','ou tirant leur valise, arrivent à la gare routière.'],
+   ['','Εκεί αγοράζουν εισιτήρια για το χωριό.','Ekí aghorázoun isit íria ya to chorió.','Là, ils achètent des billets pour le village.'],
+   ['','Θέλουμε εισιτήρια με επιστροφή για Ακροχώρι, παρακαλώ.','Théloume isit íria me epistrofí ya Akrochóri, parakaló.','Nous voudrions des billets aller-retour pour Akrokhori, s’il vous plaît.'],
+   ['','Πόσα άτομα είστε;','Pósa átoma íste?','Combien de personnes êtes-vous ?'],
+   ['','Τρία άτομα.','Tría átoma.','Trois personnes.'],
+   ['','Ο υπάλληλος τους δίνει τα εισιτήρια.','O ipállilos tous dhíni ta isit íria.','L’employé leur donne les billets.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ετοιμάζομαι signifie « se préparer ». Αποβιβάζομαι signifie « débarquer » ; son contraire est επιβιβάζομαι (« embarquer »). Ces verbes sont à la voix médio-passive.'},
+   {number:2,text:'Κάνω μανούβρα signifie « manœuvrer ». Προσεγγίζω signifie « s’approcher de, approcher ». Για να introduit un but et se construit avec le subjonctif : για να προσεγγίσει (« pour s’approcher »).'},
+   {number:3,text:'Κουβαλώντας (« en portant ») et τραβώντας (« en tirant ») sont des formes participiales invariables qui expriment une action simultanée à celle du verbe principal.'},
+   {number:4,text:'Το ΚΤΕΛ est l’acronyme de Κοινά Ταμεία Εισπράξεων Λεωφορείων, le réseau de transport interurbain par autocars en Grèce.'},
+   {number:5,text:'Εισιτήριο με επιστροφή signifie « billet aller-retour ». Άτομο signifie « personne » ; son pluriel neutre est άτομα.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Τα πλοία διασχίζουν τη θάλασσα.',solution:'Les bateaux traversent la mer.'},
+   {direction:'el-fr',prompt:'Όταν το πλοίο φθάνει στο λιμάνι, οι επιβάτες αποβιβάζονται.',solution:'Quand le bateau arrive au port, les passagers débarquent.'},
+   {direction:'el-fr',prompt:'Η θάλασσα είναι ήρεμη.',solution:'La mer est calme.'},
+   {direction:'el-fr',prompt:'Ο ήλιος λάμπει στον ουρανό.',solution:'Le soleil brille dans le ciel.'},
+   {direction:'el-fr',prompt:'Περιμένω τη βαλίτσα μου, είναι μαύρη.',solution:'J’attends ma valise, elle est noire.'},
+   {direction:'fr-el',prompt:'Το φως του ήλιου με ξυπνάει κάθε πρωί.',translation:'La lumière du soleil me réveille tous les matins.',solution:'Το φως του ήλιου με ξυπνάει κάθε πρωί.'},
+   {direction:'fr-el',prompt:'Το βράδυ πίνω ένα ποτήρι γάλα.',translation:'Le soir, je bois un verre de lait.',solution:'Το βράδυ πίνω ένα ποτήρι γάλα.'},
+   {direction:'fr-el',prompt:'Το παιδί διασχίζει το δρόμο.',translation:'L’enfant traverse la rue.',solution:'Το παιδί διασχίζει το δρόμο.'}
+  ]
+ },
+ {
+  id:'el-les-33',sourceLessonNumber:33,level:'A1',title:'Les transports dans l’île',sourceTitle:'Οι συγκοινωνίες στο νησί',subtitle:'Se déplacer en bus et rejoindre une maison de campagne',
+  sourcePages:{dialogue:[113,114,115,116],grammar:[113,114,115,116],exercises:[115,116]},
+  dialogue:[
+   ['','Ο παππούς κάλεσε το Νίκο και τους φίλους του.','O papoús kálese to Níko ke tous fí lous tou.','Le grand-père a invité Nikos et ses amis.'],
+   ['','Θα περάσουν μερικές μέρες στην Καλόνησο.','Tha per ásoun merikés méres stin Kalóniso.','Ils vont passer quelques jours à Kalonissos.'],
+   ['','Η οικογένεια του Νίκου μένει σε ένα εξοχικό σπίτι στο βουνό.','I ikoyénia tou Ní kou méni se éna exochikó spíti sto vounó.','La famille de Nikos habite dans une vieille maison de campagne dans la montagne.'],
+   ['','Υπάρχουν καλές συγκοινωνίες, είναι πολύ εύκολο και βολικό.','Ip árchoun kalés sigkinoníes, íne polí éfkolo ke volikó.','Il y a de bons transports ; c’est très facile et pratique.'],
+   ['','Το λεωφορείο κυκλοφορεί σχεδόν παντού στο νησί.','To leoforío kikloforí schedhón pandoú sto nisí.','L’autobus circule presque partout sur l’île.'],
+   ['','Ο οδηγός περιμένει τους επιβάτες στη στάση, διαβάζοντας την εφημερίδα.','O odhighós periméni tous epivátes sti stá si, dhiavázondas tin efimerídha.','Le chauffeur attend les passagers à l’arrêt en lisant le journal.'],
+   ['','Τα παιδιά κάθονται πλάι πλάι, κοιτάζουν έξω από το παράθυρο και περιμένουν την ώρα αναχώρησης.','Ta pedhiá káthonde plái plái, kitázoun éxo apó to paráthyro ke periménoun tin óra anachórisis.','Les enfants sont assis côte à côte, regardent par la fenêtre et attendent l’heure du départ.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Η συγκοινωνία désigne les transports et les communications (terrestres, aériens ou maritimes). Le mot est souvent employé au pluriel : οι συγκοινωνίες.'},
+   {number:2,text:'Κάλεσε est l’aoriste de καλώ (« appeler, inviter »). Il présente l’action comme un fait accompli.'},
+   {number:3,text:'Το εξοχικό est une maison de campagne ou une résidence secondaire. Le mot vient de εξοχή (« campagne, région à l’extérieur de la ville »).'},
+   {number:4,text:'Παντού signifie « partout ». C’est un adverbe de lieu.'},
+   {number:5,text:'Πλάι πλάι signifie « côte à côte ». Αναχώρηση signifie « départ » et est dérivé du verbe αναχωρώ (« partir »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Καλώ αυτόν τον αριθμό τηλεφώνου αλλά κανείς δεν απαντά.',solution:'J’appelle ce numéro de téléphone, mais personne ne répond.'},
+   {direction:'el-fr',prompt:'Θα περάσουμε τρεις μέρες στο εξοχικό.',solution:'Nous passerons trois jours dans la maison de campagne.'},
+   {direction:'el-fr',prompt:'Είναι κανείς μέσα;',solution:'Y a-t-il quelqu’un à l’intérieur ?'},
+   {direction:'el-fr',prompt:'Όλα είναι πολύ εύκολα.',solution:'Tout est très facile.'},
+   {direction:'el-fr',prompt:'Δεν θα τους καλέσω πια.',solution:'Je ne les inviterai plus.'},
+   {direction:'fr-el',prompt:'Ποιος ξέρει το δρόμο της επιστροφής;',translation:'Qui connaît le chemin du retour ?',solution:'Ποιος ξέρει το δρόμο της επιστροφής;'},
+   {direction:'fr-el',prompt:'Θα αγοράσω ένα εισιτήριο με επιστροφή.',translation:'Je vais acheter un billet aller-retour.',solution:'Θα αγοράσω ένα εισιτήριο με επιστροφή.'}
+  ]
+ },
+ {
+  id:'el-les-34',sourceLessonNumber:34,level:'A1',title:'Trajet vers le village',sourceTitle:'Διαδρομή προς το χωριό',subtitle:'Décrire une route de montagne et les transports',
+  sourcePages:{dialogue:[117,118,119,120],grammar:[117,118,119,120],exercises:[119,120]},
+  dialogue:[
+   ['','Μετά από το αυτοκίνητο, το λεωφορείο είναι το πιο σημαντικό μέσο μεταφοράς στην Ελλάδα.','Metá apó to aftokínito, to leoforío íne to pio simantikó més o metafor ás stin Elládha.','Après la voiture, l’autobus est le moyen de transport le plus important en Grèce.'],
+   ['','Το λεωφορείο ξεκινάει και αρχίζει να ανεβαίνει σιγά σιγά το βουνό','To leoforío xekinái ke archízi na anevéni sigá sigá to vounó','L’autobus démarre et commence à gravir lentement la montagne'],
+   ['','από έναν στενό δρόμο που έχει πολλές στροφές.','apó énan stenó dh rómo pou échi pollés strofés.','par une route étroite qui comporte beaucoup de virages.'],
+   ['','Αυτός ο ανηφορικός δρόμος οδηγεί στο κέντρο του νησιού.','Aftós o aniforikós dh rómos odhighí sto kéndro tou nisiού.','Cette route en montée conduit vers le centre de l’île.'],
+   ['','Ο οδηγός σταματά σ’ ένα σταυροδρόμι','O odhighós stamatá s’ éna stavrodh rómi','Le chauffeur s’arrête à un carrefour'],
+   ['','που απέχει ένα χιλιόμετρο από το Ακροχώρι.','pou apéchi éna chiliómetro apó to Akrochóri.','qui se trouve à un kilomètre d’Akrokhori.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Le superlatif relatif se forme avec l’article, πιο et l’adjectif : το πιο σημαντικό (« le plus important »). L’adjectif s’accorde avec le nom.'},
+   {number:2,text:'Ξεκινάω signifie « commencer, démarrer » ; αρχίζω signifie également « commencer ». Ανεβαίνω signifie « monter, gravir ». Σιγά σιγά signifie « lentement, peu à peu ».'},
+   {number:3,text:'Στενός signifie « étroit » ; στροφή signifie « virage ». Ανήφορος ou ανηφορικός désigne une montée ; ανηφορικός δρόμος (« route en montée »).'},
+   {number:4,text:'Σταματάω signifie « s’arrêter ». Au présent, la troisième personne du singulier est σταματά ; l’aoriste est σταμάτησε.'},
+   {number:5,text:'Απέχει signifie « se trouver à une certaine distance de ». Le verbe απέχω s’emploie notamment avec une distance : Το χωριό απέχει ένα χιλιόμετρο (« Le village est à un kilomètre »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Όλοι οι δρόμοι οδηγούν στη Ρώμη.',solution:'Tous les chemins mènent à Rome.'},
+   {direction:'el-fr',prompt:'Η διαδρομή μας προς την Καλόνησο είναι εύκολη.',solution:'Notre trajet vers Kalonissos est facile.'},
+   {direction:'el-fr',prompt:'Το παιδί ακόμα αρχίζει να μιλάει.',solution:'L’enfant commence seulement à parler.'},
+   {direction:'el-fr',prompt:'Στην Ελλάδα οι τουρίστες έρχονται από παντού.',solution:'En Grèce, les touristes viennent de partout.'},
+   {direction:'el-fr',prompt:'Η Ύδρα απέχει περίπου μια ώρα από τον Πειραιά.',solution:'Hydra est à environ une heure du Pirée.'},
+   {direction:'fr-el',prompt:'Ποια είναι η διαδρομή του λεωφορείου;',translation:'Quel est l’itinéraire du bus ?',solution:'Ποια είναι η διαδρομή του λεωφορείου;'},
+   {direction:'fr-el',prompt:'Πρέπει να …!',translation:'Il faut que vous veniez !',solution:'Πρέπει να έρθετε!'},
+   {direction:'fr-el',prompt:'Δεν πρέπει να …!',translation:'Il ne faut pas partir !',solution:'Δεν πρέπει να φύγετε!'},
+   {direction:'fr-el',prompt:'Ο δρόμος … εδώ.',translation:'La route s’arrête ici.',solution:'Ο δρόμος σταματάει εδώ.'},
+   {direction:'fr-el',prompt:'Δεν υπάρχει στάση … .',translation:'Il n’y a pas d’arrêt près d’ici.',solution:'Δεν υπάρχει στάση κοντά.'}
+  ]
+ }
 ];
