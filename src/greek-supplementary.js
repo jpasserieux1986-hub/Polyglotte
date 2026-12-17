@@ -1084,4 +1084,37 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Ανάβουμε το φως όταν σκοτεινιάζει.',solution:'Nous allumons la lumière quand il fait sombre.'}
   ]
  }
+
+,
+ {
+  id:'el-les-41',sourceLessonNumber:41,level:'A1',title:'L’heure de l’ouzo',sourceTitle:'Ώρα για ουζάκι',subtitle:'Proposer une boisson et s’asseoir sous la tonnelle',
+  sourcePages:{dialogue:[145,146,147,148],grammar:[145,146,147,148],exercises:[147,148]},
+  dialogue:[
+   ['','Πού είναι η γιαγιά;','Pú íne i yayiá?','Où est grand-mère ?'],
+   ['','Κάθε πρωί πηγαίνει στο βουνό και μαζεύει χόρτα για τα κουνέλια.','Káthe proí piyéni sto vounó ke mazévi chórta ya ta kounélia.','Chaque matin, elle monte dans la montagne et ramasse de l’herbe pour les lapins.'],
+   ['','Σε λίγο έρχεται. Τι θα πιείτε; Ένα ουζάκι;','Se lígo érchete. Ti tha píite? Éna ouzáki?','Elle arrive dans peu de temps. Que voulez-vous boire ? Un petit ouzo ?'],
+   ['','Νεράκι για μένα, σας παρακαλώ.','Neráki ya ména, sas parakaló.','De l’eau pour moi, s’il vous plaît.'],
+   ['','Εγώ, ουζάκι, ευχαριστώ.','Egó, ouzáki, efcharistó.','Pour moi, un ouzo, merci.'],
+   ['','Και για μένα.','Ke ya ména.','Et pour moi aussi.'],
+   ['','Ας καθίσουμε έξω κάτω απ’ την κληματαριά!','As kathísoume éxo káto ap’ tin klimatariá!','Asseyons-nous dehors sous la tonnelle !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Μαζεύω signifie « ramasser, cueillir ». Son aoriste est μάζεψα : μαζεύω, μάζεψα.'},
+   {number:2,text:'Τα χόρτα désigne les herbes, les plantes vertes ou l’herbe. Le mot est généralement employé au pluriel dans ce sens.'},
+   {number:3,text:'Ουζάκι est le diminutif de το ούζο (« l’ouzo »). Le suffixe -άκι forme un diminutif neutre.'},
+   {number:4,text:'Νεράκι est le diminutif de το νερό (« l’eau ») et signifie ici « un petit verre d’eau » ou simplement « de l’eau » dans un registre familier.'},
+   {number:5,text:'Η κληματαριά désigne une tonnelle ou une pergola couverte de vigne. Κάτω από signifie « sous, en dessous de ».'},
+   {number:6,text:'Ας suivi du subjonctif sert à proposer une action commune : Ας καθίσουμε! (« Asseyons-nous ! »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Τελειώνω το βιβλίο μου και σου το δίνω.',solution:'Je termine mon livre et je te le donne.'},
+   {direction:'el-fr',prompt:'Αυτή έχει μικρά παράθυρα.',solution:'Cette maison a de petites fenêtres.'},
+   {direction:'el-fr',prompt:'Θέλω να φύγω για να κάνω μια βόλτα.',solution:'Je veux partir pour faire une promenade.'},
+   {direction:'el-fr',prompt:'Στην κορυφή του ανηφορικού δρόμου βλέπουμε τη θάλασσα.',solution:'Au sommet de la route en montée, nous voyons la mer.'},
+   {direction:'el-fr',prompt:'Ας πηγαίνουμε!',solution:'Allons-y !'},
+   {direction:'fr-el',prompt:'Θα μείνω μερικές μέρες.',translation:'Je resterai quelques jours.',solution:'Θα μείνω μερικές μέρες.'},
+   {direction:'fr-el',prompt:'Φέρτε μας δύο …!',translation:'Apportez-nous deux ouzos !',solution:'Φέρτε μας δύο ουζάκια!'},
+   {direction:'fr-el',prompt:'Θα της προσφέρω ένα καινούριο βιβλίο.',translation:'Je lui offrirai un nouveau livre.',solution:'Θα της προσφέρω ένα καινούριο βιβλίο.'}
+  ]
+ }
 ];
