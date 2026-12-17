@@ -882,4 +882,43 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… bitte …, … … Sie … .',translation:'Levez-vous, s’il vous plaît, je dois vous contrôler.',solution:'Stehen Sie bitte auf, ich muss Sie kontrollieren.'}
   ]
  }
+
+,
+ {
+  id:'de-les-31',sourceLessonNumber:31,level:'A1',title:'Difficile de conseiller',sourceTitle:'Guter Rat ist teuer',subtitle:'Exprimer une obligation et demander conseil',
+  sourcePages:{dialogue:[141,142,143,144],grammar:[141,142,143,144],exercises:[145,146]},
+  dialogue:[
+   ['','Thomas, Sie sollen zum Chef kommen.','','Thomas, vous devez aller voir le patron.'],
+   ['','Soll ich oder muss ich?','','Dois-je y aller ou suis-je obligé ?'],
+   ['','Das müssen Sie wissen!','','C’est à vous de le savoir !'],
+   ['','Ich weiß nur, dass der Chef will, dass Sie kommen.','','Je sais simplement que le chef veut que vous veniez.'],
+   ['','Halt, warten Sie, das ist nicht so einfach.','','Stop, attendez, ce n’est pas si simple.'],
+   ['','Hat er gute Laune oder schlechte Laune?','','Est-il de bonne humeur ou de mauvaise humeur ?'],
+   ['','Eher schlechte Laune, denke ich.','','Plutôt de mauvaise humeur, à mon avis.'],
+   ['','Er scheint ziemlich nervös zu sein.','','Il a l’air assez nerveux.'],
+   ['','Sehen Sie, jetzt ist alles klar:','','Vous voyez, maintenant tout est clair :'],
+   ['','ich muss hingehen,','','je suis obligé d’y aller,'],
+   ['','ich habe keine Wahl.','','je n’ai pas le choix.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Sollen exprime une obligation moins contraignante que müssen : il s’agit souvent d’une consigne, d’une demande ou d’une obligation venant d’une autre personne. Müssen exprime une nécessité plus directe.'},
+   {number:2,text:'Zu peut signifier « à, chez » devant une personne ou un lieu : zum Chef (« chez le patron »). Zum est la contraction de zu + dem. Pour un déplacement, on distingue notamment zu Hause sein (« être à la maison ») et nach Hause gehen (« rentrer à la maison »).'},
+   {number:3,text:'Wissen (« savoir ») est irrégulier au singulier : ich weiß, du weißt, er/sie/es weiß. Les formes du pluriel sont régulières : wir wissen, ihr wisst, sie wissen.'},
+   {number:4,text:'Wollen (« vouloir ») est un verbe modal : ich will, du willst, er/sie/es will ; wir wollen, ihr wollt, sie wollen.'},
+   {number:5,text:'Scheinen (« sembler, avoir l’air ») est généralement suivi d’un infinitif précédé de zu : Er scheint ziemlich nervös zu sein (« Il semble être assez nerveux »).'},
+   {number:6,text:'Hin indique un mouvement qui s’éloigne du locuteur vers un autre lieu. Dans hingehen (« y aller »), la particule hin se place à la fin de la proposition conjuguée : Ich muss hingehen.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Frau Spielberg, Sie sollen Ihren Mann anrufen!',solution:'Mme Spielberg, vous devez appeler votre mari !'},
+   {direction:'de-fr',prompt:'Müsst ihr wirklich schon nach Hause gehen?',solution:'Devez-vous vraiment déjà rentrer à la maison ?'},
+   {direction:'de-fr',prompt:'Sie scheinen sehr nervös zu sein, was haben Sie?',solution:'Vous semblez très nerveux, qu’avez-vous ?'},
+   {direction:'de-fr',prompt:'Es muss leider sein, Sie haben keine Wahl.',solution:'Malheureusement, il le faut, vous n’avez pas le choix.'},
+   {direction:'de-fr',prompt:'Die Kinder sollen zum Essen kommen!',solution:'Les enfants doivent venir manger !'},
+   {direction:'fr-de',prompt:'Vorsicht, … … hat heute … … .',translation:'Attention, le patron est de mauvaise humeur aujourd’hui.',solution:'Vorsicht, der Chef hat heute schlechte Laune.'},
+   {direction:'fr-de',prompt:'Warum … du … … gehen?',translation:'Pourquoi ne veux-tu pas aller à la fête ?',solution:'Warum willst du nicht zum Fest gehen?'},
+   {direction:'fr-de',prompt:'Das ist …, wir haben … … .',translation:'C’est simple, nous n’avons pas le choix.',solution:'Das ist einfach, wir haben keine Wahl.'},
+   {direction:'fr-de',prompt:'… … nicht …, dass er … … ist.',translation:'Ils semblent ne pas savoir qu’il est assez nerveux.',solution:'Sie scheinen nicht zu wissen, dass er ziemlich nervös ist.'},
+   {direction:'fr-de',prompt:'… … Sie eine Lektion pro Tag …?',translation:'Devez-vous ou êtes-vous obligé de faire une leçon par jour ?',solution:'Sollen oder müssen Sie eine Lektion pro Tag machen?'}
+  ]
+ }
 ];
