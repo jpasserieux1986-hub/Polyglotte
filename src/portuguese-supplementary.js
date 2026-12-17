@@ -1507,4 +1507,34 @@ exercises:[
  ],
  exercises:[]
 }
+
+,
+{
+ id:'pt-les-47',sourceLessonNumber:47,level:'A1',title:'Réserver un hébergement',sourceTitle:'Reservar um alojamento',subtitle:'Gérer une réservation de maison de vacances',
+ sourcePages:{dialogue:[199,200,201],grammar:[201],exercises:[201]},
+ dialogue:[
+  ['','Recebemos um e-mail de uns clientes que querem reservar a nossa casa da Covilhã para a próxima semana.','','Nous avons reçu un e-mail de clients qui veulent réserver notre maison de Covilhã pour la semaine prochaine.'],
+  ['','Ainda bem que nos contactam diretamente. Assim não temos de pagar a comissão à plataforma.','','Heureusement qu’ils nous contactent directement. Ainsi, nous n’avons pas à payer de commission à la plateforme.'],
+  ['','Pois é. Os clientes querem chegar na terça-feira e sair no domingo e perguntam se está disponível para essas noites.','','En effet. Les clients veulent arriver mardi et repartir dimanche et demandent si la maison est disponible pour ces nuits.'],
+  ['','Sim, está disponível. Quantas pessoas são?','','Oui, elle est disponible. Combien de personnes seront-elles ?'],
+  ['','São dois adultos e duas crianças. Pedem uma descrição da casa.','','Deux adultes et deux enfants. Ils demandent une description de la maison.'],
+  ['','Isso está na internet, mas OK. Explicamos novamente.','','Cela se trouve sur Internet, mais d’accord. Nous allons expliquer à nouveau.'],
+  ['','A casa tem uma casa de banho com banheira e outra com duche, um quarto interior, dois quartos com janela e uma sala com varanda.','','La maison a une salle de bains avec baignoire et une autre avec douche, une chambre intérieure, deux chambres avec fenêtre et un salon avec balcon.'],
+  ['','Explique-lhes que a cozinha tem micro-ondas, frigorífico e fogão e todos os eletrodomésticos estão novos.','','Explique-leur que la cuisine possède un micro-ondes, un réfrigérateur et une cuisinière et que tous les appareils électroménagers sont neufs.'],
+  ['','Diga-lhes também o preço de cada noite e que o alojamento deve ser pago até dois dias antes da chegada.','','Dites-leur aussi le prix de chaque nuit et que l’hébergement doit être payé jusqu’à deux jours avant l’arrivée.'],
+  ['','E devem telefonar-me na terça-feira entre as 16h e as 21h para lhes dar a chave.','','Et ils doivent m’appeler mardi entre 16 heures et 21 heures pour que je leur donne la clé.']
+ ],
+ sourceNotes:[
+  {number:1,text:'Reservar significa « réserver ». Réserver un hébergement se dit reservar um alojamento ; reservar um quarto signifie « réserver une chambre ».'},
+  {number:2,text:'O alojamento désigne l’hébergement. Casa de banho signifie « salle de bains » ; banheira « baignoire » ; duche « douche » ; frigorífico « réfrigérateur » ; fogão « cuisinière ».'},
+  {number:3,text:'Até + date ou durée indique une limite : até dois dias antes da chegada (« jusqu’à deux jours avant l’arrivée »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'A mãe deles consegue ter um bom equilíbrio entre a família e o trabalho.',solution:'Leur mère arrive à trouver un bon équilibre entre la famille et le travail.'},
+  {direction:'pt-fr',prompt:'Já sabes que não se fala com a boca cheia.',solution:'Tu sais déjà qu’on ne parle pas la bouche pleine.'},
+  {direction:'pt-fr',prompt:'Esse alojamento local fica numa casa do hotel.',solution:'Cet hébergement local se trouve dans une maison de l’hôtel.'},
+  {direction:'pt-fr',prompt:'A cozinha tem micro-ondas, fogão e frigorífico.',solution:'La cuisine a un micro-ondes, une cuisinière et un réfrigérateur.'},
+  {direction:'pt-fr',prompt:'Qual é o teu alojamento local preferido?',solution:'Quel est ton hébergement local préféré ?'}
+ ]
+}
 ];
