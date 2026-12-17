@@ -663,16 +663,16 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Հորաքույր signifie « tante paternelle ». Քենի désigne la belle-sœur, sœur de l’épouse.'},
 {number:4,text:'Կապված լինել մեկի հետ signifie « être attaché à quelqu’un / être lié à quelqu’un ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Հորաքույրս ամուսնացած է։',solution:'Ma tante paternelle est mariée.'},
+{direction:'hy-fr',prompt:'Հորաքույրս ամուսնացած է։',solution:'Ma tante est mariée.'},
 {direction:'hy-fr',prompt:'Նա կապված է մեր ընտանիքի հետ։',solution:'Elle est attachée à notre famille.'},
-{direction:'hy-fr',prompt:'Ո՞վ է ձեր քրոջ կողքին կանգնած։',solution:'Qui est debout à côté de votre sœur ?'},
-{direction:'hy-fr',prompt:'Լուսանկարի կենտրոնում մայրս է։',solution:'Au centre de la photo se trouve ma mère.'},
-{direction:'hy-fr',prompt:'Եղբայրս ամուսնացած է։',solution:'Mon frère est marié.'},
-{direction:'fr-hy',prompt:'… ընտանիքի լուսանկարն է։',translation:'C’est la photo de votre famille.',solution:'Սա ձեր ընտանիքի լուսանկարն է։'},
-{direction:'fr-hy',prompt:'Լուսանկարի …։',translation:'Au centre de la photo.',solution:'Լուսանկարի կենտրոնում։'},
-{direction:'fr-hy',prompt:'Որքա՜ն երիտասարդ են …։',translation:'Comme vos parents sont jeunes !',solution:'Որքա՜ն երիտասարդ են ձեր ծնողները։'},
-{direction:'fr-hy',prompt:'Նա … կանգնած է։',translation:'Elle est debout à côté de votre sœur.',solution:'Նա ձեր քրոջ կողքին կանգնած է։'},
-{direction:'fr-hy',prompt:'Եղբայրս … է ամուսնացել։',translation:'Mon frère s’est marié jeune.',solution:'Եղբայրս երիտասարդ է ամուսնացել։'}
+{direction:'hy-fr',prompt:'Ո՞վ է այս կինը։',solution:'Qui est cette dame ?'},
+{direction:'hy-fr',prompt:'Նա ձեր քրոջ կողքին է կանգնած։',solution:'Il est debout à côté de votre sœur.'},
+{direction:'hy-fr',prompt:'Եղբայրս երիտասարդ է ամուսնացել։',solution:'Mon frère s’est marié jeune.'},
+{direction:'fr-hy',prompt:'Մեր ընտանիքի …։',translation:'La photo de notre famille.',solution:'Մեր ընտանիքի լուսանկարը։'},
+{direction:'fr-hy',prompt:'Լուսանկարի կենտրոնում … է։',translation:'Au centre de la photo, c’est ma mère.',solution:'Լուսանկարի կենտրոնում մայրս է։'},
+{direction:'fr-hy',prompt:'Ձեր ծնողները որքան … են։',translation:'Comme ils sont jeunes, vos parents !',solution:'Ձեր ծնողները որքան երիտասարդ են։'},
+{direction:'fr-hy',prompt:'Քույրս շատ … է։',translation:'Ma sœur est très belle.',solution:'Քույրս շատ գեղեցիկ է։'},
+{direction:'fr-hy',prompt:'Եղբորս կինը և …։',translation:'L’épouse et la belle-sœur (sœur de son épouse) de mon frère.',solution:'Եղբորս կինը և քենին։'}
 ]}
 
 ,
