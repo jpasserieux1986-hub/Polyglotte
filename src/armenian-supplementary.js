@@ -176,4 +176,108 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Երևանը մայրաքաղաքն է։',solution:'Erevan est la capitale.'},
 {direction:'hy-fr',prompt:'Երևանի փողոցները լայն են։',solution:'Les rues d’Erevan sont larges.'}
 ]}
+
+,
+{id:'hy-les-8',sourceLessonNumber:8,level:'A1',title:'Faisons connaissance',sourceTitle:'Ծանոթանանք',subtitle:'Se présenter et faire connaissance',sourcePages:{dialogue:[323,324],grammar:[323,324],exercises:[324]},dialogue:[
+['','Եկեք ծանոթանանք։','Yékéq tzanotanank','Faisons connaissance.'],
+['','Հաճույքով։','Hatjouïkov','Avec plaisir.'],
+['','Անունս Արամ է, իսկ ձե՞րը։','Anounes Aram é, isk dzére','Mon nom est Aram, et le vôtre ?'],
+['','Իմ անունը Շուշան է։','Im anoune Chouchan é','Mon nom est Chouchan.'],
+['','Ուրախ եմ, շատ գեղեցիկ անուն է։','Ourakh ém, chatd géghétsik anoun é','Enchanté, c’est un très joli nom.']
+],sourceNotes:[
+{number:1,text:'Եկեք (yékéq) signifie « venez » et sert ici à proposer une action commune : Եկեք ծանոթանանք (« Faisons connaissance »).'},
+{number:2,text:'Անունս (anounes) signifie « mon nom » ; le suffixe possessif est attaché au nom.'},
+{number:3,text:'Իսկ (isk) signifie « et / quant à », et permet ici de retourner poliment la question : իսկ ձե՞րը (« et le vôtre ? »).'}
+],exercises:[
+{direction:'hy-fr',prompt:'Իմ անունը Արամ է։',solution:'Mon nom est Aram.'},
+{direction:'hy-fr',prompt:'Հաճույքով։',solution:'Avec plaisir.'},
+{direction:'hy-fr',prompt:'Շատ գեղեցիկ անուն է։',solution:'C’est un très joli nom.'},
+{direction:'hy-fr',prompt:'Արամը և Շուշանը ուրախ են։',solution:'Aram et Chouchan sont heureux.'},
+{direction:'hy-fr',prompt:'Ծանոթանանք։',solution:'Faisons connaissance.'}
+]},
+{id:'hy-les-9',sourceLessonNumber:9,level:'A1',title:'Au téléphone',sourceTitle:'Հեռախոսի մոտ',subtitle:'Téléphoner et laisser un message',sourcePages:{dialogue:[325,326],grammar:[325],exercises:[326]},dialogue:[
+['','Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։','Allo, barév dzez, Vartane tdann é','Allô, bonjour, Vartan est-il à la maison ?'],
+['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzez, isk ov é hartsnoum','Bonjour, qui le demande ?'],
+['','Արամն է՝ Վարդանի ընկերը։','Aramn é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
+['','Ո՛չ, Արամ, Վարդանը տանը չէ։','Votch, Aram, Vartane tdane tché','Non, Aram, Vartan n’est pas à la maison.'],
+['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél ém','Je vous en prie, dites-lui que j’ai téléphoné.']
+],sourceNotes:[
+{number:1,text:'Après certaines consonnes, les consonnes sonores peuvent se prononcer sourdes ; c’est pourquoi Վարդան (Vardan) se prononce ici Vartan.'},
+{number:2,text:'Ով (ov) signifie « qui ». La particule interrogative se place sur la syllabe concernée.'},
+{number:3,text:'L’article défini arménien s’ajoute à la fin du nom ; sa forme varie selon le contexte phonétique.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ո՞վ է հարցնում։',solution:'Qui le demande ?'},
+{direction:'hy-fr',prompt:'Վարդանը տանը չէ։',solution:'Vartan n’est pas à la maison.'},
+{direction:'hy-fr',prompt:'Վարդանի ընկերը՝ Արամը։',solution:'Le camarade de Vartan, Aram.'},
+{direction:'hy-fr',prompt:'Ասացեք իրեն, որ զանգահարել եմ։',solution:'Dites-lui que j’ai téléphoné.'},
+{direction:'hy-fr',prompt:'Ալո՛, բարև ձեզ։',solution:'Allô, bonjour.'}
+]},
+{id:'hy-les-10',sourceLessonNumber:10,level:'A1',title:'L’anniversaire',sourceTitle:'Տարեդարձը',subtitle:'Parler de l’âge et acheter un cadeau',sourcePages:{dialogue:[327,328],grammar:[327],exercises:[328]},dialogue:[
+['','Այսօր Սեդայի տարեդարձն է։','Aïsor Sédayi tdarédartsn é','Aujourd’hui, c’est l’anniversaire de Séda.'],
+['','Իսկապե՞ս, նա քանի՞ տարեկան է։','Iskapés, na qani tdarékan é','Vraiment, quel âge a-t-elle ?'],
+['','Սեդան քսանհինգ տարեկան է։','Sédan qsanhing tdarékan é','Séda a vingt-cinq ans.'],
+['','Ինչ լավ տարիք է։','Intch lav tdariq é','Quel bel âge !'],
+['','Այո, պետք է մի լավ նվեր գնել նրա համար։','Ayo, pbétdq é mi lav nevér genél nera hamar','Oui, il faut lui acheter un beau cadeau.']
+],sourceNotes:[
+{number:1,text:'Տարեդարձ (tdarédarts) signifie « anniversaire ». Տարեկան (tdarékan) signifie « âgé de… ans » lorsqu’il est employé avec un nombre.'},
+{number:2,text:'Պետք է (pbétdq é) exprime la nécessité : « il faut / on doit ».'},
+{number:3,text:'Նրա համար (nera hamar) signifie « pour lui / pour elle ». Նվեր (nevér) signifie « cadeau ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Քսանհինգ տարեկան է։',solution:'Elle a vingt-cinq ans.'},
+{direction:'hy-fr',prompt:'Սեդան քանի՞ տարեկան է։',solution:'Quel âge a Séda ?'},
+{direction:'hy-fr',prompt:'Լավ տարիք է։',solution:'C’est un bel âge.'},
+{direction:'hy-fr',prompt:'Պետք է մի լավ նվեր գնել։',solution:'Il faut acheter un beau cadeau.'},
+{direction:'hy-fr',prompt:'Սեդայի տարեդարձն է այսօր։',solution:'C’est l’anniversaire de Séda aujourd’hui.'}
+]},
+{id:'hy-les-11',sourceLessonNumber:11,level:'A1',title:'Au café',sourceTitle:'Սրճարանում',subtitle:'Commander une boisson et demander une table',sourcePages:{dialogue:[329,330],grammar:[329,330],exercises:[330]},dialogue:[
+['','Բարի երեկո, այս սեղանն ազա՞տ է։','Bari yéréko, aïs séghann azatd é','Bonsoir, cette table est-elle libre ?'],
+['','Այո, համեցեք նստեցեք, ի՞նչ եք ցանկանում։','Ayo, hamétséq nestdétséq, intch éq tsankanoum','Oui, asseyez-vous, je vous en prie. Que désirez-vous ?'],
+['','Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։','Mi chich sarre garédjour yév mi bajak sourtj','Une bouteille de bière fraîche et une tasse de café.'],
+['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière fraîche.'],
+['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière fraîche dans un café ? Avez-vous au moins de l’eau minérale fraîche ?']
+],sourceNotes:[
+{number:1,text:'L’article défini en fin de mot peut prendre une forme différente devant un mot qui commence par une voyelle.'},
+{number:2,text:'Համեցեք (hamétséq) est une formule polie pour inviter quelqu’un à entrer, s’asseoir ou se servir.'},
+{number:3,text:'La question arménienne se marque par un signe placé sur la syllabe interrogative et par une intonation montante.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Այս սեղանն ազատ է։',solution:'Cette table est libre.'},
+{direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
+{direction:'hy-fr',prompt:'Սառը գարեջուր և սուրճ։',solution:'De la bière fraîche et du café.'},
+{direction:'hy-fr',prompt:'Այսօր սուրճ չունենք։',solution:'Aujourd’hui, nous n’avons pas de café.'},
+{direction:'hy-fr',prompt:'Սառը հանքային ջուր է։',solution:'C’est de l’eau minérale fraîche.'}
+]},
+{id:'hy-les-12',sourceLessonNumber:12,level:'A1',title:'La réunion',sourceTitle:'Ժողովը',subtitle:'Dire l’heure et parler du début d’une réunion',sourcePages:{dialogue:[331,332],grammar:[331],exercises:[332]},dialogue:[
+['','Ժամը քանի՞սն է։','Jame qanisn é','Quelle heure est-il ?'],
+['','Ժամը տասն է։','Jame tdasn é','Il est dix heures.'],
+['','Մեր ժողովը ե՞րբ պետք է սկսվի։','Mér joghove yérp pbétdq é skesvi','Quand notre réunion doit-elle commencer ?'],
+['','Կես ժամից, ժամը տասն անց կեսին։','Kés jamits, jame tdasn ants késin','Dans une demi-heure, à dix heures et demie.'],
+['','Հուսով եմ, որ այսօր «ջուր չենք ծեծելու»։','Housov ém, vor aïsor djour tchéng tzétzélou','J’espère qu’aujourd’hui nous ne parlerons pas inutilement.']
+],sourceNotes:[
+{number:1,text:'L’arménien possède trois séries de consonnes : sonores, intermédiaires et sourdes. Les consonnes intermédiaires se prononcent entre les deux autres séries.'},
+{number:2,text:'Պետք է signifie « il faut / doit ». Dans une phrase comme Մեր ժողովը պետք է սկսվի, il exprime l’obligation ou la nécessité.'},
+{number:3,text:'Ջուր ծեծել (« battre de l’eau ») est une expression populaire qui signifie perdre son temps ou parler pour ne rien dire.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Քանի՞սն է ժամը։',solution:'Quelle heure est-il ?'},
+{direction:'hy-fr',prompt:'Տասն է։',solution:'Il est dix heures.'},
+{direction:'hy-fr',prompt:'Ժողովը պետք է սկսվի։',solution:'La réunion doit commencer.'},
+{direction:'hy-fr',prompt:'Ժամը տասն անց կես է։',solution:'Il est dix heures et demie.'},
+{direction:'hy-fr',prompt:'Հուսով եմ։',solution:'J’espère.'}
+]},
+{id:'hy-les-13',sourceLessonNumber:13,level:'A1',title:'Au magasin de vêtements',sourceTitle:'Հագուստեղենի խանութում',subtitle:'Acheter une robe et demander conseil',sourcePages:{dialogue:[333,334],grammar:[333,334],exercises:[334]},dialogue:[
+['','Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։','Yés ketsankanayi amarrayin mi géghétsik zgéstd genél','Je désirerais acheter une jolie robe d’été.'],
+['','Խնդրեմ, իսկ ո՞րն է ձեր չափսը։','Khentrem, isk vorn é dzér tchapse','Je vous en prie, quelle est votre taille ?'],
+['','Չափսս չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։','Tchahpses tchegitdém, baïts kartzoum ém, vor aïs kapouïtd zgéstdn indz harmar é','Je ne connais pas ma taille, mais je pense que cette robe bleue m’irait.'],
+['','Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։','Douq lav tjachak ounéq, da mér aménagéghétsik zgéstdn é','Vous avez bon goût, c’est notre plus belle robe.'],
+['','Այո, բայց կարծես նաև ամենաթանկը։','Ayo, baïts kartzés nayév aménatanke','Oui, mais on dirait aussi que c’est la plus chère !']
+],sourceNotes:[
+{number:1,text:'Կցանկանայի (ketsankanayi) signifie « je souhaiterais / je voudrais » ; cette forme sert à exprimer un souhait poli.'},
+{number:2,text:'Կարծում եմ (kartzoum ém) signifie « je pense / je crois ». Հարմար է (harmar é) signifie « convient / va bien ».'},
+{number:3,text:'Ամենագեղեցիկ et ամենաթանկ sont des superlatifs : « le/la plus beau/belle » et « le/la plus cher/chère ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ամառային գեղեցիկ զգեստ։',solution:'Une jolie robe d’été.'},
+{direction:'hy-fr',prompt:'Ձեր չափսը ո՞րն է։',solution:'Quelle est votre taille ?'},
+{direction:'hy-fr',prompt:'Այս կապույտ զգեստն ինձ հարմար է։',solution:'Cette robe bleue m’irait.'},
+{direction:'hy-fr',prompt:'Մեր ամենագեղեցիկ զգեստն է։',solution:'C’est notre plus belle robe.'},
+{direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'}
+]}
 ];
