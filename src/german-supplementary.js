@@ -363,14 +363,19 @@ export const germanSupplementaryLessons = [
    {number:4,text:'L’impératif de la deuxième personne du singulier est généralement identique au radical : komm! (« viens ! »), steig ein! (« monte ! »). On peut parfois ajouter un -e final, mais cette forme est de moins en moins courante.'},
    {number:5,text:'Vergessen (« oublier ») est irrégulier : la voyelle du radical se change en i aux deuxième et troisième personnes du singulier et à l’impératif du singulier : du vergisst, er vergisst, vergiss!'},
    {number:6,text:'Le pronom du (« tu ») devient dich (« te ») lorsqu’il est complément d’objet direct à l’accusatif : Ich liebe dich (« je t’aime »).'},
-   {number:7,text:'Pour les verbes dont le radical se termine par -t ou -d, le -e est obligatoire à l’impératif du singulier : warte! (« attends ! »), antworte! (« réponds ! »).'}
+   {number:7,text:'Pour les verbes dont le radical se termine par -t ou -d, le -e est obligatoire à l’impératif du singulier : warte! (« attends ! »), antworte! (« réponds ! »).'},
+   {number:8,text:'Kuss (« baiser, bisou ») est masculin : der Kuss. Au nominatif, on dit ein Kuss ; lorsqu’il est complément d’objet direct, l’article masculin prend la forme de l’accusatif : einen Kuss. Le féminin, le neutre et le pluriel ne changent pas entre nominatif et accusatif.'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Um wie viel Uhr fährt der Zug nach Berlin ab?',solution:'À quelle heure part le train pour Berlin ?'},
    {direction:'de-fr',prompt:'Thomas hat einen Platz für die Oper heute Abend.',solution:'Thomas a une place pour l’opéra ce soir.'},
    {direction:'de-fr',prompt:'Gute Reise! Ruf mich von Berlin aus an!',solution:'Bon voyage ! Appelle-moi de Berlin !'},
    {direction:'de-fr',prompt:'Gibst du mir noch einen Kuss?',solution:'Tu me donnes encore un baiser ?'},
-   {direction:'de-fr',prompt:'Warte, ich nehme auch den Zug nach Hannover.',solution:'Attends, moi aussi je prends le train pour Hanovre.'}
+   {direction:'de-fr',prompt:'Warte, ich nehme auch den Zug nach Hannover.',solution:'Attends, moi aussi je prends le train pour Hanovre.'},
+   {direction:'fr-de',prompt:'Achtung, die Türen …, steigen Sie bitte schnell …!',translation:'Attention, les portes se ferment, montez vite, s’il vous plaît !',solution:'Achtung, die Türen schließen, steigen Sie bitte schnell ein!'},
+   {direction:'fr-de',prompt:'… mich …! Ich liebe …!',translation:'Ne m’oublie pas ! Je t’aime !',solution:'Vergiss mich nicht! Ich liebe dich!'},
+   {direction:'fr-de',prompt:'Der Zug … … Köln … um fünfzehn Uhr … ab. Wir nehmen den Zug um sechzehn Uhr fünf, das ist in fünf Minuten.',translation:'Le train pour Cologne part à quinze heures dix. Nous prenons le train à seize heures cinq, c’est dans cinq minutes.',solution:'Der Zug nach Köln fährt um fünfzehn Uhr zehn ab. Wir nehmen den Zug um sechzehn Uhr fünf, das ist in fünf Minuten.'},
+   {direction:'fr-de',prompt:'Um wie viel Uhr … Sie nach Hannover?',translation:'À quelle heure partez-vous pour Hanovre ?',solution:'Um wie viel Uhr fahren Sie nach Hannover?'}
   ]
  }
 
