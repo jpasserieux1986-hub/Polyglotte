@@ -799,4 +799,129 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես քեզ նրա հետ կծանոթացնեմ։',solution:'Je te la présenterai.'},
 {direction:'hy-fr',prompt:'Նա շուտով Երևան է տեղափոխվելու։',solution:'Elle va bientôt déménager à Erevan.'}
 ]}
+
+,
+{id:'hy-les-46',sourceLessonNumber:46,level:'A1',title:'Histoires drôles de Vozni',sourceTitle:'«Ոզնու» սրամտություններից',subtitle:'Comprendre une anecdote humoristique',sourcePages:{dialogue:[423,424,425],grammar:[423,424],exercises:[425]},dialogue:[
+['','Մի տիկին գալիս է վիրաբույժի մոտ և խնդրում է, որ իրեն որևէ վիրահատություն կատարի։','Mi tdikin galis é virabouji motd yév khentroum é, vor irén vorévé virahatdoutioun katdari','Une dame rend visite à un chirurgien et lui demande de lui faire n’importe quelle opération.'],
+['','Ինչպե՞ս թե «որևէ», զարմանում է վիրաբույժը։','Intchpbés té «vorévé», zarmanoum é viraboujé','« Comment ça, n’importe quelle ? » s’étonne le chirurgien.'],
+['','Հասկանում եք, երբ ես գնում եմ ծանոթներիս մոտ, ոչ մի կերպ չեմ կարողանում մասնակցել զրույցին։','Haskanoum éq, yérp yés genoum ém tzanotnéris motd, votch mi kérpb tchém karoghanoum masnaktsél zerouitsin','Vous comprenez, lorsque je vais chez mes connaissances, je n’arrive absolument pas à participer à la conversation.'],
+['','Որովհետև ոչ մի անգամ չեմ վիրահատվել և պատմելու բան չեմ ունենում։','Yorovhétdév votch mi angam tchém virahatdvél yév phatdmélou ban tchém ounénoum','Parce que je ne me suis jamais fait opérer et que je n’ai rien à raconter.'],
+['','Ինքնաթիռում հնչում է բարձրախոսի ձայնը. «Ուղևորների մեջ բժիշկ կա՞»։','Inqnathirroum hentchoum é bartsrakhosi dzainé: «Oughévornéri métch béjichk ka?»','Dans l’avion, on entend le haut-parleur : « Y a-t-il un médecin parmi les passagers ? »'],
+['','Ուղևորներից մեկը մտնում է օդաչուների խցիկը։ Որոշ ժամանակ անց բարձրախոսով հարցնում է.','Oughévornérits méke metdnoum é otatchounéri khetsike. Voroch jamanak ants bartsrakhosov hartsnoum é','Un des passagers entre dans la cabine de pilotage. Un peu plus tard, il demande par le haut-parleur :'],
+['','«Ուղևորների մեջ օդաչու կա՞»։','«Oughévornéri métch otatchou ka?»','« Y a-t-il un pilote parmi les passagers ? »']
+],sourceNotes:[
+{number:1,text:'Որևէ signifie « n’importe quel / quelconque ». Il peut être employé pour exprimer une absence de choix précis.'},
+{number:2,text:'Չեմ կարողանում signifie « je n’arrive pas à / je ne parviens pas à » et insiste sur la difficulté à accomplir une action.'},
+{number:3,text:'Վիրահատվել signifie « être opéré ». Le suffixe -վել forme ici une construction passive ou réfléchie.'},
+{number:4,text:'Բարձրախոս signifie « haut-parleur » ; օդաչու՝ « pilote » ; ուղևոր՝ « passager ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Նա գնում է վիրաբույժի մոտ։',solution:'Elle va chez le chirurgien.'},
+{direction:'hy-fr',prompt:'Ես չեմ կարողանում մասնակցել զրույցին։',solution:'Je n’arrive pas à participer à la conversation.'},
+{direction:'hy-fr',prompt:'Ինքնաթիռում բժիշկ կա՞։',solution:'Y a-t-il un médecin dans l’avion ?'},
+{direction:'hy-fr',prompt:'Ուղևորներից մեկը մտնում է օդաչուների խցիկը։',solution:'Un des passagers entre dans la cabine de pilotage.'},
+{direction:'hy-fr',prompt:'Օդաչու կա՞ ուղևորների մեջ։',solution:'Y a-t-il un pilote parmi les passagers ?'}
+]},
+{id:'hy-les-47',sourceLessonNumber:47,level:'A1',title:'Bienvenue',sourceTitle:'Բարի գալուստ',subtitle:'Accueillir un visiteur et récupérer ses bagages',sourcePages:{dialogue:[426,427,428],grammar:[426,427],exercises:[428]},dialogue:[
+['','Բարով եկաք Երևան, պարոն Հակոբյան։','Barov yéqaq Yérévan, pbaron Hakobian','Soyez le bienvenu à Erevan, monsieur Hakobian.'],
+['','Ինչպե՞ս ճամփորդեցիք, ինչպե՞ս անցավ ձեր թռիչքը։','Intchpbés tjamporétsiq? Intchpbés antsav dzér territchqe','Comment avez-vous voyagé ? Comment s’est passé votre vol ?'],
+['','Շնորհակալ եմ։ Ճիշտ է, եղան փոքրիկ անհարմարություններ, եղանակը նպաստավոր չէր, բայց ընդհանուր առմամբ ամեն ինչ լավ անցավ։','Chenorhakal ém. Tchicht é, yéghan poqrik anharmaroutiounnér, yéghanake népbastavor tchér, baïts enthanour arrmamp amén intch lav antsav','Merci. C’est vrai, il y a eu quelques petits désagréments, le temps n’était pas favorable, mais dans l’ensemble tout s’est bien passé.'],
+['','Իսկ որտե՞ղ են ձեր իրերը։','Isk vortdégh én dzér irére','Mais où sont vos affaires ?'],
+['','Ամենակարևորը՝ պայուսակս մոտս է, նրա մեջ են բոլոր թղթերս։','Aménakarévoré, payousakes motd é, nera métch én bolor teghtéres','Le plus important, c’est que mon sac est près de moi ; tous mes papiers sont dedans.'],
+['','Իսկ ճամպրուկիս համար, ըստ երևույթին, պետք է սպասել։','Isk tjampbroukis hamar, éstd yérévoutin, pbétdq é spasél','Quant à ma valise, apparemment, il faut attendre.'],
+['','Ա՜հ, ճամպրուկների հարցը մեզ մոտ երբեմն շատ երկար է տևում։','Ah, tjampbrouknéri hartse méz motd yérpémen chatd yérkar é tdévoum','Ah, le problème des valises prend parfois beaucoup de temps chez nous.'],
+['','Ոչինչ, կսպասենք։','Votchintch, kespasénq','Ce n’est pas grave, nous attendrons.'],
+['','Ես այնքան ուրախ եմ Երևանում գտնվելու համար, որ ամեն ինչի համաձայն եմ։','Yés aïnqan ourakh ém Yérévanoum getdnelou hamar, vor amén intchi hamadzayn ém','Je suis tellement heureux de me trouver à Erevan que je suis d’accord avec tout.'],
+['','Մենք նույնպես շատ ուրախ ենք, պարոն Հակոբյան։ Մեր Արևելքի դպրոցի ուսանողները անհամբեր սպասում են ձեր դասախոսություններին։','Ménq nouïnpbés chatd ourakh énq, pbaron Hakobian. Mér Arévélqi dépbrotsi ousanoghnére anhambér spasoum én dzér dasakhosoutiounnérin','Nous sommes également très heureux, monsieur Hakobian. Les étudiants de notre école orientale attendent vos conférences avec impatience.']
+],sourceNotes:[
+{number:1,text:'Բարով եկաք est une formule d’accueil signifiant « bienvenue ». Բարով եկաք Երևան : « soyez le bienvenu à Erevan ».'},
+{number:2,text:'Ընդհանուր առմամբ signifie « dans l’ensemble ». Առմամբ est une forme instrumentale.'},
+{number:3,text:'Ըստ երևույթին signifie « apparemment ». Տևել signifie « durer ».'},
+{number:4,text:'Անհամբեր սպասել signifie « attendre avec impatience ». Դասախոսություն signifie « conférence / cours magistral ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ես նույնպես շատ ուրախ եմ։',solution:'Moi aussi, je suis très heureux.'},
+{direction:'hy-fr',prompt:'Ուսանողները անհամբեր սպասում են։',solution:'Les étudiants attendent avec impatience.'},
+{direction:'hy-fr',prompt:'Մենք ուրախ ենք, որ Երևանում ենք։',solution:'Nous sommes heureux d’être à Erevan.'},
+{direction:'hy-fr',prompt:'Ճամպրուկների հարցը շատ երկար է տևում։',solution:'Le problème des valises prend beaucoup de temps.'},
+{direction:'hy-fr',prompt:'Բոլոր թղթերս պայուսակիս մեջ են։',solution:'Tous mes papiers sont dans mon sac.'}
+]},
+{id:'hy-les-48',sourceLessonNumber:48,level:'A1',title:'Aujourd’hui, c’est le 24 avril',sourceTitle:'Այսօր Ապրիլի 24-ն է',subtitle:'Demander où se rend la foule et évoquer une commémoration',sourcePages:{dialogue:[429,430,431,432],grammar:[429,430,431],exercises:[431,432]},dialogue:[
+['','Կարո՞ղ եք ասել, թե ո՞ւր են գնում այս բոլոր մարդիկ՝ խումբ-խումբ, ծաղկեփնջերը ձեռքներին։','Karogh éq asél, té our én genoum aïs bolor martik, khoumb-khoumb, tzaghképendjére dzérrqnérin','Pouvez-vous me dire où va toute cette foule, par groupes, avec des bouquets de fleurs à la main ?'],
+['','Նրանք գնում են Ծիծեռնակաբերդ։','Nranq genoum én Tsitsernakabérd','Ils vont à Tsitsernakaberd.'],
+['','Դուք մոռացե՞լ եք, որ այսօր ապրիլի 24-ն է։','Douq morratsél éq, vor aïsor abrili qsantchorsn é','Avez-vous oublié que nous sommes aujourd’hui le 24 avril ?'],
+['','Ամեն տարի, այս նույն օրը, վաղ առավոտից մինչև ուշ գիշեր, մարդկային հոծ խմբերը ուղղվում են դեպի Եղեռնի հուշարձանը՝ հարգելու համար մեր զոհերի հիշատակը։','Amén tdari, aïs nouïn ore, vagh arravotdits mintchév ouch gichér, martkayin hotz khembére oughghvoum én dépbi Yeghérni houchardzane, hargélou hamar mér zohéri hichatdake','Chaque année, ce même jour, du petit matin jusque tard dans la nuit, des groupes denses de personnes se dirigent vers le monument du Génocide pour honorer la mémoire de nos victimes.'],
+['','Դուք երևի զբոսաշրջիկ եք, եկե՛ք մեզ հետ։','Douq yérévi zbosashrdjik éq, yékéq méz hétd','Vous êtes probablement un touriste ; venez avec nous.'],
+['','Եղեռնի հուշարձանը նաև ճարտարապետական ինքնատիպ մի կառույց է, որը պետք է տեսնել։','Yeghérni houchardzane nayév tjartdarapétakan ingnatdip mi karrouïts é, vore pbétdq é tdésnél','Le monument du Génocide est aussi une construction architecturale originale qu’il faut voir.'],
+['','Խոսքը այն սրածայր կոթողի մասի՞ն է, որը երևում է դիմացի բլուրի վրա։','Khosqe aïn seratzair kotoghi masin é, vore yérévoum é dimatsi belouri vera','Vous parlez de cette stèle en pointe que l’on aperçoit sur la colline en face ?'],
+['','Այո, բայց դա հուշարձանի մի մասն է միայն, մյուս մասը կազմված է մի շրջանակի ձևով տեղադրված բազալտե տասներկու կառույցներից։','Ayo, baïts da houchardzani mi masn é miain, mious mase kazmvatz é mi cherdjanaki dzévov tdéghadervatz bazalté tdasnérkou karrouïtsnérits','Oui, mais ce n’est qu’une partie du monument ; l’autre partie est constituée de douze constructions en basalte disposées en cercle.'],
+['','Եվ ինչպես կտեսնեք ինքներդ, հուշարձանի կենտրոնում վառվում է ցեղասպանության զոհերի հիշատակը հավերժացնող անմար կրակը։','Yév intchpbés ketdésnéq ingnéred, houchardzani kentdronoum varrvoum é tzeghasbanoutian zohéri hichatdake havérjatsnogh anmar kerake','Et comme vous le verrez vous-même, au centre du monument brûle la flamme éternelle qui immortalise la mémoire des victimes du Génocide.']
+],sourceNotes:[
+{number:1,text:'Խումբ-խումբ signifie « par groupes ». Ձեռքներին signifie « dans les mains / à la main ».'},
+{number:2,text:'Եղեռնի հուշարձան signifie « monument du Génocide ». Հարգելու համար exprime le but : « afin d’honorer ».'},
+{number:3,text:'Ինքնատիպ signifie « original / singulier ». Կառույց signifie « construction / édifice ».'},
+{number:4,text:'Կազմված է signifie « est constitué de ». Շրջանակի ձևով signifie « en forme de cercle ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Հուշարձանի կենտրոնում վառվում է անմար կրակը։',solution:'Au centre du monument brûle la flamme éternelle.'},
+{direction:'hy-fr',prompt:'Նրանք գնում են Ծիծեռնակաբերդ։',solution:'Ils vont à Tsitsernakaberd.'},
+{direction:'hy-fr',prompt:'Ամեն տարի այս նույն օրը։',solution:'Chaque année, ce même jour.'},
+{direction:'hy-fr',prompt:'Մարդկային հոծ խմբերը ուղղվում են դեպի հուշարձանը։',solution:'Des groupes denses de personnes se dirigent vers le monument.'},
+{direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'Ce n’est qu’une partie du monument.'}
+]},
+{id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437],grammar:[436,437],exercises:[437]},dialogue:[
+['','Գնացքից ուշանում ենք, կարո՞ղ եք մեզ շտապ կայարան հասցնել։','Genatsqits ouchanoum énq, karogh éq méz shtap kayaran hasnél','Nous allons manquer le train ! Pouvez-vous nous conduire rapidement à la gare ?'],
+['','Չեմ խոստանում, բայց կաշխատեմ։','Tchém khostdanoum, baïts kachkhatém','Je ne vous le promets pas, mais j’essaierai.'],
+['','Համեցե՛ք, նստեցե՛ք։ Ձեր բախտից, այսօր երթևեկությունը թեթև է։','Hametséq, nestdétséq. Dzér bakhtits, aïsor yertévékoutioune tétév é','Prenez place ! Par chance, aujourd’hui la circulation est fluide.'],
+['','Ա՜հ, վերջապես կայարանի ճանապարհին ենք, հուսով եմ, որ ոչինչ չենք մոռացել։','Ah, vertchapbés kayarani chanaparhin énq, housov ém, vor votchintch tchéng moratsél','Ah, enfin nous sommes sur le chemin de la gare ; j’espère que nous n’avons rien oublié.'],
+['','Ամենակարևորը՝ արդուզարդիս պայուսակը վերցրել եմ։','Aménakarévoré, ardouzardis payousake vértsrél ém','Le plus important, j’ai pris ma trousse de toilette.'],
+['','Եթե ոչ, ստիպված կլինեինք տեղ հասնելիս ատամի խոզանակ, օճառ և օծանելիքներ գնել։','Yété votch, stdipvatz klinéinq tdégh hasnélis atami khozanak, otchar yév otsaneliqnér genél','Sinon, nous aurions été obligés d’acheter une brosse à dents, du savon et du parfum en arrivant.'],
+['','Իսկ տոմսերը, տոմսերը մո՞տդ են։','Isk tomsére, tomsére motd én','Mais les billets, les billets sont-ils sur toi ?'],
+['','Ինձ մոտ միայն իմ տոմսն է։','Indz motd miain im tomsn é','Je n’ai que mon billet.'],
+['','Իսկ անձնագիրդ պայուսակիդ մեջ չէ՞, ստուգի՛ր անմիջապես։','Isk andznagird payousakid métch tché? Stougir anmidjapés','Et ton passeport, il n’est pas dans ton sac ? Vérifie tout de suite !'],
+['','Չես սխալվում, տոմսս իսկապես պայուսակիս մեջ է՝ անձնագրիս հետ միասին։','Tchés sekhalvoum, tomses iskapbés payousakis métch é, andznagris hétd miasin','Tu ne te trompes pas, mon billet est bien dans mon sac avec mon passeport.'],
+['','Ահա՛, կայարանում ենք, ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ ունենք։','Aha, kayaranoum énq, votch miain tchéng ouchatsél, ail dérr qsan ropé él ounénq','Voilà, nous sommes à la gare ; non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes devant nous.'],
+['','Կարող ենք նույնիսկ մի-մի բաժակ գարեջուր խմել դիմացի սրճարանում։','Karogh énq nouïnisk mi-mi bajak garédjour khemél dimatsi sertjaranoum','Nous pouvons même boire chacun un verre de bière au café d’en face !']
+],sourceNotes:[
+{number:1,text:'Ուշանալ signifie « être en retard ». Գնացքից ուշանալ signifie « manquer / être en retard pour le train ».'},
+{number:2,text:'Ձեր բախտից signifie « par chance / grâce à votre chance ». Երթևեկություն signifie « circulation ».'},
+{number:3,text:'Ստիպված կլինեինք est une forme conditionnelle : « nous aurions été obligés ».'},
+{number:4,text:'Մի-մի exprime une distribution : մի-մի բաժակ (« un verre chacun »).'}
+],exercises:[
+{direction:'hy-fr',prompt:'Կարող եք մեզ հասցնել կայարան։',solution:'Pouvez-vous nous conduire à la gare ?'},
+{direction:'hy-fr',prompt:'Ձեր բախտից այսօր երթևեկությունը թեթև է։',solution:'Par chance, aujourd’hui la circulation est fluide.'},
+{direction:'hy-fr',prompt:'Մենք գնացքից ուշանում ենք։',solution:'Nous allons manquer le train.'},
+{direction:'hy-fr',prompt:'Պայուսակիս մեջ են անձնագիրս և տոմսս։',solution:'Mon passeport et mon billet sont dans mon sac.'},
+{direction:'hy-fr',prompt:'Եթե ոչ, ստիպված կլինեինք գնել։',solution:'Sinon, nous aurions été obligés d’acheter.'}
+]},
+{id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440]},dialogue:[
+['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Tchgitdém intch kerakour pbatdrastél aïsor','Je ne sais pas quel plat préparer aujourd’hui.'],
+['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','Chouchan, karogh és mi khorhourt tdal indz','Chouchan, peux-tu me donner un conseil ?'],
+['','Ես խորհուրդ կտամ այս շոգին տաք կերակուր չպատրաստել։','Yés khorhourt kdam aïs choghin tdaq kerakour tchpbatdrastél','Je te conseillerais de ne pas préparer de plat chaud par cette chaleur.'],
+['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Hétévir im orinakin, yérékonére miain mirq ker yév ketdésnés, vor avéli kaïtdar ou yéritdasart kezgas kéz','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
+['','Ա՜խ, եթե կարողանայի…','Akh, yété karoghanayi','Ah, si seulement je le pouvais…'],
+['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի բավարարվի։','Baïts intchpbés inqd él gitdés, amusines lav akhorjak ouni yév arrants tdaq tjachi tchi bavararvi','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas satisfait sans repas chaud.'],
+['','Լավ միտք ունեմ, ե՛կ Պետրոսին անակնկալի բերենք։','Lav mitq ouném, yék Pétrosin anaknkali bérénq','J’ai une bonne idée, faisons une surprise à Pétros.'],
+['','Այս երեկո ճաշի փոխարեն նրա համար մրգով աղցան պատրաստենք։','Aïs yérékո tjachi pokharén nera hamar mrgov aghtsan pbatdrasténq','Ce soir, préparons-lui une salade de fruits à la place du repas.'],
+['','Գնանք շուկա և տանձ, խնձոր, ծիրան, դեղձ և խաղող գնենք։','Genanq chouka yév tdandz, khendzor, tziran, déghdz yév khaghogh genénq','Allons au marché acheter des poires, des pommes, des abricots, des pêches et du raisin.'],
+['','Սեխ և ձմերուկ էլ չմոռանանք։ Ափսոս, որ նարնջի և կեռասի ժամանակն արդեն անցել է։','Sekh yév dzmerouk él tchemorrananq. Apsos, vor narnji yév kérasi jamanakn artén antsél é','N’oublions pas non plus le melon et la pastèque. Dommage que la saison des oranges et des cerises soit déjà passée.'],
+['','Ճիշտ է, բայց կարելի է դեռ թարմ թուզ գտնել շուկայում։','Tchicht é, baïts karéli é dérr tarm touz ktdnél choukaïoum','C’est vrai, mais on peut encore trouver des figues fraîches au marché.'],
+['','Պետրոսը թուզ սիրում է՞։','Pétrose touz siroum é','Pétros aime-t-il les figues ?'],
+['','Սիրում է, այնուամենայնիվ նա ամենից շատ միս է սիրում, և… քանի որ գնալու ենք շուկա…','Siroum é, aïnouaménaïn na aménits chatd mis é siroum, yév… qani vor genalou énq chouka…','Oui, il les aime, mais il préfère la viande ; et puisque nous allons au marché…']
+],sourceNotes:[
+{number:1,text:'Խորհուրդ տալ signifie « donner un conseil ». Խորհուրդ կտամ est le futur : « je conseillerai / je te conseillerais ».'},
+{number:2,text:'Հետևել իմ օրինակին signifie « suivre mon exemple ». L’impératif Հետևիր s’adresse à une personne que l’on tutoie.'},
+{number:3,text:'Փոխարեն signifie « à la place de ». Մրգով աղցան signifie « salade de fruits ».'},
+{number:4,text:'Ախորժակ ունենալ signifie « avoir de l’appétit ». Չի բավարարվի signifie « ne sera pas satisfait ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Կարո՞ղ ես ինձ մի խորհուրդ տալ։',solution:'Peux-tu me donner un conseil ?'},
+{direction:'hy-fr',prompt:'Չգիտեմ ինչ պատրաստել այսօր։',solution:'Je ne sais pas quoi préparer aujourd’hui.'},
+{direction:'hy-fr',prompt:'Հետևիր իմ օրինակին և կզգաս քեզ ավելի երիտասարդ։',solution:'Suis mon exemple et tu te sentiras plus jeune.'},
+{direction:'hy-fr',prompt:'Առանց տաք ճաշի նա չի բավարարվի։',solution:'Sans repas chaud, il ne sera pas satisfait.'},
+{direction:'hy-fr',prompt:'Պետրոսը լավ ախորժակ ունի։',solution:'Pétros a bon appétit.'}
+]},
+{id:'hy-les-52',sourceLessonNumber:52,level:'A1',title:'Quelle date sommes-nous aujourd’hui ?',sourceTitle:'Այսօր ամսի քանի՞սն է',subtitle:'Demander la date et compter les jours avant le salaire',sourcePages:{dialogue:[441],grammar:[441],exercises:[441]},dialogue:[
+['','Այսօր ամսի քսանն է։','Aïsor amsi qsann é','Aujourd’hui, nous sommes le vingt du mois.'],
+['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','Ourémen mintchév achkhatavardz stdanalé dérr tdase or ounénq','Alors, il nous reste encore dix jours avant de toucher le salaire…']
+],sourceNotes:[
+{number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
+{number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
+],exercises:[]}
 ];
