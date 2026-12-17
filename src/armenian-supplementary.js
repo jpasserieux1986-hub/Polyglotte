@@ -588,11 +588,11 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Հագուստ signifie « vêtement » ; տաք հագուստներ, « vêtements chauds ».'},
 {number:3,text:'Մինչև signifie « jusqu’à ». Տարեվերջի տոները signifie « les fêtes de fin d’année ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Աշունը տարվա ամենից ավելի հարմար եղանակն է։',solution:'L’automne est la saison la plus favorable de l’année.'},
-{direction:'hy-fr',prompt:'Բնությունը հատկապես գեղեցիկ է։',solution:'La nature est particulièrement belle.'},
-{direction:'hy-fr',prompt:'Մրգերը առատ են։',solution:'Les fruits sont abondants.'},
-{direction:'hy-fr',prompt:'Պետք է հետաձգեմ իմ գնալը մինչև գարուն։',solution:'Je dois repousser mon départ jusqu’au printemps.'},
-{direction:'hy-fr',prompt:'Ամանորի տոները կանցկացնենք միասին։',solution:'Nous passerons ensemble les fêtes du Nouvel An.'},
+{direction:'hy-fr',prompt:'Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։',solution:'Nous passerons les fêtes de fin d’année ensemble.'},
+{direction:'hy-fr',prompt:'Պետք է հետաձգեմ իմ գնալը։',solution:'Je dois retarder mon départ.'},
+{direction:'hy-fr',prompt:'Ձմեռը Զանգեզուրում շատ խիստ է։',solution:'L’hiver est très rude au Zanguézour.'},
+{direction:'hy-fr',prompt:'Խորհուրդ եմ տալիս վերցնել տաք հագուստներ։',solution:'Je conseille de prendre des vêtements chauds.'},
+{direction:'hy-fr',prompt:'Սուրբ Ծննդյան և Ամանորի տոները։',solution:'Les fêtes de Noël et du Jour de l’An.'},
 {direction:'fr-hy',prompt:'Ո՞ր … է ամենից ավելի հարմար։',translation:'Quelle est la saison la plus favorable ?',solution:'Ո՞ր եղանակն է ամենից ավելի հարմար։'},
 {direction:'fr-hy',prompt:'… հաճախ ես լինում Զանգեզուրում։',translation:'Tu te trouves souvent au Zanguézour.',solution:'Դու հաճախ ես լինում Զանգեզուրում։'},
 {direction:'fr-hy',prompt:'… հատկապես գեղեցիկ է։',translation:'La nature est particulièrement belle.',solution:'Բնությունը հատկապես գեղեցիկ է։'},
