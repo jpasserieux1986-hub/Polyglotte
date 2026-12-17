@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode arménien.
 export const armenianSupplementaryLessons = [
- {id:'hy-les-1',sourceLessonNumber:1,level:'A1',title:'Bonjour', sourceTitle:"Բարև",subtitle:'Premiers échanges et salutations',dialogue:[
+ {id:'hy-les-1',sourceLessonNumber:1,level:'A1',title:'Bonjour', sourceTitle:"Բարև",subtitle:'Premiers échanges et salutations',sourcePages:{dialogue:[312],grammar:[312],exercises:[313]},dialogue:[
   ['','Բարև ձեզ։','Barév dzez','Bonjour (à vous).'],
   ['','Բարև։','Barév','Bonjour.'],
   ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
@@ -16,7 +16,7 @@ export const armenianSupplementaryLessons = [
  ]}
 
 ,
- {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Այսօր",subtitle:'Parler de la journée et proposer une promenade',dialogue:[
+ {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Այսօր",subtitle:'Parler de la journée et proposer une promenade',sourcePages:{dialogue:[314],grammar:[314],exercises:[315]},dialogue:[
   ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui c’est fête.'],
   ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
