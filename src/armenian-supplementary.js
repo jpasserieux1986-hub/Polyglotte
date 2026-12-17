@@ -906,7 +906,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Չափազանցրել եմ խմիչքը այս օրերին։',solution:'J’ai abusé de la boisson ces jours-ci.'},
 {direction:'hy-fr',prompt:'Խմեցեք այս մի բաժակ հանքային ջուրը։',solution:'Buvez ce verre d’eau minérale.'},
 {direction:'fr-hy',prompt:'Ինձ մի … տվեք գլխացավս հանգստացնելու համար։',translation:'Donnez-moi un médicament pour calmer mon mal de tête.',solution:'Ինձ մի դեղ տվեք գլխացավս հանգստացնելու համար։'},
-{direction:'fr-hy',prompt:'… սրտխառնոցս հանգստացնելու համար։',translation:'Pour calmer ma nausée.',solution:'Սրտխառնոցս հանգստացնելու համար։'},
+{direction:'fr-hy',prompt:'… սրտխառնոցս հանգստացնելու համար։',translation:'Pour calmer mon mal au cœur.',solution:'Սրտխառնոցս հանգստացնելու համար։'},
 {direction:'fr-hy',prompt:'Առանց … դժվար է։',translation:'Sans ordonnance, c’est difficile.',solution:'Առանց դեղատոմսի դժվար է։'},
 {direction:'fr-hy',prompt:'Եթե պետք է, նրանք ինձ … հիվանդանոց։',translation:'Si nécessaire, ils me transporteront à l’hôpital.',solution:'Եթե պետք է, նրանք ինձ կփոխադրեն հիվանդանոց։'},
 {direction:'fr-hy',prompt:'Ոչ մի տեղ … չեմ կարող։',translation:'Je ne peux aller nulle part.',solution:'Ոչ մի տեղ գնալ չեմ կարող։'}
