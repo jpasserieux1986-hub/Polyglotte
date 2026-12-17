@@ -392,4 +392,65 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ճոխ սեղան եք պատրաստել։',solution:'Vous avez préparé une magnifique table.'},
 {direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'}
 ]}
+
+,
+{id:'hy-les-22',sourceLessonNumber:22,level:'A1',title:'Au magasin d’alimentation',sourceTitle:'Մթերային խանութում',subtitle:'Acheter du fromage et faire ses courses',sourcePages:{dialogue:[350,351,352],grammar:[351,352],exercises:[352]},dialogue:[
+['','Ես կուզենայի գնել կես կիլո շվեյցարական պանիր, մի լիտր կաթ և մի կիլո կարագ։','Yés kouzénayi genél kés kilo chvéitsarakan pbanir, mi litér kat yév mi kilo karaq','Je voudrais acheter un demi-kilo de gruyère, un litre de lait et un kilo de beurre.'],
+['','Շվեյցարական պանիր այսօր չունեմ։','Chvéitsarakan pbanir aïsor tchouném','Je n’ai pas de gruyère aujourd’hui.'],
+['','Դրա փոխարեն կարող եմ առաջարկել ձեզ մեր հայկական լոռին, որը շատ թարմ է, այսօր եմ ստացել։','Dera pokharén karogh ém arratcharkél dzéz mér haïkakan lorrin, vore chatd tarm é, aïsor ém stdatsél','En échange, je peux vous proposer notre lorri arménien, qui est très frais ; je l’ai reçu aujourd’hui.'],
+['','Այդ դեպքում տվեք ինձ, խնդրում եմ, մի կտոր լոռի և մի կտոր էլ այս չանախից, եթե շատ աղի չէ։','Aïd dépbqoum tdevéq indz, khentroum ém, mi ketdor lorri yév mi ketdor él aïs tchanakhits, yété chatd aghi tché','Dans ce cas, donnez-moi, s’il vous plaît, un morceau de lorri et un morceau de ce tchanakh, s’il n’est pas trop salé.'],
+['','Խնդրեմ, ահա ձեզ պանիր, կաթ և կարագ, ամեն ինչ այս տոպրակում է։','Khentrem, aha dzéz pbanir, kat yév karaq, amén intch aïs tdopbrakoum é','Je vous en prie, voici le fromage, le lait et le beurre ; tout est dans ce sac.'],
+['','Շնորհակալ եմ, իսկ ինչքա՞ն պետք է վճարեմ։ Բայց սա ի՞նչ խայտառակություն է… դրամապանակս եմ մոռացել։','Chenorhakal ém, isk intchqan pbétdq é vetjarém? Baïts sa intch khaitdarrakoutioun é… dramapbanakes ém morratsél','Merci, combien dois-je payer ? Mais quelle honte… J’ai oublié mon porte-monnaie !']
+],sourceNotes:[
+{number:1,text:'Le suffixe -ական (-akan) forme des adjectifs : շվեյցարական պանիր (« fromage suisse »). L’adjectif est invariable et précède généralement le nom.'},
+{number:2,text:'Դրա փոխարեն signifie « en échange / à la place de cela ». Կարող եմ առաջարկել signifie « je peux proposer ».'},
+{number:3,text:'Այս (« ce/cette »), այդ (« ce/cette-là ») et այն (« celui-là ») sont des démonstratifs.'},
+{number:4,text:'Ինչքա՞ն signifie « combien » pour demander une quantité ou un prix ; վճարել signifie « payer ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Դրամապանակս մոռացել եմ վերցնել։',solution:'J’ai oublié de prendre mon porte-monnaie.'},
+{direction:'hy-fr',prompt:'Պանիրը, կաթը և կարագը այս տոպրակում են։',solution:'Le fromage, le lait et le beurre sont dans ce sac.'},
+{direction:'hy-fr',prompt:'Մի կտոր չանախ և մի կտոր լոռի։',solution:'Un morceau de tchanakh et un morceau de lorri.'},
+{direction:'hy-fr',prompt:'Շվեյցարական պանիրը այսօր շատ թարմ է։',solution:'Le gruyère est très frais aujourd’hui.'},
+{direction:'hy-fr',prompt:'Այսօր ինչքա՞ն պետք է վճարեմ։',solution:'Combien dois-je payer aujourd’hui ?'}
+]},
+{id:'hy-les-23',sourceLessonNumber:23,level:'A1',title:'La pluie',sourceTitle:'Անձրևը',subtitle:'Parler du temps et des couleurs de l’arc-en-ciel',sourcePages:{dialogue:[353,354,355],grammar:[353,354,355],exercises:[355]},dialogue:[
+['','Ես քեզ ասում էի, որ այսօր դուրս գալու օր չէր, սև-սև ամպերը ծածկել են ողջ երկինքը։','Yés kéz asoum éi, vor aïsor dours galou or tchér, sév-sév ampbére tzatzkél én voghtch yérkinge','Je te disais que ce n’était pas un jour pour sortir aujourd’hui : des nuages tout noirs ont couvert le ciel.'],
+['','Համոզված եմ, որ անձրևը չի ուշանալու։','Hamozvatz ém, vor andzréve tchi ouchanalou','Je suis persuadé que la pluie ne va pas tarder.'],
+['','Իսկ ինչո՞ւ չհիշեցրիր, որ հովանոց վերցնեմ։ Քո պատճառով նոր զգեստս է թրջվելու։','Isk intchou tchehichetsrir, vor hovanots vértsném? Qo pbadtjarrov nor zgéstdes é tertchvélou','Mais pourquoi ne m’as-tu pas rappelé de prendre un parapluie ? Par ta faute, ma robe neuve va être trempée.'],
+['','Ահա՛, և իսկապես անձրևը սկսվեց և գնալով սաստկանում է։','Aha, yév iskapbés andzréve skesvéts yév genalov sastdkanoum é','Voilà, la pluie a vraiment commencé et elle s’intensifie.'],
+['','Եկե՛ք պատսպարվենք, այսպիսի ուժեղ անձրևը երկար չի տևում։','Yék pbatdespbarvénq, aïspbisi oujégh andzréve yérkar tchi tdévoum','Allons nous abriter ; une pluie aussi forte ne dure pas longtemps.'],
+['','Դու չես սխալվում, այն կարծես թե արդեն սկսում է մեղմանալ և նույնիսկ արևն է դուրս գալու նշաններ ցույց տալիս։','Dou tchés sekhalvoum, aïn kartzés té artén skesoum é méghmanal, yév nouïnisk arevn é dours galou nechannér tsouits tdalis','Tu ne te trompes pas : elle semble déjà s’atténuer et même le soleil montre des signes de retour.'],
+['','Իսկ ծիածանը տեսա՞ր։ Կարմիր, նարնջագույն, դեղին, կանաչ, կապույտ և մանուշակագույն… քանի՜-քանի՜ գույն ունի։','Isk tziatzane tdésar? Karmir, narendjagouïn, déghin, kanatch, kapouïtd yév manouchakagouïn… qani-qani gouïn ouni','Et as-tu vu l’arc-en-ciel ? Rouge, orange, jaune, vert, bleu et violet… que de couleurs !']
+],sourceNotes:[
+{number:1,text:'La répétition d’un adjectif peut intensifier le sens : սև-սև ամպեր (« des nuages tout noirs »).'},
+{number:2,text:'Հովանոց signifie littéralement « ombrelle », mais désigne aussi un parapluie.'},
+{number:3,text:'Քո պատճառով signifie « à cause de toi ». Չես սխալվում signifie « tu ne te trompes pas ».'},
+{number:4,text:'Les couleurs composées comme նարնջագույն (« orange ») et մանուշակագույն (« violet ») sont formées à partir de noms de couleur.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ինչո՞ւ չհիշեցրիր, որ հովանոց վերցնեմ։',solution:'Pourquoi ne m’as-tu pas rappelé de prendre un parapluie ?'},
+{direction:'hy-fr',prompt:'Դու չես սխալվում։',solution:'Tu ne te trompes pas.'},
+{direction:'hy-fr',prompt:'Անձրևը երկար է տևում։',solution:'La pluie dure longtemps.'},
+{direction:'hy-fr',prompt:'Անձրևը սկսվեց, նոր զգեստս թրջվելու է։',solution:'La pluie a commencé, ma robe neuve va être trempée.'},
+{direction:'hy-fr',prompt:'Սև-սև ամպերը ծածկել են ողջ երկինքը։',solution:'Les nuages tout noirs ont couvert tout le ciel.'}
+]},
+{id:'hy-les-24',sourceLessonNumber:24,level:'A1',title:'Le vol Erevan–Athènes',sourceTitle:'Երևան-Աթենք թռիչքը',subtitle:'Réserver un vol et parler d’un colloque',sourcePages:{dialogue:[356,357,358],grammar:[356,357],exercises:[357,358]},dialogue:[
+['','Կարո՞ղ եք ինձ համար մի տեղ ապահովել Երևան-Աթենք օդանավում։','Karogh éq indz hamar mi tdégh apbahovél Yérévan-Aténg otanavoum','Pouvez-vous me réserver une place dans l’avion Erevan–Athènes ?'],
+['','Իսկ դուք ե՞րբ եք ուզում մեկնել։','Isk douq yérp éq ouzoum méknél','Quand désirez-vous partir ?'],
+['','Ես հրավիրված եմ Աթենք մասնակցելու մի գիտաժողովի գալիք երկուշաբթի օրը։','Yés heravirvatz ém Aténg masnaktsélou mi gitadjoghovi galik yérkouchapti ore','Je suis invité à Athènes pour participer à un colloque lundi prochain.'],
+['','Այդ գիտաժողովը շարունակվելու է մինչև երեքշաբթի կամ չորեքշաբթի։','Aïd gitadjoghove charounakvélou é mintchév yéréqchapti kam tchoréqchapti','Ce colloque va durer jusqu’à mardi ou mercredi.'],
+['','Պարզ է, դուք կցանկանայիք տեղ հասնել մի քանի օր առաջ՝ ուրբաթ, շաբաթ կամ կիրակի։','Parz é, douq ketsankanayiq tdégh hasnél mi qani or arratch, ourpat, chapat kam kiraki','Bien entendu, vous souhaiteriez arriver quelques jours avant : vendredi, samedi ou dimanche.'],
+['','Բայց գիտե՞ք, Երևան-Աթենք թռիչքը միայն հինգշաբթի օրերին է։','Baïts gitdéq, Yérévan-Aténg territchge miain hingchapti orérin é','Mais savez-vous que le vol Erevan–Athènes n’a lieu que le jeudi ?'],
+['','Իսկ այսօր ի՞նչ օր է։ Հինգշաբթի՞։ Տե՛ր Աստված… Ժամը քանի՞սին է թռիչքը, գուցե դեռ կհասցնեմ…','Isk aïsor intch or é? Hingchapti? Tér Astvatz… Jame qanisin é territchge, goutsé dérr kehastseném','Mais quel jour sommes-nous aujourd’hui ? Jeudi ? Seigneur Dieu… À quelle heure est le vol ? Peut-être y arriverai-je encore…']
+],sourceNotes:[
+{number:1,text:'Տեղ ապահովել signifie « réserver une place ». Օդանավում (« dans l’avion ») utilise une forme locative pour situer l’action.'},
+{number:2,text:'Մասնակցել նշանակում է « participer ». Գիտաժողովի (« à un colloque ») est au datif.'},
+{number:3,text:'Մինչև signifie « jusqu’à ». Les jours de la semaine se construisent notamment avec երկուշաբթի (lundi), երեքշաբթի (mardi), չորեքշաբթի (mercredi), հինգշաբթի (jeudi), ուրբաթ (vendredi), շաբաթ (samedi), կիրակի (dimanche).'},
+{number:4,text:'Le causatif permet d’exprimer le fait de faire faire une action. Il se distingue de la forme simple du verbe.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Թռիչքը ժամը քանիսի՞ն է։',solution:'À quelle heure est le vol ?'},
+{direction:'hy-fr',prompt:'Գուցե դեռ կհասցնեմ։',solution:'Peut-être y arriverai-je encore.'},
+{direction:'hy-fr',prompt:'Գիտաժողովը կտևի մինչև երեքշաբթի կամ չորեքշաբթի։',solution:'Le colloque durera jusqu’à mardi ou mercredi.'},
+{direction:'hy-fr',prompt:'Ես հրավիրված եմ Երևան։',solution:'Je suis invité à Erevan.'},
+{direction:'hy-fr',prompt:'Այսօր ի՞նչ օր է։',solution:'Quel jour sommes-nous aujourd’hui ?'}
+]}
 ];
