@@ -566,6 +566,24 @@ export const germanSupplementaryLessons = [
   sourceNotes:[],exercises:[]
  },
  {
+  id:'de-les-22-revision-dialogue',sourceLessonNumber:22,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Bahnhofsauskunft',subtitle:'Demander des renseignements à la gare et trouver son train',
+  sourcePages:{dialogue:[95]},
+  dialogue:[
+   ['','Guten Morgen, um wie viel Uhr fährt der nächste Zug nach Hamburg, bitte?','','Bonjour, à quelle heure part le prochain train pour Hambourg, s’il vous plaît ?'],
+   ['','Ein ICE fährt um dreizehn Uhr zweiunddreißig.','','Un ICE part à treize heures trente-deux.'],
+   ['','Was? In sechs Stunden? So spät?','','Quoi ? Dans six heures ? Si tard ?'],
+   ['','Gibt es keinen Zug heute Morgen?','','Il n’y a pas de train ce matin ?'],
+   ['','Doch, einen Schnellzug, aber der fährt in vier Minuten ab.','','Si, un train express, mais il part dans quatre minutes.'],
+   ['','Prima, den nehme ich.','','Super, je le prends.'],
+   ['','Sagen Sie schnell, welches Gleis?','','Dites-moi vite, quelle voie ?'],
+   ['','Gleis zehn, Sie gehen rechts und dann immer geradeaus!','','Voie dix, vous allez à droite et puis toujours tout droit !'],
+   ['','Vielen Dank! Sie sind sehr nett.','','Merci beaucoup ! Vous êtes très gentil.'],
+   ['','Keine Ursache, aber verpassen Sie nicht den Zug!','','Il n’y a pas de quoi, mais ne manquez pas le train !'],
+   ['','Laufen Sie! Die Zeit vergeht schnell!','','Courez ! Le temps passe vite !']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
   id:'de-les-22',sourceLessonNumber:22,level:'A1',title:'La fête d’anniversaire',sourceTitle:'Das Geburtstagsfest',subtitle:'Parler de la chaleur, de l’âge et organiser une fête',
   sourcePages:{dialogue:[95,97,98],grammar:[95,97,98],exercises:[99,100]},
   dialogue:[
