@@ -1134,4 +1134,35 @@ exercises:[
   {direction:'pt-fr',prompt:'Quero agradecer pelo teu presente.',solution:'Je veux te remercier pour ton cadeau.'}
  ]
 }
+
+,
+{
+ id:'pt-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Expressions du temps, présent irrégulier, participe passé, gérondif et phrase relative',
+ sourcePages:{grammar:[117,118,119,120,121,122]},
+ dialogue:[],
+ sourceNotes:[
+  {number:1,text:'Les expressions temporelles permettent de situer une action dans la journée, la semaine, le mois ou l’année. Elles s’emploient avec des prépositions qui varient selon l’expression : de manhã (« le matin »), à tarde (« l’après-midi »), à noite (« le soir »), ao fim de semana (« le week-end »).'},
+  {number:2,text:'Le présent de l’indicatif comporte plusieurs verbes irréguliers. Il faut notamment mémoriser les formes de ser, estar, ter, ir, fazer, dizer, poder, querer, saber et vir, car elles ne suivent pas toutes les modèles réguliers.'},
+  {number:3,text:'Le participe passé se forme généralement en retirant la terminaison de l’infinitif et en ajoutant -ado pour les verbes en -ar et -ido pour les verbes en -er/-ir. Il s’accorde en genre et en nombre lorsqu’il fonctionne comme adjectif : encomendado/encomendada, oferecido/oferecida.'},
+  {number:4,text:'Le gérondif se forme en supprimant -r de l’infinitif et en ajoutant -ndo : encomendar → encomendando, oferecer → oferecendo. En portugais européen, l’action en cours s’exprime très souvent avec estar a + infinitif.'},
+  {number:5,text:'La phrase relative commence souvent par que, pronom relatif qui peut remplacer le sujet ou le complément d’objet direct : a máquina que faz muito barulho (« la machine qui fait beaucoup de bruit »), os sumos que eu queria levar (« les jus que je voulais prendre »). Onde est un adverbe relatif qui signifie « où » : o lugar onde fica o portão (« l’endroit où se trouve le portail »).'}
+ ],
+ exercises:[]
+},
+{
+ id:'pt-les-28-revision-dialogue',sourceLessonNumber:28,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Faire connaissance avec un nouveau voisin',
+ sourcePages:{dialogue:[121,122]},
+ dialogue:[
+  ['','Sabes quem é aquele vizinho novo ao lado do Ricardo?','','Tu sais qui est ce nouveau voisin à côté de Ricardo ?'],
+  ['','É o neto da Senhora Dona Francisca, mas não sei o nome dele.','','C’est le petit-fils de madame Francisca, mais je ne connais pas son nom.'],
+  ['','Ele é muito bonito!','','Il est très beau !'],
+  ['','Agora está a morar com a avó para estudar cá no Porto.','','Maintenant, il habite chez sa grand-mère pour étudier ici à Porto.'],
+  ['','Ricardo, sabes como se chama o neto da Senhora Dona Francisca?','','Ricardo, sais-tu comment s’appelle le petit-fils de madame Francisca ?'],
+  ['','É o Pedro Almeida. Ele quer ser dentista. Querem conhecê-lo?','','C’est Pedro Almeida. Il veut devenir dentiste. Vous voulez faire sa connaissance ?'],
+  ['','Eu queria, sim. Ele também pode vir correr connosco no parque amanhã.','','Oui, j’aimerais bien. Il peut aussi venir courir avec nous au parc demain.'],
+  ['','OK, vamos saber se ele quer. Parece-me ser muito simpático.','','D’accord, nous allons lui demander s’il veut bien. Il me semble très sympathique.'],
+  ['','E tem uns olhos bem bonitos, de uma cor bastante invulgar!','','Et il a de très beaux yeux, d’une couleur assez inhabituelle !']
+ ],
+ sourceNotes:[],exercises:[]
+}
 ];
