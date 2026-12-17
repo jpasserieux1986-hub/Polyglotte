@@ -700,7 +700,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Անուշը գլխավոր … է։',translation:'Anouch est l’héroïne principale.',solution:'Անուշը գլխավոր հերոսուհին է։'},
 {direction:'fr-hy',prompt:'Այս ողջ խոսակցությունը … է։',translation:'Toute cette conversation est inutile.',solution:'Այս ողջ խոսակցությունը իզուր է։'}
 ]},
-{id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[382]},dialogue:[
+{id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[383]},dialogue:[
 ['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
 ['','Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։','Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd','Oui, j’habite maintenant dans le centre-ville, près de la place de la République.'],
 ['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les magasins, la poste et le marché.'],
@@ -713,14 +713,16 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Քաղաքի կենտրոնում signifie « au centre de la ville » ; -ում marque ici le locatif.'},
 {number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Պատուհանները նայում են դեպի հրապարակ։',solution:'Les fenêtres donnent sur la place.'},
-{direction:'hy-fr',prompt:'Բնակարանս գտնվում է երրորդ հարկում։',solution:'Mon appartement se trouve au troisième étage.'},
-{direction:'hy-fr',prompt:'Փոխադրամիջոցներից օգտվելու կարիք չունեմ։',solution:'Je n’ai pas besoin d’utiliser les transports en commun.'},
-{direction:'hy-fr',prompt:'Ամեն օր գնում եմ աշխատանքի։',solution:'Je vais au travail tous les jours.'},
+{direction:'hy-fr',prompt:'Լուսամուտները նայում են դեպի հրապարակ։',solution:'Les fenêtres donnent sur la place.'},
+{direction:'hy-fr',prompt:'Բնակարանս գտնվում է երկրորդ հարկում։',solution:'Mon logement se trouve au deuxième étage.'},
+{direction:'hy-fr',prompt:'Փոխադրամիջոցներից օգտվելու կարիք ունեմ։',solution:'J’ai besoin d’utiliser les transports en commun.'},
+{direction:'hy-fr',prompt:'Հյուրասենյակս շատ մեծ է։',solution:'Mon salon est très grand.'},
 {direction:'hy-fr',prompt:'Փոստը և շուկան մոտ են։',solution:'La poste et le marché sont proches.'},
 {direction:'fr-hy',prompt:'Նոր … ենք տեղափոխվել։',translation:'Nous avons déménagé dans un nouveau logement.',solution:'Նոր բնակարան ենք տեղափոխվել։'},
 {direction:'fr-hy',prompt:'Բնակվում եմ …։',translation:'J’habite dans le centre-ville.',solution:'Բնակվում եմ քաղաքի կենտրոնում։'},
-{direction:'fr-hy',prompt:'Ամեն բան մոտ է …։',translation:'Tout est proche de là-bas.',solution:'Ամեն բան մոտ է այնտեղից։'}
+{direction:'fr-hy',prompt:'Ամեն բան մոտ է …։',translation:'Tout est proche de là-bas.',solution:'Ամեն բան մոտ է այնտեղից։'},
+{direction:'fr-hy',prompt:'Ես ամեն օր … եմ գնում։',translation:'Je vais tous les jours au travail.',solution:'Ես ամեն օր աշխատանքի եմ գնում։'},
+{direction:'fr-hy',prompt:'Մեր բնակարանը … է։',translation:'Notre logement est petit.',solution:'Մեր բնակարանը փոքր է։'}
 ]},
 {id:'hy-les-38',sourceLessonNumber:38,level:'A1',title:'Mes chaussures me font mal',sourceTitle:'Կոշիկներս ցավեցնում են',subtitle:'Demander son chemin dans un magasin et choisir des chaussures',sourcePages:{dialogue:[397,398,399],grammar:[397,398,399],exercises:[399]},dialogue:[
 ['','Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։','Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine','Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?'],
