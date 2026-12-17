@@ -1229,4 +1229,76 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Μπορώ να … … … …;',translation:'Je peux te confier les enfants pour un moment ?',solution:'Μπορώ να σου αφήσω τα παιδιά για λίγο;'}
   ]
  }
+
+,
+ {
+  id:'el-les-45',sourceLessonNumber:45,level:'A1',title:'Les études',sourceTitle:'Οι σπουδές',subtitle:'Parler de ses études, de ses examens et de son logement',
+  sourcePages:{dialogue:[165,166,167,168],grammar:[165,166,167,168],exercises:[167,168]},
+  dialogue:[
+   ['','Είστε φοιτητές κι εσείς;','Íste fitités ki esís?','Vous êtes étudiants vous aussi ?'],
+   ['','Ναι, στο ίδιο πανεπιστήμιο, αλλά σε διαφορετικές σχολές.','Ne, sto ídhio panepistímio, allá se dhi aforetikés scholés.','Oui, dans la même université, mais dans des facultés différentes.'],
+   ['','Εγώ σπουδάζω βιολογία στο Πανεπιστήμιο Πατρών','Egó spoudházo viología sto Panepistímio Patrón','Moi, j’étudie la biologie à l’Université de Patras'],
+   ['','και η Λίτσα σπουδάζει διαχείριση πολιτισμικού περιβάλλοντος.','ke i Lítsa spoudházi dhi achírisi politismikoú perivállontos.','et Litsa étudie la gestion de l’environnement culturel.'],
+   ['','Μπράβο σας! Και πήρατε καλούς βαθμούς στις εξετάσεις;','Brávo sas! Ke pírate kaloús vathmoús stis exetásis?','Bravo ! Et vous avez eu de bonnes notes aux examens ?'],
+   ['','Ναι, ευτυχώς, η Λίτσα πήρε υποτροφία για να σπουδάσει ιστορία και αρχαιολογία στην Αθήνα.','Ne, eftichós, i Lítsa píre ipotrofía ya na spoudhásei istoría ke archaiología stin Athína.','Oui, heureusement, Litsa a reçu une bourse pour étudier l’histoire et l’archéologie à Athènes.'],
+   ['','Ετοιμάζω τώρα τη διδακτορική μου διατριβή.','Etimázo tóra ti dhidhaktorikí mou dhiatriví.','Je prépare maintenant ma thèse de doctorat.'],
+   ['','Συγχαρητήρια! Δηλαδή, είστε και οι δύο από την Πάτρα αλλά εσύ θα μείνεις στην Αθήνα.','Sincharitíria! Dhiladhí, íste ke i dhío apó tin Pátra allá esí tha mínis stin Athína.','Félicitations ! Donc, vous êtes tous les deux de Patras, mais toi, tu vas rester à Athènes.'],
+   ['','Μήπως θα μείνεις σε φοιτητική εστία;','Mípos tha mínis se fititikí estía?','Tu habiteras peut-être dans une résidence universitaire ?'],
+   ['','Όχι, θα μείνω στη θεία μου για κάποιο χρονικό διάστημα.','Óchi, tha míno sti thía mou ya ká pio chronikó dhiástima.','Non, j’habiterai chez ma tante pendant un certain temps.'],
+   ['','Καλή επιτυχία!','Kalí epitichía!','Bonne chance !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Ο φοιτητής signifie « l’étudiant » ; η φοιτήτρια est la forme féminine. Φοιτώ signifie « suivre des études » et peut se construire avec le nom d’un établissement.'},
+   {number:2,text:'Η σχολή désigne une faculté ou une école supérieure ; το σχολείο désigne une école primaire ou secondaire.'},
+   {number:3,text:'Πανεπιστήμιο Πατρών signifie « Université de Patras ». Πατρών est le génitif pluriel de Πάτρα, employé dans le nom officiel de l’université.'},
+   {number:4,text:'Διαχείριση signifie « gestion ». Το περιβάλλον signifie « l’environnement » ; πολιτισμικός, πολιτισμική, πολιτισμικό signifie « culturel ».'},
+   {number:5,text:'Ο βαθμός signifie « la note, le résultat ». Υποτροφία signifie « bourse d’études » ; πήρε est l’aoriste de παίρνω (« recevoir, prendre »).'},
+   {number:6,text:'Για να suivi du subjonctif exprime le but : για να σπουδάσει (« afin d’étudier »).'},
+   {number:7,text:'Η διατριβή signifie « la thèse ». Διδακτορική διατριβή signifie « thèse de doctorat ». Ετοιμάζω signifie « préparer ».'},
+   {number:8,text:'Η φοιτητική εστία signifie « résidence universitaire ». Χρονικό διάστημα signifie « période, laps de temps ». Καλή επιτυχία est une formule pour souhaiter bonne chance.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Για πες μου, τι σπουδάζεις;',solution:'Dis-moi, qu’est-ce que tu étudies ?'},
+   {direction:'el-fr',prompt:'Σπουδάζω αρχαιολογία στο Πανεπιστήμιο Αθηνών.',solution:'J’étudie l’archéologie à l’Université d’Athènes.'},
+   {direction:'el-fr',prompt:'Ξέρω κάποιον που δουλεύει στο τμήμα αρχαιολογίας.',solution:'Je connais quelqu’un qui travaille au département d’archéologie.'},
+   {direction:'el-fr',prompt:'Εγώ μένω τώρα στην Αθήνα.',solution:'Moi, j’habite maintenant à Athènes.'},
+   {direction:'el-fr',prompt:'Πρέπει να πάρω καλούς βαθμούς.',solution:'Je dois obtenir de bonnes notes.'},
+   {direction:'fr-el',prompt:'Πρέπει να …, αλλά είναι δύσκολα.',translation:'Je dois étudier, c’est difficile.',solution:'Πρέπει να σπουδάσω, αλλά είναι δύσκολα.'},
+   {direction:'fr-el',prompt:'Πότε … τη διατριβή σου;',translation:'Quand vas-tu terminer ta thèse ?',solution:'Πότε θα τελειώσεις τη διατριβή σου;'},
+   {direction:'fr-el',prompt:'Καλά που … καλούς βαθμούς στις εξετάσεις.',translation:'C’est bien que tu aies eu de bonnes notes aux examens.',solution:'Καλά που πήρες καλούς βαθμούς στις εξετάσεις.'},
+   {direction:'fr-el',prompt:'Οι γονείς μου … στο τμήμα.',translation:'Mes parents travaillent dans le département.',solution:'Οι γονείς μου δουλεύουν στο τμήμα.'},
+   {direction:'fr-el',prompt:'Ο παππούς … σ’ ένα παλιό σπίτι.',translation:'Le grand-père habite dans une ancienne maison.',solution:'Ο παππούς μένει σ’ ένα παλιό σπίτι.'}
+  ]
+ },
+ {
+  id:'el-les-46',sourceLessonNumber:46,level:'A1',title:'Les étudiants et les réseaux sociaux',sourceTitle:'Οι φοιτητές και τα κοινωνικά δίκτυα',subtitle:'Parler des études à l’étranger et de la colocation',
+  sourcePages:{dialogue:[169,170,171,172],grammar:[169,170,171,172],exercises:[171,172]},
+  dialogue:[
+   ['','Ο Νίκος σπουδάζει Νομικά στην Αθήνα αλλά του χρόνου θα σπουδάσει στο εξωτερικό.','O Níkos spoudházi Nomiká stin Athína allá tou chrónou tha spoudhásei sto exoterikó.','Nikos étudie le droit à Athènes, mais l’année prochaine il étudiera à l’étranger.'],
+   ['','Συμμετέχει στο πρόγραμμα ανταλλαγής φοιτητών Εράσμους και θα πάει στη Λυών.','Simmetéchi sto prógramma andallaghís fititón Érasmous ke tha pái sti Lión.','Il participe au programme d’échange Erasmus et ira à Lyon.'],
+   ['','Εκεί θα συγκατοικήσει με τον ξάδελφό του, που σπουδάζει ήδη στη Λυών εδώ και δύο χρόνια.','Ekí tha singatik ísi me ton xádhel fó tou, pou spoudházi ídhi sti Lión edhó ke dhío chrónia.','Là, il habitera en colocation avec son cousin, qui étudie déjà à Lyon depuis deux ans.'],
+   ['','Αφού δεν έχουν πολλά λεφτά, μερικοί φοιτητές μοιράζονται ένα διαμέρισμα κατά τη διάρκεια των σπουδών τους.','Afoú dhen échoun pollá leftá, merikí fitités mirázonde éna dhiamérisma katá ti dhiárkia ton spoudhón tous.','Puisqu’ils n’ont pas beaucoup d’argent, certains étudiants partagent un appartement pendant leurs études.'],
+   ['','Έτσι λοιπόν, ο καθένας έχει το δικό του δωμάτιο, αλλά η κουζίνα και το μπάνιο είναι κοινά.','Étsi lipón, o kathénas échi to dhikó tou dhomátio, allá i kouzína ke to bánio íne kiná.','Ainsi, chacun a sa propre chambre, mais la cuisine et la salle de bains sont communes.'],
+   ['','Ευτυχώς, ο ξάδελφος έχει πρόσβαση στο διαδίκτυο','Eftichós, o xádhelfos échi prós vasi sto dhiadh íktio','Heureusement, le cousin a accès à Internet'],
+   ['','και δημοσιεύει στο Facebook φωτογραφίες από το διαμέρισμα, από τους φίλους του και από τη φοιτητική του ζωή.','ke dhimosiévi sto Facebook fotografías apó to dhiamérisma, apó tous fí lous tou ke apó ti fititikí tou zoí.','et publie sur Facebook des photos de l’appartement, de ses amis et de sa vie d’étudiant.'],
+   ['','Πώς θα μπορούσαν άραγε να ζήσουν οι σημερινοί φοιτητές χωρίς Ίντερνετ;','Pós tha boroúsan árage na zísoun i simerini fitités chorís Ínternet?','Comment les étudiants d’aujourd’hui pourraient-ils vivre sans Internet ?']
+  ],
+  sourceNotes:[
+   {number:1,text:'Τα Νομικά désigne les études de droit. Το νομικό προέρχεται από l’adjectif νομικός (« juridique ») employé au neutre pluriel pour désigner la matière.'},
+   {number:2,text:'Του χρόνου signifie « l’année prochaine » ; πέρυσι signifie « l’année dernière ». Χρόνος signifie « temps » ou « année ».'},
+   {number:3,text:'Συγκατοικώ signifie « habiter avec quelqu’un, vivre en colocation ». Le mot est composé de συν- (« avec ») et κατοικώ (« habiter »).'},
+   {number:4,text:'Κατά τη διάρκεια signifie « pendant, au cours de ». Διάρκεια signifie « durée ».'},
+   {number:5,text:'Ο καθένας signifie « chacun ». Το δικό του (« le sien, son propre ») est un adjectif possessif renforcé ; δικός, δική, δικό s’accorde avec le nom possédé.'},
+   {number:6,text:'Πρόσβαση signifie « accès » ; το διαδίκτυο signifie « Internet ». Δημοσιεύω signifie « publier ».'},
+   {number:7,text:'Θα μπορούσαν est une forme de θα + imparfait de μπορώ, utilisée ici pour exprimer une possibilité hypothétique (« pourraient »).'},
+   {number:8,text:'Σημερινοί, σημερινές, σημερινά signifie « d’aujourd’hui, actuels ». Χωρίς signifie « sans » et est suivi de l’accusatif.'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Μοιράζονται ένα δωμάτιο στη φοιτητική εστία.',solution:'Ils partagent une chambre dans la résidence universitaire.'},
+   {direction:'el-fr',prompt:'Ένας χρόνος διαρκεί δώδεκα μήνες.',solution:'Une année dure douze mois.'},
+   {direction:'el-fr',prompt:'Παρακαλώ, να μας συστήσετε μέσα σε δύο μέρες.',solution:'S’il vous plaît, présentez-nous dans deux jours.'},
+   {direction:'el-fr',prompt:'Σήμερα το βράδυ η νύχτα είναι σκοτεινή, χωρίς άστρα.',solution:'Ce soir, la nuit est sombre, sans étoiles.'},
+   {direction:'el-fr',prompt:'Κάθε χρόνο δημοσιεύει μερικά βιβλία.',solution:'Chaque année, il publie quelques livres.'}
+  ]
+ }
 ];
