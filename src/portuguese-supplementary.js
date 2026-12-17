@@ -1537,4 +1537,58 @@ exercises:[
   {direction:'pt-fr',prompt:'Qual é o teu alojamento local preferido?',solution:'Quel est ton hébergement local préféré ?'}
  ]
 }
+
+,
+{
+ id:'pt-les-48',sourceLessonNumber:48,level:'A1',title:'L’âge ne pardonne pas',sourceTitle:'A idade não perdoa',subtitle:'Parler de l’âge et de la santé',
+ sourcePages:{dialogue:[203,204,205],grammar:[205],exercises:[205]},
+ dialogue:[
+  ['','Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito… Tenho dores de cabeça e estou a perder a memória.','','Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine… J’ai mal à la tête et je perds la mémoire.'],
+  ['','Tudo isso é normal, é da idade…','','Tout cela est normal, c’est l’âge…'],
+  ['','Pois é, quando eu era jovem, aos trinta anos, tinha muita saúde.','','C’est vrai, quand j’étais jeune, à trente ans, j’étais en très bonne santé.'],
+  ['','Logo que cheguei à casa dos 50 anos, comecei a ter dores nas costas.','','Dès que j’ai atteint la cinquantaine, j’ai commencé à avoir mal au dos.'],
+  ['','Ao chegar aos 40 (quarenta), já tinha feito 40?','','En arrivant à quarante ans, tu avais déjà eu quarante ans ?'],
+  ['','Não te queixes, enquanto não tens razões para isso.','','Ne te plains pas tant que tu n’as pas de raisons de le faire.'],
+  ['','Mas estou cada vez menos saudável!','','Mais je suis de moins en moins en bonne santé !'],
+  ['','Depois de fazer 50 (cinquenta) anos, sinto-me mais doente e um verdadeiro idoso.','','Depuis que j’ai eu cinquante ans, je me sens plus malade et vraiment vieux.'],
+  ['','Tu tens uma saúde normal para a tua idade.','','Tu as une santé normale pour ton âge.'],
+  ['','Não estás um idoso, o que estás é um exagerado e um verdadeiro queixoso!','','Tu n’es pas un vieillard, tu es simplement un exagéré et un véritable râleur !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Cheio de + nom signifie « plein de » : cheio de dores (« plein de douleurs »).'},
+  {number:2,text:'Cada vez mais/menos exprime une évolution progressive : cada vez menos saudável (« de moins en moins en bonne santé »).'},
+  {number:3,text:'Queixar-se signifie « se plaindre ». Queixoso est un adjectif qui désigne une personne qui se plaint souvent (« râleur »).'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'Elas têm muitas dores de cabeça.',solution:'Elles ont souvent mal à la tête.'},
+  {direction:'pt-fr',prompt:'Quando eu tinha 40 anos, comecei a ter dores nas pernas.',solution:'Quand j’avais 40 ans, j’ai commencé à avoir mal aux jambes.'},
+  {direction:'pt-fr',prompt:'Ele está cada vez mais queixoso.',solution:'Il se plaint de plus en plus.'},
+  {direction:'pt-fr',prompt:'O teu tio tem problemas de memória pouco a pouco.',solution:'Ton oncle a des problèmes de mémoire petit à petit.'},
+  {direction:'pt-fr',prompt:'Ele dorme muito pouco por causa das insónias.',solution:'Il dort très peu à cause de ses insomnies.'}
+ ]
+},
+{
+ id:'pt-les-50',sourceLessonNumber:50,level:'A1',title:'Routinier et fatigant',sourceTitle:'Rotineiro e cansativo',subtitle:'Parler de la routine quotidienne et du besoin de changer d’air',
+ sourcePages:{dialogue:[215,216,217],grammar:[217],exercises:[217]},
+ dialogue:[
+  ['','Olá, Fernando! Como estás?','','Salut, Fernando ! Comment vas-tu ?'],
+  ['','Mais ou menos.','','Comme ci, comme ça.'],
+  ['','Mais ou menos? Então porquê?','','Comme ci, comme ça ? Alors, pourquoi ?'],
+  ['','Olha, ando extremamente cansado com a rotina diária. Todos os dias saio de casa às 8 (oito) da manhã e só regresso às 8 da noite.','','Écoute, je suis extrêmement fatigué par la routine quotidienne. Tous les jours, je pars de chez moi à huit heures du matin et je ne rentre qu’à huit heures du soir.'],
+  ['','Acho o meu trabalho aborrecido. Não tenho vontade de fazer nada. Resumindo, é tudo cansativo e rotineiro!','','Je trouve mon travail ennuyeux. Je n’ai envie de rien faire. En résumé, tout est fatigant et routinier !'],
+  ['','Ui! Provavelmente estás a precisar de férias para descansar!','','Ouh là ! Tu as probablement besoin de vacances pour te reposer !'],
+  ['','Sobretudo preciso de quebrar a rotina.','','J’ai surtout besoin de casser la routine.'],
+  ['','Se queres quebrar a rotina, troca a cidade pelo campo durante um fim de semana prolongado e vais ver como voltas melhor!','','Si tu veux casser la routine, échange la ville contre la campagne pendant un long week-end et tu verras comme tu reviendras en meilleure forme !'],
+  ['','Talvez tenhas razão. Vou tentar reservar um alojamento local no campo e mudar de ares durante um fim de semana.','','Tu as peut-être raison. Je vais essayer de réserver un hébergement à la campagne et de changer d’air pendant un week-end.'],
+  ['','Faz isso e já verás resultados.','','Fais cela et tu verras les résultats.'],
+  ['','E contigo? Tudo bem? Nem te perguntei…','','Et toi ? Tout va bien ? Je ne t’ai même pas demandé…'],
+  ['','Eu estou ótima! Mudei de emprego, para uma empresa belga, e a minha nova vida é tudo menos rotina!','','Moi, je vais très bien ! J’ai changé de travail, pour une entreprise belge, et ma nouvelle vie est tout sauf routinière !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Mais ou menos signifie « plus ou moins », « comme ci, comme ça ». Tudo menos… signifie « tout sauf… » : a minha vida é tudo menos rotina (« ma vie est tout sauf une routine »).'},
+  {number:2,text:'Quebrar a rotina signifie « casser la routine » ; mudar de ares signifie « changer d’air ». Trocar uma coisa por outra signifie « échanger une chose contre une autre ».'},
+  {number:3,text:'Provavelmente est un adverbe signifiant « probablement ». Estar a precisar de + nom/infinitif exprime un besoin : estás a precisar de férias (« tu as besoin de vacances »).'}
+ ],
+ exercises:[]
+}
 ];
