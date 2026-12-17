@@ -88,7 +88,7 @@ export const armenianSupplementaryLessons = [
     [
       "",
       "Աղբյուրի ջուր խմենք։",
-      "Aghpiouri djour Kheménq",
+      "Aghpiouri djour kheménq",
       "Buvons de l’eau de source."
     ]
   ],
