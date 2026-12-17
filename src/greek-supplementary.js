@@ -643,4 +643,21 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Η σαλάτα είναι … .',translation:'La salade est prête.',solution:'Η σαλάτα είναι έτοιμη.'}
   ]
  }
+
+,
+ {
+  id:'el-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Noms, pronoms, nombres, adverbes et aspects verbaux',
+  sourcePages:{grammar:[93,94,95,96]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Certains noms neutres ont des terminaisons particulières, notamment -μα, -ως et -ας. Leur génitif singulier et leur pluriel suivent des modèles spécifiques : το μάθημα, του μαθήματος, τα μαθήματα ; το φως, του φωτός, τα φώτα.'},
+   {number:2,text:'Η πόλη (« la ville ») est un nom féminin à déclinaison particulière. Au pluriel, on dit οι πόλεις au nominatif, τις πόλεις à l’accusatif et των πόλεων au génitif.'},
+   {number:3,text:'L’accusatif ne sert pas uniquement au complément d’objet direct : il peut aussi indiquer une durée ou un moment : την ημέρα (« pendant la journée »), το βράδυ (« le soir »), αυτή τη φορά (« cette fois-ci »).'},
+   {number:4,text:'Les pronoms indéfinis κανένας, καμία, κανένα (« personne, aucun ») et κάποιος, κάποια, κάποιο (« quelqu’un, quelque ») se déclinent selon le genre, le nombre et le cas. Κανένας est souvent employé dans les phrases négatives.'},
+   {number:5,text:'Les nombres cardinaux de 1 à 10 : ένας, δύο, τρία, τέσσερα, πέντε, έξι, επτά, οκτώ, εννέα, δέκα. Ένας, μία, ένα varie selon le genre ; τρεις/τρία et τέσσερις/τέσσερα distinguent masculin-féminin et neutre.'},
+   {number:6,text:'Les adverbes interrogatifs et temporels : πού (« où ? »), πώς (« comment ? »), τώρα (« maintenant »), χτες (« hier »), αύριο (« demain »), μετά (« après »). Plusieurs adverbes sont formés à partir d’adjectifs neutres.'},
+   {number:7,text:'Les verbes grecs possèdent un thème de présent et un thème d’aoriste. Le thème du présent exprime notamment une action continue ou répétée ; le thème de l’aoriste présente l’action globalement ou comme ponctuelle.'},
+   {number:8,text:'Le futur se forme avec θα et le thème verbal choisi selon l’aspect. Le subjonctif se construit avec να. Il faut donc distinguer les formes du présent et de l’aoriste pour employer correctement le futur et le subjonctif.'}
+  ],
+  exercises:[]
+ }
 ];
