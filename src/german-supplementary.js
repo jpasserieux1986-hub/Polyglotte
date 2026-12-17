@@ -1562,4 +1562,79 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… … … ist … … im Supermarkt.',translation:'Le propriétaire du véhicule est probablement au supermarché.',solution:'Der Besitzer des Fahrzeugs ist wahrscheinlich im Supermarkt.'}
   ]
  }
+
+,
+ {
+  id:'de-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Wiederholung – Révision',subtitle:'Le génitif, les participes passés, le prétérit et les prépositions de lieu',
+  sourcePages:{grammar:[233,234,235,236,237,238]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Le génitif exprime notamment la possession. Au masculin et au neutre, l’article devient des et le nom prend généralement -s ou -es : der Wagen → des Wagens, das Haus → des Hauses. Au féminin et au pluriel, l’article devient der : die Frau → der Frau, die Kinder → der Kinder.'},
+   {number:2,text:'Au génitif, les noms masculins et neutres monosyllabiques prennent souvent -es ; les noms plus longs prennent généralement -s. Certains noms terminés par -d, -t, -sch, -st ou -z prennent -es pour faciliter la prononciation.'},
+   {number:3,text:'Le participe passé des verbes réguliers se forme avec ge- + radical + -t : machen → gemacht, kaufen → gekauft. Pour les verbes dont le radical se termine par -t ou -d, on ajoute souvent -et : arbeiten → gearbeitet.'},
+   {number:4,text:'Les verbes à particule séparable placent ge entre la particule et le radical : anmachen → angemacht, zurückkommen → zurückgekommen. Les verbes à particule inséparable ne prennent pas ge- : erlauben → erlaubt, verbieten → verboten. Les verbes terminés par -ieren ne prennent pas non plus ge- : studieren → studiert.'},
+   {number:5,text:'Le prétérit de sein et haben est très fréquent : sein → ich war, du warst, er/sie/es war, wir waren, ihr wart, sie waren ; haben → ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie hatten.'},
+   {number:6,text:'Les prépositions de lieu peuvent être suivies du datif pour une position (Wo?) ou de l’accusatif pour une destination (Wohin?) : Ich wohne in Deutschland (« J’habite en Allemagne »), Ich fahre nach Deutschland (« Je vais en Allemagne »). Les prépositions mixtes comme in, an, auf, unter, neben, vor, hinter et zwischen suivent cette distinction.'},
+   {number:7,text:'L’adjectif démonstratif dieser, diese, dieses (« ce, cette ») se décline comme l’article défini et peut remplacer un nom : Ich habe diesen Mann noch nicht gesehen (« Je n’ai pas encore vu cet homme »).'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-49-revision-dialogue',sourceLessonNumber:49,level:'A1',title:'Dialogue de révision',sourceTitle:'Gesagt ist gesagt',subtitle:'Parler d’un coffre-fort et résister à une mauvaise idée',
+  sourcePages:{dialogue:[239,240]},dialogue:[
+   ['','Du bist sicher, dass der Besitzer des Hauses da ist?','','Tu es sûr que le propriétaire de la maison est là ?'],
+   ['','Ganz sicher, der verbringt seine Ferien im Juni in den Bergen.','','Tout à fait sûr, il passe ses vacances en juin à la montagne.'],
+   ['','Ich weiß nicht. Wie viel, sagst du, liegt im Geldschrank?','','Je ne sais pas. Combien, dis-tu, y a-t-il dans le coffre-fort ?'],
+   ['','Jedes Jahr um diese Zeit ist der Geldschrank oben voll.','','Chaque année à cette époque, le coffre-fort est plein en haut.'],
+   ['','Er ist gerade aus Südamerika zurückgekommen','','Il vient de rentrer d’Amérique du Sud'],
+   ['','und hat einen Koffer voll Geld mitgebracht.','','et il a ramené une valise pleine d’argent.'],
+   ['','Und wo steht der Geldschrank?','','Et où se trouve le coffre-fort ?'],
+   ['','Auf dem Klo, gleich neben der Tür.','','Aux toilettes, juste à côté de la porte.'],
+   ['','Um Gottes willen! Warum hat er ihn dort hingestellt?','','Mon Dieu ! Pourquoi l’a-t-il installé là ?'],
+   ['','Er glaubt sicher, niemand sucht ihn dort.','','Il croit certainement que personne ne le cherche là-bas.'],
+   ['','Ich schwöre dir, es ist wirklich nicht schwer.','','Je te jure, ce n’est vraiment pas difficile.'],
+   ['','Ach nein, lass mal, ich will nicht wieder anfangen.','','Ah non, laisse tomber, je ne veux pas recommencer.'],
+   ['','Mensch, nur noch dieses Mal: einmal ist kein Mal!','','Écoute, juste cette fois-ci : une fois n’est pas coutume !'],
+   ['','Nein, tut mir Leid, ich kann wirklich nicht.','','Non, je suis désolé, je ne peux vraiment pas.'],
+   ['','Wir haben eine herrliche Zeit zusammen verbracht.','','Nous avons passé un merveilleux moment ensemble.'],
+   ['','Aber ich habe der Mutter meiner Kinder versprochen, ich fange nicht wieder an.','','Mais j’ai promis à la mère de mes enfants que je ne recommencerais pas.']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'de-les-50',sourceLessonNumber:50,level:'A1',title:'Annonces pour appartements de vacances',sourceTitle:'Anzeigen für Ferienwohnungen',subtitle:'Lire une annonce immobilière et décrire un logement',
+  sourcePages:{dialogue:[241,242,243,244,245,246],grammar:[241,242,243,244],exercises:[243,244,245,246]},
+  dialogue:[
+   ['','Hör mal, wie findest du das?','','Écoute, comment trouves-tu cela ?'],
+   ['','Wunderschöne Luxus-Ferienwohnung in Spanien zu vermieten.','','Magnifique appartement de vacances de luxe à louer en Espagne.'],
+   ['','Herrlich an der Küste gelegen.','','Merveilleusement situé près de la côte.'],
+   ['','Sonniges, großes Wohnzimmer, zwei Schlafzimmer, helle Küche und Bad.','','Grand salon ensoleillé, deux chambres, cuisine claire et salle de bains.'],
+   ['','Großer Balkon (Südseite) mit schöner Aussicht auf das Meer.','','Grand balcon (côté sud) avec une belle vue sur la mer.'],
+   ['','Sie brauchen kein Spanisch.','','Vous n’avez pas besoin de parler espagnol.'],
+   ['','Die Spanier sprechen sehr gut Deutsch.','','Les Espagnols parlent très bien allemand.'],
+   ['','Es gibt sogar einen deutschen Zahnarzt und Frisör.','','Il y a même un dentiste et un coiffeur allemands.'],
+   ['','Das klingt gut, aber sie sagen nicht, wie viel die Wohnung kostet.','','Ça a l’air bien, mais ils ne disent pas combien coûte l’appartement.'],
+   ['','Außerdem möchte ich nach Spanien, um Spanisch zu lernen …','','En plus, je voudrais aller en Espagne pour apprendre l’espagnol…']
+  ],
+  sourceNotes:[
+   {number:1,text:'Die Anzeige signifie « l’annonce ». Le pluriel est die Anzeigen.'},
+   {number:2,text:'Gelegen est le participe passé de liegen (« être situé, se trouver ») et s’emploie ici comme adjectif : an der Küste gelegen (« situé près de la côte »).'},
+   {number:3,text:'L’adjectif épithète se décline selon le genre, le nombre et le cas. Dans Wunderschöne Luxus-Ferienwohnung, l’adjectif porte la terminaison -e parce qu’il accompagne un nom féminin au nominatif sans article.'},
+   {number:4,text:'Zu vermieten signifie « à louer ». Vermieten (« louer à quelqu’un ») est différent de mieten (« louer pour soi »).'},
+   {number:5,text:'Der Spanier désigne un Espagnol ; die Spanier les Espagnols ; Spanisch est la langue espagnole, tandis que spanisch est l’adjectif (« espagnol »). De même, Deutsch est la langue allemande et deutsch l’adjectif.'},
+   {number:6,text:'Nach s’emploie devant les noms de pays sans article pour indiquer la destination : nach Spanien (« en Espagne, vers l’Espagne »).'},
+   {number:7,text:'Um … zu + infinitif exprime le but : Ich möchte nach Spanien, um Spanisch zu lernen (« Je voudrais aller en Espagne pour apprendre l’espagnol »). L’infinitif précédé de zu se place à la fin.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Meine Wohnung hat ein großes Wohnzimmer.',solution:'Mon appartement a un grand salon.'},
+   {direction:'de-fr',prompt:'Er geht nach Südamerika, um Spanisch zu lernen.',solution:'Il va en Amérique du Sud pour apprendre l’espagnol.'},
+   {direction:'de-fr',prompt:'Zu vermieten: ein großes Haus am Meer mit vier Schlafzimmern.',solution:'À louer : une grande maison au bord de la mer avec quatre chambres.'},
+   {direction:'de-fr',prompt:'Unser Zahnarzt wohnt jetzt in Spanien.',solution:'Notre dentiste habite maintenant en Espagne.'},
+   {direction:'de-fr',prompt:'Er hat ein Haus mit herrlicher Aussicht auf das Meer gekauft.',solution:'Il a acheté une maison avec une vue magnifique sur la mer.'},
+   {direction:'fr-de',prompt:'Wie viele Zimmer hat … Wohnung? — Ein … Wohnzimmer und fünf … .',translation:'Combien de pièces a leur appartement ? — Un grand salon et cinq chambres.',solution:'Wie viele Zimmer hat ihre Wohnung? — Ein großes Wohnzimmer und fünf Schlafzimmer.'},
+   {direction:'fr-de',prompt:'Und außerdem haben sie … … Balkon mit … … .',translation:'Et en plus, ils ont un grand balcon avec une belle vue.',solution:'Und außerdem haben sie einen großen Balkon mit einer schönen Aussicht.'},
+   {direction:'fr-de',prompt:'Das Haus … an der Küste … und … nicht viel.',translation:'La maison est située près de la côte et elle ne coûte pas beaucoup.',solution:'Das Haus ist an der Küste gelegen und kostet nicht viel.'},
+   {direction:'fr-de',prompt:'Wir vermieten … … im Mai und … .',translation:'Nous louons notre appartement de luxe en Espagne en mai et juin.',solution:'Wir vermieten unsere Luxuswohnung in Spanien im Mai und Juni.'},
+   {direction:'fr-de',prompt:'Ich brauche …, … in Spanien eine Reise … .',translation:'J’ai besoin de l’espagnol pour faire un voyage en Espagne.',solution:'Ich brauche Spanisch, um in Spanien eine Reise zu machen.'}
+  ]
+ }
 ];
