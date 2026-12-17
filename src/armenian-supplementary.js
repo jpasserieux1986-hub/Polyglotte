@@ -609,4 +609,48 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
 {number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'}
 ],exercises:[]}
+
+,
+{id:'hy-les-34',sourceLessonNumber:34,level:'A1',title:'Dans le jardin zoologique',sourceTitle:'Կենդանաբանական այգում',subtitle:'Parler des animaux au zoo',sourcePages:{dialogue:[383,384,385],grammar:[383,384,385],exercises:[385]},dialogue:[
+['','Մայրի՛կ, մայրի՛կ, ինչ է այս երկարավիզ կենդանու անունը։','Maïrik, maïrik, intch é aïs yérkaraviz kéntanou anoune','Maman, maman, comment s’appelle cet animal au long cou ?'],
+['','Իսկ այս մեծ կնճիթովը փիղը չէ՞։','Isk aïs métz kentchitovë pighe tché','Et celui-ci, avec sa grande trompe, n’est-ce pas l’éléphant ?'],
+['','Այո, տղաս, դա փիղն է, իսկ երկարավիզ կենդանու անունը ընձուղտ է, բայց այդ բոլորը դու արդեն սովորել ես դպրոցում։','Ayo, tdeghas, da pighn é, isk yérkaraviz kéntanou anoune endzoukht é, baïts aïd bolore dou artén sovorél és dépbrotsoum','Oui, mon garçon, c’est l’éléphant ; quant à l’animal au long cou, c’est la girafe. Mais tu as déjà appris tout cela à l’école.'],
+['','Կապիկներին էլ եմ ուզում տեսնել, իսկ որտե՞ղ են կոկորդիլոսները, առյուծները, աղվեսները և արջերը։','Kapiknérin él ém ouzoum tdésnél, isk vortdégh én kokordilosnére, arrioutznére, aghvésnére yév artchére','Je veux aussi voir les singes, mais où sont les crocodiles, les lions, les renards et les ours ?'],
+['','Համբերի՛ր և կողքիցս մի հեռացիր, սրանք վտանգավոր կենդանիներ են։','Ham péri yév koghkits mi hératsir, seranq vdanqavor kéntaninér én','Patiente et ne t’éloigne pas de moi, ce sont des animaux dangereux.'],
+['','Տես, այստեղ վագրերի վանդակն է, իսկ նրա կողքին՝ գայլերինը։','Tés, aïstégh vagréri vandakn é, isk nera koghqin gaïlérine','Regarde, ici c’est la cage des tigres et, à côté, celle des loups.'],
+['','Մայրի՛կ, մայրի՛կ, նայիր այս վագրը որքան նման է մեր կատվին։','Maïrik, maïrik, naïir aïs vagre vorqan neman é mér katdvin','Maman, maman, regarde comme ce tigre ressemble à notre chat !'],
+['','Օ՜, լավ է հիշեցրիր, արդեն մեր կատվին ու շանը կերակրելու ժամանակն է, պետք է շուտ տուն վերադառնանք։','Oh, lav é hichétsrir, artén mér katdvin yév chane kerakrelou jamanakn é, pbétdq é choutd tdoun véradarrnanq','Ah, tu fais bien de me le rappeler, il est déjà l’heure de nourrir notre chat et notre chien ; il faut vite rentrer.']
+],sourceNotes:[
+{number:1,text:'Երկարավիզ est un composé signifiant « au long cou ». Ընձուղտ signifie « girafe » ; փիղ՝ « éléphant ».'},
+{number:2,text:'Le suffixe -ավոր (-avor) permet de former des adjectifs : վտանգավոր (« dangereux »).'},
+{number:3,text:'L’impératif sert à donner des consignes : համբերի՛ր (« patiente »), մի հեռացիր (« ne t’éloigne pas »), նայիր (« regarde »).'},
+{number:4,text:'Կերակրել signifie « nourrir ». Ժամանակն է (« c’est le moment / il est l’heure de ») est suivi d’un infinitif.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Պետք է շուտ տուն վերադառնանք։',solution:'Il faut vite rentrer à la maison.'},
+{direction:'hy-fr',prompt:'Արդեն շան կերակրելու ժամանակն է։',solution:'Il est déjà l’heure de nourrir le chien.'},
+{direction:'hy-fr',prompt:'Վագրերը և գայլերը վտանգավոր կենդանիներ են։',solution:'Les tigres et les loups sont des animaux dangereux.'},
+{direction:'hy-fr',prompt:'Որտե՞ղ են աղվեսները։',solution:'Où sont les renards ?'},
+{direction:'hy-fr',prompt:'Տես, սա փիղն է։',solution:'Regarde, c’est l’éléphant.'}
+]},
+{id:'hy-les-37',sourceLessonNumber:37,level:'A1',title:'Je préparerai le repas',sourceTitle:'Ճաշը ես կպատրաստեմ',subtitle:'Partager les tâches à la maison et préparer le dîner',sourcePages:{dialogue:[393,394,395],grammar:[393,394,395],exercises:[395]},dialogue:[
+['','Աննա, եթե դեմ չես, այսօր երեկոյան ճաշը ես կպատրաստեմ։','Anna, yété dém tchés, aïsor yérékoyan jache yés kepbatdrastém','Anna, si tu n’y vois pas d’inconvénient, ce soir je préparerai le repas.'],
+['','Ի՜նչ լավ միտք է, վերջերս ես այնքան հոգնած եմ ինձ զգում։','Intch lav mitq é, vértchéres yés aïnqan hognatz ém indz ezgoum','Quelle bonne idée ! Ces derniers temps, je me sens tellement fatiguée.'],
+['','Դու միայն ձուկ և բանջարեղեն գնիր աշխատանքից վերադառնալիս։','Dou miain dzouk yév bandjaréghén genir achkhatdangits véradarnalis','Achète seulement du poisson et des légumes en revenant du travail.'],
+['','Հաց և միրգ էլ չմոռանաս։','Hats yév mirq él tchemorranas','N’oublie pas non plus le pain et les fruits.'],
+['','Աննա, արդեն եկա՞ր։ Իսկ ես դեռ ֆուտբոլն եմ դիտում հեռուստացույցով։','Anna, artén yékar? Isk yés dérr foutdboln ém ditdoum hétroustdatsouitsov','Anna, tu es déjà rentrée ? Moi, je regarde encore le football à la télévision.'],
+['','Սիրելիս, դու միայն ձուկը լվա և բանջարեղենները մաքրիր, ես չեմ կարող ֆուտբոլը կիսատ թողնել…','Sirélis, dou miain dzouke leva yév bandjaréghénnére makrir, yés tchém karogh foutdbole kisatd toghnél','Ma chérie, rince seulement le poisson et nettoie les légumes ; je ne peux pas laisser le match à la moitié…'],
+['','Քիչ անց։ Աշո՛տ, ամեն ինչ պատրաստեցի ինչպես որ ասացիր, քեզ մնում է միայն…','Qitch ants. Achot, amén intch pbatdrastdétsi intchpbés vor asatsir, kéz menoum é miain','Un peu plus tard. Achot, j’ai tout préparé comme tu l’as demandé ; il ne te reste plus qu’à…'],
+['','Այդ դեպքում ճաշը դիր կրակի վրա, ես կհետևեմ։','Aïd dépbqoum tjache dir keraki vera, yés kehétdévém','Dans ce cas, mets le repas sur le feu, je le surveillerai.']
+],sourceNotes:[
+{number:1,text:'Le futur simple se forme notamment avec une base verbale suivie de la terminaison du futur : կպատրաստեմ (« je préparerai »).'},
+{number:2,text:'Le gérondif en -իս peut exprimer la simultanéité : վերադառնալիս (« en revenant »).'},
+{number:3,text:'L’impératif permet de donner des instructions : գնիր (« achète »), չմոռանաս (« n’oublie pas »), լվա (« lave/rince »), մաքրիր (« nettoie »).'},
+{number:4,text:'Կիսատ թողնել signifie « laisser inachevé / interrompre en cours ». Հետևել signifie « surveiller / suivre ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Ճաշը դիր կրակի վրա։',solution:'Mets le repas sur le feu.'},
+{direction:'hy-fr',prompt:'Ես կհետևեմ ճաշին։',solution:'Je surveillerai le repas.'},
+{direction:'hy-fr',prompt:'Դու միայն ձուկը լվա։',solution:'Rince seulement le poisson.'},
+{direction:'hy-fr',prompt:'Ես չեմ կարող ֆուտբոլը կիսատ թողնել։',solution:'Je ne peux pas laisser le match en plan.'},
+{direction:'hy-fr',prompt:'Ես դեռ հեռուստացույցով ֆուտբոլն եմ դիտում։',solution:'Je regarde encore le football à la télévision.'}
+]}
 ];
