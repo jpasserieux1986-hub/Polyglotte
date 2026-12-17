@@ -544,7 +544,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Գուցե դեռ կհասցնեմ։',solution:'Peut-être y arriverai-je encore.'},
 {direction:'hy-fr',prompt:'Գիտաժողովը կտևի մինչև երեքշաբթի կամ չորեքշաբթի։',solution:'Le colloque durera jusqu’à mardi ou mercredi.'},
 {direction:'hy-fr',prompt:'Ես հրավիրված եմ Երևան։',solution:'Je suis invité à Erevan.'},
-{direction:'hy-fr',prompt:'Այսօր ի՞նչ օր է։',solution:'Quel jour sommes-nous aujourd’hui ?'}
+{direction:'hy-fr',prompt:'Այսօր ի՞նչ օր է։',solution:'Quel jour sommes-nous aujourd’hui ?'},
+{direction:'fr-hy',prompt:'Օդանավում մի տեղ …։',translation:'Réserver une place dans l’avion.',solution:'Օդանավում մի տեղ ապահովել։'},
+{direction:'fr-hy',prompt:'Ե՞րբ եք ուզում …։',translation:'Quand désirez-vous partir ?',solution:'Ե՞րբ եք ուզում մեկնել։'},
+{direction:'fr-hy',prompt:'… մի գիտաժողովի։',translation:'Participer à un colloque.',solution:'Մասնակցել մի գիտաժողովի։'},
+{direction:'fr-hy',prompt:'Երևան-Աթենք թռիչքը … օրն է։',translation:'Le vol Erevan-Athènes n’a lieu que le jeudi.',solution:'Երևան-Աթենք թռիչքը միայն հինգշաբթի օրն է։'},
+{direction:'fr-hy',prompt:'Գալիք …։',translation:'Lundi prochain.',solution:'Գալիք երկուշաբթի։'}
 ]}
 
 ,
@@ -564,7 +569,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Մոռանանք մեզ հետ հաց վերցնել։',solution:'N’oublions pas d’emporter du pain.'},
 {direction:'hy-fr',prompt:'Աղը չմոռանանք։',solution:'N’oublions pas le sel.'},
 {direction:'hy-fr',prompt:'Գնանք խոտերի վրա նախաճաշելու։',solution:'Allons déjeuner sur l’herbe.'},
-{direction:'hy-fr',prompt:'Հաճելի ժամանակ կանցկացնենք այնտեղ։',solution:'Nous passerons un agréable moment là-bas.'}
+{direction:'hy-fr',prompt:'Հաճելի ժամանակ կանցկացնենք այնտեղ։',solution:'Nous passerons un agréable moment là-bas.'},
+{direction:'fr-hy',prompt:'Լավ … է դրսում։',translation:'Il fait beau temps dehors.',solution:'Լավ եղանակ է դրսում։'},
+{direction:'fr-hy',prompt:'Մեկնենք քաղաքից …։',translation:'Partons hors de la ville.',solution:'Մեկնենք քաղաքից դուրս։'},
+{direction:'fr-hy',prompt:'Ժամանակ անցկացնենք …։',translation:'Passons un moment dans la nature.',solution:'Ժամանակ անցկացնենք բնության գրկում։'},
+{direction:'fr-hy',prompt:'Նախաճաշենք …։',translation:'Déjeunons sur l’herbe.',solution:'Նախաճաշենք խոտերի վրա։'},
+{direction:'fr-hy',prompt:'Վերցնենք հաց, երշիկ, … և …։',translation:'Prenons du pain, du saucisson, des concombres et des tomates.',solution:'Վերցնենք հաց, երշիկ, վարունգ և լոլիկ։'}
 ]},
 {id:'hy-les-27',sourceLessonNumber:27,level:'A1',title:'Quelle saison est la plus favorable ?',sourceTitle:'Տարվա ո՞ր եղանակն է հարմար',subtitle:'Parler des saisons et organiser les fêtes de fin d’année',sourcePages:{dialogue:[364,365,366,367],grammar:[364,365,366],exercises:[366,367]},dialogue:[
 ['','Արա՛մ, դու հաճախ ես լինում Զանգեզուրում, քո կարծիքով տարվա ո՞ր եղանակն է ամենից ավելի հարմար այնտեղ գնալու համար։','Aram, dou hatjakh és linoum Zangézouroum, qo kartziqov tdarva vor yéghanakn é aménits avéli harmar aïntégh genalou hamar','Aram, tu vas souvent au Zanguézour. D’après toi, quelle est la saison la plus favorable pour y aller ?'],
@@ -1071,7 +1081,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Հուլիսը տալիս է առատ ցորեն։',solution:'Juillet donne du blé en abondance.'},
 {direction:'hy-fr',prompt:'Հոկտեմբերը տալիս է կարմիր գինի։',solution:'Octobre donne du vin rouge.'},
 {direction:'hy-fr',prompt:'Ձյուն է գալիս դեկտեմբերին։',solution:'Il neige en décembre.'},
-{direction:'hy-fr',prompt:'Սոխակը երգում է։',solution:'Le rossignol chante.'}
+{direction:'hy-fr',prompt:'Սոխակը երգում է։',solution:'Le rossignol chante.'},
+{direction:'fr-hy',prompt:'… տալիս է մանուշակ։',translation:'Avril donne la violette.',solution:'Ապրիլը տալիս է մանուշակ։'},
+{direction:'fr-hy',prompt:'… տալիս է ձնծաղիկ։',translation:'Mars donne le perce-neige.',solution:'Մարտը տալիս է ձնծաղիկ։'},
+{direction:'fr-hy',prompt:'… տալիս է տանձ և խնձոր։',translation:'Août donne des poires et des pommes.',solution:'Օգոստոսը տալիս է տանձ և խնձոր։'},
+{direction:'fr-hy',prompt:'… տալիս է խաղող։',translation:'Septembre donne du raisin.',solution:'Սեպտեմբերը տալիս է խաղող։'},
+{direction:'fr-hy',prompt:'Ահա, … բոլոր …։',translation:'Voilà, ainsi toute l’année.',solution:'Ահա, այսպես բոլոր տարին։'}
 ]},
 {id:'hy-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser les couleurs, les jours, les mois, les saisons et la déclinaison',sourcePages:{grammar:[368,369]},dialogue:[],sourceNotes:[
 {number:1,text:'Couleurs : սպիտակ (« blanc »), սև (« noir »), կարմիր (« rouge »), նարնջագույն (« orange »), դեղին (« jaune »), կանաչ (« vert »), կապույտ (« bleu »), մանուշակագույն (« violet »), վարդագույն (« rose »), մոխրագույն (« gris »).'},
