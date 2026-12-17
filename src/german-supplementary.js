@@ -1286,4 +1286,122 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Warum … du …? Das ist … … .',translation:'Pourquoi l’as-tu acheté ? Ça ne vaut rien.',solution:'Warum hast du es gekauft? Das ist nichts wert.'}
   ]
  }
+
+,
+ {
+  id:'de-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Wiederholung – Révision',subtitle:'Le datif, les participes passés et les repères de lieu',
+  sourcePages:{grammar:[197,198,199,200]},dialogue:[],
+  sourceNotes:[
+   {number:1,text:'Le datif s’emploie notamment pour le complément d’objet indirect. Les articles définis au datif sont dem (masculin et neutre), der (féminin) et den (pluriel, avec généralement -n ajouté au nom). Les articles indéfinis deviennent einem (masculin et neutre) et einer (féminin).'},
+   {number:2,text:'Les pronoms personnels au datif : ich → mir, du → dir, er → ihm, sie → ihr, es → ihm ; wir → uns, ihr → euch, sie → ihnen ; forme de politesse Sie → Ihnen.'},
+   {number:3,text:'Le participe passé des verbes réguliers se forme généralement avec ge- + radical + -t : machen → gemacht, sagen → gesagt, reden → geredet, arbeiten → gearbeitet. Les verbes dont le radical se termine par -t ou -d prennent souvent -et.'},
+   {number:4,text:'Les verbes à particule inséparable ne prennent pas ge- au participe passé : verkaufen → verkauft, erzählen → erzählt. Les verbes à particule séparable placent ge entre la particule et le radical.'},
+   {number:5,text:'Wo (« où ? ») demande un lieu où l’on se trouve ; wohin (« où ? ») demande une destination ; woher (« d’où ? ») demande une provenance. Exemples : Wo sind Sie? (« Où êtes-vous ? »), Wohin gehen Sie? (« Où allez-vous ? »), Woher kommen Sie? (« D’où venez-vous ? »).'},
+   {number:6,text:'Les verbes de déplacement peuvent être accompagnés de hin (vers un lieu éloigné du locuteur) ou her (vers le lieu du locuteur) : Ich gehe dorthin (« Je vais là-bas »), Ich komme hierher (« Je viens ici »).'},
+   {number:7,text:'L’Allemagne compte seize Länder (États fédérés). Les noms et les capitales de ces régions sont indiqués sur la carte de la méthode.'}
+  ],
+  exercises:[]
+ },
+ {
+  id:'de-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Welt ist klein',subtitle:'Retrouver une connaissance et parler de ses voyages',
+  sourcePages:{dialogue:[201,202]},dialogue:[
+   ['','Thomas! Das darf nicht wahr sein!','','Thomas ! C’est pas croyable !'],
+   ['','Was machst du hier in Dresden im Smoking?','','Que fais-tu ici à Dresde en smoking ?'],
+   ['','Wohin gehst du denn?','','Où vas-tu donc ?'],
+   ['','Woher kommst du?','','D’où viens-tu ?'],
+   ['','Was hast du die ganze Zeit gemacht?','','Qu’as-tu fait tout ce temps ?'],
+   ['','Wie geht’s dir?','','Comment vas-tu ?'],
+   ['','Hast du meine Briefe nicht gekriegt?','','Tu n’as pas reçu mes lettres ?'],
+   ['','Du musst mir unbedingt sagen, wo du wohnst …','','Tu dois absolument me dire où tu habites…'],
+   ['','Sicher, Melanie, aber warte, lass mich dir antworten.','','Certainement, Mélanie, mais attends, laisse-moi te répondre.'],
+   ['','Eins nach dem anderen.','','Une chose après l’autre.'],
+   ['','Also, mir geht’s sehr gut.','','Alors, je vais très bien.'],
+   ['','Ich bin mit meinem Orchester für zwei Tage hier.','','Je suis ici avec mon orchestre pour deux jours.'],
+   ['','Wir spielen heute Abend in der Oper.','','Nous jouons ce soir à l’opéra.'],
+   ['','Ich habe deine Briefe leider nicht gekriegt.','','Je n’ai malheureusement pas reçu tes lettres.'],
+   ['','Wir haben die letzten sechs Monate in China gespielt.','','Nous avons joué en Chine ces six derniers mois.'],
+   ['','Aber hör mal: Ich freue mich sehr, dich zu sehen!','','Mais écoute : je suis très heureux de te voir !'],
+   ['','Du siehst fantastisch aus!','','Tu es superbe !'],
+   ['','Du gefällst mir wirklich.','','Tu me plais vraiment.'],
+   ['','Warum lachst du? Ich bin ledig und nicht hässlich.','','Pourquoi ris-tu ? Je suis célibataire et pas moche.'],
+   ['','Und ich schwöre dir, bald bin ich reich.','','Et je te jure, bientôt je serai riche.']
+  ],
+  sourceNotes:[],exercises:[]
+ },
+ {
+  id:'de-les-43',sourceLessonNumber:43,level:'A1',title:'Le moustique',sourceTitle:'Die Mücke',subtitle:'Raconter une scène et employer les verbes à particule',
+  sourcePages:{dialogue:[203,204,205,206],grammar:[203,204,205,206],exercises:[205,206,207,208]},
+  dialogue:[
+   ['','Warum hast du das Licht angemacht?','','Pourquoi as-tu allumé la lumière ?'],
+   ['','Ich kann nicht schlafen.','','Je ne peux pas dormir.'],
+   ['','Ich habe eine Mücke gehört.','','J’ai entendu un moustique.'],
+   ['','Oh nein! Wo ist sie?','','Oh non ! Où est-il ?'],
+   ['','Sie sitzt auf der Lampe.','','Il est posé sur la lampe.'],
+   ['','Schnell, gib mir die Zeitung!','','Vite, donne-moi le journal !'],
+   ['','Schade, zu spät, sie ist weggeflogen.','','Dommage, trop tard, il s’est envolé.'],
+   ['','Wohin denn? Siehst du sie?','','Où ça donc ? Tu le vois ?'],
+   ['','Ja, dort, jetzt fliegt sie auf die Lampe zurück.','','Oui, là-bas, maintenant il revient vers la lampe.'],
+   ['','Dieses Mal entkommt sie mir nicht!','','Cette fois-ci, il ne m’échappera pas !'],
+   ['','Vorsicht, fall nicht runter!','','Attention, ne tombe pas !'],
+   ['','Ich habe sie! Endlich habe ich sie.','','Je l’ai eu ! Enfin, je l’ai eu.'],
+   ['','Dann können wir ja das Licht ausmachen.','','Alors nous pouvons éteindre la lumière.'],
+   ['','Gute Nacht!','','Bonne nuit !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Angemacht est le participe passé de anmachen (« allumer »), verbe à particule séparable. Au participe passé, ge- se place entre la particule et le radical : an + ge + macht.'},
+   {number:2,text:'Sitzen signifie « être assis, être posé » ; setzen signifie « asseoir, poser ». La lampe et le moustique sont ici dans une position fixe : Sie sitzt auf der Lampe.'},
+   {number:3,text:'Weggeflogen est le participe passé de wegfliegen (« s’envoler »). Le verbe fliegen est irrégulier : fliegen → geflogen ; avec la particule séparable weg, on obtient weggeflogen.'},
+   {number:4,text:'Zurück signifie « en arrière, de retour ». Zurückfliegen (« revenir en volant ») est un verbe à particule séparable.'},
+   {number:5,text:'Entkommen signifie « échapper à, s’échapper ». Ce verbe commence par une particule inséparable et son participe passé ne prend pas ge-.'},
+   {number:6,text:'Dieser, diese, dieses est le démonstratif « ce, cette ». Il se décline comme l’article défini.'},
+   {number:7,text:'Runter est une forme familière de herunter (« vers le bas »). Runterfallen signifie « tomber » ; l’impératif fall nicht runter! signifie « ne tombe pas ! ».'},
+   {number:8,text:'Avec un verbe modal, l’infinitif se place à la fin : Dann können wir ja das Licht ausmachen (« Alors nous pouvons éteindre la lumière »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Onkel Klaus sitzt mit der Zeitung im Garten.',solution:'L’oncle Klaus est assis dans le jardin avec le journal.'},
+   {direction:'de-fr',prompt:'Wir fliegen nicht, wir fahren mit dem Auto.',solution:'Nous ne prenons pas l’avion, nous allons en voiture.'},
+   {direction:'de-fr',prompt:'Mach bitte das Licht aus, die Mücken kommen.',solution:'Éteins la lumière, s’il te plaît, les moustiques arrivent.'},
+   {direction:'de-fr',prompt:'Im Sommer sind sie nach Brasilien geflogen.',solution:'En été, ils sont allés au Brésil en avion.'},
+   {direction:'de-fr',prompt:'Was machst du auf dem Auto? Komm sofort runter!',solution:'Que fais-tu sur la voiture ? Descends tout de suite !'},
+   {direction:'fr-de',prompt:'… bitte das Licht …, … … nichts mehr.',translation:'Allume la lumière, s’il te plaît, je ne vois plus rien.',solution:'Mach bitte das Licht an, ich sehe nichts mehr.'},
+   {direction:'fr-de',prompt:'… sitzt …? — Auf … … .',translation:'Où est le moustique ? — Sur la lampe.',solution:'Wo sitzt die Mücke? — Auf der Lampe.'},
+   {direction:'fr-de',prompt:'Dieses Mal … sie nicht …, … … sie endlich.',translation:'Cette fois-ci, elle ne s’est pas envolée, je l’ai enfin eue.',solution:'Dieses Mal ist sie nicht weggeflogen, ich habe sie endlich.'},
+   {direction:'fr-de',prompt:'Sie haben … …, sie wollen … .',translation:'Ils ont éteint la lumière, ils veulent dormir.',solution:'Sie haben das Licht ausgemacht, sie wollen schlafen.'},
+   {direction:'fr-de',prompt:'… du … die Krabbe? …, lass sie nicht …!',translation:'As-tu enfin eu le crabe ? Attention, ne la laisse pas s’échapper !',solution:'Hast du endlich die Krabbe? Vorsicht, lass sie nicht entkommen!'}
+  ]
+ },
+ {
+  id:'de-les-44',sourceLessonNumber:44,level:'A1',title:'Le 31 décembre',sourceTitle:'Der 31. Dezember',subtitle:'Chercher une bouteille et parler de sa place',
+  sourcePages:{dialogue:[207,208,209,210],grammar:[207,208,209,210],exercises:[211,212]},
+  dialogue:[
+   ['','Es ist fünf vor zwölf, hol schnell den Champagner.','','Il est minuit moins cinq, va vite chercher le champagne.'],
+   ['','Wo ist er denn?','','Mais où est-il ?'],
+   ['','Er steht natürlich im Kühlschrank.','','Il est debout au réfrigérateur, évidemment.'],
+   ['','Da ist er nicht, ich habe überall nachgesehen.','','Il n’y est pas, j’ai regardé partout.'],
+   ['','Das kann nicht sein!','','Ce n’est pas possible !'],
+   ['','Liegt er oder steht er im Kühlschrank?','','Est-il couché ou debout dans le réfrigérateur ?'],
+   ['','Ich bin sicher, ich habe ihn in die Tür des Kühlschranks gestellt.','','Je suis sûr, je l’ai mis dans la porte du réfrigérateur.'],
+   ['','In der Tür steht nur eine Flasche Olivenöl.','','Dans la porte, il n’y a qu’une bouteille d’huile d’olive.'],
+   ['','Seit wann stellst du Öl in den Kühlschrank?','','Depuis quand mets-tu de l’huile au réfrigérateur ?'],
+   ['','Ach, jetzt weiß ich, wohin ich den Champagner gestellt habe!','','Ah, maintenant je sais où j’ai mis le champagne !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Fünf vor zwölf signifie littéralement « cinq avant douze », c’est-à-dire « minuit moins cinq » ou « midi moins cinq » selon le contexte. Pour indiquer une heure, on peut omettre Uhr dans cette expression.'},
+   {number:2,text:'Stehen signifie « être debout, se tenir » et liegen (« être couché, être posé à plat »). Pour une bouteille, on distingue la position verticale et la position couchée.'},
+   {number:3,text:'Nachgesehen est le participe passé de nachsehen (« vérifier, regarder »), verbe à particule séparable.'},
+   {number:4,text:'Gestellt est le participe passé de stellen (« poser, placer debout »). On distingue stellen, qui indique un déplacement vers une position, et stehen, qui décrit une position.'},
+   {number:5,text:'Wohin (« où ? », avec idée de déplacement) introduit une proposition subordonnée ; le verbe conjugué se place à la fin : Ich weiß, wohin ich den Champagner gestellt habe.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Wohin habt ihr die Flaschen gestellt?',solution:'Où avez-vous mis les bouteilles ?'},
+   {direction:'de-fr',prompt:'Kannst du bitte nachsehen, wie viel Uhr es ist?',solution:'Peux-tu regarder quelle heure il est, s’il te plaît ?'},
+   {direction:'de-fr',prompt:'Wo ist die Zeitung? Sie liegt auf dem Kühlschrank.',solution:'Où est le journal ? Il est sur le réfrigérateur.'},
+   {direction:'de-fr',prompt:'Es ist fünf vor sechs und wir haben noch kein Brot geholt.',solution:'Il est six heures moins cinq et nous n’avons pas encore acheté le pain.'},
+   {direction:'de-fr',prompt:'Holen wir Champagner, wir müssen das feiern!',solution:'Allons chercher du champagne, il faut fêter ça !'},
+   {direction:'fr-de',prompt:'… die Flasche … …, wir trinken sie … .',translation:'Mets la bouteille au réfrigérateur, nous allons la boire ce soir.',solution:'Stell die Flasche in den Kühlschrank, wir trinken sie heute Abend.'},
+   {direction:'fr-de',prompt:'… … … ist unser Termin? — Warten Sie, … ich muss … .',translation:'À quelle heure est notre rendez-vous ? — Attendez, il faut que je vérifie.',solution:'Um wie viel Uhr ist unser Termin? — Warten Sie, ich muss nachsehen.'},
+   {direction:'fr-de',prompt:'… … nicht mehr, … ich den Champagner … .',translation:'Je ne sais plus où j’ai mis le champagne.',solution:'Ich weiß nicht mehr, wohin ich den Champagner gestellt habe.'},
+   {direction:'fr-de',prompt:'Ich bin …, die Kartoffeln … … … .',translation:'Je suis sûr, les pommes de terre sont dans le placard.',solution:'Ich bin sicher, die Kartoffeln liegen im Schrank.'}
+  ]
+ }
 ];
