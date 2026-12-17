@@ -743,7 +743,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Արտասահմանյան կոշիկներ են վաճառում։',solution:'On vend des chaussures étrangères.'},
 {direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում կոշիկների բաժինը։',solution:'Où se trouve le rayon des chaussures ?'}
 ]},
-{id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401],grammar:[400,401],exercises:[401]},dialogue:[
+{id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401,402],grammar:[400,401],exercises:[402]},dialogue:[
 ['','Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։','Vartan, aïd dou és? Haziv tjanatchétsi','Vartan, c’est toi ? Je t’ai à peine reconnu.'],
 ['','Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։','Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar','Hakop ! Tu n’as absolument pas changé. Comme je suis heureux que nous nous soyons rencontrés !'],
 ['','Պատմի՛ր տեսնեմ, ինչպե՞ս ես, ամուսնացե՞լ ես, թե՞ ոչ, աշխատո՞ւմ ես, թե՞ ուսանում։','Phatdmir tdésném, intchpbés és? Amousnatsél és té votch? Achkhatoum és té ousanoum','Raconte-moi, comment vas-tu ? Es-tu marié ou non ? Travailles-tu ou fais-tu des études ?'],
