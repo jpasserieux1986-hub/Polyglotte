@@ -446,7 +446,11 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Նույն տան մեջ են ապրում։',solution:'Ils habitent dans la même maison.'},
 {direction:'hy-fr',prompt:'Նրանք չեն աշխատում։',solution:'Ils ne travaillent pas.'},
 {direction:'hy-fr',prompt:'Նրա կինը բժիշկուհի է։',solution:'Sa femme est médecin.'},
-{direction:'hy-fr',prompt:'Գնում է մանկապարտեզ։',solution:'Il va à la maternelle.'}
+{direction:'hy-fr',prompt:'Գնում է մանկապարտեզ։',solution:'Il va à la maternelle.'},
+{direction:'fr-hy',prompt:'… տղա և … աղջիկ։',translation:'Deux garçons et une fille.',solution:'Երկու տղա և մի աղջիկ։'},
+{direction:'fr-hy',prompt:'Նույն … են ապրում։',translation:'Ils habitent dans la même maison.',solution:'Նույն տան մեջ են ապրում։'},
+{direction:'fr-hy',prompt:'Նրանք չեն …։',translation:'Ils ne travaillent pas.',solution:'Նրանք չեն աշխատում։'},
+{direction:'fr-hy',prompt:'Նրա կինը … է։',translation:'Sa femme est médecin.',solution:'Նրա կինը բժիշկուհի է։'}
 ]},
 {id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347]},dialogue:[
 ['','Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։','Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje','Chers invités, je vous en prie, prenez place autour de la table.'],
@@ -464,7 +468,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Հարիսա չեմ սիրում։',solution:'Je n’aime pas le harissa.'},
 {direction:'hy-fr',prompt:'Սկսենք այս թեթև ուտեստներից։',solution:'Commençons par ces entrées légères.'},
 {direction:'hy-fr',prompt:'Ճոխ սեղան եք պատրաստել։',solution:'Vous avez préparé une magnifique table.'},
-{direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'}
+{direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'},
+{direction:'fr-hy',prompt:'Թանկագին …։',translation:'Chers hôtes.',solution:'Թանկագին հյուրեր։'},
+{direction:'fr-hy',prompt:'Ի՜նչ … է։',translation:'Quelle magnifique table !',solution:'Ի՜նչ ճոխ սեղան է։'},
+{direction:'fr-hy',prompt:'Տեղավորվեցեք … շուրջը։',translation:'Prenez place autour de la table.',solution:'Տեղավորվեցեք սեղանի շուրջը։'},
+{direction:'fr-hy',prompt:'Ես … սիրում եմ։',translation:'Moi, j’aime le harissa.',solution:'Ես հարիսա սիրում եմ։'},
+{direction:'fr-hy',prompt:'Ողջ … չի քնել։',translation:'Elle n’a pas dormi de la nuit.',solution:'Ողջ գիշեր չի քնել։'}
 ]}
 
 ,
@@ -485,7 +494,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Պանիրը, կաթը և կարագը այս տոպրակում են։',solution:'Le fromage, le lait et le beurre sont dans ce sac.'},
 {direction:'hy-fr',prompt:'Մի կտոր չանախ և մի կտոր լոռի։',solution:'Un morceau de tchanakh et un morceau de lorri.'},
 {direction:'hy-fr',prompt:'Շվեյցարական պանիրը այսօր շատ թարմ է։',solution:'Le gruyère est très frais aujourd’hui.'},
-{direction:'hy-fr',prompt:'Այսօր ինչքա՞ն պետք է վճարեմ։',solution:'Combien dois-je payer aujourd’hui ?'}
+{direction:'hy-fr',prompt:'Այսօր ինչքա՞ն պետք է վճարեմ։',solution:'Combien dois-je payer aujourd’hui ?'},
+{direction:'fr-hy',prompt:'Կուզենայի … մի կիլո պանիր։',translation:'Je voudrais acheter un kilo de fromage.',solution:'Կուզենայի գնել մի կիլո պանիր։'},
+{direction:'fr-hy',prompt:'Այսօր … չանախ ունեմ։',translation:'Aujourd’hui, j’ai du tchanakh très frais.',solution:'Այսօր շատ թարմ չանախ ունեմ։'},
+{direction:'fr-hy',prompt:'Տվե՛ք ինձ մի … չանախ։',translation:'Donnez-moi un morceau de tchanakh.',solution:'Տվե՛ք ինձ մի կտոր չանախ։'},
+{direction:'fr-hy',prompt:'… տոպրակում է։',translation:'Tout est dans le sac.',solution:'Ամեն ինչ տոպրակում է։'},
+{direction:'fr-hy',prompt:'Պետք է …։',translation:'Je dois payer.',solution:'Պետք է վճարեմ։'}
 ]},
 {id:'hy-les-23',sourceLessonNumber:23,level:'A1',title:'La pluie',sourceTitle:'Անձրևը',subtitle:'Parler du temps et des couleurs de l’arc-en-ciel',sourcePages:{dialogue:[353,354,355],grammar:[353,354,355],exercises:[355]},dialogue:[
 ['','Ես քեզ ասում էի, որ այսօր դուրս գալու օր չէր, սև-սև ամպերը ծածկել են ողջ երկինքը։','Yés kéz asoum éi, vor aïsor dours galou or tchér, sév-sév ampbére tzatzkél én voghtch yérkinge','Je te disais que ce n’était pas un jour pour sortir aujourd’hui : des nuages tout noirs ont couvert le ciel.'],
