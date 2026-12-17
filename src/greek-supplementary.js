@@ -191,6 +191,30 @@ export const greekSupplementaryLessons = [
 }
 
 ,
+ {
+  id:'el-les-12',sourceLessonNumber:12,level:'A1',title:'Les amis',sourceTitle:'Οι φίλοι',subtitle:'Présenter des amis et indiquer où ils habitent',
+  sourcePages:{dialogue:[33,34],grammar:[33,34],exercises:[33,34]},
+  dialogue:[
+   ['','Η Λίτσα και ο Κώστας είναι φίλοι.','I Lítsa ke o Kóstas íne fíli.','Litsa et Kostas sont amis.'],
+   ['','Μένουν στην Πάτρα.','Ménoun stin Pátra.','Ils habitent à Patras.'],
+   ['','Ο Κώστας είναι ο φίλος του Νίκου.','O Kóstas íne o fílos tou Ní kou.','Kostas est l’ami de Nikos.'],
+   ['','Ο Νίκος μένει στην Αθήνα.','O Níkos méni stin Athína.','Nikos habite à Athènes.'],
+   ['','Σήμερα οι τρεις φίλοι είναι στο πλοίο για την Καλόνησο.','Símera i tris fíli íne sto plío ya tin Kalóniso.','Aujourd’hui, les trois amis sont sur le bateau pour Kalonissos.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Η Πάτρα (« Patras ») est un nom féminin : η Πάτρα au nominatif, την Πάτρα à l’accusatif et της Πάτρας au génitif.'},
+   {number:2,text:'Ο φίλος signifie « l’ami ». Le masculin singulier se reconnaît à l’article ο et à la terminaison -ος. Au nominatif pluriel, l’article devient οι et les noms masculins en -ος prennent généralement la terminaison -οι : οι φίλοι (« les amis »).'},
+   {number:3,text:'Του est ici l’article masculin singulier au génitif : ο φίλος (« l’ami »), του φίλου (« de l’ami »). Il ne faut pas le confondre avec le pronom personnel του (« de lui, à lui »), également employé pour exprimer la possession : ο φίλος του (« son ami »).'},
+   {number:4,text:'Η Καλόνησος est un nom de lieu féminin malgré sa terminaison -ος. En grec, les noms de villes et d’îles sont généralement cités avec leur article défini : η Πάτρα (« Patras »), η Αθήνα (« Athènes »).'}
+  ],
+  exercises:[
+   {direction:'el-fr',prompt:'Γιατί όλο κοιτάζει το ρολόι του;',solution:'Pourquoi est-ce qu’il regarde sans cesse sa montre ?'},
+   {direction:'el-fr',prompt:'Οι φίλοι μας είναι στην Καλόνησο.',solution:'Nos amis sont à Kalonissos.'},
+   {direction:'el-fr',prompt:'Πού μένει ο φίλος σας;',solution:'Où habite votre ami ?'},
+   {direction:'el-fr',prompt:'Δεν είναι εδώ, είναι στην Πάτρα.',solution:'Il n’est pas ici, il est à Patras.'},
+   {direction:'el-fr',prompt:'Δεν είναι το πρώτο μάθημα.',solution:'Ce n’est pas la première leçon.'}
+  ]
+ },
  {id:'el-les-13',sourceLessonNumber:13,level:'A1',title:'La mer',sourceTitle:'Η θάλασσα',subtitle:'Voyager en bateau et parler des passagers',
   sourcePages:{dialogue:[35,36,37,38],grammar:[35,36,37,38],exercises:[37,38]},
   dialogue:[
