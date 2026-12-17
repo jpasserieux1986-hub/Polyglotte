@@ -330,7 +330,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ձեր չափսը ո՞րն է։',solution:'Quelle est votre taille ?'},
 {direction:'hy-fr',prompt:'Այս կապույտ զգեստն ինձ հարմար է։',solution:'Cette robe bleue m’irait.'},
 {direction:'hy-fr',prompt:'Մեր ամենագեղեցիկ զգեստն է։',solution:'C’est notre plus belle robe.'},
-{direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'}
+{direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'},
+{direction:'fr-hy',prompt:'Ամենագեղեցիկ … է։',translation:'C’est la plus belle robe.',solution:'Ամենագեղեցիկ զգեստն է։'},
+{direction:'fr-hy',prompt:'Դուք … ունեք։',translation:'Vous avez bon goût.',solution:'Դուք լավ ճաշակ ունեք։'},
+{direction:'fr-hy',prompt:'Կարծում եմ, որ այս զգեստն ինձ … է։',translation:'Je pense que cette robe m’irait.',solution:'Կարծում եմ, որ այս զգեստն ինձ հարմար է։'},
+{direction:'fr-hy',prompt:'Ես կցանկանայի … մի զգեստ։',translation:'Je désirerais une robe d’été.',solution:'Ես կցանկանայի ամառային մի զգեստ։'},
+{direction:'fr-hy',prompt:'Ես ունեմ ամառային … զգեստ։',translation:'J’ai une robe d’été bleue.',solution:'Ես ունեմ ամառային կապույտ զգեստ։'}
 ]}
 
 ,
