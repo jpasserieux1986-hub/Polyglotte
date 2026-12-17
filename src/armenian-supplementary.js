@@ -929,7 +929,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես արևի տակ էի արևայրուք ընդունում։',solution:'Je bronzais au soleil.'},
 {direction:'hy-fr',prompt:'Մյուս տարի միասին գնանք Սևան։',solution:'L’année prochaine, allons ensemble à Sevan.'},
 {direction:'hy-fr',prompt:'Կղզու բարձունքներից դիտում էի տեսարանը։',solution:'Depuis les hauteurs de l’île, je contemplais le panorama.'},
-{direction:'hy-fr',prompt:'Ես լողանում էի և նավակով զբոսնում։',solution:'Je nageais et me promenais en barque.'}
+{direction:'hy-fr',prompt:'Ես լողանում էի և նավակով զբոսնում։',solution:'Je nageais et me promenais en barque.'},
+{direction:'fr-hy',prompt:'Բայց որտե՞ղ ես այսպես …։',translation:'Mais où as-tu bronzé comme ça ?',solution:'Բայց որտե՞ղ ես այսպես սևացել։'},
+{direction:'fr-hy',prompt:'… անցկացրել եմ հանգստյան տանը։',translation:'J’ai passé un mois à la maison de repos.',solution:'Մեկ ամիս անցկացրել եմ հանգստյան տանը։'},
+{direction:'fr-hy',prompt:'Առավոտյան ուշ էի … և …։',translation:'Le matin, je me réveillais et déjeunais tard.',solution:'Առավոտյան ուշ էի արթնանում և նախաճաշում։'},
+{direction:'fr-hy',prompt:'… էի և արևի տակ արևայրուք ստանում։',translation:'Je lisais et bronzais sous le soleil.',solution:'Կարդում էի և արևի տակ արևայրուք ստանում։'},
+{direction:'fr-hy',prompt:'Երբեմն մագլցում էի դեպի …։',translation:'Parfois, je grimpais vers les églises.',solution:'Երբեմն մագլցում էի դեպի եկեղեցիները։'}
 ]},
 {id:'hy-les-43',sourceLessonNumber:43,level:'A1',title:'La lettre de Gohar',sourceTitle:'Գոհարի նամակը',subtitle:'Annoncer un déménagement et parler de ses projets',sourcePages:{dialogue:[412,413,414,415],grammar:[412,413,414],exercises:[414,415]},dialogue:[
 ['','Այն, ինչի մասին երազում էի, վերջապես իրականանալու է։','Aïn, intchi masin yerazoum éi, vertchapbés irakananalou é','Ce dont je rêvais va enfin se réaliser.'],
