@@ -659,7 +659,7 @@ export const armenianSupplementaryLessons = [
 ['','Հորաքույրս է, նա շատ կապված է մեր ընտանիքի հետ։','Horaqouïres é, na chatd kapbvatz é mér entdanigi hétd','C’est ma tante paternelle ; elle est très attachée à notre famille.']
 ],sourceNotes:[
 {number:1,text:'Les suffixes possessifs sont attachés au nom : մայրս (« ma mère »), հայրս (« mon père »), քույրս (« ma sœur »), եղբայրս (« mon frère »).'},
-{number:2,text:'Որin introduit une relative et signifie ici « que ». Le relatif est placé dans la proposition subordonnée.'},
+{number:2,text:'Որին introduit une relative et signifie ici « que ». Le relatif est placé dans la proposition subordonnée.'},
 {number:3,text:'Հորաքույր signifie « tante paternelle ». Քենի désigne la belle-sœur, sœur de l’épouse.'},
 {number:4,text:'Կապված լինել մեկի հետ signifie « être attaché à quelqu’un / être lié à quelqu’un ».'}
 ],exercises:[
