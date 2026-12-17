@@ -737,11 +737,11 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Մի զույգ signifie « une paire ». Հարմարավետ signifie « confortable ».'},
 {number:4,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Փրկել signifie « sauver ».'}
 ],exercises:[
-{direction:'hy-fr',prompt:'Տիկին, դուք ինձ փրկեցիք։',solution:'Madame, vous m’avez sauvé.'},
-{direction:'hy-fr',prompt:'Այնտեղ կգտնեք այն, ինչ ձեզ պետք է։',solution:'Vous trouverez là-bas ce dont vous avez besoin.'},
-{direction:'hy-fr',prompt:'Մի զույգ լայն և հարմարավետ կոշիկ։',solution:'Une paire de chaussures larges et confortables.'},
-{direction:'hy-fr',prompt:'Արտասահմանյան կոշիկներ են վաճառում։',solution:'On vend des chaussures étrangères.'},
-{direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում կոշիկների բաժինը։',solution:'Où se trouve le rayon des chaussures ?'}
+{direction:'hy-fr',prompt:'Տիկին, դուք մեզ փրկեցիք։',solution:'Madame, vous nous avez sauvés.'},
+{direction:'hy-fr',prompt:'Այնտեղ կգտնեք այն, ինչ որ ձեզ պետք է։',solution:'Vous trouverez là-bas ce dont vous avez besoin.'},
+{direction:'hy-fr',prompt:'Ավելի լավ է գնալ դիմացի խանութը։',solution:'C’est mieux d’aller au magasin en face.'},
+{direction:'hy-fr',prompt:'Մի զույգ լայն և հարմարավետ կոշիկ ունեմ։',solution:'J’ai une paire de chaussures larges et confortables.'},
+{direction:'hy-fr',prompt:'Այնտեղ արտասահմանյան կոշիկներ են վաճառում։',solution:'On y vend des chaussures d’importation.'}
 ]},
 {id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401,402],grammar:[400,401],exercises:[402]},dialogue:[
 ['','Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։','Vartan, aïd dou és? Haziv tjanatchétsi','Vartan, c’est toi ? Je t’ai à peine reconnu.'],
