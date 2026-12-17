@@ -274,9 +274,9 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-11',sourceLessonNumber:11,level:'A1',title:'Au café',sourceTitle:'Սրճարանում',subtitle:'Commander une boisson et demander une table',sourcePages:{dialogue:[329,330],grammar:[329,330],exercises:[330]},dialogue:[
 ['','Բարի երեկո, այս սեղանն ազա՞տ է։','Bari yéréko, aïs séghann azatd é','Bonsoir, cette table est-elle libre ?'],
 ['','Այո, համեցեք նստեցեք, ի՞նչ եք ցանկանում։','Ayo, hamétséq nestdétséq, intch éq tsankanoum','Oui, asseyez-vous, je vous en prie. Que désirez-vous ?'],
-['','Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։','Mi chich sarre garédjour yév mi bajak sourtj','Une bouteille de bière fraîche et une tasse de café.'],
-['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière fraîche.'],
-['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière fraîche dans un café ? Avez-vous au moins de l’eau minérale fraîche ?']
+['','Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։','Mi chich sarre garédjour yév mi bajak sourtj','Une bouteille de bière froide et une tasse de café.'],
+['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière froide.'],
+['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière fraîche dans un café ? Avez-vous au moins de l’eau minérale froide ?']
 ],sourceNotes:[
 {number:1,text:'L’article défini en fin de mot peut prendre une forme différente devant un mot qui commence par une voyelle.'},
 {number:2,text:'Համեցեք (hamétséq) est une formule polie pour inviter quelqu’un à entrer, s’asseoir ou se servir.'},
@@ -284,12 +284,12 @@ export const armenianSupplementaryLessons = [
 ],exercises:[
 {direction:'hy-fr',prompt:'Այս սեղանն ազատ է։',solution:'Cette table est libre.'},
 {direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
-{direction:'hy-fr',prompt:'Սառը գարեջուր և սուրճ։',solution:'De la bière fraîche et du café.'},
+{direction:'hy-fr',prompt:'Սառը գարեջուր և սուրճ։',solution:'De la bière froide et du café.'},
 {direction:'hy-fr',prompt:'Այսօր սուրճ չունենք։',solution:'Aujourd’hui, nous n’avons pas de café.'},
-{direction:'hy-fr',prompt:'Սառը հանքային ջուր է։',solution:'C’est de l’eau minérale fraîche.'},
+{direction:'hy-fr',prompt:'Սառը հանքային ջուր է։',solution:'C’est de l’eau minérale froide.'},
 {direction:'fr-hy',prompt:'Հանքային … ունե՞ք։',translation:'Avez-vous de l’eau minérale ?',solution:'Հանքային ջուր ունե՞ք։'},
-{direction:'fr-hy',prompt:'Այսօր … ունենք։',translation:'Aujourd’hui, nous avons de la bière fraîche.',solution:'Այսօր սառը գարեջուր ունենք։'},
-{direction:'fr-hy',prompt:'Սուրճ և մի … սառը գարեջուր։',translation:'Du café et une bouteille de bière fraîche.',solution:'Սուրճ և մի շիշ սառը գարեջուր։'},
+{direction:'fr-hy',prompt:'Այսօր … ունենք։',translation:'Aujourd’hui, nous avons de la bière froide.',solution:'Այսօր սառը գարեջուր ունենք։'},
+{direction:'fr-hy',prompt:'Սուրճ և մի … սառը գարեջուր։',translation:'Du café et une bouteille de bière froide.',solution:'Սուրճ և մի շիշ սառը գարեջուր։'},
 {direction:'fr-hy',prompt:'… , ի՞նչ եք ցանկանում։',translation:'Asseyez-vous, que désirez-vous ?',solution:'Նստեցեք, ի՞նչ եք ցանկանում։'},
 {direction:'fr-hy',prompt:'Բարի երեկո, … ազատ է։',translation:'Bonsoir, la table est-elle libre ?',solution:'Բարի երեկո, սեղանն ազատ է։'}
 ]},
@@ -318,7 +318,7 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-13',sourceLessonNumber:13,level:'A1',title:'Au magasin de vêtements',sourceTitle:'Հագուստեղենի խանութում',subtitle:'Acheter une robe et demander conseil',sourcePages:{dialogue:[333,334],grammar:[333,334],exercises:[334]},dialogue:[
 ['','Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։','Yés ketsankanayi amarrayin mi géghétsik zgéstd genél','Je désirerais acheter une jolie robe d’été.'],
 ['','Խնդրեմ, իսկ ո՞րն է ձեր չափսը։','Khentrem, isk vorn é dzér tchapse','Je vous en prie, quelle est votre taille ?'],
-['','Չափսս չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։','Tchahpses tchegitdém, baïts kartzoum ém, vor aïs kapouïtd zgéstdn indz harmar é','Je ne connais pas ma taille, mais je pense que cette robe bleue m’irait.'],
+['','Չափսս չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։','Tchahpses tchegitdém, baïts kartzoum ém, vor aïs kapouïtd zgéstdn indz harmar é','Je ne connais pas ma taille, mais je pense que cette robe bleue me va.'],
 ['','Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։','Douq lav tjachak ounéq, da mér aménagéghétsik zgéstdn é','Vous avez bon goût, c’est notre plus belle robe.'],
 ['','Այո, բայց կարծես նաև ամենաթանկը։','Ayo, baïts kartzés nayév aménatanke','Oui, mais on dirait aussi que c’est la plus chère !']
 ],sourceNotes:[
@@ -333,7 +333,7 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Կարծես թե ամենաթանկն է։',solution:'On dirait que c’est la plus chère.'},
 {direction:'fr-hy',prompt:'Ամենագեղեցիկ … է։',translation:'C’est la plus belle robe.',solution:'Ամենագեղեցիկ զգեստն է։'},
 {direction:'fr-hy',prompt:'Դուք … ունեք։',translation:'Vous avez bon goût.',solution:'Դուք լավ ճաշակ ունեք։'},
-{direction:'fr-hy',prompt:'Կարծում եմ, որ այս զգեստն ինձ … է։',translation:'Je pense que cette robe m’irait.',solution:'Կարծում եմ, որ այս զգեստն ինձ հարմար է։'},
+{direction:'fr-hy',prompt:'Կարծում եմ, որ այս զգեստն ինձ … է։',translation:'Je pense que cette robe me va.',solution:'Կարծում եմ, որ այս զգեստն ինձ հարմար է։'},
 {direction:'fr-hy',prompt:'Ես կցանկանայի … մի զգեստ։',translation:'Je désirerais une robe d’été.',solution:'Ես կցանկանայի ամառային մի զգեստ։'},
 {direction:'fr-hy',prompt:'Ես ունեմ ամառային … զգեստ։',translation:'J’ai une robe d’été bleue.',solution:'Ես ունեմ ամառային կապույտ զգեստ։'}
 ]}
