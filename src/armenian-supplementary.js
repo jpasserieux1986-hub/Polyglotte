@@ -356,9 +356,9 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Շաքարո՞վ թե առանց շաքարի։',solution:'Avec ou sans sucre ?'},
 {direction:'hy-fr',prompt:'Սուրճ խմել եմ այս առավոտ։',solution:'J’ai bu du café ce matin.'},
 {direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
-{direction:'fr-hy',prompt:'Թեյ … եք խմել։',translation:'Désirez-vous boire du thé ?',solution:'Թեյ ցանկանում եք խմել։'},
+{direction:'fr-hy',prompt:'Թեյ … եք խմել։',translation:'Désirez-vous boire du thé ?',solution:'Թեյ ցանկանո՞ւմ եք խմել։'},
 {direction:'fr-hy',prompt:'… արդեն խմել եմ։',translation:'J’ai déjà bu du café.',solution:'Սուրճ արդեն խմել եմ։'},
-{direction:'fr-hy',prompt:'Թեյն … եք սիրում։',translation:'Aimez-vous le thé sans sucre ?',solution:'Թեյն առանց շաքարի եք սիրում։'},
+{direction:'fr-hy',prompt:'Թեյն … եք սիրում։',translation:'Aimez-vous le thé sans sucre ?',solution:'Թեյն առանց շաքարի՞ եք սիրում։'},
 {direction:'fr-hy',prompt:'Շաքարով, …։',translation:'Avec du sucre, merci.',solution:'Շաքարով, շնորհակալություն։'},
 {direction:'fr-hy',prompt:'… եք ցանկանում։',translation:'Que désirez-vous ?',solution:'Ի՞նչ եք ցանկանում։'}
 ]},
