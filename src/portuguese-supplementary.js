@@ -864,4 +864,37 @@ exercises:[
 {direction:'fr-pt',prompt:'Esta é a casa … moramos.',translation:'Voilà la maison où nous habitons.',solution:'Esta é a casa onde moramos.'},
 {direction:'fr-pt',prompt:'É preciso … o bom tempo.',translation:'Il faut profiter du beau temps.',solution:'É preciso aproveitar o bom tempo.'},
 {direction:'fr-pt',prompt:'Na primavera, eles vão … ao parque.',translation:'Au printemps, ils vont courir au parc.',solution:'Na primavera, eles vão correr ao parque.'}]}
+
+,
+{
+ id:'pt-les-25',sourceLessonNumber:25,level:'A1',title:'Collectionner, collectionner',sourceTitle:'Colecionar, colecionar',subtitle:'Parler de ses collections et de ses passe-temps',
+ sourcePages:{dialogue:[105],grammar:[107],exercises:[107]},
+ dialogue:[
+  ['','Queres ver a minha coleção de postais?','','Tu veux voir ma collection de cartes postales ?'],
+  ['','Sim, claro!','','Oui, bien sûr !'],
+  ['','Colecionar postais é um dos meus passatempos preferidos.','','Collectionner les cartes postales est l’un de mes passe-temps préférés.'],
+  ['','Mas também gosto bastante de colecionar selos e coisas antigas em bom estado.','','Mais j’aime aussi beaucoup collectionner les timbres et les objets anciens en bon état.'],
+  ['','E tu, fazes alguma coleção?','','Et toi, tu fais une collection ?'],
+  ['','Como sabes, o vermelho é a minha cor preferida.','','Comme tu le sais, le rouge est ma couleur préférée.'],
+  ['','Por isso, neste momento coleciono livros de capa vermelha.','','C’est pourquoi, en ce moment, je collectionne les livres à couverture rouge.'],
+  ['','Mas só compro livros úteis, não gasto dinheiro ao acaso.','','Mais je n’achète que des livres utiles, je ne dépense pas d’argent au hasard.'],
+  ['','Que coleção tão invulgar!','','Quelle collection insolite !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Preferidos est le participe passé du verbe preferir (« préférer »), employé ici comme adjectif : passatempos preferidos (« passe-temps préférés »).'},
+  {number:2,text:'Antigo signifie « ancien, vieux ». Il peut être opposé à novo (« neuf, nouveau »). Em bom estado signifie « en bon état ». La préposition em indique ici l’état dans lequel se trouvent les objets.'}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'O quarto é tão pequeno!',solution:'La chambre est si petite !'},
+  {direction:'pt-fr',prompt:'Qual é a tua cor preferida?',solution:'Quelle est ta couleur préférée ?'},
+  {direction:'pt-fr',prompt:'Tens algum passatempo?',solution:'As-tu un passe-temps ?'},
+  {direction:'pt-fr',prompt:'O que colecionas?',solution:'Qu’est-ce que tu collectionnes ?'},
+  {direction:'pt-fr',prompt:'Eles gastam dinheiro ao acaso.',solution:'Ils dépensent de l’argent au hasard.'},
+  {direction:'fr-pt',prompt:'… viagem para amanhã!',translation:'Bon voyage pour demain !',solution:'Boa viagem para amanhã!'},
+  {direction:'fr-pt',prompt:'A … do livro é castanha.',translation:'La couverture du livre est marron.',solution:'A capa do livro é castanha.'},
+  {direction:'fr-pt',prompt:'Gosto de … coisas … .',translation:'J’aime collectionner des choses anciennes.',solution:'Gosto de colecionar coisas antigas.'},
+  {direction:'fr-pt',prompt:'Tens … de comprar … de …?',translation:'Tu as besoin d’acheter des vêtements de printemps ?',solution:'Tens necessidade de comprar roupa de primavera?'},
+  {direction:'fr-pt',prompt:'Os vizinhos … às duas horas e … .',translation:'Les voisins arrivent à deux heures et demie.',solution:'Os vizinhos chegam às duas horas e meia.'}
+ ]
+}
 ];
