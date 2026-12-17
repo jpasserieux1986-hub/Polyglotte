@@ -269,5 +269,16 @@ export const germanSupplementaryLessons = [
   {number:2,text:'À l’impératif pluriel, on supprime le pronom personnel : ihr kommt devient Kommt! (« Venez ! »). La forme de politesse reprend l’impératif de la 3e personne du pluriel : Kommen Sie!'},
   {number:3,text:'Au présent, certains verbes ajoutent un -e- entre le radical et la terminaison à la 2e personne du singulier lorsque le radical se termine notamment par -t : du wartest. Cette voyelle apparaît aussi à la 2e personne du pluriel : ihr wartet.'},
   {number:4,text:'Dans une question, denn est une particule modale qui nuance la phrase. Selon le contexte, elle peut se traduire par « donc » : Was ist das denn? (« Qu’est-ce que c’est que ça, donc ? »).'}
+ ],exercises:[
+  {direction:'de-fr',prompt:'Wartet hier! Ich rufe ein Taxi.',solution:'Attendez ici ! J’appelle un taxi.'},
+  {direction:'de-fr',prompt:'Sie haben Krabben? Zeigen Sie mal!',solution:'Vous avez des crabes ? Faites voir (montrez-moi) !'},
+  {direction:'de-fr',prompt:'Warum seid ihr noch nicht fertig, Kinder?',solution:'Pourquoi n’êtes-vous pas encore prêts, [les] enfants ?'},
+  {direction:'de-fr',prompt:'Vorsicht! Dort kommt eine Krabbe.',solution:'Attention ! Voilà un crabe (là-bas vient un crabe).'},
+  {direction:'de-fr',prompt:'Das ist leider nicht möglich, wir haben keine Zeit.',solution:'Ce n’est malheureusement pas possible, nous n’avons pas le temps.'},
+  {direction:'fr-de',prompt:'… ist sehr groß und … gut.',translation:'La valise est très grande et elle ferme bien.',solution:'Der Koffer ist sehr groß und er schließt gut.'},
+  {direction:'fr-de',prompt:'Kinder, warum … allein, … ist Mama?',translation:'[Les] enfants, pourquoi êtes-vous seuls, où est maman ?',solution:'Kinder, warum seid ihr allein, wo ist Mama?'},
+  {direction:'fr-de',prompt:'… die Krabben nicht, die … noch.',translation:'Je ne mange pas les crabes, ils (ceux-ci) vivent encore.',solution:'Ich esse die Krabben nicht, die leben noch.'},
+  {direction:'fr-de',prompt:'… schnell — kommt … gleich.',translation:'Faites vite, le taxi arrive tout de suite.',solution:'Macht schnell — kommt das Taxi gleich.'},
+  {direction:'fr-de',prompt:'Iiih, … … denn? … mal!',translation:'Berk, qu’est-ce que c’est que ça ? Faites voir !',solution:'Iiih, was ist das denn? Zeigt mal!'}
  ]}
 ];
