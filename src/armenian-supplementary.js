@@ -805,7 +805,12 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես կհետևեմ ճաշին։',solution:'Je surveillerai le repas.'},
 {direction:'hy-fr',prompt:'Դու միայն ձուկը լվա։',solution:'Rince seulement le poisson.'},
 {direction:'hy-fr',prompt:'Ես չեմ կարող ֆուտբոլը կիսատ թողնել։',solution:'Je ne peux pas laisser le match en plan.'},
-{direction:'hy-fr',prompt:'Ես դեռ հեռուստացույցով ֆուտբոլն եմ դիտում։',solution:'Je regarde encore le football à la télévision.'}
+{direction:'hy-fr',prompt:'Ես դեռ հեռուստացույցով ֆուտբոլն եմ դիտում։',solution:'Je regarde encore le football à la télévision.'},
+{direction:'fr-hy',prompt:'Այսօր … դու կպատրաստես։',translation:'Aujourd’hui, c’est toi qui prépareras le repas.',solution:'Այսօր ճաշը դու կպատրաստես։'},
+{direction:'fr-hy',prompt:'Եթե դու …, ճաշը միասին կպատրաստենք։',translation:'Si tu n’y vois pas d’inconvénient, nous préparerons le repas ensemble.',solution:'Եթե դու դեմ չես, ճաշը միասին կպատրաստենք։'},
+{direction:'fr-hy',prompt:'Ես … հոգնած եմ զգում։',translation:'Je me sens très fatiguée.',solution:'Ես շատ հոգնած եմ զգում։'},
+{direction:'fr-hy',prompt:'Շատ լավ … է։',translation:'C’est une très bonne idée.',solution:'Շատ լավ միտք է։'},
+{direction:'fr-hy',prompt:'Դու միայն … և … գնիր։',translation:'Achète seulement du poisson et des légumes.',solution:'Դու միայն ձուկ և բանջարեղեն գնիր։'}
 ]}
 
 ,
