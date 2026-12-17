@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode grec.
 export const greekSupplementaryLessons = [
- {id:'el-les-10',sourceLessonNumber:10,level:'A1',title:"Dans l’autobus",subtitle:"Arriver au port et attendre le bateau",dialogue:[
+ {id:'el-les-10',sourceLessonNumber:10,level:'A1',title:"Dans l’autobus", sourceTitle:"Στο λεωφορείο",subtitle:"Arriver au port et attendre le bateau",dialogue:[
   ['','Έρχομαι με το λεωφορείο.','Érchome me to leoforío.','J’arrive en bus.'],
   ['','Είμαι ήδη στο λιμάνι. Κι εσείς, πού είστε;','Íme ídi sto limáni. Ki esís, pú íste?','Je suis déjà au port. Et vous, où êtes-vous ?'],
   ['','Είμαστε στην αποβάθρα.','Ímaste stin apováthra.','Nous sommes sur le quai.'],
@@ -22,7 +22,7 @@ export const greekSupplementaryLessons = [
  ]}
 
 ,
- {id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court',subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
+ {id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court', sourceTitle:"Ο Νίκος τρέχει",subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
   ['','Λοιπόν, πού είναι ο Νίκος;','Lipón, pú íne o Níkos?','Alors, où est Nikos ?'],
   ['','Είναι στο λιμάνι. Τρέχει.','Íne sto limáni. Tréchi.','Il est au port. Il court.'],
   ['','Αχ! Ο Νίκος όλο τρέχει.','Ach! O Níkos ólo tréchi.','Ah ! Nikos est toujours en train de courir.'],
@@ -42,7 +42,7 @@ export const greekSupplementaryLessons = [
   "id": "el-les-12",
   "sourceLessonNumber": 12,
   "level": "A1",
-  "title": "Les amis",
+  "title": "Les amis", sourceTitle:"Οι φίλοι",
   "subtitle": "Présenter des amis et parler de leurs déplacements",
   "sourcePages": {
     "dialogue": [
