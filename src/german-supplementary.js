@@ -1404,4 +1404,86 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'Ich bin …, die Kartoffeln … … … .',translation:'Je suis sûr, les pommes de terre sont dans le placard.',solution:'Ich bin sicher, die Kartoffeln liegen im Schrank.'}
   ]
  }
+
+,
+ {
+  id:'de-les-45',sourceLessonNumber:45,level:'A1',title:'À la dernière minute',sourceTitle:'In der letzten Minute',subtitle:'Arriver au théâtre et trouver sa place',
+  sourcePages:{dialogue:[213,214,215,216],grammar:[213,214,215,216],exercises:[215,216,217,218]},
+  dialogue:[
+   ['','Wo warst du denn so lange?','','Mais où étais-tu donc si longtemps ?'],
+   ['','Auf dem Klo war eine Schlange.','','Il y avait une queue aux toilettes.'],
+   ['','Hoffentlich hat das Stück noch nicht angefangen.','','J’espère que la pièce n’a pas encore commencé.'],
+   ['','Wo sitzen wir? Unten oder oben?','','Où sommes-nous assis ? En bas ou en haut ?'],
+   ['','Unten, ganz vorn, in der zweiten Reihe. Komm!','','En bas, tout devant, dans la deuxième rangée. Viens !'],
+   ['','Oh, es ist schon dunkel.','','Oh, il fait déjà sombre.'],
+   ['','Ich glaube, hier sitzt niemand.','','Je crois qu’ici il n’y a personne.'],
+   ['','Setzen wir uns bis zur Pause hierhin.','','Asseyons-nous ici jusqu’à l’entracte.'],
+   ['','Hilfe! Oh, entschuldigen Sie bitte!','','Au secours ! Oh, excusez-moi, s’il vous plaît !'],
+   ['','Pst! Können Sie nicht still sein? Ruhe, bitte!','','Chut ! Vous ne pouvez pas vous taire ? Silence, s’il vous plaît !'],
+   ['','Was war denn?','','Mais qu’est-ce qui s’est passé ?'],
+   ['','Warum hast du geschrien?','','Pourquoi as-tu crié ?'],
+   ['','Auf meinem Platz hat schon jemand gesessen!','','Il y avait déjà quelqu’un d’assis à ma place !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Klo est une abréviation familière de das Klosett (« les toilettes »). Le mot plus courant et plus neutre est die Toilette.'},
+   {number:2,text:'Schlange signifie « serpent » mais aussi « file, queue » : Vor dem Eingang ist eine Schlange (« Il y a une queue devant l’entrée »).'},
+   {number:3,text:'Hoffentlich est un adverbe formé à partir de hoffen (« espérer ») : Hoffentlich hat das Stück noch nicht angefangen (« J’espère que la pièce n’a pas encore commencé »).'},
+   {number:4,text:'Sich setzen signifie « s’asseoir » (action de s’installer) ; sitzen signifie « être assis » (position). Setzen wir uns! (« Asseyons-nous ! ») ; Wir sitzen hier (« Nous sommes assis ici »).'},
+   {number:5,text:'Bis zu signifie « jusqu’à ». Devant un nom féminin au datif, zu der se contracte en zur : bis zur Pause (« jusqu’à l’entracte »).'},
+   {number:6,text:'Geschrien est le participe passé de schreien (« crier »), verbe fort : schreien, schrie, geschrien.'},
+   {number:7,text:'Hin indique un mouvement vers un lieu ; hierhin signifie « vers ici ». Dans Setzen wir uns hierhin, on exprime le déplacement jusqu’à la place où l’on va s’asseoir.'},
+   {number:8,text:'Jemand (« quelqu’un ») et niemand (« personne ») sont des pronoms indéfinis. Ils peuvent être employés seuls : Hier sitzt niemand (« Personne n’est assis ici »).'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Ich bin müde, ich setze mich fünf Minuten hierhin.',solution:'Je suis fatigué, je vais m’asseoir ici cinq minutes.'},
+   {direction:'de-fr',prompt:'Können wir anhalten? Ich muss auf das Klo.',solution:'Pouvons-nous nous arrêter ? Je dois aller aux toilettes.'},
+   {direction:'de-fr',prompt:'Komm schnell, hoffentlich gibt es keine Schlange.',solution:'Viens vite, j’espère qu’il n’y a pas de queue.'},
+   {direction:'de-fr',prompt:'Thomas hat ganz allein unten gesessen und Musik gehört.',solution:'Thomas est resté assis tout seul en bas et a écouté de la musique.'},
+   {direction:'de-fr',prompt:'Kommt da jemand? — Nein, da kommt niemand.',solution:'Est-ce que quelqu’un arrive ? — Non, il n’y a personne.'},
+   {direction:'fr-de',prompt:'… …, das Stück … … .',translation:'Je crois que la pièce a déjà commencé.',solution:'Ich glaube, das Stück hat angefangen.'},
+   {direction:'fr-de',prompt:'… dich nicht auf … …!',translation:'Ne t’assieds pas à ma place ou je crie !',solution:'Setz dich nicht auf meinen Platz, sonst schreie ich!'},
+   {direction:'fr-de',prompt:'… …, Sie sitzen … … .',translation:'Excusez-moi, vous êtes assis à ma place.',solution:'Entschuldigen Sie, Sie sitzen auf meinem Platz.'},
+   {direction:'fr-de',prompt:'Wo … …? Jetzt müssen wir … … warten.',translation:'Où étais-tu ? Maintenant nous devons attendre jusqu’à l’entracte.',solution:'Wo warst du? Jetzt müssen wir bis zur Pause warten.'},
+   {direction:'fr-de',prompt:'…! — Warum … du denn …? Hoffentlich … es Ihnen gut.',translation:'Au secours ! — Mais pourquoi avez-vous crié ? J’espère que tout va bien.',solution:'Hilfe! — Warum haben Sie denn geschrien? Hoffentlich geht es Ihnen gut.'}
+  ]
+ },
+ {
+  id:'de-les-46',sourceLessonNumber:46,level:'A1',title:'L’homme propose et Dieu dispose',sourceTitle:'Der Mensch denkt und Gott lenkt',subtitle:'Raconter des vacances gâchées par la pluie',
+  sourcePages:{dialogue:[217,218,219,220],grammar:[217,218,219,220],exercises:[221,222]},
+  dialogue:[
+   ['','Haben Sie schöne Ferien verbracht, Herr Sturm?','','Avez-vous passé de bonnes vacances, monsieur Sturm ?'],
+   ['','Nein, das kann man nicht sagen.','','Non, on ne peut pas dire cela.'],
+   ['','Oh, das tut mir Leid für Sie.','','Oh, je suis désolé pour vous.'],
+   ['','Was ist denn passiert?','','Mais que s’est-il passé ?'],
+   ['','Wir sind in die Berge gefahren wie jedes Jahr um diese Zeit.','','Nous sommes allés à la montagne comme chaque année à cette époque.'],
+   ['','Normalerweise ist im Juni das Wetter sehr schön.','','Normalement, il fait très beau en juin.'],
+   ['','Aber dieses Jahr hat es in den Bergen nur geregnet.','','Mais cette année, à la montagne, il n’a fait que pleuvoir.'],
+   ['','Die ersten Tage sind wir trotzdem rausgegangen.','','Les premiers jours, nous sommes quand même sortis.'],
+   ['','Aber nach vier Tagen Regen hatten wir genug.','','Mais après quatre jours de pluie, nous en avions assez.'],
+   ['','Wir sind nach Hause gefahren.','','Nous sommes rentrés à la maison.'],
+   ['','Und kaum zu Hause angekommen, war der Himmel blau und das Wetter herrlich!','','Et à peine arrivés à la maison, le ciel était bleu et le temps magnifique !']
+  ],
+  sourceNotes:[
+   {number:1,text:'Verbracht est le participe passé de verbringen (« passer du temps »). Le préfixe ver- est inséparable ; le participe passé ne prend donc pas ge-.'},
+   {number:2,text:'Passiert est le participe passé de passieren (« se passer, arriver »). Les verbes terminés par -ieren ne prennent pas le préfixe ge- au participe passé.'},
+   {number:3,text:'Les verbes qui expriment un déplacement se construisent souvent avec l’auxiliaire sein au parfait : Wir sind in die Berge gefahren (« Nous sommes allés à la montagne »).'},
+   {number:4,text:'In die Berge indique un déplacement vers la montagne (accusatif) ; in den Bergen indique une situation à la montagne (datif).'},
+   {number:5,text:'Das Wetter signifie « le temps qu’il fait ». Pour parler de la météo, on emploie souvent le sujet impersonnel es : Es regnet (« Il pleut »), Es hat geregnet (« Il a plu »).'},
+   {number:6,text:'Trotzdem signifie « malgré cela, quand même ».'},
+   {number:7,text:'Rausgehen (« sortir ») est un verbe à particule séparable : wir gehen raus ; au parfait, on dit wir sind rausgegangen.'},
+   {number:8,text:'Kaum … angekommen signifie « à peine arrivé ». Angekommen est le participe passé de ankommen (« arriver »), verbe à particule séparable qui se construit avec sein.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Ich habe meine Ferien zu Hause verbracht.',solution:'J’ai passé mes vacances à la maison.'},
+   {direction:'de-fr',prompt:'Wir sind wie jedes Jahr nach Italien gefahren.',solution:'Nous sommes allés en Italie comme tous les ans.'},
+   {direction:'de-fr',prompt:'Wir hatten herrliches Wetter.',solution:'Nous avons eu un temps magnifique.'},
+   {direction:'de-fr',prompt:'In den Bergen hat es die ganze Zeit geregnet.',solution:'À la montagne, il a plu tout le temps.'},
+   {direction:'de-fr',prompt:'Diese Woche bin ich nicht rausgegangen.',solution:'Cette semaine, je ne suis pas sorti.'},
+   {direction:'fr-de',prompt:'… kann man das … … .',translation:'Malheureusement, on ne peut pas le dire.',solution:'Leider kann man das nicht sagen.'},
+   {direction:'fr-de',prompt:'… sind … im Juni … .',translation:'Ils sont allés à la montagne en juin.',solution:'Sie sind in die Berge im Juni gefahren.'},
+   {direction:'fr-de',prompt:'Wo … … die Nacht …? Was … …?',translation:'Où as-tu passé la nuit ? Mais qu’est-ce qui s’est passé ?',solution:'Wo hast du die Nacht verbracht? Was ist passiert?'},
+   {direction:'fr-de',prompt:'Kaum … …, sind sie wieder … .',translation:'À peine arrivés à la maison, ils sont repartis.',solution:'Kaum zu Hause angekommen, sind sie wieder gefahren.'},
+   {direction:'fr-de',prompt:'… … war das Wetter …, aber in München … es nur … .',translation:'À la montagne, le temps était magnifique, mais à Munich, il n’a fait que pleuvoir.',solution:'In den Bergen war das Wetter herrlich, aber in München hat es nur geregnet.'}
+  ]
+ }
 ];
