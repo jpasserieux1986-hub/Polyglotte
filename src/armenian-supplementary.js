@@ -6,7 +6,14 @@ export const armenianSupplementaryLessons = [
   ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
   ['','Լավ եմ։','Lav ém','Je vais bien (bien je-suis).'],
   ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Vous-même, comment allez-vous ?']
- ],sourceNotes:[],grammar:[],exercises:[
+ ],sourceNotes:[
+{number:1,text:'En arménien, l’accent tonique porte sur la dernière syllabe du mot.'},
+{number:2,text:'La lettre յ (yé) se prononce exceptionnellement « é » dans ձեզ (dzez) ; elle se prononce généralement « yé » en début de mot et « é » ailleurs.'},
+{number:3,text:'Dans les groupes de consonnes, il faut prononcer toutes les consonnes. La lettre փ (p aspiré) a une valeur intermédiaire entre p et b.'},
+{number:4,text:'La lettre յ (yé) se lit « é » dans եք (éq), bien qu’elle se prononce généralement « yé » en début de mot.'},
+{number:5,text:'Les phrases arméniennes se terminent par le signe ։, y compris les phrases interrogatives.'},
+{number:6,text:'Le signe interrogatif ՞ se place généralement sur la voyelle de la dernière syllabe du mot interrogatif.'}
+],grammar:[],exercises:[
   {direction:'hy-fr',prompt:'Բարև։',solution:'Bonjour.'},
   {direction:'hy-fr',prompt:'Լավ եք։',solution:'Vous allez bien.'},
   {direction:'hy-fr',prompt:'Դուք լավ եք։',solution:'Vous, vous allez bien.'},
@@ -22,7 +29,12 @@ export const armenianSupplementaryLessons = [
   ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
   ['','Գնանք զբոսնենք։','Genanq zbosnéng','Allons nous promener.'],
   ['','Միասին գնանք։','Miasin genanq','Allons-y ensemble.']
- ],sourceNotes:[],grammar:[],exercises:[
+ ],sourceNotes:[
+{number:1,text:'ո (o) se prononce toujours « o ». ո (vo) se prononce également « o » lorsqu’il n’est pas en début de mot, comme dans տոն (tdon, « fête »).'},
+{number:2,text:'Les traits de liaison de la translittération indiquent que la consonne finale du premier mot se rattache à la voyelle initiale du suivant.'},
+{number:3,text:'Entre plusieurs consonnes, un « e » d’appui peut être prononcé sans être écrit, pour faciliter l’articulation : գնանք (genanq, « allons »).'},
+{number:4,text:'գ (g) se prononce toujours comme un g dur. Dans la translittération, on n’ajoute pas de u après g.'}
+],grammar:[],exercises:[
   {direction:'hy-fr',prompt:'Տոն է այսօր։',solution:'Aujourd’hui c’est fête.'},
   {direction:'hy-fr',prompt:'Այսօր լավ օր է։',solution:'Aujourd’hui c’est une bonne journée.'},
   {direction:'hy-fr',prompt:'Միասին գնանք զբոսնենք։',solution:'Allons nous promener ensemble.'},
@@ -87,7 +99,11 @@ export const armenianSupplementaryLessons = [
     [],
     []
   ],
-  "sourceNotes": [],
+  "sourceNotes": [
+    {"number":1,"text":"Après ղ (gh), բ (b) se prononce p."},
+    {"number":2,"text":"Il faut bien rouler le r dans սառը (sarre, « fraîche »)."},
+    {"number":3,"text":"La voyelle ու (ou) est une lettre à part entière dans l’alphabet arménien réformé. Elle provient historiquement de ո (vo) et ի (hioun) ; lorsqu’elle est initiale, seule la première partie prend la majuscule."}
+  ],
   "exercises": [
     {
       "direction": "hy-fr",
