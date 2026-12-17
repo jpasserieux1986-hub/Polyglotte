@@ -1079,8 +1079,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ամեն տարի նույն օրը գնում ենք …։',translation:'Tous les ans, le même jour, nous allons à Tsitsernakaberd.',solution:'Ամեն տարի նույն օրը գնում ենք Ծիծեռնակաբերդ։'},
 {direction:'fr-hy',prompt:'Մարդկային հոծ խմբերը գնում են …։',translation:'Des groupes denses de personnes vont là-bas.',solution:'Մարդկային հոծ խմբերը գնում են այնտեղ։'}
 ]},
-{id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437,
-{number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'}],grammar:[436,437],exercises:[437]},dialogue:[
+{id:'hy-les-50',sourceLessonNumber:50,level:'A1',title:'Nous allons manquer le train',sourceTitle:'Գնացքից ուշանում ենք',subtitle:'Se rendre rapidement à la gare et vérifier ses affaires',sourcePages:{dialogue:[435,436,437],grammar:[436,437],exercises:[437]},dialogue:[
 ['','Գնացքից ուշանում ենք, կարո՞ղ եք մեզ շտապ կայարան հասցնել։','','Nous allons manquer le train ! Pouvez-vous nous conduire rapidement à la gare ?'],
 ['','Չեմ խոստանում, բայց կաշխատեմ։','','Je ne vous le promets pas, mais j’essaierai.'],
 ['','Համեցե՛ք, նստեցե՛ք։ Ձեր բախտից, այսօր երթևեկությունը թեթև է։','','Prenez place ! Par chance, aujourd’hui la circulation est fluide.'],
@@ -1098,7 +1097,8 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Ձեր բախտից signifie « par chance / grâce à votre chance ». Երթևեկություն signifie « circulation ».'},
 {number:3,text:'Ստիպված կլինեինք est une forme conditionnelle : « nous aurions été obligés ».'},
 {number:4,text:'Մի-մի exprime une distribution : մի-մի բաժակ (« un verre chacun »).'}
-],exercises:[
+,
+{number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'}],exercises:[
 {direction:'hy-fr',prompt:'Կարող ենք դիմացի սրճարանում գարեջուր խմել։',solution:'Nous pouvons boire de la bière au café d’en face.'},
 {direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Ma carte d’identité et mon billet sont dans mon sac.'},
 {direction:'hy-fr',prompt:'Ինձ մոտ միայն քո տոմսն է։',solution:'Sur moi, je n’ai que ton billet.'},
