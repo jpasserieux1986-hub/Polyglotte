@@ -374,7 +374,8 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Warte, ich nehme auch den Zug nach Hannover.',solution:'Attends, moi aussi je prends le train pour Hanovre.'},
    {direction:'fr-de',prompt:'Achtung, die Türen …, steigen Sie bitte schnell …!',translation:'Attention, les portes se ferment, montez vite, s’il vous plaît !',solution:'Achtung, die Türen schließen, steigen Sie bitte schnell ein!'},
    {direction:'fr-de',prompt:'… mich …! Ich liebe …!',translation:'Ne m’oublie pas ! Je t’aime !',solution:'Vergiss mich nicht! Ich liebe dich!'},
-   {direction:'fr-de',prompt:'Der Zug … … Köln … um fünfzehn Uhr … ab. Wir nehmen den Zug um sechzehn Uhr fünf, das ist in fünf Minuten.',translation:'Le train pour Cologne part à quinze heures dix. Nous prenons le train à seize heures cinq, c’est dans cinq minutes.',solution:'Der Zug nach Köln fährt um fünfzehn Uhr zehn ab. Wir nehmen den Zug um sechzehn Uhr fünf, das ist in fünf Minuten.'},
+   {direction:'fr-de',prompt:'Der Zug … nach Köln … um fünfzehn Uhr zehn … .',translation:'Le train pour Cologne part à quinze heures dix.',solution:'Der Zug nach Köln fährt um fünfzehn Uhr zehn ab.'},
+   {direction:'fr-de',prompt:'Wir nehmen … um … Uhr …, das ist in … Minuten.',translation:'Nous prenons le train à seize heures cinq, c’est dans cinq minutes.',solution:'Wir nehmen den Zug um sechzehn Uhr fünf, das ist in fünf Minuten.'},
    {direction:'fr-de',prompt:'Um wie viel Uhr … Sie nach Hannover?',translation:'À quelle heure partez-vous pour Hanovre ?',solution:'Um wie viel Uhr fahren Sie nach Hannover?'}
   ]
  }
