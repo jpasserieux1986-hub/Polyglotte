@@ -1456,4 +1456,55 @@ exercises:[
  ],
  sourceNotes:[],exercises:[]
 }
+
+,
+{
+ id:'pt-les-45',sourceLessonNumber:45,level:'A1',title:'Acheter un téléphone portable',sourceTitle:'Comprar um telemóvel',subtitle:'Comparer des appareils et discuter des prix',
+ sourcePages:{dialogue:[191,192,193],grammar:[193],exercises:[193]},
+ dialogue:[
+  ['','Boa tarde! Posso ajudá-lo?','','Bonjour ! Puis-je vous aider ?'],
+  ['','Eu procuro um telemóvel…','','Je cherche un téléphone portable…'],
+  ['','Temos aqui um telemóvel de uma marca chinesa nova que é a melhor opção de todas porque tem uma excelente relação qualidade-preço.','','Nous avons ici un téléphone d’une nouvelle marque chinoise, qui est la meilleure option de toutes parce qu’il a un excellent rapport qualité-prix.'],
+  ['','Este preço é altíssimo!','','Ce prix est extrêmement élevé !'],
+  ['','Mas este não é o preço final. O telemóvel está em saldo, está com desconto.','','Mais ce n’est pas le prix final. Le téléphone est en solde, il est en promotion.'],
+  ['','Mesmo assim, não sei…','','Même comme ça, je ne sais pas…'],
+  ['','O que vale bem o dinheiro. Comparando com outros telemóveis com o mesmo preço, este é muito melhor.','','Il vaut vraiment son prix. Comparé à d’autres téléphones au même prix, celui-ci est bien meilleur.'],
+  ['','Tem uns equipamentos muito especiais, a câmara mostra o futuro. O cartão aumenta a memória do telemóvel e do utilizador.','','Il possède des équipements très spéciaux, l’appareil photo montre l’avenir. La carte augmente la mémoire du téléphone et de l’utilisateur.'],
+  ['','A caneta escreve no ecrã os pensamentos do utilizador. O telemóvel ligado à internet de wi-fi faz as contas do mês, etc.','','Le stylet écrit sur l’écran les pensées de l’utilisateur. Le téléphone connecté au Wi-Fi fait les comptes du mois, etc.'],
+  ['','OK. Muito obrigado por todas as sugestões inacreditáveis, mas eu quero comprar só um telemóvel… e o menos caro.','','D’accord. Merci beaucoup pour toutes ces suggestions incroyables, mais je veux acheter un seul téléphone… et le moins cher.']
+ ],
+ sourceNotes:[
+  {number:1,text:'A melhor opção de todas signifie « la meilleure option de toutes ». Melhor est le comparatif de bom (« bon ») et peut être employé comme superlatif avec o/a mais ou de todos.'},
+  {number:2,text:'Em saldo signifie « en solde » ; com desconto signifie « avec une réduction ». Menos caro est le comparatif de infériorité : « moins cher ». '}
+ ],
+ exercises:[
+  {direction:'pt-fr',prompt:'O empregado da loja era muito simpático.',solution:'L’employé du magasin était très sympathique.'},
+  {direction:'pt-fr',prompt:'A câmara do telemóvel é excelente.',solution:'L’appareil photo du téléphone est excellent.'},
+  {direction:'pt-fr',prompt:'Essa caneta não vale o seu preço.',solution:'Ce stylet ne vaut pas son prix.'},
+  {direction:'pt-fr',prompt:'Este é o telemóvel menos caro de todos.',solution:'C’est le téléphone le moins cher de tous.'},
+  {direction:'pt-fr',prompt:'O que sugeres?',solution:'Que suggères-tu ?'}
+ ]
+},
+{
+ id:'pt-les-46',sourceLessonNumber:46,level:'A1',title:'Plus on monte, plus dure est la chute',sourceTitle:'Quanto mais alto, maior a queda!',subtitle:'Parler de l’équilibre entre travail et vie familiale',
+ sourcePages:{dialogue:[195,196,197],grammar:[197],exercises:[197]},
+ dialogue:[
+  ['','Estou preocupada com o Ricardo.','','Je suis inquiète pour Ricardo.'],
+  ['','Tem trabalhado demasiado, nunca para e dorme muito pouco.','','Il travaille trop, ne s’arrête jamais et dort très peu.'],
+  ['','Mas tem subido bastante na carreira. O seu trabalho é valorizado e já foi promovido três vezes.','','Mais il a beaucoup progressé dans sa carrière. Son travail est apprécié et il a déjà été promu trois fois.'],
+  ['','Sim, mas ele não é uma máquina e tem de ter tempo para a família.','','Oui, mais ce n’est pas une machine et il doit avoir du temps pour sa famille.'],
+  ['','Não exageres. Por exemplo, a Margarida trabalha tanto como ele, está bem e consegue acompanhar a família.','','N’exagère pas. Par exemple, Margarida travaille autant que lui, elle va bien et arrive à suivre le rythme de sa famille.'],
+  ['','Mas o Ricardo é diferente. Ele é mais ambicioso do que a Margarida.','','Mais Ricardo est différent. Il est plus ambitieux que Margarida.'],
+  ['','Na minha opinião, a Margarida não é menos ambiciosa do que ele.','','À mon avis, Margarida n’est pas moins ambitieuse que lui.'],
+  ['','Mas a Margarida consegue encontrar um bom equilíbrio entre a sua vida de família e a profissional.','','Mais Margarida arrive à trouver un bon équilibre entre sa vie familiale et sa vie professionnelle.'],
+  ['','Tenho medo de que o Ricardo acabe por ficar doente com esta vida.','','J’ai peur que Ricardo finisse par tomber malade avec cette vie.'],
+  ['','Caso isso aconteça, deves avisá-lo. Já sabes: quanto mais alto, maior a queda!','','Si cela arrive, tu dois le prévenir. Tu sais bien : plus on monte, plus dure est la chute !']
+ ],
+ sourceNotes:[
+  {number:1,text:'Mais… do que exprime la comparaison de supériorité : mais ambicioso do que (« plus ambitieux que »). Tanto… como exprime l’égalité : trabalha tanto como ele (« il travaille autant que lui »).'},
+  {number:2,text:'Menos… do que exprime la comparaison d’infériorité : não é menos ambiciosa do que ele (« elle n’est pas moins ambitieuse que lui »).'},
+  {number:3,text:'Quanto mais… maior… est une construction corrélative qui exprime une proportion : Quanto mais alto, maior a queda (« plus on monte, plus dure est la chute »).'}
+ ],
+ exercises:[]
+}
 ];
