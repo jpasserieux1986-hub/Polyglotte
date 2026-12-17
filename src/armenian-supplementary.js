@@ -453,4 +453,102 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Ես հրավիրված եմ Երևան։',solution:'Je suis invité à Erevan.'},
 {direction:'hy-fr',prompt:'Այսօր ի՞նչ օր է։',solution:'Quel jour sommes-nous aujourd’hui ?'}
 ]}
+
+,
+{id:'hy-les-26',sourceLessonNumber:26,level:'A1',title:'Dans la nature',sourceTitle:'Բնության գրկում',subtitle:'Proposer une sortie et préparer un pique-nique',sourcePages:{dialogue:[362,363],grammar:[362,363],exercises:[363]},dialogue:[
+['','Արա՛մ, Աստղիկ, Գայանե, այնքան լավ եղանակ է դրսում, ինչո՞ւ եք նստել տանը։','Aram, Astghik, Gayané, aïnqan lav yéghanak é dersoum, intchou éq nestdél tdane','Aram, Astghik, Gayané, il fait tellement beau dehors, pourquoi restez-vous à la maison ?'],
+['','Բայց դու ի՞նչ ես առաջարկում։','Baïts dou intch és arratcharkoum','Mais que proposes-tu ?'],
+['','Եկե՛ք մեկնենք քաղաքից դուրս, բնության գրկում հաճելի ժամանակ անցկացնենք։','Yékéq méknénq kaghakits dours, benoutian gerkoum hatjéli jamanak antskatsnéng','Sortons de la ville et passons un agréable moment dans la nature.'],
+['','Ես հաճույքով բնության մեջ, խոտերի վրա կնախաճաշեի։','Yés hatjouïkov benoutian métch, khotéri vera kenakhatchachéi','Je déjeunerais volontiers dans la nature, sur l’herbe.'],
+['','Վերցնենք մեզ հետ հաց, երշիկ, վարունգ, լոլիկ և խաշած ձու։','Vértsnéng méz hétd hats, yérchik, varoung, lolik yév khachatz dzou','Emportons du pain, du saucisson, des concombres, des tomates et des œufs durs.'],
+['','Հա՛, աղը չմոռանանք։ Գայանեն առանց աղի ոչինչ չի ուտում։','Ha, aghe tchemorranang. Gayanén arrants aghi votchintch tchi outoum','Oui, n’oublions pas le sel ! Gayané ne mange rien sans sel.']
+],sourceNotes:[
+{number:1,text:'Առաջարկել signifie « proposer ». La forme առաջարկում ես exprime « tu proposes ».'},
+{number:2,text:'Կն… est ici une forme conditionnelle : կնախաճաշեի (« je déjeunerais »).'},
+{number:3,text:'Խաշած signifie « bouilli/cuit à l’eau » ; խաշած ձու signifie « œuf dur ». Առանց աղի signifie « sans sel ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Գայանեն ոչինչ չի ուտում։',solution:'Gayané ne mange rien.'},
+{direction:'hy-fr',prompt:'Մոռանանք մեզ հետ հաց վերցնել։',solution:'N’oublions pas d’emporter du pain.'},
+{direction:'hy-fr',prompt:'Աղը չմոռանանք։',solution:'N’oublions pas le sel.'},
+{direction:'hy-fr',prompt:'Գնանք խոտերի վրա նախաճաշելու։',solution:'Allons déjeuner sur l’herbe.'},
+{direction:'hy-fr',prompt:'Հաճելի ժամանակ կանցկացնենք այնտեղ։',solution:'Nous passerons un agréable moment là-bas.'}
+]},
+{id:'hy-les-27',sourceLessonNumber:27,level:'A1',title:'Quelle saison est la plus favorable ?',sourceTitle:'Տարվա ո՞ր եղանակն է հարմար',subtitle:'Parler des saisons et organiser les fêtes de fin d’année',sourcePages:{dialogue:[364,365,366,367],grammar:[364,365,366],exercises:[366,367]},dialogue:[
+['','Արա՛մ, դու հաճախ ես լինում Զանգեզուրում, քո կարծիքով տարվա ո՞ր եղանակն է ամենից ավելի հարմար այնտեղ գնալու համար։','Aram, dou hatjakh és linoum Zangézouroum, qo kartziqov tdarva vor yéghanakn é aménits avéli harmar aïntégh genalou hamar','Aram, tu vas souvent au Zanguézour. D’après toi, quelle est la saison la plus favorable pour y aller ?'],
+['','Աշունը, իհարկե, աշնանը բնությունը հատկապես գեղեցիկ է այնտեղ, եղանակը մեղմ է, մրգերը՝ առատ։','Achoune, iharké, achnane benoutioune hatdkapbés géghétsik é aïntégh, yéghanake méghm é, merqére arratd','L’automne, bien sûr. En automne, la nature y est particulièrement belle, le temps est doux et les fruits abondants.'],
+['','Ինչպես գիտես, ես ազգականներ ունեմ Գորիսում և շատ եմ ուզում Սուրբ Ծննդյան և Ամանորի տոները անցկացնել նրանց հետ։','Intchpbés gitdés, yés azgakannér ouném Gorisoum yév chatd ém ouzoum Sourp Tsnendian yév Amanori tdonére antskatsnél nerants hétd','Comme tu le sais, j’ai des parents à Goris et j’aimerais beaucoup passer avec eux les fêtes de Noël et du Nouvel An.'],
+['','Այդ դեպքում խորհուրդ եմ տալիս վերցնել տաք հագուստներ, ձմեռը շատ խիստ է Զանգեզուրում, որքան որ հիշում եմ…','Aïd dépbqoum khorhourt ém tdalis vértsnél tdaq hagoustdnér, dzemérre chatd khist é Zangézouroum, vorqan vor hichoum ém','Dans ce cas, je te conseille de prendre des vêtements chauds ; l’hiver est très rude au Zanguézour, autant que je me souvienne…'],
+['','Այո, որքան որ հիշում ես, ես ձյան և ցրտի ընկեր չեմ։ Ինչպես տեսնում ես, պետք է հետաձգեմ իմ գնալը մինչև գարուն կամ ամառ։','Ayo, vorqan vor hichoum és, yés dzian yév sertdi yéngér tchém. Intchpbés tdésnoum és, pbétdq é hétdadzegém im genale mintchév garoun kam amarr','Oui, autant que tu te souviennes, je ne suis pas ami de la neige ni du froid. Comme tu vois, je dois repousser mon départ jusqu’au printemps ou à l’été.'],
+['','Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։','Ourémen tdarévertchi tdonére ménq kanskatsnéng miasin','Alors, nous passerons les fêtes de fin d’année ensemble.']
+],sourceNotes:[
+{number:1,text:'La déclinaison arménienne utilise des désinences pour marquer la fonction des noms : génitif, datif, instrumental, locatif, etc.'},
+{number:2,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Հագուստ signifie « vêtement » ; տաք հագուստներ, « vêtements chauds ».'},
+{number:3,text:'Մինչև signifie « jusqu’à ». Տարեվերջի տոները signifie « les fêtes de fin d’année ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Աշունը տարվա ամենից ավելի հարմար եղանակն է։',solution:'L’automne est la saison la plus favorable de l’année.'},
+{direction:'hy-fr',prompt:'Բնությունը հատկապես գեղեցիկ է։',solution:'La nature est particulièrement belle.'},
+{direction:'hy-fr',prompt:'Մրգերը առատ են։',solution:'Les fruits sont abondants.'},
+{direction:'hy-fr',prompt:'Պետք է հետաձգեմ իմ գնալը մինչև գարուն։',solution:'Je dois repousser mon départ jusqu’au printemps.'},
+{direction:'hy-fr',prompt:'Ամանորի տոները կանցկացնենք միասին։',solution:'Nous passerons ensemble les fêtes du Nouvel An.'}
+]},
+{id:'hy-les-29',sourceLessonNumber:29,level:'A1',title:'Essayons de monter !',sourceTitle:'Փորձե՛ք բարձրանալ',subtitle:'Trouver une chambre d’hôtel et demander un aménagement',sourcePages:{dialogue:[370,371],grammar:[370,371],exercises:[371]},dialogue:[
+['','Ներողություն, դուք ազատ սենյակ ունե՞ք։','Néroghoutioun, douq azatd séniak ounéq','Pardon, avez-vous des chambres libres ?'],
+['','Տարվա այս եղանակին մի քիչ դժվար է, բայց ձեզ համար մի բան կանենք։','Tdarva aïs yéghanakin mi qitch dejvar é, baïts dzéz hamar mi ban kanénq','À cette saison de l’année, c’est un peu difficile, mais nous allons faire quelque chose pour vous.'],
+['','Իսկ քանի՞ տեղանոց սենյակ է պետք, երկու՞։','Isk qani tdéghanots séniak é pbétdq, yérkou','Pour combien de personnes vous faut-il une chambre, deux ?'],
+['','Այո, ինչպես տեսնում եք, տիկնոջս հետ եմ։','Ayo, intchpbés tdésnoum éq, tdiknojs hétd ém','Oui, comme vous le voyez, je suis avec mon épouse.'],
+['','Շատ լավ սենյակ ունեմ յոթերորդ հարկում, բայց վերելակը չի աշխատում, ոչի՞նչ։','Chatd lav séniak ouném yotérort harkoum, baïts vérélake tchi achkhatoum, votchintch','J’ai une très belle chambre au septième étage, mais l’ascenseur ne fonctionne pas. Cela ne vous dérange pas ?'],
+['','Գուցե ժամանակավորապես վերցնենք, մինչև ուրիշ սենյակ ազատվի…','Goutsé jamanakavorapbés vértsnéng, mintchév ourich séniak azatdvi','Nous allons peut-être la prendre provisoirement, en attendant qu’une autre chambre se libère…'],
+['','Մենք դեռ տաս օր այստեղ ենք։','Ménq dérr tdas or aïstégh énq','Nous sommes encore ici pour dix jours.'],
+['','Շատ լավ, այդ դեպքում վերցնենք ձեր իրերը և… փորձենք բարձրանալ։','Chatd lav, aïd dépbqoum vértsnéng dzér irére yév… portséng bardzranal','Très bien, dans ce cas prenons vos affaires et… essayons de monter !']
+],sourceNotes:[
+{number:1,text:'Տարվա այս եղանակին signifie « à cette saison de l’année ». եղանակ (« saison ») se décline ici au locatif.'},
+{number:2,text:'Տեղանոց qualifie une capacité : քանի տեղանոց սենյակ (« une chambre pour combien de personnes »).'},
+{number:3,text:'Ժամանակավորապես signifie « provisoirement ». Մինչև signifie « jusqu’à / en attendant que ».'},
+{number:4,text:'Le rez-de-chaussée est considéré comme le premier étage en Arménie ; le septième étage correspond donc à un niveau de plus qu’en France.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Վերցնենք ձեր իրերը և փորձենք բարձրանալ։',solution:'Prenons vos affaires et essayons de monter.'},
+{direction:'hy-fr',prompt:'Մենք դեռ երեք օր այստեղ ենք։',solution:'Nous sommes encore ici pour trois jours.'},
+{direction:'hy-fr',prompt:'Վերելակը չի աշխատում։',solution:'L’ascenseur ne fonctionne pas.'},
+{direction:'hy-fr',prompt:'Ես կնոջս հետ եմ։',solution:'Je suis avec mon épouse.'},
+{direction:'hy-fr',prompt:'Այս եղանակին ազատ սենյակներ շատ կան։',solution:'À cette saison, il y a beaucoup de chambres libres.'}
+]},
+{id:'hy-les-30',sourceLessonNumber:30,level:'A1',title:'Je ne peux pas aller à l’école',sourceTitle:'Դպրոց գնալ չեմ կարող',subtitle:'Parler de symptômes et de santé',sourcePages:{dialogue:[372,373,374],grammar:[373,374],exercises:[374]},dialogue:[
+['','Ես այսօր դպրոց գնալ չեմ կարող, կոկորդս ցավում է, իսկ երբ փորձում եմ վեր կենալ, գլուխս է պտտվում։','Yés aïsor depbrots genal tchém karogh, kokortes tsavoum é, isk yérp portsoum ém vér kénal, geloukhes é pbetdetdvoum','Aujourd’hui, je ne peux pas aller à l’école : j’ai mal à la gorge et, quand j’essaie de me lever, j’ai la tête qui tourne.'],
+['','Եկ, նախ ջերմությունդ չափենք, իսկ հետո գուցե պետք լինի բժիշկ կանչել. ասում են, թե հիմա օդի մեջ մանրէներ շատ կան։','Yék, nakh tdagoutiouned tchapénq, isk hétdo goutsé pbétdq lini béjichk kantchél, asoum én té hima oti métch manrénér chatd kan','Viens, prenons d’abord ta température, puis il faudra peut-être appeler un médecin ; il paraît qu’il y a beaucoup de microbes dans l’air en ce moment.'],
+['','Չէ՛, ոչինչ էլ պետք չէ, վաղը կլավանամ։','Tché, votchintch él pbétdq tché, vaghe kelavanam','Non, ce n’est pas nécessaire, demain j’irai mieux.'],
+['','Ահա թե ինչ։ Իսկ ի՞նչ դասեր ունես այսօր։','Aha té intch. Isk intch dasér ounés aïsor','Ah, je vois. Et quelles leçons as-tu aujourd’hui ?'],
+['','Աշխարհագրություն, պատմություն և… թվաբանություն։','Achkharhagroutioun, pbatmoutioun yév… tevabanoutioun','Géographie, histoire et… arithmétique.'],
+['','Լավ, հասկացա։ Ինձ թվում է, թե դու պարզապես երևակայական հիվանդ ես. վեր կաց շուտ, լվացվի՛ր, հագնվի՛ր և վազի՛ր դպրոց։','Lav, haskatsa. Indz tvoum é, té dou parzabés yérévakayakan hivand és. Vér kats choutd, levatsvir, haghnvir yév vazir depbrots','Bon, j’ai compris. Il me semble que tu es simplement un malade imaginaire : lève-toi vite, lave-toi, habille-toi et cours à l’école !']
+],sourceNotes:[
+{number:1,text:'Կոկորդս ցավում է signifie « j’ai mal à la gorge » ; le suffixe possessif indique ici « ma gorge ».'},
+{number:2,text:'Փորձել + infinitif signifie « essayer de faire quelque chose ». Վեր կենալ signifie « se lever ».'},
+{number:3,text:'La négation peut se construire avec ոչինչ (« rien ») et le verbe négatif : ոչինչ պետք չէ (« rien n’est nécessaire »).'},
+{number:4,text:'Լվացվել et հագնվել sont des verbes pronominaux : « se laver » et « s’habiller ». L’impératif est employé ici pour donner des instructions.'}
+],exercises:[
+{direction:'hy-fr',prompt:'Դու պարզապես երևակայական հիվանդ ես։',solution:'Tu es simplement un malade imaginaire.'},
+{direction:'hy-fr',prompt:'Ի՞նչ դասեր ունես այսօր։',solution:'Quelles leçons as-tu aujourd’hui ?'},
+{direction:'hy-fr',prompt:'Ոչինչ պետք չէ, վաղը կլավանամ։',solution:'Ce n’est pas nécessaire, demain j’irai mieux.'},
+{direction:'hy-fr',prompt:'Գուցե պետք լինի բժիշկ կանչել։',solution:'Il faudra peut-être appeler un médecin.'},
+{direction:'hy-fr',prompt:'Դպրոց գնալ չեմ կարող, գլուխս պտտվում է։',solution:'Je ne peux pas aller à l’école, j’ai la tête qui tourne.'}
+]},
+{id:'hy-les-31',sourceLessonNumber:31,level:'A1',title:'La photo de famille',sourceTitle:'Ընտանեկան լուսանկարը',subtitle:'Présenter les membres de sa famille',sourcePages:{dialogue:[375,376],grammar:[375,376],exercises:[376]},dialogue:[
+['','Սա ձեր ընտանիքի լուսանկա՞րն է։','Sa dzér entdanigi lousankarn é','C’est la photo de votre famille ?'],
+['','Այո, այս կինը, որին տեսնում եք լուսանկարի կենտրոնում, մայրս է, իսկ նրա կողքի տղամարդը՝ հայրս։','Ayo, aïs kine, vorin tdésnoum éq lousankari kéntdronoum, maïres é, isk nera koghqi tdeghamarté, haïres','Oui, cette dame que vous voyez au centre de la photo est ma mère, et l’homme à côté d’elle est mon père.'],
+['','Որքա՜ն երիտասարդ են ձեր ծնողները, իսկ այս գեղեցկադեմ օրիորդը ձեր քույրը չէ՞։','Vorqan yéritdasart én dzér tzenoghnére, isk aïs géghétskadém oriorté dzér qouïre tché','Comme vos parents sont jeunes ! Et cette jolie demoiselle, n’est-ce pas votre sœur ?'],
+['','Ճիշտ է, քույրս է՝ Հասմիկը, իսկ հորս կողքի երիտասարդը եղբայրս է՝ Լևոնը։','Tchicht é, qouïres é, Hasmike, isk hores koghqi yéritdasarté yéghpaïres é, Lévone','Exactement, c’est ma sœur, Hasmik, et le jeune homme à côté de mon père est mon frère, Lévon.'],
+['','Եղբայրս ամուսնացած է, ահա նրա կինը և քենին։','Yéghpaïres amousnatsatz é, aha nera kine yév génin','Mon frère est marié ; voici sa femme et sa belle-sœur.'],
+['','Իսկ ո՞վ է ձեր քրոջ կողքին կանգնած այս տարեց կինը։','Isk ov é dzér qroj koghqin kangnatz aïs tdaréts kine','Et qui est cette dame âgée debout à côté de votre sœur ?'],
+['','Հորաքույրս է, նա շատ կապված է մեր ընտանիքի հետ։','Horaqouïres é, na chatd kapbvatz é mér entdanigi hétd','C’est ma tante paternelle ; elle est très attachée à notre famille.']
+],sourceNotes:[
+{number:1,text:'Les suffixes possessifs sont attachés au nom : մայրս (« ma mère »), հայրս (« mon père »), քույրս (« ma sœur »), եղբայրս (« mon frère »).'},
+{number:2,text:'Որin introduit une relative et signifie ici « que ». Le relatif est placé dans la proposition subordonnée.'},
+{number:3,text:'Հորաքույր signifie « tante paternelle ». Քենի désigne la belle-sœur, sœur de l’épouse.'},
+{number:4,text:'Կապված լինել մեկի հետ signifie « être attaché à quelqu’un / être lié à quelqu’un ».'}
+],exercises:[
+{direction:'hy-fr',prompt:'Հորաքույրս ամուսնացած է։',solution:'Ma tante paternelle est mariée.'},
+{direction:'hy-fr',prompt:'Նա կապված է մեր ընտանիքի հետ։',solution:'Elle est attachée à notre famille.'},
+{direction:'hy-fr',prompt:'Ո՞վ է ձեր քրոջ կողքին կանգնած։',solution:'Qui est debout à côté de votre sœur ?'},
+{direction:'hy-fr',prompt:'Լուսանկարի կենտրոնում մայրս է։',solution:'Au centre de la photo se trouve ma mère.'},
+{direction:'hy-fr',prompt:'Եղբայրս ամուսնացած է։',solution:'Mon frère est marié.'}
+]}
 ];
