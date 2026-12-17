@@ -575,3 +575,13 @@ body{background:#f7f9f8;color:#24352f}
   font-size: 12px !important;
   line-height: 1.6;
 }
+
+
+/* Titre du dialogue dans la langue source, suivi de son titre français. */
+.title-translation {
+  margin: -0.35rem 0 0.65rem;
+  color: var(--muted, #777);
+  font-size: 0.82rem;
+  line-height: 1.35;
+  font-weight: 400;
+}
