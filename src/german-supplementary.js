@@ -921,4 +921,76 @@ export const germanSupplementaryLessons = [
    {direction:'fr-de',prompt:'… … Sie eine Lektion pro Tag …?',translation:'Devez-vous ou êtes-vous obligé de faire une leçon par jour ?',solution:'Sollen oder müssen Sie eine Lektion pro Tag machen?'}
   ]
  }
+
+,
+ {
+  id:'de-les-32',sourceLessonNumber:32,level:'A1',title:'Un dangereux malentendu',sourceTitle:'Ein gefährliches Missverständnis',subtitle:'Parler d’un chien et demander la permission',
+  sourcePages:{dialogue:[147,148,149,150],grammar:[147,148,149,150],exercises:[149,150,151,152]},
+  dialogue:[
+   ['','Oh, der ist süß!','','Oh, qu’il est mignon !'],
+   ['','Wie alt ist der?','','Quel âge a-t-il ?'],
+   ['','Darf ich den streicheln?','','Puis-je le caresser ?'],
+   ['','Wenn Sie wollen.','','Si vous voulez.'],
+   ['','Au, der beißt ja, au, aua!','','Aïe, mais il mord, aïe, aïe !'],
+   ['','Mensch, das tut weh!','','Bon sang, ça fait mal !'],
+   ['','Halten Sie doch endlich Ihren Hund zurück!','','Mais enfin, retenez votre chien !'],
+   ['','Sie dürfen so einen Hund nicht frei laufen lassen!','','Vous n’avez pas le droit de laisser courir un chien comme ça en liberté !'],
+   ['','Sind Sie verrückt?','','Vous êtes fou ?'],
+   ['','Tut mir Leid, ich kenne den Hund nicht.','','Je suis désolé, je ne connais pas ce chien.'],
+   ['','Das ist nicht meiner.','','Ce n’est pas le mien.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Der signifie « celui-ci, celui-là » lorsqu’il est employé comme pronom démonstratif. Il remplace un nom déjà connu : Wie alt ist der? (« Quel âge a-t-il ? »).'},
+   {number:2,text:'Dürfen exprime la permission ou l’autorisation : Darf ich den streicheln? (« Puis-je le caresser ? »), Sie dürfen so einen Hund nicht frei laufen lassen (« Vous n’avez pas le droit de laisser courir un chien ainsi »).'},
+   {number:3,text:'Lassen signifie « laisser » ou « faire faire ». Dans laufen lassen, il signifie « laisser courir » : Man muss Kinder spielen lassen (« Il faut laisser les enfants jouer »).'},
+   {number:4,text:'Tut mir Leid (« je suis désolé ») signifie littéralement « cela me fait de la peine ». Das tut weh signifie « cela fait mal ».'},
+   {number:5,text:'Le possessif mein (« mon ») se décline comme l’article indéfini ein. À l’accusatif masculin, on emploie meinen : meinen Hund. Employé seul, meiner signifie « le mien ».'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Mama, warum dürfen wir den Apfelkuchen nicht essen?',solution:'Maman, pourquoi n’avons-nous pas le droit de manger le gâteau aux pommes ?'},
+   {direction:'de-fr',prompt:'Er hat ein Handy, aber er nimmt meins.',solution:'Il a un portable, mais il prend le mien.'},
+   {direction:'de-fr',prompt:'Achtung! Mein Hund beißt!',solution:'Attention ! Mon chien mord !'},
+   {direction:'de-fr',prompt:'Das Kind ist süß!',solution:'L’enfant est mignon !'},
+   {direction:'de-fr',prompt:'Tut mir Leid, Sie dürfen hier nicht telefonieren.',solution:'Je suis désolé, vous n’avez pas le droit de téléphoner ici.'},
+   {direction:'fr-de',prompt:'… …, mein Hund … … .',translation:'Je suis désolé, mon chien mord tout le monde.',solution:'Es tut mir Leid, mein Hund beißt alle.'},
+   {direction:'fr-de',prompt:'… … Sie morgen anrufen? — Wenn Sie … .',translation:'Puis-je vous appeler demain ? — Si vous voulez.',solution:'Darf ich Sie morgen anrufen? — Wenn Sie wollen.'},
+   {direction:'fr-de',prompt:'Iiih, mein Kuchen ist … …, und wie ist …?',translation:'Berk, mon gâteau est trop sucré, et comment est le tien ?',solution:'Iiih, mein Kuchen ist zu süß, und wie ist deiner?'},
+   {direction:'fr-de',prompt:'… man … … seinen Hund frei …?',translation:'A-t-on le droit de laisser courir librement son chien ?',solution:'Darf man seinen Hund frei laufen lassen?'},
+   {direction:'fr-de',prompt:'Aber das ist … …! Er ist nicht …, er ist nur … …!',translation:'Mais c’est un malentendu ! Il n’est pas dangereux, il est seulement un peu fou !',solution:'Aber das ist ein Missverständnis! Er ist nicht gefährlich, er ist nur ein wenig verrückt.'}
+  ]
+ },
+ {
+  id:'de-les-33',sourceLessonNumber:33,level:'A1',title:'La visite de la ville',sourceTitle:'Die Stadtbesichtigung',subtitle:'Visiter Cologne et se déplacer en ville',
+  sourcePages:{dialogue:[151,152,153,154],grammar:[151,152,153,154],exercises:[155,156]},
+  dialogue:[
+   ['','Meine Damen und Herren,','','Mesdames et messieurs,'],
+   ['','gegenüber ist der Bahnhof,','','en face, voici la gare,'],
+   ['','und links sehen Sie den Kölner Dom.','','et à gauche, vous voyez la cathédrale de Cologne.'],
+   ['','Wir müssen jetzt aussteigen und zu Fuß weitergehen.','','Nous devons maintenant descendre et continuer à pied.'],
+   ['','Um den Dom ist eine Fußgängerzone.','','Autour de la cathédrale, il y a une zone piétonne.'],
+   ['','Wir wollen zuerst den Dom besichtigen und dann die Altstadt.','','Nous voulons d’abord visiter la cathédrale, puis la vieille ville.'],
+   ['','Zum Schluss dürfen Sie ein „Kölsch“ trinken, das typische Bier von hier.','','À la fin, vous pourrez boire une Kölsch, la bière typique d’ici.'],
+   ['','Und wer kein Bier mag, bekommt ein Glas Apfelschorle.','','Et ceux qui n’aiment pas la bière auront un verre d’Apfelschorle.']
+  ],
+  sourceNotes:[
+   {number:1,text:'Gegenüber signifie « en face de ». Dans la phrase, il indique la position de la gare par rapport au lieu où se trouve le groupe.'},
+   {number:2,text:'Zu Fuß signifie « à pied ». Fuß (« pied ») est masculin ; son pluriel est Füße.'},
+   {number:3,text:'Die Fußgängerzone signifie « la zone piétonne ». Zone est féminin et Fußgänger est formé à partir de Fuß (« pied ») et Gänger (« personne qui marche »).'},
+   {number:4,text:'Besichtigen signifie « visiter » un lieu ou un monument. Le dialogue oppose la visite de la cathédrale à celle de la vieille ville : zuerst … und dann (« d’abord… puis… »).'},
+   {number:5,text:'Kölsch est le nom de la bière typique de Cologne. Das Bier est neutre ; Apfelschorle est une boisson à base de jus de pomme et d’eau gazeuse.'},
+   {number:6,text:'Wer (« celui qui, quiconque ») peut introduire une proposition relative : Wer kein Bier mag, bekommt ein Glas Apfelschorle (« Celui qui n’aime pas la bière reçoit un verre d’Apfelschorle »). Le verbe conjugué se place à la fin de la proposition subordonnée.'}
+  ],
+  exercises:[
+   {direction:'de-fr',prompt:'Wir fahren nächstes Wochenende nach Köln.',solution:'Nous irons à Cologne le week-end prochain.'},
+   {direction:'de-fr',prompt:'Wer nicht zu Fuß gehen will, nimmt die U-Bahn.',solution:'Celui qui ne veut pas aller à pied prend le métro.'},
+   {direction:'de-fr',prompt:'Zum Schluss wollen wir den Dom besichtigen.',solution:'Pour finir, nous allons visiter la cathédrale.'},
+   {direction:'de-fr',prompt:'Ich mag keine Frankfurter Würstchen und Sie?',solution:'Je n’aime pas les saucisses de Francfort, et vous ?'},
+   {direction:'de-fr',prompt:'Sie müssen hier aussteigen.',solution:'Vous devez descendre ici.'},
+   {direction:'fr-de',prompt:'… kein Bier, … ein Glas Wein.',translation:'Elle n’aime pas la bière, elle voudrait un verre de vin.',solution:'Sie mag kein Bier, sie möchte ein Glas Wein.'},
+   {direction:'fr-de',prompt:'Wir kommen jetzt in … … und gehen natürlich … … weiter.',translation:'Nous arrivons maintenant dans la zone piétonne et allons continuer, évidemment, à pied.',solution:'Wir kommen jetzt in die Fußgängerzone und gehen natürlich zu Fuß weiter.'},
+   {direction:'fr-de',prompt:'Kennen Sie die … …?',translation:'Connaissez-vous la vieille ville de Hambourg ?',solution:'Kennen Sie die Hamburger Altstadt?'},
+   {direction:'fr-de',prompt:'Morgen … ich … nicht, ich mache … … .',translation:'Demain je ne peux pas, je fais une visite de la ville.',solution:'Morgen kann ich nicht, ich mache eine Stadtbesichtigung.'},
+   {direction:'fr-de',prompt:'Wer den Kölner Dom … …, muss hier … .',translation:'Celui qui veut visiter la cathédrale de Cologne doit descendre ici.',solution:'Wer den Kölner Dom besichtigen will, muss hier aussteigen.'}
+  ]
+ }
 ];
