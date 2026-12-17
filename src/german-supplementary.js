@@ -1243,10 +1243,10 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Fahrräder sind umweltfreundlich, sie fahren ohne Benzin.',solution:'Les vélos sont écologiques, ils roulent sans essence.'},
    {direction:'de-fr',prompt:'Er hat von seinen Eltern zum Geburtstag einen Anzug gekriegt.',solution:'Pour son anniversaire, il a reçu un costume de ses parents.'},
    {direction:'fr-de',prompt:'Wo ist … Wagen? — … … ihn … .',translation:'Où est ta voiture ? — Je l’ai vendue.',solution:'Wo ist dein Wagen? — Ich habe ihn verkauft.'},
-   {direction:'fr-de',prompt:'Was … du … zum Geburtstag …?',translation:'Qu’est-ce qu’on t’a offert pour ton anniversaire ?',solution:'Was hast du zum Geburtstag gekriegt?'},
+   {direction:'fr-de',prompt:'Was … du … zum Geburtstag …?',translation:'Qu’est-ce qu’on t’a offert pour ton anniversaire ?',solution:'Was hast du denn zum Geburtstag gekriegt?'},
    {direction:'fr-de',prompt:'Ihr Anzug … mir, Herr Berg. Wo … … …?',translation:'Votre costume me plaît, monsieur Berg. Où l’avez-vous acheté ?',solution:'Ihr Anzug gefällt mir, Herr Berg. Wo haben Sie ihn gekauft?'},
    {direction:'fr-de',prompt:'Das ist … . — Das stimmt, das ist … … .',translation:'C’est cher. — C’est vrai, ce n’est pas bon marché.',solution:'Das ist teuer. — Das stimmt, das ist nicht billig.'},
-   {direction:'fr-de',prompt:'Bringen Sie … … meinen Freunden! Ich … … .',translation:'Apportez encore une bière à mes amis ! C’est moi qui paie.',solution:'Bringen Sie noch ein Bier meinen Freunden! Ich zahle.'}
+   {direction:'fr-de',prompt:'Bringen Sie … … …! Ich … … .',translation:'Apportez encore une bière à mes amis ! C’est moi qui paie.',solution:'Bringen Sie meinen Freunden noch ein Bier! Ich zahle.'}
   ]
  }
 ];
