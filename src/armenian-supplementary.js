@@ -782,11 +782,14 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Երկարավիզ est un composé signifiant « au long cou ». Ընձուղտ signifie « girafe » ; փիղ՝ « éléphant ».'},
 {number:2,text:'Le suffixe -ավոր (-avor) permet de former des adjectifs : վտանգավոր (« dangereux »).'},
 {number:3,text:'L’impératif sert à donner des consignes : համբերի՛ր (« patiente »), մի հեռացիր (« ne t’éloigne pas »), նայիր (« regarde »).'},
-{number:4,text:'Կերակրել signifie « nourrir ». Ժամանակն է (« c’est le moment / il est l’heure de ») est suivi d’un infinitif.'}
+{number:4,text:'Կերակրել signifie « nourrir ». Ժամանակն է (« c’est le moment / il est l’heure de ») est suivi d’un infinitif.'},
+{number:5,text:'Le prohibitif (l’impératif négatif) se forme en plaçant մի devant l’impératif : մի՛ հեռացիր (« ne t’éloigne pas »). La négation porte l’accent.'},
+{number:6,text:'Les suffixes diminutifs -իկ, -ակ et -ուկ peuvent exprimer la familiarité ou l’affection : մայրիկ (« maman »), հայրիկ (« papa »).'},
+{number:7,text:'Օ՜ est une interjection et s’accompagne d’un point d’exclamation. D’autres interjections expriment la surprise, le regret ou la douleur.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Պետք է տուն վերադառնանք։',solution:'Il faut que nous retournions à la maison.'},
 {direction:'hy-fr',prompt:'Շան կերակրելու ժամանակն է արդեն։',solution:'Il est déjà temps de nourrir le chien.'},
-{direction:'hy-fr',prompt:'Վագրերը և գայլերը այստեղ են։',solution:'Les tigres et les loups sont là.'},
+{direction:'hy-fr',prompt:'Վագրերը և գայլերը վանդակների մեջ են։',solution:'Les tigres et les loups sont dans les cages.'},
 {direction:'hy-fr',prompt:'Առյուծները վտանգավոր կենդանիներ են։',solution:'Les lions sont des animaux dangereux.'},
 {direction:'hy-fr',prompt:'Արջերը և աղվեսները որտե՞ղ են։',solution:'Où sont les ours et les renards ?'},
 {direction:'fr-hy',prompt:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս … անունը։',translation:'Maman, comment s’appelle cet animal ?',solution:'Մայրի՛կ, մայրի՛կ, ի՞նչ է այս կենդանու անունը։'},
