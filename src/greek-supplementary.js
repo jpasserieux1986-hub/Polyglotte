@@ -574,18 +574,17 @@ export const greekSupplementaryLessons = [
    {number:7,text:'Πώς (« comment ? ») porte un accent et se distingue de πως (« que », conjonction). Exemple : Πώς σε λένε; (« Comment t’appelles-tu ? ») / Ξέρω πως δεν σ’ αρέσει (« Je sais que cela ne te plaît pas »).'},
    {number:8,text:'De nombreux adverbes se terminent en -α et sont formés à partir du neutre d’un adjectif : αργά (« tard, lentement »), γρήγορα (« vite »), καλά (« bien »), λίγο (« un peu »), μόνο (« seulement »), όλο (« tout le temps »), πολλά (« beaucoup »).'},
    {number:9,text:'Les verbes ont souvent un thème de présent et un thème d’aoriste. La révision donne notamment : ακούω → ακούσω (« écouter »), κλείνω → κλείσω (« fermer »), φθάνω → φθάσω (« arriver »), συνεχίζω → συνεχίσω (« continuer »), γυρίζω → γυρίσω (« retourner »), ταξιδεύω → ταξιδέψω (« voyager »), κοιτάζω → κοιτάξω (« regarder »), τρέχω → τρέξω (« courir »).'},
-   {number:10,text:'Certains verbes présentent une modification plus importante du radical à l’aoriste : βάζω → βάλω (« mettre »), βλέπω → δω (« voir »), τρώω → φάω (« manger »), πηγαίνω → πάω (« aller »), έρχομαι → έρθω (« venir »), μπαίνω → μπω (« entrer »), πίνω → πιω (« boire »), μένω → μείνω (« rester »), φεύγω → φύγω (« partir »), βρίσκω → βρω (« trouver »). Ces thèmes s’emploient notamment aprè  exercises:[
+   {number:10,text:'Certains verbes présentent une modification plus importante du radical à l’aoriste : βάζω → βάλω (« mettre »), βλέπω → δω (« voir »), τρώω → φάω (« manger »), πηγαίνω → πάω (« aller »), έρχομαι → έρθω (« venir »), μπαίνω → μπω (« entrer »), πίνω → πιω (« boire »), μένω → μείνω (« rester »), φεύγω → φύγω (« partir »), βρίσκω → βρω (« trouver »). Ces thèmes s’emploient notamment après να et θα.'}
+  ],
+  exercises:[
    {direction:'el-fr',prompt:'Μικρά νησιά, μεγάλα νησιά.',solution:'De petites îles, de grandes îles.'},
    {direction:'el-fr',prompt:'Μικρά βουνά, μεγάλα βουνά.',solution:'De petites montagnes, de grandes montagnes.'},
    {direction:'el-fr',prompt:'Θέλω να πιω, θέλουμε να πιούμε.',solution:'Je veux boire, nous voulons boire.'},
    {direction:'el-fr',prompt:'Μπροστά στο βουνό, πίσω από τα βουνά.',solution:'Devant la montagne, derrière les montagnes.'},
    {direction:'el-fr',prompt:'Πηγαίνω, πηγαίνεις, πηγαίνει, πηγαίνουμε, πηγαίνετε, πηγαίνουν.',solution:'Je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.'},
    {direction:'el-fr',prompt:'Πάω, πας, πάει, πάμε, πάτε, πάνε / παν.',solution:'Je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.'}
-  ]  ],
-  exercises:[]
- }
-
-,
+  ]
+ },
  {
   id:'el-les-28-revision-dialogue',sourceLessonNumber:28,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Organiser une sortie à la mer et proposer de venir chercher un ami',
   sourcePages:{dialogue:[97,98]},dialogue:[
@@ -722,30 +721,33 @@ export const greekSupplementaryLessons = [
   dialogue:[
    ['','Μετά από ένα ταξίδι δώδεκα ωρών, οι επιβάτες ετοιμάζονται να αποβιβαστούν.','Metá apó éna taxídhi dódheka orón, i epivátes etimázonde na apovivastoún.','Après un voyage de douze heures, les passagers se préparent à débarquer.'],
    ['','Το πλοίο κάνει μανούβρα για να προσεγγίσει το λιμάνι.','To plío káni manoúvra ya na prosegh ísi to limáni.','Le bateau manœuvre pour s’approcher du port.'],
-   ['','Μετά από λίγο τα παιδιά βγαίνουν σ’ ένα δρόμο γεμάτο από κόσμο και διασχίζουν την πλατεία.','Metá apó lígo ta pedhiá vghénoun s’ éna dh rómo yemáto apó kósmo ke dhi aschízoun tin platía.','Après un moment, les enfants débouchent dans une rue pleine de monde et traversent la place.'],
+   ['','Μετά από λίγο τα παιδιά βγαίνουν σ’ ένα δρόμο γεμάτο από κόσμο και διασχίζουν την πλατεία.','Metá apó lígo ta pedhiá vghénoun s’ éna drómo yemáto apó kósmo ke dhi aschízoun tin platía.','Après un petit moment, les enfants débouchent dans une rue pleine de monde et traversent la place.'],
    ['','Ο πρωινός ήλιος είναι ήδη ζεστός.','O proinós ílios íne ídhi zestós.','Le soleil matinal est déjà chaud.'],
    ['','Τα παιδιά, κουβαλώντας ένα σακίδιο, μια τσάντα','Ta pedhiá, kouvalóntas éna sakídhio, mia tsánta','Les enfants, portant un sac à dos, un sac'],
-   ['','ή τραβώντας τη βαλίτσα τους, φθάνουν στον σταθμό λεωφορείων.','í travóntas ti valítsa tous, fthánoun ston stathmó leoforíon.','ou tirant leur valise, arrivent à la gare routière.'],
-   ['','Εκεί αγοράζουν εισιτήρια για το χωριό.','Ekí aghorázoun isit íria ya to chorió.','Là, ils achètent des billets pour le village.'],
-   ['','Θέλουμε εισιτήρια με επιστροφή για Ακροχώρι, παρακαλώ.','Théloume isit íria me epistrofí ya Akrochóri, parakaló.','Nous voudrions des billets aller-retour pour Akrokhori, s’il vous plaît.'],
+   ['','ή τραβώντας τη βαλίτσα-τρόλεϊ πάνε στον σταθμό λεωφορείων των ΚΤΕΛ.','í travóntas ti valítsa-trólei páne ston stathmó leoforíon ton KTEL.','ou tirant leur valise à roulettes, se rendent à la gare routière des KTEL.'],
+   ['','Εκεί αγοράζουν εισιτήρια για το χωριό.','Ekí aghorázoun isitíria ya to chorió.','Là, ils achètent des billets pour le village.'],
+   ['','Θέλουμε εισιτήρια με επιστροφή για Ακροχώρι, παρακαλώ.','Théloume isitíria me epistrofí ya Akrochóri, parakaló.','Nous voudrions des billets aller-retour pour Akrokhori, s’il vous plaît.'],
    ['','Πόσα άτομα είστε;','Pósa átoma íste?','Combien de personnes êtes-vous ?'],
    ['','Τρία άτομα.','Tría átoma.','Trois personnes.'],
-   ['','Ο υπάλληλος τους δίνει τα εισιτήρια.','O ipállilos tous dhíni ta isit íria.','L’employé leur donne les billets.']
+   ['','Ο υπάλληλος τους δίνει τα εισιτήρια.','O ipállilos tous dhíni ta isitíria.','L’employé leur donne les billets.']
   ],
   sourceNotes:[
-   {number:1,text:'Ετοιμάζομαι signifie « se préparer ». Αποβιβάζομαι signifie « débarquer » ; son contraire est επιβιβάζομαι (« embarquer »). Ces verbes sont à la voix médio-passive.'},
-   {number:2,text:'Κάνω μανούβρα signifie « manœuvrer ». Προσεγγίζω signifie « s’approcher de, approcher ». Για να introduit un but et se construit avec le subjonctif : για να προσεγγίσει (« pour s’approcher »).'},
-   {number:3,text:'Κουβαλώντας (« en portant ») et τραβώντας (« en tirant ») sont des formes participiales invariables qui expriment une action simultanée à celle du verbe principal.'},
-   {number:4,text:'Το ΚΤΕΛ est l’acronyme de Κοινά Ταμεία Εισπράξεων Λεωφορείων, le réseau de transport interurbain par autocars en Grèce.'},
+   {number:1,text:'Les formes en -ούνται dans ετοιμάζονται (« ils se préparent ») et αποβιβάζονται (« ils débarquent ») correspondent au subjonctif aoriste médio-passif après να : να ετοιμαστούν, να αποβιβαστούν.'},
+   {number:2,text:'Κουβαλώντας (« en portant ») est le participe présent de κουβαλάω ; τραβώντας (« en tirant ») est celui de τραβάω. Les verbes en -ώ forment ici le participe en -ώντας ; il reste invariable.'},
+   {number:3,text:'ΚΤΕΛ signifie Κοινά Ταμεία Εισπράξεων Λεωφορείων et désigne le réseau coopératif de lignes d’autocars interurbains en Grèce.'},
+   {number:4,text:'Les radicaux d’aoriste des verbes nouveaux sont notamment : αγοράζω → αγοράσω, προσεγγίζω → προσεγγίσω, διασχίζω → διασχίσω. D’autres verbes changent davantage : βγαίνω → βγω, δίνω → δώσω, τραβάω → τραβήξω, φοράω → φορέσω.'},
    {number:5,text:'Εισιτήριο με επιστροφή signifie « billet aller-retour ». Άτομο signifie « personne » ; son pluriel neutre est άτομα.'}
   ],
-  exerci  exercises:[
+  exercises:[
    {direction:'el-fr',prompt:'Τα πλοία διασχίζουν τη θάλασσα.',solution:'Les navires traversent la mer.'},
    {direction:'el-fr',prompt:'Δεν ξέρω την ώρα άφιξης.',solution:'Je ne connais pas l’heure d’arrivée.'},
    {direction:'el-fr',prompt:'Όταν το πλοίο φθάνει στο λιμάνι, οι επιβάτες αποβιβάζονται τραβώντας τις βαλίτσες τους.',solution:'Lorsque le navire arrive au port, les passagers débarquent en tirant leurs valises.'},
    {direction:'el-fr',prompt:'Η θάλασσα αστράφτει κάτω από τον ήλιο.',solution:'La mer scintille sous le soleil.'},
    {direction:'el-fr',prompt:'Περιμένω τη βαλίτσα μου, είναι μαύρη.',solution:'J’attends ma valise, elle est noire.'}
-  ]  id:'el-les-33',sourceLessonNumber:33,level:'A1',title:'Les transports dans l’île',sourceTitle:'Οι συγκοινωνίες στο νησί',subtitle:'Se déplacer en bus et rejoindre une maison de campagne',
+  ]
+ },
+ {
+  id:'el-les-33',sourceLessonNumber:33,level:'A1',title:'Les transports dans l’île',sourceTitle:'Οι συγκοινωνίες στο νησί',subtitle:'Se déplacer en bus et rejoindre une maison de campagne',
   sourcePages:{dialogue:[113,114,115,116],grammar:[113,114,115,116],exercises:[115,116]},
   dialogue:[
    ['','Ο παππούς κάλεσε το Νίκο και τους φίλους του.','O papoús kálese to Níko ke tous fí lous tou.','Le grand-père a invité Nikos et ses amis.'],
