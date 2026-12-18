@@ -1327,7 +1327,10 @@ export const germanSupplementaryLessons = [
    {number:3,text:'Im est la contraction de in + dem. Pour situer un lieu dans une région, on emploie le datif : im Osten (« à l’est »), im Westen (« à l’ouest »).'},
    {number:4,text:'Wohin demande une destination (« où va-t-on ? ») ; wo demande un lieu où l’on se trouve (« où est-ce ? »). Wohin fahren Sie? (« Où allez-vous ? ») ; Wo liegt Dresden? (« Où se trouve Dresde ? »).'},
    {number:5,text:'Liegen signifie « se trouver, être situé ». Dresden liegt im Osten von Deutschland (« Dresde se trouve à l’est de l’Allemagne »).'},
-   {number:6,text:'Sich lohnen signifie « en valoir la peine » : Die Reise lohnt sich (« Le voyage en vaut la peine »). Le verbe est pronominal.'}
+   {number:6,text:'Sich lohnen signifie « en valoir la peine » : Die Reise lohnt sich (« Le voyage en vaut la peine »). Le verbe est pronominal.'},
+   {number:7,text:'Mit (« avec ») est suivi du datif : mit langer Geschichte (« avec une longue histoire »). Comme le nom Geschichte est féminin et sans article, l’adjectif lang prend ici la terminaison -er au datif.'},
+   {number:8,text:'Euch est le datif de ihr (« vous », pluriel familier) : Ich schwöre euch (« Je vous jure »). Il ne faut pas le confondre avec Ihnen, forme de politesse.'},
+   {number:9,text:'Es gibt (« il y a ») est suivi de l’accusatif : Es gibt viel zu sehen (« Il y a beaucoup à voir »). Lorsque l’on ajoute un infinitif, celui-ci est précédé de zu et se place à la fin : Es gibt hier nichts zu sehen (« Il n’y a rien à voir ici »).'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Ich möchte München besser kennenlernen.',solution:'Je voudrais mieux connaître Munich.'},
