@@ -1522,8 +1522,8 @@ exercises:[
   {direction:'pt-fr',prompt:'Nós estamos mais ou menos contentes com o novo emprego.',solution:'Nous sommes plus ou moins contents de notre nouvel emploi.'},
   {direction:'fr-pt',prompt:'Eles não podem … razão.',translation:'Ils ne peuvent pas avoir raison.',solution:'Eles não podem ter razão.'},
   {direction:'fr-pt',prompt:'Tu não tens … de não fazer nada?',translation:'Tu n’as pas envie de ne rien faire ?',solution:'Tu não tens vontade de não fazer nada?'},
-  {direction:'fr-pt',prompt:'Agora porque estás tão …?',translation:'Alors pourquoi es-tu aussi fatiguée ?',solution:'Agora porque estás tão cansada?'},
-  {direction:'fr-pt',prompt:'Eles aproveitaram o fim de semana prolongado … visitar a campanha.',translation:'Ils ont profité du long week-end pour visiter la campagne.',solution:'Eles aproveitaram o fim de semana prolongado para visitar a campanha.'},
+  {direction:'fr-pt',prompt:'Agora porque estás tão …?',translation:'Alors pourquoi es-tu aussi fatigué ?',solution:'Agora porque estás tão cansado?'},
+  {direction:'fr-pt',prompt:'Eles aproveitaram o fim de semana prolongado … visitar o campo.',translation:'Ils ont profité du long week-end pour visiter la campagne.',solution:'Eles aproveitaram o fim de semana prolongado para visitar o campo.'},
   {direction:'fr-pt',prompt:'A sua nova vida é tudo … rotineira.',translation:'Sa nouvelle vie est tout sauf routinière.',solution:'A sua nova vida é tudo menos rotineira.'}
  ]
 }
