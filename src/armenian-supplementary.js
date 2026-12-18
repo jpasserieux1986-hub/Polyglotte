@@ -1095,7 +1095,12 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Խումբ-խումբ signifie « par groupes ». Ձեռքներին signifie « dans les mains / à la main ».'},
 {number:2,text:'Եղեռնի հուշարձան signifie « monument du Génocide ». Հարգելու համար exprime le but : « afin d’honorer ».'},
 {number:3,text:'Ինքնատիպ signifie « original / singulier ». Կառույց signifie « construction / édifice ».'},
-{number:4,text:'Կազմված է signifie « est constitué de ». Շրջանակի ձևով signifie « en forme de cercle ».'}
+{number:4,text:'Կազմված է signifie « est constitué de ». Շրջանակի ձևով signifie « en forme de cercle ».'},
+{number:5,text:'Le mot interrogatif որտե՞ղ s’emploie lorsqu’il n’y a pas de déplacement, tandis que ո՞ւր s’emploie avec un verbe de mouvement : ո՞ւր են գնում (« où vont-ils ? »).'},
+{number:6,text:'Ձեռք (« main ») a pour pluriel ձեռքեր (« mains »). Les suffixes possessifs peuvent s’ajouter au nom : ձեռքս (« ma main »), ձեռքերս (« mes mains »).'},
+{number:7,text:'Les adjectifs qualificatifs précèdent le nom et restent invariables, même au pluriel : հոծ խմբեր (« groupes denses »), կարմիր մատիտ (« crayon rouge »).'},
+{number:8,text:'Եղեռն (« grand crime / catastrophe ») est le terme historique employé pour désigner le génocide arménien ; le manuel rappelle le contexte de la commémoration du 24 avril.'},
+{number:9,text:'Les suffixes possessifs -ս (« mon/ma ») et -դ (« ton/ta ») peuvent aussi renforcer le pronom : ինքս (« moi-même »), ինքդ (« toi-même »), ինքներս (« nous-mêmes »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հուշարձանի կենտրոնում վառվում է անմար կրակը։',solution:'Au milieu du monument brûle la flamme éternelle.'},
 {direction:'hy-fr',prompt:'Դա հուշարձանի մի մասն է միայն։',solution:'C’est seulement une partie du monument.'},
@@ -1127,7 +1132,10 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Ստիպված կլինեինք est une forme conditionnelle : « nous aurions été obligés ».'},
 {number:4,text:'Մի-մի exprime une distribution : մի-մի բաժակ (« un verre chacun »).'}
 ,
-{number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'}],exercises:[
+{number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'},
+{number:6,text:'Le complément d’objet direct inanimé se met au cas direct. Lorsqu’il s’agit d’une personne déterminée ou d’un animal personnifié, le complément se met généralement au datif.'},
+{number:7,text:'Les compléments circonstanciels de lieu peuvent être au cas direct, au datif, à l’ablatif, à l’instrumental ou au locatif selon le sens exprimé.'},
+{number:8,text:'Մոտս (« près de moi / sur moi ») est une tournure très courante pour exprimer ce que l’on a avec soi : Ինձ մոտ միայն իմ տոմսն է (« je n’ai que mon billet sur moi »).'}],exercises:[
 {direction:'hy-fr',prompt:'Կարող ենք դիմացի սրճարանում գարեջուր խմել։',solution:'Nous pouvons boire de la bière au café d’en face.'},
 {direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Ma carte d’identité et mon billet sont dans mon sac.'},
 {direction:'hy-fr',prompt:'Ինձ մոտ միայն քո տոմսն է։',solution:'Sur moi, je n’ai que ton billet.'},
@@ -1267,7 +1275,11 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Les noms arméniens n’ont pas de genre masculin ou féminin. L’adjectif est invariable et précède généralement le nom.'},
 {number:2,text:'L’alternance vocalique peut modifier ou faire disparaître certaines voyelles du radical lorsque le mot s’allonge par dérivation, déclinaison, conjugaison ou composition.'},
 {number:3,text:'La leçon propose un exercice récapitulatif de déclinaison : cas direct, génitif, datif, instrumental, locatif et ablatif.'},
-{number:4,text:'Les phrases de l’exercice sont tirées des leçons précédentes ; il s’agit de compléter les formes déclinées sans translittération.'}
+{number:4,text:'Les phrases de l’exercice sont tirées des leçons précédentes ; il s’agit de compléter les formes déclinées sans translittération.'},
+{number:5,text:'L’alternance vocalique concerne notamment les voyelles է, ե, ի et ու : գիրք (« livre ») devient գրքեր (« livres ») au pluriel, avec disparition de la voyelle du radical.'},
+{number:6,text:'Dans certains mots, la voyelle է du radical devient ի lors de la formation d’un dérivé : սեր (« amour ») donne սիրային (« amoureux / relatif à l’amour »).'},
+{number:7,text:'Les suffixes dérivationnels permettent de former des adjectifs et des noms : -ային, -ական, -ավոր, -ություն, -ում, -իչ, -իչք, -յա et -յան. Le sens dépend du radical et du suffixe.'},
+{number:8,text:'Les cas se reconnaissent à leurs désinences : le génitif marque notamment la relation ou l’appartenance, le datif le destinataire ou le complément de certains verbes, l’ablatif la provenance ou la séparation, l’instrumental le moyen ou la manière, et le locatif le lieu où l’on se trouve.'}
 ],exercises:[
 {direction:'fr-hy',prompt:'Ինձ … առաջարկեցին։',translation:'On m’a proposé un travail.',solution:'Ինձ աշխատանք առաջարկեցին։'},
 {direction:'fr-hy',prompt:'… հարցը երկար է տևում։',translation:'Le problème des valises dure longtemps.',solution:'Ճամպրուկների հարցը երկար է տևում։'},
