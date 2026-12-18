@@ -409,9 +409,9 @@ export const greekSupplementaryLessons = [
    ['','Ο Νίκος πηγαίνει στο χωριό κάθε εποχή,','O Níkos piyéni sto chorió káthe epოხí,','Nikos va au village à chaque saison,'],
    ['','δηλαδή κάθε τρεις μήνες.','diladhí káthe tris mínes.','c’est-à-dire tous les trois mois.'],
    ['','Παίρνει το πλοίο από τον Πειραιά,','Pérni to plío apó ton Pireá,','Il prend le bateau depuis le Pirée,'],
-   ['','συνήθως ταξιδεύει με ένα εισιτήριο οικονομικής θέσης.','siníthos taxidhévi me éna isit írio ikonomikís thésis.','habituellement, il voyage avec un billet de classe économique.'],
+   ['','συνήθως ταξιδεύει με ένα εισιτήριο οικονομικής θέσης.','Siníthos taxidhévi me éna isitírio ikonomikís thésis.','habituellement, il voyage avec un billet de classe économique.'],
    ['','Δεν έχει αυτοκίνητο και όταν φθάνει στο λιμάνι της Καλόνησου, παίρνει το λεωφορείο','Dhen échi aftokínito ke ótan ftháni sto limáni tis Kalónisou, pérni to leoforío','Il n’a pas de voiture et, quand il arrive au port de Kalonissos, il prend l’autocar'],
-   ['','και φτάνει στο χωριό, μετά από μισή ώρα περίπου.','ke ft áni sto chorió, metá apó misí óra perípou.','et arrive au village environ une demi-heure plus tard.']
+   ['','και φτάνει στο χωριό, μετά από μισή ώρα περίπου.','ke ftáni sto chorió, metá apó misí óra perípou.','et arrive au village environ une demi-heure plus tard.']
   ],
   sourceNotes:[
    {number:1,text:'Τρεις (« trois ») s’emploie avec les noms masculins et féminins ; τρία avec les noms neutres : τρεις μήνες (« trois mois »), τρία παιδιά (« trois enfants »).'},
@@ -420,11 +420,11 @@ export const greekSupplementaryLessons = [
    {number:4,text:'Φθάνω signifie « arriver ». Au présent : φθάνω, φθάνεις, φθάνει, φθάνουμε, φθάνετε, φθάνουν. On rencontre aussi la variante φτάνω.'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Θα πηγαίνεις στο χωριό κάθε μήνα;',solution:'Iras-tu au village chaque mois ?'},
-   {direction:'el-fr',prompt:'Ναι, κάθε δύο μήνες.',solution:'Oui, tous les deux mois.'},
-   {direction:'el-fr',prompt:'Τον παίρνεις;',solution:'Tu le prends ?'},
-   {direction:'el-fr',prompt:'Μ’ αρέσουν πολύ οι τουρίστες.',solution:'J’aime beaucoup les touristes.'},
-   {direction:'el-fr',prompt:'Δεν παίρνω το ταξί, είναι πολύ ακριβό.',solution:'Je ne prends pas le taxi, il est très cher.'},
+   {direction:'el-fr',prompt:'Θα πηγαίνεις στο χωριό κάθε μήνα;',solution:'Tu iras au village chaque mois ?'},
+   {direction:'el-fr',prompt:'Όχι, θα πηγαίνω κάθε δύο μήνες.',solution:'Non, j’irai tous les deux mois.'},
+   {direction:'el-fr',prompt:'Τον παίρνεις τηλέφωνο τώρα;',solution:'Tu lui téléphones maintenant ?'},
+   {direction:'el-fr',prompt:'Μ’ αρέσουν πολύ Οι Τέσσερις Εποχές του Βιβάλντι.',solution:'J’aime beaucoup Les Quatre Saisons de Vivaldi.'},
+   {direction:'el-fr',prompt:'Δεν παίρνω το ταξί εδώ, είναι πολύ ακριβό.',solution:'Je ne prends pas le taxi ici, c’est très cher.'},
    {direction:'fr-el',prompt:'Τα πλοία … στα … κάθε … .',translation:'Les bateaux vont dans les îles chaque jour.',solution:'Τα πλοία πηγαίνουν στα νησιά κάθε μέρα.'},
    {direction:'fr-el',prompt:'… το λεωφορείο … … είναι πολύ … .',translation:'Je prends l’autocar parce qu’il est très bon marché.',solution:'Παίρνω το λεωφορείο γιατί είναι πολύ φθηνό.'},
    {direction:'fr-el',prompt:'… κάνει …;',translation:'Combien cela coûte-t-il à peu près ?',solution:'Πόσο κάνει περίπου;'},
@@ -438,8 +438,8 @@ export const greekSupplementaryLessons = [
   dialogue:[
    ['','Το βράδυ κάνει δροσιά.','To vrádhi káni dhrosiá.','Le soir, il fait frais.'],
    ['','Τα άστρα λάμπουν στον ουρανό.','Ta ástra láboun ston ouranó.','Les étoiles brillent dans le ciel.'],
-   ['','Νυχτώνει κι οι παραλίες δεν φαίνονται πια από μακριά.','Nichtóni ki i paralíes dhen fé n onde pia apó makriá.','Il fait nuit et les côtes ne se voient plus de loin.'],
-   ['','Μόνο στο σκοτάδι αστράφτουν τα φώτα των κοντινών πόλεων και χωριών','Móno sto skotá dhi astráftoun ta fóta ton kondhinón póleon ke chorión','Seules dans l’obscurité scintillent les lumières des villes et villages proches'],
+   ['','Νυχτώνει κι οι παραλίες δεν φαίνονται πια από μακριά.','Nichtóni ki i paralíes dhen fénonde pia apó makriá.','Il fait nuit et les côtes ne se voient plus de loin.'],
+   ['','Μόνο στο σκοτάδι αστράφτουν τα φώτα των κοντινών πόλεων και χωριών','Móno sto skotádi astráftoun ta fóta ton kondhinón póleon ke chorión','Seules dans l’obscurité scintillent les lumières des villes et villages proches'],
    ['','και τα φώτα των άλλων πλοίων.','ke ta fóta ton állon plíon.','et les lumières des autres bateaux.'],
    ['','Οι νέοι κοιτάζουν προς τα κάτω τη μαύρη θάλασσα και τις άσπρες κορυφές των κυμάτων.','I néi kitázoun pros ta káto ti mávri thálassa ke tis ás pres korifés ton kimáton.','Les jeunes regardent en bas la mer noire et les crêtes blanches des vagues.'],
    ['','Αύριο θα είναι στην Καλόνησο.','Ávrio tha íne stin Kalóniso.','Demain, ils seront à Kalonissos.']
@@ -454,11 +454,10 @@ export const greekSupplementaryLessons = [
   ],
   exercises:[
    {direction:'el-fr',prompt:'Ποια είναι η πιο κοντινή πόλη;',solution:'Quelle est la ville la plus proche ?'},
-   {direction:'el-fr',prompt:'Πώς περνάτε τις ώρες σας;',solution:'Comment passez-vous vos heures ?'},
-   {direction:'el-fr',prompt:'Βγαίνεις έξω;',solution:'Sors-tu ?'},
-   {direction:'el-fr',prompt:'Τα φώτα των πόλεων φαίνονται από μακριά.',solution:'Les lumières des villes sont visibles de loin.'},
-   {direction:'el-fr',prompt:'Οι νέοι κοιτάζουν τη θάλασσα.',solution:'Les jeunes regardent la mer.'},
-   {direction:'el-fr',prompt:'Αύριο θα είναι στην Καλόνησο.',solution:'Demain, ils seront à Kalonissos.'}
+   {direction:'el-fr',prompt:'Πώς περνάς τις ώρες σου;',solution:'Comment passes-tu tes soirées ?'},
+   {direction:'el-fr',prompt:'Έλα το βράδυ να πάμε να πιούμε κάτι!',solution:'Viens ce soir, nous irons boire quelque chose !'},
+   {direction:'el-fr',prompt:'Τώρα τα χωριά δεν φαίνονται πια.',solution:'Maintenant, les villages ne se voient plus.'},
+   {direction:'el-fr',prompt:'Θα πάω στην πόλη σήμερα.',solution:'J’irai en ville aujourd’hui.'}
   ]
  }
 
