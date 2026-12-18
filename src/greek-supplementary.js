@@ -445,12 +445,13 @@ export const greekSupplementaryLessons = [
    ['','Αύριο θα είναι στην Καλόνησο.','Ávrio tha íne stin Kalóniso.','Demain, ils seront à Kalonissos.']
   ],
   sourceNotes:[
-   {number:1,text:'Το βράδυ signifie « le soir, la soirée ». Βράδυ est neutre ; son pluriel est βράδια : τα βράδια (« les soirs »).'},
-   {number:2,text:'Κάνει δροσιά signifie « il fait frais ». Δροσιά désigne la fraîcheur de l’air.'},
-   {number:3,text:'Το άστρο (« l’étoile ») forme le pluriel τα άστρα. Λάμπω signifie « briller » ; au pluriel : λάμπουν (« elles brillent »).'},
-   {number:4,text:'Νυχτώνει signifie « la nuit tombe, il fait nuit ». Φαίνονται (« ils/elles apparaissent, sont visibles ») est une forme de la voix médio-passive du verbe φαίνομαι.'},
-   {number:5,text:'Κοιτάζω signifie « regarder ». Η κορυφή (« le sommet, la crête ») et το κύμα (« la vague ») sont des noms neutres ou féminins ; le pluriel de κύμα est κύματα.'},
-   {number:6,text:'Αύριο signifie « demain ». Le futur se forme avec θα suivi du verbe : θα είναι (« ils seront »).'}
+   {number:1,text:'Το βράδυ signifie « le soir ». Βράδυ est un nom neutre ; la forme nominative et la forme accusative sont identiques. Dans το βράδυ (« le soir »), il s’agit de l’accusatif de temps, qui indique le moment où se déroule l’action.'},
+   {number:2,text:'Νυχτώνει signifie « la nuit tombe » ou « il fait nuit ». Le verbe νυχτώνω peut aussi s’employer à la voix médio-passive νυχτώνομαι, avec le sens d’« être surpris par la nuit ». Son radical aoriste est νυχτώσω.'},
+   {number:3,text:'Les noms neutres en -ος, comme το φως (« la lumière »), ont un génitif singulier en -ος : του φωτός. Leur radical peut prendre une syllabe supplémentaire ; au pluriel, on dit τα φώτα. Le même type de variation apparaît dans το μάθημα, του μαθήματος, τα μαθήματα.'},
+   {number:4,text:'Η πόλη (« la ville ») a un pluriel particulier : οι πόλεις. Au génitif pluriel, le radical change : των πόλεων (« des villes »).'},
+   {number:5,text:'Κοιτάζω signifie « regarder ». Son radical au présent est κοιταζ- ; son radical aoriste est κοιτάξ- : θα κοιτάξω (« je regarderai »).'},
+   {number:6,text:'Le grec possède notamment deux adjectifs pour « blanc » : άσπρος, -η, -ο et λευκός, -ή, -ό. Άσπρος est très courant dans la langue quotidienne ; λευκός est également employé, notamment dans des expressions lexicalisées.'},
+   {number:7,text:'Το κύμα (« la vague ») est un nom neutre en -μα. Son génitif singulier est του κύματος et son pluriel τα κύματα.'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Ποια είναι η πιο κοντινή πόλη;',solution:'Quelle est la ville la plus proche ?'},
