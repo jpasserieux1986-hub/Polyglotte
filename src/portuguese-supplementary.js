@@ -227,21 +227,15 @@ export const portugueseSupplementaryLessons = [
  },
  {
   id:'pt-les-10',sourceLessonNumber:10,level:'A1',title:'Joyeux anniversaire !',sourceTitle:'Parabéns a você!',subtitle:'Souhaiter un anniversaire et offrir un cadeau',
-  sourcePages:{dialogue:[33,34,35,36],grammar:[33,34,35,36],exercises:[35,36]},
+  sourcePages:{dialogue:[33,34],grammar:[33,34,35],exercises:[35,36]},
   dialogue:[
-   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…',
-   {direction:'fr-pt',prompt:'Esta surpresa é muito … . Obrigado!',translation:'Cette surprise est très bonne. Merci !',solution:'Esta surpresa é muito boa. Obrigado!'},
-   {direction:'fr-pt',prompt:'A data do meu aniversário é um … .',translation:'La date de mon anniversaire est un secret.',solution:'A data do meu aniversário é um segredo.'},
-   {direction:'fr-pt',prompt:'As surpresas não são … .',translation:'Les surprises ne sont pas nécessaires.',solution:'As surpresas não são necessárias.'},
-   {direction:'fr-pt',prompt:'Ela … três línguas.',translation:'Elle parle déjà trois langues.',solution:'Ela já fala três línguas.'},
-   {direction:'fr-pt',prompt:'Amanhã o Pedro e a Inês … um café depois do almoço.',translation:'Demain, Pedro et Inês prennent un café après le déjeuner.',solution:'Amanhã o Pedro e a Inês tomam um café depois do almoço.'}
- ],
+   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…'],
    ['','Obrigada! Por favor, não cantes! Fico envergonhada.','','Merci ! S’il te plaît, ne chante pas ! Je suis gênée.'],
    ['','Que surpresa! Como sabes a data do meu aniversário?','','Quelle surprise ! Comment connais-tu la date de mon anniversaire ?'],
    ['','É segredo! Aqui tens um presente.','','C’est un secret ! Tiens, voici un cadeau.'],
-   ['','Muito obrigada! Não era preciso nada.','','Merci beaucoup ! Il ne fallait pas.'],
+   ['','Muito obrigada! Não era preciso nada.','','Merci beaucoup ! Il ne fallait rien.'],
    ['','E tu? Quando fazes anos?','','Et toi ? Quand fêtes-tu ton anniversaire ?'],
-   ['','Faço este mês, em maio, no dia seis.','','Je fête mon anniversaire ce mois-ci, en mai, le six.'],
+   ['','Faço este mês, em maio, no dia seis (seis).','','Je fête mon anniversaire ce mois-ci, en mai, le six.'],
    ['','Mas é já amanhã!','','Mais c’est déjà demain !']
   ],
   sourceNotes:[
@@ -258,15 +252,13 @@ export const portugueseSupplementaryLessons = [
    {direction:'pt-fr',prompt:'Por favor, estuda inglês.',solution:'S’il te plaît, étudie l’anglais.'},
    {direction:'pt-fr',prompt:'Muitos parabéns!',solution:'Toutes mes félicitations !'},
    {direction:'pt-fr',prompt:'Faço anos no dia 25 de maio.',solution:'Mon anniversaire est le 25 mai.'},
-   {direction:'fr-pt',prompt:'Estamos …!',translation:'Nous sommes gênés !',solution:'Estamos envergonhados!'},
-   {direction:'fr-pt',prompt:'O presente é uma … .',translation:'Le cadeau est une surprise.',solution:'O presente é uma surpresa.'},
-   {direction:'fr-pt',prompt:'Por favor, … inglês.',translation:'S’il te plaît, étudie l’anglais.',solution:'Por favor, estuda inglês.'},
-   {direction:'fr-pt',prompt:'Muitos …!',translation:'Toutes mes félicitations !',solution:'Muitos parabéns!'},
-   {direction:'fr-pt',prompt:'Faço anos no dia … de maio.',translation:'Mon anniversaire est le 25 mai.',solution:'Faço anos no dia 25 de maio.'}
+   {direction:'fr-pt',prompt:'Esta surpresa é muito … . Obrigado!',translation:'Cette surprise est très bonne. Merci !',solution:'Esta surpresa é muito boa. Obrigado!'},
+   {direction:'fr-pt',prompt:'A data do meu aniversário é um … .',translation:'La date de mon anniversaire est un secret.',solution:'A data do meu aniversário é um segredo.'},
+   {direction:'fr-pt',prompt:'As surpresas não são … .',translation:'Les surprises ne sont pas nécessaires.',solution:'As surpresas não são necessárias.'},
+   {direction:'fr-pt',prompt:'Ela … três línguas.',translation:'Elle parle déjà trois langues.',solution:'Ela já fala três línguas.'},
+   {direction:'fr-pt',prompt:'Amanhã o Pedro e a Inês … um café depois do almoço.',translation:'Demain, Pedro et Inês prennent un café après le déjeuner.',solution:'Amanhã o Pedro e a Inês tomam um café depois do almoço.'}
   ]
- }
-
-,
+ },
  {
   id:'pt-les-11',sourceLessonNumber:11,level:'A1',title:'L’élève et la professeure',sourceTitle:'O aluno e a professora',subtitle:'Se présenter et parler de sa profession',
   sourcePages:{dialogue:[37,38,39,40],grammar:[37,38,39,40],exercises:[39,40]},
