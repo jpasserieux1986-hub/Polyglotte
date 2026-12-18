@@ -1255,7 +1255,7 @@ exercises:[
 ,
 {
  id:'pt-les-37',sourceLessonNumber:37,level:'A1',title:'L’invitation à une fête',sourceTitle:'O convite para uma festa',subtitle:'Laisser un message et inviter des proches',
- sourcePages:{dialogue:[155,156,157,158],grammar:[157,158],exercises:[157,158]},
+ sourcePages:{dialogue:[155,156,157,158],grammar:[157,158],exercises:[155,157,158]},
  dialogue:[
   ['','Neste momento, não posso atender a chamada. Depois do sinal, pode gravar a sua mensagem.','','En ce moment, je ne peux pas répondre à l’appel. Après le signal, vous pouvez enregistrer votre message.'],
   ['','Olha, a Joana não atende.','','Écoute, Joana ne répond pas.'],
@@ -1278,7 +1278,12 @@ exercises:[
   {direction:'pt-fr',prompt:'Hoje festejamos o aniversário do meu pai.',solution:'Aujourd’hui, nous fêtons l’anniversaire de mon père.'},
   {direction:'pt-fr',prompt:'Vou enviar uma mensagem à minha mãe.',solution:'Je vais envoyer un message à ma mère.'},
   {direction:'pt-fr',prompt:'A quem telefonaram?',solution:'À qui avez-vous téléphoné ?'},
-  {direction:'pt-fr',prompt:'Eles convidaram-nos para um jantar.',solution:'Ils nous ont invités à dîner.'}
+  {direction:'pt-fr',prompt:'Eles convidaram-nos para um jantar.',solution:'Ils nous ont invités à dîner.'},
+  {direction:'fr-pt',prompt:'Esta é a … das … aulas de … .',translation:'Voilà la grammaire des derniers cours de français.',solution:'Esta é a gramática das últimas aulas de Francês.'},
+  {direction:'fr-pt',prompt:'É … estudar História do … Inglês.',translation:'Il vaut mieux étudier l’histoire que l’anglais.',solution:'É melhor estudar História do que Inglês.'},
+  {direction:'fr-pt',prompt:'… é o … que temos de estudar … o …?',translation:'Quel est le vocabulaire que nous devons étudier pour le contrôle ?',solution:'Qual é o vocabulário que temos de estudar para o teste?'},
+  {direction:'fr-pt',prompt:'Vou … esses … amanhã.',translation:'Je vais préparer ces notes-là demain.',solution:'Vou preparar esses apontamentos amanhã.'},
+  {direction:'fr-pt',prompt:'Gosto … de História do … de Matemática.',translation:'J’aime plus l’histoire que les maths.',solution:'Gosto mais de História do que de Matemática.'}
  ]
 },
 {
