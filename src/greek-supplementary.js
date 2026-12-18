@@ -1110,36 +1110,38 @@ export const greekSupplementaryLessons = [
   ]
  },
  {
-  id:'el-les-43',sourceLessonNumber:43,level:'A1',title:'Un endroit magnifique',sourceTitle:'Ένα πανέμορφο σημείο',subtitle:'Marcher jusqu’à une clairière et admirer le paysage',
-  sourcePages:{dialogue:[157,158,159,160],grammar:[157,158,159,160],exercises:[159,160]},
+  id:'el-les-43',sourceLessonNumber:43,level:'A1',title:'Un très bel endroit',sourceTitle:'Ένα πανέμορφο σημείο',subtitle:'Profiter de la fraîcheur du soir et trinquer avec le grand-père',
+  sourcePages:{dialogue:[157,158],grammar:[157,158,159,160],exercises:[159,160]},
   dialogue:[
-   ['','Τα παιδιά βρίσκονται στην πλατεία του χωριού.','Ta pedhiá vrískonde stin platía tou chorioú.','Les enfants se trouvent sur la place du village.'],
-   ['','Από εκεί ξεκινούν με τα πόδια, με τον παππού τους για να δουν ένα πανέμορφο σημείο.','Apó ekí xekinoún me ta pódhia, me ton papoú tous ya na dhoun éna panémorfo simío.','De là, ils partent à pied avec leur grand-père pour voir un endroit magnifique.'],
-   ['','Ακολουθούν ένα μονοπάτι που περνάει ανάμεσα σε θάμνους.','Akolouthoún éna monopáti pou pern ái anámesa se thá mnous.','Ils suivent un sentier qui passe entre les buissons.'],
-   ['','Το μονοπάτι οδηγεί σ’ ένα ξέφωτο, μια μικρή πλατεία στο βουνό.','To monopáti odhighí s’ éna xéf oto, mia mikrí platía sto vounó.','Le sentier mène à une clairière, une petite place sur la montagne.'],
-   ['','Κάθονται σε μια πέτρα και απολαμβάνουν την ησυχία.','Káthonde se mia pétra ke apolamv ánoun tin isichía.','Ils s’assoient sur une pierre et profitent du calme.'],
-   ['','Η Λίτσα κοιτάζει τη θάλασσα.','I Lítsa kitázi ti thálassa.','Litsa regarde la mer.'],
-   ['','Τι όμορφη θέα!','Ti ómorfi théa!','Quelle belle vue !']
+   ['','Το σπιτάκι και η κληματαριά κρατούν ακόμη τη δροσιά που έφερε η νύχτα.','To spitáki ke i klimatariá kratoún akóma ti drosóula pou éfere i níchta.','La petite maison et la tonnelle gardent encore la fraîcheur apportée par la nuit.'],
+   ['','Ωστόσο με τη ζέστη τα τζιτζίκια έχουν αρχίσει το αδιάκοπο τραγούδι τους.','Ostóso me ti zésti ta tzitzíkia échoun archísei to adhiákopo tragoudhi tous.','Pourtant, avec la chaleur, les cigales ont commencé leur chant ininterrompu.'],
+   ['','Ο παππούς φέρνει στα παιδιά που κάθονται έξω στην αυλή, ούζο και κρύο νερό.','O papoús férni sta pedhiá pou káthonde éxo stin avlí, oúzo ke krío neró.','Le grand-père apporte de l’ouzo et de l’eau fraîche aux enfants assis dehors dans la cour.'],
+   ['','Επίσης φέρνει ελιές, φέτα, αγγούρια και ντομάτες σε μικρά κομμάτια.','Epísis férni eliés, féta, anghoúria ke domátes se mikrá kommátia.','Il apporte aussi des olives, de la feta, des concombres et des tomates coupés en petits morceaux.'],
+   ['','Στην υγειά σας, παιδιά!','Stin iyá sas, pedhiá!','À votre santé, les enfants !'],
+   ['','Στην υγειά σου παππού!','Stin iyá sou, papoú!','À ta santé, grand-père !'],
+   ['','Στην υγειά μας!','Stin iyá mas!','À la nôtre !']
   ],
   sourceNotes:[
-   {number:1,text:'Βρίσκομαι signifie « se trouver, être situé ». Ξεκινώ signifie « commencer, partir » ; με τα πόδια signifie « à pied ».'},
-   {number:2,text:'Ο θάμνος signifie « le buisson » ; son pluriel est οι θάμνοι. Περνάω (« passer ») peut prendre la forme περνάει à la troisième personne du singulier.'},
-   {number:3,text:'Το ξέφωτο signifie « la clairière ». Η πέτρα signifie « la pierre » ; απολαμβάνω signifie « profiter de, savourer » ; η ησυχία signifie « le calme, la tranquillité ».'},
-   {number:4,text:'Η θέα signifie « la vue, le panorama ». Τι όμορφη θέα! est une exclamation : « Quelle belle vue ! ».'}
+   {number:1,text:'Το σημείο signifie « le point, l’endroit », mais aussi « le signe, la marque ». Dans το σημείο συνάντησης, il désigne le lieu de rendez-vous.'},
+   {number:2,text:'Ακόμα et ακόμη signifient « encore ». Les deux graphies sont possibles.'},
+   {number:3,text:'Φέρνω (« apporter ») a pour aoriste έφερα. Comme pour plusieurs verbes, l’augment ε- apparaît au passé et l’accent remonte sur le radical.'},
+   {number:4,text:'Έχουν αρχίσει est le parfait du verbe αρχίζω (« commencer »). Il correspond au passé composé français et peut aussi se traduire par un présent selon le contexte : « ils ont commencé ».'},
+   {number:5,text:'Η φέτα est un fromage grec traditionnel, généralement préparé à partir de lait de brebis. Le mot est emprunté à l’italien fetta (« tranche »).'},
+   {number:6,text:'Υγειά est une forme populaire de υγεία (« santé »), employée dans les toasts : στην υγειά σου (« à ta santé »), στην υγειά σας (« à votre santé »).'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Είναι ένα μέρος που μου αρέσει πολύ.',solution:'C’est un endroit que j’aime beaucoup.'},
-   {direction:'el-fr',prompt:'Ο παππούς με τη γιαγιά πηγαίνουν στο βουνό.',solution:'Le grand-père et la grand-mère vont à la montagne.'},
-   {direction:'el-fr',prompt:'Το μονοπάτι περνάει ανάμεσα σε θάμνους.',solution:'Le sentier passe entre les buissons.'},
-   {direction:'el-fr',prompt:'Η θέα είναι πανέμορφη.',solution:'La vue est magnifique.'},
-   {direction:'el-fr',prompt:'Ξεκινάμε από την πλατεία του χωριού.',solution:'Nous partons de la place du village.'},
-   {direction:'fr-el',prompt:'Παίζουμε ποδόσφαιρο στην πλατεία του χωριού.',translation:'Nous jouons au football sur la place du village.',solution:'Παίζουμε ποδόσφαιρο στην πλατεία του χωριού.'},
-   {direction:'fr-el',prompt:'Παίζουμε στο βουνό.',translation:'Nous jouons à la montagne.',solution:'Παίζουμε στο βουνό.'},
-   {direction:'fr-el',prompt:'Είμαστε κουρασμένοι.',translation:'Nous sommes fatigués.',solution:'Είμαστε κουρασμένοι.'}
+   {direction:'el-fr',prompt:'Κάθομαι και διαβάζω το βιβλίο σου.',solution:'Je suis assis et je lis ton livre.'},
+   {direction:'el-fr',prompt:'Ο σερβιτόρος μας έφερε λίγη φέτα και ελιές μαζί με το ούζο.',solution:'Le garçon nous a apporté un peu de feta et des olives avec l’ouzo.'},
+   {direction:'el-fr',prompt:'Πώς μπορείς να διαβάζεις στο σκοτάδι;',solution:'Comment peux-tu lire dans l’obscurité ?'},
+   {direction:'el-fr',prompt:'Τον Νίκο τον συνάντησα για πρώτη φορά στο σπίτι της Λίτσας.',solution:'Nikos, je l’ai rencontré pour la première fois chez Litsa.'},
+   {direction:'el-fr',prompt:'Γεια σου! Τα λέμε αύριο!',solution:'Au revoir ! À demain !'},
+   {direction:'fr-el',prompt:'Η γιαγιά … τις ελιές.',translation:'La grand-mère récolte les olives.',solution:'Η γιαγιά μαζεύει τις ελιές.'},
+   {direction:'fr-el',prompt:'Θα … έξω;',translation:'Vous allez manger dehors ?',solution:'Θα φάτε έξω;'},
+   {direction:'fr-el',prompt:'Δεν μπορώ να …, περιμένω να … .',translation:'Je ne peux pas dormir, j’attends qu’ils arrivent.',solution:'Δεν μπορώ να κοιμηθώ, περιμένω να φθάσουν.'},
+   {direction:'fr-el',prompt:'… από δω!',translation:'Partez d’ici !',solution:'Φύγετε από δω!'},
+   {direction:'fr-el',prompt:'Τι θέλετε να σας …;',translation:'Que voulez-vous que je vous apporte ?',solution:'Τι θέλετε να σας φέρω;'}
   ]
- }
-
-,
+ },
  {
   id:'el-les-44',sourceLessonNumber:44,level:'A1',title:'La chère grand-mère',sourceTitle:'Η αγαπημένη γιαγιά',subtitle:'Accueillir sa grand-mère et présenter ses amis',
   sourcePages:{dialogue:[159,160,161,162,163,164],grammar:[159,160,161,162],exercises:[163,164]},
