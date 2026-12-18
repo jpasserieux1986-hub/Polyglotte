@@ -336,14 +336,19 @@ export const greekSupplementaryLessons = [
   id:'el-les-21-revision',sourceLessonNumber:21,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Déclinaisons, adjectifs, pronoms et aspects verbaux',
   sourcePages:{grammar:[67,68,69,70,71,72]},dialogue:[],
   sourceNotes:[
-   {number:1,text:'Les noms grecs se répartissent en familles de déclinaison. Les masculins se terminent fréquemment par -ος ou -ας, les féminins par -η ou -α, et les neutres par -ο ou -ι. Les terminaisons varient selon le cas et le nombre.'},
-   {number:2,text:'Les articles définis et les noms se déclinent au nominatif, à l’accusatif et au génitif. Il faut apprendre ensemble le genre du nom, son article et ses principales terminaisons.'},
-   {number:3,text:'Les adjectifs s’accordent avec le nom en genre, en nombre et en cas. Les modèles courants comprennent les terminaisons masculines -ος, féminines -η ou -α et neutres -ο.'},
-   {number:4,text:'Κάποιος, κάποια, κάποιο signifie « quelqu’un, quelque, un certain » et se décline comme un adjectif. Πόσος, πόση, πόσο signifie « combien de » et s’accorde avec le nom.'},
-   {number:5,text:'Le grec distingue notamment le thème du présent (action continue, habituelle ou répétée) et le thème de l’aoriste (action envisagée comme ponctuelle ou globale). Cette opposition d’aspect se retrouve dans plusieurs modes et temps.'},
-   {number:6,text:'Le futur se forme avec θα suivi d’un verbe au présent ou à l’aoriste selon l’aspect voulu. Le subjonctif se construit avec να et le thème verbal correspondant ; le grec moderne n’emploie pas d’infinitif.'},
-   {number:7,text:'Les verbes peuvent être à la voix active ou à la voix médio-passive. Les terminaisons de la voix médio-passive ne correspondent pas toujours à un passif français : elles peuvent aussi exprimer un état ou une action qui concerne le sujet.'}
-  ],
+   {number:1,text:'Les noms masculins en -ος suivent souvent le modèle φίλος (« ami ») : nominatif ο φίλος, accusatif τον φίλο, génitif του φίλου ; au pluriel, οι φίλοι, τους φίλους, των φίλων. L’article aide à reconnaître le cas.'},
+   {number:2,text:'Les noms neutres en -ο suivent le modèle πλοίο (« bateau ») : nominatif et accusatif το πλοίο, génitif του πλοίου ; au pluriel, τα πλοία, των πλοίων. Au nominatif et à l’accusatif, la forme est identique.'},
+   {number:3,text:'Les noms féminins en -η ou -α suivent notamment les modèles φίλη (« amie ») et μέρα (« jour ») : η φίλη, τη φίλη, της φίλης ; η μέρα, τη μέρα, της μέρας. Au pluriel : οι φίλες / οι μέρες, τις φίλες / τις μέρες, των φίλων / των ημερών.'},
+   {number:4,text:'Certains neutres présentent une alternance du radical au génitif ou au pluriel : το νερό (« eau »), τα νερά ; ο αριθμός (« nombre »), τους αριθμούς. Il faut mémoriser le radical et l’accent avec les formes fléchies.'},
+   {number:5,text:'Les adjectifs s’accordent avec le nom en genre, en nombre et en cas. Le modèle ξένος, ξένη, ξένο (« étranger ») donne ξένοι φίλοι (masculin), ξένες φίλες (féminin) et ξένα νησιά (neutre).'},
+   {number:6,text:'Les interrogatifs ποιος, ποια, ποιο (« qui ? quel ? ») et πόσος, πόση, πόσο (« combien de ? ») s’accordent avec le nom. Exemples : ποια μέρα (« quel jour ? »), πόσες μέρες (« combien de jours ? »).'},
+   {number:7,text:'Les indéfinis κάποιος, κάποια, κάποιο (« quelqu’un, un certain ») et κανείς, καμία, κανένα (« quelqu’un/personne, aucun ») se déclinent. Dans une phrase négative, κανείς prend le sens de « personne » : δεν βλέπω κανέναν (« je ne vois personne »).'},
+   {number:8,text:'Le grec moderne distingue deux thèmes verbaux : le thème du présent, qui exprime notamment une action continue ou répétée, et le thème de l’aoriste, qui présente l’action comme globale ou ponctuelle. Cette opposition est une opposition d’aspect, pas simplement de temps.'},
+   {number:9,text:'L’opposition des thèmes apparaît au futur, au subjonctif et à l’impératif : θα λέω / θα πω (« je dirai » selon l’aspect), να λέω / να πω, λέγε / πες. Au présent de l’indicatif, on emploie le thème du présent : λέω, jamais le thème aoriste πω.'},
+   {number:10,text:'De nombreux verbes ont des thèmes de présent et d’aoriste différents : ακούω / ακούσω (« écouter »), βλέπω / δω (« voir »), βρίσκω / βρω (« trouver »), γυρίζω / γυρίσω (« retourner »), έρχομαι / έρθω (« venir »), πίνω / πιω (« boire »), φεύγω / φύγω (« partir »).'},
+   {number:11,text:'Certains verbes auxiliaires conservent un seul thème dans les formes présentées : έχω (« avoir »), είμαι (« être ») et θέλω (« vouloir »). Le manuel invite à ne pas apprendre toute la liste par cœur, mais à reconnaître l’alternance aspectuelle.'},
+   {number:12,text:'Le verbe πηγαίνω (« aller ») est particulier : son thème aoriste πάω s’emploie aussi au présent pour un déplacement ponctuel dans une seule direction. Πηγαίνω peut décrire un trajet habituel ou répété ; πάω, un déplacement concret : πάω στη θάλασσα (« je vais à la mer »).'}
+  ]
   exercises:[]
  },
  {
