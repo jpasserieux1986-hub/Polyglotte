@@ -500,7 +500,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-26',sourceLessonNumber:26,level:'A1',title:'Quand ferme-t-il ?',sourceTitle:'Πότε κλείνει;',subtitle:'Entrer au self-service et prendre un plateau',
-  sourcePages:{dialogue:[87,88],grammar:[87,88]},dialogue:[
+  sourcePages:{dialogue:[87,88],grammar:[87,88],exercises:[89,90]},dialogue:[
    ['','Το σελφ σέρβις είναι ανοιχτό ή κλειστό;','To self-sérvis íne anichtó í klistó?','Le self-service est-il ouvert ou fermé ?'],
    ['','Είναι αργά και κλείνει σε λίγο.','Íne argá ke klíni se lígo.','Il est tard et il ferme bientôt.'],
    ['','Οι νέοι μπαίνουν στην τραπεζαρία σελφ σέρβις.','I néi bé nun stin trapezaría self-sérvis.','Les jeunes entrent dans la salle du self-service.'],
@@ -516,7 +516,16 @@ export const greekSupplementaryLessons = [
    {number:4,text:'Το πιάτο signifie « l’assiette » et peut aussi désigner le plat que l’on sert. Le pluriel est τα πιάτα.'},
    {number:5,text:'Η χαρτοπετσέτα signifie « la serviette en papier » ; το ταμείο signifie « la caisse ».'}
   ],
-  exercises:[]
+  exercises:[
+   {direction:'el-fr',prompt:'Οι τουρίστες μπαίνουν στο εστιατόριο.',solution:'Les touristes entrent dans le restaurant.'},
+   {direction:'el-fr',prompt:'Όπως φαίνεται, το εστιατόριο είναι κλειστό.',solution:'Comme on le voit, le restaurant est fermé.'},
+   {direction:'el-fr',prompt:'Αφού δεν είστε έτοιμοι, φεύγω τώρα!',solution:'Puisque vous n’êtes pas prêts, je pars maintenant !'},
+   {direction:'el-fr',prompt:'Αργά ή γρήγορα θα γυρίσει.',solution:'Tôt ou tard, il reviendra.'},
+   {direction:'el-fr',prompt:'Το τραπέζι είναι ήδη έτοιμο. Πότε θα φάμε;',solution:'La table est déjà prête. Quand mangerons-nous ?'},
+   {direction:'fr-el',prompt:'Το … είναι … .',translation:'La caisse est fermée.',solution:'Το ταμείο είναι κλειστό.'},
+   {direction:'fr-el',prompt:'Η … δεν είναι … .',translation:'La salle à manger n’est pas ouverte.',solution:'Η τραπεζαρία δεν είναι ανοιχτή.'},
+   {direction:'fr-el',prompt:'… είναι … .',translation:'La salade est prête.',solution:'Η σαλάτα είναι έτοιμη.'}
+  ]
  }
 
 ,
