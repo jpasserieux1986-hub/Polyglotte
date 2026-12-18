@@ -1218,7 +1218,7 @@ export const germanSupplementaryLessons = [
    {number:4,text:'Heiraten signifie « épouser, se marier » : Er hat eine Frau geheiratet (« Il a épousé une femme »). Verheiratet sein signifie « être marié ». Gratulieren (« féliciter ») se construit avec le datif : Ich gratuliere Ihnen zum Geburtstag. Zum est la contraction de zu + dem.'},
    {number:5,text:'Dans une proposition subordonnée introduite par wenn, le verbe conjugué se place à la fin : wenn ich den Anzug habe (« quand j’aurai le costume »). En allemand, le présent peut exprimer un fait futur lorsque le contexte le précise.'},
    {number:6,text:'Wenn peut avoir un sens temporel (« quand, chaque fois que ») ou conditionnel (« si »). Il faut le distinguer de wann, qui signifie « quand ? » dans une question directe ou indirecte. Eins nach dem anderen signifie « une chose après l’autre » : eins est ici un pronom numéral substantivé.'}
-
+  ],
   exercises:[
    {direction:'de-fr',prompt:'Guten Abend, darf ich Ihnen meinen Mann vorstellen?',solution:'Bonsoir, puis-je vous présenter mon mari ?'},
    {direction:'de-fr',prompt:'Wann heiraten Sie? Nächste Woche?',solution:'Quand vous mariez-vous ? La semaine prochaine ?'},
