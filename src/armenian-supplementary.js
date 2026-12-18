@@ -376,10 +376,11 @@ export const armenianSupplementaryLessons = [
 ['','Այո, և հուսով եմ, որ շուտով հայերեն էլ կխոսեմ։','Ayo, yév housov ém, vor choutdov hayérén él kekhosém','Oui, et j’espère que je parlerai bientôt l’arménien aussi.'],
 ['','Ինչո՞ւ չէ, մեզ մոտ ասում են՝ «Քանի լեզու գիտես, այնքան էլ մարդ ես»։','Intchou tché, mez mot asoum én: qani lézou gitdés, aïnqan él mart és','Pourquoi pas ? Chez nous, on dit : « Autant tu connais de langues, autant de fois tu es quelqu’un ! »']
 ],sourceNotes:[
-{number:1,text:'Հայերեն (hayérén) signifie « en arménien ». Le suffixe -երեն (-érén) sert à former les noms de langues : ֆրանսերեն (« français »), անգլերեն (« anglais »).'},
-{number:2,text:'Հասկանալ signifie « comprendre » ; խոսել՝ « parler ». Չեմ կարող (« je ne peux pas ») se construit avec le verbe կարողանալ (« pouvoir »).'},
-{number:3,text:'Հուսով եմ signifie « j’espère ». Շուտով signifie « bientôt ».'},
-{number:4,text:'Ասում են signifie littéralement « ils disent » et s’emploie comme « on dit ».'}
+{number:1,text:'Հայերեն (hayérén) signifie « en arménien » ; հայ (haï) signifie « Arménien » et Հայաստան (Hayastan), « Arménie ».'},
+{number:2,text:'Le suffixe -երեն (-érén) sert à former les noms de langues : ֆրանսերեն (fransérén, « français ») et անգլերեն (anglérén, « anglais »).'},
+{number:3,text:'Les verbes « pouvoir » et « espérer » se construisent avec des périphrases : կարող եմ (« je peux ») et հուսով եմ (« j’espère »). Եմ est la première personne de l’auxiliaire « être ».'},
+{number:4,text:'Են (én) signifie « ils sont / sont ». Ասում են (asoum én) signifie littéralement « ils disent » et s’emploie comme « on dit ».'},
+{number:5,text:'Le signe arménien բութ (՝) peut précéder une citation entre guillemets ; le point peut aussi prendre la valeur du point-virgule français.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Դուք հայերեն լավ եք խոսում։',solution:'Vous parlez bien arménien.'},
 {direction:'hy-fr',prompt:'Շուտով ֆրանսերեն էլ կխոսեմ։',solution:'Bientôt, je parlerai aussi français.'},
