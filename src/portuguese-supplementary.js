@@ -1368,7 +1368,13 @@ exercises:[
   {number:4,text:'Le présent du subjonctif s’emploie notamment après certaines expressions de souhait, de nécessité, de doute ou d’émotion. Il se forme généralement à partir de la première personne du singulier du présent de l’indicatif, en remplaçant la terminaison -o par les terminaisons propres au subjonctif.'},
   {number:5,text:'L’impératif permet de donner un ordre, un conseil ou une instruction. Les formes varient selon que l’on s’adresse à tu, você, nós ou vocês ; certaines formes positives et négatives se construisent différemment.'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'fr-pt',prompt:'As-tu déjà visité l’… de … de cet artiste ?',translation:'Tu as déjà visité l’exposition de dessins de cet artiste ?',solution:'Já visitaste a exposição de desenhos deste artista?'},
+  {direction:'fr-pt',prompt:'Miguel m’a … à être d’accord avec lui.',translation:'Miguel m’a convaincu d’être d’accord avec lui.',solution:'Miguel convenceu-me a concordar com ele.'},
+  {direction:'fr-pt',prompt:'La … de son … prouve son grand … .',translation:'La qualité de son travail prouve son grand talent.',solution:'A qualidade do seu trabalho prova o seu grande talento.'},
+  {direction:'fr-pt',prompt:'Quand allons-nous décider qui nous … à la fête ?',translation:'Quand allons-nous décider qui nous invitons à la fête ?',solution:'Quando vamos decidir quem convidamos para a festa?'},
+  {direction:'fr-pt',prompt:'Nous allons profiter des jours … pour nous … un … .',translation:'Nous allons profiter des jours fériés pour nous détendre un peu.',solution:'Vamos aproveitar os feriados para relaxar um pouco.'}
+ ]
 },
 {
  id:'pt-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Raconter un voyage et parler de sa famille',
