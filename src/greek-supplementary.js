@@ -531,7 +531,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-27',sourceLessonNumber:27,level:'A1',title:'Bon appétit !',sourceTitle:'Καλή όρεξη!',subtitle:'Choisir un plat au restaurant',
-  sourcePages:{dialogue:[89,90,91,92],grammar:[89,90,91,92],exercises:[89,90,91,92]},
+  sourcePages:{dialogue:[89,90],grammar:[89,90,91,92],exercises:[91,92]},
   dialogue:[
    ['','Έχει χωριάτικη σαλάτα;','Échi choriátiki saláta?','Y a-t-il de la salade grecque ?'],
    ['','Ναι, κοίτα! Υπάρχει και μουσακάς.','Ne, kíta! Ip árchi ke mousakás.','Oui, regarde ! Il y a aussi de la moussaka.'],
@@ -549,16 +549,16 @@ export const greekSupplementaryLessons = [
    {number:6,text:'Σερβίρεται (« est servi ») est une forme de la voix médio-passive du verbe σερβίρω (« servir »). Κρύα est le féminin de κρύος (« froid ») et s’accorde avec σούπα.'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Οι τουρίστες μπαίνουν στο εστιατόριο.',solution:'Les touristes entrent dans le restaurant.'},
-   {direction:'el-fr',prompt:'Το εστιατόριο είναι κλειστό.',solution:'Le restaurant est fermé.'},
-   {direction:'el-fr',prompt:'Αφού δεν είστε έτοιμοι, φεύγω τώρα!',solution:'Puisque vous n’êtes pas prêts, je pars maintenant !'},
-   {direction:'el-fr',prompt:'Αργά ή γρήγορα θα γυρίσω.',solution:'Tôt ou tard, je reviendrai.'},
-   {direction:'el-fr',prompt:'Το τραπέζι είναι ήδη έτοιμο. Πότε θα φάμε;',solution:'La table est déjà prête. Quand mangerons-nous ?'},
-   {direction:'el-fr',prompt:'Γυρίζω γρήγορα στην καμπίνα μου.',solution:'Je retourne rapidement dans ma cabine.'},
-   {direction:'el-fr',prompt:'Ρίχνω νερό στα ποτήρια των παιδιών.',solution:'Je verse de l’eau dans les verres des enfants.'},
-   {direction:'fr-el',prompt:'Το ταμείο είναι … .',translation:'La caisse est fermée.',solution:'Το ταμείο είναι κλειστό.'},
-   {direction:'fr-el',prompt:'Η τραπεζαρία δεν είναι … .',translation:'La salle à manger n’est pas ouverte.',solution:'Η τραπεζαρία δεν είναι ανοιχτή.'},
-   {direction:'fr-el',prompt:'Η σαλάτα είναι … .',translation:'La salade est prête.',solution:'Η σαλάτα είναι έτοιμη.'}
+   {direction:'el-fr',prompt:'Θα έρθεις μαζί μας σήμερα;',solution:'Tu viens avec nous aujourd’hui ?'},
+   {direction:'el-fr',prompt:'Όχι, ευχαριστώ. Μια άλλη φορά.',solution:'Non, je te remercie. Une autre fois.'},
+   {direction:'el-fr',prompt:'Πάμε σπίτι τώρα, μας περιμένουν για δείπνο.',solution:'Rentrons à la maison maintenant, on nous attend pour le dîner.'},
+   {direction:'el-fr',prompt:'Δεν θα πάρεις τίποτα να φας για το ταξίδι;',solution:'Tu ne prendras rien à manger pour le voyage ?'},
+   {direction:'el-fr',prompt:'Όχι, δεν παίρνω τίποτα.',solution:'Non, je n’emporte rien.'},
+   {direction:'fr-el',prompt:'Κάποιες φορές … το λεωφορείο.',translation:'Quelquefois nous prenons l’autobus.',solution:'Κάποιες φορές παίρνουμε το λεωφορείο.'},
+   {direction:'fr-el',prompt:'… να το … εσύ;',translation:'Tu veux le prendre, toi ?',solution:'Θέλεις να το πάρεις εσύ;'},
+   {direction:'fr-el',prompt:'Αυτή τη φορά … … .',translation:'Cette fois-ci, c’est moi qui paie.',solution:'Αυτή τη φορά πληρώνω εγώ.'},
+   {direction:'fr-el',prompt:'… τα πιάτα και … στο τραπέζι.',translation:'Je prends les assiettes et les pose sur la table.',solution:'Παίρνω τα πιάτα και τα βάζω στο τραπέζι.'},
+   {direction:'fr-el',prompt:'Συνήθως, παίρνω το … … .',translation:'D’habitude, je prends le plat du jour.',solution:'Συνήθως, παίρνω το πιάτο ημέρας.'}
   ]
  }
 
