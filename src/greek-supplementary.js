@@ -718,7 +718,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-32',sourceLessonNumber:32,level:'A1',title:'Arrivée dans l’île',sourceTitle:'Άφιξη στο νησί',subtitle:'Débarquer et rejoindre la gare routière',
-  sourcePages:{dialogue:[109,110,111,112],grammar:[109,110,111,112],exercises:[111,112]},
+  sourcePages:{dialogue:[109,110],grammar:[109,110,111,112],exercises:[111,112]},
   dialogue:[
    ['','Μετά από ένα ταξίδι δώδεκα ωρών, οι επιβάτες ετοιμάζονται να αποβιβαστούν.','Metá apó éna taxídhi dódheka orón, i epivátes etimázonde na apovivastoún.','Après un voyage de douze heures, les passagers se préparent à débarquer.'],
    ['','Το πλοίο κάνει μανούβρα για να προσεγγίσει το λιμάνι.','To plío káni manoúvra ya na prosegh ísi to limáni.','Le bateau manœuvre pour s’approcher du port.'],
@@ -739,19 +739,13 @@ export const greekSupplementaryLessons = [
    {number:4,text:'Το ΚΤΕΛ est l’acronyme de Κοινά Ταμεία Εισπράξεων Λεωφορείων, le réseau de transport interurbain par autocars en Grèce.'},
    {number:5,text:'Εισιτήριο με επιστροφή signifie « billet aller-retour ». Άτομο signifie « personne » ; son pluriel neutre est άτομα.'}
   ],
-  exercises:[
-   {direction:'el-fr',prompt:'Τα πλοία διασχίζουν τη θάλασσα.',solution:'Les bateaux traversent la mer.'},
-   {direction:'el-fr',prompt:'Όταν το πλοίο φθάνει στο λιμάνι, οι επιβάτες αποβιβάζονται.',solution:'Quand le bateau arrive au port, les passagers débarquent.'},
-   {direction:'el-fr',prompt:'Η θάλασσα είναι ήρεμη.',solution:'La mer est calme.'},
-   {direction:'el-fr',prompt:'Ο ήλιος λάμπει στον ουρανό.',solution:'Le soleil brille dans le ciel.'},
-   {direction:'el-fr',prompt:'Περιμένω τη βαλίτσα μου, είναι μαύρη.',solution:'J’attends ma valise, elle est noire.'},
-   {direction:'fr-el',prompt:'Το φως του ήλιου με ξυπνάει κάθε πρωί.',translation:'La lumière du soleil me réveille tous les matins.',solution:'Το φως του ήλιου με ξυπνάει κάθε πρωί.'},
-   {direction:'fr-el',prompt:'Το βράδυ πίνω ένα ποτήρι γάλα.',translation:'Le soir, je bois un verre de lait.',solution:'Το βράδυ πίνω ένα ποτήρι γάλα.'},
-   {direction:'fr-el',prompt:'Το παιδί διασχίζει το δρόμο.',translation:'L’enfant traverse la rue.',solution:'Το παιδί διασχίζει το δρόμο.'}
-  ]
- },
- {
-  id:'el-les-33',sourceLessonNumber:33,level:'A1',title:'Les transports dans l’île',sourceTitle:'Οι συγκοινωνίες στο νησί',subtitle:'Se déplacer en bus et rejoindre une maison de campagne',
+  exerci  exercises:[
+   {direction:'el-fr',prompt:'Τα πλοία διασχίζουν τη θάλασσα.',solution:'Les navires traversent la mer.'},
+   {direction:'el-fr',prompt:'Δεν ξέρω την ώρα άφιξης.',solution:'Je ne connais pas l’heure d’arrivée.'},
+   {direction:'el-fr',prompt:'Όταν το πλοίο φθάνει στο λιμάνι, οι επιβάτες αποβιβάζονται τραβώντας τις βαλίτσες τους.',solution:'Lorsque le navire arrive au port, les passagers débarquent en tirant leurs valises.'},
+   {direction:'el-fr',prompt:'Η θάλασσα αστράφτει κάτω από τον ήλιο.',solution:'La mer scintille sous le soleil.'},
+   {direction:'el-fr',prompt:'Περιμένω τη βαλίτσα μου, είναι μαύρη.',solution:'J’attends ma valise, elle est noire.'}
+  ]  id:'el-les-33',sourceLessonNumber:33,level:'A1',title:'Les transports dans l’île',sourceTitle:'Οι συγκοινωνίες στο νησί',subtitle:'Se déplacer en bus et rejoindre une maison de campagne',
   sourcePages:{dialogue:[113,114,115,116],grammar:[113,114,115,116],exercises:[115,116]},
   dialogue:[
    ['','Ο παππούς κάλεσε το Νίκο και τους φίλους του.','O papoús kálese to Níko ke tous fí lous tou.','Le grand-père a invité Nikos et ses amis.'],
