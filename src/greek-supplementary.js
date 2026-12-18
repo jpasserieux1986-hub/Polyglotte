@@ -954,7 +954,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-39',sourceLessonNumber:39,level:'A1',title:'Nous sommes fatigués',sourceTitle:'Κουραστήκαμε!',subtitle:'Arriver au village et être accueilli par le grand-père',
-  sourcePages:{dialogue:[137,138,139,140],grammar:[137,138,139,140],exercises:[139,140,141]},
+  sourcePages:{dialogue:[137,138,139],grammar:[137,138,139,140],exercises:[139,140,141]},
   dialogue:[
    ['','Η σκυλίτσα του μπάρμπα-Στέφανου, Γαία, άκουσε τις φωνές των παιδιών και άρχισε να γαυγίζει.','I skilítsa tou bárba-Stéfanou, Yaía, ákouse tis fonés ton pedhión ke árchise na ghavg hízi.','La chienne de l’oncle Stéphanos, Gaïa, a entendu les voix des enfants et s’est mise à aboyer.'],
    ['','Ο παππούς και το σκυλάκι το πήραν για να τα συναντήσουν κάτω στο δρομάκι.','O papoús ke to skiláki to píran ya na ta sinantísoun káto sto dhr omáki.','Le grand-père et son petit chien sont venus à leur rencontre en bas sur le petit chemin.'],
@@ -978,8 +978,8 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Ο παππούς τους δεν ακούει καλά.',solution:'Le grand-père n’entend pas bien.'},
    {direction:'el-fr',prompt:'Μετά τη στροφή, υπάρχει ένα μονοπάτι που συνεχίζει προς τα κάτω.',solution:'Après le virage, il y a un sentier qui continue vers le bas.'},
    {direction:'el-fr',prompt:'Πολλά λέγονται και πολλά ακούγονται.',solution:'Beaucoup de choses se disent et beaucoup s’entendent.'},
-   {direction:'el-fr',prompt:'Η Λίτσα με τη Σοφία συναντιούνται στην πλατεία του χωριού κάθε βράδυ και λένε.',solution:'Litsa et Sofia se rencontrent tous les soirs sur la place du village et discutent.'},
-   {direction:'el-fr',prompt:'Βρήκαμε τον μπάρμπα-Στέφανο στο δρόμο με τον γάιδαρό του.',solution:'Nous avons trouvé l’oncle Stéphanos sur la route avec son âne.'},
+   {direction:'el-fr',prompt:'Η Λίτσα με τη Σοφία συναντιούνται στην πλατεία του χωριού κάθε βράδυ και τα λένε.',solution:'Litsa et Sofia se rencontrent tous les soirs sur la place du village et discutent.'},
+   {direction:'el-fr',prompt:'Βρήκαμε τον μπάρμπα-Στέφανο στο δρόμο με το γαϊδουράκι του.',solution:'Nous avons trouvé l’oncle Stéphanos sur la route avec son âne.'},
    {direction:'fr-el',prompt:'Πόσο κοστίζει το …;',translation:'Combien coûte le morceau ?',solution:'Πόσο κοστίζει το κομμάτι;'},
    {direction:'fr-el',prompt:'… μέσα!',translation:'Entrez !',solution:'Ελάτε μέσα!'},
    {direction:'fr-el',prompt:'… τι σου λέω;',translation:'Tu entends ce que je te dis ?',solution:'Ακούς τι σου λέω;'}
