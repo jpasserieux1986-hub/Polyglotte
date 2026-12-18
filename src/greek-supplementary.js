@@ -565,14 +565,16 @@ export const greekSupplementaryLessons = [
   id:'el-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Noms, pronoms, nombres, adverbes et aspects verbaux',
   sourcePages:{grammar:[93,94,95,96]},dialogue:[],
   sourceNotes:[
-   {number:1,text:'Certains noms neutres ont des terminaisons particulières, notamment -μα, -ως et -ας. Leur génitif singulier et leur pluriel suivent des modèles spécifiques : το μάθημα, του μαθήματος, τα μαθήματα ; το φως, του φωτός, τα φώτα.'},
-   {number:2,text:'Η πόλη (« la ville ») est un nom féminin à déclinaison particulière. Au pluriel, on dit οι πόλεις au nominatif, τις πόλεις à l’accusatif et των πόλεων au génitif.'},
-   {number:3,text:'L’accusatif ne sert pas uniquement au complément d’objet direct : il peut aussi indiquer une durée ou un moment : την ημέρα (« pendant la journée »), το βράδυ (« le soir »), αυτή τη φορά (« cette fois-ci »).'},
-   {number:4,text:'Les pronoms indéfinis κανένας, καμία, κανένα (« personne, aucun ») et κάποιος, κάποια, κάποιο (« quelqu’un, quelque ») se déclinent selon le genre, le nombre et le cas. Κανένας est souvent employé dans les phrases négatives.'},
-   {number:5,text:'Les nombres cardinaux de 1 à 10 : ένας, δύο, τρία, τέσσερα, πέντε, έξι, επτά, οκτώ, εννέα, δέκα. Ένας, μία, ένα varie selon le genre ; τρεις/τρία et τέσσερις/τέσσερα distinguent masculin-féminin et neutre.'},
-   {number:6,text:'Les adverbes interrogatifs et temporels : πού (« où ? »), πώς (« comment ? »), τώρα (« maintenant »), χτες (« hier »), αύριο (« demain »), μετά (« après »). Plusieurs adverbes sont formés à partir d’adjectifs neutres.'},
-   {number:7,text:'Les verbes grecs possèdent un thème de présent et un thème d’aoriste. Le thème du présent exprime notamment une action continue ou répétée ; le thème de l’aoriste présente l’action globalement ou comme ponctuelle.'},
-   {number:8,text:'Le futur se forme avec θα et le thème verbal choisi selon l’aspect. Le subjonctif se construit avec να. Il faut donc distinguer les formes du présent et de l’aoriste pour employer correctement le futur et le subjonctif.'}
+   {number:1,text:'Certains noms neutres ont un radical qui s’allonge au génitif singulier : το μάθημα (« la leçon ») → του μαθήματος ; το φως (« la lumière ») → του φωτός ; το κρέας (« la viande ») → του κρέατος. Au pluriel, on trouve τα μαθήματα, τα φώτα et τα κρέατα.'},
+   {number:2,text:'Au génitif pluriel, ces noms prennent les formes των μαθημάτων, των φώτων et των κρεάτων. Observez aussi le déplacement de l’accent entre le singulier et le pluriel : il faut apprendre les formes fléchies avec leur accent.'},
+   {number:3,text:'Η πόλη (« la ville ») suit une déclinaison particulière héritée du grec ancien : nominatif et accusatif pluriel οι/τις πόλεις ; génitif pluriel των πόλεων. Le radical se modifie au génitif.'},
+   {number:4,text:'L’accusatif ne sert pas uniquement au complément d’objet direct : il peut exprimer le temps. Exemples : την ημέρα (« pendant la journée »), το βράδυ (« le soir »), αυτή τη φορά (« cette fois-ci »).'},
+   {number:5,text:'Les indéfinis κανένας, καμία, κανένα (« personne, aucun ») et κάποιος, κάποια, κάποιο (« quelqu’un, quelque ») se déclinent. Au masculin, le génitif singulier est κανενός ou κάποιου ; au féminin, καμίας ou κάποιας.'},
+   {number:6,text:'Les numéraux de 1 à 10 sont ένας/μία/ένα, δύο, τρία, τέσσερα, πέντε, έξι, επτά, οκτώ, εννέα, δέκα. Le numéral « un » s’accorde en genre ; trois et quatre ont une forme commune au masculin et au féminin et une forme spécifique au neutre : τρεις/τρία, τέσσερις/τέσσερα.'},
+   {number:7,text:'Πώς (« comment ? ») porte un accent et se distingue de πως (« que », conjonction). Exemple : Πώς σε λένε; (« Comment t’appelles-tu ? ») / Ξέρω πως δεν σ’ αρέσει (« Je sais que cela ne te plaît pas »).'},
+   {number:8,text:'De nombreux adverbes se terminent en -α et sont formés à partir du neutre d’un adjectif : αργά (« tard, lentement »), γρήγορα (« vite »), καλά (« bien »), λίγο (« un peu »), μόνο (« seulement »), όλο (« tout le temps »), πολλά (« beaucoup »).'},
+   {number:9,text:'Les verbes ont souvent un thème de présent et un thème d’aoriste. La révision donne notamment : ακούω → ακούσω (« écouter »), κλείνω → κλείσω (« fermer »), φθάνω → φθάσω (« arriver »), συνεχίζω → συνεχίσω (« continuer »), γυρίζω → γυρίσω (« retourner »), ταξιδεύω → ταξιδέψω (« voyager »), κοιτάζω → κοιτάξω (« regarder »), τρέχω → τρέξω (« courir »).'},
+   {number:10,text:'Certains verbes présentent une modification plus importante du radical à l’aoriste : βάζω → βάλω (« mettre »), βλέπω → δω (« voir »), τρώω → φάω (« manger »), πηγαίνω → πάω (« aller »), έρχομαι → έρθω (« venir »), μπαίνω → μπω (« entrer »), πίνω → πιω (« boire »), μένω → μείνω (« rester »), φεύγω → φύγω (« partir »), βρίσκω → βρω (« trouver »). Ces thèmes s’emploient notamment après να et θα.'}
   ],
   exercises:[]
  }
