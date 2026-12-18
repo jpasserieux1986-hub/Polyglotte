@@ -628,7 +628,8 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Կոկորդս ցավում է signifie « j’ai mal à la gorge » ; le suffixe possessif indique ici « ma gorge ».'},
 {number:2,text:'Փորձել + infinitif signifie « essayer de faire quelque chose ». Վեր կենալ signifie « se lever ».'},
 {number:3,text:'La négation peut se construire avec ոչինչ (« rien ») et le verbe négatif : ոչինչ պետք չէ (« rien n’est nécessaire »).'},
-{number:4,text:'Լվացվել et հագնվել sont des verbes pronominaux : « se laver » et « s’habiller ». L’impératif est employé ici pour donner des instructions.'}
+{number:4,text:'Լվացվել et հագնվել sont des verbes pronominaux : « se laver » et « s’habiller ». L’impératif est employé ici pour donner des instructions.'},
+{number:5,text:'À l’impératif, l’accent (շեշտ) peut porter sur la dernière syllabe du verbe pour le mettre en relief : լվացվի՛ր (« lave-toi »), հագնվի՛ր (« habille-toi »), վազի՛ր (« cours »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Դու պարզապես երևակայական հիվանդ ես։',solution:'Tu es simplement un malade imaginaire.'},
 {direction:'hy-fr',prompt:'Ի՞նչ դասեր ունես այսօր։',solution:'Quelles leçons as-tu aujourd’hui ?'},
