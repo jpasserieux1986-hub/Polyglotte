@@ -1359,7 +1359,7 @@ exercises:[
 ,
 {
  id:'pt-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Liens de parenté, nombres cardinaux et ordinaux, subjonctif présent et impératif',
- sourcePages:{grammar:[175,176,177,178,179,180],exercises:[175]},
+ sourcePages:{grammar:[175,176,177,178,179,180],exercises:[175,176]},
  dialogue:[],
  sourceNotes:[
   {number:1,text:'Le vocabulaire de la famille comprend notamment : o avô/a avó (« le grand-père/la grand-mère »), o pai/a mãe (« le père/la mère »), o filho/a filha (« le fils/la fille »), o irmão/a irmã (« le frère/la sœur »), o neto/a neta (« le petit-fils/la petite-fille »), o genro/a nora (« le gendre/la belle-fille »), o cunhado/a cunhada (« le beau-frère/la belle-sœur »), o tio/a tia (« l’oncle/la tante »), o sobrinho/a sobrinha (« le neveu/la nièce »), o primo/a prima (« le cousin/la cousine »).'},
@@ -1369,11 +1369,11 @@ exercises:[
   {number:5,text:'L’impératif permet de donner un ordre, un conseil ou une instruction. Les formes varient selon que l’on s’adresse à tu, você, nós ou vocês ; certaines formes positives et négatives se construisent différemment.'}
  ],
  exercises:[
-  {direction:'fr-pt',prompt:'As-tu déjà visité l’… de … de cet artiste ?',translation:'Tu as déjà visité l’exposition de dessins de cet artiste ?',solution:'Já visitaste a exposição de desenhos deste artista?'},
-  {direction:'fr-pt',prompt:'Miguel m’a … à être d’accord avec lui.',translation:'Miguel m’a convaincu d’être d’accord avec lui.',solution:'Miguel convenceu-me a concordar com ele.'},
-  {direction:'fr-pt',prompt:'La … de son … prouve son grand … .',translation:'La qualité de son travail prouve son grand talent.',solution:'A qualidade do seu trabalho prova o seu grande talento.'},
-  {direction:'fr-pt',prompt:'Quand allons-nous décider qui nous … à la fête ?',translation:'Quand allons-nous décider qui nous invitons à la fête ?',solution:'Quando vamos decidir quem convidamos para a festa?'},
-  {direction:'fr-pt',prompt:'Nous allons profiter des jours … pour nous … un … .',translation:'Nous allons profiter des jours fériés pour nous détendre un peu.',solution:'Vamos aproveitar os feriados para relaxar um pouco.'}
+  {direction:'fr-pt',prompt:'Já … a … de … deste artista ?',translation:'Tu as déjà visité l’exposition de dessins de cet artiste ?',solution:'Já visitaste a exposição de desenhos deste artista?'},
+  {direction:'fr-pt',prompt:'Miguel …-me a … com ele.',translation:'Miguel m’a convaincu d’être d’accord avec lui.',solution:'Miguel convenceu-me a concordar com ele.'},
+  {direction:'fr-pt',prompt:'A … do seu … prova o seu grande … .',translation:'La qualité de son travail prouve son grand talent.',solution:'A qualidade do seu trabalho prova o seu grande talento.'},
+  {direction:'fr-pt',prompt:'Quando vamos … quem … para a festa ?',translation:'Quand allons-nous décider qui nous invitons à la fête ?',solution:'Quando vamos decidir quem convidamos para a festa?'},
+  {direction:'fr-pt',prompt:'Vamos … os … para … um … .',translation:'Nous allons profiter des jours fériés pour nous détendre un peu.',solution:'Vamos aproveitar os feriados para relaxar um pouco.'}
  ]
 },
 {
