@@ -1179,7 +1179,7 @@ exercises:[
   {direction:'pt-fr',prompt:'O que é que o teu cunhado faz?',solution:'Que fait ton beau-frère ?'},
   {direction:'fr-pt',prompt:'Quero … a … de Belém e esses … .',translation:'Je veux visiter la tour de Belém et ces musées.',solution:'Quero visitar a Torre de Belém e esses museus.'},
   {direction:'fr-pt',prompt:'Esse … não é … típico … o … .',translation:'Ce transport n’est pas aussi typique que le tramway.',solution:'Esse transporte não é tão típico como o elétrico.'},
-  {direction:'fr-pt',prompt:'Porquê é que os … … tanto de …?',translation:'Pourquoi les touristes aiment-ils tant Lisbonne ?',solution:'Porque é que os turistas gostam tanto de Lisboa?'},
+  {direction:'fr-pt',prompt:'Porque é que os … … tanto de …?',translation:'Pourquoi les touristes aiment-ils tant Lisbonne ?',solution:'Porque é que os turistas gostam tanto de Lisboa?'},
   {direction:'fr-pt',prompt:'… tem … … do que Lisboa.',translation:'Il y a plus d’étrangers à Londres qu’à Lisbonne.',solution:'Londres tem mais estrangeiros do que Lisboa.'},
   {direction:'fr-pt',prompt:'Aqueles … foram muito … … .',translation:'Ces Chinois ont été très sympathiques avec vous.',solution:'Aqueles chineses foram muito simpáticos convosco.'}
  ]
