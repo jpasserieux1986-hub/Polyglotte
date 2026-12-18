@@ -1414,7 +1414,9 @@ export const germanSupplementaryLessons = [
    {number:5,text:'Entkommen signifie « échapper à, s’échapper ». Ce verbe commence par une particule inséparable et son participe passé ne prend pas ge-.'},
    {number:6,text:'Dieser, diese, dieses est le démonstratif « ce, cette ». Il se décline comme l’article défini.'},
    {number:7,text:'Runter est une forme familière de herunter (« vers le bas »). Runterfallen signifie « tomber » ; l’impératif fall nicht runter! signifie « ne tombe pas ! ».'},
-   {number:8,text:'Avec un verbe modal, l’infinitif se place à la fin : Dann können wir ja das Licht ausmachen (« Alors nous pouvons éteindre la lumière »).'}
+   {number:8,text:'Avec un verbe modal, l’infinitif se place à la fin : Dann können wir ja das Licht ausmachen (« Alors nous pouvons éteindre la lumière »).'},
+   {number:9,text:'La préposition auf (« sur ») est suivie du datif pour une position sans déplacement : Sie sitzt auf der Lampe (« Elle est posée sur la lampe »). Avec un déplacement vers la lampe, elle est suivie de l’accusatif : Sie fliegt auf die Lampe zurück (« Elle revient vers la lampe »).'},
+   {number:10,text:'Ja ne signifie pas seulement « oui » : dans une phrase, cette particule peut marquer une évidence ou un accord attendu de l’interlocuteur. Dans Dann können wir ja das Licht ausmachen, elle suggère « alors, nous pouvons donc éteindre la lumière ». La phrase conserve l’ordre verbe en deuxième position : können + sujet + infinitif final.'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Onkel Klaus sitzt mit der Zeitung im Garten.',solution:'L’oncle Klaus est assis dans le jardin avec le journal.'},
@@ -1424,7 +1426,7 @@ export const germanSupplementaryLessons = [
    {direction:'de-fr',prompt:'Was machst du auf dem Auto? Komm sofort runter!',solution:'Que fais-tu sur la voiture ? Descends tout de suite !'},
    {direction:'fr-de',prompt:'… bitte das Licht …, … … nichts mehr.',translation:'Allume la lumière, s’il te plaît, je ne vois plus rien.',solution:'Mach bitte das Licht an, ich sehe nichts mehr.'},
    {direction:'fr-de',prompt:'… sitzt …? — Auf … … .',translation:'Où est le moustique ? — Sur la lampe.',solution:'Wo sitzt die Mücke? — Auf der Lampe.'},
-   {direction:'fr-de',prompt:'Dieses Mal … sie nicht …, … … sie endlich.',translation:'Cette fois-ci, elle ne s’est pas envolée, je l’ai enfin eue.',solution:'Dieses Mal ist sie nicht weggeflogen, ich habe sie endlich.'},
+   {direction:'fr-de',prompt:'Dieses Mal … sie nicht …, … … sie endlich.',translation:'Cette fois-ci, il ne s’est pas envolé, je l’ai enfin eu.',solution:'Dieses Mal ist sie nicht weggeflogen, ich habe sie endlich.'},
    {direction:'fr-de',prompt:'Sie haben … …, sie wollen … .',translation:'Ils ont éteint la lumière, ils veulent dormir.',solution:'Sie haben das Licht ausgemacht, sie wollen schlafen.'},
    {direction:'fr-de',prompt:'… du … die Krabbe? …, lass sie nicht …!',translation:'As-tu enfin eu le crabe ? Attention, ne la laisse pas s’échapper !',solution:'Hast du endlich die Krabbe? Vorsicht, lass sie nicht entkommen!'}
   ]
@@ -1449,7 +1451,10 @@ export const germanSupplementaryLessons = [
    {number:2,text:'Stehen signifie « être debout, se tenir » et liegen (« être couché, être posé à plat »). Pour une bouteille, on distingue la position verticale et la position couchée.'},
    {number:3,text:'Nachgesehen est le participe passé de nachsehen (« vérifier, regarder »), verbe à particule séparable.'},
    {number:4,text:'Gestellt est le participe passé de stellen (« poser, placer debout »). On distingue stellen, qui indique un déplacement vers une position, et stehen, qui décrit une position.'},
-   {number:5,text:'Wohin (« où ? », avec idée de déplacement) introduit une proposition subordonnée ; le verbe conjugué se place à la fin : Ich weiß, wohin ich den Champagner gestellt habe.'}
+   {number:5,text:'Wohin (« où ? », avec idée de déplacement) introduit une proposition subordonnée ; le verbe conjugué se place à la fin : Ich weiß, wohin ich den Champagner gestellt habe.'},
+   {number:6,text:'Dans une proposition subordonnée interrogative indirecte introduite par wohin, le verbe conjugué se place à la fin : Ich weiß, wohin ich den Champagner gestellt habe (« Je sais où j’ai mis le champagne »). Une virgule sépare la proposition principale de la subordonnée.'},
+   {number:7,text:'Stellen (« poser, mettre debout ») exprime un déplacement vers une position ; stehen (« être debout, se trouver ») décrit la position obtenue. Stellen se construit avec l’accusatif après une préposition à double régime : Ich stelle die Flasche in den Kühlschrank. La position se décrit au datif : Die Flasche steht im Kühlschrank.'},
+   {number:8,text:'Liegen décrit une position couchée ou à plat, tandis que stehen décrit une position verticale. Pour une bouteille, on dira Die Flasche steht im Kühlschrank si elle est debout, et Die Flasche liegt im Kühlschrank si elle est couchée.'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Wohin habt ihr die Flaschen gestellt?',solution:'Où avez-vous mis les bouteilles ?'},
