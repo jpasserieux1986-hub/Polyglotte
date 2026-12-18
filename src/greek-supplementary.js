@@ -777,7 +777,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-34',sourceLessonNumber:34,level:'A1',title:'Trajet vers le village',sourceTitle:'Διαδρομή προς το χωριό',subtitle:'Décrire une route de montagne et les transports',
-  sourcePages:{dialogue:[117,118,119,120],grammar:[117,118,119,120],exercises:[119,120]},
+  sourcePages:{dialogue:[117,118],grammar:[117,118,119,120],exercises:[119,120]},
   dialogue:[
    ['','Μετά από το αυτοκίνητο, το λεωφορείο είναι το πιο σημαντικό μέσο μεταφοράς στην Ελλάδα.','Metá apó to aftokínito, to leoforío íne to pio simantikó més o metafor ás stin Elládha.','Après la voiture, l’autobus est le moyen de transport le plus important en Grèce.'],
    ['','Το λεωφορείο ξεκινάει και αρχίζει να ανεβαίνει σιγά σιγά το βουνό','To leoforío xekinái ke archízi na anevéni sigá sigá to vounó','L’autobus démarre et commence à gravir lentement la montagne'],
@@ -796,14 +796,14 @@ export const greekSupplementaryLessons = [
   exercises:[
    {direction:'el-fr',prompt:'Όλοι οι δρόμοι οδηγούν στη Ρώμη.',solution:'Tous les chemins mènent à Rome.'},
    {direction:'el-fr',prompt:'Η διαδρομή μας προς την Καλόνησο είναι εύκολη.',solution:'Notre trajet vers Kalonissos est facile.'},
-   {direction:'el-fr',prompt:'Το παιδί ακόμα αρχίζει να μιλάει.',solution:'L’enfant commence seulement à parler.'},
+   {direction:'el-fr',prompt:'Το παιδί είναι μικρό αλλά αρχίζει να μιλάει.',solution:'L’enfant est petit, mais il commence à parler.'},
    {direction:'el-fr',prompt:'Στην Ελλάδα οι τουρίστες έρχονται από παντού.',solution:'En Grèce, les touristes viennent de partout.'},
    {direction:'el-fr',prompt:'Η Ύδρα απέχει περίπου μια ώρα από τον Πειραιά.',solution:'Hydra est à environ une heure du Pirée.'},
    {direction:'fr-el',prompt:'Ποια είναι η διαδρομή του λεωφορείου;',translation:'Quel est l’itinéraire du bus ?',solution:'Ποια είναι η διαδρομή του λεωφορείου;'},
    {direction:'fr-el',prompt:'Πρέπει να …!',translation:'Il faut que vous veniez !',solution:'Πρέπει να έρθετε!'},
    {direction:'fr-el',prompt:'Δεν πρέπει να …!',translation:'Il ne faut pas partir !',solution:'Δεν πρέπει να φύγετε!'},
    {direction:'fr-el',prompt:'Ο δρόμος … εδώ.',translation:'La route s’arrête ici.',solution:'Ο δρόμος σταματάει εδώ.'},
-   {direction:'fr-el',prompt:'Δεν υπάρχει στάση … .',translation:'Il n’y a pas d’arrêt près d’ici.',solution:'Δεν υπάρχει στάση κοντά.'}
+   {direction:'fr-el',prompt:'Δεν υπάρχει στάση … .',translation:'Il n’y a pas d’arrêt près d’ici.',solution:'Δεν υπάρχει στάση εδώ κοντά.'}
   ]
  }
 
