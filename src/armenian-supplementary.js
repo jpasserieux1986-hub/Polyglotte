@@ -552,9 +552,11 @@ export const armenianSupplementaryLessons = [
 ['','Վերցնենք մեզ հետ հաց, երշիկ, վարունգ, լոլիկ և խաշած ձու։','Vértsnéng méz hétd hats, yérchik, varoung, lolik yév khachatz dzou','Emportons du pain, du saucisson, des concombres, des tomates et des œufs durs.'],
 ['','Հա՛, աղը չմոռանանք։ Գայանեն առանց աղի ոչինչ չի ուտում։','Ha, aghe tchemorranang. Gayanén arrants aghi votchintch tchi outoum','Oui, n’oublions pas le sel ! Gayané ne mange rien sans sel.']
 ],sourceNotes:[
-{number:1,text:'Առաջարկել signifie « proposer ». La forme առաջարկում ես exprime « tu proposes ».'},
-{number:2,text:'Կն… est ici une forme conditionnelle : կնախաճաշեի (« je déjeunerais »).'},
-{number:3,text:'Խաշած signifie « bouilli/cuit à l’eau » ; խաշած ձու signifie « œuf dur ». Առանց աղի signifie « sans sel ».'}
+{number:1,text:'Առաջարկել signifie « proposer ». Dans ի՞նչ ես առաջարկում (« que proposes-tu ? »), l’auxiliaire ես précède le participe առաջարկում parce qu’il est attiré par le mot interrogatif ի՞նչ.'},
+{number:2,text:'Քաղաքից (« de la ville ») est à l’ablatif, marqué ici par la désinence -ից (-its). Ce cas indique le point de départ, l’éloignement ou l’origine.'},
+{number:3,text:'Կն… est ici une forme conditionnelle : կնախաճաշեի (« je déjeunerais »). Le futur correspondant serait կնախաճաշեմ (« je déjeunerai »).'},
+{number:4,text:'Խաշած signifie « bouilli/cuit à l’eau » ; խաշած ձու signifie « œuf dur ». Առանց աղի signifie « sans sel ».'},
+{number:5,text:'Հա (ha) est une expression populaire et exclamative correspondant à այո (ayo), « oui ». Elle apparaît dans la réplique « Հա՛, աղը չմոռանանք ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Գայանեն ոչինչ չի ուտում։',solution:'Gayané ne mange rien.'},
 {direction:'hy-fr',prompt:'Չմոռանանք մեզ հետ գլխարկ վերցնել։',solution:'N’oublions pas de prendre des chapeaux avec nous.'},
