@@ -1448,7 +1448,12 @@ exercises:[
   {direction:'pt-fr',prompt:'Tu sabes que não se fala com a boca cheia.',solution:'Tu sais déjà qu’on ne parle pas la bouche pleine.'},
   {direction:'pt-fr',prompt:'Esse alojamento local é mais caro do que um hotel?',solution:'Cet hébergement local est-il plus cher qu’un hôtel ?'},
   {direction:'pt-fr',prompt:'A cozinha tem micro-ondas, fogão e frigorífico.',solution:'La cuisine a un micro-ondes, une cuisinière et un réfrigérateur.'},
-  {direction:'pt-fr',prompt:'Qual é o teu alojamento local preferido?',solution:'Quel est ton hébergement local préféré ?'}
+  {direction:'pt-fr',prompt:'Qual é o teu alojamento local preferido?',solution:'Quel est ton hébergement local préféré ?'},
+  {direction:'fr-pt',prompt:'Quantas pessoas … a … da casa?',translation:'Combien de personnes ont consulté la description de la maison ?',solution:'Quantas pessoas consultaram a descrição da casa?'},
+  {direction:'fr-pt',prompt:'A vossa casa está … para o …?',translation:'Votre maison est-elle disponible pour le week-end ?',solution:'A vossa casa está disponível para o fim de semana?'},
+  {direction:'fr-pt',prompt:'Recebi um e-mail de … da … .',translation:'J’ai reçu un e-mail de clients de Madère.',solution:'Recebi um e-mail de clientes da Madeira.'},
+  {direction:'fr-pt',prompt:'Temos de … a … da … dois dias … de cada fim de semana reservado.',translation:'Nous devons payer la commission de la plateforme deux jours après chaque week-end réservé.',solution:'Temos de pagar a comissão da plataforma dois dias depois de cada fim de semana reservado.'},
+  {direction:'fr-pt',prompt:'A casa de banho é …, mas tem … .',translation:'La salle de bains est petite, mais elle a une baignoire.',solution:'A casa de banho é pequena, mas tem uma banheira.'}
  ]
 }
 
