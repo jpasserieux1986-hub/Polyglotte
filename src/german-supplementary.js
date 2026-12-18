@@ -1250,17 +1250,18 @@ export const germanSupplementaryLessons = [
   ],
   sourceNotes:[
    {number:1,text:'Wem est le datif du pronom interrogatif wer (« qui ? »). Le datif s’emploie notamment avec schreiben dans le sens de « écrire à quelqu’un » : Ich schreibe meinem Onkel (« J’écris à mon oncle »).'},
-   {number:2,text:'Der Verwandte (« le parent ») désigne un membre de la famille. C’est un nom masculin dérivé d’un adjectif ; son pluriel est die Verwandten.'},
-   {number:3,text:'Außer (« sauf, excepté ») est suivi du datif : außer mir (« sauf moi »), außer meinem Onkel (« sauf mon oncle »).'},
-   {number:4,text:'Wenn peut signifier « quand, chaque fois que » ou « si ». Il introduit une proposition subordonnée dans laquelle le verbe conjugué se place à la fin : wenn du Geld brauchst.'},
-   {number:5,text:'Le datif féminin singulier se termine toujours par -r pour les articles et les possessifs : meiner Tante (« à ma tante »), deiner Freundin (« à ton amie »).'}
-  ],
+   {number:2,text:'Au datif masculin et neutre singulier, les possessifs mein, dein, sein, etc. prennent la terminaison -em : meinem Onkel (« à mon oncle »). Au datif féminin, ils prennent -er : meiner Tante (« à ma tante »).'},
+   {number:3,text:'Der Verwandte (« le parent ») désigne un membre de la famille ; le pluriel est die Verwandten. Le mot die Familie désigne plutôt le noyau familial, tandis que Verwandte englobe la parenté.'},
+   {number:4,text:'Außer (« sauf, excepté ») est suivi du datif : außer mir (« sauf moi »), außer ihm (« sauf lui »), außer meinem Vater (« sauf mon père »).'},
+   {number:5,text:'Wenn peut signifier « quand, chaque fois que » ou « si ». Il introduit une proposition subordonnée dans laquelle le verbe conjugué se place à la fin : wenn du Geld brauchst.'}
   exercises:[
    {direction:'de-fr',prompt:'Sie ändert sich nicht mehr.',solution:'Elle ne change plus.'},
    {direction:'de-fr',prompt:'Mein Onkel aus China verbringt immer seinen Urlaub in Europa.',solution:'Mon oncle de Chine passe toujours ses congés en Europe.'},
    {direction:'de-fr',prompt:'Wem schreiben Sie? Ihrem Chef?',solution:'À qui écrivez-vous ? À votre patron ?'},
-   {direction:'de-fr',prompt:'Suchen Sie mich, wenn Sie Geld brauchen.',solution:'Cherchez-moi quand vous avez besoin d’argent.'},
-   {direction:'de-fr',prompt:'Alle außer mir haben Verwandte in Amerika.',solution:'Tout le monde a des parents en Amérique, sauf moi.'},
+   {direction:'de-fr',prompt:'Sagen Sie mir, wenn Sie Geld brauchen.',solution:'Dites-moi quand vous avez besoin d’argent.'},
+   {direction:'de-fr',prompt:'Alle außer ihm haben Verwandte in Amerika.',solution:'Tout le monde a des parents en Amérique, sauf lui.'},
+   {direction:'fr-de',prompt:'… … Sie? Kenne ich die Person?',translation:'À qui écrivez-vous ? Est-ce que je connais cette personne ?',solution:'Wem schreiben Sie? Kenne ich die Person?'},
+   {direction:'fr-de',prompt:'Ich habe viele …, aber Klaus hat nur einen … .',translation:'J’ai beaucoup de parents, mais Klaus n’a qu’un oncle.',solution:'Ich habe viele Verwandte, aber Klaus hat nur einen Onkel.'},
    {direction:'fr-de',prompt:'Meine Tante … …, wenn … … .',translation:'Ma tante m’aide quand j’ai besoin d’argent.',solution:'Meine Tante hilft mir, wenn ich Geld brauche.'},
    {direction:'fr-de',prompt:'… … unsere Ferien … China.',translation:'Nous passons nos vacances en Chine.',solution:'Wir verbringen unsere Ferien in China.'},
    {direction:'fr-de',prompt:'… … nicht, was Sie sagen.',translation:'Je ne comprends pas ce que vous dites.',solution:'Ich verstehe nicht, was Sie sagen.'}
@@ -1287,13 +1288,14 @@ export const germanSupplementaryLessons = [
    {number:2,text:'Au datif pluriel, l’article défini devient den et le nom prend généralement -n : den anderen Freunden (« aux autres amis »).'},
    {number:3,text:'Stimmen signifie « être juste, être exact » ; employé seul, Stimmt! signifie « C’est vrai !, Exact ! ».'},
    {number:4,text:'Verkauft est le participe passé de verkaufen (« vendre »). Le verbe n’est pas à particule séparable.'},
+   {number:7,text:'Von (« de, par ») est toujours suivi du datif : von meiner Frau (« de ma femme »). Dans Aber ich habe den Wagen von meiner Frau verkauft, le complément indique à qui appartenait la voiture.'},
    {number:5,text:'Kriegen signifie « obtenir, recevoir » dans un registre courant : Sie hat ein neues Fahrrad gekriegt (« Elle a reçu un nouveau vélo »).'},
    {number:6,text:'Umweltfreundlich (« écologique, respectueux de l’environnement ») est formé de Umwelt (« environnement ») et freundlich (« amical »). Le comparatif se forme avec -er : umweltfreundlicher (« plus écologique »).'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Ich finde den neuen Kollegen sehr nett, er gefällt mir.',solution:'Je trouve le nouveau collègue très gentil, il me plaît.'},
    {direction:'de-fr',prompt:'Mir gefällt er auch, er gefällt allen.',solution:'Il me plaît aussi, il plaît à tout le monde.'},
-   {direction:'de-fr',prompt:'Wir haben unser Auto verkauft und ein Fahrrad gekauft.',solution:'Nous avons vendu notre voiture et acheté un vélo.'},
+   {direction:'de-fr',prompt:'Wir haben unser Auto verkauft und ein Fahrrad gekauft.',solution:'Nous avons vendu notre voiture et acheté des vélos.'},
    {direction:'de-fr',prompt:'Fahrräder sind umweltfreundlich, sie fahren ohne Benzin.',solution:'Les vélos sont écologiques, ils roulent sans essence.'},
    {direction:'de-fr',prompt:'Er hat von seinen Eltern zum Geburtstag einen Anzug gekriegt.',solution:'Pour son anniversaire, il a reçu un costume de ses parents.'},
    {direction:'fr-de',prompt:'Wo ist … Wagen? — … … ihn … .',translation:'Où est ta voiture ? — Je l’ai vendue.',solution:'Wo ist dein Wagen? — Ich habe ihn verkauft.'},
