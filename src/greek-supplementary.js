@@ -470,7 +470,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-25',sourceLessonNumber:25,level:'A1',title:'Le dîner sur le bateau',sourceTitle:'Το δείπνο στο πλοίο',subtitle:'Décrire le restaurant et le service à bord',
-  sourcePages:{dialogue:[83,84,85,86],grammar:[83,84,85,86]},dialogue:[
+  sourcePages:{dialogue:[83,84],grammar:[83,84],exercises:[85,86]},dialogue:[
    ['','Το πλοίο διαθέτει εστιατόριο και σερβίς.','To plío dhiathéti estiatório ke servís.','Le bateau dispose d’un restaurant et d’un self-service.'],
    ['','Σερβίρει πιάτα ελληνικής, αλλά και διεθνούς κουζίνας.','Servíri piáta ellinikís, allá ke dhiethnoús kouzínas.','On y sert des plats de cuisine grecque, mais aussi internationale.'],
    ['','Στην τραπεζαρία υπάρχουν πολλά τραπέζια','Stin trapezaría ipárchoun pollá trapézia','Dans la salle à manger, il y a beaucoup de tables'],
@@ -482,7 +482,7 @@ export const greekSupplementaryLessons = [
    {number:2,text:'Σερβίς est un emprunt au français « service » et désigne ici le self-service.'},
    {number:3,text:'Η τραπεζαρία signifie « la salle à manger ». Le nom est dérivé de το τραπέζι (« la table »).'},
    {number:4,text:'Που est un pronom relatif invariable (« qui, que »). Il ne faut pas le confondre avec πού, adverbe interrogatif (« où ? »), qui porte un accent.'},
-   {number:5,text:'Καρέκλα signifie « chaise » ; καράφα « carafe » ; αλάτι « sel » ; πιπέρι « poivre » ; λάδι « huile » ; ξίδι « vinaigre ». Ces mots sont utiles pour décrire ce que l’on trouve sur une table.'}
+   {number:5,text:'Καρέκλα signifie « chaise » ; καράφα « carafe » ; αλάτι « sel » ; πιπέρι « poivre » ; λάδι « huile » ; ξίδι « vinaigre ». Ces mots sont utiles pour décrire ce que l’on trouve sur une table.'},
    {number:6,text:'Οκτώ et οχτώ signifient tous deux « huit ». La forme οχτώ illustre une simplification fréquente de groupes de consonnes dans la prononciation grecque.'}
   ],
   exercises:[
