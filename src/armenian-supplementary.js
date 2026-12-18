@@ -260,9 +260,10 @@ export const armenianSupplementaryLessons = [
 ['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière froide.'],
 ['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière froide dans un café ? Avez-vous au moins de l’eau minérale froide ?']
 ],sourceNotes:[
-{number:1,text:'L’article défini en fin de mot peut prendre une forme différente devant un mot qui commence par une voyelle.'},
-{number:2,text:'Համեցեք (hamétséq) est une formule polie pour inviter quelqu’un à entrer, s’asseoir ou se servir.'},
-{number:3,text:'La question arménienne se marque par un signe placé sur la syllabe interrogative et par une intonation montante.'}
+{number:1,text:'Dans Այս (aïs, « cette »), la lettre ս (s) se prononce rapidement ; l’accent tonique porte sur ա (a). Les sons յ (y) et ս (s) restent néanmoins distincts et audibles.'},
+{number:2,text:'L’article défini final -ը (-e) est remplacé par -ն (-n) lorsque le mot suivant commence par une voyelle : սեղանն ազատ է (« la table est libre »).'},
+{number:3,text:'Le signe interrogatif se place sur la dernière syllabe du mot concerné et s’accompagne d’une intonation montante.'},
+{number:4,text:'Այսօր (aïsor, « aujourd’hui ») se prononce aïssor. La translittération n’écrit pas deux s, mais le son reste celui d’un s double, jamais d’un z.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Այս սեղանն ազատ է։',solution:'Cette table est libre.'},
 {direction:'hy-fr',prompt:'Ի՞նչ եք ցանկանում։',solution:'Que désirez-vous ?'},
