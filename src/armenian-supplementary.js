@@ -305,9 +305,9 @@ export const armenianSupplementaryLessons = [
 ['','Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։','Douq lav tjachak ounéq, da mér aménagéghétsik zgéstdn é','Vous avez bon goût, c’est notre plus belle robe.'],
 ['','Այո, բայց կարծես նաև ամենաթանկը։','Ayo, baïts kartzés nayév aménatanke','Oui, mais on dirait aussi que c’est la plus chère !']
 ],sourceNotes:[
-{number:1,text:'Կցանկանայի (ketsankanayi) signifie « je souhaiterais / je voudrais » ; cette forme sert à exprimer un souhait poli.'},
-{number:2,text:'Կարծում եմ (kartzoum ém) signifie « je pense / je crois ». Հարմար է (harmar é) signifie « convient / va bien ».'},
-{number:3,text:'Ամենագեղեցիկ et ամենաթանկ sont des superlatifs : « le/la plus beau/belle » et « le/la plus cher/chère ».'}
+{number:1,text:'Dans Կցանկանայի (ketsankanayi, « je voudrais »), la consonne կ (k) est intermédiaire : sa prononciation se situe entre գ (g) et ք (q).'},
+{number:2,text:'Dans Կարծում եմ (kartzoum ém, « je pense »), la consonne ծ (tz) est intermédiaire entre ձ (dz) et ց (ts).'},
+{number:3,text:'La consonne ճ (tj), dans ճաշակ (tjachak, « goût »), est intermédiaire entre ջ (dj) et չ (tch).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ամառային գեղեցիկ զգեստ։',solution:'Une jolie robe d’été.'},
 {direction:'hy-fr',prompt:'Ձեր չափսը ո՞րն է։',solution:'Quelle est votre taille ?'},
