@@ -563,7 +563,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-28-revision',sourceLessonNumber:28,level:'A1',title:'Révision',sourceTitle:'Επανάληψη',subtitle:'Noms, pronoms, nombres, adverbes et aspects verbaux',
-  sourcePages:{grammar:[93,94,95,96]},dialogue:[],
+  sourcePages:{grammar:[93,94,95,96],exercises:[99,100]},dialogue:[],
   sourceNotes:[
    {number:1,text:'Certains noms neutres ont un radical qui s’allonge au génitif singulier : το μάθημα (« la leçon ») → του μαθήματος ; το φως (« la lumière ») → του φωτός ; το κρέας (« la viande ») → του κρέατος. Au pluriel, on trouve τα μαθήματα, τα φώτα et τα κρέατα.'},
    {number:2,text:'Au génitif pluriel, ces noms prennent les formes των μαθημάτων, των φώτων et των κρεάτων. Observez aussi le déplacement de l’accent entre le singulier et le pluriel : il faut apprendre les formes fléchies avec leur accent.'},
@@ -574,8 +574,14 @@ export const greekSupplementaryLessons = [
    {number:7,text:'Πώς (« comment ? ») porte un accent et se distingue de πως (« que », conjonction). Exemple : Πώς σε λένε; (« Comment t’appelles-tu ? ») / Ξέρω πως δεν σ’ αρέσει (« Je sais que cela ne te plaît pas »).'},
    {number:8,text:'De nombreux adverbes se terminent en -α et sont formés à partir du neutre d’un adjectif : αργά (« tard, lentement »), γρήγορα (« vite »), καλά (« bien »), λίγο (« un peu »), μόνο (« seulement »), όλο (« tout le temps »), πολλά (« beaucoup »).'},
    {number:9,text:'Les verbes ont souvent un thème de présent et un thème d’aoriste. La révision donne notamment : ακούω → ακούσω (« écouter »), κλείνω → κλείσω (« fermer »), φθάνω → φθάσω (« arriver »), συνεχίζω → συνεχίσω (« continuer »), γυρίζω → γυρίσω (« retourner »), ταξιδεύω → ταξιδέψω (« voyager »), κοιτάζω → κοιτάξω (« regarder »), τρέχω → τρέξω (« courir »).'},
-   {number:10,text:'Certains verbes présentent une modification plus importante du radical à l’aoriste : βάζω → βάλω (« mettre »), βλέπω → δω (« voir »), τρώω → φάω (« manger »), πηγαίνω → πάω (« aller »), έρχομαι → έρθω (« venir »), μπαίνω → μπω (« entrer »), πίνω → πιω (« boire »), μένω → μείνω (« rester »), φεύγω → φύγω (« partir »), βρίσκω → βρω (« trouver »). Ces thèmes s’emploient notamment après να et θα.'}
-  ],
+   {number:10,text:'Certains verbes présentent une modification plus importante du radical à l’aoriste : βάζω → βάλω (« mettre »), βλέπω → δω (« voir »), τρώω → φάω (« manger »), πηγαίνω → πάω (« aller »), έρχομαι → έρθω (« venir »), μπαίνω → μπω (« entrer »), πίνω → πιω (« boire »), μένω → μείνω (« rester »), φεύγω → φύγω (« partir »), βρίσκω → βρω (« trouver »). Ces thèmes s’emploient notamment aprè  exercises:[
+   {direction:'el-fr',prompt:'Μικρά νησιά, μεγάλα νησιά.',solution:'De petites îles, de grandes îles.'},
+   {direction:'el-fr',prompt:'Μικρά βουνά, μεγάλα βουνά.',solution:'De petites montagnes, de grandes montagnes.'},
+   {direction:'el-fr',prompt:'Θέλω να πιω, θέλουμε να πιούμε.',solution:'Je veux boire, nous voulons boire.'},
+   {direction:'el-fr',prompt:'Μπροστά στο βουνό, πίσω από τα βουνά.',solution:'Devant la montagne, derrière les montagnes.'},
+   {direction:'el-fr',prompt:'Πηγαίνω, πηγαίνεις, πηγαίνει, πηγαίνουμε, πηγαίνετε, πηγαίνουν.',solution:'Je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.'},
+   {direction:'el-fr',prompt:'Πάω, πας, πάει, πάμε, πάτε, πάνε / παν.',solution:'Je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont.'}
+  ]  ],
   exercises:[]
  }
 
