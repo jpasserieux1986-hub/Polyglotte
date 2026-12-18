@@ -681,7 +681,8 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Le passé composé de լինել (« être ») se construit avec եղել + auxiliaire : եղել ենք (« nous avons été »).'},
 {number:2,text:'Ներկայացում signifie « représentation / spectacle » ; բեմադրություն signifie « mise en scène ».'},
 {number:3,text:'Le futur proche / futur de présentation peut se former avec une construction en -վելու է : ներկայացվելու է (« va être présenté »).'},
-{number:4,text:'Հանդես գալ դերերում signifie « jouer un rôle ». Երգչուհի désigne une chanteuse.'}
+{number:4,text:'Հանդես գալ դերերում signifie « jouer un rôle ». Երգչուհի désigne une chanteuse.'},
+{number:5,text:'Հերոսուհու est le génitif de հերոսուհի (« héroïne ») : la terminaison -ու marque ici le complément du nom, comme dans գլխավոր հերոսուհու դերում (« dans le rôle de l’héroïne principale »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Բոլոր տոմսերը սպառված են։',solution:'Tous les billets sont vendus.'},
 {direction:'hy-fr',prompt:'Երիտասարդ և տաղանդավոր երգչուհի է։',solution:'C’est une jeune chanteuse talentueuse.'},
@@ -705,7 +706,8 @@ export const armenianSupplementaryLessons = [
 ],sourceNotes:[
 {number:1,text:'Տեղափոխվել signifie « déménager / se déplacer ». Բնակվել signifie « habiter ».'},
 {number:2,text:'Քաղաքի կենտրոնում signifie « au centre de la ville » ; -ում marque ici le locatif.'},
-{number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'}
+{number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'},
+{number:4,text:'Ինչ signifie « quoi / que », tandis que բան signifie « chose ». Les expressions ամեն ինչ et ամեն բան peuvent toutes deux signifier « tout » ou « toute chose ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Լուսամուտները նայում են դեպի հրապարակ։',solution:'Les fenêtres donnent sur la place.'},
 {direction:'hy-fr',prompt:'Բնակարանս գտնվում է երկրորդ հարկում։',solution:'Mon logement se trouve au deuxième étage.'},
