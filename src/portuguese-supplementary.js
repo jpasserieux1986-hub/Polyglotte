@@ -1425,7 +1425,7 @@ exercises:[
 ,
 {
  id:'pt-les-47',sourceLessonNumber:47,level:'A1',title:'Réserver un hébergement',sourceTitle:'Reservar um alojamento',subtitle:'Gérer une réservation de maison de vacances',
- sourcePages:{dialogue:[199,200,201],grammar:[201],exercises:[201]},
+ sourcePages:{dialogue:[199,200,201],grammar:[201],exercises:[201,203]},
  dialogue:[
   ['','Recebemos um e-mail de uns clientes que querem reservar a nossa casa da Covilhã para a próxima semana.','','Nous avons reçu un e-mail de clients qui veulent réserver notre maison de Covilhã pour la semaine prochaine.'],
   ['','Ainda bem que nos contactam diretamente. Assim não temos de pagar a comissão à plataforma.','','Heureusement qu’ils nous contactent directement. Ainsi, nous n’avons pas à payer de commission à la plateforme.'],
@@ -1460,7 +1460,7 @@ exercises:[
 ,
 {
  id:'pt-les-48',sourceLessonNumber:48,level:'A1',title:'L’âge ne pardonne pas',sourceTitle:'A idade não perdoa',subtitle:'Parler de l’âge et des problèmes de santé',
- sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[203,205,206]},
+ sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[205,207]},
  dialogue:[
   ['','Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito… Tenho dores de cabeça e estou a perder a memória…','','Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine… J’ai mal à la tête et je suis en train de perdre la mémoire…'],
   ['','Tudo isso é normal, é da idade… É tudo por causa da idade!','','Tout cela est normal, c’est l’âge… Tout est à cause de l’âge !'],
