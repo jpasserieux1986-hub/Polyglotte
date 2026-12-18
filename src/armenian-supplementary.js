@@ -345,24 +345,27 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Շաքարով, …։',translation:'Avec du sucre, merci.',solution:'Շաքարով, շնորհակալություն։'},
 {direction:'fr-hy',prompt:'… եք ցանկանում։',translation:'Que désirez-vous ?',solution:'Ի՞նչ եք ցանկանում։'}
 ]},
-{id:'hy-les-16',sourceLessonNumber:16,level:'A1',title:'Dans la boutique de souvenirs',sourceTitle:'Հուշանվերների խանութում',subtitle:'Acheter des bijoux et négocier un prix',sourcePages:{dialogue:[338,339],grammar:[338,339],exercises:[339]},dialogue:[
+{id:'hy-les-16',sourceLessonNumber:16,level:'A1',title:'Dans la boutique de souvenirs',sourceTitle:'Հուշանվերների խանութում',subtitle:'Acheter des bijoux et négocier un prix',sourcePages:{dialogue:[338,339],grammar:[338,339],exercises:[339,340]},dialogue:[
 ['','Կարո՞ղ եք ինձ ցույց տալ այս գեղեցիկ ապարանջանը։','Karogh éq indz tsouïts tdal aïs géghétsik aparandjane','Pouvez-vous me montrer ce joli bracelet ?'],
 ['','Արծաթյա ապարանջանի՞ մասին է խոսքը։','Artzatia aparandjani masin é khosqe','S’agit-il du bracelet en argent ?'],
 ['','Այո, բայց ինձ դուր են գալիս նաև ականջօղերը, մատանին, վզնոցը, արծաթյա շղթան և…','Ayo, baïts indz dour én galis nayév akandjoghére, matdanin, veznotse, artzatia cheghtan yév…','Oui, mais j’aime aussi les boucles d’oreilles, la bague, le collier, la chaîne en argent et…'],
 ['','Այդ դեպքում վերցրեք բոլորը։','Aïd dépbqoum vértsréq bolore','Dans ce cas, prenez tout !'],
 ['','Համաձայն եմ, պայմանով, որ ինձ մատչելի մի գին առաջարկեք։','Hamadzayn ém, pbaïmanov, vor indz madtchéli mi gin arratcharkéq','Je suis d’accord, à condition que vous me fassiez un prix abordable.']
 ],sourceNotes:[
-{number:1,text:'Կարո՞ղ եք… est une formule de demande polie : « pouvez-vous… ? ». Կարողանալ signifie « pouvoir, être capable de ».'},
-{number:2,text:'Ինձ դուր է գալիս signifie « cela me plaît » ; au pluriel, on emploie ինձ դուր են գալիս.'},
-{number:3,text:'Պայմանով, որ signifie « à condition que ». Մատչելի գին signifie « prix abordable ».'},
-{number:4,text:'Le mot ականջօղ (« boucle d’oreille ») est composé de ականջ (« oreille ») et օղ (« anneau/boucle »).'}
+{number:1,text:'Dans տալ (tdal, « donner »), la lettre տ (td) correspond à un seul son intermédiaire entre t et d. Les deux lettres de la translittération servent à en expliquer la valeur.'},
+{number:2,text:'De même, dans ապարանջան (apbarandjan, « bracelet »), պ (pb) représente un seul son intermédiaire entre p et b.'},
+{number:3,text:'La lettre օ (o) se trouve normalement au début d’un mot. Dans ականջօղ (akandjogh, « boucle d’oreille »), mot composé de ականջ (« oreille ») et օղ (« boucle »), elle apparaît à l’intérieur et conserve sa forme.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Պայմանով, որ մատչելի գին առաջարկեք։',solution:'À condition que vous me proposiez un prix abordable.'},
 {direction:'hy-fr',prompt:'Այդ դեպքում վերցրեք մատանին։',solution:'Dans ce cas, prenez la bague.'},
 {direction:'hy-fr',prompt:'Դուր են գալիս նաև վզնոցը և ականջօղերը։',solution:'Le collier et les boucles d’oreilles me plaisent aussi.'},
 {direction:'hy-fr',prompt:'Ապարանջանի՞ մասին է խոսքը։',solution:'S’agit-il du bracelet ?'},
 {direction:'hy-fr',prompt:'Այս գեղեցիկ արծաթյա շղթան։',solution:'Cette jolie chaîne en argent.'},
-
+{direction:'fr-hy',prompt:'Կարո՞ղ եք … այս մատանին։',translation:'Pouvez-vous montrer cette bague ?',solution:'Կարո՞ղ եք ցույց տալ այս մատանին։'},
+{direction:'fr-hy',prompt:'Խոսքը … մասին է։',translation:'Il s’agit du collier.',solution:'Խոսքը վզնոցի մասին է։'},
+{direction:'fr-hy',prompt:'Մատանին և …։',translation:'La bague et le bracelet.',solution:'Մատանին և ապարանջանը։'},
+{direction:'fr-hy',prompt:'… բոլորը։',translation:'Prenez tout.',solution:'Վերցրեք բոլորը։'},
+{direction:'fr-hy',prompt:'Մատչելի … է։',translation:'C’est un prix abordable.',solution:'Մատչելի գին է։'}
 ]}
 
 ,
