@@ -1144,7 +1144,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-44',sourceLessonNumber:44,level:'A1',title:'La chère grand-mère',sourceTitle:'Η αγαπημένη γιαγιά',subtitle:'Accueillir sa grand-mère et présenter ses amis',
-  sourcePages:{dialogue:[159,160,161,162,163,164],grammar:[159,160,161,162],exercises:[163,164]},
+  sourcePages:{dialogue:[159,160,161,162],grammar:[159,160,161,162],exercises:[163,164]},
   dialogue:[
    ['','Να η γιαγιά! Έρχεται.','Na i yayiá! Érchete.','Voilà grand-mère ! Elle arrive.'],
    ['','Γεια σου γιαγιά! Τι κάνεις;','Yia sou yayiá! Ti kánis?','Bonjour grand-mère ! Comment vas-tu ?'],
@@ -1166,7 +1166,8 @@ export const greekSupplementaryLessons = [
    {number:5,text:'Χάρη σε signifie « grâce à » et se construit avec l’accusatif : χάρη στους γονείς σου (« grâce à tes parents »).'},
    {number:6,text:'Συστήνω signifie « présenter quelqu’un ». Να σου συστήσω… (« Permets-moi de te présenter… ») est une formule courante.'},
    {number:7,text:'Αφήνω signifie « laisser ». Έχεις αφήσει est le parfait : « tu as laissé ». La forme de participe est αφήσει.'},
-   {number:8,text:'Άδεια signifie « congé » ou « permission ». Σαββατοκύριακο (« week-end ») est un nom neutre composé de Σάββατο (« samedi ») et Κυριακή (« dimanche »).'}
+   {number:8,text:'Άδεια signifie « congé » ou « permission ». Σαββατοκύριακο (« week-end ») est un nom neutre composé de Σάββατο (« samedi ») et Κυριακή (« dimanche »).'},
+   {number:9,text:'Οι γονείς signifie « les parents » (le père et la mère). Au singulier, ο γονιός peut désigner le père ou la mère ; le grec distingue aussi ο πατέρας (« le père ») et η μητέρα (« la mère »).'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Παιδιά, να σας συστήσω την κοπέλα μου.',solution:'Les amis, je vous présente ma copine.'},
