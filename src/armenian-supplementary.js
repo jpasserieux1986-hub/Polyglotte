@@ -440,7 +440,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Նրա կինը … է։',translation:'Sa femme est médecin.',solution:'Նրա կինը բժիշկուհի է։'},
 {direction:'fr-hy',prompt:'… է գնում։',translation:'Il va à la maternelle.',solution:'Մանկապարտեզ է գնում։'}
 ]},
-{id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347]},dialogue:[
+{id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347,348]},dialogue:[
 ['','Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։','Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje','Chers invités, je vous en prie, prenez place autour de la table.'],
 ['','Ի՜նչ ճոխ սեղան եք պատրաստել։','Intch tjokh séghan éq pbatdrastdél','Quelle magnifique table vous avez préparée !'],
 ['','Եկե՛ք սկսենք այս թեթև ուտեստներից, բայց տեղ պահեք հարիսայի համար։','Yékéq skesénq aïs tétév outdéstdéghénits, baïts tdégh pbahéq harisayi hamar','Commençons par ces légères entrées, mais gardez de la place pour le harissa.'],
@@ -448,16 +448,22 @@ export const armenianSupplementaryLessons = [
 ['','Ինչպե՞ս թե, կինս ողջ գիշեր չի քնել, հարիսա է պատրաստել, անպայման պետք է ուտե՛ք։','Intchbés té, kines voghtch gichér tchi qenél, harisa é pbatdrastdél, anpbaïman pbétdq é outéq','Comment ça ? Mon épouse n’a pas dormi de la nuit pour préparer le harissa ; il faut absolument que vous en mangiez !'],
 ['','Ասացվածքն ասում է. «Հարիսա ուտելը հեշտ է, հարելը՝ դժվար»։','Asatsvatzqn asoum é: harisa outdéle héchtd é, haréle dejvar','Le dicton dit : « Manger le harissa est facile ; le mélanger est plus difficile. »']
 ],sourceNotes:[
-{number:1,text:'L’impératif permet d’inviter ou de donner un conseil : տեղավորվեցեք (« prenez place »), պահեք (« gardez »), ուտեք (« mangez »).'},
-{number:2,text:'Le signe d’exclamation se place sur la dernière syllabe du mot prononcé avec une intonation exclamative.'},
-{number:3,text:'Le harissa arménien est un plat traditionnel à base de viande et de blé concassé, cuit longuement jusqu’à obtenir une texture homogène.'}
+{number:1,text:'Le pluriel des noms se forme notamment avec -եր (-er) ou -ներ (-ner). Ainsi, հյուր (hiour, « invité ») devient հյուրեր (hiourer, « invités »).'},
+{number:2,text:'Le signe d’exclamation se place sur la dernière syllabe du mot prononcé avec une intonation exclamative ; il marque aussi une interjection ou un ordre.'},
+{number:3,text:'Ողջ գիշեր (voghtch gichér) signifie « toute la nuit ». Ողջ veut dire « entier / tout » et peut aussi signifier « vivant » dans d’autres contextes.'},
+{number:4,text:'Dans անպայման պետք է ուտե՛ք (« il faut absolument que vous mangiez »), le signe d’exclamation porte sur ուտե՛ք, le verbe « manger ».'},
+{number:5,text:'L’infinitif employé comme sujet peut recevoir l’article défini : ուտելը (« le fait de manger »), հարելը (« le fait de mélanger »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Անպայման պետք է ուտեք։',solution:'Il faut absolument que vous mangiez !'},
 {direction:'hy-fr',prompt:'Հարիսա չեմ սիրում։',solution:'Je n’aime pas le harissa.'},
 {direction:'hy-fr',prompt:'Սկսենք այս թեթև ուտեստներից։',solution:'Commençons par ces entrées légères.'},
 {direction:'hy-fr',prompt:'Ճոխ սեղան է պատրաստել։',solution:'Elle a préparé une magnifique table.'},
 {direction:'hy-fr',prompt:'Խնդրեմ, տեղավորվեցեք։',solution:'Je vous en prie, prenez place.'},
-
+{direction:'fr-hy',prompt:'Թանկագին …։',translation:'Chers hôtes.',solution:'Թանկագին հյուրեր։'},
+{direction:'fr-hy',prompt:'Ի՜նչ …։',translation:'Quelle magnifique table !',solution:'Ի՜նչ ճոխ սեղան է։'},
+{direction:'fr-hy',prompt:'Տեղավորվեցեք … շուրջը։',translation:'Prenez place autour de la table.',solution:'Տեղավորվեցեք սեղանի շուրջը։'},
+{direction:'fr-hy',prompt:'Ես … սիրում եմ։',translation:'Moi, j’aime le harissa.',solution:'Ես հարիսա սիրում եմ։'},
+{direction:'fr-hy',prompt:'Ողջ … չի քնել։',translation:'Elle n’a pas dormi de la nuit.',solution:'Ողջ գիշեր չի քնել։'}
 ]}
 
 ,
