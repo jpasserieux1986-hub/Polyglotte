@@ -1473,7 +1473,7 @@ exercises:[
 ,
 {
  id:'pt-les-47',sourceLessonNumber:47,level:'A1',title:'Réserver un hébergement',sourceTitle:'Reservar um alojamento',subtitle:'Gérer une réservation de maison de vacances',
- sourcePages:{dialogue:[199,200,201],grammar:[201],exercises:[201,203]},
+ sourcePages:{dialogue:[199,200,201],grammar:[201],exercises:[199,201]},
  dialogue:[
   ['','Recebemos um e-mail de uns clientes que querem reservar a nossa casa da Covilhã para a próxima semana.','','Nous avons reçu un e-mail de clients qui veulent réserver notre maison de Covilhã pour la semaine prochaine.'],
   ['','Ainda bem que nos contactam diretamente. Assim não temos de pagar a comissão à plataforma.','','Heureusement qu’ils nous contactent directement. Ainsi, nous n’avons pas à payer de commission à la plateforme.'],
