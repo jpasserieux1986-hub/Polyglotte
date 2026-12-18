@@ -1407,7 +1407,7 @@ exercises:[
 },
 {
  id:'pt-les-46',sourceLessonNumber:46,level:'A1',title:'Plus on monte, plus dure est la chute',sourceTitle:'Quanto mais alto, maior a queda!',subtitle:'Parler de l’équilibre entre travail et vie familiale',
- sourcePages:{dialogue:[195,196,197],grammar:[197,198],exercises:[197,198]},
+ sourcePages:{dialogue:[195,196,197],grammar:[197,198],exercises:[195,197,198]},
  dialogue:[
   ['','Estou preocupada com o Ricardo.','','Je suis inquiète pour Ricardo.'],
   ['','Tem trabalhado demasiado, nunca para e dorme muito pouco.','','Il travaille trop, ne s’arrête jamais et dort très peu.'],
@@ -1428,14 +1428,19 @@ exercises:[
   {number:5,text:'Foi promovido (« il a été promu ») est une forme de voix passive : ser conjugué + participe passé du verbe principal.'},
   {number:6,text:'Acabar por + infinitif exprime le résultat final d’une action, souvent inattendue ou non planifiée : acabar por ficar doente (« finir par tomber malade »).'},
   {number:7,text:'Tenho medo de que (« j’ai peur que ») introduit une subordonnée au subjonctif : tenho medo de que o Ricardo acabe por ficar doente.'},
-  {number:8,text:'Caso isso aconteça (« si cela arrive ») est une proposition conditionnelle introduite par caso, qui exige le subjonctif. Le futur simple de aconteça/correspond à un événement envisagé dans l’avenir.'}
+  {number:8,text:'Caso isso aconteça (« si cela arrive ») est une proposition conditionnelle introduite par caso, qui exige le subjonctif. Aconteça est le présent du subjonctif de acontecer, requis ici après caso pour exprimer une condition éventuelle.'}
  ],
  exercises:[
   {direction:'pt-fr',prompt:'Este não é o preço final do telemóvel porque ainda tem desconto.',solution:'Ce n’est pas le prix final du téléphone portable, car il bénéficie encore d’une réduction.'},
   {direction:'pt-fr',prompt:'Comparando com aquele, este é melhor.',solution:'Si on compare avec celui-là, celui-ci est meilleur.'},
   {direction:'pt-fr',prompt:'Tens uma caneta para escrever no ecrã?',solution:'As-tu un stylet pour écrire sur l’écran ?'},
   {direction:'pt-fr',prompt:'Eles vão aumentar o preço das sobremesas do restaurante.',solution:'Ils vont augmenter le prix des desserts du restaurant.'},
-  {direction:'pt-fr',prompt:'Estes equipamentos são mais fáceis de usar do que esses.',solution:'Ces équipements sont plus faciles à utiliser que ceux-là.'}
+  {direction:'pt-fr',prompt:'Estes equipamentos são mais fáceis de usar do que esses.',solution:'Ces équipements sont plus faciles à utiliser que ceux-là.'},
+  {direction:'fr-pt',prompt:'Estas … ainda não têm … … .',translation:'Ces enfants n’ont pas encore de téléphones portables.',solution:'Estas crianças ainda não têm telemóveis.'},
+  {direction:'fr-pt',prompt:'A … do … é … .',translation:'La marque de l’ordinateur est anglaise.',solution:'A marca do computador é inglesa.'},
+  {direction:'fr-pt',prompt:'As … nunca estão … .',translation:'Mes filles ne sont jamais assises à table.',solution:'As minhas filhas nunca estão sentadas à mesa.'},
+  {direction:'fr-pt',prompt:'O preço … é … .',translation:'Le prix de ces desserts est très élevé.',solution:'O preço destas sobremesas é altíssimo.'},
+  {direction:'fr-pt',prompt:'Não … coisas … .',translation:'Ne rêve pas de choses impossibles.',solution:'Não sonhes com coisas impossíveis.'}
  ]
 }
 
