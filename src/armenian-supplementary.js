@@ -654,7 +654,8 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Les suffixes possessifs sont attachés au nom : մայրս (« ma mère »), հայրս (« mon père »), քույրս (« ma sœur »), եղբայրս (« mon frère »).'},
 {number:2,text:'Որին introduit une relative et signifie ici « que ». Le relatif est placé dans la proposition subordonnée.'},
 {number:3,text:'Հորաքույր signifie « tante paternelle ». Քենի désigne la belle-sœur, sœur de l’épouse.'},
-{number:4,text:'Կապված լինել մեկի հետ signifie « être attaché à quelqu’un / être lié à quelqu’un ».'}
+{number:4,text:'Կապված լինել մեկի հետ signifie « être attaché à quelqu’un / être lié à quelqu’un ».'},
+{number:5,text:'Les liens familiaux possèdent des appellations précises : հորեղբայր désigne l’oncle paternel, քեռի l’oncle maternel, հորաքույր la tante paternelle et մորաքույր la tante maternelle. Ces termes sont propres au vocabulaire arménien et reflètent les distinctions traditionnelles de parenté.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հորաքույրս ամուսնացած է։',solution:'Ma tante est mariée.'},
 {direction:'hy-fr',prompt:'Նա կապված է մեր ընտանիքի հետ։',solution:'Elle est attachée à notre famille.'},
