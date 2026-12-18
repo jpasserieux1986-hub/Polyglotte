@@ -212,7 +212,7 @@ export const greekSupplementaryLessons = [
   dialogue:[
    ['','Έρχεται ο σερβιτόρος.','Érchete o servitóros.','Le garçon arrive.'],
    ['','Τι θα πιείτε;','Ti tha píite?','Que voulez-vous boire ?'],
-   ['','Λοιπόν, έναν ελληνικό καφέ μεγάλο, φραπέ και μια πορτοκαλάδα, παρακαλώ.','Lipón, énan ellinikó kafé megálo, frappé ke mia portokaládha, parakaló.','Alors, un grand café grec, un frappé et un jus d’orange, s’il vous plaît.'],
+   ['','Λοιπόν, έναν ελληνικό καφέ γλυκό, φραπέ και μια πορτοκαλάδα, παρακαλώ.','Lipón, énan ellinikó kafé glikó, frappé ke mia portokaládha, parakaló.','Alors, un café grec sucré, un frappé et un jus d’orange, s’il vous plaît.'],
    ['','Μετά από λίγη ώρα, ο σερβιτόρος φέρνει την παραγγελία και ένα ποτήρι νερό και λέει:','Metá apó líghi óra, o servitóros férni tin paraggelía ke éna potíri neró ke léi:','Après quelques instants, le garçon apporte la commande et un verre d’eau, et dit :'],
    ['','Ορίστε!','Oríste!','Voilà !'],
    ['','Ο Κώστας πληρώνει και λέει:','O Kóstas pliróni ke léi:','Kostas paie et dit :'],
@@ -230,7 +230,7 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Τι τους φέρνει ο σερβιτόρος;',solution:'Que leur apporte le garçon ?'},
    {direction:'el-fr',prompt:'Ο σερβιτόρος τους φέρνει τον ελληνικό καφέ, ένα ποτήρι νερό και μια πορτοκαλάδα.',solution:'Le garçon leur apporte le café grec, un verre d’eau et un jus d’orange.'},
    {direction:'el-fr',prompt:'Τι λέει ο Κώστας στον σερβιτόρο;',solution:'Que dit Kostas au garçon ?'},
-   {direction:'el-fr',prompt:'Ευχαριστούμε.',solution:'Nous vous remercions.'},
+   {direction:'el-fr',prompt:'Σ’ ευχαριστώ.',solution:'Je te remercie.'},
    {direction:'fr-el',prompt:'… καφέ θέλετε να πιείτε;',translation:'Quel café voulez-vous boire ?',solution:'Τι καφέ θέλετε να πιείτε;'},
    {direction:'fr-el',prompt:'… … ελληνικό καφέ.',translation:'Je boirai un café grec.',solution:'Θα πιω ελληνικό καφέ.'},
    {direction:'fr-el',prompt:'Ερχόμαστε … … … ώρα.',translation:'Nous arrivons peu de temps après.',solution:'Ερχόμαστε μετά από λίγη ώρα.'}
