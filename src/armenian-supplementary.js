@@ -881,7 +881,9 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Le conditionnel passé permet d’exprimer un conseil ou un reproche atténué : լավ կանեիր (« tu ferais bien de… »).'},
 {number:3,text:'Նեղանալ signifie « se rétrécir » lorsqu’il s’agit d’un vêtement ; լայնանալ signifie « s’élargir ».'},
 {number:4,text:'La conditionnelle en եթե (« si ») peut introduire une hypothèse : եթե մարզանք անեիր և քիչ ուտեիր…'},
-{number:5,text:'Ոչինչ չեմ ուտի signifie « je ne mangerai rien » ; le futur négatif est construit avec չեմ.'}
+{number:5,text:'Ոչինչ չեմ ուտի signifie « je ne mangerai rien » ; le futur négatif est construit avec չեմ.'},
+{number:6,text:'Սափրվեիր et փոխեիր sont des formes de l’imparfait du subjonctif, employées ici après լավ կանեիր (« tu ferais bien de… ») pour exprimer un conseil.'},
+{number:7,text:'L’accent est obligatoire sur le verbe à l’impératif, mais dans certaines locutions verbales il porte sur le terme nominal : մենակ գնա (« va tout seul »). Le futur négatif se construit avec l’auxiliaire négatif et une base verbale invariable : չեմ ուտի (« je ne mangerai pas »), չես ուտի (« tu ne mangeras pas »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Այդ դեպքում ես կմնամ տանը։',solution:'Dans ce cas, je resterai à la maison.'},
 {direction:'hy-fr',prompt:'Ուզում ես ասել, որ ներկայացանալի չեմ։',solution:'Tu veux dire que je ne suis pas présentable ?'},
