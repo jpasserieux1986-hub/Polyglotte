@@ -1227,7 +1227,7 @@ exercises:[
 ,
 {
  id:'pt-les-44',sourceLessonNumber:44,level:'A1',title:'Qui est ce garçon ?',sourceTitle:'Quem é aquele rapaz?',subtitle:'Décrire une personne et exprimer son intérêt',
- sourcePages:{dialogue:[187,188,189],grammar:[189,190],exercises:[189,190]},
+ sourcePages:{dialogue:[187,188,189],grammar:[189,190],exercises:[187,189,190]},
  dialogue:[
   ['','Aquele rapaz é muito giro!','','Ce garçon est vraiment beau !'],
   ['','Qual rapaz?','','Quel garçon ?'],
@@ -1253,7 +1253,12 @@ exercises:[
   {direction:'pt-fr',prompt:'O nosso primo tem pele morena e cabelos castanhos.',solution:'Notre cousin a la peau mate et les cheveux châtains.'},
   {direction:'pt-fr',prompt:'Estou muito interessada nesse museu.',solution:'Je suis très intéressée par ce musée.'},
   {direction:'pt-fr',prompt:'Vais comprar um vestido verde?',solution:'Vas-tu acheter une robe verte ?'},
-  {direction:'pt-fr',prompt:'O rapaz que está na entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'}
+  {direction:'pt-fr',prompt:'O rapaz que está na entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'},
+  {direction:'fr-pt',prompt:'Deves consultar o … … .',translation:'Tu dois consulter le dictionnaire en ligne.',solution:'Deves consultar o dicionário online.'},
+  {direction:'fr-pt',prompt:'Eles … todas as … do … … ?',translation:'Ils ont compris toutes les lignes du texte italien ?',solution:'Eles compreenderam todas as linhas do texto italiano?'},
+  {direction:'fr-pt',prompt:'Já … as imagens … … … ?',translation:'Tu as déjà accroché les images au mur de la chambre ?',solution:'Já puseste as imagens na parede do quarto?'},
+  {direction:'fr-pt',prompt:'Podes … esta … … as … do … … ?',translation:'Tu peux imprimer cette image montrant les parties du corps humain ?',solution:'Podes imprimir esta imagem mostrando as partes do corpo humano?'},
+  {direction:'fr-pt',prompt:'Ele … este … em … .',translation:'Il a traduit ce livre en chinois.',solution:'Ele traduziu este livro em chinês.'}
  ]
 }
 
