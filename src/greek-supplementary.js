@@ -626,7 +626,7 @@ export const greekSupplementaryLessons = [
    {number:3,text:'Μόνοι μας signifie « seuls, par nous-mêmes ». Le pronom possessif ou réfléchi μας renforce l’idée que l’on est seul avec soi-même.'},
    {number:4,text:'Ακούω signifie « entendre, écouter ». Έχετε ακούσει est le parfait (« avez-vous entendu ? »), formé avec l’auxiliaire έχω et le participe.'},
    {number:5,text:'Καινούριος, καινούρια, καινούριο signifie « nouveau ». Σελήνη signifie « lune ».'},
-   {number:6,text:'Γελώ (« rire ») se conjugue notamment γελώ, γελάς, γελά, γελάμε, γελάτε, γελούν. Με την καρδιά τους signifie « de bon cœur ».'}
+   {number:6,text:'Γελώ (« rire ») se conjugue γελώ, γελάς, γελά… ; son radical d’aoriste est γελάσ- : να/θα γελάσω. Μιλώ (« parler ») donne μιλήσω ; πληρώνω (« payer ») donne πληρώσω ; κάθομαι (« être assis ») donne καθίσω. Με την καρδιά τους signifie « de bon cœur ».'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Ποια καλοκαιρινά φαγητά σ’ αρέσουν πιο πολύ;',solution:'Quels plats d’été aimes-tu le plus ?'},
@@ -634,7 +634,8 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Πώς σου φαίνεται το καινούριο εστιατόριο;',solution:'Que penses-tu du nouveau restaurant ?'},
    {direction:'el-fr',prompt:'Το φαγητό εκεί είναι καταπληκτικό.',solution:'La nourriture là-bas est incroyable.'},
    {direction:'el-fr',prompt:'Ποιος κάθεται κοντά στο παράθυρο;',solution:'Qui est assis près de la fenêtre ?'},
-   {direction:'el-fr',prompt:'Πόσες φορές την ημέρα τηλεφωνείς στην κοπέλα σου;',solution:'Combien de fois par jour téléphones-tu à ta copine ?'},
+   {direction:'fr-el',prompt:'… …;',translation:'Pourquoi ris-tu ?',solution:'Γιατί γελάς;'},
+   {direction:'fr-el',prompt:'Πόσες φορές την … … τηλέφωνο στην κοπέλα …;',translation:'Combien de fois par jour téléphones-tu à ta copine ?',solution:'Πόσες φορές την ημέρα παίρνεις τηλέφωνο στην κοπέλα σου;'},
    {direction:'fr-el',prompt:'Όλο … να πληρώσει … .',translation:'Il veut tout le temps payer lui-même.',solution:'Όλο θέλει να πληρώσει αυτός.'},
    {direction:'fr-el',prompt:'Το … είναι … .',translation:'Le repas est prêt.',solution:'Το φαγητό είναι έτοιμο.'},
    {direction:'fr-el',prompt:'Δεν … … .',translation:'Je n’ai pas d’appétit.',solution:'Δεν έχω όρεξη.'}
