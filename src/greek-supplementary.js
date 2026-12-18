@@ -320,7 +320,8 @@ export const greekSupplementaryLessons = [
   exercises:[
    {direction:'el-fr',prompt:'Ποια θέση θέλεις; Σε καμπίνα ή στο κατάστρωμα;',solution:'Quelle place veux-tu ? Dans une cabine ou sur le pont ?'},
    {direction:'el-fr',prompt:'Μια θέση σε καμπίνα είναι πολύ ακριβή.',solution:'Une place dans une cabine est très chère.'},
-   {direction:'el-fr',prompt:'Τι να κάνω; Αυτό το πλοίο κάνει στάση στη Χίο και σε άλλα νησιά.',solution:'Que faire ? Ce bateau fait escale à Chios et dans d’autres îles.'},
+   {direction:'el-fr',prompt:'Τι να κάνω;',solution:'Que faire ?'},
+   {direction:'el-fr',prompt:'Αυτό το πλοίο κάνει στάση στη(ν) Χίο και σε άλλα νησιά.',solution:'Ce bateau fait escale à Chios et dans d’autres îles.'},
    {direction:'el-fr',prompt:'Σε λίγο φθάνουμε στο λιμάνι της Χίου.',solution:'Dans peu de temps, nous arrivons au port de Chios.'},
    {direction:'fr-el',prompt:'… ή …;',translation:'Vous partez ou vous arrivez ?',solution:'Φεύγετε ή φθάνετε;'},
    {direction:'fr-el',prompt:'Είναι η ώρα … … .',translation:'C’est l’heure de vérité.',solution:'Είναι η ώρα της αλήθειας.'},
