@@ -1188,7 +1188,7 @@ exercises:[
 ,
 {
  id:'pt-les-43',sourceLessonNumber:43,level:'A1',title:'Que signifie ce mot ?',sourceTitle:'O que significa esta palavra?',subtitle:'Demander le sens des mots et apprendre le vocabulaire',
- sourcePages:{dialogue:[183,184],grammar:[184,185],exercises:[184,185,186]},
+ sourcePages:{dialogue:[183,184],grammar:[185,186],exercises:[184,185,186]},
  dialogue:[
   ['','O que estás a fazer?','','Qu’est-ce que tu fais ?'],
   ['','Estou a tentar compreender este texto sobre o corpo humano em português.','','J’essaie de comprendre ce texte sur le corps humain en portugais.'],
