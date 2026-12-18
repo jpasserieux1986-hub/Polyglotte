@@ -1200,9 +1200,9 @@ export const germanSupplementaryLessons = [
   dialogue:[
    ['','Guten Tag, kann ich Ihnen helfen?','','Bonjour monsieur, puis-je vous aider ?'],
    ['','Ja, ich suche einen festlichen Anzug.','','Oui, je cherche un costume de cérémonie.'],
-   ['','Schauen Sie mal, hier haben wir einen Smoking.','','Regardez, nous avons un smoking.'],
-   ['','Der Preis ist sehr günstig.','','Le prix est très intéressant.'],
-   ['','Nein, ich will keinen Smoking, ich habe nach einem Anzug gefragt!','','Non, je ne veux pas de smoking, j’ai demandé un costume !'],
+   ['','Schauen Sie mal, hier haben wir einen Smoking.','','Regardez (fois), nous avons un smoking.'],
+   ['','Der Preis ist sehr günstig.','','Le prix est très intéressant (favorable).'],
+   ['','Nein, ich will keinen Smoking, ich habe nach einem Anzug gefragt!','','Non, je ne veux pas de (aucun) smoking, j’ai demandé (après) un costume !'],
    ['','Darf ich fragen, für welche Gelegenheit?','','Puis-je vous demander pour quelle occasion ?'],
    ['','Ich will heiraten.','','Je veux me marier.'],
    ['','Oh, wann denn? Ich gratuliere.','','Oh, quand donc ? Mes félicitations.'],
@@ -1212,12 +1212,13 @@ export const germanSupplementaryLessons = [
    ['','Eins nach dem anderen.','','Une chose après l’autre.']
   ],
   sourceNotes:[
-   {number:1,text:'Heiraten signifie « épouser, se marier » : Er hat eine Frau geheiratet (« Il a épousé une femme »). Verheiratet sein signifie « être marié ».'},
-   {number:2,text:'Gratulieren (« féliciter ») se construit avec le datif : Ich gratuliere Ihnen zum Geburtstag (« Je vous félicite pour votre anniversaire »). Zum est la contraction de zu + dem.'},
-   {number:3,text:'Dans une proposition subordonnée introduite par wenn, le verbe conjugué se place à la fin : wenn ich den Anzug habe (« quand j’aurai le costume »).'},
-   {number:4,text:'Wenn peut avoir un sens temporel (« quand, chaque fois que ») ou conditionnel (« si »). Le verbe conjugué se place à la fin de la proposition subordonnée.'},
-   {number:5,text:'Eins nach dem anderen signifie « une chose après l’autre ». Eins est ici un pronom numéral substantivé, à distinguer de l’article ein.'}
-  ],
+   {number:1,text:'Helfen (« aider ») se construit avec le datif : Ich helfe Ihnen (« Je vous aide »). Le pronom de politesse Sie devient donc Ihnen au datif : Kann ich Ihnen helfen? (« Puis-je vous aider ? »).'},
+   {number:2,text:'Anzug (« costume ») et Smoking (« smoking ») sont masculins : der Anzug, der Smoking. À l’accusatif, leur article indéfini devient einen : einen festlichen Anzug, einen Smoking.'},
+   {number:3,text:'Dans fragen nach (« demander, se renseigner sur »), la préposition nach est suivie du datif : Ich frage nach einem Anzug (« Je demande un costume »). Il faut distinguer cette construction de jemanden fragen (« demander à quelqu’un »), avec l’accusatif.'},
+   {number:4,text:'Heiraten signifie « épouser, se marier » : Er hat eine Frau geheiratet (« Il a épousé une femme »). Verheiratet sein signifie « être marié ». Gratulieren (« féliciter ») se construit avec le datif : Ich gratuliere Ihnen zum Geburtstag. Zum est la contraction de zu + dem.'},
+   {number:5,text:'Dans une proposition subordonnée introduite par wenn, le verbe conjugué se place à la fin : wenn ich den Anzug habe (« quand j’aurai le costume »). En allemand, le présent peut exprimer un fait futur lorsque le contexte le précise.'},
+   {number:6,text:'Wenn peut avoir un sens temporel (« quand, chaque fois que ») ou conditionnel (« si »). Il faut le distinguer de wann, qui signifie « quand ? » dans une question directe ou indirecte. Eins nach dem anderen signifie « une chose après l’autre » : eins est ici un pronom numéral substantivé.'}
+
   exercises:[
    {direction:'de-fr',prompt:'Guten Abend, darf ich Ihnen meinen Mann vorstellen?',solution:'Bonsoir, puis-je vous présenter mon mari ?'},
    {direction:'de-fr',prompt:'Wann heiraten Sie? Nächste Woche?',solution:'Quand vous mariez-vous ? La semaine prochaine ?'},
