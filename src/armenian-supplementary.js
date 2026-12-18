@@ -733,7 +733,12 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Բաժին signifie « rayon / département ». Հետաքրքրել signifie « intéresser » : ինձ կոշիկներն են հետաքրքրում (« ce sont les chaussures qui m’intéressent »).'},
 {number:2,text:'L’impératif poli s’emploie pour donner une instruction : բարձրացեք (« montez »).'},
 {number:3,text:'Մի զույգ signifie « une paire ». Հարմարավետ signifie « confortable ».'},
-{number:4,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Փրկել signifie « sauver ».'}
+{number:4,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Փրկել signifie « sauver ».'},
+{number:5,text:'Le suffixe -եղեն forme des noms désignant une catégorie de produits ou d’objets : կոշիկեղեն (« chaussures / articles chaussants »), ամանեղեն (« vaisselle »).'},
+{number:6,text:'L’impératif arménien n’a qu’un présent et deux personnes. Pour dire « montons », on peut exceptionnellement employer la première personne du pluriel du présent du subjonctif.'},
+{number:7,text:'Le lieu vers lequel on se dirige se met généralement au cas direct, sans article : երկրորդ հարկ (« [au] deuxième étage »).'},
+{number:8,text:'Դիմաց (« en face ») donne le génitif դիմացի (« d’en face »), comme dans դիմացի խանութը (« le magasin d’en face »).'},
+{number:9,text:'Այն, ինչ որ signifie « ce qui / ce dont ». Dans la phrase Այնտեղ կգտնեք այն, ինչ որ ձեզ պետք է, le sens est « vous y trouverez ce dont vous avez besoin ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Տիկին, դուք մեզ փրկեցիք։',solution:'Madame, vous nous avez sauvés.'},
 {direction:'hy-fr',prompt:'Այնտեղ կգտնեք այն, ինչ որ ձեզ պետք է։',solution:'Vous trouverez là-bas ce dont vous avez besoin.'},
