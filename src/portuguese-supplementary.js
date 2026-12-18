@@ -1508,7 +1508,7 @@ exercises:[
 ,
 {
  id:'pt-les-48',sourceLessonNumber:48,level:'A1',title:'L’âge ne pardonne pas',sourceTitle:'A idade não perdoa',subtitle:'Parler de l’âge et des problèmes de santé',
- sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[203,205,207]},
+ sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[205,207]},
  dialogue:[
   ['','Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito… Tenho dores de cabeça e estou a perder a memória…','','Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine… J’ai mal à la tête et je suis en train de perdre la mémoire…'],
   ['','Tudo isso é normal, é da idade… É tudo por causa da idade!','','Tout cela est normal, c’est l’âge… Tout est à cause de l’âge !'],
