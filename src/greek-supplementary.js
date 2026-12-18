@@ -93,7 +93,7 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Οι δώδεκα επιβάτες βρίσκονται στο κατάστρωμα.',solution:'Douze passagers se trouvent sur le pont.'},
    {direction:'el-fr',prompt:'Οι τρεις φίλοι ταξιδεύουν με φθηνά εισιτήρια.',solution:'Les trois amis voyagent avec des billets bon marché.'},
    {direction:'el-fr',prompt:'Το ταξίδι δεν είναι φθηνό.',solution:'Le voyage n’est pas bon marché.'},
-   {direction:'el-fr',prompt:'Οι φίλοι μου μένουν στην Καλλονήσο.',solution:'Mes amis habitent à Kalonissos.'},
+   {direction:'el-fr',prompt:'Οι φίλοι μου μένουν στην Καλόνησο.',solution:'Mes amis habitent à Kalonissos.'},
    {direction:'el-fr',prompt:'Δεν ταξιδεύω πια στο κατάστρωμα.',solution:'Je ne voyage plus sur le pont.'},
    {direction:'fr-el',prompt:'Οι … είναι ήδη εδώ.',translation:'Les passagers sont déjà ici.',solution:'Οι επιβάτες είναι ήδη εδώ.'},
    {direction:'fr-el',prompt:'Πού είναι το πλοίο … την Πάτρα;',translation:'Où est le bateau pour Patras ?',solution:'Πού είναι το πλοίο για την Πάτρα;'},
