@@ -40,7 +40,6 @@ export const portugueseSupplementaryLessons = [
   {direction:'fr-pt',prompt:'Muito …, João.',translation:'Enchanté, João.',solution:'Muito prazer, João.'},
   {direction:'fr-pt',prompt:'Nós … a Isabel e a Sofia.',translation:'Nous sommes Isabel et Sofia.',solution:'Nós somos a Isabel e a Sofia.'}
  ]},
-,
  {
   id:'pt-les-4',sourceLessonNumber:4,level:'A1',title:'La petite Inês',sourceTitle:'A pequena Inês',subtitle:'Présenter un enfant et décrire sa timidité',
   sourcePages:{dialogue:[11,12],grammar:[11,12],exercises:[11,12]},
