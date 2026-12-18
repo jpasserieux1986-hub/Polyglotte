@@ -1389,7 +1389,7 @@ exercises:[
  ],
  sourceNotes:[
   {number:1,text:'A melhor opção de todas signifie « la meilleure option de toutes ». Melhor est le comparatif de bom (« bon ») et peut être employé comme superlatif avec o/a mais ou de todos.'},
-  {number:2,text:'Em saldo signifie « en solde » ; com desconto signifie « avec une réduction ». Menos caro est le comparatif de infériorité : « moins cher ». '}
+  {number:2,text:'Em saldo signifie « en solde » ; com desconto signifie « avec une réduction ». Menos caro est le comparatif de infériorité : « moins cher ». '},
   {number:3,text:'Através de signifie « à travers » ou « via » : ligado à internet através de wi-fi (« connecté à Internet via le Wi-Fi »).'},
  ],
  exercises:[
