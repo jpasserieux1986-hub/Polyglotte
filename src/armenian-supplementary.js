@@ -835,7 +835,11 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Անվան signifie « du nom de » ; Մեսրոպ Մաշտոցի անվան Մատենադարան : « le Maténadaran du nom de Mesrop Machtots ».'},
 {number:3,text:'Խորհուրդ տալ signifie « conseiller ». Խորհուրդ կտամ est le futur : « je conseillerai / je vous conseillerais ».'},
 {number:4,text:'Մնալու եմ est une forme de futur exprimant l’intention : « je vais rester / je compte rester ».'},
-{number:5,text:'Հետևել + datif signifie « suivre ». Հետևել ձեր խորհուրդներին : « suivre vos conseils ».'}
+{number:5,text:'Հետևել + datif signifie « suivre ». Հետևել ձեր խորհուրդներին : « suivre vos conseils ».'},
+{number:6,text:'L’infinitif arménien ne se met pas au locatif : on emploie une autre construction pour exprimer une action en cours ou simultanée.'},
+{number:7,text:'Les pronoms personnels se déclinent. Ինձ (« à moi ») est le datif de ես (« je / moi »).'},
+{number:8,text:'Երևանից (« d’Erevan ») est un ablatif de provenance : le suffixe -ից indique ici le lieu d’où l’on vient.'},
+{number:9,text:'Certains verbes se construisent avec un complément au datif, même lorsque ce complément désigne une chose. Հետևել (« suivre ») se construit ainsi : հետևել ձեր խորհուրդներին (« suivre vos conseils »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Չմոռանանք այցելել Պատմության թանգարանը։',solution:'N’oublions pas de visiter le musée d’Histoire.'},
 {direction:'hy-fr',prompt:'Մենք մնալու ենք վեց օր։',solution:'Nous allons rester six jours.'},
