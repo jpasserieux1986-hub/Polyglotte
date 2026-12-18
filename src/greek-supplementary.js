@@ -205,7 +205,8 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Δεν ξέρω … … .',translation:'Je ne sais pas où tu habites.',solution:'Δεν ξέρω πού μένεις.'}
   ]
  },
- id:'el-les-17',sourceLessonNumber:17,level:'A1',title:'La commande',sourceTitle:'Η παραγγελία',subtitle:'Commander un café et remercier le serveur',
+ {
+  id:'el-les-17',sourceLessonNumber:17,level:'A1',title:'La commande',sourceTitle:'Η παραγγελία',subtitle:'Commander un café et remercier le serveur',
   sourcePages:{dialogue:[51,52,53,54,55,56],grammar:[51,52,53,54],exercises:[55,56]},
   dialogue:[
    ['','Έρχεται ο σερβιτόρος.','Érchete o servitóros.','Le garçon arrive.'],
