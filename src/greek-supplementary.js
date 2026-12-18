@@ -404,7 +404,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-23',sourceLessonNumber:23,level:'A1',title:'Le bateau et l’autocar',sourceTitle:'Το πλοίο και το λεωφορείο',subtitle:'Voyager jusqu’au village en bateau puis en bus',
-  sourcePages:{dialogue:[77,78],grammar:[77,78],exercises:[77,78]},
+  sourcePages:{dialogue:[77,78],grammar:[77,78],exercises:[77,78,79]},
   dialogue:[
    ['','Ο Νίκος πηγαίνει στο χωριό κάθε εποχή,','O Níkos piyéni sto chorió káthe epოხí,','Nikos va au village à chaque saison,'],
    ['','δηλαδή κάθε τρεις μήνες.','diladhí káthe tris mínes.','c’est-à-dire tous les trois mois.'],
@@ -434,7 +434,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-24',sourceLessonNumber:24,level:'A1',title:'Le soir',sourceTitle:'Το βράδυ',subtitle:'Décrire la nuit et les lumières sur la mer',
-  sourcePages:{dialogue:[79,80,81,82],grammar:[79,80,81,82],exercises:[81,82]},
+  sourcePages:{dialogue:[79,80,81,82],grammar:[79,80,81,82],exercises:[81,82,83,84]},
   dialogue:[
    ['','Το βράδυ κάνει δροσιά.','To vrádhi káni dhrosiá.','Le soir, il fait frais.'],
    ['','Τα άστρα λάμπουν στον ουρανό.','Ta ástra láboun ston ouranó.','Les étoiles brillent dans le ciel.'],
@@ -458,7 +458,12 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Πώς περνάς τις ώρες σου;',solution:'Comment passes-tu tes soirées ?'},
    {direction:'el-fr',prompt:'Έλα το βράδυ να πάμε να πιούμε κάτι!',solution:'Viens ce soir, nous irons boire quelque chose !'},
    {direction:'el-fr',prompt:'Τώρα τα χωριά δεν φαίνονται πια.',solution:'Maintenant, les villages ne se voient plus.'},
-   {direction:'el-fr',prompt:'Θα πάω στην πόλη σήμερα.',solution:'J’irai en ville aujourd’hui.'}
+   {direction:'el-fr',prompt:'Θα πάω στην πόλη σήμερα.',solution:'J’irai en ville aujourd’hui.'},
+   {direction:'fr-el',prompt:'Τα … των σπιτιών … στη … .',translation:'Les lumières des maisons brillent dans la nuit.',solution:'Τα φώτα των σπιτιών λάμπουν στη νύχτα.'},
+   {direction:'fr-el',prompt:'… είναι το πιο … νησί;',translation:'Quelle est l’île la plus proche ?',solution:'Ποιο είναι το πιο κοντινό νησί;'},
+   {direction:'fr-el',prompt:'Τι … … είναι αυτό!',translation:'Quel beau village que celui-ci !',solution:'Τι ωραίο χωριό είναι αυτό!'},
+   {direction:'fr-el',prompt:'… η θέση είναι … ή …;',translation:'Cette place est-elle chère ou bon marché ?',solution:'Αυτή η θέση είναι ακριβή ή φθηνή;'},
+   {direction:'fr-el',prompt:'Οι … … γρήγορα.',translation:'Les heures passent vite.',solution:'Οι ώρες περνούν γρήγορα.'}
   ]
  }
 
