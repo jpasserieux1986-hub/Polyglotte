@@ -901,7 +901,7 @@ export const armenianSupplementaryLessons = [
 ['','Առանց դեղատոմսի դժվար է, ավելի լավ է, որ գնաք բժշկի։','Arrants déghatdomsi dejvar é, avéli lav é, vor genaq béjichki','Sans ordonnance, c’est difficile ; il vaut mieux que vous alliez chez un médecin.'],
 ['','Գիտե՞ք, ոչ հեռու մի շատ լավ բուժման կենտրոն կա, գնացեք այնտեղ…','Gitdéq, votch hérrou mi chatd lav boutjman kentdron ka, genatséq aïntégh','Vous savez, il y a un très bon centre de soins non loin d’ici ; allez-y…'],
 ['','Ես այնքան վատ եմ զգում ինձ, որ ոչ մի տեղ գնալ չեմ կարող։','Yés aïnqan vat ém ezgoum indz, vor votch mi tdégh genal tchém karogh','Je me sens tellement mal que je ne peux aller nulle part.'],
-['','Խնդրում եմ, շտապ օգնություն կանչեցեք, եթե պետք է, նրանք ինձ կտեղափոխեն հիվանդանոց…','Khentroum ém, chtdap ognoutioun kantchétséq, yété pbétdq é, neranq indz ketéghapokhén hivandanots','S’il vous plaît, appelez les secours ; si nécessaire, ils me transporteront à l’hôpital…'],
+['','Խնդրում եմ, շտապ օգնություն կանչեցեք, եթե պետք է, նրանք ինձ կփոխադրեն հիվանդանոց…','Khentroum ém, chtdap ognoutioun kantchétséq, yété pbétdq é, neranq indz ketéghapokhén hivandanots','S’il vous plaît, appelez les secours ; si nécessaire, ils me transporteront à l’hôpital…'],
 ['','Մի չափազանցրեք, նստեցեք այստեղ, հանգստացեք, խմեցեք այս մի բաժակ հանքային ջուրը և կտեսնեք, որ ավելի լավ կզգաք ձեզ։','Mi tchapazantsréq, nestdétséq aïstégh, hangestdatséq, khemétséq aïs mi bajak hangayin djoure yév ketdésnéq, vor avéli lav kezgaq dzéz','N’exagérez pas, asseyez-vous ici, reposez-vous, buvez ce verre d’eau minérale et vous verrez que vous vous sentirez mieux.'],
 ['','Իմ կարծիքով դուք ձեր լյարդն եք մի թեթև վնասել։','Im kartziqov douq dzér liardn éq mi tétév venasél','À mon avis, vous avez légèrement abîmé votre foie.'],
 ['','Գուցե չափազանցրե՞լ եք խմիչքը այս օրերին։','Goutsé tchapazantsrél éq khemitchqe aïs orérin','Peut-être avez-vous abusé de la boisson ces derniers jours ?'],
@@ -912,7 +912,10 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Հանգստացնել signifie « calmer / apaiser ». Սրտխառնոց (« nausée ») et գլխացավ (« mal de tête ») prennent ici un suffixe possessif.'},
 {number:3,text:'Չափազանցնել signifie « exagérer / abuser ». Չափազանցրեք est l’impératif poli négatif.'},
 {number:4,text:'Քաղաքավարության զոհ գնալ signifie littéralement « être victime de la politesse » : ici, boire les toasts par convenance.'},
-{number:5,text:'Կարծես signifie « on dirait que ». Զգալ signifie « sentir / se sentir ».'}
+{number:5,text:'Կարծես signifie « on dirait que ». Զգալ signifie « sentir / se sentir ».'},
+{number:6,text:'Մի թեթև signifie « légèrement ». Dans վնասել (« abîmer »), le complément direct désigne ce qui est endommagé ; le pronom possessif dans լյարդն (« le foie ») renvoie ici au corps de l’interlocuteur.'},
+{number:7,text:'Les participes arméniens peuvent être au présent, au passé ou au futur. Le manuel distingue notamment կարդացող (« qui lit / lisant »), կարդացած (« lu ») et կարդալիք (« qui doit être lu »).'},
+{number:8,text:'La deuxième personne du singulier peut avoir une valeur générale, proche du « on » français : կարծես (« on dirait ») s’emploie ainsi dans la langue courante.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Արդեն սկսում եմ ինձ ավելի լավ զգալ։',solution:'Je commence déjà à me sentir mieux.'},
 {direction:'hy-fr',prompt:'Ի դեպ, ի՞նչն է պատճառը։',solution:'En fait, quelle est la cause ?'},
@@ -1003,7 +1006,8 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Ընկերուհի signifie « amie » au féminin. Ընկերուհուցս signifie « de la part de mon amie ».'},
 {number:2,text:'Իբրև signifie « en tant que ». Միաժամանակ signifie « en même temps ».'},
 {number:3,text:'Կծանոթացնեմ est une forme causative : « je te ferai faire connaissance avec elle / je te la présenterai ».'},
-{number:4,text:'Le conditionnel sert à exprimer une hypothèse : հաճելի կլինի (« ce serait agréable »).'}
+{number:4,text:'Le conditionnel sert à exprimer une hypothèse : հաճելի կլինի (« ce serait agréable »).'},
+{number:5,text:'Թե introduit ici le discours rapporté après գրում է (« elle écrit ») : Նա գրում է, թե… signifie « elle écrit que… ». Le même marqueur apparaît dans certaines interrogatives indirectes.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Գոհարը գրքեր է գրում։',solution:'Gohar écrit des livres.'},
 {direction:'hy-fr',prompt:'Նա երիտասարդ է և գեղեցիկ։',solution:'Elle est jeune et jolie.'},
@@ -1030,7 +1034,9 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Որևէ signifie « n’importe quel / quelconque ». Il peut être employé pour exprimer une absence de choix précis.'},
 {number:2,text:'Չեմ կարողանում signifie « je n’arrive pas à / je ne parviens pas à » et insiste sur la difficulté à accomplir une action.'},
 {number:3,text:'Վիրահատվել signifie « être opéré ». Le suffixe -վել forme ici une construction passive ou réfléchie.'},
-{number:4,text:'Բարձրախոս signifie « haut-parleur » ; օդաչու՝ « pilote » ; ուղևոր՝ « passager ».'}
+{number:4,text:'Բարձրախոս signifie « haut-parleur » ; օդաչու՝ « pilote » ; ուղևոր՝ « passager ».'},
+{number:5,text:'Չեմ կարողանում (« je n’arrive pas à ») exprime une incapacité à accomplir une action ; չեմ ունենում (« je n’ai pas ») exprime simplement l’absence de quelque chose. Ces deux constructions ne sont pas interchangeables.'},
+{number:6,text:'Ուղևորներից մեկը (« l’un des passagers ») emploie l’ablatif pluriel -ներից pour désigner un élément extrait d’un groupe.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հնչում է բարձրախոսի ձայնը։',solution:'La voix du haut-parleur résonne.'},
 {direction:'hy-fr',prompt:'Ոչ մի անգամ չեմ վիրահատվել։',solution:'Je ne me suis jamais fait opérer.'},
