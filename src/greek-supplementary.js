@@ -644,17 +644,17 @@ export const greekSupplementaryLessons = [
 
 ,
  {
-  id:'el-les-30',sourceLessonNumber:30,level:'A1',title:'Le matin',sourceTitle:'Το πρωί',subtitle:'Se réveiller tôt et prendre le petit-déjeuner avant l’arrivée',
-  sourcePages:{dialogue:[103,104,105,106],grammar:[103,104],exercises:[105,106]},
+  id:'el-les-30',sourceLessonNumber:30,level:'A1',title:'Tôt le matin',sourceTitle:'Νωρίς το πρωί',subtitle:'Se réveiller tôt et prendre le petit-déjeuner avant l’arrivée',
+  sourcePages:{dialogue:[103,104],grammar:[103,104],exercises:[105,106]},
   dialogue:[
-   ['','Την άλλη μέρα, ο Νίκος ξυπνάει το πρωί.','Tin áll i méra, o Níkos xipnái to proí.','Le lendemain, Nikos se réveille le matin.'],
+   ['','Την άλλη μέρα, ο Νίκος ξυπνάει στα ξημερώματα.','Tin álli méra, o Níkos xipnái sta ximerómata.','Le lendemain, Nikos se réveille à l’aube.'],
    ['','Έξι και μισή και η Λίτσα κοιμάται ακόμα.','Éxi ke misí ke i Lítsa kimáte akóma.','Il est six heures et demie et Litsa dort encore.'],
    ['','Άντε, παιδιά, σηκωθείτε!','Ánde, pedhiá, sikothéite!','Allez, les enfants, levez-vous !'],
    ['','Πεινάω και θέλω να φάω.','Pin áo ke thélo na fáo.','J’ai faim et je veux manger.'],
    ['','Ε, και; λέει ο Κώστας που ξυπνάει.','E, ke? léi o Kóstas pou xipnái.','Et alors ? dit Kostas qui se réveille.'],
    ['','Και σε λίγο φθάνει το πλοίο στο Λιμένα.','Ke se lígo ftháni to plío sto Liména.','Et d’ici peu, le bateau arrive à Liménas.'],
    ['','Πρέπει να πάρουμε πρωινό πριν φθάσουμε.','Prépi na pár oume proinó prin fthásoume.','Il faut prendre le petit-déjeuner avant d’arriver.'],
-   ['','Να, βρε παιδί, καλά. Μην ανησυχείς, δύο λεπτά κι’ ερχόμαστε.','Na, vre pedhí, kalá. Min anisichís, dhío leptá ki erchóm aste.','Ça va, ne t’inquiète pas, deux minutes et nous arrivons.'],
+   ['','Να, βρε παιδί, καλά. Μην ανησυχείς, δύο λεπτά κι’ ερχόμαστε.','Na, vre pedhí, kalá. Min anisichís, dhío leptá ki erchóm aste.','Ça va, mon vieux. Ne t’inquiète pas, deux minutes et nous arrivons.'],
    ['','Εντάξει, σας περιμένω κάτω.','Endáxi, sas periméno káto.','D’accord, je vous attends en bas.']
   ],
   sourceNotes:[
