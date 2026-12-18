@@ -1082,7 +1082,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Organiser des vacances en Chalcidique',
-  sourcePages:{dialogue:[155,156]},dialogue:[
+  sourcePages:{dialogue:[155,156],exercises:[155,156]},dialogue:[
    ['','Για πες μου λοιπόν, τι θες να κάνουμε το καλοκαίρι;','Ya pes mou lipón, ti thes na kánoume to kalokéri?','Dis-moi donc, que veux-tu qu’on fasse cet été ?'],
    ['','Λέω να πάμε στη Χαλκιδική.','Léo na páme sti Chalkidhikí.','J’ai l’intention d’aller en Chalcidique.'],
    ['','Ξέρεις πως ο παππούς μου έχει ένα σπιτάκι πλάι στη θάλασσα;','Xéris pos o papoús mou échi éna spitáki plái sti thálassa?','Tu sais que mon grand-père a une petite maison au bord de la mer ?'],
@@ -1100,7 +1100,14 @@ export const greekSupplementaryLessons = [
    ['','Μπα, μην ανησυχείς! Δεν θα ’ρθουν, θα είμαστε μόνοι μας.','Ba, min anisichís! Dhen tha ’rthoun, tha ímaste móni mas.','Mais non, ne t’inquiète pas ! Ils ne viendront pas, nous serons seuls.'],
    ['','Α, καλά! Πότε θα πάμε;','A, kalá! Póte tha páme?','Ah d’accord ! Quand partons-nous ?']
   ],
-  sourceNotes:[],exercises:[]
+  sourceNotes:[],exercises:[
+   {direction:'el-fr',prompt:'Ένα μάθημα για ξένο, μαθήματα για ξένους.',solution:'Un cours pour un étranger, des cours pour des étrangers.'},
+   {direction:'el-fr',prompt:'Φέρτε μου, φέρτε μας, φέρτε του, φέρτε τους.',solution:'Apportez-moi, apportez-nous, apportez-lui, apportez-leur.'},
+   {direction:'el-fr',prompt:'Ο ελληνικός καφές, τον ελληνικό καφέ, του ελληνικού καφέ.',solution:'Le café grec, le café grec à l’accusatif, du café grec au génitif.'},
+   {direction:'el-fr',prompt:'Οι ελληνικοί καφέδες, τους ελληνικούς καφέδες, των ελληνικών καφέδων.',solution:'Les cafés grecs, les cafés grecs à l’accusatif, des cafés grecs au génitif.'},
+   {direction:'el-fr',prompt:'Θα κοιμηθώ, θα κοιμηθείς, θα κοιμηθεί, θα κοιμηθούμε, θα κοιμηθείτε, θα κοιμηθούν.',solution:'Je dormirai, tu dormiras, il/elle dormira, nous dormirons, vous dormirez, ils/elles dormiront.'},
+   {direction:'el-fr',prompt:'Γιατί δεν έρχεσαι; Επειδή δεν θέλω.',solution:'Pourquoi ne viens-tu pas ? Parce que je ne veux pas.'}
+  ]
  },
  {
   id:'el-les-43',sourceLessonNumber:43,level:'A1',title:'Un endroit magnifique',sourceTitle:'Ένα πανέμορφο σημείο',subtitle:'Marcher jusqu’à une clairière et admirer le paysage',
