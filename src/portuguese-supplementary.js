@@ -981,9 +981,19 @@ exercises:[
  sourceNotes:[
   {number:1,text:'Ainda bem que… est une expression qui signifie « heureusement que… » ou « je suis content(e) que… ». Ainda bem (« tant mieux ») exprime un soulagement ou une satisfaction.'},
   {number:2,text:'Mais vale tarde do que nunca signifie « mieux vaut tard que jamais ». Vale est une forme du verbe valer (« valoir »).'},
-  {number:3,text:'Na tua opinião signifie « à ton avis ». Ponto turístico désigne un site ou un lieu touristique.'}
+  {number:3,text:'Na tua opinião signifie « à ton avis ». Ponto turístico désigne un site ou un lieu touristique.'},
+  {number:4,text:'Pour indiquer le nombre de fois, on emploie pela + ordinal : pela primeira vez (« pour la première fois »), pela segunda vez (« pour la deuxième fois »), pela última vez (« pour la dernière fois »). Por duas vezes signifie « deux fois ».'},
+  {number:5,text:'Tarde peut être un nom féminin (« l’après-midi ») ou un adverbe (« tard »), comme dans mais vale tarde do que nunca (« mieux vaut tard que jamais »).'},
+  {number:6,text:'Já agora sert à introduire un nouveau sujet dans la conversation, avec le sens de « au fait », « à propos ».'},
+  {number:7,text:'Le superlatif relatif se forme avec o/a/os/as + nom + mais + adjectif + de : o ponto turístico mais interessante do Funchal (« le site touristique le plus intéressant de Funchal »). O melhor é + infinitif signifie « le mieux est de… ».'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'pt-fr',prompt:'Vais visitar os Açores?',solution:'Tu vas visiter les Açores ?'},
+  {direction:'pt-fr',prompt:'Todos eles são de Viseu, mas nós somos lisboetas.',solution:'Ils sont tous de Viseu, mais nous sommes lisboètes.'},
+  {direction:'pt-fr',prompt:'A decoração da cozinha é rústica.',solution:'La décoration de la cuisine est rustique.'},
+  {direction:'pt-fr',prompt:'Eles são funcionários no hospital privado.',solution:'Ce sont des employés de l’hôpital privé.'},
+  {direction:'pt-fr',prompt:'Podes procurar a informação na internet.',solution:'Tu peux chercher l’information sur Internet.'}
+ ]
 }
 
 ,
