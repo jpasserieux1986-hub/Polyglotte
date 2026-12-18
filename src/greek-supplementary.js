@@ -887,7 +887,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-37',sourceLessonNumber:37,level:'A1',title:'L’olivier et la vigne',sourceTitle:'Ελαιώνας και αμπελώνας',subtitle:'Suivre le sentier jusqu’aux vignes et à la source',
-  sourcePages:{dialogue:[129,130,131,132],grammar:[129,130,131,132],exercises:[131,132]},
+  sourcePages:{dialogue:[129,130,131,132],grammar:[129,130,131,132,133,134],exercises:[131,132,133,134]},
   dialogue:[
    ['','Κάποια στιγμή το μονοπάτι βγάζει σ’ έναν αμπελώνα','Kápia stighmí to monopáti vgházi s’ énan ambelóna','À un certain moment, le sentier débouche dans une vigne'],
    ['','και από ’κει μπορεί κανείς να δει τη γαλάζια θάλασσα.','ke apó ’ki borí kanís na dhi ti galázia thálassa.','et de là, on peut voir la mer bleue.'],
@@ -903,7 +903,9 @@ export const greekSupplementaryLessons = [
    {number:3,text:'Μπορεί κανείς signifie « on peut, quelqu’un peut ». Κανείς est ici un pronom indéfini général.'},
    {number:4,text:'Συνεχίζω signifie « continuer ». Συνεχίζεται est la forme médio-passive : Το μονοπάτι συνεχίζεται (« Le sentier se poursuit »).'},
    {number:5,text:'Πλέον signifie « désormais, maintenant, à présent ». Τελικά signifie « finalement, enfin ».'},
-   {number:6,text:'Η πηγή signifie « la source » (d’eau). Ζωοδόχος est ici un nom propre ; κάτω από signifie « sous, en dessous de ».'}
+   {number:6,text:'Η πηγή signifie « la source » (d’eau). Ζωοδόχος est ici un nom propre ; κάτω από signifie « sous, en dessous de ».'},
+   {number:7,text:'Το μέρος (« la partie, l’endroit ») est un nom neutre en -ος : génitif του μέρους, pluriel τα μέρη et génitif pluriel των μερών.'},
+   {number:8,text:'Ακούω (« entendre, écouter ») est régulier à la voix médio-passive, mais irrégulier à la voix active : ακούω, ακούς, ακούει, ακούμε, ακούτε, ακούνε. Son thème d’aoriste est ακουσ- : να/θα ακούσω.'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Είναι αργά πια!',solution:'Il est tard maintenant !'},
