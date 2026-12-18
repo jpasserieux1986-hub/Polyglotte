@@ -347,7 +347,7 @@ export const greekSupplementaryLessons = [
    {number:10,text:'De nombreux verbes ont des thèmes de présent et d’aoriste différents : ακούω / ακούσω (« écouter »), βλέπω / δω (« voir »), βρίσκω / βρω (« trouver »), γυρίζω / γυρίσω (« retourner »), έρχομαι / έρθω (« venir »), πίνω / πιω (« boire »), φεύγω / φύγω (« partir »).'},
    {number:11,text:'Certains verbes auxiliaires conservent un seul thème dans les formes présentées : έχω (« avoir »), είμαι (« être ») et θέλω (« vouloir »). Le manuel invite à ne pas apprendre toute la liste par cœur, mais à reconnaître l’alternance aspectuelle.'},
    {number:12,text:'Le verbe πηγαίνω (« aller ») est particulier : son thème aoriste πάω s’emploie aussi au présent pour un déplacement ponctuel dans une seule direction. Πηγαίνω peut décrire un trajet habituel ou répété ; πάω, un déplacement concret : πάω στη θάλασσα (« je vais à la mer »).'}
-  ]
+  ],
   exercises:[]
  },
  {
