@@ -942,7 +942,11 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Le passé en -ում էի exprime une action habituelle ou répétée dans le passé : արթնանում էի (« je me réveillais »), անցկացնում էի (« je passais »).'},
 {number:2,text:'Անցկացնել signifie « passer (du temps) ». Հանգստյան տուն signifie « maison de repos / centre de vacances ».'},
 {number:3,text:'Լճի ափին signifie « au bord du lac ». Արևի տակ signifie « au soleil ».'},
-{number:4,text:'Արձակուրդ signifie « vacances ». Հիանալի signifie « merveilleux / magnifique ».'}
+{number:4,text:'Արձակուրդ signifie « vacances ». Հիանալի signifie « merveilleux / magnifique ».'},
+{number:5,text:'Le verbe անցնել (« passer », sans complément) se distingue de անցկացնել (« faire passer / passer [du temps] », avec un complément). Le français utilise le même verbe dans les deux constructions.'},
+{number:6,text:'Les adverbes dérivés des démonstratifs se déclinent. Այստեղից (« d’ici ») est à l’ablatif ; d’autres formes peuvent être au génitif ou à l’instrumental.'},
+{number:7,text:'Մյուս տարի (« l’année prochaine ») s’oppose à այս տարի (« cette année ») et à անցյալ տարի (« l’année dernière »).'},
+{number:8,text:'Գնանք (« allons ») est une forme de première personne du pluriel employée ici comme invitation. La particule դե renforce l’élan de la proposition, comme « allez ! » ou « tiens ! ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Քո արձակուրդը հիանալի է անցել։',solution:'Tes vacances se sont merveilleusement bien passées.'},
 {direction:'hy-fr',prompt:'Ես էլ այդպես լավ կսևանամ։',solution:'Je bronzerai aussi bien [que toi].'},
