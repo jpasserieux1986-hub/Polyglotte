@@ -671,7 +671,7 @@ export const lessonContent = {
       {
         "speaker": "Youssef",
         "original": "إِيِيهْ، تْفَضَّلِي. جْلْسِي.",
-        "latin": "Iyyeh, tfaddli. Jlsi.",
+        "latin": "Iyyeh, tfaddli. Glsi.",
         "fr": "Oui, bien sûr. Assieds-toi."
       },
       {
@@ -713,7 +713,7 @@ export const lessonContent = {
       {
         "speaker": "Nadia",
         "original": "غِيرْ جُوجْ يَامَاتْ. بَاقِي لِيَّا أُسْبُوعْ.",
-        "latin": "Ghir joj yamat. Baqi liya usbou3.",
+        "latin": "Ghir yomayin. Baqi liya usbou3.",
         "fr": "Seulement deux jours. Il me reste une semaine."
       },
       {
