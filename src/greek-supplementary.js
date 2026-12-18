@@ -1025,7 +1025,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-41',sourceLessonNumber:41,level:'A1',title:'L’heure de l’ouzo',sourceTitle:'Ώρα για ουζάκι',subtitle:'Proposer une boisson et s’asseoir sous la tonnelle',
-  sourcePages:{dialogue:[145,146,147,148],grammar:[145,146,147,148],exercises:[147,148]},
+  sourcePages:{dialogue:[145,146,147],grammar:[145,146,147,148],exercises:[147,148]},
   dialogue:[
    ['','Πού είναι η γιαγιά;','Pú íne i yayiá?','Où est grand-mère ?'],
    ['','Κάθε πρωί πηγαίνει στο βουνό και μαζεύει χόρτα για τα κουνέλια.','Káthe proí piyéni sto vounó ke mazévi chórta ya ta kounélia.','Chaque matin, elle monte dans la montagne et ramasse de l’herbe pour les lapins.'],
@@ -1041,12 +1041,13 @@ export const greekSupplementaryLessons = [
    {number:3,text:'Ουζάκι est le diminutif de το ούζο (« l’ouzo »). Le suffixe -άκι forme un diminutif neutre.'},
    {number:4,text:'Νεράκι est le diminutif de το νερό (« l’eau ») et signifie ici « un petit verre d’eau » ou simplement « de l’eau » dans un registre familier.'},
    {number:5,text:'Η κληματαριά désigne une tonnelle ou une pergola couverte de vigne. Κάτω από signifie « sous, en dessous de ».'},
-   {number:6,text:'Ας suivi du subjonctif sert à proposer une action commune : Ας καθίσουμε! (« Asseyons-nous ! »).'}
+   {number:6,text:'Ας suivi du subjonctif sert à proposer une action commune : Ας καθίσουμε! (« Asseyons-nous ! »).'},
+   {number:7,text:'Για μένα est la forme pleine du pronom personnel à la première personne du singulier après une préposition : « pour moi ». De même, από μένα signifie « de ma part ».'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Τελειώνω το βιβλίο μου και σου το δίνω.',solution:'Je termine mon livre et je te le donne.'},
-   {direction:'el-fr',prompt:'Αυτή έχει μικρά παράθυρα.',solution:'Cette maison a de petites fenêtres.'},
-   {direction:'el-fr',prompt:'Θέλω να φύγω για να κάνω μια βόλτα.',solution:'Je veux partir pour faire une promenade.'},
+   {direction:'el-fr',prompt:'Αυτή η κάμαρα έχει μικρά παράθυρα.',solution:'Cette pièce a de petites fenêtres.'},
+   {direction:'el-fr',prompt:'Θέλω να πάω κανένα ταξιδάκι.',solution:'Je veux faire un petit voyage.'},
    {direction:'el-fr',prompt:'Στην κορυφή του ανηφορικού δρόμου βλέπουμε τη θάλασσα.',solution:'Au sommet de la route en montée, nous voyons la mer.'},
    {direction:'el-fr',prompt:'Ας πηγαίνουμε!',solution:'Allons-y !'},
    {direction:'fr-el',prompt:'Θα μείνω μερικές μέρες.',translation:'Je resterai quelques jours.',solution:'Θα μείνω μερικές μέρες.'},
