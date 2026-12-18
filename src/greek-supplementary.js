@@ -112,7 +112,9 @@ export const greekSupplementaryLessons = [
    {number:3,text:'L’article défini se décline avec le nom. Au singulier : ο (masculin nominatif), τον (masculin accusatif), του (masculin génitif) ; η, την, της au féminin ; το, το, του au neutre. Au pluriel : οι, τους, των au masculin ; οι, τις, των au féminin ; τα, τα, των au neutre.'},
    {number:4,text:'Dans les déclinaisons présentées, le nominatif et l’accusatif ont souvent la même forme pour certains noms, notamment au neutre. Le génitif pluriel est identique pour les trois genres : των. Il faut donc s’appuyer sur l’article et la fonction dans la phrase pour reconnaître le cas.'},
    {number:5,text:'Le ν final de τον, την et δεν se maintient notamment devant une voyelle et devant certaines consonnes qui permettent la liaison, par exemple κ, π, τ, ξ, ψ. Il tombe souvent devant d’autres consonnes dans la langue parlée, mais l’usage n’est pas absolument uniforme.'},
-   {number:6,text:'On distingue le pronom sujet (εγώ, εσύ, αυτός…), le pronom complément d’objet (με, σε…) et les formes faibles qui expriment le complément du nom ou la possession : μου (« mon/ma »), σου (« ton/ta »), του/της (« son/sa »), μας (« notre »), σας (« votre »), τους (« leur »).'},
+   {number:6,text:'Πέρα exprime généralement l’idée d’« au-delà », dans l’espace comme dans le temps. Avec un repère, on trouve εκεί πέρα (« là-bas »), εδώ πέρα (« par ici ») et πιο πέρα (« plus loin », par rapport au locuteur).'}
+  ],
+  exercises:[On distingue le pronom sujet (εγώ, εσύ, αυτός…), le pronom complément d’objet (με, σε…) et les formes faibles qui expriment le complément du nom ou la possession : μου (« mon/ma »), σου (« ton/ta »), του/της (« son/sa »), μας (« notre »), σας (« votre »), τους (« leur »).'},
    {number:7,text:'Les formes faibles μου, σου, του, της, μας, σας et τους servent aussi de compléments d’attribution : μου (« à moi »), σου (« à toi »), του (« à lui »), etc. Le contexte permet de distinguer le sens possessif (« mon livre ») du complément indirect (« il me donne… »).'},
    {number:8,text:'Les adjectifs qualificatifs s’accordent avec le nom en genre, en nombre et en cas. Il faut apprendre ensemble les formes masculine, féminine et neutre, ainsi que leurs formes plurielles ; certains adjectifs ont des terminaisons différentes selon le genre.'},
    {number:9,text:'La méthode distingue deux grands types de conjugaison au présent actif. Le type 1 a généralement une première personne du singulier en -ω (par exemple έχω, « j’ai ») ; le type 2 a une première personne en -ώ (par exemple αγαπώ, « j’aime »). Les terminaisons des autres personnes varient selon le type.'},
@@ -151,21 +153,21 @@ export const greekSupplementaryLessons = [
    ['','Λοιπόν, βλέπω καλά τη Σαλαμίνα και την Αίγινα.','Lipón, vlépo kalá ti Salamína ke tin Égina.','Eh bien, je vois bien Salamine et Égine.'],
    ['','Ναι, είναι μεγάλα νησιά.','Ne, íne megála nisiá.','Oui, ce sont de grandes îles.'],
    ['','Αλλά την Ύδρα δεν τη βλέπουμε. Γιατί;','Allá tin Ídhra dhen ti vlépoume. Yiatí?','Mais nous ne voyons pas Hydra. Pourquoi ?'],
-   ['','Γιατί είναι πίσω από τα βουνά πέρα-πέρα.','Yiatí íne píso apó ta vouná péra-péra.','Parce qu’elle est derrière les montagnes, tout au fond.']
+   ['','Γιατί είναι πίσω από τα βουνά εκεί πέρα.','Yiatí íne píso apó ta vouná ekí péra.','Parce qu’elle est derrière les montagnes, par là-bas.']
   ],
   sourceNotes:[
-   {number:1,text:'Ποιος, ποια, ποιο signifie « qui ? » ou « lequel, laquelle ? ». Cet adjectif interrogatif se décline selon le genre, le nombre et le cas du nom : ποια νησιά (« quelles îles ? »), ποιος φίλος (« quel ami ? »).'},
-   {number:2,text:'Αυτός, αυτή, αυτό signifie « celui-ci, celle-ci, ceci » ou « ce, cette ». Il s’accorde avec le nom : αυτά τα νησιά (« ces îles »).'},
-   {number:3,text:'Καλός, καλή, καλό signifie « bon, bonne ». Au neutre pluriel, on emploie καλά : μεγάλα νησιά (« de grandes îles »). L’adjectif s’accorde avec le nom.'},
+   {number:1,text:'Ποιος, ποια, ποιο est le pronom ou adjectif interrogatif « qui ? », « quel ? », « lequel ? ». Il s’accorde avec le nom en genre, en nombre et en cas : ποιος (masculin), ποια (féminin), ποιο (neutre). Devant un nom, il sert à demander lequel ou quel type : ποια νησιά (« quelles îles ? »), ποιο εισιτήριο (« quel billet ? »).'},
+   {number:2,text:'Αυτά est la forme neutre plurielle du pronom démonstratif αυτός, αυτή, αυτό (« celui-ci, celle-ci, ceci »). Placé devant l’article défini, il fonctionne comme adjectif démonstratif : αυτά τα νησιά (« ces îles »). Il s’accorde avec le nom ; il peut aussi s’employer seul comme pronom.'},
+   {number:3,text:'Καλά signifie ici « bien ». C’est la forme neutre plurielle de l’adjectif καλός, καλή, καλό (« bon, beau »), employée adverbialement. Le grec moderne forme souvent des adverbes à partir du neutre pluriel de l’adjectif ; on trouve aussi γρήγορα (« vite »), issu de γρήγορος.'},
    {number:4,text:'Le grec n’emploie pas toujours un pronom sujet explicite : βλέπουμε signifie déjà « nous voyons ». Le pronom personnel peut être ajouté pour insister sur le sujet.'},
-   {number:5,text:'Πίσω από signifie « derrière » et se construit avec l’accusatif. Πέρα-πέρα renforce l’idée d’éloignement : « tout au fond, très loin ».'}
+   {number:5,text:'Πίσω από signifie « derrière ». Plusieurs adverbes de position ou de direction sont suivis d’une préposition qui introduit leur complément : από (« de, depuis »), με (« avec »), σε (« à, dans »). Exemples : μαζί με (« avec »), πέρα από (« au-delà de »).'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Ο φίλος μας μένει στο βουνό.',solution:'Notre ami habite à la montagne.'},
-   {direction:'el-fr',prompt:'Ποια βουνά είναι αυτά;',solution:'Quelles sont ces montagnes ?'},
+   {direction:'el-fr',prompt:'Ο φίλος μας μένει σε βουνό.',solution:'Notre ami habite à la montagne.'},
+   {direction:'el-fr',prompt:'Ποια βουνά είναι;',solution:'Quelles sont ces montagnes ?'},
    {direction:'el-fr',prompt:'Δεν βλέπουμε όλα τα νησιά του Σαρωνικού.',solution:'Nous ne voyons pas toutes les îles du golfe Saronique.'},
-   {direction:'el-fr',prompt:'Πού είναι τα μεγάλα νησιά; Εδώ ή πιο πέρα;',solution:'Où sont les grandes îles ? Ici ou plus loin ?'},
-   {direction:'el-fr',prompt:'Οι επιβάτες δίνουν τα εισιτήρια για την Πάτρα.',solution:'Les passagers donnent les billets pour Patras.'},
+   {direction:'el-fr',prompt:'Τι έχει πέρα από αυτά τα βουνά;',solution:'Qu’y a-t-il au-delà de ces montagnes ?'},
+   {direction:'el-fr',prompt:'Οι επιβάτες έχουν εισιτήρια για την Πάτρα.',solution:'Les passagers ont des billets pour Patras.'},
    {direction:'fr-el',prompt:'Το τηλέφωνο δεν είναι … .',translation:'Le téléphone n’est pas bon marché.',solution:'Το τηλέφωνο δεν είναι φθηνό.'},
    {direction:'fr-el',prompt:'Ο Νίκος … στα … με … φίλους.',translation:'Nikos voyage dans les îles avec des amis.',solution:'Ο Νίκος ταξιδεύει στα νησιά με φίλους.'},
    {direction:'fr-el',prompt:'Το ταξίδι … τρεις … .',translation:'Le voyage dure trois heures.',solution:'Το ταξίδι διαρκεί τρεις ώρες.'}
