@@ -1267,9 +1267,9 @@ export const greekSupplementaryLessons = [
    ['','Πράγματι, με τη δύσκολη οικονομική κατάσταση στη χώρα μας,','Prágmati, me ti dhískoli ikonomikí katástasi sti chóra mas,','C’est vrai, avec la situation économique difficile dans notre pays,'],
    ['','αναγνωρίζω ότι είμαι τυχερός που μπορώ να συνεχίσω τις σπουδές μου.','anagh norízo óti íme ticherós pou boró na sinechíso tis spoudhés mou.','je reconnais que j’ai de la chance de pouvoir continuer mes études.'],
    ['','Και τι λέει η Βάσω;','Ke ti léi i Vásso?','Et que dit Vasso ?'],
-   ['','Ευχαριστήθηκε και θα κάνει λίγη υπομονή.','Eftichist íke ke tha káni líghi ipomoní.','Elle est contente et elle fera preuve d’un peu de patience.'],
+   ['','Ευχαριστήθηκε και θα κάνει, λέει, υπομονή. Τι να σου πω;','Eftichist íke ke tha káni, léi, ipomoní. Ti na sou po?','Elle est contente et elle dit qu’elle sera patiente. Que veux-tu que je te dise ?'],
    ['','Ένας χρόνος περνάει τόσο γρήγορα.','Énas chrónos pern ái tóso grígora.','Une année passe si vite.'],
-   ['','Αμέ! Σε ξέρουμε και το παραξέρουμε, παιδί μου.','Amé! Se xéroume ke to paraxéroume, pedhí mou.','Ah ! Nous te connaissons et nous te connaissons très bien, mon enfant.'],
+   ['','Αμέ! Το ξέρουμε και το παραξέρουμε, παιδί μου.','Amé! To xéroume ke to paraxéroume, pedhí mou.','Ah ! Nous te connaissons et nous te connaissons très bien, mon enfant.'],
    ['','Και γελάνε όλοι με την καρδιά τους.','Ke yeláne óli me tin kardiá tous.','Et tous rient de bon cœur.']
   ],
   sourceNotes:[
@@ -1280,10 +1280,11 @@ export const greekSupplementaryLessons = [
    {number:5,text:'Αναγνωρίζω signifie « reconnaître, admettre ». Τυχερός, τυχερή, τυχερό signifie « chanceux ».'},
    {number:6,text:'Ευχαριστιέμαι signifie « être content, se réjouir ». Ευχαριστήθηκε est l’aoriste de la voix médio-passive : « elle s’est réjouie, elle a été contente ».'},
    {number:7,text:'Κάνω υπομονή signifie « être patient, prendre son mal en patience ». Υπομονή est le nom « patience ».'},
-   {number:8,text:'Παραξέρω signifie « savoir très bien, connaître parfaitement ». Le préfixe παρα- renforce ici le sens du verbe.'}
+   {number:8,text:'Παραξέρω signifie « savoir très bien, connaître parfaitement ». Le préfixe παρα- renforce ici le sens du verbe.'},
+   {number:9,text:'Γελάνε est une variante orale de γελούν (« ils rient »). Με την καρδιά τους est une expression qui signifie « de tout cœur, de bon cœur ».'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Είναι καλή κοπέλα, ευχαριστιέμαι όταν τη βλέπω.',solution:'C’est une gentille fille, je suis toujours content quand je la vois.'},
+   {direction:'el-fr',prompt:'Είναι καλή κοπέλα, ευχαριστιέμαι όταν την βλέπω.',solution:'C’est une gentille fille, je suis toujours content quand je la vois.'},
    {direction:'el-fr',prompt:'Λένε ότι η οικονομική κατάσταση είναι δύσκολη εκεί.',solution:'On dit que la situation économique est difficile là-bas.'},
    {direction:'el-fr',prompt:'Ο ελαιώνας του παππού είναι παλιός αλλά δίνει καλές ελιές κάθε χρόνο.',solution:'L’oliveraie du grand-père est vieille, mais elle donne de bonnes olives chaque année.'},
    {direction:'el-fr',prompt:'Τι κάνεις στον ελεύθερο χρόνο σου;',solution:'Que fais-tu pendant ton temps libre ?'},
