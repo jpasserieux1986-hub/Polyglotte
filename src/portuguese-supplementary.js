@@ -1455,28 +1455,36 @@ exercises:[
 ,
 {
  id:'pt-les-48',sourceLessonNumber:48,level:'A1',title:'L’âge ne pardonne pas',sourceTitle:'A idade não perdoa',subtitle:'Parler de l’âge et des problèmes de santé',
- sourcePages:{dialogue:[203,204],grammar:[204,205],exercises:[203,205]},
+ sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[203,205,206]},
  dialogue:[
   ['','Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito… Tenho dores de cabeça e estou a perder a memória…','','Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine… J’ai mal à la tête et je suis en train de perdre la mémoire…'],
   ['','Tudo isso é normal, é da idade… É tudo por causa da idade!','','Tout cela est normal, c’est l’âge… Tout est à cause de l’âge !'],
   ['','Pois é, quando eu era jovem, antes de fazer 30 (trinta) anos, tinha muita saúde.','','C’est vrai, quand j’étais jeune, avant d’avoir 30 ans, j’étais en très bonne santé.'],
   ['','Logo que cheguei à casa dos 30, comecei a ter dores nas costas.','','Dès que j’ai atteint la trentaine, j’ai commencé à avoir mal au dos.'],
-  ['','Ao chegar aos 40 (quarenta), logo no dia do meu 40.º (quadragésimo) aniversário, fiquei com um problema na perna direita.','','En arrivant à 40 ans, dès le jour de mon quarantième anniversaire, j’ai eu un problème à la jambe droite.']
+  ['','Ao chegar aos 40 (quarenta), logo no dia do meu 40.º (quadragésimo) aniversário, fiquei com um problema na perna direita.','','En arrivant à 40 ans, dès le jour de mon quarantième anniversaire, j’ai eu un problème à la jambe droite.'],
+  ['','Não te queixes, enquanto não tens razões para isso.','','Ne te plains pas tant que tu n’as pas de raisons de le faire.'],
+  ['','Mas estou cada vez menos saudável!','','Mais je suis de moins en moins en bonne santé !'],
+  ['','Depois de fazer 50 (cinquenta) anos, sinto-me mais doente e um verdadeiro idoso.','','Depuis que j’ai eu 50 ans, je me sens plus malade et vraiment vieux.'],
+  ['','Tu tens uma saúde normal para a tua idade.','','Tu as une santé normale pour ton âge.'],
+  ['','Não estás um idoso, o que estás é um exagerado e um verdadeiro queixoso!','','Tu n’es pas un vieillard ; tu es simplement un exagéré et un véritable râleur !']
  ],
  sourceNotes:[
-  {number:1,text:'Cheio de + nom signifie « plein de » : cheio de dores (« plein de douleurs »). Estar cheio de dores correspond naturellement à « avoir très mal ».'},
-  {number:2,text:'A idade signifie « l’âge ». É da idade et é tudo por causa da idade sont des expressions qui attribuent un état ou un problème au vieillissement.'},
-  {number:3,text:'Antes de + infinitif signifie « avant de » : antes de fazer 30 anos (« avant d’avoir 30 ans »). Lorsque le sujet est exprimé ou différent, on peut employer antes de + infinitif personnel.'},
-  {number:4,text:'Logo que + verbe signifie « dès que » : logo que cheguei (« dès que je suis arrivé/ai atteint »). La locution marque ici la succession immédiate de deux événements.'},
-  {number:5,text:'Ao + infinitif signifie « en + participe présent » ou « au moment de » : ao chegar aos 40 (« en arrivant à 40 ans »).'},
-  {number:6,text:'Ficar com + nom exprime le fait de se retrouver avec un état ou un problème : fiquei com um problema na perna (« je me suis retrouvé avec un problème à la jambe »).'}
+  {number:1,text:'Um infeliz (« un malheureux ») est une expression très plaintive qui sert à attirer la compassion de son interlocuteur.'},
+  {number:2,text:'Cheio de + nom signifie « plein de » : cheio de dores (« plein de douleurs »). L’adjectif cheio exige la préposition de.'},
+  {number:3,text:'Antes de + infinitif signifie « avant de » : antes de fazer 30 anos (« avant d’avoir 30 ans »).'},
+  {number:4,text:'Logo que + verbe signifie « dès que » : logo que cheguei (« dès que j’ai atteint »). La locution marque la succession immédiate de deux événements.'},
+  {number:5,text:'Ao + infinitif signifie « en + participe présent » ou « au moment de » : ao chegar aos 40 (« en arrivant à 40 ans »). Cette construction situe l’action dans le temps.'},
+  {number:6,text:'Cada vez mais/menos exprime une évolution progressive : cada vez menos saudável (« de moins en moins en bonne santé »).'},
+  {number:7,text:'Depois de + infinitif signifie « après avoir » : depois de fazer 50 anos (« après avoir eu 50 ans »).'},
+  {number:8,text:'La structure o que… é… met en relief une caractéristique : o que estás é um exagerado (« ce que tu es, c’est un exagéré »).'},
+  {number:9,text:'Exagerado peut être adjectif ou nom : um exagerado désigne quelqu’un qui exagère. Queixoso, queixosa signifie « plaintif, qui se plaint souvent », donc « râleur ».'}
  ],
  exercises:[
-  {direction:'pt-fr',prompt:'Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito. Tenho dores de cabeça e estou a perder a memória.',solution:'Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine. J’ai mal à la tête et je suis en train de perdre la mémoire.'},
-  {direction:'pt-fr',prompt:'Tudo isso é normal, é da idade… É tudo por causa da idade!',solution:'Tout cela est normal, c’est l’âge… Tout est à cause de l’âge !'},
-  {direction:'pt-fr',prompt:'Pois é, quando eu era jovem, antes de fazer 30 anos, tinha muita saúde.',solution:'C’est vrai, quand j’étais jeune, avant d’avoir 30 ans, j’étais en très bonne santé.'},
-  {direction:'pt-fr',prompt:'Logo que cheguei à casa dos 30, comecei a ter dores nas costas.',solution:'Dès que j’ai atteint la trentaine, j’ai commencé à avoir mal au dos.'},
-  {direction:'pt-fr',prompt:'Ao chegar aos 40, logo no dia do meu 40.º aniversário, fiquei com um problema na perna direita.',solution:'En arrivant à 40 ans, dès le jour de mon quarantième anniversaire, j’ai eu un problème à la jambe droite.'}
+  {direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont eu souvent mal à la tête.'},
+  {direction:'pt-fr',prompt:'Quando fizeram 60 anos, começaram a ter dores nas pernas.',solution:'Quand ils ont eu 60 ans, ils ont commencé à avoir mal aux jambes.'},
+  {direction:'pt-fr',prompt:'Eles estão cada vez mais queixosos.',solution:'Ils se plaignent de plus en plus.'},
+  {direction:'pt-fr',prompt:'O teu tio tem perdido a memória pouco a pouco.',solution:'Ton oncle perd la mémoire peu à peu.'},
+  {direction:'pt-fr',prompt:'Ele dorme muito pouco por causa das insónias.',solution:'Il dort très peu à cause de ses insomnies.'}
  ]
 },
 {
