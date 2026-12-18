@@ -759,7 +759,10 @@ export const armenianSupplementaryLessons = [
 ['','Դե, իմ կողմից հաջողություն մաղթիր նրան, մեծ ընտանիքում մի ատամնաբույժ անհրաժեշտ է։','Déh, im koghmits hadjoghoutioun maghtir neran, métz entdaniqoum mi atamnabouïj anherajéchtd é','Alors, souhaite-lui bonne chance de ma part ; dans une grande famille, un dentiste est indispensable !']
 ],sourceNotes:[
 {number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
-{number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'}
+{number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'},
+{number:3,text:'Իրար et միմյանց sont des pronoms réciproques : selon la personne du verbe, ils signifient « nous nous », « vous vous », « l’un l’autre » ou « les uns les autres ». Le manuel emploie ici l’indicatif, car la rencontre est un fait réel.'},
+{number:4,text:'Ճանաչեցի (« j’ai reconnu ») et ավարտեցի (« j’ai terminé ») sont des formes du passé simple arménien.'},
+{number:5,text:'Un suffixe possessif peut s’ajouter à un nom déjà décliné. Dans քույրերիցս (« de mes sœurs »), la marque de l’ablatif -ից est suivie du suffixe possessif -ս (« mes »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Հաջողություն եմ մաղթում նրան։',solution:'Je lui souhaite du succès.'},
 {direction:'hy-fr',prompt:'Պատրաստվում է ատամնաբույժ դառնալ։',solution:'Il se prépare à devenir dentiste.'},
