@@ -1323,7 +1323,7 @@ exercises:[
 ,
 {
  id:'pt-les-41',sourceLessonNumber:41,level:'A1',title:'Une image vaut mille mots',sourceTitle:'Uma imagem vale mais do que mil palavras',subtitle:'Organiser une réunion et proposer une exposition',
- sourcePages:{dialogue:[171,172,173,174],grammar:[174],exercises:[173,174]},
+ sourcePages:{dialogue:[171,172,173,174],grammar:[174],exercises:[171,173,174]},
  dialogue:[
   ['','Então vamos começar a reunião de hoje.','','Alors, commençons la réunion d’aujourd’hui.'],
   ['','Precisamos de decidir que atividades o centro cultural vai oferecer nos próximos meses.','','Nous devons décider quelles activités le centre culturel proposera au cours des prochains mois.'],
@@ -1347,7 +1347,12 @@ exercises:[
   {direction:'pt-fr',prompt:'Quando eles terminaram de mostrar as imagens?',solution:'Quand ont-ils terminé de montrer les images ?'},
   {direction:'pt-fr',prompt:'Eles fizeram licenciatura em Portugal e nos Países Baixos.',solution:'Ils ont fait leurs études de licence au Portugal et aux Pays-Bas.'},
   {direction:'pt-fr',prompt:'Estas fotografias ficam na nossa reunião de hoje.',solution:'Ces photographies resteront dans notre réunion d’aujourd’hui.'},
-  {direction:'pt-fr',prompt:'O nosso programa de hoje tem de ser breve porque temos pouco tempo.',solution:'Notre programme d’aujourd’hui doit être bref parce que nous avons peu de temps.'}
+  {direction:'pt-fr',prompt:'O nosso programa de hoje tem de ser breve porque temos pouco tempo.',solution:'Notre programme d’aujourd’hui doit être bref parce que nous avons peu de temps.'},
+  {direction:'fr-pt',prompt:'Os nossos … têm muitas …!',translation:'Nos petits-enfants ont beaucoup de qualités !',solution:'Os nossos netos têm muitas qualidades!'},
+  {direction:'fr-pt',prompt:'Tu as déjà trouvé un nouvel … ?',translation:'Tu as déjà trouvé un nouvel emploi ?',solution:'Já encontraste um novo emprego?'},
+  {direction:'fr-pt',prompt:'Il paraît que les … sont toujours très … .',translation:'Il paraît que les journalistes sont toujours très occupés.',solution:'Parece que os jornalistas estão sempre muito ocupados.'},
+  {direction:'fr-pt',prompt:'Les futurs … vont bientôt se … .',translation:'Les futurs mariés vont bientôt se marier.',solution:'Os noivos vão casar em breve.'},
+  {direction:'fr-pt',prompt:'… , elles sont … … .',translation:'Normalement, elles sont assez sérieuses.',solution:'Normalmente, elas são bastante sérias.'}
  ]
 }
 
