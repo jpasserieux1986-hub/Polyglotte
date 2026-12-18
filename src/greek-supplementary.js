@@ -468,7 +468,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-25',sourceLessonNumber:25,level:'A1',title:'Le dîner sur le bateau',sourceTitle:'Το δείπνο στο πλοίο',subtitle:'Décrire le restaurant et le service à bord',
-  sourcePages:{dialogue:[83,84],grammar:[83,84],exercises:[85,86]},dialogue:[
+  sourcePages:{dialogue:[83,84],grammar:[83,84,85,86],exercises:[85,86]},dialogue:[
    ['','Το πλοίο διαθέτει εστιατόριο και σερβίς.','To plío dhiathéti estiatório ke servís.','Le bateau dispose d’un restaurant et d’un self-service.'],
    ['','Σερβίρει πιάτα ελληνικής, αλλά και διεθνούς κουζίνας.','Servíri piáta ellinikís, allá ke dhiethnoús kouzínas.','On y sert des plats de cuisine grecque, mais aussi internationale.'],
    ['','Στην τραπεζαρία υπάρχουν πολλά τραπέζια','Stin trapezaría ipárchoun pollá trapézia','Dans la salle à manger, il y a beaucoup de tables'],
@@ -585,7 +585,7 @@ export const greekSupplementaryLessons = [
   sourcePages:{dialogue:[97,98]},dialogue:[
    ['','Γεια σου Ελένη!','Yia sou Eléni!','Salut Hélène !'],
    ['','Γεια σου Κώστα!','Yia sou Kósta!','Salut Kostas !'],
-   ['','Θα μείνετε στο σπίτι σήμερα;','Tha mín ete sto spíti símera?','Vous restez à la maison aujourd’hui ?'],
+   ['','Θα μείνετε στο σπίτι σήμερα;','Tha mín ete sto spíti símera?','Vous resterez à la maison aujourd’hui ?'],
    ['','Όχι, λέμε να πάμε στη θάλασσα.','Óchi, léme na páme sti thálassa.','Non, nous pensons aller à la mer.'],
    ['','Ωραία! Θέλω πολύ να πάω στη θάλασσα.','Oréa! Thélo polí na páo sti thálassa.','Très bien ! J’aimerais beaucoup aller à la mer.'],
    ['','Αλλά αφού δεν έχω αυτοκίνητο, πώς να πάω μόνος μου;','Allá afoú dhen écho aftokínito, pós na páo mónos mou?','Mais comme je n’ai pas de voiture, comment y aller tout seul ?'],
