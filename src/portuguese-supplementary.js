@@ -1188,7 +1188,7 @@ exercises:[
 ,
 {
  id:'pt-les-43',sourceLessonNumber:43,level:'A1',title:'Que signifie ce mot ?',sourceTitle:'O que significa esta palavra?',subtitle:'Demander le sens des mots et apprendre le vocabulaire',
- sourcePages:{dialogue:[184,185],grammar:[185,186],exercises:[184,185,186]},
+ sourcePages:{dialogue:[183,184],grammar:[184,185],exercises:[184,185,186]},
  dialogue:[
   ['','O que estás a fazer?','','Qu’est-ce que tu fais ?'],
   ['','Estou a tentar compreender este texto sobre o corpo humano em português.','','J’essaie de comprendre ce texte sur le corps humain en portugais.'],
@@ -1378,7 +1378,7 @@ exercises:[
 },
 {
  id:'pt-les-42-revision-dialogue',sourceLessonNumber:42,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Raconter un voyage et parler de sa famille',
- sourcePages:{dialogue:[181,182]},
+ sourcePages:{dialogue:[183,184]},
  dialogue:[
   ['','Na última semana, aproveitei os feriados e fui visitar os meus primos que vivem em Londres.','','La semaine dernière, j’ai profité des jours fériés et je suis allé rendre visite à mes cousins qui vivent à Londres.'],
   ['','Que bom! Gostaste da tua viagem? O que viste em Londres?','','Super ! Tu as aimé ton voyage ? Qu’as-tu vu à Londres ?'],
