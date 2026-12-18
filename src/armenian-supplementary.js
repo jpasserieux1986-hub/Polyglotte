@@ -1084,7 +1084,7 @@ export const armenianSupplementaryLessons = [
 {id:'hy-les-48',sourceLessonNumber:48,level:'A1',title:'Aujourd’hui, c’est le 24 avril',sourceTitle:'Այսօր Ապրիլի 24-ն է',subtitle:'Demander où se rend la foule et évoquer une commémoration',sourcePages:{dialogue:[429,430,431,432],grammar:[429,430,431],exercises:[431,432]},dialogue:[
 ['','Կարո՞ղ եք ասել, թե ո՞ւր են գնում այս բոլոր մարդիկ՝ խումբ-խումբ, ծաղկեփնջերը ձեռքներին։','Karogh éq asél, té our én genoum aïs bolor martik, khoumb-khoumb, tzaghképendjére dzérrqnérin','Pouvez-vous me dire où va toute cette foule, par groupes, avec des bouquets de fleurs à la main ?'],
 ['','Նրանք գնում են Ծիծեռնակաբերդ։','Nranq genoum én Tsitsernakabérd','Ils vont à Tsitsernakaberd.'],
-['','Դուք մոռացե՞լ եք, որ այսօր ապրիլի 24-ն է։','Douq morratsél éq, vor aïsor abrili qsanchorsn é','Avez-vous oublié que nous sommes aujourd’hui le 24 avril ?'],
+['','Դուք մոռացե՞լ եք, որ այսօր ապրիլի 24-ն է։','Douq morratsél éq, vor aïsor abrili ksanchorsn é','Avez-vous oublié que nous sommes aujourd’hui le 24 avril ?'],
 ['','Ամեն տարի, այս նույն օրը, վաղ առավոտից մինչև ուշ գիշեր, մարդկային հոծ խմբերը ուղղվում են դեպի Եղեռնի հուշարձանը՝ հարգելու համար մեր զոհերի հիշատակը։','Amén tdari, aïs nouïn ore, vagh arravotdits mintchév ouch gichér, martkayin hotz khembére oughghvoum én dépbi Yeghérni houchardzane, hargélou hamar mér zohéri hichatdake','Chaque année, ce même jour, du petit matin jusque tard dans la nuit, des groupes denses de personnes se dirigent vers le monument du Génocide pour honorer la mémoire de nos victimes.'],
 ['','Դուք երևի զբոսաշրջիկ եք, եկե՛ք մեզ հետ։','Douq yérévi zbosashrdjik éq, yékéq méz hétd','Vous êtes probablement un touriste ; venez avec nous.'],
 ['','Եղեռնի հուշարձանը նաև ճարտարապետական ինքնատիպ մի կառույց է, որը պետք է տեսնել։','Yeghérni houchardzane nayév tjartdarapétakan ingnatdip mi karrouïts é, vore pbétdq é tdésnél','Le monument du Génocide est aussi une construction architecturale originale qu’il faut voir.'],
@@ -1137,7 +1137,7 @@ export const armenianSupplementaryLessons = [
 {number:7,text:'Les compléments circonstanciels de lieu peuvent être au cas direct, au datif, à l’ablatif, à l’instrumental ou au locatif selon le sens exprimé.'},
 {number:8,text:'Մոտս (« près de moi / sur moi ») est une tournure très courante pour exprimer ce que l’on a avec soi : Ինձ մոտ միայն իմ տոմսն է (« je n’ai que mon billet sur moi »).'}],exercises:[
 {direction:'hy-fr',prompt:'Կարող ենք դիմացի սրճարանում գարեջուր խմել։',solution:'Nous pouvons boire de la bière au café d’en face.'},
-{direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Ma carte d’identité et mon billet sont dans mon sac.'},
+{direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Mon passeport et mon billet sont dans mon sac.'},
 {direction:'hy-fr',prompt:'Ինձ մոտ միայն քո տոմսն է։',solution:'Sur moi, je n’ai que ton billet.'},
 {direction:'hy-fr',prompt:'Տեղ հասնելուն պես ատամի խոզանակ, օճառ և օծանելիքներ կգնենք։',solution:'Aussitôt arrivés, nous achèterons des brosses à dents, du savon et des parfums.'},
 {direction:'hy-fr',prompt:'Արդուզարդիս պայուսակը վերցրել եմ։',solution:'J’ai pris mon sac de toilette.'},
