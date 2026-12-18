@@ -178,7 +178,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-16',sourceLessonNumber:16,level:'A1',title:'Qui veut un café ?',sourceTitle:'Ποιος θέλει έναν καφέ;',subtitle:'Aller boire quelque chose au bar et trouver une place',
-  sourcePages:{dialogue:[49,50],grammar:[49,50]},
+  sourcePages:{dialogue:[49,50],grammar:[49,50],exercises:[51,52]},
   dialogue:[
    ['','Παιδιά, πάμε να πιούμε κάτι στο μπαρ!','Pedhiá, páme na píoume káti sto bar!','Les amis, allons boire quelque chose au bar !'],
    ['','Θέλω να πιω έναν καφέ, εσείς;','Thélo na pio énan kafé, esís?','Je voudrais boire un café, et vous ?'],
@@ -194,7 +194,18 @@ export const greekSupplementaryLessons = [
    {number:4,text:'Το τραπεζάκι (« la petite table ») est le diminutif de το τραπέζι (« la table »). Le suffixe -άκι est très fréquent pour former des diminutifs ; le nom devient alors neutre. Selon le contexte, on peut traduire τραπεζάκι par « petite table » ou simplement « table ».'},
    {number:5,text:'À l’oral, le ν final de l’article masculin à l’accusatif singulier έναν est facultatif. S’il est prononcé, il se lie à la consonne du mot suivant : έναν καφέ se prononce avec la liaison entre ν et κ.'}
   ],
-  exercises:[]
+  exercises:[
+   {direction:'el-fr',prompt:'Κάθεται και περιμένει.',solution:'Il est assis et il attend.'},
+   {direction:'el-fr',prompt:'Θέλεις να πιεις κάτι;',solution:'Veux-tu boire quelque chose ?'},
+   {direction:'el-fr',prompt:'Ναι, πάμε να πιούμε.',solution:'Oui, allons boire.'},
+   {direction:'el-fr',prompt:'Είσαι ελεύθερος σήμερα;',solution:'Es-tu libre aujourd’hui ?'},
+   {direction:'el-fr',prompt:'Όχι, βρε παιδί μου.',solution:'Non, mon cher.'},
+   {direction:'fr-el',prompt:'Πού …;',translation:'Où sont-ils assis ?',solution:'Πού κάθονται;'},
+   {direction:'fr-el',prompt:'Δεν … ένα τραπεζάκι … .',translation:'Il n’y a pas de petite table libre.',solution:'Δεν έχει ένα τραπεζάκι ελεύθερο.'},
+   {direction:'fr-el',prompt:'Τα πλοία … τώρα στο λιμάνι.',translation:'Les bateaux arrivent maintenant au port.',solution:'Τα πλοία φθάνουν τώρα στο λιμάνι.'},
+   {direction:'fr-el',prompt:'Είμαι … στο … .',translation:'Je suis près de la fenêtre.',solution:'Είμαι κοντά στο παράθυρο.'},
+   {direction:'fr-el',prompt:'Δεν ξέρω … … .',translation:'Je ne sais pas où tu habites.',solution:'Δεν ξέρω πού μένεις.'}
+  ]
  },
  id:'el-les-17',sourceLessonNumber:17,level:'A1',title:'La commande',sourceTitle:'Η παραγγελία',subtitle:'Commander un café et remercier le serveur',
   sourcePages:{dialogue:[51,52,53,54,55,56],grammar:[51,52,53,54],exercises:[55,56]},
