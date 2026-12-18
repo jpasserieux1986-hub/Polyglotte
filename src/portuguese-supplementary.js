@@ -1199,9 +1199,11 @@ exercises:[
   ['','Há muitas imagens boas e assim podes ir vendo e memorizando o vocabulário.','','Il y a beaucoup de bonnes images et ainsi tu peux continuer à regarder et à mémoriser le vocabulaire.']
  ],
  sourceNotes:[
-  {number:1,text:'Muitíssimo est le superlatif absolu de muito (« très, beaucoup ») : preciso muitíssimo de ajuda (« j’ai énormément besoin d’aide »).'},
-  {number:2,text:'Palavras difíceis signifie « mots difficiles ». Difícil devient difíceis au pluriel.'},
-  {number:3,text:'Precisar de + nom ou infinitif signifie « avoir besoin de » : precisas de ajuda (« as-tu besoin d’aide ? »), preciso de estudar (« j’ai besoin d’étudier »).'}
+  {number:1,text:'Muitíssimo est le superlatif absolu de muito (« très, beaucoup »). Le suffixe -íssimo s’ajoute à certains adjectifs ou adverbes pour renforcer fortement leur sens : cansado → cansadíssimo (« très fatigué »), muito → muitíssimo (« énormément »).'},
+  {number:2,text:'Les adjectifs s’accordent en genre et en nombre avec le nom : palavra difícil (« mot difficile »), palavras difíceis (« mots difficiles »). Le pluriel de difícil est difíceis.'},
+  {number:3,text:'Precisar de + nom ou infinitif signifie « avoir besoin de » : precisas de ajuda (« tu as besoin d’aide »), preciso de consultar o dicionário (« j’ai besoin de consulter le dictionnaire »).'},
+  {number:4,text:'Pour traduire un mot d’une langue vers une autre, on emploie traduzir de… para… : traduzir uma palavra de inglês para português (« traduire un mot de l’anglais en portugais »). Para indique ici la langue d’arrivée.'},
+  {number:5,text:'Le verbe ir + gérondif exprime une action qui se déroule ou progresse peu à peu : podes ir vendo e memorizando o vocabulário (« tu peux continuer à regarder et à mémoriser le vocabulaire »). Le gérondif vendo/memorizando complète ir.'}
  ],
  exercises:[
   {direction:'pt-fr',prompt:'Como se diz “coração” em francês?',solution:'Comment dit-on « cœur » en français ?'},
@@ -1229,8 +1231,12 @@ exercises:[
   ['','Até me fazes rir!','','Tu me fais rire !']
  ],
  sourceNotes:[
-  {number:1,text:'Seria est le conditionnel du verbe ser (« être »), à la première ou à la troisième personne du singulier selon le sujet. Il permet ici de formuler une question polie ou hypothétique : Seria possível…? (« Serait-il possible… ? »).'},
-  {number:2,text:'Afinal signifie « finalement, en fait ». Até mesmo renforce une affirmation : até mesmo um pouco feio (« même un peu laid »).'}
+  {number:1,text:'Será est le futur simple du verbe ser (« être »). Dans une question comme Quem será ele? (« Qui peut-il bien être ? »), le futur peut exprimer une supposition ou une interrogation sur l’identité, et non une action future certaine.'},
+  {number:2,text:'Seria est le conditionnel du verbe ser (« être »). Seria possível conhecê-lo? (« Serait-il possible de faire sa connaissance ? ») est une demande formulée de manière hypothétique et plus atténuée.'},
+  {number:3,text:'Les propositions relatives permettent de préciser un nom : o rapaz que está no hall (« le garçon qui est dans le hall »). Le pronom relatif que est invariable et introduit ici une proposition qui décrit rapaz.'},
+  {number:4,text:'Le participe passé peut être employé comme adjectif et s’accorde alors avec le nom : cabelo ondulado (« cheveux ondulés »), gravata verde (« cravate verte »). Les adjectifs de couleur s’accordent également avec le nom qu’ils qualifient.'},
+  {number:5,text:'Afinal signifie « finalement, en fait ». Até mesmo renforce une affirmation : até mesmo um pouco feio (« même un peu laid »). Já dans Tu me fazes rir! / Até me fazes rir! peut renforcer l’idée selon le contexte.'},
+  {number:6,text:'Certains adjectifs décrivant l’apparence s’accordent avec la personne : interessado/interessada (« intéressé/intéressée »), bonito/bonita (« beau/belle »). Les formes en -o sont généralement masculines et celles en -a féminines.'}
  ],
  exercises:[
   {direction:'pt-fr',prompt:'Pergunto-me quem serão aqueles funcionários.',solution:'Je me demande qui peuvent bien être ces employés.'},
