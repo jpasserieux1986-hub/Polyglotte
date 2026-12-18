@@ -1444,9 +1444,9 @@ exercises:[
   {number:3,text:'Até + date ou durée indique une limite : até dois dias antes da chegada (« jusqu’à deux jours avant l’arrivée »).'}
  ],
  exercises:[
-  {direction:'pt-fr',prompt:'A mãe deles consegue ter um bom equilíbrio entre a família e o trabalho.',solution:'Leur mère arrive à trouver un bon équilibre entre la famille et le travail.'},
-  {direction:'pt-fr',prompt:'Já sabes que não se fala com a boca cheia.',solution:'Tu sais déjà qu’on ne parle pas la bouche pleine.'},
-  {direction:'pt-fr',prompt:'Esse alojamento local fica numa casa do hotel.',solution:'Cet hébergement local se trouve dans une maison de l’hôtel.'},
+  {direction:'pt-fr',prompt:'A mãe deles consegue ter um bom equilíbrio entre a vida de família e o trabalho.',solution:'Leur mère arrive à trouver un bon équilibre entre la famille et le travail.'},
+  {direction:'pt-fr',prompt:'Tu sabes que não se fala com a boca cheia.',solution:'Tu sais déjà qu’on ne parle pas la bouche pleine.'},
+  {direction:'pt-fr',prompt:'Esse alojamento local é mais caro do que um hotel?',solution:'Cet hébergement local est-il plus cher qu’un hôtel ?'},
   {direction:'pt-fr',prompt:'A cozinha tem micro-ondas, fogão e frigorífico.',solution:'La cuisine a un micro-ondes, une cuisinière et un réfrigérateur.'},
   {direction:'pt-fr',prompt:'Qual é o teu alojamento local preferido?',solution:'Quel est ton hébergement local préféré ?'}
  ]
