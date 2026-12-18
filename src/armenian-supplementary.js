@@ -1175,7 +1175,9 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Les mois de l’année : հունվար (janvier), փետրվար (février), մարտ (mars), ապրիլ (avril), մայիս (mai), հունիս (juin), հուլիս (juillet), օգոստոս (août), սեպտեմբեր (septembre), հոկտեմբեր (octobre), նոյեմբեր (novembre), դեկտեմբեր (décembre).'},
 {number:2,text:'Les saisons : գարուն (printemps), ամառ (été), աշուն (automne), ձմեռ (hiver).'},
 {number:3,text:'Սար ու ձոր signifie « monts et vallées ». La postposition ու (« et ») relie ici deux éléments complémentaires.'},
-{number:4,text:'Le complément instrumental peut exprimer le moyen, la manière ou la cause.'}
+{number:4,text:'Le complément instrumental peut exprimer le moyen, la manière ou la cause.'},
+{number:5,text:'La conjonction և (yév, « et ») relie des mots ou des propositions ; ու (ou) est souvent employé lorsque les deux éléments forment un couple étroit ou complémentaire, comme « père et mère » ou « noir et blanc ». '},
+{number:6,text:'Պատճառով (phadtjarrov, « à cause de ») est la forme instrumentale de պատճառ (« cause »). L’instrumental peut ainsi exprimer la cause, le moyen ou la manière : սիրով խմել signifie « boire avec plaisir ».'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Վարդը բացվում է մայիսին։',solution:'La rose s’ouvre en mai.'},
 {direction:'hy-fr',prompt:'Հուլիսը տալիս է առատ ցորեն։',solution:'Juillet donne du blé en abondance.'},
