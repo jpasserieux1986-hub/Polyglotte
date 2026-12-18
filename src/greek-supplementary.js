@@ -823,25 +823,32 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-35-revision-dialogue',sourceLessonNumber:35,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Préparer un voyage et choisir des sacs',
-  sourcePages:{dialogue:[125,126]},dialogue:[
+  sourcePages:{dialogue:[125,126],exercises:[125,126]},dialogue:[
    ['','Καλημέρα σας!','Kaliméra sas!','Bonjour !'],
    ['','Καλημέρα σας! Ορίστε!','Kaliméra sas! Oríste!','Bonjour ! Voilà !'],
    ['','Φεύγουμε σε τρεις μέρες στην Ιταλία, ετοιμαζόμαστε για ταξίδι.','Févghoume se tris méres stin Italía, etimazóm aste ya taxídhi.','Nous partons en Italie dans trois jours, nous préparons le voyage.'],
-   ['','Τα παιδιά μας όλο ταξιδεύουν μαζί, αλλά πάνε με βαλίτσες.','Ta pedhiá mas ólo taxidhévoun mazí, allá páne me valítses.','Nos enfants voyagent tout le temps, mais ils prennent des valises.'],
+   ['','Τα παιδιά μας όλο ταξιδεύουν με σακίδιο, εμείς όμως παίρνουμε βαλίτσες.','Ta pedhiá mas ólo taxidhévoun me sakídhio, emís ómos párnoume valítses.','Nos enfants voyagent tout le temps avec un sac à dos, tandis que nous prenons des valises.'],
    ['','Λέμε να πάρουμε κι εμείς σακίδια.','Léme na pár oume ki emis sakídhia.','Nous pensons prendre des sacs à dos, nous aussi.'],
    ['','Πόσες μέρες θα μείνετε;','Pó ses méres tha mín ete?','Combien de jours resterez-vous ?'],
    ['','Λίγες μέρες, πέντε περίπου.','Líghes méres, pénte perípou.','Quelques jours, cinq environ.'],
-   ['','Πάμε στο εξοχικό σπίτι ενός φίλου.','Páme sto exochikó spíti enós fí l ou.','Nous allons dans la maison de campagne d’un ami.'],
-   ['','Εντάξει, καλά θα κάνετε να πάτε.','Endáxi, kalá tha kán ete na páte.','D’accord, vous ferez bien d’y aller.'],
-   ['','Αυτά εδώ είναι καταπληκτικά για να πηγαίνετε στην κορυφή του βουνού.','Aftá edhó íne katapliktiká ya na piyénete stin korifí tou vounoú.','Ceux-ci sont excellents pour aller jusqu’au sommet de la montagne.'],
+   ['','Πάμε στο εξοχικό σπίτι ενός φίλου, στο βουνό.','Páme sto exochikó spíti enós fílu, sto vounó.','Nous allons dans la maison de campagne d’un ami, à la montagne.'],
+   ['','Εντάξει, καλά θα κάνετε να πάρετε κι εσείς σακίδια.','Endáxi, kalá tha kánete na párete ki esís sakídhia.','D’accord, vous feriez bien de prendre des sacs à dos, vous aussi.'],
+   ['','Αυτά εδώ είναι καταπληκτικά για αυτούς που πηγαίνουν στην κορυφή βουνού.','Aftá edhó íne katapliktiká ya aftoús pou piyénoun stin korifí vounoú.','Ceux-ci sont parfaits pour ceux qui vont au sommet de la montagne.'],
    ['','Μπα, μήπως έχετε κάτι πιο φθηνό;','Ba, mípos éch ete káti pio fthinó?','Euh, n’auriez-vous pas quelque chose de moins cher ?'],
    ['','Μάλιστα, από ’κει παρακαλώ.','Málista, apó ’ki parakaló.','Bien sûr, par ici, s’il vous plaît.'],
-   ['','Αυτά είναι πιο φθηνά και αρέσουν σε όλους.','Aftá íne pio fthiná ke arésoun se ólous.','Ceux-ci sont moins chers et plaisent à tout le monde.'],
+   ['','Αυτά είναι πιο φθηνά και αρέσουν πάρα πολύ σε όλους.','Aftá íne pio fthiná ke arésoun pará polí se ólous.','Ceux-ci sont moins chers et plaisent énormément à tout le monde.'],
    ['','Καλά, λοιπόν ας τα πάρουμε.','Kalá, lipón as ta pár oume.','Très bien, alors prenons-les.'],
    ['','Ευχαριστώ και καλό ταξίδι!','Efcharistó ke kaló taxídhi!','Merci et bon voyage !'],
    ['','Ευχαριστούμε, γεια σας!','Efcharistoúme, yia sas!','Merci, au revoir !']
   ],
-  sourceNotes:[],exercises:[]
+  sourceNotes:[],exercises:[
+   {direction:'el-fr',prompt:'Τα μαθήματα, των μαθημάτων, τα φώτα, των φώτων.',solution:'Les leçons, des leçons, les lumières, des lumières.'},
+   {direction:'el-fr',prompt:'Το παιδί μου, τα παιδιά μας.',solution:'Mon enfant, nos enfants.'},
+   {direction:'el-fr',prompt:'Το παιδί σου, τα παιδιά σου.',solution:'Ton enfant, tes enfants.'},
+   {direction:'el-fr',prompt:'Τα παιδιά σας, το παιδί σας.',solution:'Vos enfants, votre enfant.'},
+   {direction:'el-fr',prompt:'Βγαίνω, θα βγω, θα βγεις, θα βγει, θα βγούμε, θα βγείτε, θα βγουν.',solution:'Je sors, je sortirai, tu sortiras, il/elle sortira, nous sortirons, vous sortirez, ils/elles sortiront.'},
+   {direction:'el-fr',prompt:'Μπαίνω, θα μπω, θα μπεις, θα μπει, θα μπούμε, θα μπείτε, θα μπουν.',solution:'J’entre, j’entrerai, tu entreras, il/elle entrera, nous entrerons, vous entrerez, ils/elles entreront.'}
+  ]
  },
  {
   id:'el-les-36',sourceLessonNumber:36,level:'A1',title:'Le sentier',sourceTitle:'Το μονοπάτι',subtitle:'Suivre un chemin de montagne et parler d’entraînement',
