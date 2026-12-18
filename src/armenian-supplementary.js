@@ -1247,7 +1247,11 @@ export const armenianSupplementaryLessons = [
 {number:2,text:'Les démonstratifs marquent différents degrés de proximité : սա (« ceci, près de moi »), դա (« cela, près de toi / dont tu parles »), նա (« cela, plus éloigné »).'},
 {number:3,text:'Les adverbes de lieu, de quantité et de manière dérivés des démonstratifs peuvent eux aussi se décliner : այստեղ (« ici »), այդտեղ (« là »), այնտեղ (« là-bas »).'},
 {number:4,text:'Le concomitant est un nom verbal formé en ajoutant -ով à l’infinitif. Il indique une action secondaire accomplie en même temps que l’action principale.'},
-{number:5,text:'Les deux groupes verbaux se conjuguent selon des règles comparables. La leçon récapitule les modes et les temps, dont le futur et le passé de probabilité, propres à l’arménien.'}
+{number:5,text:'Les deux groupes verbaux se conjuguent selon des règles comparables. La leçon récapitule les modes et les temps, dont le futur et le passé de probabilité, propres à l’arménien.'},
+{number:6,text:'Le pronom personnel au cas direct est souvent omis lorsque le sujet est évident. Il est exprimé notamment pour insister : ես եմ ուզում (« c’est moi qui veux »), par opposition à ուզում եմ (« je veux »).'},
+{number:7,text:'Les démonstratifs marquent trois degrés de proximité : սա (« ceci, près de moi »), դա (« cela, près de toi ou déjà évoqué ») et նա (« cela, plus éloigné »). Leurs adverbes dérivés se déclinent : այստեղ (« ici »), այդտեղ (« là »), այնտեղ (« là-bas »).'},
+{number:8,text:'Le concomitant se forme en ajoutant -ով à l’infinitif. Il exprime une action secondaire simultanée : վերադառնալով (« en revenant »).'},
+{number:9,text:'L’arménien distingue notamment deux groupes verbaux selon la voyelle de l’infinitif. Le manuel présente aussi le futur et le passé de probabilité, ainsi que l’obligatif, qui exprime une nécessité : պետք է գնամ (« il faut que j’aille »), պետք էր գնայի (« il fallait que j’aille »).'}
 ],exercises:[]},
 {id:'hy-les-49-revision',sourceLessonNumber:49,level:'A1',title:'Révision',sourceTitle:'Կրկնողություն և դիտողություն',subtitle:'Réviser l’accord des adjectifs, l’alternance vocalique et les cas',sourcePages:{grammar:[433,434],exercises:[433,434]},dialogue:[],sourceNotes:[
 {number:1,text:'Les noms arméniens n’ont pas de genre masculin ou féminin. L’adjectif est invariable et précède généralement le nom.'},
