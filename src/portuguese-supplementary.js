@@ -1147,7 +1147,7 @@ exercises:[
 ,
 {
  id:'pt-les-40',sourceLessonNumber:40,level:'A1',title:'Leur gendre est très optimiste',sourceTitle:'O genro deles é muito otimista',subtitle:'Parler de la famille et de la situation professionnelle',
- sourcePages:{dialogue:[167,168,169],grammar:[168],exercises:[169]},
+ sourcePages:{dialogue:[167,168,169],grammar:[168,169,170],exercises:[169,170]},
  dialogue:[
   ['','O Sr. Antunes, há tanto tempo que não o via!','','Monsieur Antunes, cela fait si longtemps que je ne vous avais pas vu !'],
   ['','Pois é? Sr. Fonseca e D. Fernanda, há muito tempo. Como estão os vossos filhos e netos?','','En effet ! Monsieur Fonseca et madame Fernanda, cela fait longtemps. Comment vont vos enfants et petits-enfants ?'],
@@ -1164,9 +1164,20 @@ exercises:[
  sourceNotes:[
   {number:1,text:'O Sr. est l’abréviation de o senhor (« monsieur ») ; D. est l’abréviation de Dona, une forme de politesse employée devant le prénom.'},
   {number:2,text:'Le vocabulaire de la famille : genro (« gendre »), nora (« belle-fille »), noivo (« fiancé »), netos (« petits-enfants »).'},
-  {number:3,text:'Embora (« bien que, même si ») introduit une concession et est suivi ici du subjonctif : embora tenham muitas qualidades (« bien qu’ils aient beaucoup de qualités »).'}
+  {number:3,text:'Embora (« bien que, même si ») introduit une concession et est suivi ici du subjonctif : embora também tenham muitas qualidades (« bien qu’ils aient beaucoup de qualités »).'},
+  {number:4,text:'Há tanto tempo que + verbe au présent ou à l’imparfait signifie « cela fait si longtemps que… ». Exemple : Há tanto tempo que não o via (« cela fait si longtemps que je ne l’avais pas vu »).'},
+  {number:5,text:'Pois é est une expression très courante qui signifie « en effet », « c’est vrai », et sert à marquer l’accord ou la confirmation.'},
+  {number:6,text:'Tenham est le présent du subjonctif de ter (« avoir »), à la troisième personne du pluriel. Il est notamment exigé après embora.'},
+  {number:7,text:'Le préfixe des- sert souvent à former le contraire d’un nom ou d’un adjectif : emprego (« emploi ») → desemprego (« chômage »).'},
+  {number:8,text:'O que é que ele faz? est une façon courante de demander « quel métier fait-il ? ». On peut aussi dire Qual é a sua profissão? (« quelle est sa profession ? »).'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'pt-fr',prompt:'Neste momento na casa do Pedro também vivem muitos primos.',solution:'En ce moment, de nombreux cousins vivent aussi dans la maison de Pedro.'},
+  {direction:'pt-fr',prompt:'A família dos Rodrigues é maior do que a nossa.',solution:'La famille des Rodrigues est plus grande que la nôtre.'},
+  {direction:'pt-fr',prompt:'Há tanto tempo que não o via!',solution:'Cela fait si longtemps que je ne vous ai pas vu !'},
+  {direction:'pt-fr',prompt:'Pois é, o meu genro é muito otimista.',solution:'C’est vrai, mon gendre est très optimiste.'},
+  {direction:'pt-fr',prompt:'O que é que o teu cunhado faz?',solution:'Que fait ton beau-frère ?'}
+ ]
 }
 
 ,
