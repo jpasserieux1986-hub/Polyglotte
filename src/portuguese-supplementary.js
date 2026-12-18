@@ -1390,7 +1390,7 @@ exercises:[
 },
 {
  id:'pt-les-46',sourceLessonNumber:46,level:'A1',title:'Plus on monte, plus dure est la chute',sourceTitle:'Quanto mais alto, maior a queda!',subtitle:'Parler de l’équilibre entre travail et vie familiale',
- sourcePages:{dialogue:[195,196,197],grammar:[197],exercises:[197]},
+ sourcePages:{dialogue:[195,196,197],grammar:[197,198],exercises:[197,198]},
  dialogue:[
   ['','Estou preocupada com o Ricardo.','','Je suis inquiète pour Ricardo.'],
   ['','Tem trabalhado demasiado, nunca para e dorme muito pouco.','','Il travaille trop, ne s’arrête jamais et dort très peu.'],
@@ -1404,11 +1404,22 @@ exercises:[
   ['','Caso isso aconteça… Já sabes: quanto mais alto, maior a queda!','','Si cela arrive… Tu sais bien : plus on monte, plus dure est la chute !']
  ],
  sourceNotes:[
-  {number:1,text:'Mais… do que exprime la comparaison de supériorité : mais ambicioso do que (« plus ambitieux que »). Tanto… como exprime l’égalité : trabalha tanto como ele (« il travaille autant que lui »).'},
-  {number:2,text:'Menos… do que exprime la comparaison d’infériorité : não é menos ambiciosa do que ele (« elle n’est pas moins ambitieuse que lui »).'},
-  {number:3,text:'Quanto mais… maior… est une construction corrélative qui exprime une proportion : Quanto mais alto, maior a queda (« plus on monte, plus dure est la chute »).'}
+  {number:1,text:'Maior est le comparatif irrégulier de grande (« grand ») : maior (« plus grand »). A queda é maior (« la chute est plus grande »).'},
+  {number:2,text:'Mais… do que exprime la comparaison de supériorité : mais ambicioso do que (« plus ambitieux que »). Tanto… como exprime l’égalité : trabalha tanto como ele (« il travaille autant que lui »).'},
+  {number:3,text:'Menos… do que exprime la comparaison d’infériorité : não é menos ambiciosa do que ele (« elle n’est pas moins ambitieuse que lui »). Quanto mais… maior… est une construction corrélative de proportion.'},
+  {number:4,text:'Tem trabalhado est le pretérito perfeito composto : ter au présent + participe passé. Il exprime une action commencée dans le passé et qui se répète ou se prolonge jusqu’au présent.'},
+  {number:5,text:'Foi promovido (« il a été promu ») est une forme de voix passive : ser conjugué + participe passé du verbe principal.'},
+  {number:6,text:'Acabar por + infinitif exprime le résultat final d’une action, souvent inattendue ou non planifiée : acabar por ficar doente (« finir par tomber malade »).'},
+  {number:7,text:'Tenho medo de que (« j’ai peur que ») introduit une subordonnée au subjonctif : tenho medo de que o Ricardo acabe por ficar doente.'},
+  {number:8,text:'Caso isso aconteça (« si cela arrive ») est une proposition conditionnelle introduite par caso, qui exige le subjonctif. Le futur simple de aconteça/correspond à un événement envisagé dans l’avenir.'}
  ],
- exercises:[]
+ exercises:[
+  {direction:'pt-fr',prompt:'Este não é o preço final do telemóvel porque ainda tem desconto.',solution:'Ce n’est pas le prix final du téléphone portable, car il bénéficie encore d’une réduction.'},
+  {direction:'pt-fr',prompt:'Comparando com aquele, este é melhor.',solution:'Si on compare avec celui-là, celui-ci est meilleur.'},
+  {direction:'pt-fr',prompt:'Tens uma caneta para escrever no ecrã?',solution:'As-tu un stylet pour écrire sur l’écran ?'},
+  {direction:'pt-fr',prompt:'Eles vão aumentar o preço das sobremesas do restaurante.',solution:'Ils vont augmenter le prix des desserts du restaurant.'},
+  {direction:'pt-fr',prompt:'Estes equipamentos são mais fáceis de usar do que esses.',solution:'Ces équipements sont plus faciles à utiliser que ceux-là.'}
+ ]
 }
 
 ,
