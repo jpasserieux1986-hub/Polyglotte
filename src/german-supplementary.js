@@ -1254,6 +1254,7 @@ export const germanSupplementaryLessons = [
    {number:3,text:'Der Verwandte (« le parent ») désigne un membre de la famille ; le pluriel est die Verwandten. Le mot die Familie désigne plutôt le noyau familial, tandis que Verwandte englobe la parenté.'},
    {number:4,text:'Außer (« sauf, excepté ») est suivi du datif : außer mir (« sauf moi »), außer ihm (« sauf lui »), außer meinem Vater (« sauf mon père »).'},
    {number:5,text:'Wenn peut signifier « quand, chaque fois que » ou « si ». Il introduit une proposition subordonnée dans laquelle le verbe conjugué se place à la fin : wenn du Geld brauchst.'}
+  ],
   exercises:[
    {direction:'de-fr',prompt:'Sie ändert sich nicht mehr.',solution:'Elle ne change plus.'},
    {direction:'de-fr',prompt:'Mein Onkel aus China verbringt immer seinen Urlaub in Europa.',solution:'Mon oncle de Chine passe toujours ses congés en Europe.'},
@@ -1288,14 +1289,13 @@ export const germanSupplementaryLessons = [
    {number:2,text:'Au datif pluriel, l’article défini devient den et le nom prend généralement -n : den anderen Freunden (« aux autres amis »).'},
    {number:3,text:'Stimmen signifie « être juste, être exact » ; employé seul, Stimmt! signifie « C’est vrai !, Exact ! ».'},
    {number:4,text:'Verkauft est le participe passé de verkaufen (« vendre »). Le verbe n’est pas à particule séparable.'},
-   {number:7,text:'Von (« de, par ») est toujours suivi du datif : von meiner Frau (« de ma femme »). Dans Aber ich habe den Wagen von meiner Frau verkauft, le complément indique à qui appartenait la voiture.'},
    {number:5,text:'Kriegen signifie « obtenir, recevoir » dans un registre courant : Sie hat ein neues Fahrrad gekriegt (« Elle a reçu un nouveau vélo »).'},
    {number:6,text:'Umweltfreundlich (« écologique, respectueux de l’environnement ») est formé de Umwelt (« environnement ») et freundlich (« amical »). Le comparatif se forme avec -er : umweltfreundlicher (« plus écologique »).'}
   ],
   exercises:[
    {direction:'de-fr',prompt:'Ich finde den neuen Kollegen sehr nett, er gefällt mir.',solution:'Je trouve le nouveau collègue très gentil, il me plaît.'},
    {direction:'de-fr',prompt:'Mir gefällt er auch, er gefällt allen.',solution:'Il me plaît aussi, il plaît à tout le monde.'},
-   {direction:'de-fr',prompt:'Wir haben unser Auto verkauft und ein Fahrrad gekauft.',solution:'Nous avons vendu notre voiture et acheté des vélos.'},
+   {direction:'de-fr',prompt:'Wir haben unser Auto verkauft und Fahrräder gekauft.',solution:'Nous avons vendu notre voiture et acheté des vélos.'},
    {direction:'de-fr',prompt:'Fahrräder sind umweltfreundlich, sie fahren ohne Benzin.',solution:'Les vélos sont écologiques, ils roulent sans essence.'},
    {direction:'de-fr',prompt:'Er hat von seinen Eltern zum Geburtstag einen Anzug gekriegt.',solution:'Pour son anniversaire, il a reçu un costume de ses parents.'},
    {direction:'fr-de',prompt:'Wo ist … Wagen? — … … ihn … .',translation:'Où est ta voiture ? — Je l’ai vendue.',solution:'Wo ist dein Wagen? — Ich habe ihn verkauft.'},
