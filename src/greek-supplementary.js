@@ -483,6 +483,7 @@ export const greekSupplementaryLessons = [
    {number:3,text:'Η τραπεζαρία signifie « la salle à manger ». Le nom est dérivé de το τραπέζι (« la table »).'},
    {number:4,text:'Που est un pronom relatif invariable (« qui, que »). Il ne faut pas le confondre avec πού, adverbe interrogatif (« où ? »), qui porte un accent.'},
    {number:5,text:'Καρέκλα signifie « chaise » ; καράφα « carafe » ; αλάτι « sel » ; πιπέρι « poivre » ; λάδι « huile » ; ξίδι « vinaigre ». Ces mots sont utiles pour décrire ce que l’on trouve sur une table.'}
+   {number:6,text:'Οκτώ et οχτώ signifient tous deux « huit ». La forme οχτώ illustre une simplification fréquente de groupes de consonnes dans la prononciation grecque.'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Αυτό το φέρι μποτ διαθέτει καλές καμπίνες.',solution:'Ce ferry dispose de belles cabines.'},
