@@ -887,7 +887,7 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-37',sourceLessonNumber:37,level:'A1',title:'L’olivier et la vigne',sourceTitle:'Ελαιώνας και αμπελώνας',subtitle:'Suivre le sentier jusqu’aux vignes et à la source',
-  sourcePages:{dialogue:[129,130,131,132],grammar:[129,130,131,132,133,134],exercises:[131,132,133,134]},
+  sourcePages:{dialogue:[129,130],grammar:[129,130,131,132,133,134],exercises:[131,132,133,134]},
   dialogue:[
    ['','Κάποια στιγμή το μονοπάτι βγάζει σ’ έναν αμπελώνα','Kápia stighmí to monopáti vgházi s’ énan ambelóna','À un certain moment, le sentier débouche dans une vigne'],
    ['','και από ’κει μπορεί κανείς να δει τη γαλάζια θάλασσα.','ke apó ’ki borí kanís na dhi ti galázia thálassa.','et de là, on peut voir la mer bleue.'],
@@ -920,7 +920,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-38',sourceLessonNumber:38,level:'A1',title:'Les animaux du village',sourceTitle:'Τα ζώα του χωριού',subtitle:'Observer les animaux autour des maisons',
-  sourcePages:{dialogue:[133,134,135,136],grammar:[133,134,135,136],exercises:[135,136]},
+  sourcePages:{dialogue:[133,134],grammar:[133,134,135,136],exercises:[135,136]},
   dialogue:[
    ['','Ήρθαμε!','Írthame!','Nous sommes arrivés !'],
    ['','Κότες και κατσίκες περνάνε ανάμεσα στα σπιτάκια και τα καλυβάκια.','Kótes ke katsíkes pernáne anámesa sta spitákia ke ta kalivákia.','Des poules et des chèvres passent entre les petites maisons et les petites cabanes.'],
