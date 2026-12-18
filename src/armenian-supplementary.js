@@ -283,8 +283,8 @@ export const armenianSupplementaryLessons = [
 ['','Կես ժամից, ժամը տասն անց կեսին։','Kés jamits, jame tdasn ants késin','Dans une demi-heure, à dix heures et demie.'],
 ['','Հուսով եմ, որ այսօր «ջուր չենք ծեծելու»։','Housov ém, vor aïsor djour tchéng tzétzélou','J’espère qu’aujourd’hui nous ne parlerons pas inutilement.']
 ],sourceNotes:[
-{number:1,text:'L’arménien possède trois séries de consonnes : sonores, intermédiaires et sourdes. Les consonnes intermédiaires se prononcent entre les deux autres séries.'},
-{number:2,text:'Պետք է signifie « il faut / doit ». Dans une phrase comme Մեր ժողովը պետք է սկսվի, il exprime l’obligation ou la nécessité.'},
+{number:1,text:'L’arménien possède trois séries de consonnes : sonores, intermédiaires et sourdes. La consonne intermédiaire տ (td), dans տաս (tdas, « dix »), se prononce entre դ (d) et թ (t).'},
+{number:2,text:'Dans պետք է (pbétdq é, « il faut / il est nécessaire »), le groupe initial pb note une consonne intermédiaire entre թ (t) et փ (p aspiré).'},
 {number:3,text:'Ջուր ծեծել (« battre de l’eau ») est une expression populaire qui signifie perdre son temps ou parler pour ne rien dire.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Քանի՞սն է ժամը։',solution:'Quelle heure est-il ?'},
