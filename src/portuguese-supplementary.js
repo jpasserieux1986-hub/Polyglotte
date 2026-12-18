@@ -1359,7 +1359,7 @@ exercises:[
 ,
 {
  id:'pt-les-42-revision',sourceLessonNumber:42,level:'A1',title:'Révision',sourceTitle:'Revisão',subtitle:'Liens de parenté, nombres cardinaux et ordinaux, subjonctif présent et impératif',
- sourcePages:{grammar:[175,176,177,178,179,180]},
+ sourcePages:{grammar:[175,176,177,178,179,180],exercises:[175]},
  dialogue:[],
  sourceNotes:[
   {number:1,text:'Le vocabulaire de la famille comprend notamment : o avô/a avó (« le grand-père/la grand-mère »), o pai/a mãe (« le père/la mère »), o filho/a filha (« le fils/la fille »), o irmão/a irmã (« le frère/la sœur »), o neto/a neta (« le petit-fils/la petite-fille »), o genro/a nora (« le gendre/la belle-fille »), o cunhado/a cunhada (« le beau-frère/la belle-sœur »), o tio/a tia (« l’oncle/la tante »), o sobrinho/a sobrinha (« le neveu/la nièce »), o primo/a prima (« le cousin/la cousine »).'},
