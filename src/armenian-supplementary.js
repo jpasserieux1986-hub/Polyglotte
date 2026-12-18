@@ -606,11 +606,13 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Տարվա այս եղանակին signifie « à cette saison de l’année ». եղանակ (« saison ») se décline ici au locatif.'},
 {number:2,text:'Տեղանոց qualifie une capacité : քանի տեղանոց սենյակ (« une chambre pour combien de personnes »).'},
 {number:3,text:'Ժամանակավորապես signifie « provisoirement ». Մինչև signifie « jusqu’à / en attendant que ».'},
-{number:4,text:'Le rez-de-chaussée est considéré comme le premier étage en Arménie ; le septième étage correspond donc à un niveau de plus qu’en France.'}
+{number:4,text:'Le rez-de-chaussée est considéré comme le premier étage en Arménie ; le septième étage correspond donc à un niveau de plus qu’en France.'},
+{number:5,text:'Ոչինչ (votchintch) est un pronom négatif signifiant « rien ». Dans la langue parlée, il peut aussi signifier « ça ne fait rien », « cela ne vous dérange pas ? » ou « ce n’est pas grave ».'},
+{number:6,text:'Ազատվի (azatdvi, « se libère ») est une forme passive de ազատել (azatdél, « libérer »). Le passif se forme en insérant վ (v) entre le radical et la désinence.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Վերցնենք ձեր իրերը և փորձենք բարձրանալ։',solution:'Prenons vos affaires et essayons de monter.'},
 {direction:'hy-fr',prompt:'Մենք դեռ երեք օր այստեղ ենք։',solution:'Nous sommes encore ici pour trois jours.'},
-{direction:'hy-fr',prompt:'Վերելակը չի աշխատում։',solution:'L’ascenseur ne fonctionne pas.'},
+{direction:'hy-fr',prompt:'Վերելակը աշխատո՞ւմ է։',solution:'L’ascenseur fonctionne-t-il ?'},
 {direction:'hy-fr',prompt:'Ես կնոջս հետ եմ։',solution:'Je suis avec mon épouse.'},
 {direction:'hy-fr',prompt:'Այս եղանակին ազատ սենյակներ շատ կան։',solution:'À cette saison, il y a beaucoup de chambres libres.'},
 
