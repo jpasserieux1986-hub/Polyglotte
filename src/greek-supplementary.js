@@ -160,7 +160,8 @@ export const greekSupplementaryLessons = [
    {number:2,text:'Αυτά est la forme neutre plurielle du pronom démonstratif αυτός, αυτή, αυτό (« celui-ci, celle-ci, ceci »). Placé devant l’article défini, il fonctionne comme adjectif démonstratif : αυτά τα νησιά (« ces îles »). Il s’accorde avec le nom ; il peut aussi s’employer seul comme pronom.'},
    {number:3,text:'Καλά signifie ici « bien ». C’est la forme neutre plurielle de l’adjectif καλός, καλή, καλό (« bon, beau »), employée adverbialement. Le grec moderne forme souvent des adverbes à partir du neutre pluriel de l’adjectif ; on trouve aussi γρήγορα (« vite »), issu de γρήγορος.'},
    {number:4,text:'Le grec n’emploie pas toujours un pronom sujet explicite : βλέπουμε signifie déjà « nous voyons ». Le pronom personnel peut être ajouté pour insister sur le sujet.'},
-   {number:5,text:'Πίσω από signifie « derrière ». Plusieurs adverbes de position ou de direction sont suivis d’une préposition qui introduit leur complément : από (« de, depuis »), με (« avec »), σε (« à, dans »). Exemples : μαζί με (« avec »), πέρα από (« au-delà de »).'}
+   {number:5,text:'Πίσω από signifie « derrière ». Plusieurs adverbes de position ou de direction sont suivis d’une préposition qui introduit leur complément : από (« de, depuis »), με (« avec »), σε (« à, dans »). Exemples : μαζί με (« avec »), πέρα από (« au-delà de »).'},
+   {number:6,text:'Πέρα exprime généralement l’idée d’« au-delà », dans l’espace comme dans le temps. Avec un repère, on trouve εκεί πέρα (« là-bas »), εδώ πέρα (« par ici ») et πιο πέρα (« plus loin », par rapport au locuteur).'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Ο φίλος μας μένει σε βουνό.',solution:'Notre ami habite à la montagne.'},
