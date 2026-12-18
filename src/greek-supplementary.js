@@ -764,16 +764,15 @@ export const greekSupplementaryLessons = [
    {number:2,text:'Κάλεσε est l’aoriste de καλώ (« appeler, inviter »). Il présente l’action comme un fait accompli.'},
    {number:3,text:'Το εξοχικό est une maison de campagne ou une résidence secondaire. Le mot vient de εξοχή (« campagne, région à l’extérieur de la ville »).'},
    {number:4,text:'Παντού signifie « partout ». C’est un adverbe de lieu.'},
-   {number:5,text:'Πλάι πλάι signifie « côte à côte ». Αναχώρηση signifie « départ » et est dérivé du verbe αναχωρώ (« partir »).'}
+   {number:5,text:'Πλάι πλάι signifie « côte à côte ». Αναχώρηση signifie « départ » et est dérivé du verbe αναχωρώ (« partir »).'},
+   {number:6,text:'Μέσα est un adverbe de lieu qui signifie « dedans, à l’intérieur ». Selon le contexte, on peut le traduire par « dans », « parmi », « en » ou par une locution comme « à l’intérieur de ».'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Καλώ αυτόν τον αριθμό τηλεφώνου αλλά κανείς δεν απαντά.',solution:'J’appelle ce numéro de téléphone, mais personne ne répond.'},
-   {direction:'el-fr',prompt:'Θα περάσουμε τρεις μέρες στο εξοχικό.',solution:'Nous passerons trois jours dans la maison de campagne.'},
+   {direction:'el-fr',prompt:'Θα περάσουμε τρεις μέρες στο εξοχικό στην Αίγινα.',solution:'Nous allons passer trois jours dans notre maison de campagne à Égine.'},
    {direction:'el-fr',prompt:'Είναι κανείς μέσα;',solution:'Y a-t-il quelqu’un à l’intérieur ?'},
-   {direction:'el-fr',prompt:'Όλα είναι πολύ εύκολα.',solution:'Tout est très facile.'},
-   {direction:'el-fr',prompt:'Δεν θα τους καλέσω πια.',solution:'Je ne les inviterai plus.'},
-   {direction:'fr-el',prompt:'Ποιος ξέρει το δρόμο της επιστροφής;',translation:'Qui connaît le chemin du retour ?',solution:'Ποιος ξέρει το δρόμο της επιστροφής;'},
-   {direction:'fr-el',prompt:'Θα αγοράσω ένα εισιτήριο με επιστροφή.',translation:'Je vais acheter un billet aller-retour.',solution:'Θα αγοράσω ένα εισιτήριο με επιστροφή.'}
+   {direction:'el-fr',prompt:'Όλα αυτά του φαίνονται πολύ εύκολα.',solution:'Tout cela lui paraît très facile.'},
+   {direction:'el-fr',prompt:'Δεν θα τους καλέσω πια.',solution:'Je ne les inviterai plus !'}
   ]
  },
  {
