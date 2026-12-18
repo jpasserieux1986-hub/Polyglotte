@@ -913,6 +913,7 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Չափազանցնել signifie « exagérer / abuser ». Չափազանցրեք est l’impératif poli négatif.'},
 {number:4,text:'Քաղաքավարության զոհ գնալ signifie littéralement « être victime de la politesse » : ici, boire les toasts par convenance.'},
 {number:5,text:'Կարծես signifie « on dirait que ». Զգալ signifie « sentir / se sentir ».'},
+{number:9,text:'L’impératif affirmatif et le prohibitif ont des formes distinctes. Par exemple : գնացե՛ք (« allez ! »), mais մի՛ գնաք (« n’allez pas ! ») ; կարդացե՛ք (« lisez ! »), mais մի՛ կարդաք (« ne lisez pas ! »).'},
 {number:6,text:'Մի թեթև signifie « légèrement ». Dans վնասել (« abîmer »), le complément direct désigne ce qui est endommagé ; le pronom possessif dans լյարդն (« le foie ») renvoie ici au corps de l’interlocuteur.'},
 {number:7,text:'Les participes arméniens peuvent être au présent, au passé ou au futur. Le manuel distingue notamment կարդացող (« qui lit / lisant »), կարդացած (« lu ») et կարդալիք (« qui doit être lu »).'},
 {number:8,text:'La deuxième personne du singulier peut avoir une valeur générale, proche du « on » français : կարծես (« on dirait ») s’emploie ainsi dans la langue courante.'}
@@ -1064,7 +1065,10 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Բարով եկաք est une formule d’accueil signifiant « bienvenue ». Բարով եկաք Երևան : « soyez le bienvenu à Erevan ».'},
 {number:2,text:'Ընդհանուր առմամբ signifie « dans l’ensemble ». Առմամբ est une forme instrumentale.'},
 {number:3,text:'Ըստ երևույթին signifie « apparemment ». Տևել signifie « durer ».'},
-{number:4,text:'Անհամբեր սպասել signifie « attendre avec impatience ». Դասախոսություն signifie « conférence / cours magistral ».'}
+{number:4,text:'Անհամբեր սպասել signifie « attendre avec impatience ». Դասախոսություն signifie « conférence / cours magistral ».'},
+{number:5,text:'L’infinitif peut se décliner comme un nom : son génitif sert notamment à exprimer le but ou la destination d’une action. Le manuel donne գտնվելու (« le fait de se trouver »), dont գտնվելուս signifie « de me trouver ».'},
+{number:6,text:'L’infinitif décliné peut recevoir un suffixe possessif : գտնվելուս (« de me trouver / mon séjour »). Cette construction permet de préciser la personne concernée.'},
+{number:7,text:'Les adjectifs arméniens sont invariables et précèdent le nom. Le comparatif se forme notamment avec ավելի (« plus ») : ավելի կարևոր (« plus important ») ; le superlatif peut se former avec ամենա- (« le plus »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ես նույնպես շատ ուրախ եմ։',solution:'Moi aussi, je suis très heureux.'},
 {direction:'hy-fr',prompt:'Ուսանողները անհամբեր սպասում են։',solution:'Les étudiants attendent avec impatience.'},
