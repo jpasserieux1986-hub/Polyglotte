@@ -1508,7 +1508,7 @@ exercises:[
 ,
 {
  id:'pt-les-48',sourceLessonNumber:48,level:'A1',title:'L’âge ne pardonne pas',sourceTitle:'A idade não perdoa',subtitle:'Parler de l’âge et des problèmes de santé',
- sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[205,207]},
+ sourcePages:{dialogue:[203,204,205,206],grammar:[204,205,206],exercises:[203,205,207]},
  dialogue:[
   ['','Sou um infeliz! Estou cheio de dores nas costas, nas pernas, no peito… Tenho dores de cabeça e estou a perder a memória…','','Je suis un malheureux ! J’ai mal au dos, aux jambes, à la poitrine… J’ai mal à la tête et je suis en train de perdre la mémoire…'],
   ['','Tudo isso é normal, é da idade… É tudo por causa da idade!','','Tout cela est normal, c’est l’âge… Tout est à cause de l’âge !'],
@@ -1533,6 +1533,11 @@ exercises:[
   {number:9,text:'Exagerado peut être adjectif ou nom : um exagerado désigne quelqu’un qui exagère. Queixoso, queixosa signifie « plaintif, qui se plaint souvent », donc « râleur ».'}
  ],
  exercises:[
+  {direction:'fr-pt',prompt:'… pessoas … a … da casa?',translation:'Combien de personnes ont consulté la description de la maison ?',solution:'Quantas pessoas consultaram a descrição da casa?'},
+  {direction:'fr-pt',prompt:'A … casa está … para o …?',translation:'Votre maison est-elle disponible pour le week-end ?',solution:'A vossa casa está disponível para o fim de semana?'},
+  {direction:'fr-pt',prompt:'… um e-mail de … da … .',translation:'J’ai reçu un e-mail de clients de Madère.',solution:'Recebi um e-mail de clientes da Madeira.'},
+  {direction:'fr-pt',prompt:'Temos de … a … da … dois dias … de … fim de semana reservado.',translation:'Nous devons payer la commission de la plateforme deux jours après chaque week-end réservé.',solution:'Temos de pagar a comissão da plataforma dois dias depois de cada fim de semana reservado.'},
+  {direction:'fr-pt',prompt:'A … é …, mas tem … .',translation:'La salle de bains est petite, mais elle a une baignoire.',solution:'A casa de banho é pequena, mas tem uma banheira.'},
   {direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont eu souvent mal à la tête.'},
   {direction:'pt-fr',prompt:'Quando fizeram 60 anos, começaram a ter dores nas pernas.',solution:'Quand ils ont eu 60 ans, ils ont commencé à avoir mal aux jambes.'},
   {direction:'pt-fr',prompt:'Eles estão cada vez mais queixosos.',solution:'Ils se plaignent de plus en plus.'},
