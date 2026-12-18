@@ -201,10 +201,10 @@ export default function App(){
   <div className="workspace">
    <aside className={'sidebar '+(mobileOpen?'open':'')}>
     <div className="side-heading"><span>VOTRE PARCOURS</span><span className="tiny-compass">✥</span></div>
-    <label htmlFor="language">Langue</label>
+    <label htmlFor="language">Langues</label>
     <select id="language" value={languageId} onChange={e=>changeLanguage(e.target.value)}>{languages.map(l=><option key={l.id} value={l.id}>{l.name}</option>)}</select>
     <div className="native-name">{language.native}</div>
-    <label htmlFor="lesson">Leçon</label>
+    <label htmlFor="lesson">Leçons</label>
     <select id="lesson" value={selectedLessonKey} onChange={e=>selectLessonOption(lessonOptions.find(option=>option.key===e.target.value))}>
      {lessonOptionGroups.map(group=><optgroup key={group.label} label={group.label}>{group.levels.map(level=>level.options.map(option=><option key={option.key} value={option.key}>{option.label}</option>))}</optgroup>)}
     </select>
