@@ -484,7 +484,18 @@ export const greekSupplementaryLessons = [
    {number:4,text:'Που est un pronom relatif invariable (« qui, que »). Il ne faut pas le confondre avec πού, adverbe interrogatif (« où ? »), qui porte un accent.'},
    {number:5,text:'Καρέκλα signifie « chaise » ; καράφα « carafe » ; αλάτι « sel » ; πιπέρι « poivre » ; λάδι « huile » ; ξίδι « vinaigre ». Ces mots sont utiles pour décrire ce que l’on trouve sur une table.'}
   ],
-  exercises:[]
+  exercises:[
+   {direction:'el-fr',prompt:'Αυτό το φέρι μποτ διαθέτει καλές καμπίνες.',solution:'Ce ferry dispose de belles cabines.'},
+   {direction:'el-fr',prompt:'Σ’ αρέσει η ελληνική κουζίνα;',solution:'Aimes-tu la cuisine grecque ?'},
+   {direction:'el-fr',prompt:'Ναι, αλλά η ιταλική μου αρέσει πιο πολύ.',solution:'Oui, mais j’aime davantage la cuisine italienne.'},
+   {direction:'el-fr',prompt:'Ξέρετε πού βρίσκεται η τραπεζαρία;',solution:'Savez-vous où se trouve la salle à manger ?'},
+   {direction:'el-fr',prompt:'Ποια εποχή θέλεις να πας στο χωριό;',solution:'À quelle saison veux-tu aller au village ?'},
+   {direction:'fr-el',prompt:'… βράδυ … … στο … .',translation:'Ce soir, nous irons au restaurant.',solution:'Το βράδυ θα πάμε στο εστιατόριο.'},
+   {direction:'fr-el',prompt:'… εστιατόριο … … σε λίγο.',translation:'Le restaurant va fermer bientôt.',solution:'Το εστιατόριο θα κλείσει σε λίγο.'},
+   {direction:'fr-el',prompt:'… … πληρώσει … …;',translation:'Qui paiera le dîner ?',solution:'Ποιος θα πληρώσει το δείπνο;'},
+   {direction:'fr-el',prompt:'… … φάμε …;',translation:'Que mangerons-nous aujourd’hui ?',solution:'Τι θα φάμε σήμερα;'},
+   {direction:'fr-el',prompt:'Το βουνό … από … .',translation:'La montagne se voit de loin.',solution:'Το βουνό φαίνεται από μακριά.'}
+  ]
  },
  {
   id:'el-les-26',sourceLessonNumber:26,level:'A1',title:'Quand ferme-t-il ?',sourceTitle:'Πότε κλείνει;',subtitle:'Entrer au self-service et prendre un plateau',
