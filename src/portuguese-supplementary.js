@@ -1183,7 +1183,7 @@ exercises:[
 ,
 {
  id:'pt-les-43',sourceLessonNumber:43,level:'A1',title:'Que signifie ce mot ?',sourceTitle:'O que significa esta palavra?',subtitle:'Demander le sens des mots et apprendre le vocabulaire',
- sourcePages:{dialogue:[183,184,185],grammar:[185],exercises:[185]},
+ sourcePages:{dialogue:[184,185],grammar:[185,186],exercises:[184,185,186]},
  dialogue:[
   ['','O que estás a fazer?','','Qu’est-ce que tu fais ?'],
   ['','Estou a tentar compreender este texto sobre o corpo humano em português.','','J’essaie de comprendre ce texte sur le corps humain en portugais.'],
@@ -1217,7 +1217,7 @@ exercises:[
 ,
 {
  id:'pt-les-44',sourceLessonNumber:44,level:'A1',title:'Qui est ce garçon ?',sourceTitle:'Quem é aquele rapaz?',subtitle:'Décrire une personne et exprimer son intérêt',
- sourcePages:{dialogue:[187,188,189],grammar:[189],exercises:[189]},
+ sourcePages:{dialogue:[187,188,189],grammar:[189,190],exercises:[189,190]},
  dialogue:[
   ['','Aquele rapaz é muito giro!','','Ce garçon est vraiment beau !'],
   ['','Qual rapaz?','','Quel garçon ?'],
