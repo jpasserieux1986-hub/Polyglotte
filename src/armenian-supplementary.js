@@ -417,7 +417,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'…։',translation:'Sur le trottoir d’en face.',solution:'Դիմացի մայթին։'},
 {direction:'fr-hy',prompt:'… եմ։',translation:'Je vous remercie.',solution:'Շնորհակալ եմ։'}
 ]},
-{id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[346]},dialogue:[
+{id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[345,346]},dialogue:[
 ['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
 ['','Հակոբի հետ նույն տան մեջ ապրում են նաև նրա ծնողները։','Hakopi hétd nouïn tdan métch apbroum én nayév nera tzenoghnére','Les parents de Hakop vivent aussi dans la même maison.'],
 ['','Պապիկը և տատիկը չեն աշխատում, նրանք թոշակառու են։','Pbabike yév tdatdike tchéng achkhatdoum, nerang tochakarrou én','Le grand-père et la grand-mère ne travaillent pas ; ils sont à la retraite.'],
@@ -429,6 +429,11 @@ export const armenianSupplementaryLessons = [
 {number:3,text:'Après un nombre, le nom peut rester au singulier en arménien. La traduction littérale conserve parfois cette forme.'},
 {number:4,text:'Թոշակառու signifie « retraité ». Ճարտարապետ signifie « architecte » et բժիշկուհի « médecin » au féminin.'}
 ],exercises:[
+{direction:'hy-fr',prompt:'Աղջիկները դպրոցական են։',solution:'Les filles sont écolières.'},
+{direction:'hy-fr',prompt:'Հակոբը ճարտարապետ է։',solution:'Hakop est architecte.'},
+{direction:'hy-fr',prompt:'Պապիկը և տատիկը թոշակառու են։',solution:'Le grand-père et la grand-mère sont à la retraite.'},
+{direction:'hy-fr',prompt:'Նրա ծնողներն ապրում են նույն տան մեջ։',solution:'Ses parents vivent dans la même maison.'},
+{direction:'hy-fr',prompt:'Նրանք ունեն երեք երեխա։',solution:'Ils ont trois enfants.'},
 {direction:'fr-hy',prompt:'… տղա և … աղջիկ։',translation:'Deux garçons et une fille.',solution:'Երկու տղա և մի աղջիկ։'},
 {direction:'fr-hy',prompt:'Նույն … են ապրում։',translation:'Ils habitent dans la même maison.',solution:'Նույն տան մեջ են ապրում։'},
 {direction:'fr-hy',prompt:'Նրանք չեն …։',translation:'Ils ne travaillent pas.',solution:'Նրանք չեն աշխատում։'},
