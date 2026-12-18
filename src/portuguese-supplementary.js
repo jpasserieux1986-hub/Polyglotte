@@ -1616,7 +1616,7 @@ exercises:[
   ['','O alojamento “Casa do Café” é baratíssimo.','','L’hébergement « Casa do Café » est vraiment très bon marché.'],
   ['','Mas só tem um quarto e este aqui tem dois quartos e duas casas de banho.','','Mais il n’a qu’une chambre et celui-ci a deux chambres et deux salles de bains.'],
   ['','Sim. Por isso acho que vale mais reservar esse, o “Vizinho do Museu”.','','Oui. C’est pourquoi je pense qu’il vaut mieux réserver celui-là, le « Vizinho do Museu ».'],
-  ['','Ótimo! Então vou reservar na plataforma.','','Super ! Alors, je vais réserver sur la plateforme.'],
+  ['','Ótimo! Então vou reservar na plataforma:','','Super ! Alors, je vais réserver sur la plateforme :'],
   ['','O “Vizinho do Museu” para dois adultos e três crianças, por duas noites.','','Le « Vizinho do Museu » pour deux adultes et trois enfants, pour deux nuits.']
  ],
  sourceNotes:[],exercises:[]
