@@ -1245,15 +1245,10 @@ exercises:[
  ],
  exercises:[
   {direction:'pt-fr',prompt:'Pergunto-me quem serão aqueles funcionários.',solution:'Je me demande qui peuvent bien être ces employés.'},
-  {direction:'pt-fr',prompt:'O nosso primo tem pelo moreno e cabelos castanhos.',solution:'Notre cousin a le teint mat et les cheveux châtains.'},
+  {direction:'pt-fr',prompt:'O nosso primo tem pele morena e cabelos castanhos.',solution:'Notre cousin a la peau mate et les cheveux châtains.'},
   {direction:'pt-fr',prompt:'Estou muito interessada nesse museu.',solution:'Je suis très intéressée par ce musée.'},
   {direction:'pt-fr',prompt:'Vais comprar um vestido verde?',solution:'Vas-tu acheter une robe verte ?'},
-  {direction:'pt-fr',prompt:'O rapaz que está à entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'},
-  {direction:'fr-pt',prompt:'O nosso primo … muito interessado nesse museu.',translation:'Notre cousin est très intéressé par ce musée.',solution:'O nosso primo está muito interessado nesse museu.'},
-  {direction:'fr-pt',prompt:'O rapaz … pelo moreno e cabelos castanhos.',translation:'Le garçon a le teint mat et les cheveux châtains.',solution:'O rapaz tem pelo moreno e cabelos castanhos.'},
-  {direction:'fr-pt',prompt:'Tu vais … um vestido verde?',translation:'Vas-tu acheter une robe verte ?',solution:'Tu vais comprar um vestido verde?'},
-  {direction:'fr-pt',prompt:'Aquele rapaz é muito … .',translation:'Ce garçon est vraiment beau.',solution:'Aquele rapaz é muito giro.'},
-  {direction:'fr-pt',prompt:'Estou … em saber quem ele é.',translation:'Je suis intéressée de savoir qui il est.',solution:'Estou interessada em saber quem ele é.'}
+  {direction:'pt-fr',prompt:'O rapaz que está na entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'}
  ]
 }
 
