@@ -989,14 +989,15 @@ export const greekSupplementaryLessons = [
 ,
  {
   id:'el-les-40',sourceLessonNumber:40,level:'A1',title:'À l’intérieur de la petite maison',sourceTitle:'Μέσα στο σπιτάκι',subtitle:'Décrire l’intérieur d’une maison de campagne',
-  sourcePages:{dialogue:[141,142,143,144],grammar:[141,142,143,144],exercises:[143,144]},
+  sourcePages:{dialogue:[141,142,143,144],grammar:[141,142,143,144],exercises:[143,144,145]},
   dialogue:[
    ['','Τα παιδιά ακολουθούν τον παππού και μπαίνουν στο σπίτι.','Ta pedhiá akolouthoún ton papoú ke bénoun sto spíti.','Les enfants suivent le grand-père et entrent dans la maison.'],
    ['','Επειδή έξω έχει πολύ φως, μέσα φαίνεται σκοτεινά.','Epidhí éxo échi polí fos, mésa fé nete skotiná.','Comme il y a beaucoup de lumière dehors, l’intérieur paraît sombre.'],
    ['','Για να πούμε την αλήθεια, τα παράθυρα είναι πολύ μικρά και πολύ λίγα.','Ya na poúme tin alíthia, ta paráthyra íne polí mikrá ke polí líga.','À vrai dire, les fenêtres sont très petites et très peu nombreuses.'],
-   ['','Μυρίζει όμορφα: είναι η μυρωδιά ξύλου στο τζάκι, του μελιού από τα λουλούδια και του κεριού.','Mirízi ómorfa: íne i myro dhiá xílou sto tzáki, tou melioú apó ta louloudhia ke tou kérioú.','Ça sent bon : c’est l’odeur du bois dans la cheminée, du miel des fleurs et de la cire.'],
-   ['','Βεβαίως δεν ανάβουν φωτιά το καλοκαίρι, αλλά η μυρωδιά έμεινε από τους μήνες τους κρύους.','Veveos dhen an ávoun fotiá to kalokéri, allá i myro dhiá émine apó tous mínes tous kríous.','Bien sûr, ils n’allument pas de feu en été, mais l’odeur est restée des mois froids.'],
-   ['','Μια εικόνα, κεντήματα, παλιές φωτογραφίες και μερικά βιβλία προσφέρουν μια γλυκιά θαλπωρή.','Mia ikóna, kendímata, paliés fotografías ke meriká vivlía prosfér oun mia ghlikiá thalporí.','Une icône, des broderies, de vieilles photos et quelques livres apportent une douce chaleur à la pièce.']
+   ['','Μυρίζει όμορφα: είναι η μυρωδιά ξύλου στο τζάκι, του μελιού από το πεύκο και του κεριού.','Mirízi ómorfa: íne i myro dhiá xílou sto tzáki, tou melioú apó to péfko ke tou kérioú.','Ça sent bon : c’est l’odeur du bois dans la cheminée, du miel de pin et de la cire.'],
+   ['','Βεβαίως δεν ανάβουν φωτιά το καλοκαίρι,','Veveos dhen an ávoun fotiá to kalokéri,','Bien sûr, ils n’allument pas de feu en été,'],
+   ['','αλλά η μυρωδιά έμεινε από τους μήνες τους κρύους.','allá i myro dhiá émine apó tous mínes tous kríous.','mais l’odeur est restée depuis les mois froids.'],
+   ['','Μια εικόνα, κεντήματα, παλιές φωτογραφίες και μερικά βιβλία προσφέρουν μια γλυκιά θαλπωρή στην κάμαρα.','Mia ikóna, kendímata, paliés fotografías ke meriká vivlía prosfér oun mia ghlikiá thalporí stin kámara.','Une icône, des broderies, de vieilles photos et quelques livres apportent une douce chaleur à la pièce.']
   ],
   sourceNotes:[
    {number:1,text:'Επειδή signifie « parce que ». Για να πούμε την αλήθεια est une expression qui signifie « à vrai dire, pour dire la vérité ».'},
@@ -1006,14 +1007,18 @@ export const greekSupplementaryLessons = [
    {number:5,text:'Η εικόνα signifie « l’image » ou « l’icône ». Le diminutif est εικονίτσα. Κέντημα signifie « broderie » ; φωτογραφία « photographie ».'},
    {number:6,text:'Προσφέρω signifie « offrir, apporter, proposer ». À la voix médio-passive, προσφέρομαι signifie « se proposer ».'},
    {number:7,text:'Γλυκός, γλυκιά, γλυκό signifie « doux » ou « sucré ». Au féminin, l’adjectif prend la terminaison -ιά : γλυκιά θαλπωρή (« une douce chaleur »).'},
-   {number:8,text:'Η καμάρα est un emprunt à l’italien et peut désigner une chambre ou une pièce ; ici, le texte emploie le mot au sens d’une pièce de la maison.'}
+   {number:8,text:'Η καμάρα est un emprunt à l’italien et peut désigner une chambre ou une pièce ; ici, le texte emploie le mot au sens d’une pièce de la maison.'},
+   {number:9,text:'Και signifie « et », mais peut aussi se traduire par « aussi » ou « également ». La répétition και… και… correspond à « à la fois… et… ».'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Οι φωνές των παιδιών ακούγονται από μακριά.',solution:'Les voix des enfants s’entendent de loin.'},
    {direction:'el-fr',prompt:'Το γαϊδουράκι ακολουθεί τον μπάρμπα-Στέφανο.',solution:'Le petit âne suit l’oncle Stéphanos.'},
    {direction:'el-fr',prompt:'Το καλοκαίρι νυχτώνει αργά.',solution:'En été, la nuit tombe tard.'},
-   {direction:'el-fr',prompt:'Κάνει κρύο τώρα, αλλά δεν θέλω να ανάψεις φωτιά.',solution:'Il fait froid maintenant, mais je ne veux pas que tu allumes un feu.'},
-   {direction:'el-fr',prompt:'Ανάβουμε το φως όταν σκοτεινιάζει.',solution:'Nous allumons la lumière quand il fait sombre.'}
+   {direction:'el-fr',prompt:'Κάνει κρύο τώρα, δεν θέλεις να ανάψεις φωτιά;',solution:'Il fait froid maintenant, tu ne veux pas allumer un feu ?'},
+   {direction:'el-fr',prompt:'Ανάβουμε το φως όταν σκοτεινιάζει.',solution:'Nous allumons la lumière quand il fait sombre.'},
+   {direction:'fr-el',prompt:'Είναι … στο σπίτι.',translation:'Il/elle est à l’intérieur de la maison.',solution:'Είναι μέσα στο σπίτι.'},
+   {direction:'fr-el',prompt:'Ο παππούς … να … το … .',translation:'Le grand-père veut allumer la cheminée.',solution:'Ο παππούς θέλει να ανάψει το τζάκι.'},
+   {direction:'fr-el',prompt:'Αλλά το τζάκι … … .',translation:'Mais la cheminée ne s’allume pas facilement.',solution:'Αλλά το τζάκι δεν ανάβει εύκολα.'}
   ]
  }
 
