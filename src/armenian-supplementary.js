@@ -369,7 +369,7 @@ export const armenianSupplementaryLessons = [
 ]}
 
 ,
-{id:'hy-les-17',sourceLessonNumber:17,level:'A1',title:'Autant tu connais de langues…',sourceTitle:'Քանի լեզու գիտես…',subtitle:'Parler des langues que l’on comprend et que l’on parle',sourcePages:{dialogue:[340,341],grammar:[340,341],exercises:[341]},dialogue:[
+{id:'hy-les-17',sourceLessonNumber:17,level:'A1',title:'Autant tu connais de langues…',sourceTitle:'Քանի լեզու գիտես…',subtitle:'Parler des langues que l’on comprend et que l’on parle',sourcePages:{dialogue:[340,341],grammar:[340,341],exercises:[341,342]},dialogue:[
 ['','Դուք հայերեն հասկանո՞ւմ եք։','Douq hayérén haskanoum éq','Comprenez-vous l’arménien ?'],
 ['','Մի քիչ հասկանում եմ, բայց խոսել չեմ կարող։','Mi qitch haskanoum ém, baïts khosél tchém karogh','Je le comprends un peu, mais je ne peux pas le parler.'],
 ['','Իսկ ֆրանսերեն և անգլերեն գիտե՞ք։','Isk fransérén yév anglérén gitdéq','Mais connaissez-vous le français et l’anglais ?'],
@@ -386,26 +386,35 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Իսկ անգլերեն գիտե՞ք։',solution:'Mais connaissez-vous l’anglais ?'},
 {direction:'hy-fr',prompt:'Խոսել չեմ կարող։',solution:'Je ne peux pas parler.'},
 {direction:'hy-fr',prompt:'Ֆրանսերեն հասկանո՞ւմ եք։',solution:'Comprenez-vous le français ?'},
-
+{direction:'fr-hy',prompt:'Դուք … հասկանում եք։',translation:'Comprenez-vous l’anglais ?',solution:'Դուք անգլերեն հասկանո՞ւմ եք։'},
+{direction:'fr-hy',prompt:'… չեմ կարող, հասկանում եմ։',translation:'Je ne peux pas le parler, je le comprends.',solution:'Խոսել չեմ կարող, հասկանում եմ։'},
+{direction:'fr-hy',prompt:'Ֆրանսերեն …՞։',translation:'Connaissez-vous le français ?',solution:'Ֆրանսերեն գիտե՞ք։'},
+{direction:'fr-hy',prompt:'Հուսով եմ, որ …։',translation:'J’espère que je parlerai aussi l’arménien.',solution:'Հուսով եմ, որ հայերեն էլ կխոսեմ։'},
+{direction:'fr-hy',prompt:'Ինչո՞ւ …։',translation:'Pourquoi pas.',solution:'Ինչո՞ւ չէ։'}
 ]},
-{id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343]},dialogue:[
+{id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343,344]},dialogue:[
 ['','Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։','Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste','Pardon, pouvez-vous me dire où se trouve la poste ?'],
 ['','Փոստն այս փողոցի ձախ անկյունի մեծ սև շենքն է։','Postn aïs poghotsi dzakh ankiouni métz sév chéngn é','La poste est le grand bâtiment noir à l’angle gauche de cette rue.'],
 ['','Իսկ դրամատո՞ւնը։','Isk dramatdoune','Et la banque ?'],
 ['','Դրամատունը գտնվում է դիմացի մայթին, հանրակառքի կանգառի կողքին։','Dramatdoune getdnevoum é dimatsi maïtin, hanrakarrqi kangarri koghqin','La banque se trouve sur le trottoir d’en face, près de l’arrêt de bus.'],
 ['','Շնորհակալ եմ։ Եթե կարելի է, ևս մի հարց՝ մետրոյի կայանն այստեղից շա՞տ հեռու է։','Chenorhakal ém. Yété karéli é, yévés mi harts: métdroyi kayann aïstéghits chatd hérrou é','Merci. Si c’est possible, encore une question : la station de métro est-elle très loin d’ici ?']
 ],sourceNotes:[
-{number:1,text:'Որտե՞ղ signifie « où ». Il s’emploie pour demander un lieu ou une position, et non un déplacement.'},
-{number:2,text:'Գտնվել նշանակում է « se trouver ». Գտնվում է signifie « se trouve ».'},
-{number:3,text:'Կողքին signifie « à côté de / près de ». Դիմացի մայթին signifie « sur le trottoir d’en face ».'},
-{number:4,text:'L’article défini se forme avec -ը ou -ն selon le contexte phonétique : փոստը, փոստն։'}
+{number:1,text:'Որտե՞ղ (vortdégh, « où ») s’emploie pour demander un lieu ou une position, et non un mouvement ou un déplacement.'},
+{number:2,text:'Դրամատուն (dramatdoun, « banque ») se dit aussi plus simplement բանկ (bank).'},
+{number:3,text:'L’article défini -ը (-e) s’ajoute aux noms terminés par une consonne ; -ն (-n) s’emploie après une voyelle : դրամատունը, մատանին.'},
+{number:4,text:'Հանրակառք (hanrakarrq, « autobus ») se dit aussi ավտոբուս (avtobus), comme en russe.'},
+{number:5,text:'Le signe de ponctuation բութ (՝) peut avoir la valeur des deux-points français lorsqu’il n’y a pas de guillemets.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Մետրոյի կայանը հեռու չէ։',solution:'La station de métro n’est pas loin.'},
 {direction:'hy-fr',prompt:'Դիմացի մայթին գտնվում է հանրակառքի կանգառը։',solution:'L’arrêt de bus se trouve sur le trottoir d’en face.'},
 {direction:'hy-fr',prompt:'Դրամատունը փողոցի անկյունի շենքն է։',solution:'La banque est le bâtiment à l’angle de la rue.'},
 {direction:'hy-fr',prompt:'Դիմացի մեծ սև շենքը։',solution:'Le grand bâtiment noir d’en face.'},
 {direction:'hy-fr',prompt:'Որտե՞ղ է գտնվում փոստը։',solution:'Où se trouve la poste ?'},
-
+{direction:'fr-hy',prompt:'Կարո՞ղ եք ինձ …։',translation:'Pouvez-vous me dire où ?',solution:'Կարո՞ղ եք ինձ ասել՝ որտեղ։'},
+{direction:'fr-hy',prompt:'Այս փողոցի … է։',translation:'C’est le grand bâtiment de cette rue.',solution:'Այս փողոցի մեծ շենքն է։'},
+{direction:'fr-hy',prompt:'Ներողություն, … է գտնվում փոստը։',translation:'Pardon, où se trouve la poste ?',solution:'Ներողություն, որտե՞ղ է գտնվում փոստը։'},
+{direction:'fr-hy',prompt:'…։',translation:'Sur le trottoir d’en face.',solution:'Դիմացի մայթին։'},
+{direction:'fr-hy',prompt:'… եմ։',translation:'Je vous remercie.',solution:'Շնորհակալ եմ։'}
 ]},
 {id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[346]},dialogue:[
 ['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
