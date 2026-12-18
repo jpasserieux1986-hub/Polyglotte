@@ -1216,10 +1216,10 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Ξέρω κάποιον που δουλεύει στο τμήμα αρχαιολογίας.',solution:'Je connais quelqu’un qui travaille au département d’archéologie.'},
    {direction:'el-fr',prompt:'Εγώ μένω τώρα στην Αθήνα.',solution:'Moi, j’habite maintenant à Athènes.'},
    {direction:'el-fr',prompt:'Πρέπει να πάρω καλούς βαθμούς.',solution:'Je dois obtenir de bonnes notes.'},
-   {direction:'fr-el',prompt:'Πρέπει να …, αλλά είναι δύσκολα.',translation:'Je dois étudier, c’est difficile.',solution:'Πρέπει να σπουδάσω, αλλά είναι δύσκολα.'},
+   {direction:'fr-el',prompt:'Πρέπει να … και … είναι δύσκολα.',translation:'Je dois étudier, c’est difficile.',solution:'Πρέπει να σπουδάσω και είναι δύσκολα.'},
    {direction:'fr-el',prompt:'Πότε … τη διατριβή σου;',translation:'Quand vas-tu terminer ta thèse ?',solution:'Πότε θα τελειώσεις τη διατριβή σου;'},
    {direction:'fr-el',prompt:'Καλά που … καλούς βαθμούς στις εξετάσεις.',translation:'C’est bien que tu aies eu de bonnes notes aux examens.',solution:'Καλά που πήρες καλούς βαθμούς στις εξετάσεις.'},
-   {direction:'fr-el',prompt:'Οι γονείς μου … στο τμήμα.',translation:'Mes parents travaillent dans le département.',solution:'Οι γονείς μου δουλεύουν στο τμήμα.'},
+   {direction:'fr-el',prompt:'Οι γονείς μου … σ’ αυτό το τμήμα.',translation:'Mes parents travaillent dans le département.',solution:'Οι γονείς μου δουλεύουν σ’ αυτό το τμήμα.'},
    {direction:'fr-el',prompt:'Ο παππούς … σ’ ένα παλιό σπίτι.',translation:'Le grand-père habite dans une ancienne maison.',solution:'Ο παππούς μένει σ’ ένα παλιό σπίτι.'}
   ]
  },
