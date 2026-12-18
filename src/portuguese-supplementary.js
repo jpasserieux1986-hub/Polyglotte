@@ -1510,11 +1510,16 @@ exercises:[
   {number:3,text:'Provavelmente est un adverbe signifiant « probablement ». Estar a precisar de + nom/infinitif exprime un besoin : estás a precisar de férias (« tu as besoin de vacances »).'}
  ],
  exercises:[
-  {direction:'fr-pt',prompt:'… eles … razão.',translation:'Ils ont peut-être raison.',solution:'Talvez eles tenham razão.'},
-  {direction:'fr-pt',prompt:'Não tens … de …?',translation:'Tu n’as pas envie de ne rien faire ?',solution:'Não tens vontade de fazer nada?'},
-  {direction:'fr-pt',prompt:'Então porque estás tão …?',translation:'Alors pourquoi es-tu aussi fatiguée ?',solution:'Então porque estás tão cansada?'},
-  {direction:'fr-pt',prompt:'… o fim de semana … para visitar …',translation:'Ils ont profité du long week-end pour visiter…',solution:'Aproveitaram o fim de semana prolongado para visitar…'},
-  {direction:'fr-pt',prompt:'A sua nova … é tudo … rotineira.',translation:'Sa nouvelle vie est tout sauf routinière.',solution:'A sua nova vida é tudo menos rotineira.'}
+  {direction:'pt-fr',prompt:'Acho o meu trabalho extremamente aborrecido.',solution:'Je trouve mon travail extrêmement ennuyeux.'},
+  {direction:'pt-fr',prompt:'Se queres descansar, muda de ares durante um fim de semana.',solution:'Si tu veux te reposer, change d’air pendant un week-end.'},
+  {direction:'pt-fr',prompt:'Ela mudou de emprego duas vezes nos últimos dois anos.',solution:'Elle a changé deux fois d’emploi au cours des deux dernières années.'},
+  {direction:'pt-fr',prompt:'Todos os dias regressamos a casa pelas 8 da noite.',solution:'Tous les jours, nous rentrons à la maison vers 20 heures.'},
+  {direction:'pt-fr',prompt:'Nós estamos mais ou menos contentes com o novo emprego.',solution:'Nous sommes plus ou moins contents de notre nouvel emploi.'},
+  {direction:'fr-pt',prompt:'Eles não podem … razão.',translation:'Ils ne peuvent pas avoir raison.',solution:'Eles não podem ter razão.'},
+  {direction:'fr-pt',prompt:'Tu não tens … de não fazer nada?',translation:'Tu n’as pas envie de ne rien faire ?',solution:'Tu não tens vontade de não fazer nada?'},
+  {direction:'fr-pt',prompt:'Agora porque estás tão …?',translation:'Alors pourquoi es-tu aussi fatiguée ?',solution:'Agora porque estás tão cansada?'},
+  {direction:'fr-pt',prompt:'Eles aproveitaram o fim de semana prolongado … visitar a campanha.',translation:'Ils ont profité du long week-end pour visiter la campagne.',solution:'Eles aproveitaram o fim de semana prolongado para visitar a campanha.'},
+  {direction:'fr-pt',prompt:'A sua nova vida é tudo … rotineira.',translation:'Sa nouvelle vie est tout sauf routinière.',solution:'A sua nova vida é tudo menos rotineira.'}
  ]
 }
 
