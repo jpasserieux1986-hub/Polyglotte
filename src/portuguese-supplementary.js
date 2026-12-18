@@ -1533,12 +1533,7 @@ exercises:[
   {number:9,text:'Exagerado peut être adjectif ou nom : um exagerado désigne quelqu’un qui exagère. Queixoso, queixosa signifie « plaintif, qui se plaint souvent », donc « râleur ».'}
  ],
  exercises:[
-  {direction:'fr-pt',prompt:'… pessoas … a … da casa?',translation:'Combien de personnes ont consulté la description de la maison ?',solution:'Quantas pessoas consultaram a descrição da casa?'},
-  {direction:'fr-pt',prompt:'A … casa está … para o …?',translation:'Votre maison est-elle disponible pour le week-end ?',solution:'A vossa casa está disponível para o fim de semana?'},
-  {direction:'fr-pt',prompt:'… um e-mail de … da … .',translation:'J’ai reçu un e-mail de clients de Madère.',solution:'Recebi um e-mail de clientes da Madeira.'},
-  {direction:'fr-pt',prompt:'Temos de … a … da … dois dias … de … fim de semana reservado.',translation:'Nous devons payer la commission de la plateforme deux jours après chaque week-end réservé.',solution:'Temos de pagar a comissão da plataforma dois dias depois de cada fim de semana reservado.'},
-  {direction:'fr-pt',prompt:'A … é …, mas tem … .',translation:'La salle de bains est petite, mais elle a une baignoire.',solution:'A casa de banho é pequena, mas tem uma banheira.'},
-  {direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont eu souvent mal à la tête.'},
+{direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont eu souvent mal à la tête.'},
   {direction:'pt-fr',prompt:'Quando fizeram 60 anos, começaram a ter dores nas pernas.',solution:'Quand ils ont eu 60 ans, ils ont commencé à avoir mal aux jambes.'},
   {direction:'pt-fr',prompt:'Eles estão cada vez mais queixosos.',solution:'Ils se plaignent de plus en plus.'},
   {direction:'pt-fr',prompt:'O teu tio tem perdido a memória pouco a pouco.',solution:'Ton oncle perd la mémoire peu à peu.'},
