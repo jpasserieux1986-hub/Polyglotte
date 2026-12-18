@@ -244,7 +244,7 @@ export const greekSupplementaryLessons = [
    ['','Ακούμε πολλές ξένες γλώσσες εδώ.','Akoúme pollés xénes glósses edhó.','On entend beaucoup de langues étrangères ici.'],
    ['','Δεν μου λες, πόσες γλώσσες μιλάς;','Dhen mou les, p óses glósses milás?','Dis-moi, combien de langues parles-tu ?'],
    ['','Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.','Tésseris: elliniká, galliká, angliká ke italiká.','Quatre : le grec, le français, l’anglais et l’italien.'],
-   ['','Αλήθεια, οι δύο ωραίες κοπέλες είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles sont italiennes, elles parlent italien.'],
+   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.'],
    ['','Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…','A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…','Ah ! Maintenant, je comprends pourquoi tu aimes les langues étrangères…']
   ],
   sourceNotes:[
@@ -260,7 +260,7 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Ο ξένος τουρίστας μιλάει ελληνικά.',solution:'Le touriste étranger parle grec.'},
    {direction:'el-fr',prompt:'Ποια μιλάει τρεις γλώσσες;',solution:'Qui parle trois langues ?'},
    {direction:'el-fr',prompt:'Αυτή η κοπέλα είναι Ιταλίδα.',solution:'Cette jeune fille est italienne.'},
-   {direction:'el-fr',prompt:'Καταλαβαίνεις ελληνικά αλλά δεν τα μιλάς καλά.',solution:'Tu comprends le grec, mais tu ne le parles pas bien.'},
+   {direction:'el-fr',prompt:'Καταλαβαίνω ελληνικά αλλά δεν τα μιλάω καλά.',solution:'Je comprends le grec, mais je ne le parle pas bien.'},
    {direction:'fr-el',prompt:'… αγγλικά;',translation:'Comprends-tu l’anglais ?',solution:'Καταλαβαίνεις αγγλικά;'},
    {direction:'fr-el',prompt:'… μαζί με … τουρίστες.',translation:'Je voyage avec des touristes grecs.',solution:'Ταξιδεύω μαζί με Έλληνες τουρίστες.'},
    {direction:'fr-el',prompt:'… στο μπαρ … καφέ;',translation:'On va au bar pour un café ?',solution:'Πάμε στο μπαρ για έναν καφέ;'},
