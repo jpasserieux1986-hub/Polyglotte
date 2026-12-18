@@ -1125,7 +1125,7 @@ export const armenianSupplementaryLessons = [
 ['','Իսկ անձնագիրդ պայուսակիդ մեջ չէ՞, ստուգի՛ր անմիջապես։','Isk andznagird payoushakid mej che? Stougir anmijapes.','Et ton passeport, il n’est pas dans ton sac ? Vérifie tout de suite !'],
 ['','Չես սխալվում, տոմսս իսկապես պայուսակիս մեջ է՝ անձնագրիս հետ միասին։','Ches skhalvoum, tomss iskapes payoushakis mej e, andznagris het miasin.','Tu ne te trompes pas, mon billet est bien dans mon sac avec mon passeport.'],
 ['','Ահա՛, կայարանում ենք, ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ ունենք։','Aha, kayaranoum enk', voch miayn chenk' oushatsel, ayl der k'san rope el ounenk'.','Voilà, nous sommes à la gare ; non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes devant nous.'],
-['','Կարող ենք նույնիսկ մի-մի բաժակ գարեջուր խմել դիմացի սրճարանում։','Karogh enk' nawet mi-mi bajak garejour khmel dimatsi srtjaranoum.','Nous pouvons même boire chacun un verre de bière au café d’en face !']
+['','Կարող ենք նույնիսկ մի-մի բաժակ գարեջուր խմել դիմացի սրճարանում։','Karogh enk' nuyneven mi-mi bajak garejour khmel dimatsi srtjaranoum.','Nous pouvons même boire chacun un verre de bière au café d’en face !']
 ],sourceNotes:[
 {number:1,text:'Ուշանալ signifie « être en retard ». Գնացքից ուշանալ signifie « manquer / être en retard pour le train ».'},
 {number:2,text:'Ձեր բախտից signifie « par chance / grâce à votre chance ». Երթևեկություն signifie « circulation ».'},
@@ -1146,13 +1146,13 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ձեր բախտից այսօր երթևեկությունը … է։',translation:'Par chance, aujourd’hui la circulation est fluide.',solution:'Ձեր բախտից այսօր երթևեկությունը թեթև է։'},
 {direction:'fr-hy',prompt:'… ճանապարհին …։',translation:'Nous sommes sur le chemin de la gare.',solution:'Կայարանի ճանապարհին ենք։'},
 {direction:'fr-hy',prompt:'Տոմսերը … եմ։',translation:'J’ai pris les billets.',solution:'Տոմսերը վերցրել եմ։'},
-{direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
+{direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ ունենք։'}
 ]},
 {id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440,441]},dialogue:[
 ['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','Chgitem inch kerakour patrastel aysor.','Je ne sais pas quel plat préparer aujourd’hui.'],
 ['','Շուշա՛ն, կարո՞ղ ես մի խորհուրդ տալ ինձ։','Shoushan, karogh es mi khorhourd tal indz?','Chouchan, peux-tu me donner un conseil ?'],
 ['','Ես խորհուրդ կտամ այս շոգին կերակուր չպատրաստել։','Yes khorhourd ktam ays shoghin kerakour chpatrastel.','Je te conseillerais de ne pas préparer de plat par cette chaleur.'],
-['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Het'evir im orinakin, yerekonery miayn mirg ker yev ktesnes, vor aveli kaytar ou yeritasard kzg as kez.','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
+['','Հետևիր իմ օրինակին՝ երեկոները միայն միրգ կեր և կտեսնես, որ ավելի կայտառ ու երիտասարդ կզգաս քեզ։','Het'evir im orinakin, yerekonery miayn mirg ker yev ktesnes, vor aveli kaytar ou yeritasard kzgas kez.','Suis mon exemple : le soir, ne mange que des fruits et tu verras que tu te sentiras plus vive et plus jeune.'],
 ['','Ա՜խ, եթե կարողանայի…','Akh, yete karogh anayi...','Ah, si seulement je le pouvais…'],
 ['','Բայց ինչպես ինքդ էլ գիտես, ամուսինս լավ ախորժակ ունի և առանց տաք ճաշի չի կշտանա։','Bayts inchpes inqd el gites, amusins lav akhorjak ouni yev arants tak chashi chi kstana.','Mais comme tu le sais toi-même, mon mari a bon appétit et ne sera pas satisfait sans repas chaud.'],
 ['','Լավ միտք ունեմ, ե՛կ Պետրոսին անակնկալի բերենք։','Lav mitk' ounem, yek Petrosin anaknkali berenk'.','J’ai une bonne idée, faisons une surprise à Pétros.'],
