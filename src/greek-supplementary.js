@@ -1307,14 +1307,16 @@ export const greekSupplementaryLessons = [
    {number:1,text:'Cette leçon présente une chanson traditionnelle consacrée à Barba-Giannis, un potier ambulant reconnaissable à ses cruches et à ses pots. Le texte complet de la chanson n’est pas reproduit ici ; le court extrait conserve le titre et le thème de la leçon.'},
    {number:2,text:'Η στάμνα désigne une cruche en terre cuite ; το σταμνάκι est son diminutif. Ο κανατάς est le potier ou le marchand de cruches.'},
    {number:3,text:'Να χαρείς est une forme de subjonctif aoriste de χαίρομαι (« se réjouir »). Χαίρε! est une formule de salutation (« salut ! »).'},
-   {number:4,text:'Φορείς est une forme de φορώ (« porter, avoir sur soi »). Le verbe suit généralement le modèle de la deuxième conjugaison.'}
+   {number:4,text:'Φορείς est une forme de φορώ (« porter, avoir sur soi »). Le verbe suit généralement le modèle de la deuxième conjugaison.'},
+   {number:5,text:'Τρώω (« manger ») a pour thème d’aoriste φάω. Le verbe peut avoir des sens propres ou figurés liés à l’idée de consommer, dévorer ou engloutir ; dans la chanson, le contexte joue sur cette image.'},
+   {number:6,text:'Μερακλής, μερακλού, μερακλίδικο désigne une personne passionnée, soigneuse et exigeante dans ce qu’elle fait, un connaisseur ou un perfectionniste. Le mot dérive de μεράκι, qui évoque l’entrain, l’énergie et le plaisir mis dans une activité.'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Αυτός ο υπάλληλος είναι τελειομανής στη δουλειά.',solution:'Cet employé est perfectionniste dans son travail.'},
+   {direction:'el-fr',prompt:'Αυτός ο υπάλληλος είναι μερακλής στη δουλειά.',solution:'Cet employé est perfectionniste dans son travail.'},
    {direction:'el-fr',prompt:'Χαίρομαι πολύ που σας συναντώ.',solution:'Je suis très heureux de vous rencontrer.'},
-   {direction:'el-fr',prompt:'Κυρίες και κύριοι, καλώς ήρθατε!',solution:'Mesdames et messieurs, bienvenue !'},
-   {direction:'el-fr',prompt:'Έχουμε μια πολύ ωραία ελληνική ταινία για τον…',solution:'Nous avons un très bon film grec sur…'},
-   {direction:'el-fr',prompt:'Έχω πολύ δουλειά αυτή τη στιγμή και πρέπει να φύγω νωρίτερα από το σπίτι.',solution:'J’ai beaucoup de travail en ce moment et je dois partir de la maison plus tôt.'},
+   {direction:'el-fr',prompt:'Κυρίες και κύριοι, καλώς ήρθατε!',solution:'Mesdames et messieurs, bonjour !'},
+   {direction:'el-fr',prompt:'Έχουμε ωραίο ελληνικό λάδι για τον μερακλή.',solution:'Nous avons de la bonne huile grecque pour le connaisseur.'},
+   {direction:'el-fr',prompt:'Έχω πολύ δουλειά αυτή τη στιγμή και, το πρωί, φεύγω νωρίτερα από το σπίτι.',solution:'J’ai beaucoup de travail en ce moment et, le matin, je quitte la maison plus tôt.'},
    {direction:'fr-el',prompt:'Κάποιος σε περιμένει … .',translation:'Quelqu’un t’attend dehors.',solution:'Κάποιος σε περιμένει έξω.'},
    {direction:'fr-el',prompt:'… ακούς τι σου λένε!',translation:'N’écoute pas ce qu’ils te disent !',solution:'Μην ακούς τι σου λένε!'},
    {direction:'fr-el',prompt:'Πρόσεχε, … μου!',translation:'Attention, ma petite dame !',solution:'Πρόσεχε, κυρά μου!'}
