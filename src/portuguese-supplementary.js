@@ -1207,10 +1207,15 @@ exercises:[
  ],
  exercises:[
   {direction:'pt-fr',prompt:'Como se diz “coração” em francês?',solution:'Comment dit-on « cœur » en français ?'},
-  {direction:'pt-fr',prompt:'Durante a semana vou memorizando o vocabulário do corpo humano.',solution:'Pendant la semaine, je mémorise peu à peu le vocabulaire du corps humain.'},
-  {direction:'pt-fr',prompt:'Encontrei esta imagem com legendas na internet.',solution:'J’ai trouvé cette image avec des légendes sur Internet.'},
+  {direction:'pt-fr',prompt:'Durante esta semana vou memorizando o vocabulário do corpo humano.',solution:'Pendant cette semaine, je mémorise progressivement le vocabulaire du corps humain.'},
+  {direction:'pt-fr',prompt:'Encontrei esta imagem com legendas na internet.',solution:'J’ai trouvé cette image légendée sur Internet.'},
   {direction:'pt-fr',prompt:'Qual é o significado de “mão”?',solution:'Quelle est la signification de « main » ?'},
-  {direction:'pt-fr',prompt:'Os teus textos têm muitas palavras difíceis.',solution:'Tes textes contiennent beaucoup de mots difficiles.'}
+  {direction:'pt-fr',prompt:'Os teus textos têm muitas palavras difíceis.',solution:'Tes textes contiennent beaucoup de mots difficiles.'},
+  {direction:'fr-pt',prompt:'Tens de … o dicionário em linha.',translation:'Tu dois consulter le dictionnaire en ligne.',solution:'Tens de consultar o dicionário em linha.'},
+  {direction:'fr-pt',prompt:'Eles … todas as linhas do texto italiano?',translation:'Ont-ils compris toutes les lignes du texte italien ?',solution:'Eles compreenderam todas as linhas do texto italiano?'},
+  {direction:'fr-pt',prompt:'Tu já … as imagens na parede do quarto?',translation:'As-tu déjà accroché les images au mur de la chambre ?',solution:'Tu já penduraste as imagens na parede do quarto?'},
+  {direction:'fr-pt',prompt:'Podes … esta imagem com as palavras das partes do corpo humano?',translation:'Peux-tu imprimer cette image avec les mots des parties du corps humain ?',solution:'Podes imprimir esta imagem com as palavras das partes do corpo humano?'},
+  {direction:'fr-pt',prompt:'Ele … este livro em chinês.',translation:'Il a traduit ce livre en chinois.',solution:'Ele traduziu este livro em chinês.'}
  ]
 }
 
@@ -1243,7 +1248,12 @@ exercises:[
   {direction:'pt-fr',prompt:'O nosso primo tem pelo moreno e cabelos castanhos.',solution:'Notre cousin a le teint mat et les cheveux châtains.'},
   {direction:'pt-fr',prompt:'Estou muito interessada nesse museu.',solution:'Je suis très intéressée par ce musée.'},
   {direction:'pt-fr',prompt:'Vais comprar um vestido verde?',solution:'Vas-tu acheter une robe verte ?'},
-  {direction:'pt-fr',prompt:'O rapaz que está à entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'}
+  {direction:'pt-fr',prompt:'O rapaz que está à entrada é muito giro.',solution:'Le garçon qui est à l’entrée est très beau.'},
+  {direction:'fr-pt',prompt:'O nosso primo … muito interessado nesse museu.',translation:'Notre cousin est très intéressé par ce musée.',solution:'O nosso primo está muito interessado nesse museu.'},
+  {direction:'fr-pt',prompt:'O rapaz … pelo moreno e cabelos castanhos.',translation:'Le garçon a le teint mat et les cheveux châtains.',solution:'O rapaz tem pelo moreno e cabelos castanhos.'},
+  {direction:'fr-pt',prompt:'Tu vais … um vestido verde?',translation:'Vas-tu acheter une robe verte ?',solution:'Tu vais comprar um vestido verde?'},
+  {direction:'fr-pt',prompt:'Aquele rapaz é muito … .',translation:'Ce garçon est vraiment beau.',solution:'Aquele rapaz é muito giro.'},
+  {direction:'fr-pt',prompt:'Estou … em saber quem ele é.',translation:'Je suis intéressée de savoir qui il est.',solution:'Estou interessada em saber quem ele é.'}
  ]
 }
 
