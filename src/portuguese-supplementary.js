@@ -1489,7 +1489,12 @@ exercises:[
   {direction:'pt-fr',prompt:'Quando fizeram 60 anos, começaram a ter dores nas pernas.',solution:'Quand ils ont eu 60 ans, ils ont commencé à avoir mal aux jambes.'},
   {direction:'pt-fr',prompt:'Eles estão cada vez mais queixosos.',solution:'Ils se plaignent de plus en plus.'},
   {direction:'pt-fr',prompt:'O teu tio tem perdido a memória pouco a pouco.',solution:'Ton oncle perd la mémoire peu à peu.'},
-  {direction:'pt-fr',prompt:'Ele dorme muito pouco por causa das insónias.',solution:'Il dort très peu à cause de ses insomnies.'}
+  {direction:'pt-fr',prompt:'Ele dorme muito pouco por causa das insónias.',solution:'Il dort très peu à cause de ses insomnies.'},
+  {direction:'fr-pt',prompt:'Que problema tens … … …?',translation:'Quel problème as-tu au bras droit ?',solution:'Que problema tens no braço direito?'},
+  {direction:'fr-pt',prompt:'Esses … têm muita … .',translation:'Ces retraités-là sont en très bonne santé.',solution:'Esses reformados têm muita saúde.'},
+  {direction:'fr-pt',prompt:'… … acabou o …, o meu filho … para o hotel.',translation:'Dès qu’il a terminé le travail, mon fils est allé à l’hôtel.',solution:'Logo que acabou o trabalho, o meu filho foi para o hotel.'},
+  {direction:'fr-pt',prompt:'Este … foi … ao professor … … … .',translation:'Ce cadeau a été offert au professeur le jour de son arrivée.',solution:'Este presente foi oferecido ao professor no dia da sua chegada.'},
+  {direction:'fr-pt',prompt:'Envia-me … … a … do centro comercial, … … …, por … .',translation:'Envoie-moi l’e-mail au sujet de la décoration du centre commercial, s’il te plaît, dès que possible.',solution:'Envia-me o e-mail sobre a decoração do centro comercial, logo que possível, por favor.'}
  ]
 },
 {
