@@ -852,25 +852,27 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-36',sourceLessonNumber:36,level:'A1',title:'Le sentier',sourceTitle:'Το μονοπάτι',subtitle:'Suivre un chemin de montagne et parler d’entraînement',
-  sourcePages:{dialogue:[127,128,129,130],grammar:[127,128,129,130],exercises:[129,130]},
+  sourcePages:{dialogue:[127,128],grammar:[127,128],exercises:[129,130]},
   dialogue:[
-   ['','Οι νέοι κατεβαίνουν από το λεωφορείο και παίρνουν τις βαλίτσες και τους σάκους τους.','I néi katevénoun apó to leoforío ke pérnoun tis valítses ke tous sákous tous.','Les jeunes descendent du bus et prennent leurs valises et leurs sacs.'],
-   ['','Από εδώ και πέρα, συνεχίζουν ακολουθώντας ένα ανηφορικό μονοπάτι ανάμεσα στον ελαιώνα.','Apó edhó ke péra, sinechízoun akolouthóntas éna aniforikó monopáti anámesa ston eleóna.','À partir d’ici, ils continuent en suivant un sentier en montée au milieu des oliviers.'],
+   ['','Οι νέοι κατεβαίνουν από το λεωφορείο και παίρνουν τις βαλίτσες και τους σάκους τους.','I néi katevénoun apó to leoforío ke pérnoun tis valítses ke tous sákous tous.','Les jeunes descendent du bus et prennent leurs valises et leurs sacs à dos.'],
+   ['','Από εδώ και πέρα, συνεχίζουν με τα πόδια','Apó edhó ke péra, sinechízoun me ta podhia','À partir d’ici, ils continuent à pied'],
+   ['','ακολουθώντας ένα ανηφορικό μονοπάτι ανάμεσα στον ελαιώνα.','akolouthóntas éna aniforikó monopáti anámesa ston eleóna.','en suivant un sentier en montée au milieu des oliviers.'],
    ['','Πού μας πηγαίνεις, βρε Νίκο;','Pú mas piyénis, vre Níko?','Où nous emmènes-tu, Nikos ?'],
    ['','Είναι ένας ωραίος περίπατος, δεν είναι;','Íne énas oréos perípatos, dhen íne?','C’est une belle promenade, n’est-ce pas ?'],
    ['','Καλή προπόνηση θες να πεις;','Kalí proponísi thes na pis?','Bel entraînement, tu veux dire ?'],
    ['','Σωστά! Εδώ στα βουνά θα ’χεις ευκαιρία να κάνεις προπόνηση.','Sostá! Edhó sta vouná tha ’chis efkería na kánis proponísi.','Exactement ! Ici, dans les montagnes, tu auras l’occasion de t’entraîner.']
   ],
   sourceNotes:[
-   {number:1,text:'Ο ελαιώνας signifie « l’oliveraie, le champ d’oliviers ». On rencontre aussi το ελαιόδεντρο (« l’olivier »), composé de ελιά (« olive ») et δέντρο (« arbre »).'},
-   {number:2,text:'Ανηφορικός signifie « en montée ». Μονοπάτι signifie « sentier » ; ανάμεσα σε signifie « entre, au milieu de ».'},
-   {number:3,text:'Πηγαίνω peut signifier « aller » mais aussi « conduire quelqu’un quelque part » dans certaines constructions : Πού μας πηγαίνεις; (« Où nous emmènes-tu ? »).'},
-   {number:4,text:'Περίπατος signifie « promenade » et προπόνηση « entraînement ». Ευκαιρία signifie « occasion, opportunité ».'},
-   {number:5,text:'Θα ’χεις est la forme familière contractée de θα έχεις (« tu auras »). Elle est courante à l’oral.'}
+   {number:1,text:'À la troisième personne du pluriel, la terminaison -ν peut apparaître ou être omise dans la langue orale : κατεβαίνουν / κατεβαίνε, ils descendent. Cette alternance se retrouve aussi dans certaines formes pronominales.'},
+   {number:2,text:'Ανάμεσα σε signifie « parmi, au milieu de, entre ». Dans ανάμεσα στον ελαιώνα, l’article masculin accusatif se contracte après σε : στον.'},
+   {number:3,text:'Ο ελαιώνας signifie « l’oliveraie ». Le mot désigne un terrain planté d’oliviers. On trouve aussi το ελαιόδεντρο (« l’olivier »), composé de ελιά (« olive ») et δέντρο (« arbre »).'},
+   {number:4,text:'Πηγαίνω (« aller ») peut aussi être transitif et signifier « emmener, conduire, accompagner » : Πού θα τον πηγαίνεις στο σπίτι του; (« Qui va le conduire chez lui ? »).'},
+   {number:5,text:'Θέλω (« vouloir ») possède des formes réduites à l’oral : θες pour θέλεις, θέμε pour θέλουμε, θέτε pour θέλετε et θένε pour θέλουν. La forme θες est particulièrement fréquente.'},
+   {number:6,text:'Θα, marqueur du futur, vient historiquement de θέλω να (« vouloir que »). Il conserve une nuance de volonté dans certaines expressions, par exemple Τι θα πει; (« Qu’est-ce que cela veut dire ? »).'}
   ],
   exercises:[
-   {direction:'el-fr',prompt:'Δεν μπορώ να μεταφέρω όλες τις βαλίτσες μου.',solution:'Je ne peux pas transporter toutes mes valises.'},
-   {direction:'el-fr',prompt:'Είναι από τους πρώτους δέκα γιατί κάνει προπόνηση κάθε μέρα.',solution:'Il est parmi les dix premiers parce qu’il s’entraîne tous les jours.'},
+   {direction:'el-fr',prompt:'Δεν μπορώ να κουβαλήσω όλες αυτές τις βαλίτσες.',solution:'Je ne peux pas transporter toutes ces valises.'},
+   {direction:'el-fr',prompt:'Είναι μέσα στους δέκα πρώτους γιατί κάνει προπόνηση κάθε μέρα.',solution:'Il est dans les dix premiers parce qu’il s’entraîne tous les jours.'},
    {direction:'el-fr',prompt:'Δεν πεινάω άλλο.',solution:'Je n’ai plus faim.'},
    {direction:'el-fr',prompt:'Στο σελφ σέρβις το αλάτι και το πιπέρι βρίσκονται στο τραπέζι.',solution:'Au self-service, le sel et le poivre sont sur la table.'},
    {direction:'el-fr',prompt:'Με την πρώτη ευκαιρία, θα έρθει να μας δει.',solution:'À la première occasion, il viendra nous voir.'},
