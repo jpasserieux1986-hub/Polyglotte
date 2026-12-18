@@ -680,7 +680,7 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-31',sourceLessonNumber:31,level:'A1',title:'Le petit-déjeuner',sourceTitle:'Το πρωινό',subtitle:'Commander un petit-déjeuner au bar',
-  sourcePages:{dialogue:[105,106,107,108],grammar:[105,106,107,108],exercises:[107,108]},
+  sourcePages:{dialogue:[105,106],grammar:[105,106,107,108],exercises:[107,108]},
   dialogue:[
    ['','Ο Νίκος μπαίνει στο μπαρ και κάθεται σ’ ένα τραπέζι.','O Níkos béni sto bar ke kátheta i se éna trapézi.','Nikos entre au bar et s’assied à une table.'],
    ['','Ο σερβιτόρος λέει:','O servitóros léi:','Le serveur dit :'],
@@ -707,11 +707,11 @@ export const greekSupplementaryLessons = [
    {direction:'el-fr',prompt:'Φέρτε μου έναν καφέ με λίγο γάλα.',solution:'Apportez-moi un café avec un peu de lait.'},
    {direction:'el-fr',prompt:'Έχετε χυμό πορτοκάλι; — Βεβαίως, εδώ είναι.',solution:'Avez-vous du jus d’orange ? — Bien sûr, le voici.'},
    {direction:'el-fr',prompt:'Σήμερα το πρωί φεύγω νωρίς.',solution:'Ce matin, je pars tôt.'},
-   {direction:'fr-el',prompt:'Κάθε πρωί … … αργά.',translation:'Chaque matin, je me réveille tard.',solution:'Κάθε πρωί ξυπνάω αργά.'},
-   {direction:'fr-el',prompt:'Το πρωί … το … μου … .',translation:'Le matin, je prends mon petit-déjeuner à la hâte.',solution:'Το πρωί τρώω το πρωινό μου γρήγορα.'},
    {direction:'fr-el',prompt:'Ποια … σ’ αρέσει πιο πολύ;',translation:'Quelle confiture préfères-tu ?',solution:'Ποια μαρμελάδα σ’ αρέσει πιο πολύ;'},
    {direction:'fr-el',prompt:'Δεν υπάρχει … στη … .',translation:'Il n’y a pas d’atmosphère sur la lune.',solution:'Δεν υπάρχει ατμόσφαιρα στη σελήνη.'},
-   {direction:'fr-el',prompt:'Μήπως θέλεις … με …;',translation:'Peut-être veux-tu une biscotte avec du beurre ?',solution:'Μήπως θέλεις φρυγανιά με βούτυρο;'}
+   {direction:'fr-el',prompt:'Μήπως θέλεις … φρυγανιά με …;',translation:'Peut-être veux-tu une biscotte avec du beurre ?',solution:'Μήπως θέλεις καμιά φρυγανιά με βούτυρο;'},
+   {direction:'fr-el',prompt:'Κάθε πρωί … αργά.',translation:'Chaque matin, je me réveille tard.',solution:'Κάθε πρωί ξυπνάω αργά.'},
+   {direction:'fr-el',prompt:'Το πρωί … το … μου στα … .',translation:'Le matin, je prends mon petit-déjeuner à la hâte.',solution:'Το πρωί τρώω το πρωινό μου στα γρήγορα.'}
   ]
  }
 
