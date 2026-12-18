@@ -1225,45 +1225,40 @@ export const greekSupplementaryLessons = [
  },
  {
   id:'el-les-46',sourceLessonNumber:46,level:'A1',title:'Les étudiants et les réseaux sociaux',sourceTitle:'Οι φοιτητές και τα κοινωνικά δίκτυα',subtitle:'Parler des études à l’étranger et de la colocation',
-  sourcePages:{dialogue:[169,170,171,172],grammar:[169,170,171,172],exercises:[171,172]},
+  sourcePages:{dialogue:[169,170,171,172],grammar:[169,170,171,172],exercises:[171,172,173]},
   dialogue:[
-   ['','Ο Νίκος σπουδάζει Νομικά στην Αθήνα αλλά του χρόνου θα σπουδάσει στο εξωτερικό.','O Níkos spoudházi Nomiká stin Athína allá tou chrónou tha spoudhásei sto exoterikó.','Nikos étudie le droit à Athènes, mais l’année prochaine il étudiera à l’étranger.',
-   {direction:'el-fr',prompt:'Ένας χρόνος περνάει τόσο γρήγορα.',solution:'Une année passe si vite.'},
-   {direction:'el-fr',prompt:'Μοιραζόμαστε το ίδιο διαμέρισμα.',solution:'Nous partageons le même appartement.'},
-   {direction:'el-fr',prompt:'Δηλαδή, μένετε μαζί;',solution:'C’est-à-dire, vous habitez ensemble ?'},
-   {direction:'el-fr',prompt:'Πόσος χρόνος μας μένει;',solution:'Combien de temps nous reste-t-il ?'},
-   {direction:'el-fr',prompt:'Μου αρέσουν τα νομικά.',solution:'J’aime les études de droit.'}
- ],
+   ['','Ο Νίκος σπουδάζει Νομικά στην Αθήνα αλλά του χρόνου θα σπουδάσει στο εξωτερικό.','O Níkos spoudházi Nomiká stin Athína allá tou chrónou tha spoudhásei sto exoterikó.','Nikos étudie le droit à Athènes, mais l’année prochaine il étudiera à l’étranger.'],
    ['','Συμμετέχει στο πρόγραμμα ανταλλαγής φοιτητών Εράσμους και θα πάει στη Λυών.','Simmetéchi sto prógramma andallaghís fititón Érasmous ke tha pái sti Lión.','Il participe au programme d’échange Erasmus et ira à Lyon.'],
    ['','Εκεί θα συγκατοικήσει με τον ξάδελφό του, που σπουδάζει ήδη στη Λυών εδώ και δύο χρόνια.','Ekí tha singatik ísi me ton xádhel fó tou, pou spoudházi ídhi sti Lión edhó ke dhío chrónia.','Là, il habitera en colocation avec son cousin, qui étudie déjà à Lyon depuis deux ans.'],
    ['','Αφού δεν έχουν πολλά λεφτά, μερικοί φοιτητές μοιράζονται ένα διαμέρισμα κατά τη διάρκεια των σπουδών τους.','Afoú dhen échoun pollá leftá, merikí fitités mirázonde éna dhiamérisma katá ti dhiárkia ton spoudhón tous.','Puisqu’ils n’ont pas beaucoup d’argent, certains étudiants partagent un appartement pendant leurs études.'],
    ['','Έτσι λοιπόν, ο καθένας έχει το δικό του δωμάτιο, αλλά η κουζίνα και το μπάνιο είναι κοινά.','Étsi lipón, o kathénas échi to dhikó tou dhomátio, allá i kouzína ke to bánio íne kiná.','Ainsi, chacun a sa propre chambre, mais la cuisine et la salle de bains sont communes.'],
-   ['','Ευτυχώς, ο ξάδελφος έχει πρόσβαση στο διαδίκτυο','Eftichós, o xádhelfos échi prós vasi sto dhiadh íktio','Heureusement, le cousin a accès à Internet'],
+   ['','Ευτυχώς ο ξάδελφος έχει πρόσβαση στο διαδίκτυο...','Eftichós o xádhelfos échi prós vasi sto dhiadh íktio...','Heureusement, le cousin a accès à Internet…'],
    ['','και δημοσιεύει στο Facebook φωτογραφίες από το διαμέρισμα, από τους φίλους του και από τη φοιτητική του ζωή.','ke dhimosiévi sto Facebook fotografías apó to dhiamérisma, apó tous fí lous tou ke apó ti fititikí tou zoí.','et publie sur Facebook des photos de l’appartement, de ses amis et de sa vie d’étudiant.'],
    ['','Πώς θα μπορούσαν άραγε να ζήσουν οι σημερινοί φοιτητές χωρίς Ίντερνετ;','Pós tha boroúsan árage na zísoun i simerini fitités chorís Ínternet?','Comment les étudiants d’aujourd’hui pourraient-ils vivre sans Internet ?']
   ],
   sourceNotes:[
-   {number:1,text:'Τα Νομικά désigne les études de droit. Το νομικό προέρχεται από l’adjectif νομικός (« juridique ») employé au neutre pluriel pour désigner la matière.'},
-   {number:2,text:'Του χρόνου signifie « l’année prochaine » ; πέρυσι signifie « l’année dernière ». Χρόνος signifie « temps » ou « année ».'},
-   {number:3,text:'Συγκατοικώ signifie « habiter avec quelqu’un, vivre en colocation ». Le mot est composé de συν- (« avec ») et κατοικώ (« habiter »).'},
+   {number:1,text:'Τα Νομικά désigne les études de droit. Το νομικό προέρχεται de l’adjectif νομικός, lui-même dérivé de το νόμος (« la loi »).'},
+   {number:2,text:'Ο χρόνος signifie à la fois « le temps » et « l’année ». Au sens d’année, le pluriel courant est τα χρόνια ; le masculin pluriel οι χρόνοι s’emploie surtout dans des contextes plus formels.'},
+   {number:3,text:'Συγκατοικώ signifie « habiter avec quelqu’un, vivre en colocation ». Le mot est composé de συν- (« avec ») et κατοικώ (« habiter ») ; le ν s’assimile à la consonne qui suit.'},
    {number:4,text:'Κατά τη διάρκεια signifie « pendant, au cours de ». Διάρκεια signifie « durée ».'},
    {number:5,text:'Ο καθένας signifie « chacun ». Το δικό του (« le sien, son propre ») est un adjectif possessif renforcé ; δικός, δική, δικό s’accorde avec le nom possédé.'},
-   {number:6,text:'Πρόσβαση signifie « accès » ; το διαδίκτυο signifie « Internet ». Δημοσιεύω signifie « publier ».'},
+   {number:6,text:'Το διαδίκτυο signifie « Internet ». Le mot est formé de διά- (« à travers ») et δίκτυο (« réseau ») ; il s’agit d’un calque grec de l’anglais inter-net.'},
    {number:7,text:'Θα μπορούσαν est une forme de θα + imparfait de μπορώ, utilisée ici pour exprimer une possibilité hypothétique (« pourraient »).'},
-   {number:8,text:'Σημερινοί, σημερινές, σημερινά signifie « d’aujourd’hui, actuels ». Χωρίς signifie « sans » et est suivi de l’accusatif.'}
+   {number:8,text:'Σημερινοί, σημερινές, σημερινά signifie « d’aujourd’hui, actuels ». Χωρίς signifie « sans » et est suivi de l’accusatif.'},
+   {number:9,text:'Le manuel rappelle l’histoire de la diglossie grecque : la katharévousa (langue savante et archaïsante) a coexisté avec la dimotikí (langue populaire et vivante). Le grec moderne standard s’est développé à partir de la langue démotique.'}
   ],
   exercises:[
    {direction:'el-fr',prompt:'Μοιράζονται ένα δωμάτιο στη φοιτητική εστία.',solution:'Ils partagent une chambre dans la résidence universitaire.'},
    {direction:'el-fr',prompt:'Ένας χρόνος διαρκεί δώδεκα μήνες.',solution:'Une année dure douze mois.'},
-   {direction:'el-fr',prompt:'Παρακαλώ, να μας συστήσετε μέσα σε δύο μέρες.',solution:'S’il vous plaît, présentez-nous dans deux jours.'},
+   {direction:'el-fr',prompt:'Παρακαλώ, να μας απαντήσετε μέσα σε δύο μέρες.',solution:'S’il vous plaît, veuillez nous répondre dans les deux jours.'},
    {direction:'el-fr',prompt:'Σήμερα το βράδυ η νύχτα είναι σκοτεινή, χωρίς άστρα.',solution:'Ce soir, la nuit est sombre, sans étoiles.'},
-   {direction:'el-fr',prompt:'Κάθε χρόνο δημοσιεύει μερικά βιβλία.',solution:'Chaque année, il publie quelques livres.'}
+   {direction:'el-fr',prompt:'Κάθε χρόνο δημοσιεύει μερικά βιβλία.',solution:'Chaque année, il publie quelques livres.'},
+   {direction:'fr-el',prompt:'Πέρασε … … .',translation:'Un an est déjà passé.',solution:'Πέρασε ένας χρόνος.'},
+   {direction:'fr-el',prompt:'Μοιραζόμαστε … … … .',translation:'Nous partageons le même appartement.',solution:'Μοιραζόμαστε το ίδιο διαμέρισμα.'},
+   {direction:'fr-el',prompt:'Δηλαδή, … …;',translation:'C’est-à-dire, vous habitez ensemble ?',solution:'Δηλαδή, μένετε μαζί;'}
   ]
- }
-
-,
- {
-  id:'el-les-47',sourceLessonNumber:47,level:'A1',title:'Les nouvelles',sourceTitle:'Τα νέα',subtitle:'Parler de ses études, de ses projets et de la situation économique',
+ },
+ id:'el-les-47',sourceLessonNumber:47,level:'A1',title:'Les nouvelles',sourceTitle:'Τα νέα',subtitle:'Parler de ses études, de ses projets et de la situation économique',
   sourcePages:{dialogue:[173,174,175,176],grammar:[173,174,175,176],exercises:[175,176]},
   dialogue:[
    ['','Για πες μου για σένα! Τα νέα σου;','Ya pes mou ya séna! Ta néa sou?','Dis-moi donc, et toi, quelles nouvelles ?'],
