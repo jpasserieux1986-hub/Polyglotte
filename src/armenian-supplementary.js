@@ -1188,8 +1188,8 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Պետրոսը լավ … ունի։',translation:'Pétros a bon appétit.',solution:'Պետրոսը լավ ախորժակ ունի։'}
 ]},
 {id:'hy-les-52',sourceLessonNumber:52,level:'A1',title:'Quelle date sommes-nous aujourd’hui ?',sourceTitle:'Այսօր ամսի քանի՞սն է',subtitle:'Demander la date et compter les jours avant le salaire',sourcePages:{dialogue:[441],grammar:[441],exercises:[]},dialogue:[
-['','Այսօր ամսի քսանն է։','','Aujourd’hui, nous sommes le vingt du mois.'],
-['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','','Alors, il nous reste encore dix jours avant de toucher le salaire…']
+['','Այսօր ամսի քսանն է։','Aïsor amsi qsann é','Aujourd’hui, nous sommes le vingt du mois.'],
+['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','Ourem(n) mintchev achkhatavardz stanalé, der tdass or ounénq','Alors, il nous reste encore dix jours avant de toucher le salaire…']
 ],sourceNotes:[
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
 {number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'},
