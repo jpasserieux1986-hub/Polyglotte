@@ -1147,7 +1147,7 @@ exercises:[
 ,
 {
  id:'pt-les-40',sourceLessonNumber:40,level:'A1',title:'Leur gendre est très optimiste',sourceTitle:'O genro deles é muito otimista',subtitle:'Parler de la famille et de la situation professionnelle',
- sourcePages:{dialogue:[167,168,169],grammar:[168,169,170],exercises:[169,170]},
+ sourcePages:{dialogue:[167,168,169],grammar:[168,169,170],exercises:[167,169,170]},
  dialogue:[
   ['','O Sr. Antunes, há tanto tempo que não o via!','','Monsieur Antunes, cela fait si longtemps que je ne vous avais pas vu !'],
   ['','Pois é? Sr. Fonseca e D. Fernanda, há muito tempo. Como estão os vossos filhos e netos?','','En effet ! Monsieur Fonseca et madame Fernanda, cela fait longtemps. Comment vont vos enfants et petits-enfants ?'],
@@ -1176,7 +1176,12 @@ exercises:[
   {direction:'pt-fr',prompt:'A família dos Rodrigues é maior do que a nossa.',solution:'La famille des Rodrigues est plus grande que la nôtre.'},
   {direction:'pt-fr',prompt:'Há tanto tempo que não o via!',solution:'Cela fait si longtemps que je ne vous ai pas vu !'},
   {direction:'pt-fr',prompt:'Pois é, o meu genro é muito otimista.',solution:'C’est vrai, mon gendre est très optimiste.'},
-  {direction:'pt-fr',prompt:'O que é que o teu cunhado faz?',solution:'Que fait ton beau-frère ?'}
+  {direction:'pt-fr',prompt:'O que é que o teu cunhado faz?',solution:'Que fait ton beau-frère ?'},
+  {direction:'fr-pt',prompt:'Quero … a … de Belém e esses … .',translation:'Je veux visiter la tour de Belém et ces musées.',solution:'Quero visitar a Torre de Belém e esses museus.'},
+  {direction:'fr-pt',prompt:'Esse … não é … típico … o … .',translation:'Ce transport n’est pas aussi typique que le tramway.',solution:'Esse transporte não é tão típico como o elétrico.'},
+  {direction:'fr-pt',prompt:'Porquê é que os … … tanto de …?',translation:'Pourquoi les touristes aiment-ils tant Lisbonne ?',solution:'Porque é que os turistas gostam tanto de Lisboa?'},
+  {direction:'fr-pt',prompt:'… tem … … do que Lisboa.',translation:'Il y a plus d’étrangers à Londres qu’à Lisbonne.',solution:'Londres tem mais estrangeiros do que Lisboa.'},
+  {direction:'fr-pt',prompt:'Aqueles … foram muito … … .',translation:'Ces Chinois ont été très sympathiques avec vous.',solution:'Aqueles chineses foram muito simpáticos convosco.'}
  ]
 }
 
