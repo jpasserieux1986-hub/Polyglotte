@@ -1135,7 +1135,8 @@ export const armenianSupplementaryLessons = [
 {number:5,text:'À partir de cette leçon, le manuel ne donne plus la prononciation figurée des dialogues et des exercices à trous ; elle est réservée aux mots nouveaux. Le mot-à-mot est désormais intégré au texte arménien.'},
 {number:6,text:'Le complément d’objet direct inanimé se met au cas direct. Lorsqu’il s’agit d’une personne déterminée ou d’un animal personnifié, le complément se met généralement au datif.'},
 {number:7,text:'Les compléments circonstanciels de lieu peuvent être au cas direct, au datif, à l’ablatif, à l’instrumental ou au locatif selon le sens exprimé.'},
-{number:8,text:'Մոտս (« près de moi / sur moi ») est une tournure très courante pour exprimer ce que l’on a avec soi : Ինձ մոտ միայն իմ տոմսն է (« je n’ai que mon billet sur moi »).'}],exercises:[
+{number:8,text:'Մոտս (« près de moi / sur moi ») est une tournure très courante pour exprimer ce que l’on a avec soi : Ինձ մոտ միայն իմ տոմսն է (« je n’ai que mon billet sur moi »).'},
+{number:9,text:'Le dialogue indique vingt minutes d’attente. Le corrigé imprimé de l’exercice à trous indique trente minutes : il s’agit d’une incohérence du manuel ; l’exercice est harmonisé avec le dialogue.'}],exercises:[
 {direction:'hy-fr',prompt:'Կարող ենք դիմացի սրճարանում գարեջուր խմել։',solution:'Nous pouvons boire de la bière au café d’en face.'},
 {direction:'hy-fr',prompt:'Անձնագիրս և տոմսս պայուսակիս մեջ են։',solution:'Mon passeport et mon billet sont dans mon sac.'},
 {direction:'hy-fr',prompt:'Ինձ մոտ միայն քո տոմսն է։',solution:'Sur moi, je n’ai que ton billet.'},
@@ -1145,7 +1146,7 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ձեր բախտից այսօր երթևեկությունը … է։',translation:'Par chance, aujourd’hui la circulation est fluide.',solution:'Ձեր բախտից այսօր երթևեկությունը թեթև է։'},
 {direction:'fr-hy',prompt:'… ճանապարհին …։',translation:'Nous sommes sur le chemin de la gare.',solution:'Կայարանի ճանապարհին ենք։'},
 {direction:'fr-hy',prompt:'Տոմսերը … եմ։',translation:'J’ai pris les billets.',solution:'Տոմսերը վերցրել եմ։'},
-{direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore trente minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
+{direction:'fr-hy',prompt:'Ոչ միայն չենք ուշացել, այլ դեռ քսան րոպե էլ …։',translation:'Non seulement nous ne sommes pas en retard, mais nous avons encore vingt minutes.',solution:'Ոչ միայն չենք ուշացել, այլ դեռ երեսուն րոպե էլ ունենք։'}
 ]},
 {id:'hy-les-51',sourceLessonNumber:51,level:'A1',title:'Pétros aime-t-il les figues ?',sourceTitle:'Պետրոսը թուզ սիրում է՞',subtitle:'Préparer un repas léger et acheter des fruits',sourcePages:{dialogue:[438,439,440],grammar:[438,439,440],exercises:[440,441]},dialogue:[
 ['','Չգիտեմ ինչ կերակուր պատրաստել այսօր։','','Je ne sais pas quel plat préparer aujourd’hui.'],
@@ -1169,6 +1170,10 @@ export const armenianSupplementaryLessons = [
 {number:5,text:'Le manuel emploie սալաթ (« salade »), mais le mot աղցան est également possible.'},
 {number:6,text:'Գնանք (« allons ») et գնենք (« achetons ») sont des formes du subjonctif employées ici avec la valeur de l’impératif à la première personne du pluriel, qui n’existe pas comme forme impérative en arménien.'},
 {number:7,text:'Միրգ (« fruit »), տանձ (« poire ») et խնձոր (« pomme ») sont employés au singulier avec une valeur générale ; le français les traduit naturellement au pluriel.'},
+{number:8,text:'Certains verbes sont irréguliers : manger (ուտել) possède un radical d’impératif distinct, et venir (գալ) présente également une base particulière au passé simple et à l’impératif.'},
+{number:9,text:'Pour inviter à agir ensemble, l’arménien emploie souvent la première personne du pluriel du subjonctif : գնանք (« allons »), գնենք (« achetons »).'},
+{number:10,text:'Le pronom complément d’objet direct qui reprend une personne ou une chose déjà mentionnée est souvent omis en arménien : սիրում է (« il/elle aime » peut signifier « il/elle l’aime »).'},
+{number:11,text:'Le superlatif relatif se forme notamment avec ամենից (« parmi tous / le plus ») devant l’adjectif ou l’adverbe : ամենից շատ (« le plus »).'},
 
 ],exercises:[
 {direction:'hy-fr',prompt:'Պետրոսը ամենից շատ միս է սիրում։',solution:'C’est la viande que Pétros aime le plus.'},
@@ -1187,7 +1192,8 @@ export const armenianSupplementaryLessons = [
 ['','Ուրեմն մինչև աշխատավարձ ստանալը դեռ տասը օր ունենք…','','Alors, il nous reste encore dix jours avant de toucher le salaire…']
 ],sourceNotes:[
 {number:1,text:'Ամսի + nombre sert à exprimer la date : ամսի քսանը (« le vingt du mois »).'},
-{number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'}
+{number:2,text:'Մինչև signifie « jusqu’à / avant ». Աշխատավարձ signifie « salaire ».'},
+{number:3,text:'Ստանալը est l’infinitif ստանալ (« recevoir ») substantivé par l’article défini -ը. Il est ici au cas direct après մինչև : մինչև աշխատավարձ ստանալը (« avant de toucher le salaire »).'}
 ],exercises:[]
 
 ,
