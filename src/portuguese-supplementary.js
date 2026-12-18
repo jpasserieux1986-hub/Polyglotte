@@ -966,7 +966,7 @@ exercises:[
 },
 {
  id:'pt-les-33',sourceLessonNumber:33,level:'A1',title:'Visitons tout !',sourceTitle:'Vamos visitar tudo!',subtitle:'Parler de visites et comparer des lieux',
- sourcePages:{dialogue:[137,138,139],grammar:[138],exercises:[138,139]},
+ sourcePages:{dialogue:[137,138],grammar:[138,139,140],exercises:[139,140]},
  dialogue:[
   ['','Joana, ainda bem que ontem fui contigo!','','Joana, je suis vraiment contente d’être venue avec toi hier !'],
   ['','Nasci no Funchal, mas ainda não conhecia bem alguns dos bairros e museus que visitámos ontem.','','Je suis née à Funchal, mais je ne connaissais pas encore bien certains quartiers et musées que nous avons visités hier.'],
