@@ -1374,7 +1374,7 @@ exercises:[
 ,
 {
  id:'pt-les-45',sourceLessonNumber:45,level:'A1',title:'Acheter un téléphone portable',sourceTitle:'Comprar um telemóvel',subtitle:'Comparer des appareils et discuter des prix',
- sourcePages:{dialogue:[191,192,193],grammar:[193],exercises:[193]},
+ sourcePages:{dialogue:[191,192,193],grammar:[193],exercises:[191,193]},
  dialogue:[
   ['','Boa tarde! Posso ajudá-lo?','','Bonjour ! Puis-je vous aider ?'],
   ['','Eu procuro um telemóvel…','','Je cherche un téléphone portable…'],
@@ -1382,21 +1382,27 @@ exercises:[
   ['','Este preço é altíssimo!','','Ce prix est extrêmement élevé !'],
   ['','Mas este não é o preço final. O telemóvel está em saldo, está com desconto.','','Mais ce n’est pas le prix final. Le téléphone est en solde, il est en promotion.'],
   ['','Mesmo assim, não sei…','','Même comme ça, je ne sais pas…'],
-  ['','O que vale bem o dinheiro. Comparando com outros telemóveis com o mesmo preço, este é muito melhor.','','Il vaut vraiment son prix. Comparé à d’autres téléphones au même prix, celui-ci est bien meilleur.'],
+  ['','Olhe que vale bem o dinheiro. Comparando com outros telemóveis com o mesmo preço, este é muito melhor.','','Il vaut vraiment son prix. Comparé à d’autres téléphones au même prix, celui-ci est bien meilleur.'],
   ['','Tem uns equipamentos muito especiais, a câmara mostra o futuro. O cartão aumenta a memória do telemóvel e do utilizador.','','Il possède des équipements très spéciaux, l’appareil photo montre l’avenir. La carte augmente la mémoire du téléphone et de l’utilisateur.'],
-  ['','A caneta escreve no ecrã os pensamentos do utilizador. O telemóvel ligado à internet de wi-fi faz as contas do mês, etc.','','Le stylet écrit sur l’écran les pensées de l’utilisateur. Le téléphone connecté au Wi-Fi fait les comptes du mois, etc.'],
+  ['','A caneta escreve no ecrã os pensamentos do utilizador. O telemóvel ligado à internet através de wi-fi faz as contas do mês, etc.','','Le stylet écrit sur l’écran les pensées de l’utilisateur. Le téléphone connecté au Wi-Fi fait les comptes du mois, etc.'],
   ['','OK. Muito obrigado por todas as sugestões inacreditáveis, mas eu quero comprar só um telemóvel… e o menos caro.','','D’accord. Merci beaucoup pour toutes ces suggestions incroyables, mais je veux acheter un seul téléphone… et le moins cher.']
  ],
  sourceNotes:[
   {number:1,text:'A melhor opção de todas signifie « la meilleure option de toutes ». Melhor est le comparatif de bom (« bon ») et peut être employé comme superlatif avec o/a mais ou de todos.'},
   {number:2,text:'Em saldo signifie « en solde » ; com desconto signifie « avec une réduction ». Menos caro est le comparatif de infériorité : « moins cher ». '}
+  {number:3,text:'Através de signifie « à travers » ou « via » : ligado à internet através de wi-fi (« connecté à Internet via le Wi-Fi »).'},
  ],
  exercises:[
   {direction:'pt-fr',prompt:'O empregado da loja era muito simpático.',solution:'L’employé du magasin était très sympathique.'},
   {direction:'pt-fr',prompt:'A câmara do telemóvel é excelente.',solution:'L’appareil photo du téléphone est excellent.'},
   {direction:'pt-fr',prompt:'Essa caneta não vale o seu preço.',solution:'Ce stylet ne vaut pas son prix.'},
   {direction:'pt-fr',prompt:'Este é o telemóvel menos caro de todos.',solution:'C’est le téléphone le moins cher de tous.'},
-  {direction:'pt-fr',prompt:'O que sugeres?',solution:'Que suggères-tu ?'}
+  {direction:'pt-fr',prompt:'Queres mais sugestões?',solution:'Tu veux plus de suggestions ?'},
+  {direction:'fr-pt',prompt:'Ela tem … … … !',translation:'Elle a des lèvres bien dessinées !',solution:'Ela tem lábios bem desenhados!'},
+  {direction:'fr-pt',prompt:'Ele … a … de todos os … da festa?',translation:'A-t-il écouté la description de toutes les robes de la fête ?',solution:'Ele ouviu a descrição de todos os vestidos da festa?'},
+  {direction:'fr-pt',prompt:'O teu … é … … !',translation:'Ton nez est beaucoup trop grand !',solution:'O teu nariz é demasiado grande!'},
+  {direction:'fr-pt',prompt:'Onde … o teu …?',translation:'Où as-tu retrouvé ton petit ami ?',solution:'Onde encontraste o teu namorado?'},
+  {direction:'fr-pt',prompt:'O … vai …-nos bons … .',translation:'Le patron va nous donner de bons conseils.',solution:'O chefe vai dar-nos bons conselhos.'}
  ]
 },
 {
