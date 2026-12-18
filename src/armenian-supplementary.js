@@ -811,7 +811,11 @@ export const armenianSupplementaryLessons = [
 {number:1,text:'Le futur simple se forme notamment avec une base verbale suivie de la terminaison du futur : կպատրաստեմ (« je préparerai »).'},
 {number:2,text:'Le gérondif en -իս peut exprimer la simultanéité : վերադառնալիս (« en revenant »).'},
 {number:3,text:'L’impératif permet de donner des instructions : գնիր (« achète »), չմոռանաս (« n’oublie pas »), լվա (« lave/rince »), մաքրիր (« nettoie »).'},
-{number:4,text:'Կիսատ թողնել signifie « laisser inachevé / interrompre en cours ». Հետևել signifie « surveiller / suivre ».'}
+{number:4,text:'Կիսատ թողնել signifie « laisser inachevé / interrompre en cours ». Հետևել signifie « surveiller / suivre ».'},
+{number:5,text:'L’article partitif français (« du », « de la », « des ») n’a pas d’équivalent direct en arménien : le nom apparaît généralement sans article et au singulier, par exemple ձուկ (« du poisson »), բանջարեղեն (« des légumes »), հաց (« du pain »).'},
+{number:6,text:'Միրգ désigne le fruit au sens concret. Le manuel distingue aussi պտուղ, qui peut avoir un sens collectif ou abstrait ; « arbre fruitier » se dit պտղատու ծառ.'},
+{number:7,text:'Le passé simple arménien peut exprimer une action qui vient tout juste de se produire. Dans le mot à mot du dialogue, եկա՞ր (« tu es arrivé(e) ? ») est littéralement « tu vins ? ».'},
+{number:8,text:'La négation չի se place devant le verbe lorsqu’il n’y a pas d’auxiliaire, et devant l’auxiliaire dans les temps composés. La négation et l’auxiliaire précèdent alors la base verbale.'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ճաշը դիր կրակի վրա։',solution:'Mets le repas sur le feu.'},
 {direction:'hy-fr',prompt:'Ես կհետևեմ ճաշին։',solution:'Je surveillerai le repas.'},
