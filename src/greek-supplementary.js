@@ -274,7 +274,7 @@ export const greekSupplementaryLessons = [
   id:'el-les-19',sourceLessonNumber:19,level:'A1',title:'Petites îles',sourceTitle:'Μικρά νησιά',subtitle:'Parler de petites îles et de leurs habitants',
   sourcePages:{dialogue:[61,62],grammar:[61,62,63,64],exercises:[63,64]},
   dialogue:[
-   ['','Οι νέοι γυρίζουν στο κατάστρωμα.','I néi yirí zoun sto katástroma.','Les jeunes retournent sur le pont.'],
+   ['','Οι νέοι γυρίζουν στο κατάστρωμα.','I néi yirízoun sto katástroma.','Les jeunes retournent sur le pont.'],
    ['','Για πες μου, ποια είναι εκείνα τα μικρά νησιά;','Yia pes mou, pia íne ekína ta mikrá nisiá?','Dis-moi, quelles sont ces petites îles-là ?'],
    ['','Δεν ξέρω πώς τα λένε.','Dhen xéro pós ta léne.','Je ne sais pas comment elles s’appellent.'],
    ['','Είναι πολύ μικρά νησιά όπου δεν υπάρχουν σπίτια.','Íne polí mikrá nisiá ópou dhen ipárchoun spítia.','Ce sont de très petites îles où il n’y a pas de maisons.'],
@@ -291,15 +291,13 @@ export const greekSupplementaryLessons = [
   ],
   exercises:[
    {direction:'el-fr',prompt:'Γιατί μου φέρνεις τον καφέ σε μικρό ποτήρι;',solution:'Pourquoi m’apportes-tu le café dans un petit verre ?'},
-   {direction:'el-fr',prompt:'Κάθισα σ’ ένα ελεύθερο τραπεζάκι.',solution:'Je me suis assis à une petite table libre.'},
-   {direction:'el-fr',prompt:'Ο φίλος μας γυρίζει στο νησί του.',solution:'Mon ami retourne dans son île.'},
+   {direction:'el-fr',prompt:'Κάθομαι σ’ ένα ελεύθερο τραπέζι.',solution:'Je m’assieds à une table libre.'},
+   {direction:'el-fr',prompt:'Ο φίλος μας γυρίζει στο νησί του.',solution:'Notre ami retourne dans son île.'},
    {direction:'el-fr',prompt:'Ποια γλώσσα μιλάνε αυτοί οι τουρίστες;',solution:'Quelle langue parlent ces touristes ?'},
    {direction:'el-fr',prompt:'Ξέρεις εκείνο το νησί;',solution:'Connais-tu cette île-là ?'},
    {direction:'fr-el',prompt:'Σε ποιο … μένει ο φίλος σου;',translation:'Dans quelle île habite ton ami ?',solution:'Σε ποιο νησί μένει ο φίλος σου;'},
    {direction:'fr-el',prompt:'Μένει … … .',translation:'Il habite à Égine.',solution:'Μένει στην Αίγινα.'},
    {direction:'fr-el',prompt:'… τα παιδιά!',translation:'Voilà les enfants !',solution:'Να τα παιδιά!'},
-   {direction:'fr-el',prompt:'Πού …;',translation:'Où es-tu ?',solution:'Πού είσαι;'},
-   {direction:'fr-el',prompt:'Το … τραπεζάκι είναι κοντά σ’ ένα παράθυρο.',translation:'La petite table est près d’une fenêtre.',solution:'Το μικρό τραπεζάκι είναι κοντά σ’ ένα παράθυρο.'}
   ]
  },
  {
