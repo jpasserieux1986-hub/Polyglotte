@@ -577,9 +577,10 @@ export const armenianSupplementaryLessons = [
 ['','Այո, որքան որ հիշում ես, ես ձյան և ցրտի ընկեր չեմ։ Ինչպես տեսնում ես, պետք է հետաձգեմ իմ գնալը մինչև գարուն կամ ամառ։','Ayo, vorqan vor hichoum és, yés dzian yév sertdi yéngér tchém. Intchpbés tdésnoum és, pbétdq é hétdadzegém im genale mintchév garoun kam amarr','Oui, autant que tu te souviennes, je ne suis pas ami de la neige ni du froid. Comme tu vois, je dois repousser mon départ jusqu’au printemps ou à l’été.'],
 ['','Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։','Ourémen tdarévertchi tdonére ménq kanskatsnéng miasin','Alors, nous passerons les fêtes de fin d’année ensemble.']
 ],sourceNotes:[
-{number:1,text:'La déclinaison arménienne utilise des désinences pour marquer la fonction des noms : génitif, datif, instrumental, locatif, etc.'},
+{number:1,text:'Les noms des saisons se déclinent : աշուն (achoun, « automne ») devient աշնան (achnan) au génitif et աշնանը (achnane) au datif. Les saisons ձմեռ (« hiver ») et ամառ (« été ») présentent généralement une autre forme de génitif en -վա.'},
 {number:2,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Հագուստ signifie « vêtement » ; տաք հագուստներ, « vêtements chauds ».'},
-{number:3,text:'Մինչև signifie « jusqu’à ». Տարեվերջի տոները signifie « les fêtes de fin d’année ».'}
+{number:3,text:'Մինչև signifie « jusqu’à ». Տարեվերջի տոները signifie « les fêtes de fin d’année ».'},
+{number:4,text:'L’infinitif peut être employé comme un nom, recevoir l’article défini et se décliner : գնալ (« partir ») devient գնալը (« le fait de partir / le départ »), comme dans իմ գնալը (« mon départ »).'}
 ],exercises:[
 {direction:'hy-fr',prompt:'Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։',solution:'Nous passerons les fêtes de fin d’année ensemble.'},
 {direction:'hy-fr',prompt:'Պետք է հետաձգեմ իմ գնալը։',solution:'Je dois retarder mon départ.'},
