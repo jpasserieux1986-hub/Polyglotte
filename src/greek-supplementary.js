@@ -1258,7 +1258,8 @@ export const greekSupplementaryLessons = [
    {direction:'fr-el',prompt:'Δηλαδή, … …;',translation:'C’est-à-dire, vous habitez ensemble ?',solution:'Δηλαδή, μένετε μαζί;'}
   ]
  },
- id:'el-les-47',sourceLessonNumber:47,level:'A1',title:'Les nouvelles',sourceTitle:'Τα νέα',subtitle:'Parler de ses études, de ses projets et de la situation économique',
+ {
+  id:'el-les-47',sourceLessonNumber:47,level:'A1',title:'Les nouvelles',sourceTitle:'Τα νέα',subtitle:'Parler de ses études, de ses projets et de la situation économique',
   sourcePages:{dialogue:[173,174,175,176],grammar:[173,174,175,176],exercises:[175,176]},
   dialogue:[
    ['','Για πες μου για σένα! Τα νέα σου;','Ya pes mou ya séna! Ta néa sou?','Dis-moi donc, et toi, quelles nouvelles ?'],
