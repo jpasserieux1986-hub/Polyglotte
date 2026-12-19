@@ -2,7 +2,7 @@
 export const germanSupplementaryLessons = [
  {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
   ['','Bitte, wir möchten zahlen.','','S’il vous plaît, nous voudrions payer.'],
-  ['','Wie viel macht alles zusammen, bitte?','','Combien ça fait en tout, s’il vous plaît ?','comment beaucoup ; tout ensemble'],
+  ['','Wie viel macht alles zusammen, bitte?','','Combien ça fait en tout, s’il vous plaît ?',['comment beaucoup','tout ensemble']],
   ['','Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,','','Oui, alors une bière, une petite cafetière de café et deux saucisses à griller avec des frites,'],
   ['','das macht fünfzehn Euro fünfzig.','','cela fait quinze euros cinquante.'],
   ['','Mist, ich habe kein Geld.','','Zut, je n’ai pas d’argent.'],
