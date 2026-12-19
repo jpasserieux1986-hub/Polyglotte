@@ -42,13 +42,13 @@ export const supplementaryLessons = [
  {id:'au-cafe',level:'A1',title:'Au café — commander une boisson',dialogue:[
  ['Serveur','السَلامُ عَلَيكُم','s-salāmu ʿalaykum','Bonjour.'],
  ['Amy, Jack et Chris','وَ عَلَيكُم السَلام','wa ʿalaykum s-salām','Bonjour.'],
- ['Serveur','أش حب الخاطر؟','āš ḥebb l-xāṭer?','Qu’est-ce que vous désirez ?'],
+ ['Serveur','أش حب الخاطر؟','āš ḥebb l-xāṭer?','Qu’est-ce que vous désirez ?','what love the mind'],
  ['Jack','أنا بغيت عَصير الليمون.','ana bġīt ʿaṣīr l-līmūn','Je voudrais un jus de citron.'],
  ['Serveur','وَخّا أ سيدي، و نتَ؟','wāxxa a sīdi, u nta?','D’accord monsieur. Et vous ?'],
  ['Chris','أنا بغيت قهوة نص نص.','ana bġīt qhwa nṣ nṣ','Je voudrais un café moitié-moitié (café au lait).'],
  ['Serveur','وَخّا أ سيدي، و نتِ؟','wāxxa a sīdi, u nti?','D’accord monsieur. Et vous ?'],
  ['Amy','بغيت قهوة كحلة.','bġīt qhwa keḥla','Je voudrais un café noir.'],
- ['Serveur','مرحبا، على الراس و العين.','merḥba, ʿla r-rās u l-ʿīn','Bienvenue, avec plaisir.']
+ ['Serveur','مرحبا، على الراس و العين.','merḥba, ʿla r-rās u l-ʿīn','Bienvenue, avec plaisir.','For the head and the eyes']
  ],questions:['Qu’est-ce que Jack a commandé ?','Amy a-t-elle demandé du lait chaud ?','Qu’est-ce que Chris a commandé ?']},
  {id:'famille',level:'A1-A2',title:'Parler de sa famille',dialogue:[
  ['Karim','صاحبي طوم، بغيتيني نهضر ليك على الفاميلا ديالي؟','ṣāḥbi Tom, bġītīni n-hḍer līk ʿla l-fāmīla dyāli?','Mon ami Tom, veux-tu que je te parle de ma famille ?'],
