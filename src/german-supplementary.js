@@ -1630,15 +1630,15 @@ export const germanSupplementaryLessons = [
   id:'de-les-50',sourceLessonNumber:50,level:'A1',title:'Annonces pour appartements de vacances',sourceTitle:'Anzeigen für Ferienwohnungen',subtitle:'Lire une annonce immobilière et décrire un logement',
   sourcePages:{dialogue:[241,242,243,244,245,246],grammar:[241,242,243,244],exercises:[243,244,245,246]},
   dialogue:[
-   ['','Hör mal, wie findest du das?','','Écoute, comment trouves-tu cela ?'],
+   ['','Hör mal, wie findest du das?','','Écoute, comment trouves-tu cela ?','fois'],
    ['','Wunderschöne Luxus-Ferienwohnung in Spanien zu vermieten.','','Magnifique appartement de vacances de luxe à louer en Espagne.'],
    ['','Herrlich an der Küste gelegen.','','Merveilleusement situé sur la côte.'],
    ['','Sonniges, großes Wohnzimmer, zwei Schlafzimmer, helle Küche und Bad.','','Grand salon ensoleillé, deux chambres, cuisine claire et salle de bains.'],
    ['','Großer Balkon (Südseite) mit schöner Aussicht auf das Meer.','','Grand balcon (côté sud) avec une belle vue sur la mer.'],
    ['','Sie brauchen kein Spanisch.','','Vous n’avez pas besoin de parler espagnol.'],
    ['','Die Spanier sprechen sehr gut Deutsch.','','Les Espagnols parlent très bien allemand.'],
-   ['','Es gibt sogar einen deutschen Zahnarzt und Frisör.','','Il y a même un dentiste et un coiffeur allemands.'],
-   ['','Das klingt gut, aber sie sagen nicht, wie viel die Wohnung kostet.','','Ça a l’air bien, mais ils ne disent pas combien coûte l’appartement.'],
+   ['','Es gibt sogar einen deutschen Zahnarzt und Frisör.','','Il y a même un dentiste et un coiffeur allemands.','dent-médecin'],
+   ['','Das klingt gut, aber sie sagen nicht, wie viel die Wohnung kostet.','','Ça a l’air bien, mais ils ne disent pas combien coûte l’appartement.','Ça sonne bien'],
    ['','Außerdem möchte ich nach Spanien, um Spanisch zu lernen …','','En plus, je voudrais aller en Espagne pour apprendre l’espagnol…']
   ],
   sourceNotes:[
