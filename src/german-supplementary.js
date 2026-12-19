@@ -1014,8 +1014,8 @@ export const germanSupplementaryLessons = [
   id:'de-les-34',sourceLessonNumber:34,level:'A1',title:'Ce qu’on a le droit et ce qu’on n’a pas le droit de faire',sourceTitle:'Was man darf und was man nicht darf',subtitle:'Exprimer les permissions et les interdictions',
   sourcePages:{dialogue:[157,158,159,160],grammar:[157,158,159,160],exercises:[159,160]},
   dialogue:[
-   ['','Man darf nicht bei Rot die Straße überqueren.','','On n’a pas le droit de traverser la rue au feu rouge.'],
-   ['','Man darf nicht betrunken Fahrrad fahren.','','On n’a pas le droit de faire du vélo en état d’ivresse.'],
+   ['','Man darf nicht bei Rot die Straße überqueren.','','On n’a pas le droit de traverser la rue au feu rouge.','au rouge'],
+   ['','Man darf nicht betrunken Fahrrad fahren.','','On n’a pas le droit de faire du vélo en état d’ivresse.','ivre vélo faire'],
    ['','Man darf nicht sagen, dass jemand verrückt ist.','','On n’a pas le droit de dire que quelqu’un est fou.'],
    ['','Aber man darf in Shorts spazieren gehen,','','Mais on a le droit de se promener en short,'],
    ['','und man kann Sandalen mit Socken tragen!','','et on peut porter des sandales avec des chaussettes !'],
