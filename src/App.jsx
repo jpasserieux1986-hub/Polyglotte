@@ -177,7 +177,7 @@ export default function App(){
    });
    const exactFrench=matches.filter(item=>normalize(item.verb)===query);
    if(exactFrench.length)return exactFrench;
-   const conjugationMatches=matches.filter(item=>/^Présent\\s*:/im.test(item.answer) && (
+   const conjugationMatches=matches.filter(item=>/^Présent\s*:/im.test(item.answer) && (
      normalize(item.answer).includes(query) ||
      compact(item.answer).includes(queryCompact) ||
      flexible(item.answer).includes(queryFlexible)
