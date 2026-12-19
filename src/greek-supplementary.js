@@ -1474,3 +1474,69 @@ greekSupplementaryLessons.find(x=>x.id==='el-les-33').exercises.push(...[
   "translation": "Ceux qui habitent à côté d’[un] bar boivent davantage *(plus beaucoup)*."
  }
 ])
+
+greekSupplementaryLessons.find(x=>x.id==='el-les-34').exercises.splice(5,5,...[
+ {
+  "direction": "fr-el",
+  "prompt": "… είναι η … του …;",
+  "solution": "Ποια είναι η διαδρομή του λεωφορείου;",
+  "translation": "Quel est l’itinéraire *(trajet)* du bus ?"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… ’ρθείτε!",
+  "solution": "Πρέπει να ’ρθείτε!",
+  "translation": "Il faut que vous veniez !"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… πρέπει …!",
+  "solution": "Δεν πρέπει να φύγετε!",
+  "translation": "Il ne faut pas partir *(que vous partiez)* !"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Ο … εδώ.",
+  "solution": "Ο δρόμος σταματά εδώ.",
+  "translation": "La route s’arrête ici."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Δεν … στάση ….",
+  "solution": "Δεν υπάρχει στάση εδώ κοντά.",
+  "translation": "Il n’y a pas d’arrêt près d’ici *(ici près)*."
+ }
+])
+
+greekSupplementaryLessons.find(x=>x.id==='el-les-41').exercises.splice(5,5,...[
+ {
+  "direction": "fr-el",
+  "prompt": "… κάποιες ….",
+  "solution": "Θα μείνω κάποιες ημέρες.",
+  "translation": "Je resterai quelques jours."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… μας δυο …!",
+  "solution": "Φέρτε μας δυο ουζάκια!",
+  "translation": "Apportez-nous deux ouzo !"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… της … ένα … βιβλίο.",
+  "solution": "Θα της προσφέρω ένα καινούργιο βιβλίο.",
+  "translation": "Je lui offrirai un nouveau livre."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… εδώ!",
+  "solution": "Έλα από εδώ!",
+  "translation": "Viens par ici !"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… πολύ … σ’ αυτούς … δρόμους.",
+  "solution": "Οδηγεί πολύ καλά σ’ αυτούς τους δρόμους.",
+  "translation": "Il/elle conduit très bien sur ces routes."
+ }
+])
