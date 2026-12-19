@@ -55,3 +55,9 @@ export function BookReader({item,language}){
  </div></>}
  </section>
 }
+
+export function PortugueseBook({item,language}){
+ const n=item.sourceLessonNumber
+ const starts=[192,192,194,196,197,199,201,203,205,207,209,211,213,215,219,221,223,226,228,230,232,236,238,240,243,245,246,248,252,254,255,257,259,261,263,266,268,270,272,274,276,278,282,284,286,288,290,292,294,298]
+ return <BookReader item={{...item,scans:pages('pt',starts[n-1],starts[n]||299,192)}} language={language}/>
+}

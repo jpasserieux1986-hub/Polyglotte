@@ -1668,3 +1668,35 @@ export const germanSupplementaryLessons = [
   ]
  }
 ];
+germanSupplementaryLessons.find(x=>x.id==='de-les-10').exercises.push(...[
+ {
+  "direction": "fr-de",
+  "prompt": "Was … heute, Anna und Peter? – … Deutsch!",
+  "solution": "Was macht ihr heute, Anna und Peter? – Wir lernen Deutsch!",
+  "translation": "Que faites-vous aujourd’hui, Anna et Peter ? – Nous apprenons [l’]allemand !"
+ },
+ {
+  "direction": "fr-de",
+  "prompt": "… sind … heute nicht ….",
+  "solution": "Glücklicherweise sind die Geschäfte heute nicht geschlossen.",
+  "translation": "Heureusement, les magasins ne sont pas fermés aujourd’hui."
+ },
+ {
+  "direction": "fr-de",
+  "prompt": "… ist … und … in die Stadt ….",
+  "solution": "Morgen ist Sonntag und wir gehen in die Stadt Pommes essen.",
+  "translation": "Demain [c’]est dimanche, et nous allons en ville manger des frites."
+ },
+ {
+  "direction": "fr-de",
+  "prompt": "Warum … nicht … Anna die Geschäfte …? – ….",
+  "solution": "Warum gehst du nicht mit Anna die Geschäfte ansehen? – Ich spare.",
+  "translation": "Pourquoi ne vas-tu pas avec Anna regarder les magasins ? – J’épargne [mon argent]."
+ },
+ {
+  "direction": "fr-de",
+  "prompt": "Was? Ihr … zahlen und … kein Geld? Oh, … dumm!",
+  "solution": "Was? Ihr müsst zahlen und ihr habt kein Geld? Oh, das ist dumm!",
+  "translation": "Quoi ? Vous devez payer et vous n’avez pas d’argent ? Oh, [ça] c’est bête !"
+ }
+])

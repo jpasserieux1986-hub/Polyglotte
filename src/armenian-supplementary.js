@@ -1268,3 +1268,181 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ես … կբաժանվեմ։',translation:'Je vais me séparer avec regrets.',solution:'Ես ափսոսանքով կբաժանվեմ։'},
 {direction:'fr-hy',prompt:'Երևանյան մի …։',translation:'Dans un mensuel érévanais.',solution:'Երևանյան մի ամսագրում։'}]}
 ];
+
+armenianSupplementaryLessons.find(x=>x.id==='hy-les-3').exercises.push(...[
+ {
+  "direction": "fr-hy",
+  "prompt": "Մաքուր …։",
+  "solution": "Մաքուր ջուր։",
+  "translation": "De l’eau propre."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… ջուր խմենք։",
+  "solution": "Սառը ջուր խմենք։",
+  "translation": "Buvons de l’eau fraîche."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Գնանք …։",
+  "solution": "Գնանք խմենք։",
+  "translation": "Allons boire."
+ }
+])
+
+armenianSupplementaryLessons.find(x=>x.id==='hy-les-29').exercises.push(...[
+ {
+  "direction": "fr-hy",
+  "prompt": "Ազատ … չունեմ։",
+  "solution": "Ազատ սենյակ չունեմ։",
+  "translation": "Je n’ai pas de chambre libre."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Ես … մի բան կանեմ։",
+  "solution": "Ես ձեզ համար մի բան կանեմ։",
+  "translation": "Je ferai quelque chose pour vous."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… տեսնում եք։",
+  "solution": "Ինչպես տեսնում եք։",
+  "translation": "Comme vous voyez."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… հարկում է։",
+  "solution": "Յոթերորդ հարկում է։",
+  "translation": "C’est au septième étage."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Մինչև որ … սենյակ …։",
+  "solution": "Մինչև որ ուրիշ սենյակ ազատվի։",
+  "translation": "Jusqu’à ce qu’une autre chambre se libère."
+ }
+])
+
+armenianSupplementaryLessons.find(x=>x.id==='hy-les-37').exercises.push(...[
+ {
+  "direction": "fr-hy",
+  "prompt": "Այսօր … դու կպատրաստես։",
+  "solution": "Այսօր ճաշը դու կպատրաստես։",
+  "translation": "Aujourd’hui, tu prépareras le repas."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Եթե դու …, ճաշը միասին կպատրաստենք։",
+  "solution": "Եթե դու դեմ չես, ճաշը միասին կպատրաստենք։",
+  "translation": "Si tu n’es pas contre, nous préparerons le repas ensemble."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Ինձ շատ … եմ …։",
+  "solution": "Ինձ շատ հոգնած եմ զգում։",
+  "translation": "Je me sens très fatigué."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Շատ լավ … է։",
+  "solution": "Շատ լավ միտք է։",
+  "translation": "C’est une très bonne idée."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Դու միայն … և … գնի՛ր։",
+  "solution": "Դու միայն հաց և միրգ գնի՛ր։",
+  "translation": "Achète seulement du pain et des fruits."
+ }
+])
+
+armenianSupplementaryLessons.find(x=>x.id==='hy-les-38').exercises.push(...[
+ {
+  "direction": "fr-hy",
+  "prompt": "Որտե՞ղ է գտնվում … բաժինը։",
+  "solution": "Որտե՞ղ է գտնվում կոշիկների բաժինը։",
+  "translation": "Où se trouve le rayon des chaussures ?"
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… հարկում … բաժինն է։",
+  "solution": "Չորրորդ հարկում ամանեղենի բաժինն է։",
+  "translation": "Au quatrième étage, c’est le rayon de la vaisselle."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Երկրորդ … կոշկեղենի … է։",
+  "solution": "Երկրորդ հարկում կոշկեղենի բաժինն է։",
+  "translation": "Au deuxième étage, c’est le rayon des chaussures."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… ցավեցնում են ոտքերս։",
+  "solution": "Կոշիկներս ցավեցնում են ոտքերս։",
+  "translation": "Mes chaussures me font mal aux pieds."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Այնտեղ գեղեցիկ կոշիկներ են …։",
+  "solution": "Այնտեղ գեղեցիկ կոշիկներ են վաճառում։",
+  "translation": "On y vend de belles chaussures."
+ }
+])
+
+armenianSupplementaryLessons.find(x=>x.id==='hy-les-52').exercises.push(...[
+ {
+  "direction": "hy-fr",
+  "prompt": "Իմ տարեդարձը հաջորդ ամսին է։",
+  "solution": "Le mois prochain, c’est mon anniversaire."
+ },
+ {
+  "direction": "hy-fr",
+  "prompt": "Ես բոլորովին մոռացել էի այդ հանգամանքը։",
+  "solution": "J’avais complètement oublié ce fait."
+ },
+ {
+  "direction": "hy-fr",
+  "prompt": "Վատ չէր լինի, որ խնայողության մասին մտածեինք։",
+  "solution": "Ça ne serait pas mal de penser à faire des économies."
+ },
+ {
+  "direction": "hy-fr",
+  "prompt": "Տարեդարձիդ առթիվ վերարկու գնեցինք քեզ համար։",
+  "solution": "À l’occasion de ton anniversaire, nous t’avons acheté un manteau."
+ },
+ {
+  "direction": "hy-fr",
+  "prompt": "Ինչպե՞ս այդքան շուտ ծախսեցինք մեր փողը։",
+  "solution": "Comment avons-nous pu dépenser notre argent aussi vite ?"
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Ինչպե՞ս ենք դիմանալու մինչև …։",
+  "solution": "Ինչպե՞ս ենք դիմանալու մինչև ամսվա վերջը։",
+  "translation": "Comment allons-nous tenir jusqu’à la fin du mois ?"
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… ամեն … կա։",
+  "solution": "Տանը ամեն բան կա։",
+  "translation": "Il y a tout à la maison."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… լի է …։",
+  "solution": "Սառնարանը լի է բանջարեղենով։",
+  "translation": "Le réfrigérateur est plein de légumes."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "Շուկայում գնել եմ …, … և …։",
+  "solution": "Շուկայում գնել եմ գազար, լոլիկ և վարունգ։",
+  "translation": "J’ai acheté au marché des carottes, des tomates et des concombres."
+ },
+ {
+  "direction": "fr-hy",
+  "prompt": "… էլ … սառնարանում։",
+  "solution": "Միս էլ ունենք սառնարանում։",
+  "translation": "Nous avons aussi de la viande dans le réfrigérateur."
+ }
+])

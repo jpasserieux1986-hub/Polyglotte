@@ -1408,3 +1408,69 @@ export const greekSupplementaryLessons = [
   ]
  }
 ];
+
+greekSupplementaryLessons.find(x=>x.id==='el-les-32').exercises.push(...[
+ {
+  "direction": "fr-el",
+  "prompt": "… με … κάθε πρωί.",
+  "solution": "Το φως του ήλιου με ξυπνά κάθε πρωί.",
+  "translation": "La lumière du soleil me réveille tous les *(chaque)* matins."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Το βράδυ … ένα ….",
+  "solution": "Το βράδυ πίνω ένα ποτήρι γάλα.",
+  "translation": "Le soir, je bois un verre de lait."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Το παιδί … το(ν) ….",
+  "solution": "Το παιδί διασχίζει το(ν) δρόμο.",
+  "translation": "L’enfant traverse la rue."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Ποιος … το(ν) … της …;",
+  "solution": "Ποιος ξέρει το(ν) δρόμο της επιστροφής;",
+  "translation": "Qui connaît le chemin *(route)* du retour ?"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… εισιτήριο με ….",
+  "solution": "Θα αγοράσω εισιτήριο με επιστροφή.",
+  "translation": "Je vais acheter un billet aller-retour."
+ }
+])
+
+greekSupplementaryLessons.find(x=>x.id==='el-les-33').exercises.push(...[
+ {
+  "direction": "fr-el",
+  "prompt": "… σε δείπνο.",
+  "solution": "Μας κάλεσε σε δείπνο.",
+  "translation": "Il nous a invités à dîner."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… μένεις … μόνη σου …;",
+  "solution": "Γιατί μένεις μέσα μόνη σου το βράδυ;",
+  "translation": "Pourquoi restes-tu *(dedans)* seule le soir ?"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Να η …!",
+  "solution": "Να η οικογένειά μου!",
+  "translation": "Voici ma famille !"
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "Κάτι … κοντά σου.",
+  "solution": "Κάτι με τραβά κοντά σου.",
+  "translation": "Quelque chose m’attire près de toi."
+ },
+ {
+  "direction": "fr-el",
+  "prompt": "… που μένουν … σε μπαρ … πιο ….",
+  "solution": "Αυτοί που μένουν πλάι σε μπαρ πίνουν πιο πολύ.",
+  "translation": "Ceux qui habitent à côté d’[un] bar boivent davantage *(plus beaucoup)*."
+ }
+])
