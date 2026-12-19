@@ -423,7 +423,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-8',level:'A1',title:'Amoureuse',sourceTitle:'Verliefd',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
   ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !','Tu peux trois fois deviner'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
-  ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
+  ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais comment peux-tu le savoir ?','toi, mais comment sais-tu cela donc'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
   ['Julia','Hij is groot, blond, sterk en erg lief!','hey is khroot, blond, sterk èn erkh lief','Il est grand, blond, fort et très gentil !'],
   ['Thomas','Maar hoe heet hij?','maar hou heet hey','Mais comment s’appelle-t-il ?'],
@@ -450,7 +450,7 @@ export const dutchSupplementaryLessons = [
 ],sourceNotes:[{"number":1,"text":"Dans l’adjectif verliefd, amoureux/-euse, on retrouve l’adjectif très courant lief, gentil(le), cher, chère, mignon(ne), de la phrase 5."},{"number":2,"text":"N’oubliez pas qu’en néerlandais, l’infinitif est placé à la fin de la phrase."},{"number":3,"text":"Le pronom personnel accentué jij, tu (toi), fait ressortir le pronom personnel et porte ici un accent de phrase. Rappelez-vous qu’on n’ajoute pas de terminaison -t aux verbes qui contiennent déjà un -t dans l’infinitif : weten, savoir → jij weet, tu sais."},{"number":4,"text":"L’adjectif gelukkig, heureux/-euse, est ici utilisé comme nom, précédé de l’article défini de, la, et suivi d’un -e final."},{"number":5,"text":"Vous trouvez la 3e personne du singulier du verbe heten, s’appeler, en enlevant la terminaison -en et en appliquant les règles d’orthographe : heet, s’appelle."}],sourceRefs:{"0":[1,2],"2":[3],"3":[4],"6":[5]},notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',sourceTitle:'Op het strand',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
   ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !','Que une'],
-  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?','Tiers dis ; chaud est il'],
+  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?',['Tiers dis','chaud est il']],
   ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait largement trente degrés.','il est sûrement'],
   ['Julia','Hebben jullie geen dorst?','heb-ben yu-lie khéén dorst','Vous n’avez pas soif ?','avez-vous pas soif'],
   ['Thomas','Jawel, we hebben vreselijke dorst.','ya-vel, ve heb-ben vre-se-lik-ke dorst','Si, nous avons une soif terrible.','soif terrible'],
@@ -483,9 +483,9 @@ export const dutchSupplementaryLessons = [
   ['Marchand','Nee mevrouw, de bananen zijn op.','nay me-vraou, de ba-naa-nen zayn op','Non madame, les bananes sont épuisées.'],
   ['Cliente','Geeft u dan maar een kilo pruimen.','kheeft u dan maar eun kie-lo pruymen','Alors donnez-moi un kilo de prunes.'],
   ['Cliente','En zijn de aardbeien lekker?','èn zayn de aard-bay-en lek-ker','Et les fraises, sont-elles bonnes ?','Et sont les fraises'],
-  ['Marchand','Die zijn heerlijk.','die zayn heer-lik','Elles sont délicieuses.'],
+  ['Marchand','Die zijn heerlijk.','die zayn heer-lik','Elles sont délicieuses.','celles-là'],
   ['Marchand','En ze zijn niet duur.','èn ze zayn niet duur','Et elles ne sont pas chères.'],
-  ['Cliente','Goed, dan neem ik die ook.','khout, dan neem ik die ook','Bien, alors j’en prends aussi.','Alors prends-je celles-là aussi']
+  ['Cliente','Goed, dan neem ik die ook.','khout, dan neem ik die ook','Bon, alors j’en prends aussi.','alors prends je celles-là aussi']
  ],grammar:[
   ['Demander qui est le prochain','Wie is er aan de beurt?','Expression courante pour demander à qui est le tour.'],
   ['La forme polie u','Heeft u bananen?','U est le pronom de politesse ; le verbe prend la forme de la troisième personne du singulier.'],
