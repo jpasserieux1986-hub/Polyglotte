@@ -78,9 +78,9 @@ export const greekSupplementaryLessons = [
   dialogue:[
    ['','Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο!','Tóra to plío dhen íne piá sto limáni, pléi pros to Aigaío!','Maintenant, le bateau n’est plus dans le port, il navigue vers la mer Égée !'],
    ['','Οι φίλοι βρίσκονται στο κατάστρωμα.','I fíli vrískonde sto katástroma.','Les amis se trouvent sur le pont.'],
-   ['','Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.','Taxidhévoun mazí me állous epivátes se ikonomikí thési.','Ils voyagent avec d’autres passagers en classe économique,'],
-   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isitíria íne pio fthiná.','parce que les billets sont moins chers.'],
-   ['','Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.','To taxídhi ómos dhiarkí dódheka óres perípou.','Le voyage dure cependant environ douze heures.']
+   ['','Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.','Taxidhévoun mazí me állous epivátes se ikonomikí thési.','Ils voyagent avec d’autres passagers en classe économique,','ensemble ; place'],
+   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isitíria íne pio fthiná.','parce que les billets sont moins chers.','parce que ; bon-marché'],
+   ['','Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.','To taxídhi ómos dhiarkí dódheka óres perípou.','Le voyage dure cependant environ douze heures.','douze heures environ']
   ],
   sourceNotes:[
    {number:1,text:'Le grec possède plusieurs mots pour désigner la mer : η θάλασσα désigne la mer en général ; το πέλαγος désigne plutôt la haute mer ou une étendue maritime ; το Αιγαίο πέλαγος est la mer Égée. Le nom πέλαγος est neutre.'},
