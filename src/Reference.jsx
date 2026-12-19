@@ -246,7 +246,7 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  const notes=stories.filter(([id])=>id===language.id)
  const count=index.filter(r=>!r.example).length
  const reverse=mode==='fr'
- if(tool==='notes')return <main className="content pg-ref"><section className="paper"><div className="section-kicker">{language.name} · Anecdotes</div>
+ if(tool==='notes')return <main className="content pg-ref"><section className="paper"><div className="section-kicker">{language.name} · Pour aller plus loin</div>
  {!notes.length&&<p>Aucun extrait culturel transcrit pour cette langue pour le moment.</p>}
  {notes.map(data=>{
  const o=options.find(x=>x.supplementary&&x.lesson===Number(data[1]))
