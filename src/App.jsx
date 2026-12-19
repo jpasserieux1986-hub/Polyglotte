@@ -74,7 +74,7 @@ const getSupplementaryLessons = (languageId) => languageId === 'darija' ? supple
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 const renderFrenchItalics = (value) => String(value ?? '').split(/(\*[^*]+\*)/g).map((part,index) => part.startsWith('*') && part.endsWith('*') ? <em key={index}>{part.slice(1,-1)}</em> : part);
-const renderFrenchWithGloss = (translation, gloss) => <>{renderFrenchItalics(translation)}{gloss ? <> <em>({gloss})</em></> : null}</>;
+const renderFrenchWithGloss = (translation, gloss) => <>{renderFrenchItalics(translation)}{(Array.isArray(gloss) ? gloss : gloss ? [gloss] : []).map((item,index) => <> <em key={index}>({item})</em></>)}</>;
 
 const languagePhrasebookResources = {
  tigrinya:{label:'50languages · Phrasebook Tigrigna',url:'https://50languages.com/fr/learn/phrasebook/ti'},
