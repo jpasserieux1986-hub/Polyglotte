@@ -182,4 +182,92 @@ export const turkishSupplementaryLessons = [
    completion('..... harita ... .. ?','Avez-vous une carte sur vous ?','Sizde harita var mı?')
   ]
  }
+,
+ {
+  id:'tr-les-5',sourceLessonNumber:5,level:'A0',sourceTitle:'Balıkçılar',sourceTitleRefs:[1],title:'Les pêcheurs',subtitle:'',
+  sourcePages:{dialogue:[21,22,23,24,25,26],grammar:[21,22,23,24,25,26],exercises:[25,26]},
+  dialogue:[
+   ['','Bu sabah Boğaz’da çok balıkçı var.','bou sabah bo:azda tchok balıktchı var','Ce matin, sur le Bosphore, il y a beaucoup de pêcheurs. *(Ce matin Bosphore-dans beaucoup-de pêcheurs il-y-a)*'],
+   ['','Onlar sandallarla balık tutuyorlar. Rüzgar yok.','onlar sandallarla balık toutouyorlar. ruzguiâr yok','Avec leurs barques, ils pêchent. Il n’y a pas de vent. *(Eux barques-les-avec poisson ils-prennent. Vent il-n’y-a-pas)*'],
+   ['','Bazı balıkçılar balık tutmak için Karadeniz’e gidiyorlar.','bazı balıktchılar balık toutmak itchin karadénizé guidiyorlar','Certains pêcheurs vont en Mer Noire pour pêcher. *(Certains pêcheurs-les poisson prendre pour Mer-Noire-à ils-vont)*'],
+   ['','Tekneler yavaş yavaş geçiyor.','teknéler yavach yavach guetchiyor','Les bateaux de pêche passent très lentement. *(Bateaux-les lentement lentement passe[nt])*'],
+   ['','Biz onlara bakıyoruz. Merak ediyoruz:','biz onlara bakıyorouz. merak ediyorouz','Nous, nous les regardons. Nous nous demandons : *(Nous eux-à nous-regardons. Étonnement nous-faisons)*'],
+   ['','Acaba ne zaman dönecekler? Bilmiyoruz.','adjaba né zaman deunédjekler? bilmiyorouz','Quand reviendront-ils ? Nous ne savons pas. *(Nous-nous-demandons quel temps ils-reviendront ? Nous-ne-pas-savons)*'],
+   ['','Belki bu akşam, belki yarın.','belki bou akcham belki yarın','Peut-être ce soir, peut-être demain.']
+  ],
+  sourceRefs:[[2],[3,4],[5],[6,7],[8],[9,10],[]],
+  sourceInlineRefs:[[['balıkçı',[2]]],[['sandallarla',[3]],['tutuyorlar',[4]]],[['tutmak',[5]]],[['yavaş yavaş',[6]],['geçiyor',[7]]],[['ediyoruz',[8]]],[['dönecekler',[9]],['Bilmiyoruz',[10]]],[]],
+  sourceNotes:[
+   note(1,'balık-çı-lar, les pêcheurs : balık signifie poisson ; le suffixe -çı indique la profession ou l’occupation ; -lar est le pluriel, suffixe qui suit la règle d’harmonie vocalique exposée à la note 4 de la leçon 3.'),
+   note(2,'çok balıkçı, beaucoup de pêcheurs : vous remarquez que le nom reste au singulier après çok, tout comme après kaç ou un nombre. Çok a le sens de très devant un adjectif, beaucoup de devant un nom et beaucoup devant un verbe : çok geliyor, il vient beaucoup/souvent. En revanche, bazı qui signifie certains est suivi d’un pluriel : bazı balıkçılar (phrase 3).'),
+   note(3,'sandal-lar-la, avec des barques : -la est la seconde forme que peut prendre ile, avec, lorsque cette postposition se soude au nom. Rappelez-vous otobüs-le et taksi-y-le dans la leçon 3 (note 6). Ce suffixe suit lui aussi la règle d’alternance vocalique -e, -a (leçon 3, note 4).'),
+   note(4,'balık tut-uyor-lar, litt. « ils prennent du poisson », ou ils pêchent, du verbe balık tutmak, que nous expliquons à la note suivante. À propos de tut-uyor-lar, il faut remarquer deux choses. Premièrement, -lar est la marque de la 3ᵉ personne du pluriel des verbes au présent : de même, vous trouvez à la phrase 3 gidiyor-lar, ils vont. En ce qui concerne la formation même du présent, vous avez noté dans les leçons précédentes qu’on ajoutait au radical du verbe la terminaison -iyor, puis les désinences de personne. Après ist-iyor, il veut ; gel-iyor, il vient ; gid-iyor, il va, il part, vous rencontrez maintenant tut-uyor, il prend et, à la phrase 5, bak-ıyor, il regarde. Donc, la voyelle qui précède -yor varie et nous en expliquerons la raison bientôt. Pour l’instant, nous vous conseillons d’apprendre globalement la forme verbale en -yor de chaque verbe rencontré.'),
+   note(5,'balık tutmak, prendre [du] poisson, c’est-à-dire pêcher. Tut-mak veut dire en premier lieu tenir. Balık tutmak constitue un verbe composé comme il en existe beaucoup en turc. Remarquez bien que balık représente la catégorie poisson. Au singulier, il peut avoir un sens partitif ou collectif, et se traduire par un singulier ou un pluriel en français : du poisson ou des poissons.'),
+   note(6,'yavaş veut dire lent ou lentement, les adjectifs en turc étant souvent employés aussi comme adverbes. Redoublé, cet adverbe a le sens de très lentement ou, dans un autre contexte, tout doucement.'),
+   note(7,'tekneler geçiyor, les bateaux passent : un verbe dont le sujet représente un pluriel de choses reste généralement au singulier. Tekne est un petit bateau de pêche ou de passagers.'),
+   note(8,'onlar-a bak-ıyor-uz, nous les regardons : rappelez-vous que bakmak s’emploie avec le directif (leçon 4, note 11). Au présent, la terminaison de la 1ʳᵉ personne du pluriel du verbe est -uz : bakıyor-uz et, de même, merak ediyor-uz, « étonnement nous-faisons », c’est-à-dire nous nous étonnons. Merak etmek est un verbe composé d’un nom et de etmek, faire, d’un type très fréquent en turc.'),
+   note(9,'dönecekler, ils reviendront. Ne cherchez pas à analyser cette forme pour l’instant.'),
+   note(10,'bil-m-iyor-uz, nous ne savons pas : forme négative de bil-iyoruz. Pour mettre le verbe à la forme négative, on intercale un -m- entre le radical (radical terminé par une consonne) et -iyor, -ıyor, -uyor. Exemples : bak-m-ıyoruz, nous ne regardons pas ; tut-m-uyor-lar, ils ne prennent pas.')
+  ],
+  exercises:[
+   translation('Bu sabah çok rüzgar var.','Ce matin, il y a beaucoup de vent.'),
+   translation('Acaba, balık var mı?','Est-ce qu’il y a du poisson ?'),
+   translation('Çok sandal var.','Il y a beaucoup de barques.'),
+   translation('Biz sandallara bakıyoruz.','Nous, nous regardons les barques.'),
+   translation('Balıkçılar ne zaman Karadeniz’e gidiyorlar?','Les pêcheurs, quand vont-ils à la Mer Noire ?'),
+   translation('Onlar balık tutmak istiyorlar.','Eux, ils veulent prendre du poisson.'),
+   translation('Tekneler Karadeniz’e gidiyor.','Les bateaux vont à la Mer Noire.'),
+   translation('Geçmiyoruz. Gelmiyoruz.','Nous ne passons pas. Nous ne venons pas.'),
+   completion('Bu ....., çok ....... ...','Ce matin, il y a beaucoup de pêcheurs.','Bu sabah, çok balıkçı var.'),
+   completion('Balık ...... .... gidiyorlar.','Ils partent pêcher.','Balık tutmak için gidiyorlar.'),
+   completion('Sandallar ..... ..... geçiyor.','Les barques passent très lentement.','Sandallar yavaş yavaş geçiyor.'),
+   completion('..... ediyoruz.','Nous nous demandons.','Merak ediyoruz.'),
+   completion('..........','Nous ne savons pas.','Bilmiyoruz.'),
+   completion('Belki .. ....., belki .....','Peut-être ce soir, peut-être demain.','Belki bu akşam, belki yarın.')
+  ]
+ },
+ {
+  id:'tr-les-6',sourceLessonNumber:6,level:'A0',sourceTitle:'Bahçede',title:'Dans le jardin',subtitle:'',
+  sourcePages:{dialogue:[27,28,29,30],grammar:[27,28,29,30],exercises:[29,30,31,32]},
+  dialogue:[
+   ['','Nilgün bahçede yalnız oturuyor. Kitap okuyor.','Nilgun bahtchédé yalnız otourouyor. kitap okouyor','Nilgün est assise seule dans le jardin. Elle lit. *(Nilgün jardin-dans seule est-assise. Livre elle-lit)*'],
+   ['','O sırada Ahmet geliyor.','o sırada Ahmet guéliyor','Sur ces entrefaites arrive Ahmet. *(Ce moment-dans Ahmet vient)*'],
+   ['','Ahmet geveze bir çocuk. Soru sormaya başlıyor.','Ahmet guévézé bir tchodjouk. sorou sormaya bachlıyor','Ahmet est un garçon bavard. Il commence à poser des questions. *(Ahmet bavard un garçon. Question demander-à il-commence)*'],
+   ['','Ne okuyorsun? Roman mı?','né okouyorsoun? roman mı','Que lis-tu ? Est-ce un roman ? *(Quoi tu-lis ? Roman mı)*'],
+   ['','Roman değil, hikaye. “Bin Bir Gece” adlı kitap.','roman dé:il hikiâyé. bin bir guédjé adlı kitap','Ce n’est pas un roman, ce sont des contes. Le livre des Mille et Une Nuits. *(Roman ne-pas-[il-est] conte. « Mille Une Nuits » nommé livre)*'],
+   ['','Ama, bu hikayeler çocuklar için!','ama bou hikiâyéler tchodjouklar itchin','Mais ces contes sont pour les enfants ! *(Mais ces contes-les enfants-les pour)*'],
+   ['','Tamam, sen çocuk değilsin.','tamam sen tchodjouk dé:ilsin','Eh bien, tu n’es pas un enfant. *(Eh-bien toi enfant ne-pas-tu-es)*'],
+   ['','Şimdi lütfen buradan git!','chimdi lutfen bouradan guit','Alors, s’il te plaît, va-t’en d’ici ! *(Maintenant s’il-te-plaît ici-de pars)*']
+  ],
+  sourceRefs:[[1,2],[3,4],[5],[6,7],[8],[],[9,10],[11]],
+  sourceInlineRefs:[[['oturuyor',[1]],['okuyor',[2]]],[['sırada',[3]],['geliyor',[4]]],[['sormaya',[5]]],[['okuyorsun',[6]],['mı',[7]]],[['“Bin Bir Gece”',[8]]],[],[['Tamam',[9]],['değilsin',[10]]],[['git',[11]]]],
+  sourceNotes:[
+   note(1,'otur-uyor est le présent de otur-mak, être assis, ok-uyor celui de oku-mak, lire, et başl-ıyor celui de başla-mak, commencer (phrase 3). Comme nous vous l’avons déjà conseillé, apprenez globalement le présent de chaque verbe rencontré.'),
+   note(2,'kitap okuyor, litt. « livre elle-lit », c’est-à-dire elle lit un livre ou elle lit.'),
+   note(3,'o sıra-da, à ce moment-là ; o est le démonstratif qui désigne l’objet ou l’être le plus éloigné de l’interlocuteur, après bu et şu (bu, celui-ci ; şu, celui-là ; o, celui-là là-bas). C’est ainsi qu’il sert de pronom personnel de la 3ᵉ personne du singulier.'),
+   note(4,'gelmek a les sens de venir et arriver.'),
+   note(5,'soru sor-mak signifie demander (= poser) une question. Il s’agit à nouveau d’un verbe composé, mais cette fois-ci, les composantes sont un nom et un verbe de la même famille. Ceci est assez fréquent en turc et nous en rencontrerons d’autres exemples. Le verbe başlamak, commencer à, entraîne le directif. Le verbe sor-mak devient sor-may-a, nous l’expliquerons plus tard. Un verbe terminé par -mek deviendra -mey-e : derse gel-mey-e başlıyor, il commence à venir au cours. Attention : sormak veut dire demander dans le sens d’interroger, mais demander quelque chose pour l’obtenir se traduit par istemek, dont le premier sens est vouloir.'),
+   note(6,'okuyor-sun, tu lis : -sun est la terminaison de la 2ᵉ personne du singulier.'),
+   note(7,'roman mı, [c’est un] roman ? : après la voyelle a, la particule interrogative est mı, comme dans var mı, uzak mı? (leçon 3, note 5).'),
+   note(8,'Bin Bir Gece, 1 001 nuits : vous vous rappelez sans aucun doute qu’après un nombre, le nom reste au singulier (leçons 1, note 2 et 4, note 7).'),
+   note(9,'tamam est un mot qui, en turc, est employé constamment. Dans le langage parlé il remplace evet, oui et peki, bien, d’accord, de même que yok sert à exprimer toutes sortes de négations, non, il n’y en a pas, pas question, etc. Avec ces deux mots, vous pouvez déjà vous faire comprendre un peu partout en toutes circonstances. Mais, nous le répétons, lorsque vous employez ces mots à la place de evet, oui, et hayır, non, il s’agit du langage familier. Dans son sens premier, tamam signifie d’accord quand il est adverbe, et correct, complet, quand il est adjectif.'),
+   note(10,'değil-sin, tu n’es pas ; -sin est le suffixe du verbe être à la 2ᵉ personne du singulier (déjà évoqué dans la note 2 de la leçon 4).'),
+   note(11,'git (2ᵉ personne du singulier) est l’impératif de git-mek : il suffit de supprimer la terminaison de l’infinitif. C’est très simple : gel-mek → gel, viens ; geç-mek → geç, passe ; oku-mak → oku, lis, etc.')
+  ],
+  exercises:[
+   translation('Bahçede bir kız oturuyor.','Une fille est assise dans le jardin.'),
+   translation('Ahmet soru soruyor.','Ahmet pose des questions.'),
+   translation('Kitap okuyorsun.','Tu lis [un] livre.'),
+   translation('Bu romanlar çocuklar için değil.','Ces romans ne sont pas pour les enfants.'),
+   translation('Sen burada yalnız değilsin.','Toi, tu n’es pas seul ici.'),
+   translation('İyi bir kitap okumak istiyorum.','Je veux lire un bon livre.'),
+   translation('Bahçeye git.','Va au jardin.'),
+   completion('Nilgün ..... .......','Nilgün lit [un] livre.','Nilgün kitap okuyor.'),
+   completion('Ahmet .......','Ahmet arrive.','Ahmet geliyor.'),
+   completion('Ne .........?','Que lis-tu ?','Ne okuyorsun?'),
+   completion('Roman ..?','Est-ce un roman ?','Roman mı?'),
+   completion('..., çocuk ........','Toi, tu n’es pas un enfant.','Sen, çocuk değilsin.'),
+   completion('......, buradan ...!','S’il te plaît, va-t’en d’ici !','Lütfen, buradan git!')
+  ]
+ }
 ];
