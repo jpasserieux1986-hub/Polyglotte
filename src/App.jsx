@@ -146,7 +146,7 @@ export default function App(){
  const [answers,setAnswers]=useState(['','','','']);
  const [submitted,setSubmitted]=useState(false);
  const content=lessonContent[languageId]?.[level]?.[lesson];
- const visibleSupplementaryLessons=getSupplementaryLessons(languageId);
+ const visibleSupplementaryLessons=[...getSupplementaryLessons(languageId)].sort((a,b)=>(a.sourceLessonNumber??Number.MAX_SAFE_INTEGER)-(b.sourceLessonNumber??Number.MAX_SAFE_INTEGER));
  const levelGroups=[['A0'],['A1','A2'],['B1','B2'],['C1','C2']];
  const cefrOrder=['A0','A1','A2','B1','B2','C1','C2'];
  const availableLevels=[...new Set([...language.levels,...visibleSupplementaryLessons.map(item=>item.level)])].sort((a,b)=>cefrOrder.indexOf(a)-cefrOrder.indexOf(b));
