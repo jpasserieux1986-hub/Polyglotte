@@ -574,7 +574,7 @@ export const germanSupplementaryLessons = [
   id:'de-les-22',sourceLessonNumber:22,level:'A1',title:'La fête d’anniversaire',sourceTitle:'Das Geburtstagsfest',subtitle:'Parler de la chaleur, de l’âge et organiser une fête',
   sourcePages:{dialogue:[95,97,98],grammar:[95,97,98],exercises:[99,100]},
   dialogue:[
-   ['','Was für eine Hitze!','','Quelle chaleur !'],
+   ['','Was für eine Hitze!','','Quelle chaleur !','Quoi pour une chaleur'],
    ['','Die Schüler haben Glück, sie haben hitzefrei.','','Les écoliers ont de la chance, ils ont congé à cause de la chaleur.'],
    ['','Ja, wir sind zu alt, für uns ist das vorbei.','','Oui, nous sommes trop vieux, pour nous c’est fini.'],
    ['','Sag mal, wie alt bist du eigentlich?','','Dis-moi, quel âge as-tu au fait ?'],
