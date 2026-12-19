@@ -73,7 +73,7 @@ const allSupplementaryLessons = [...supplementaryLessons, ...dutchSupplementaryL
 const getSupplementaryLessons = (languageId) => languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : [];
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
-const renderFrenchItalics = (value) => String(value ?? '').split(/(\*[^*]+\*|\([^()]*\))/g).map((part,index) => part.startsWith('*') && part.endsWith('*') ? <em key={index}>{part.slice(1,-1)}</em> : part.startsWith('(') && part.endsWith(')') ? <em key={index}>{part}</em> : part);
+const renderFrenchItalics = (value) => String(value ?? '').split(/(\*[^*]+\*)/g).map((part,index) => part.startsWith('*') && part.endsWith('*') ? <em key={index}>{part.slice(1,-1)}</em> : part);
 const renderFrenchWithGloss = (translation, gloss) => <>{renderFrenchItalics(translation)}{gloss ? <> <em>({gloss})</em></> : null}</>;
 
 const languagePhrasebookResources = {
