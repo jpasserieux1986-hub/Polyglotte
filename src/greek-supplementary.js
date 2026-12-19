@@ -1,11 +1,11 @@
 // Dialogues complémentaires issus du PDF de méthode grec.
 export const greekSupplementaryLessons = [
  {id:'el-les-10',sourceLessonNumber:10,level:'A1',title:"Dans l’autobus", sourceTitle:"Στο λεωφορείο",subtitle:"Arriver au port et attendre le bateau",dialogue:[
-  ['','Έρχομαι με το λεωφορείο.','Érchome me to leoforío.','J’arrive en bus.'],
-  ['','Είμαι ήδη στο λιμάνι. Κι εσείς, πού είστε;','Íme ídi sto limáni. Ki esís, pú íste?','Je suis déjà au port. Et vous, où êtes-vous ?'],
-  ['','Είμαστε στην αποβάθρα.','Ímaste stin apováthra.','Nous sommes sur le quai.'],
-  ['','Εμείς σε περιμένουμε, αλλά το πλοίο, όχι.','Emís se periménoume, allá to plío, óchi.','Nous, nous t’attendons, mais le bateau, non.'],
-  ['','Άντε, γρήγορα!','Ánte, grígora!','Allez, vite !']
+  ["","Έρχομαι με το λεωφορείο.","Érchome me to leoforío.","J’arrive en *(je-viens avec le)* bus."],
+  ["","Είμαι ήδη στο λιμάνι. Κι εσείς, πού είστε;","Íme ídi sto limáni. Ki esís, pú íste?","Je suis déjà au *(dans-le)* port. Et vous, où êtes-vous ?"],
+  ["","Είμαστε στην αποβάθρα.","Ímaste stin apováthra.","Nous sommes sur le *(en-le)* quai."],
+  ["","Εμείς σε περιμένουμε, αλλά το πλοίο, όχι.","Emís se periménoume, allá to plío, óchi.","Nous, nous t’attendons *(te nous-attendons)*, mais le bateau, non."],
+  ["","Άντε, γρήγορα!","Ánte, grígora!","Allez, [fais] vite !"]
  ],sourceNotes:[
   {number:1,text:'Comme pour στον, au, στο est la fusion de σε et de l’article neutre singulier το, à l’accusatif (cas du complément d’objet). De même au féminin, σε suivi de l’article singulier την donne στην.'},
   {number:2,text:'Nous connaissions la terminaison -ω de la 1re personne du singulier au présent de l’indicatif. Ici, nous découvrons une autre terminaison : -ομαι (έρχομαι, je viens / j’arrive). Il s’agit de la conjugaison de la voix médio-passive ; -ω correspond à la voix active.'},
@@ -23,11 +23,11 @@ export const greekSupplementaryLessons = [
 
 ,
  {id:'el-les-11',sourceLessonNumber:11,level:'A1',title:'Nikos court', sourceTitle:"Ο Νίκος τρέχει",subtitle:'Demander où se trouve quelqu’un et expliquer pourquoi',dialogue:[
-  ['','Λοιπόν, πού είναι ο Νίκος;','Lipón, pú íne o Níkos?','Alors, où est Nikos ?'],
-  ['','Είναι στο λιμάνι. Τρέχει.','Íne sto limáni. Tréchi.','Il est au port. Il court.'],
-  ['','Αχ! Ο Νίκος όλο τρέχει.','Ach! O Níkos ólo tréchi.','Ah ! Nikos est toujours en train de courir.'],
-  ['','Δεν ξέρω γιατί.','Dhen xéro yiatí.','Je ne sais pas pourquoi.'],
-  ['','Γιατί δεν κοιτάζει ποτέ το ρολόι του!','Yiatí dhen kitázi poté to rolói tou!','Parce qu’il ne regarde jamais sa montre !']
+  ["","Λοιπόν, πού είναι ο Νίκος;","Lipón, pú íne o Níkos?","Alors, où est Nikos ?"],
+  ["","Είναι στο λιμάνι. Τρέχει.","Íne sto limáni. Tréchi.","Il est au port. Il court."],
+  ["","Αχ! Ο Νίκος όλο τρέχει.","Ach! O Níkos ólo tréchi.","Ah ! Nikos est toujours en train de courir *(toujours il-court)*."],
+  ["","Δεν ξέρω γιατί.","Dhen xéro yiatí.","Je ne sais pas pourquoi."],
+  ["","Γιατί δεν κοιτάζει ποτέ το ρολόι του!","Yiatí dhen kitázi poté to rolói tou!","Parce qu’il ne regarde jamais sa montre !"]
  ],sourceNotes:[
   {number:1,text:'Όλο, tout le temps, est un adverbe dérivé de l’adjectif όλος, tout.'},
   {number:2,text:'Γιατί sert à la fois d’adverbe interrogatif « pourquoi ? » et de conjonction « parce que ». Précédé de l’article neutre το, το γιατί signifie « le pourquoi », la raison.'}
@@ -48,12 +48,12 @@ export const greekSupplementaryLessons = [
   id:'el-les-12',sourceLessonNumber:12,level:'A1',title:'Les amis',sourceTitle:'Οι φίλοι',subtitle:'Présenter des amis et indiquer où ils habitent',
   sourcePages:{dialogue:[33,34],grammar:[33,34],exercises:[33,34]},
   dialogue:[
-   ['','Η Λίτσα και ο Κώστας είναι φίλοι.','I Lítsa ke o Kóstas íne fíli.','Litsa et Kostas sont amis.'],
-   ['','Μένουν στην Πάτρα.','Ménoun stin Pátra.','Ils habitent à Patras.'],
-   ['','Ο Κώστας είναι ο φίλος του Νίκου.','O Kóstas íne o fílos tou Níkou.','Kostas est l’ami de Nikos.'],
-   ['','Ο Νίκος μένει στην Αθήνα.','O Níkos méni stin Athína.','Nikos habite à Athènes.'],
-   ['','Σήμερα οι τρεις φίλοι είναι στο πλοίο για την Καλόνησο.','Símera i tris fíli íne sto plío ya tin Kalóniso.','Aujourd’hui, les trois amis sont sur le bateau pour Kalonissos.']
-  ],
+  ["","Η Λίτσα και ο Κώστας είναι φίλοι.","I Lítsa ke o Kóstas íne fíli.","Litsa et Kostas sont amis."],
+  ["","Μένουν στην Πάτρα.","Ménoun stin Pátra.","Ils habitent à *(dans-la)* Patras."],
+  ["","Ο Κώστας είναι ο φίλος του Νίκου.","O Kóstas íne o fílos tou Níkou.","Kostas est l’ami de Nikos."],
+  ["","Ο Νίκος μένει στην Αθήνα.","O Níkos méni stin Athína.","Nikos habite à *(dans-la)* Athènes."],
+  ["","Σήμερα οι τρεις φίλοι είναι στο πλοίο για την Καλόνησο.","Símera i tris fíli íne sto plío ya tin Kalóniso.","Aujourd’hui les trois amis sont sur le bateau pour *(la)* Kalonissos."]
+ ],
   sourceNotes:[
    {number:1,text:'Η Πάτρα (« Patras ») est un nom féminin : η Πάτρα au nominatif, την Πάτρα à l’accusatif et της Πάτρας au génitif.'},
    {number:2,text:'Ο φίλος signifie « l’ami ». Le masculin singulier se reconnaît à l’article ο et à la terminaison -ος. Au nominatif pluriel, l’article devient οι et les noms masculins en -ος prennent généralement la terminaison -οι : οι φίλοι (« les amis »).'},
@@ -76,12 +76,12 @@ export const greekSupplementaryLessons = [
  {id:'el-les-13',sourceLessonNumber:13,level:'A1',title:'La mer',sourceTitle:'Η θάλασσα',subtitle:'Voyager en bateau et parler des passagers',
   sourcePages:{dialogue:[35,36,37,38],grammar:[35,36,37,38],exercises:[37,38]},
   dialogue:[
-   ['','Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο!','Tóra to plío dhen íne piá sto limáni, pléi pros to Aigaío!','Maintenant, le bateau n’est plus dans le port, il navigue vers la mer Égée !'],
-   ['','Οι φίλοι βρίσκονται στο κατάστρωμα.','I fíli vrískonde sto katástroma.','Les amis se trouvent sur le pont.'],
-   ['','Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.','Taxidhévoun mazí me állous epivátes se ikonomikí thési.','Ils voyagent avec d’autres passagers en classe économique,','ensemble ; place'],
-   ['','γιατί τα εισιτήρια είναι πιο φθηνά.','Yiatí ta isitíria íne pio fthiná.','parce que les billets sont moins chers.','parce que ; bon-marché'],
-   ['','Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.','To taxídhi ómos dhiarkí dódheka óres perípou.','Le voyage dure cependant environ douze heures.','douze heures environ']
-  ],
+  ["","Τώρα το πλοίο δεν είναι πια στο λιμάνι, πλέει προς το Αιγαίο!","Tóra to plío dhen íne piá sto limáni, pléi pros to Aigaío!","Maintenant, le bateau n’est plus dans le port, il vogue vers [la mer] *(l’)*Égée."],
+  ["","Οι φίλοι βρίσκονται στο κατάστρωμα.","I fíli vrískonde sto katástroma.","Les amis se trouvent sur le pont."],
+  ["","Ταξιδεύουν μαζί με άλλους επιβάτες σε οικονομική θέση.","Taxidhévoun mazí me állous epivátes se ikonomikí thési.","Ils voyagent *(ensemble)* avec d’autres passagers en classe *(place)* économique,"],
+  ["","γιατί τα εισιτήρια είναι πιο φθηνά.","Yiatí ta isitíria íne pio fthiná.","car *(parce que)* les billets sont meilleur marché *(plus bon-marché)*."],
+  ["","Το ταξίδι όμως διαρκεί δώδεκα ώρες περίπου.","To taxídhi ómos dhiarkí dódheka óres perípou.","Le voyage cependant dure environ douze heures *(douze heures environ)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Le grec possède plusieurs mots pour désigner la mer : η θάλασσα désigne la mer en général ; το πέλαγος désigne plutôt la haute mer ou une étendue maritime ; το Αιγαίο πέλαγος est la mer Égée. Le nom πέλαγος est neutre.'},
    {number:2,text:'Το κατάστρωμα signifie « le pont » d’un bateau. C’est un nom neutre en -μα ; son pluriel est τα καταστρώματα.'},
@@ -125,34 +125,34 @@ export const greekSupplementaryLessons = [
  {
   id:'el-les-15-revision-dialogue',sourceLessonNumber:15,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Retrouver un ami au port avant le départ du bateau',
   sourcePages:{dialogue:[43,44]},dialogue:[
-   ['','Γεια σου Λίτσα! Τι κάνεις;','Yia sou Lítsa! Ti kánis?','Salut Litsa ! Comment vas-tu ?'],
-   ['','Καλά, εσύ;','Kalá, esí?','Bien, et toi ?'],
-   ['','Καλά! Ευχαριστώ.','Kalá! Efcharistó.','Bien ! Merci.'],
-   ['','Τι κάνεις εδώ;','Ti kánis edhó?','Qu’est-ce que tu fais ici ?'],
-   ['','Περιμένω τον Νίκο μισή ώρα ήδη.','Periméno ton Níko misí óra ídhi.','J’attends Nikos depuis déjà une demi-heure.'],
-   ['','Και πού είναι;','Ke pú íne?','Et où est-il ?'],
-   ['','Δεν ξέρω και δεν απαντά στο τηλέφωνο.','Dhen xéro ke dhen apandá sto tiléfono.','Je ne sais pas et il ne répond pas au téléphone.'],
-   ['','Φεύγουμε ταξίδι μαζί στην Καλόνησο.','Févghoume taxídhi mazí stin Kalóniso.','Nous partons ensemble en voyage à Kalonissos.'],
-   ['','Τι ώρα είναι τώρα;','Ti óra íne tóra?','Quelle heure est-il maintenant ?'],
-   ['','Είναι πέντε και μισή.','Íne pénte ke misí.','Il est cinq heures et demie.'],
-   ['','Να ο Νίκος! Έρχεται!','Na o Níkos! Érchete!','Ah, voilà Nikos ! Il arrive !'],
-   ['','Άντε, γρήγορα!','Ánde, grígora!','Allez, vite !'],
-   ['','Σε περιμένω αλλά το πλοίο μας δεν περιμένει.','Se periméno allá to plío mas dhen periméni.','Je t’attends, mais notre bateau ne nous attend pas.'],
-   ['','Άντε, γεια σου Λίτσα, καλό ταξίδι!','Ánde, ya sou Lítsa, kaló taxídhi!','Allez, salut Litsa, bon voyage !']
-  ],
+  ["","Γεια σου Λίτσα! Τι κάνεις;","Yia sou Lítsa! Ti kánis?","Salut Litsa ! Comment vas-tu ?"],
+  ["","Καλά, εσύ;","Kalá, esí?","Bien [et] toi ?"],
+  ["","Καλά! Ευχαριστώ.","Kalá! Efcharistó.","Bien, merci."],
+  ["","Τι κάνεις εδώ;","Ti kánis edhó?","Que fais-tu ici ?"],
+  ["","Περιμένω τον Νίκο μισή ώρα ήδη.","Periméno ton Níko misí óra ídhi.","J’attends Nikos [depuis] déjà une demi-heure."],
+  ["","Και πού είναι;","Ke pú íne?","Et où est-il ?"],
+  ["","Δεν ξέρω και δεν απαντά στο τηλέφωνο.","Dhen xéro ke dhen apandá sto tiléfono.","Je ne sais pas et il ne répond pas au téléphone."],
+  ["","Φεύγουμε ταξίδι μαζί στην Καλόνησο.","Févghoume taxídhi mazí stin Kalóniso.","Nous partons ensemble en voyage à Kalonissos."],
+  ["","Τι ώρα είναι τώρα;","Ti óra íne tóra?","Quelle heure est-il maintenant ?"],
+  ["","Είναι πέντε και μισή.","Íne pénte ke misí.","Il est cinq heures et demie."],
+  ["","Να ο Νίκος! Έρχεται!","Na o Níkos! Érchete!","Voilà Nikos ! Il arrive *(vient)* !"],
+  ["","Άντε, γρήγορα!","Ánde, grígora!","Allez ! Dépêche-toi *(vite)* !"],
+  ["","Σε περιμένω αλλά το πλοίο μας δεν περιμένει.","Se periméno allá to plío mas dhen periméni.","Je t’attends mais notre bateau n’attend pas."],
+  ["","Άντε, γεια σου Λίτσα, καλό ταξίδι!","Ánde, ya sou Lítsa, kaló taxídhi!","Allez, salut Litsa, bon voyage !"]
+ ],
   sourceNotes:[],exercises:[]
  },
  {
   id:'el-les-15',sourceLessonNumber:15,level:'A1',title:'Le golfe Saronique',sourceTitle:'Ο Σαρωνικός κόλπος',subtitle:'Observer les îles depuis le pont du bateau',
   sourcePages:{dialogue:[43,44,45,46],grammar:[45,46],exercises:[47,48]},
   dialogue:[
-   ['','Από το κατάστρωμα βλέπουμε τα νησιά του Σαρωνικού κόλπου.','Apó to katástroma vlépoume ta nisiá tou Saronikoú kólpou.','Du pont, nous voyons les îles du golfe Saronique.'],
-   ['','Ξέρεις ποια είναι αυτά τα νησιά;','Xéris pia íne aftá ta nisiá?','Sais-tu quelles sont ces îles ?'],
-   ['','Λοιπόν, βλέπω καλά τη Σαλαμίνα και την Αίγινα.','Lipón, vlépo kalá ti Salamína ke tin Égina.','Eh bien, je vois bien Salamine et Égine.'],
-   ['','Ναι, είναι μεγάλα νησιά.','Ne, íne megála nisiá.','Oui, ce sont de grandes îles.'],
-   ['','Αλλά την Ύδρα δεν τη βλέπουμε. Γιατί;','Allá tin Ídhra dhen ti vlépoume. Yiatí?','Mais nous ne voyons pas Hydra. Pourquoi ?'],
-   ['','Γιατί είναι πίσω από τα βουνά εκεί πέρα.','Yiatí íne píso apó ta vouná ekí péra.','Parce qu’elle est derrière les montagnes, par là-bas.']
-  ],
+  ["","Από το κατάστρωμα βλέπουμε τα νησιά του Σαρωνικού κόλπου.","Apó to katástroma vlépoume ta nisiá tou Saronikoú kólpou.","Du pont nous voyons les îles du golfe Saronique."],
+  ["","Ξέρεις ποια είναι αυτά τα νησιά;","Xéris pia íne aftá ta nisiá?","Sais-tu quelles sont ces *(ces les)* îles ?"],
+  ["","Λοιπόν, βλέπω καλά τη Σαλαμίνα και την Αίγινα.","Lipón, vlépo kalá ti Salamína ke tin Égina.","Bon *(alors)*, je vois bien *(la)* Salamine et *(la)* Égine."],
+  ["","Ναι, είναι μεγάλα νησιά.","Ne, íne megála nisiá.","Oui, ce sont de grandes îles."],
+  ["","Αλλά την Ύδρα δεν τη βλέπουμε. Γιατί;","Allá tin Ídhra dhen ti vlépoume. Yiatí?","Mais on ne voit pas Hydra *(la Hydra ne-pas la voyons)*. Pourquoi ?"],
+  ["","Γιατί είναι πίσω από τα βουνά εκεί πέρα.","Yiatí íne píso apó ta vouná ekí péra.","Parce qu’elle est derrière les montagnes par là-bas *(là loin)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Ποιος, ποια, ποιο est le pronom ou adjectif interrogatif « qui ? », « quel ? », « lequel ? ». Il s’accorde avec le nom en genre, en nombre et en cas : ποιος (masculin), ποια (féminin), ποιο (neutre). Devant un nom, il sert à demander lequel ou quel type : ποια νησιά (« quelles îles ? »), ποιο εισιτήριο (« quel billet ? »).'},
    {number:2,text:'Αυτά est la forme neutre plurielle du pronom démonstratif αυτός, αυτή, αυτό (« celui-ci, celle-ci, ceci »). Placé devant l’article défini, il fonctionne comme adjectif démonstratif : αυτά τα νησιά (« ces îles »). Il s’accorde avec le nom ; il peut aussi s’employer seul comme pronom.'},
@@ -178,13 +178,13 @@ export const greekSupplementaryLessons = [
   id:'el-les-16',sourceLessonNumber:16,level:'A1',title:'Qui veut un café ?',sourceTitle:'Ποιος θέλει έναν καφέ;',subtitle:'Aller boire quelque chose au bar et trouver une place',
   sourcePages:{dialogue:[49,50],grammar:[49,50],exercises:[51,52]},
   dialogue:[
-   ['','Παιδιά, πάμε να πιούμε κάτι στο μπαρ!','Pedhiá, páme na píoume káti sto bar!','Les amis, allons boire quelque chose au bar !',['enfants','que nous buvions']],
-   ['','Θέλω να πιω έναν καφέ, εσείς;','Thélo na pio énan kafé, esís?','Je voudrais boire un café, et vous ?','je veux que je boive'],
-   ['','Κι εγώ. Άντε, πάμε!','Ki egó. Ánde, páme!','Moi aussi. Allez, allons-y !'],
-   ['','Ο Κώστας και οι φίλοι του φθάνουν στο μπαρ.','O Kóstas ke i fíli tou fthánoun sto bar.','Kostas et ses amis arrivent au bar.'],
-   ['','Πού καθόμαστε;','Pú kathómaste?','Où nous asseyons-nous ?'],
-   ['','Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.','Ekí, kondá sto paráthyro échi éna trapezáki eléfthero.','Là, près de la fenêtre, il y a une petite table libre.','petite-table']
-  ],
+  ["","Παιδιά, πάμε να πιούμε κάτι στο μπαρ!","Pedhiá, páme na píoume káti sto bar!","Les garçons *(enfants)*, allons boire *(que nous-buvions)* quelque chose au bar !"],
+  ["","Θέλω να πιω έναν καφέ, εσείς;","Thélo na pio énan kafé, esís?","Je voudrais boire *(je-veux que je boive)* un café, [et] vous ?"],
+  ["","Κι εγώ. Άντε, πάμε!","Ki egó. Ánde, páme!","Moi aussi *(et moi)*. Bon, allons[-y] !"],
+  ["","Ο Κώστας και οι φίλοι του φθάνουν στο μπαρ.","O Kóstas ke i fíli tou fthánoun sto bar.","Kostas et ses amis arrivent au bar."],
+  ["","Πού καθόμαστε;","Pú kathómaste?","Où s’assied-on *(nous-nous-asseyons)* ?"],
+  ["","Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.","Ekí, kondá sto paráthyro échi éna trapezáki eléfthero.","Là, près de la fenêtre, il [y] a une table *(petite-table)* libre."]
+ ],
   sourceNotes:[
    {number:1,text:'Παιδιά est le vocatif pluriel de παιδί (« enfant »). Il sert à interpeller familièrement un groupe. En français, on peut le rendre selon le contexte par « les amis », « les enfants » ou « les gars » ; il n’est pas toujours nécessaire de le traduire.'},
    {number:2,text:'Le grec moderne n’a pas d’infinitif. Après θέλω (« vouloir »), on emploie να suivi d’un verbe au subjonctif : θέλω να πιω (« je veux boire »). Le radical πι- est celui du verbe πίνω (« boire »).'},
@@ -209,14 +209,14 @@ export const greekSupplementaryLessons = [
   id:'el-les-17',sourceLessonNumber:17,level:'A1',title:'La commande',sourceTitle:'Η παραγγελία',subtitle:'Commander un café et remercier le serveur',
   sourcePages:{dialogue:[51,52,53,54,55,56],grammar:[51,52,53,54],exercises:[55,56]},
   dialogue:[
-   ['','Έρχεται ο σερβιτόρος.','Érchete o servitóros.','Le garçon arrive.'],
-   ['','Τι θα πιείτε;','Ti tha píite?','Que voulez-vous boire ?'],
-   ['','Λοιπόν, έναν ελληνικό καφέ γλυκό, φραπέ και μια πορτοκαλάδα, παρακαλώ.','Lipón, énan ellinikó kafé glikó, frappé ke mia portokaládha, parakaló.','Alors, un café grec sucré, un frappé et un jus d’orange, s’il vous plaît.'],
-   ['','Μετά από λίγη ώρα, ο σερβιτόρος φέρνει την παραγγελία και ένα ποτήρι νερό και λέει:','Metá apó líghi óra, o servitóros férni tin paraggelía ke éna potíri neró ke léi:','Après quelques instants, le garçon apporte la commande et un verre d’eau, et dit :'],
-   ['','Ορίστε!','Oríste!','Voilà !'],
-   ['','Ο Κώστας πληρώνει και λέει:','O Kóstas pliróni ke léi:','Kostas paie et dit :'],
-   ['','Ευχαριστούμε.','Efcharistoúme.','Merci.']
-  ],
+  ["","Έρχεται ο σερβιτόρος.","Érchete o servitóros.","Le garçon *(serveur)* arrive."],
+  ["","Τι θα πιείτε;","Ti tha píite?","Que voulez-vous boire *(que boirez-vous)* ?"],
+  ["","Λοιπόν, έναν ελληνικό καφέ γλυκό, φραπέ και μια πορτοκαλάδα, παρακαλώ.","Lipón, énan ellinikó kafé glikó, frappé ke mia portokaládha, parakaló.","Alors : un café grec sucré, un [café] frappé et un jus d’orange *(orangeade)*, s’il vous plaît."],
+  ["","Μετά από λίγη ώρα, ο σερβιτόρος φέρνει την παραγγελία και ένα ποτήρι νερό και λέει:","Metá apó líghi óra, o servitóros férni tin paraggelía ke éna potíri neró ke léi:","Peu de temps après *(suite à un-peu-de temps)*, le garçon leur apporte les boissons *(la commande)* et un verre d’eau, et dit :"],
+  ["","Ορίστε!","Oríste!","Voici *(déterminez)*."],
+  ["","Ο Κώστας πληρώνει και λέει:","O Kóstas pliróni ke léi:","Kostas paie et dit :"],
+  ["","Ευχαριστούμε.","Efcharistoúme.","Merci *(nous-remercions)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Ο σερβιτόρος (« le serveur ») est masculin ; la forme féminine est η σερβιτόρα (« la serveuse »). Le mot est un emprunt à l’italien servitore. Le grec possède aussi το γκαρσόνι, emprunté au français « garçon ».'},
    {number:2,text:'Τι θα πιείτε; signifie « Que voulez-vous boire ? ». Θα marque ici une action envisagée ou souhaitée ; le verbe qui suit est au subjonctif, introduit par να lorsqu’il est exprimé.'},
@@ -239,13 +239,13 @@ export const greekSupplementaryLessons = [
   id:'el-les-18',sourceLessonNumber:18,level:'A1',title:'Les langues étrangères',sourceTitle:'Οι ξένες γλώσσες',subtitle:'Parler des langues que l’on comprend et que l’on parle',
   sourcePages:{dialogue:[57,58,59,60],grammar:[57,58,59,60],exercises:[59,60]},
   dialogue:[
-   ['','Στο μπαρ κάθονται Έλληνες και μερικοί ξένοι τουρίστες.','Sto bar káthonde Éllines ke merikí xéni tourístes.','Au bar sont assis des Grecs et quelques touristes étrangers.'],
-   ['','Ακούμε πολλές ξένες γλώσσες εδώ.','Akoúme pollés xénes glósses edhó.','On entend beaucoup de langues étrangères ici.'],
-   ['','Δεν μου λες, πόσες γλώσσες μιλάς;','Dhen mou les, p óses glósses milás?','Dis-moi, combien de langues parles-tu ?'],
-   ['','Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.','Tésseris: elliniká, galliká, angliká ke italiká.','Quatre : le grec, le français, l’anglais et l’italien.'],
-   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.'],
-   ['','Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…','A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…','Ah ! Maintenant, je comprends pourquoi tu aimes les langues étrangères…']
-  ],
+  ["","Στο μπαρ κάθονται Έλληνες και μερικοί ξένοι τουρίστες.","Sto bar káthonde Éllines ke merikí xéni tourístes.","Au bar il y a *(sont assis)* [des] Grecs et quelques touristes étrangers."],
+  ["","Ακούμε πολλές ξένες γλώσσες εδώ.","Akoúme pollés xénes glósses edhó.","On entend *(nous entendons)* beaucoup de langues étrangères ici."],
+  ["","Δεν μου λες, πόσες γλώσσες μιλάς;","Dhen mou les, p óses glósses milás?","Dis-moi *(ne-pas me tu-dis)*, combien de langues parles-tu ?"],
+  ["","Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.","Tésseris: elliniká, galliká, angliká ke italiká.","Quatre : le grec, le français, l’anglais et l’italien."],
+  ["","Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.","Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.","D’ailleurs *(vérité)*, les deux jolies jeunes filles à côté de nous sont Italiennes, elles parlent italien."],
+  ["","Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…","A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…","Ah ! Maintenant je comprends pourquoi tu aimes *(te plaisent)* les langues étrangères…"]
+ ],
   sourceNotes:[
    {number:1,text:'Έλληνας (« un Grec ») a pour pluriel Έλληνες. Les noms de nationalité prennent une majuscule en grec. L’adjectif ελληνικός signifie « grec » : ελληνικά désigne aussi la langue grecque.'},
    {number:2,text:'Δεν μου λες est une expression familière qui signifie littéralement « ne me dis-tu pas ? », mais s’emploie comme « dis-moi ».'},
@@ -273,13 +273,13 @@ export const greekSupplementaryLessons = [
   id:'el-les-19',sourceLessonNumber:19,level:'A1',title:'Petites îles',sourceTitle:'Μικρά νησιά',subtitle:'Parler de petites îles et de leurs habitants',
   sourcePages:{dialogue:[61,62],grammar:[61,62,63,64],exercises:[63,64]},
   dialogue:[
-   ['','Οι νέοι γυρίζουν στο κατάστρωμα.','I néi yirízoun sto katástroma.','Les jeunes retournent sur le pont.'],
-   ['','Για πες μου, ποια είναι εκείνα τα μικρά νησιά;','Yia pes mou, pia íne ekína ta mikrá nisiá?','Dis-moi, quelles sont ces petites îles-là ?'],
-   ['','Δεν ξέρω πώς τα λένε.','Dhen xéro pós ta léne.','Je ne sais pas comment elles s’appellent.'],
-   ['','Είναι πολύ μικρά νησιά όπου δεν υπάρχουν σπίτια.','Íne polí mikrá nisiá ópou dhen ipárchoun spítia.','Ce sont de très petites îles où il n’y a pas de maisons.'],
-   ['','Δηλαδή δεν υπάρχει κανείς;','Dhiladhí dhen ipárchi kanís?','C’est-à-dire qu’il n’y a personne ?'],
-   ['','Ε, όχι! Αφού δεν έχουν νερό…','E, óchi! Afoú dhen échoun neró…','Ben non ! Puisqu’elles n’ont pas d’eau…']
-  ],
+  ["","Οι νέοι γυρίζουν στο κατάστρωμα.","I néi yirízoun sto katástroma.","Les jeunes retournent sur le pont :"],
+  ["","Για πες μου, ποια είναι εκείνα τα μικρά νησιά;","Yia pes mou, pia íne ekína ta mikrá nisiá?","Dis-moi voir, quelles sont ces petites îles-là ?"],
+  ["","Δεν ξέρω πώς τα λένε.","Dhen xéro pós ta léne.","Je ne connais pas leurs noms *(les ils-appellent)* ?"],
+  ["","Είναι πολύ μικρά νησιά όπου δεν υπάρχουν σπίτια.","Íne polí mikrá nisiá ópou dhen ipárchoun spítia.","Ce sont de très petites îles où il n’y a pas d’habitation *(là-où ne-pas existent maisons)*."],
+  ["","Δηλαδή δεν υπάρχει κανείς;","Dhiladhí dhen ipárchi kanís?","C’est-à-dire [qu’]il n’y a personne ?"],
+  ["","Ε, όχι! Αφού δεν έχουν νερό…","E, óchi! Afoú dhen échoun neró…","Ben non ! Puisqu’il n’y a pas *(elles n’ont pas)* d’eau…"]
+ ],
   sourceNotes:[
    {number:1,text:'Ο νέος (« le jeune homme ») est masculin ; η νέα est féminin. Le pluriel οι νέοι peut désigner les jeunes gens.'},
    {number:2,text:'Για πες μου est une tournure familière qui sert à encourager quelqu’un à répondre : « allez, dis-moi ». Για peut fonctionner comme particule exhortative.'},
@@ -303,12 +303,12 @@ export const greekSupplementaryLessons = [
   id:'el-les-20',sourceLessonNumber:20,level:'A1',title:'Le voyage vers Kalonissos',sourceTitle:'Το ταξίδι στην Καλόνησο',subtitle:'Faire escale et réserver une cabine sur le bateau',
   sourcePages:{dialogue:[63,64,65,66],grammar:[63,64,65,66],exercises:[65,66,67,68]},
   dialogue:[
-   ['','Από τον Πειραιά τα πλοία δεν πηγαίνουν κατευθείαν στην Καλόνησο.','Apó ton Pireá ta plía dhen piyénoun katefthían stin Kalóniso.','Du Pirée, les bateaux ne vont pas directement à Kalonissos.'],
-   ['','Κάνουν στάσεις σε άλλα νησιά όπως στη Χίο.','Kánoun stáseis se áll a nisiá ópos sti Chío.','Ils font escale dans d’autres îles, comme à Chios.'],
-   ['','Μετά από δέκα ή δώδεκα ώρες φθάνουν στο λιμάνι της Καλόνησου.','Metá apó dhéka í dódheka óres fthánoun sto limáni tis Kalónisou.','Après dix ou douze heures, ils arrivent au port de Kalonissos.'],
-   ['','Κάποιοι επιβάτες κλείνουν μια καμπίνα.','Kápioi epivátes klínoun mia kabína.','Certains passagers réservent une cabine.'],
-   ['','Οι καμπίνες όμως είναι πιο ακριβές από τις θέσεις στο κατάστρωμα.','I kabínes ómos íne pio akrivés apó tis thésis sto katástroma.','Les cabines sont cependant plus chères que les places sur le pont.']
-  ],
+  ["","Από τον Πειραιά τα πλοία δεν πηγαίνουν κατευθείαν στην Καλόνησο.","Apó ton Pireá ta plía dhen piyénoun katefthían stin Kalóniso.","Du Pirée, les bateaux ne vont pas directement à Kalonissos."],
+  ["","Κάνουν στάσεις σε άλλα νησιά όπως στη Χίο.","Kánoun stáseis se áll a nisiá ópos sti Chío.","Ils font escale *(arrêt)* dans d’autres îles comme Chios."],
+  ["","Μετά από δέκα ή δώδεκα ώρες φθάνουν στο λιμάνι της Καλόνησου.","Metá apó dhéka í dódheka óres fthánoun sto limáni tis Kalónisou.","Après *(suite à)* dix ou douze heures ils arrivent au port de Kalonissos."],
+  ["","Κάποιοι επιβάτες κλείνουν μια καμπίνα.","Kápioi epivátes klínoun mia kabína.","Certains passagers réservent une cabine."],
+  ["","Οι καμπίνες όμως είναι πιο ακριβές από τις θέσεις στο κατάστρωμα.","I kabínes ómos íne pio akrivés apó tis thésis sto katástroma.","Les cabines sont cependant plus chères que les places sur le pont."]
+ ],
   sourceNotes:[
    {number:1,text:'Από signifie « de, depuis » et indique l’origine ou le point de départ. Από τον Πειραιά (« depuis le Pirée ») est suivi de l’accusatif.'},
    {number:2,text:'Πηγαίνω signifie « aller ». Κατευθείαν signifie « directement ». Στάση signifie « arrêt, escale » ; son pluriel est στάσεις.'},
@@ -353,31 +353,31 @@ export const greekSupplementaryLessons = [
  {
   id:'el-les-21-revision-dialogue',sourceLessonNumber:21,level:'A1',title:'Dialogue de révision',sourceTitle:'Διάλογος επανάληψης',subtitle:'Prendre le bus pour le Pirée et parler des langues',
   sourcePages:{dialogue:[71,72]},dialogue:[
-   ['','Ποιο λεωφορείο πάει προς Πειραιά;','Pio leoforío pái pros Pireá?','Quel bus va au Pirée ?'],
-   ['','Εκείνο το λεωφορείο. Αλλά γρήγορα, φεύγει!','Ekíno to leoforío. Allá grígora, févgi!','Ce bus-là. Mais vite, il part !'],
-   ['','Ευχαριστούμε.','Efcharistoúme.','Merci.'],
-   ['','Γεια σας, δύο εισιτήρια για τον Πειραιά, παρακαλώ.','Yia sas, dhío isitíria ya ton Pireá, parakaló.','Bonjour, deux billets pour le Pirée, s’il vous plaît.'],
-   ['','Ορίστε.','Oríste.','Voilà.'],
-   ['','Έχει θέσεις κοντά στο παράθυρο.','Échi thésis kondá sto paráthyro.','Il y a des places près de la fenêtre.'],
-   ['','Κανείς δεν κάθεται στις πίσω θέσεις, πάντα…','Kanís dhen káth ete stis píso thésis, pánda…','Personne ne s’assoit aux places du fond, toujours…'],
-   ['','Τι γλώσσα μιλάνε αυτοί οι επιβάτες;','Ti glóssa miláne aftí i epivátes?','Quelle langue parlent ces passagers ?'],
-   ['','Ιταλικά.','Italiká.','Italien.'],
-   ['','Μιλάς και ιταλικά;','Milás ke italiká?','Tu parles aussi italien ?'],
-   ['','Αφού η κοπέλα μου είναι Ιταλίδα…','Afoú i kopéla mou íne Italídha…','Puisque ma petite amie est italienne…']
-  ],
+  ["","Ποιο λεωφορείο πάει προς Πειραιά;","Pio leoforío pái pros Pireá?","Quel bus va au Pirée ?"],
+  ["","Εκείνο το λεωφορείο. Αλλά γρήγορα, φεύγει!","Ekíno to leoforío. Allá grígora, févgi!","Ce bus-là. Mais [faites] vite il part bientôt *(dans peu)*."],
+  ["","Ευχαριστούμε.","Efcharistoúme.","Merci ! *(nous remercions)*."],
+  ["","Γεια σας, δύο εισιτήρια για τον Πειραιά, παρακαλώ.","Yia sas, dhío isitíria ya ton Pireá, parakaló.","Bonjour ! Deux billets pour le Pirée, s’il vous plaît."],
+  ["","Ορίστε.","Oríste.","Je vous en prie."],
+  ["","Έχει θέσεις κοντά στο παράθυρο.","Échi thésis kondá sto paráthyro.","Viens ! Il y a des places près de la fenêtre."],
+  ["","Κανείς δεν κάθεται στις πίσω θέσεις, πάντα…","Kanís dhen káth ete stis píso thésis, pánda…","Personne ne s’assied sur les sièges arrière *(sur les arrière sièges)*, allons[-y] !"],
+  ["","Τι γλώσσα μιλάνε αυτοί οι επιβάτες;","Ti glóssa miláne aftí i epivátes?","Quelle langue parlent ces passagers ?"],
+  ["","Ιταλικά.","Italiká.","Italien."],
+  ["","Μιλάς και ιταλικά;","Milás ke italiká?","Tu parles aussi italien ?"],
+  ["","Αφού η κοπέλα μου είναι Ιταλίδα…","Afoú i kopéla mou íne Italídha…","Puisque ma petite amie est Italienne…"]
+ ],
   sourceNotes:[],exercises:[]
  },
  {
   id:'el-les-22',sourceLessonNumber:22,level:'A1',title:'Les îles de la mer Égée',sourceTitle:'Τα νησιά του Αιγαίου',subtitle:'Décrire un itinéraire maritime entre les îles',
   sourcePages:{dialogue:[73,74,75,76],grammar:[73,74,75,76],exercises:[75,76]},
   dialogue:[
-   ['','Η Καλόνησος βρίσκεται κοντά στην τουρκική ακτή.','I Kalónisos vrískete kondá stin tourkikí aktí.','Kalonissos se trouve près de la côte turque.'],
-   ['','Το φέρι μποτ περνά πρώτα μπροστά από το Σούνιο.','To féribót pern á próta brostá apó to Soúnio.','Le ferry passe d’abord devant le cap Sounion.'],
-   ['','Έπειτα περνά ανάμεσα από την Εύβοια και την Άνδρο','Épeta pern á anámesa apó tin Évia ke tin Ándro','Ensuite, il passe entre l’Eubée et Andros'],
-   ['','και συνεχίζει προς τη Χίο.','ke sinechízi pros ti Chío.','et continue vers Chios.'],
-   ['','Μετά από τη στάση στη Χίο, το φέρι πηγαίνει στην Καλόνησο.','Metá apó ti stá si sti Chío, to féri piyéni stin Kalóniso.','Après l’escale à Chios, le ferry va à Kalonissos.'],
-   ['','Η πρωτεύουσα της Καλόνησου ονομάζεται Λιμένας.','I protévousa tis Kalónisou onom ázete Liménas.','La capitale de Kalonissos s’appelle Liménas.']
-  ],
+  ["","Η Καλόνησος βρίσκεται κοντά στην τουρκική ακτή.","I Kalónisos vrískete kondá stin tourkikí aktí.","Kalonissos se trouve près de la côte turque."],
+  ["","Το φέρι μποτ περνά πρώτα μπροστά από το Σούνιο.","To féribót pern á próta brostá apó to Soúnio.","Le ferry passe d’abord devant le [cap] Sounion."],
+  ["","Έπειτα περνά ανάμεσα από την Εύβοια και την Άνδρο","Épeta pern á anámesa apó tin Évia ke tin Ándro","Ensuite, il passe entre l’Eubée et Andros"],
+  ["","και συνεχίζει προς τη Χίο.","ke sinechízi pros ti Chío.","et poursuit *(continue)* vers Chios."],
+  ["","Μετά από τη στάση στη Χίο, το φέρι πηγαίνει στην Καλόνησο.","Metá apó ti stá si sti Chío, to féri piyéni stin Kalóniso.","Après *(suite à)* l’escale à Chios, le ferry va à Kalonissos."],
+  ["","Η πρωτεύουσα της Καλόνησου ονομάζεται Λιμένας.","I protévousa tis Kalónisou onom ázete Liménas.","La capitale de Kalonissos s’appelle Liménas."]
+ ],
   sourceNotes:[
    {number:1,text:'Βρίσκεται (« se trouve, est situé ») est une forme de βρίσκομαι, verbe à la voix médio-passive.'},
    {number:2,text:'Το φέρι μποτ est un emprunt à l’anglais ferry-boat. Il désigne un bateau qui transporte des passagers et des véhicules.'},
