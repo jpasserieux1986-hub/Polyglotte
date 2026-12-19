@@ -1,11 +1,11 @@
 // Dialogues complémentaires issus du PDF de méthode portugais européen.
 export const portugueseSupplementaryLessons = [
  {id:'pt-les-2',sourceLessonNumber:2,level:'A1',title:"Açorienne à Lisbonne", sourceTitle:"A açoriana em Lisboa",subtitle:"Parler de son lieu d’habitation et de ses origines",dialogue:[
-  ['','Moras em Lisboa?','','Habites-tu à Lisbonne ?'],
-  ['','Sim, moro, mas não sou de cá.','','Oui, j’y habite, mais je ne suis pas d’ici (originaire d’ici).'],
-  ['','De onde és?','','D’où es-tu ?'],
-  ['','Sou de Ponta Delgada, nos Açores.','','Je suis de Ponta Delgada, aux Açores.'],
-  ['','Mas não tens pronúncia açoriana?','','Mais tu n’as pas l’accent açorien ?']
+  ["","Moras em Lisboa?","","Habites[-tu] à Lisbonne ?"],
+  ["","Sim, moro, mas não sou de cá.","","Oui, [j’y] habite, mais [je] ne suis [pas] [originaire] d’*(de)* ici."],
+  ["","De onde és?","","D’*(de)* où es[-tu] ?"],
+  ["","Sou de Ponta Delgada, nos Açores.","","[Je] suis [originaire] de Ponta Delgada, aux *(en-les)* Açores."],
+  ["","Mas não tens pronúncia açoriana?","","Mais [tu] n’as [pas d’]accent *(prononciation)* açoréen *(açoréenne)* !"]
  ],sourceNotes:[
   {number:2,text:'La préposition em indique le lieu où quelqu’un ou quelque chose se situe. Elle peut être traduite en français par « en » (em França, en France ; em Angola, en Angola) ou par « à » (em Lisboa, à Lisbonne ; nos Estados Unidos, aux États-Unis).'}
  ],exercises:[
@@ -22,12 +22,12 @@ export const portugueseSupplementaryLessons = [
 
 ,
  {id:'pt-les-3',sourceLessonNumber:3,level:'A1',title:'Les employées Ana', sourceTitle:"As empregadas Ana",subtitle:'Présenter des personnes et accorder les mots',dialogue:[
-  ['','Este é o novo funcionário, o João.','','Voici le nouvel employé, João.'],
-  ['','Muito prazer, João. Bem-vindo!','','Enchanté, João. Bienvenue !'],
-  ['','Muito obrigado.','','Merci beaucoup (très obligé).'],
-  ['','Nós somos a Ana Cristina, a Ana Isabel e a Ana Sofia. Ele é o Nuno.','','Nous sommes Ana Cristina, Ana Isabel et Ana Sofia. Lui, c’est Nuno.'],
-  ['','Vocês são três Anas!','','Vous êtes trois Ana !'],
-  ['','Sim, aqui elas são só três Anas, mas lá trabalham quatro!','','Oui, ici elles sont seulement trois Ana, mais là-bas elles sont quatre à travailler !']
+  ["","Este é o novo funcionário, o João.","","Voici *(celui-ci est)* le nouvel employé, *(le)* João."],
+  ["","Muito prazer, João. Bem-vindo!","","Enchanté *(beaucoup plaisir)*, João. Bienvenue !"],
+  ["","Muito obrigado.","","Merci beaucoup *(très obligé)*."],
+  ["","Nós somos a Ana Cristina, a Ana Isabel e a Ana Sofia. Ele é o Nuno.","","Nous sommes *(la)* Ana Cristina, *(la)* Ana Isabel et elle [c’]est *(la)* Ana Sofia. Lui *(il)* [c’]est *(le)* Nuno."],
+  ["","Vocês são três Anas!","","Vous êtes trois Ana !"],
+  ["","Sim, aqui elas são só três Anas, mas lá trabalham quatro!","","Oui, ici elles sont juste *(seulement)* trois Ana, mais là [il y en a] quatre [qui] travaillent *(travaillent quatre)* !"]
  ],sourceNotes:[
   {number:1,text:'En portugais comme en français, les noms, les adjectifs et les déterminants s’accordent en genre (masculin, féminin) et en nombre (singulier, pluriel). Bem-vindo est masculin ; bem-vinda est féminin. Funcionário signifie « employé » et funcionárias « employées ».'},
   {number:2,text:'Muito prazer est une formule utilisée pour répondre à une présentation. Elle peut se traduire par « enchanté(e) » ; littéralement, l’expression signifie « beaucoup de plaisir ».'},
@@ -44,13 +44,13 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-4',sourceLessonNumber:4,level:'A1',title:'La petite Inês',sourceTitle:'A pequena Inês',subtitle:'Présenter un enfant et décrire sa timidité',
   sourcePages:{dialogue:[11,12],grammar:[11,12],exercises:[11,12]},
   dialogue:[
-   ['','Olá, Joana!','','Salut, Joana !'],
-   ['','Bom dia, Senhor Gomes! Como está?','','Bonjour, monsieur Gomes ! Comment allez-vous ?'],
-   ['','Bem, obrigado. Quem é esta menina pequena?','','Bien, merci. Qui est cette petite fille ?'],
-   ['','É a minha filha Inês.','','C’est ma fille Inês.'],
-   ['','Inês, és muito bonita!','','Inês, tu es très jolie !'],
-   ['','Agora não abre a boca. Está muito envergonhada.','','Maintenant, elle n’ouvre plus la bouche. Elle est très timide.']
-  ],
+  ["","Olá, Joana!","","Salut, Joana !"],
+  ["","Bom dia, Senhor Gomes! Como está?","","Bonjour *(bon jour)*, monsieur Gomes. Comment allez[-vous] *(il-est)* ?"],
+  ["","Bem, obrigado. Quem é esta menina pequena?","","Bien, merci *(obligé)*. Qui est cette petite fille *(fille petite)* ?"],
+  ["","É a minha filha Inês.","","[C’]est *(la)* ma fille Inês !"],
+  ["","Inês, és muito bonita!","","Inês, [tu] es très jolie !"],
+  ["","Agora não abre a boca. Está muito envergonhada.","","*(maintenant)* [elle] n’ouvre [pas] la bouche. [Elle] est très timide."]
+ ],
   sourceNotes:[
    {number:1,text:'Gomes est un nom de famille portugais relativement fréquent.'},
    {number:2,text:'Está est la troisième personne du singulier du verbe estar (« être »). Le vouvoiement avec o senhor ou a senhora se construit également à la troisième personne.'},
@@ -76,12 +76,12 @@ export const portugueseSupplementaryLessons = [
  id:'pt-les-5',sourceLessonNumber:5,level:'A1',title:'Au travail',sourceTitle:'No trabalho',subtitle:'Parler des langues que l’on connaît',
   sourcePages:{dialogue:[15,16],grammar:[15,16],exercises:[15,16]},
   dialogue:[
-   ['','Senhor Silva, quantas línguas fala?','','Monsieur Silva, combien de langues parlez-vous ?'],
-   ['','Falo três línguas: português, inglês e um pouco de espanhol.','','Je parle trois langues : portugais, anglais et un peu d’espagnol.'],
-   ['','Não sabe francês?','','Vous ne savez pas parler français ?'],
-   ['','Estudei três anos, mas agora só sei escrever “Olá” e “Adeus” em francês.','','J’ai étudié trois ans, mais maintenant je sais seulement écrire « Bonjour » et « Au revoir » en français.'],
-   ['','Muito bem!','','Très bien !']
-  ],
+  ["","Senhor Silva, quantas línguas fala?","","Monsieur Silva, combien [de] langues parlez[-vous] *(il-parle)* ?"],
+  ["","Falo três línguas: português, inglês e um pouco de espanhol.","","[Je] parle trois langues : portugais, anglais et un peu d’*(de)* espagnol."],
+  ["","Não sabe francês?","","[Vous] ne parlez *(il-sait)* [pas le] français ?"],
+  ["","Estudei três anos, mas agora só sei escrever “Olá” e “Adeus” em francês.","","[Je l’]ai étudié *(étudiai)* [pendant] trois ans, mais aujourd’hui *(maintenant)* [je ne] sais *(seulement je-sais)* écrire [que] « salut » et « au revoir » *(adieu)* en français."],
+  ["","Muito bem!","","Très bien !"]
+ ],
   sourceNotes:[
    {number:1,text:'Falar (« parler ») est un verbe régulier en -ar. Falo est la première personne du singulier ; fala est la troisième personne du singulier, également utilisée dans l’adresse polie avec o senhor.'},
    {number:2,text:'Saber signifie « savoir, connaître ». C’est un verbe irrégulier : eu sei (« je sais »), tu sabes, ele/ela sabe.'},
@@ -104,12 +104,12 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-6',sourceLessonNumber:6,level:'A1',title:'Mon ami Pedro',sourceTitle:'O meu amigo Pedro',subtitle:'Présenter un ami et apprendre à tutoyer',
   sourcePages:{dialogue:[17,18,19,20],grammar:[17,18,19,20],exercises:[19,20]},
   dialogue:[
-   ['','Olá, Pedro! Esta é a minha mãe, Madalena.','','Salut, Pedro ! Voici ma mère, Madalena.'],
-   ['','Ouvi falar muito do amigo Pedro.','','J’ai beaucoup entendu parler de l’ami Pedro.'],
-   ['','Olá, Senhora Madalena. Muito prazer em conhecê-la.','','Bonjour, madame Madalena. Enchanté de faire votre connaissance.'],
-   ['','Pedro, podes tratar-me por tu.','','Pedro, tu peux me tutoyer.'],
-   ['','Vou tentar, Senhora Madalena… Madalena!','','Je vais essayer, madame Madalena… Madalena !']
-  ],
+  ["","Olá, Pedro! Esta é a minha mãe, Madalena.","","Salut, Pedro ! Voici *(celle-ci est la)* ma mère, Madalena."],
+  ["","Ouvi falar muito do amigo Pedro.","","[J’]ai beaucoup entendu parler de toi *(j’entendis parler beaucoup de l’ami Pedro)*."],
+  ["","Olá, Senhora Madalena. Muito prazer em conhecê-la.","","Bonjour *(salut)*, madame Madalena. Enchanté de faire votre connaissance *(beaucoup plaisir en connaître la)*."],
+  ["","Pedro, podes tratar-me por tu.","","Pedro, [tu] peux me tutoyer *(traiter-moi par tu)*."],
+  ["","Vou tentar, Senhora Madalena… Madalena!","","[Je] vais essayer, madame Madalena… Madalena!"]
+ ],
   sourceNotes:[
    {number:1,text:'Ouvi est le pretérito perfeito de ouvir (« entendre, écouter »), à la première personne du singulier : ouvi (« j’ai entendu »).'},
    {number:2,text:'Falar de alguém signifie « parler de quelqu’un » ; falar com alguém signifie « parler avec quelqu’un ». Les prépositions qui accompagnent les verbes ne se traduisent pas toujours littéralement.'},
@@ -146,13 +146,18 @@ export const portugueseSupplementaryLessons = [
  },
  {
   id:'pt-les-7-revision-dialogue',sourceLessonNumber:7,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Accueillir un nouvel employé et se présenter',
-  sourcePages:{dialogue:[23,24]},dialogue:[
-   ['','Bom dia, Senhor Almeida! Como está o senhor?','','Bonjour, monsieur Almeida ! Comment allez-vous ?'],
-   ['','Muito bem, obrigado. E a Senhora Margarida?','','Très bien, merci. Et madame Margarida ?'],
-   ['','Estou bem, obrigada.','','Je vais bien, merci.'],
-   ['','Este é o Fernando Santos, o novo funcionário.','','Voici Fernando Santos, le nouvel employé.'],
-   ['','Muito prazer. Sou a Margarida Henriques. Bem-vindo!','','Enchantée. Je suis Margarida Henriques. Bienvenue !']
-  ],
+  sourcePages:{dialogue:[23,24,25,26]},dialogue:[
+  ["","Bom dia, Senhor Almeida! Como está o senhor?","","Bonjour, monsieur Almeida ! Comment allez-vous monsieur ?"],
+  ["","Muito bem, obrigado. E a Senhora Margarida?","","Très bien, merci. Et vous, madame Margarida ?"],
+  ["","Estou bem, obrigada.","","Je vais bien, merci."],
+  ["","Este é o Fernando Santos, o novo funcionário.","","Voici Fernando Santos, le nouvel employé."],
+  ["","Muito prazer. Sou a Margarida Henriques. Bem-vindo!","","Enchantée. Je suis Margarida Henriques. Bienvenue !"],
+  ["","Obrigado. Muito prazer em conhecê-la.","","Merci. Enchanté de faire votre connaissance."],
+  ["","Fernando, somos funcionários. Podes tratar-me por tu?","","Fernando, nous sommes employés. Tu peux me tutoyer ?"],
+  ["","Sim. És de Lisboa?","","Oui. Tu es de Lisbonne ?"],
+  ["","Não, não sou. Sou dos Açores, mas agora moro em Lisboa. E tu? De onde és?","","Non, *(ne je-suis [pas])*. Je suis originaire des Açores, mais maintenant j’habite à Lisbonne. Et toi ? D’où es-tu ?"],
+  ["","Eu sou espanhol, mas falo bem português e inglês.","","Je suis espagnol, mais je parle bien le portugais et l’anglais."]
+ ],
   sourceNotes:[],exercises:[]
  }
 
@@ -161,16 +166,16 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-8',sourceLessonNumber:8,level:'A1',title:'Je n’ai jamais le temps !',sourceTitle:'Nunca tenho tempo!',subtitle:'Proposer un rendez-vous et expliquer ses contraintes',
   sourcePages:{dialogue:[25,26,27,28],grammar:[25,26,27,28],exercises:[27,28]},
   dialogue:[
-   ['','Olá, Rita! Tudo bem?','','Salut, Rita ! Tout va bien ?'],
-   ['','Sim, tudo bem.','','Oui, tout va bien.'],
-   ['','Olha, amanhã queres tomar um café depois do almoço às quatro horas?','','Tiens, demain, veux-tu prendre un café après le déjeuner à 16 heures ?'],
-   ['','Desculpa, mas não posso.','','Excuse-moi, mais je ne peux pas.'],
-   ['','Na hora do almoço, também ficamos a trabalhar. Nós temos muito trabalho.','','À l’heure du déjeuner, nous restons aussi travailler. Nous avons beaucoup de travail.'],
-   ['','E podes depois do trabalho?','','Et peux-tu après le travail ?'],
-   ['','Depois do trabalho, não posso beber café para não ter insónias.','','Après le travail, je ne peux pas boire de café pour ne pas avoir d’insomnies.'],
-   ['','E no fim de semana?','','Et le week-end ?'],
-   ['','No fim de semana também não tenho tempo. Desculpa!','','Le week-end non plus, je n’ai pas le temps. Désolée !']
-  ],
+  ["","Olá, Rita! Tudo bem?","","Salut, Rita ! Tout [va] bien ?"],
+  ["","Sim, tudo bem.","","Oui, tout [va] bien."],
+  ["","Olha, amanhã queres tomar um café depois do almoço ou às 4 (quatro) horas?","","Tiens *(regarde)*, demain tu veux prendre un café après *(de-le)* le déjeuner ou *(à-les)* à 16 heures ?"],
+  ["","Desculpa, mas não posso.","","Excuse[-moi], mais je ne peux pas."],
+  ["","Na hora do almoço, também ficamos a trabalhar. Nós temos muito trabalho.","","À l’heure du déjeuner, nous travaillons *(restons à travailler)* aussi. Nous avons beaucoup [de] travail."],
+  ["","E podes depois do trabalho?","","Et tu peux après *(de-le)* le travail ?"],
+  ["","Depois do trabalho, não posso beber café para não ter insónias.","","Après *(de-le)* le travail, je ne bois pas *(ne peux pas boire)* [de] café pour ne pas faire *(avoir)* [d’]insomnies."],
+  ["","E no fim de semana?","","Et *(en-le)* le week-end ?"],
+  ["","No fim de semana também não tenho tempo. Desculpa!","","*(en-le)* Le week-end je n’ai pas [le] temps non plus *(aussi non je-ai temps)*. Excuse[-moi] !"]
+ ],
   sourceNotes:[
    {number:1,text:'Olha! est l’impératif de olhar (« regarder ») et s’emploie familièrement comme « tiens, écoute ». Desculpa! est l’impératif familier de desculpar (« excuser »).'},
    {number:2,text:'Depois de signifie « après ». Devant un article défini, de se contracte : de + o = do, de + a = da. Ainsi, depois do trabalho (« après le travail »).'},
@@ -196,15 +201,15 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-9',sourceLessonNumber:9,level:'A1',title:'Nouvelle maison à Lisbonne',sourceTitle:'Casa nova em Lisboa',subtitle:'Décrire un logement et demander où il se trouve',
   sourcePages:{dialogue:[29,30,31,32],grammar:[29,30,31,32],exercises:[31,32]},
   dialogue:[
-   ['','Estão contentes com a vossa casa nova?','','Êtes-vous contents de votre nouvelle maison ?'],
-   ['','Estamos muito contentes!','','Nous sommes très contents !'],
-   ['','Temos dois quartos, uma sala e uma cozinha muito grandes.','','Nous avons deux chambres, un salon et une cuisine très grands.'],
-   ['','Onde fica a vossa casa?','','Où se trouve votre maison ?'],
-   ['','Debaixo da ponte.','','Sous le pont.'],
-   ['','Debaixo da ponte?','','Sous le pont ?'],
-   ['','Sim, moramos num prédio novo que fica abaixo da Ponte 25 de Abril, em Lisboa.','','Oui, nous habitons dans un immeuble neuf qui se trouve sous le pont du 25 Avril, à Lisbonne.'],
-   ['','Fico mais descansado!','','Ça me rassure, je suis plus tranquille !']
-  ],
+  ["","Estão contentes com a vossa casa nova?","","Vous êtes satisfaits de *(heureux avec la)* votre nouvelle maison *(maison nouvelle)* ?"],
+  ["","Estamos muito contentes!","","Nous sommes très heureux !"],
+  ["","Temos dois quartos, uma sala e uma cozinha muito grandes.","","Nous avons deux chambres, un *(une)* salon et une cuisine [qui sont] très grands."],
+  ["","Onde fica a vossa casa?","","Où se trouve *(la)* votre maison ?"],
+  ["","Debaixo da ponte.","","Sous le *(de-la)* pont."],
+  ["","Debaixo da ponte?","","Sous le *(de-la)* pont ?"],
+  ["","Sim, moramos num prédio novo que fica abaixo da Ponte 25 de Abril, em Lisboa.","","Oui, nous habitons dans un *(dans-un)* nouvel immeuble *(immeuble nouveau)* qui se trouve sous le *(de-la)* pont [du] 25 *(de)* avril, à Lisbonne."],
+  ["","Fico mais descansado!","","Ça me rassure *(je-reste plus reposé/détendu)* !"]
+ ],
   sourceNotes:[
    {number:1,text:'Contente/contente(s) s’accorde avec le sujet. Vossa signifie « votre » lorsqu’on s’adresse à plusieurs personnes ou dans certaines formes de politesse.'},
    {number:2,text:'Quarto signifie « chambre » ; sala (« salon, pièce ») ; cozinha (« cuisine »). Les adjectifs grandes s’accordent avec les noms féminins sala et cozinha.'},
@@ -229,15 +234,15 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-10',sourceLessonNumber:10,level:'A1',title:'Joyeux anniversaire !',sourceTitle:'Parabéns a você!',subtitle:'Souhaiter un anniversaire et offrir un cadeau',
   sourcePages:{dialogue:[33,34],grammar:[33,34,35],exercises:[35,36]},
   dialogue:[
-   ['','Muitos parabéns! Parabéns a você nesta data querida…','','Toutes mes félicitations ! Joyeux anniversaire en cette journée chère…'],
-   ['','Obrigada! Por favor, não cantes! Fico envergonhada.','','Merci ! S’il te plaît, ne chante pas ! Je suis gênée.'],
-   ['','Que surpresa! Como sabes a data do meu aniversário?','','Quelle surprise ! Comment connais-tu la date de mon anniversaire ?'],
-   ['','É segredo! Aqui tens um presente.','','C’est un secret ! Tiens, voici un cadeau.'],
-   ['','Muito obrigada! Não era preciso nada.','','Merci beaucoup ! Il ne fallait rien.'],
-   ['','E tu? Quando fazes anos?','','Et toi ? Quand fêtes-tu ton anniversaire ?'],
-   ['','Faço este mês, em maio, no dia seis (seis).','','Je fête mon anniversaire ce mois-ci, en mai, le six.'],
-   ['','Mas é já amanhã!','','Mais c’est déjà demain !']
-  ],
+  ["","Muitos parabéns! Parabéns a você nesta data querida…","","*(beaucoup de)* Félicitations ! Joyeux anniversaire *(félicitations à toi/vous)* en cette journée spéciale *(à-cette date chère)*…"],
+  ["","Obrigada! Por favor, não cantes! Fico envergonhada.","","Merci *(obligée)* ! S’il te plaît *(par faveur)*, ne chante pas ! Ça m’embarrasse *(je-reste timide)*."],
+  ["","Que surpresa! Como sabes a data do meu aniversário?","","Quelle surprise ! Comment connais-tu *(sais-tu)* la date de *(de-le)* mon anniversaire ?"],
+  ["","É segredo! Aqui tens um presente.","","C’est [un] secret ! Voici *(ici tu-as)* un cadeau."],
+  ["","Muito obrigada! Não era preciso nada.","","Merci beaucoup *(très obligée)* ! Ce n’était pas nécessaire *(non il-était nécessaire rien)*."],
+  ["","E tu? Quando fazes anos?","","Et toi ? Ton anniversaire est quand *(quand tu-fais ans)* ?"],
+  ["","Faço este mês, em maio, no dia seis (seis).","","C’est *(je-fais)* ce mois-ci, en mai, le *(à-le jour)* 6."],
+  ["","Mas é já amanhã!","","Mais c’est *(déjà)* demain !"]
+ ],
   sourceNotes:[
    {number:1,text:'Você est une forme de politesse qui se conjugue à la troisième personne du singulier. La formule Parabéns a você est très connue dans la chanson d’anniversaire.'},
    {number:2,text:'Nesta est la contraction de em + esta ; neste est em + este. Les démonstratifs este/esta/isto désignent ce qui est proche du locuteur.'},
@@ -263,17 +268,17 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-11',sourceLessonNumber:11,level:'A1',title:'L’élève et la professeure',sourceTitle:'O aluno e a professora',subtitle:'Se présenter et parler de sa profession',
   sourcePages:{dialogue:[37,38,39,40],grammar:[37,38,39,40],exercises:[39,40]},
   dialogue:[
-   ['','Boa noite! Estou aqui para o curso de português como língua estrangeira.','','Bonsoir ! Je suis ici pour le cours de portugais comme langue étrangère.'],
-   ['','Ainda bem. Como se chama?','','Tant mieux. Comment vous appelez-vous ?'],
-   ['','Chamo-me Peter Adams.','','Je m’appelle Peter Adams.'],
-   ['','Muito prazer. Eu sou a Helena Mendes.','','Enchantée. Je suis Helena Mendes.'],
-   ['','O prazer é meu!','','Le plaisir est pour moi !'],
-   ['','Qual é a sua profissão?','','Quelle est votre profession ?'],
-   ['','Era assistente administrativo, mas agora estou reformado','', 'J’étais assistant administratif, mais maintenant je suis à la retraite'],
-   ['','e quero voltar a estudar português. E a senhora?','','et je veux reprendre l’étude du portugais. Et vous, madame ?'],
-   ['','Eu sou a sua nova professora de português.','','Je suis votre nouvelle professeure de portugais.'],
-   ['','Que surpresa! Parece uma aluna.','','Quelle surprise ! Vous ressemblez à une étudiante.']
-  ],
+  ["","Boa noite! Estou aqui para o curso de português como língua estrangeira.","","Bonsoir *(bonne nuit)* ! Je suis ici pour le cours de portugais *(comme)* langue étrangère."],
+  ["","Ainda bem. Como se chama?","","*(encore)* Bien / Tant mieux. Comment vous appelez-vous *(se il-appelle)* ?"],
+  ["","Chamo-me Peter Adams.","","Je m’appelle Peter Adams."],
+  ["","Muito prazer. Eu sou a Helena Mendes.","","Enchantée *(beaucoup plaisir)*. Je suis *(la)* Helena Mendes."],
+  ["","O prazer é meu!","","Le plaisir est pour moi *(mien)* !"],
+  ["","Qual é a sua profissão?","","Quelle est votre *(la sa)* profession ?"],
+  ["","Era assistente administrativo, mas agora estou reformado","","J’étais assistant administratif, mais maintenant je suis à la retraite *(retraité, réformé, retiré)*"],
+  ["","e quero voltar a estudar português. E a senhora?","","et je veux reprendre l’étude du portugais *(retourner à étudier portugais)*. Et vous *(la)* madame ?"],
+  ["","Eu sou a sua nova professora de português.","","Je suis votre *(la sa)* nouvelle professeure de portugais."],
+  ["","Que surpresa! Parece uma aluna.","","Quelle surprise ! J’ai cru que vous étiez une étudiante *(elle-paraît une étudiante)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Como signifie ici « en tant que, comme » : português como língua estrangeira (« portugais comme langue étrangère »).'},
    {number:2,text:'Chamar-se signifie « s’appeler ». Como se chama? est la forme de politesse ; Chamo-me Peter Adams signifie « Je m’appelle Peter Adams ».'},
@@ -299,16 +304,16 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-12',sourceLessonNumber:12,level:'A1',title:'Déjeuner avec mon oncle Joaquim',sourceTitle:'Almoço com o meu tio Joaquim',subtitle:'Commander un repas et parler de ses goûts',
   sourcePages:{dialogue:[41,42,43,44],grammar:[41,42,43,44],exercises:[43,44]},
   dialogue:[
-   ['','Tio, gostas de sopa?','','Mon oncle, aimes-tu la soupe ?'],
-   ['','Claro que sim! Podes trazer-me uma sopa.','','Bien sûr ! Tu peux m’apporter une soupe.'],
-   ['','O prato é bacalhau. O tio gosta?','','Le plat principal est de la morue. Vous aimez ?'],
-   ['','Sobrinha, um bacalhau é sempre bem-vindo!','','Ma nièce, une morue est toujours la bienvenue !'],
-   ['','Também quer um pouco de vinho branco?','','Vous voulez aussi un peu de vin blanc ?'],
-   ['','Durante uns meses só posso beber vinho de olhos fechados.','','Pendant quelques mois, je ne peux boire du vin qu’avec les yeux fermés.'],
-   ['','A médica disse-me: “Não pode nem ver vinho.”','','La médecin m’a dit : « Vous ne pouvez même pas voir de vin. »'],
-   ['','Este meu tio! Gosta bem de brincar!','','Ah, mon oncle ! Vous aimez bien plaisanter !'],
-   ['','Bem! Não trago vinho, porque não pode beber, tio.','','Bon ! Je n’apporte pas de vin, puisque vous ne pouvez pas boire, mon oncle.']
-  ],
+  ["","Tio, gostas de sopa?","","[Mon] oncle, vous aimez *(il-aime de)* la soupe ?"],
+  ["","Claro que sim! Podes trazer-me uma sopa.","","Bien sûr *(certainement)* que oui. Tu peux m’apporter une soupe."],
+  ["","O prato é bacalhau. O tio gosta?","","Le plat [principal] est [de la] morue. Vous aimez [ça] *(l’oncle aime)* ?"],
+  ["","Sobrinha, um bacalhau é sempre bem-vindo!","","[Ma] nièce, un [plat de] morue *(une morue)* est toujours [le] bienvenu !"],
+  ["","Também quer um pouco de vinho branco?","","Vous voulez aussi *(aussi il-veut)* un peu de vin blanc ?"],
+  ["","Durante uns meses só posso beber vinho de olhos fechados.","","Pendant quelques *(des)* mois je [ne] peux *(seulement je-peux)* boire [de] vin [que] les *(de)* yeux fermés."],
+  ["","A médica disse-me: “Não pode nem ver vinho.”","","Le médecin *(la médecin-femme)* m’a dit *(elle-dit moi)* : « Vous ne pouvez [même] pas *(ni)* regarder *(voir)* [de] vin »."],
+  ["","Este meu tio! Gosta bem de brincar!","","Ce que vous êtes drôle *(ce mon oncle)* ! Vous aimez *(il-aime)* bien *(de)* rigoler !"],
+  ["","Bem! Não trago vinho, porque não pode beber, tio.","","Bien ! Je n’apporte pas [de] vin, parce que vous ne pouvez *(il-peut)* pas [en] boire, [mon] oncle."]
+ ],
   sourceNotes:[
    {number:1,text:'Gostar de signifie « aimer, apprécier » et se construit avec la préposition de : gostas de sopa? (« aimes-tu la soupe ? »).'},
    {number:2,text:'Tio signifie « oncle », sobrinha « nièce ». Les termes de parenté sont souvent accompagnés d’un possessif : o meu tio, a minha sobrinha.'},
@@ -336,17 +341,17 @@ export const portugueseSupplementaryLessons = [
   id:'pt-les-13',sourceLessonNumber:13,level:'A1',title:'Problèmes avec les mathématiques',sourceTitle:'Problemas com a matemática',subtitle:'Parler de sa famille et comparer les âges',
   sourcePages:{dialogue:[45,46,47,48],grammar:[45,46,47,48],exercises:[47,48]},
   dialogue:[
-   ['','Quantos irmãos tens?','','Combien de frères et sœurs as-tu ?'],
-   ['','Nós somos dois irmãos e duas irmãs.','','Nous sommes deux frères et deux sœurs.'],
-   ['','O irmão e uma irmã são mais novos do que eu. A outra irmã é mais velha.','','Mon frère et une de mes sœurs sont plus jeunes que moi. L’autre sœur est plus âgée.'],
-   ['','E que idade têm?','','Et quel âge ont-ils ?'],
-   ['','Este ano o meu irmão faz dezasseis anos e a minha irmã mais nova faz dezassete.','','Cette année, mon frère aura seize ans et ma sœur cadette aura dix-sept ans.'],
-   ['','E quantos anos tem a tua irmã mais velha?','','Et quel âge a ta sœur aînée ?'],
-   ['','Tem mais seis anos do que eu. Eu tenho quase vinte e três e ela tem trinta.','','Elle a six ans de plus que moi. J’ai presque vingt-trois ans et elle en a trente.'],
-   ['','Tu tens quase vinte e três, vocês têm seis anos de diferença e ela já tem trinta? Isso pode ser?','','Tu as presque vingt-trois ans, vous avez six ans de différence et elle a déjà trente ans ? C’est possible ?'],
-   ['','Espera. Estou confuso! Deixa-me pensar.','','Attends. Je suis perdu ! Laisse-moi réfléchir.'],
-   ['','Não, não pode. Ela tem vinte e nove anos, eu vou fazer vinte e três.','','Non, ce n’est pas possible. Elle a vingt-neuf ans, je vais avoir vingt-trois ans.']
-  ],
+  ["","Quantos irmãos tens?","","Combien [de] frères [et sœurs] as-tu ?"],
+  ["","Nós somos dois irmãos e duas irmãs.","","J’ai un frère et deux sœurs *(nous sommes deux frères et deux-féminin sœurs)*."],
+  ["","O irmão e uma irmã são mais novos do que eu. A outra irmã é mais velha.","","Mon *(le)* frère et une de mes sœurs *(une sœur)* sont plus jeunes *(nouveaux)* que moi *(je)*. Mon *(la)* autre sœur est plus âgée *(vieille)*."],
+  ["","E que idade têm?","","Et quel âge ont-ils ?"],
+  ["","Este ano o meu irmão faz dezasseis anos e a minha irmã mais nova faz dezassete.","","Cette année *(le)* mon frère aura *(il-fait)* 16 ans et *(la)* ma sœur cadette *(plus nouvelle)* aura *(elle-fait)* 17 [ans]."],
+  ["","E quantos anos tem a tua irmã mais velha?","","Et quel âge *(combien d’ans)* a *(la)* ta sœur aînée *(plus vieille)* ?"],
+  ["","Tem mais seis anos do que eu. Eu tenho quase vinte e três e ela tem trinta.","","Elle a 6 ans de plus que moi *(plus 6 ans que je)*. J’ai presque 23 [ans] et elle [en] a 30."],
+  ["","Tu tens quase vinte e três, vocês têm seis anos de diferença e ela já tem trinta? Isso pode ser?","","Tu as bientôt *(presque)* 23 [ans], vous avez 6 ans d’écart *(différence)* et elle [en] a déjà 30 ? C’est possible *(cela peut être)* ?"],
+  ["","Espera. Estou confuso! Deixa-me pensar.","","Attends. Je suis perdu ! Laisse-moi réfléchir *(penser)*."],
+  ["","Não, não pode. Ela tem vinte e nove anos, eu vou fazer vinte e três.","","Non, ce n’est pas possible *(non il-peut)*. Elle a 29 ans ; je vais avoir *(faire)* 23 [ans]."]
+ ],
   sourceNotes:[
    {number:1,text:'Irmão signifie « frère » et irmã « sœur ». Au pluriel : irmãos et irmãs. Pour parler de frères et sœurs sans préciser le sexe, on peut employer irmãos.'},
    {number:2,text:'Mais novo/mais nova signifie « plus jeune » ; mais velho/mais velha signifie « plus âgé ». Le comparatif se forme avec mais + adjectif + do que.'},
@@ -390,34 +395,34 @@ export const portugueseSupplementaryLessons = [
  {
   id:'pt-les-14-revision-dialogue',sourceLessonNumber:14,level:'A1',title:'Dialogue de révision',sourceTitle:'Diálogo de revisão',subtitle:'Parler de sa maison, de sa famille et de son oncle',
   sourcePages:{dialogue:[55,56]},dialogue:[
-   ['','Gostas da tua casa nova?','','Tu aimes ta nouvelle maison ?'],
-   ['','Sim, estou contente com a casa. Tem quatro quartos.','','Oui, je suis satisfait de la maison. Elle dispose de quatre chambres.'],
-   ['','Tem quatro quartos?','','Quatre chambres ?'],
-   ['','Sim, nós somos muitos.','','Oui, nous sommes nombreux.'],
-   ['','Quem mora na tua casa de Lisboa?','','Qui habite dans ta maison à Lisbonne ?'],
-   ['','Moramos eu, os meus irmãos e um tio que está em Lisboa.','','J’y habite avec mes frères et sœurs et un oncle qui est à Lisbonne.'],
-   ['','Que idade tem o teu tio?','','Quel âge a ton oncle ?'],
-   ['','Ele já tem trinta anos, é mais velho do que nós.','','Il a déjà trente ans, il est plus âgé que nous.'],
-   ['','É professor de português como língua estrangeira.','','Il est professeur de portugais comme langue étrangère.'],
-   ['','Tem muito trabalho, nem tem tempo para tomar um café com os sobrinhos.','','Il a beaucoup de travail, il n’a même pas le temps de prendre un café avec ses neveux.']
-  ],
+  ["","Gostas da tua casa nova?","","Tu aimes ta nouvelle maison ?"],
+  ["","Sim, estou contente com a casa. Tem quatro quartos.","","Oui, je suis satisfaite de la maison. Elle dispose de quatre chambres."],
+  ["","Tem quatro quartos?","","Quatre chambres ?"],
+  ["","Sim, nós somos muitos.","","Oui, nous sommes beaucoup [nombreux de personnes]."],
+  ["","Quem mora na tua casa de Lisboa?","","Qui habite dans ta maison à Lisbonne ?"],
+  ["","Moramos eu, os meus irmãos e um tio que está em Lisboa.","","J’y habite avec mes frères et aussi un oncle qui est à Lisbonne."],
+  ["","Que idade tem o teu tio?","","Quel âge a ton oncle ?"],
+  ["","Ele já tem trinta anos, é mais velho do que nós.","","Il a déjà 30 ans, il est plus âgé que nous."],
+  ["","É professor de português como língua estrangeira.","","Il est professeur de portugais langue étrangère."],
+  ["","Tem muito trabalho, nem tem tempo para tomar um café com os sobrinhos.","","Il a beaucoup de travail, il n’a même pas le temps de prendre un café avec ses neveux."]
+ ],
   sourceNotes:[],exercises:[]
  },
  {
   id:'pt-les-15',sourceLessonNumber:15,level:'A1',title:'Au restaurant italien',sourceTitle:'No restaurante italiano',subtitle:'Choisir un restaurant et commander des pizzas',
   sourcePages:{dialogue:[57,58,59,60],grammar:[57,58,59,60],exercises:[59,60]},
   dialogue:[
-   ['','Que restaurante preferem?','','Quel restaurant préférez-vous ?'],
-   ['','Eu cá prefiro um restaurante de comida italiana.','','Moi, je préfère un restaurant de cuisine italienne.'],
-   ['','Eu conheço o restaurante Pádua, que fica já por baixo da casa de uma amiga.','','Je connais le restaurant Padoue, qui se trouve juste en dessous de la maison d’une amie.'],
-   ['','Já cá estamos! O que vamos encomendar? Duas pizzas para nós quatro?','','Nous y sommes ! Qu’allons-nous commander ? Deux pizzas pour nous quatre ?'],
-   ['','Sim. E com que ingredientes?','','Oui. Et avec quels ingrédients ?'],
-   ['','Prefiro tomate e queijo. Fiambre e chouriço, nem por isso.','','Je préfère la tomate et le fromage. Le jambon et le chorizo, pas tellement.'],
-   ['','Oh! Temos os gostos todos ao contrário!','','Oh ! Nous avons des goûts complètement opposés !'],
-   ['','Então encomendamos duas pizzas diferentes, para a comida agradar a todos!','','Alors commandons deux pizzas différentes, pour que le repas plaise à tout le monde !'],
-   ['','Por mim, parece-me bem. E vocês dois também concordam? Ainda bem!','','Pour ma part, cela me semble bien. Et vous deux, vous êtes d’accord aussi ? Tant mieux !'],
-   ['','Então vamos a isso!','','Alors, allons-y !']
-  ],
+  ["","Que restaurante preferem?","","Quel restaurant préférez-vous ?"],
+  ["","Eu cá prefiro um restaurante de comida italiana.","","Moi, je *(je ici)* préfère un restaurant de cuisine *(nourriture)* italienne."],
+  ["","Eu conheço o restaurante Pádua, que fica já por baixo da casa de uma amiga.","","Je connais le restaurant Padoue, qui [se] trouve [juste] *(déjà)* là, en dessous de la *(de-la)* maison d’une amie. […]"],
+  ["","Já cá estamos! O que vamos encomendar? Duas pizzas para nós quatro?","","Nous [y] *(déjà ici)* sommes ! Qu’*(le que)* allons-nous commander ? Deux pizzas pour nous quatre ?"],
+  ["","Sim. E com que ingredientes?","","Oui. Et avec quels ingrédients ?"],
+  ["","Prefiro tomate e queijo. Fiambre e chouriço, nem por isso.","","Je préfère [la] tomate et [le] fromage. Je n’aime pas vraiment [le] jambon et [le] chorizo *(ni par cela)*."],
+  ["","Oh! Temos os gostos todos ao contrário!","","Ah ! Nous avons des goûts très différents *(avons les goûts tous à-le contraire)* !"],
+  ["","Então encomendamos duas pizzas diferentes, para a comida agradar a todos!","","Alors, commandons *(nous-commandons)* deux pizzas différentes, pour que la nourriture plaise à tous *(pour la nourriture plaire à nous tous)* !"],
+  ["","Por mim, parece-me bem. E vocês dois também concordam? Ainda bem!","","*(par)* Moi, [ça] me paraît *(paraît moi)* bien ? Et vous deux êtes aussi d’accord *(aussi êtes-d’accord)* ? Tant mieux *(encore bien)* !"],
+  ["","Então vamos a isso!","","Alors allons-y *(à ça)* !"]
+ ],
   sourceNotes:[
    {number:1,text:'Eu cá est une expression qui met l’accent sur le point de vue du locuteur : « moi, en ce qui me concerne ». Por mim a un sens proche : « pour ma part ».'},
    {number:2,text:'Contrário signifie « contraire, opposé ». Ao contrário signifie « à l’inverse, à l’opposé ».'},
@@ -442,16 +447,17 @@ export const portugueseSupplementaryLessons = [
 ,
 {id:'pt-les-16',sourceLessonNumber:16,level:'A1',title:'Le bon marché revient cher',sourceTitle:'O barato sai caro',subtitle:'Faire des courses et comparer la qualité des vêtements',sourcePages:{dialogue:[61,62,63,64],grammar:[61,62,63,64],exercises:[63,64]},
 dialogue:[
-['','Como hoje é sábado, quero aproveitar para fazer compras.','','Comme aujourd’hui c’est samedi, je veux en profiter pour faire des courses.'],
-['','Estou a pensar ir ao supermercado. É preciso comprar queijo, fiambre, chouriço…','','Je pense aller au supermarché. Il faut acheter du fromage, du jambon, du chorizo…'],
-['','Está bem! Vamos a isso! Vou contigo.','','D’accord ! Allons-y ! Je viens avec toi.'],
-['','Depois, queria ir à loja das roupas muito baratas. O que achas?','','Ensuite, je voudrais aller au magasin de vêtements très bon marché. Qu’en penses-tu ?'],
-['','Penso que isso não é boa ideia!','','Je pense que ce n’est pas une bonne idée !'],
-['','O barato sai caro. Depois as roupas ficam velhas muito rápido.','','Le bon marché revient cher. Ensuite, les vêtements vieillissent très vite.'],
-['','Então podemos ir amanhã ao centro comercial. Tem roupa boa e estacionamento grátis.','','Alors nous pouvons aller demain au centre commercial. Il y a de bons vêtements et le stationnement est gratuit.'],
-['','Está bem. Vamos de manhã e saímos do centro comercial à uma.','','D’accord. Nous irons le matin et nous quitterons le centre commercial à une heure.'],
-['','Eu preciso muito de roupas!','','J’ai vraiment besoin de vêtements !'],
-['','Onde é que eu já ouvi isso?','','Où est-ce que j’ai déjà entendu ça ?']],
+  ["","Como hoje é sábado, quero aproveitar para fazer compras.","","Comme aujourd’hui c’est samedi, je veux [en] profiter pour faire [des] courses *(achats)*."],
+  ["","Estou a pensar ir ao supermercado. É preciso comprar queijo, fiambre, chouriço…","","Je pense *(suis à penser)* aller au supermarché. Il faut *(est nécessaire)* acheter [du] fromage, [du] jambon, [du] chorizo…"],
+  ["","Está bem! Vamos a isso! Vou contigo.","","*(il-est)* Bien ! Allons-y *(à ça)* ! Je viens *(vais)* avec toi *(avec-toi)*."],
+  ["","Depois, queria ir à loja das roupas muito baratas. O que achas?","","Ensuite, je voudrais *(voulais)* aller au *(à-la)* magasin de *(de-les-féminin)* vêtements très bon marché *(bon-marché-pluriel)*. Qu’[en] penses-tu ?"],
+  ["","Penso que isso não é boa ideia!","","Je pense que cela n’est pas [une] bonne idée !"],
+  ["","O barato sai caro. Depois as roupas ficam velhas muito rápido.","","Le bon marché *(bon-marché)* revient *(sort)* cher. Ensuite, les *(les-féminin)* vêtements vieillissent *(deviennent vieilles)* très vite."],
+  ["","Então podemos ir amanhã ao centro comercial. Tem roupa boa e estacionamento grátis.","","Alors, nous pouvons aller *(demain)* au centre commercial [demain]. Il y a [des] vêtements de bonne qualité *(vêtement bonne)* et [le] parking [est] gratuit."],
+  ["","Está bem. Vamos de manhã e saímos do centro comercial à uma.","","*(il-est)* Bien. Nous irons *(allons)* [le] *(de)* matin et nous quitterons *(sortons)* le *(de-le)* centre commercial à *(à-la)* une [heure]."],
+  ["","Eu preciso muito de roupas!","","J’ai vraiment besoin *(ai-besoin beaucoup)* de vêtements !"],
+  ["","Onde é que eu já ouvi isso?","","Où est-ce que j’ai déjà entendu *(je déjà entendis)* ça ?"]
+ ],
 sourceNotes:[
 {number:1,text:'Fazer compras signifie « faire des courses ». Ir às compras est une autre expression courante.'},
 {number:2,text:'Estar a + infinitif est une construction progressive propre au portugais européen : Estou a pensar (« je pense, je suis en train de penser »).'},
