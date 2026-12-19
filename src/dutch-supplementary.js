@@ -8,7 +8,7 @@ export const dutchSupplementaryLessons = [
   ['Julia','Hoi!','hoï','Salut !'],
   ['Thomas','Alles goed?','al-les khout','Ça va ?','Tout va bien'],
   ['Julia','Ja, prima.','ya, pri-ma','Oui, très bien.'],
-  ['Thomas','En met jou ook?','èn met yaou ook','Et toi ?','Et avec toi aussi'],
+  ['Thomas','En met jou ook?','èn met yaou ook','Et toi ?','et avec toi aussi'],
   ['Julia','Ja hoor.','ya hoor','Mais bien sûr.','Oui écoute']
  ],grammar:[
   ['Les salutations familières','Dag! / Hoi!','Dag et hoi sont des salutations courantes et familières. Goedendag est plus neutre ou plus formel.'],
@@ -31,8 +31,8 @@ export const dutchSupplementaryLessons = [
  ],sourceNotes:[{"number":1,"text":"dag, bonjour, est la forme courte, et beaucoup plus habituelle, de goedendag. Elle s’utilise à n’importe quel moment de la journée. Le nom dag signifie « jour, journée »."},{"number":2,"text":"hoi, salut, est une salutation très courante, mais assez familière."},{"number":3,"text":"Alles goed?, Ça va ?, est la forme raccourcie de la phrase Gaat alles goed?, Tout va bien ? (littéralement « Tout va bien ? »)."},{"number":4,"text":"hoor, littéralement « écoute », est un de ces petits mots néerlandais difficiles à traduire, mais non dépourvus de sens. Il permet d’interpeller son interlocuteur et d’insister sur ce que l’on vient de dire. Comme traductions possibles figurent entre autres « sois, mais, hein »."}],sourceRefs:{"0":[1],"1":[2],"2":[3],"5":[4]},notes:['La transcription de prononciation du document est une aide approximative pour francophones ; elle ne remplace pas l’écoute du néerlandais.']},
  {id:'nl-les-2',level:'A1',title:'Dans un café',sourceTitle:'In een café',subtitle:'Commander poliment',dialogue:[
   ['Client','Mag ik ’t bestellen?','mak ik et bestèl-len','Puis-je commander ?'],
-  ['Serveur','Ja, zegt u het maar.','ya, zèkht u et maar','Oui, je vous écoute.','dites-le donc'],
-  ['Client','Een koffie met appeltaart, alstublieft.','eun kof-fi met ap-pel-taart, als-tu-blieft','Un café avec une part de tarte aux pommes, s’il vous plaît.','pomme-tarte'],
+  ['Serveur','Ja, zegt u het maar.','ya, zèkht u et maar','Oui, je vous écoute.','dites-vous-le donc'],
+  ['Client','Een koffie met appeltaart, alstublieft','eun kof-fi met ap-pel-taart, als-tu-blieft','Un café avec une tartelette aux pommes, s’il vous plaît.','pomme-tarte'],
   ['Serveur','Met of zonder slagroom?','met of zon-der slakh-room','Avec ou sans crème chantilly ?','battue-crème'],
   ['Client','Met graag.','met khraakh','Avec, s’il vous plaît.','volontiers']
  ],grammar:[
@@ -99,7 +99,7 @@ export const dutchSupplementaryLessons = [
   ['Chauffeur','Dag meneer.','dakh me-neer','Bonjour monsieur.'],
   ['Passagère','Goedendag mevrouw.','khout-en-dakh me-vraou','Bonjour madame.'],
   ['Chauffeur','Waar moet u zijn?','vaar mout u zayn','Où allez-vous ?','Où devez-vous être'],
-  ['Passagère','Ik woon in de Koningstraat, op nummer tien.','ik voon in de koo-ning-straat, op num-mer teen','J’habite rue du Roi, au numéro dix.'],
+  ['Passagère','Ik woon in de Koningstraat, op nummer tien.','ik voon in de koo-ning-straat, op num-mer teen','J’habite dans la rue du Roi, au numéro dix.','Roi-rue'],
   ['Chauffeur','Oh nee, u kunt hier stoppen.','ooh nay, u kunt hier stop-pen','Ah non, vous pouvez vous arrêter ici.','vous pouvez ici arrêter']
  ],grammar:[
   ['Le verbe modal moeten','Waar moet u zijn?','Moeten signifie devoir. Il est conjugué ici avec u : moet u. L’infinitif se place à la fin lorsqu’il accompagne un autre verbe.'],
@@ -229,10 +229,10 @@ export const dutchSupplementaryLessons = [
   }
 ],sourceNotes:[{"number":1,"text":"L’article défini het est du genre appelé « neutre ». Rappelez-vous que l’article défini de représente le genre « commun ». Rassurez-vous, le néerlandais ne connaît que deux articles définis, dont het est le moins fréquent."},{"number":2,"text":"Waar … vandaan, d’où, est composé de deux éléments et fait référence à une provenance, une origine. Le second élément vandaan, de, se place toujours à la fin de la phrase."},{"number":3,"text":"Ik kom, je viens, est la première personne du verbe komen, venir, au présent."},{"number":4,"text":"Jij, toi, est la variante accentuée de je, tu, le pronom personnel de la 2e personne. Cette variante fait ressortir le pronom personnel et s’emploie surtout dans des phrases elliptiques."},{"number":5,"text":"Ne confondez pas je avec je : avec le pronom personnel de la 2e personne, ici, nous avons affaire à l’adjectif possessif : je kamer, ta chambre."}],sourceRefs:{"0":[2],"1":[3],"2":[4],"4":[5]},notes:['Le document distingue je (forme non accentuée) et jij (forme accentuée).']},
  {id:'nl-les-5',level:'A1',title:'Au cinéma',sourceTitle:'In de bioscoop',subtitle:'Proposer une sortie',dialogue:[
-  ['Julia','Ik heb zin om vanavond uit te gaan.','ik hep zin om van-aa-vond euyt te khaan','J’ai envie de sortir ce soir.','ce soir à sortir'],
+  ['Julia','Ik heb zin om vanavond uit te gaan.','ik hep zin om van-aa-vond euyt te khaan','J’ai envie de sortir ce soir.','ce-soir à sortir'],
   ['Thomas','Dat is een prima idee.','dat is eun pri-ma i-dee','C’est une très bonne idée.'],
   ['Julia','Waar gaan we naartoe?','vaar khaan ve naar-too','Où allons-nous ?','vers'],
-  ['Thomas','Wil je naar de film?','vil ye naar de film','Veux-tu aller au cinéma ?','vers le cinéma ; film'],
+  ['Thomas','Wil je naar de film?','vil ye naar de film','Veux-tu aller au cinéma ?','vers le cinéma (film)'],
   ['Julia','Oké, leuk!','o-kee, leuk','D’accord, chouette !'],
   ['Thomas','Naar welke voorstelling?','naar vel-ke voor-stel-ling','À quelle séance ?','vers']
  ],grammar:[
@@ -298,7 +298,7 @@ export const dutchSupplementaryLessons = [
  {id:'nl-les-6',level:'A1',title:'Un jour de congé',sourceTitle:'Een vrije dag',subtitle:'Parler de ses projets et de ses possibilités',dialogue:[
   ['Thomas','Ik heb vandaag een vrije dag.','ik hep van-dakh eun vrie dakh','J’ai un jour de congé aujourd’hui.'],
   ['Julia','Wat kan ik gaan doen?','vat kan ik khaan doon','Que puis-je faire ?','aller faire'],
-  ['Thomas','Een stukje fietsen?','eun stuk-ye fiet-sen','Faire un petit tour à vélo ?','un bout faire-du-vélo'],
+  ['Thomas','Een stukje fietsen?','eun stuk-ye fiet-sen','Faire un peu de vélo ?','un bout faire-du-vélo'],
   ['Julia','Of naar het strand gaan?','of naar et strand khaan','Ou aller à la plage ?','vers la plage aller'],
   ['Thomas','Of boodschappen doen?','of bood-skhap-pen doon','Ou faire des courses ?','courses faire'],
   ['Julia','Nee, ik blijf gewoon thuis!','nay, ik blayf khe-voon theuys','Non, je reste simplement à la maison !']
