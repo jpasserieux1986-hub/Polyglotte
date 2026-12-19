@@ -1,11 +1,11 @@
 // Dialogues complémentaires issus du PDF de méthode arménien.
 export const armenianSupplementaryLessons = [
  {id:'hy-les-1',sourceLessonNumber:1,level:'A1',title:'Bonjour', sourceTitle:"Բարև",subtitle:'Premiers échanges et salutations',sourcePages:{dialogue:[312],grammar:[312],exercises:[313]},dialogue:[
-  ['','Բարև ձեզ։','Barév dzez','Bonjour (à vous).'],
-  ['','Բարև։','Barév','Bonjour.'],
-  ['','Ինչպե՞ս եք։','Intchpés éq','Comment allez-vous ?'],
-  ['','Լավ եմ։','Lav ém','Je vais bien (bien je-suis).'],
-  ['','Դուք ինչպե՞ս եք։','Douq intchpés éq','Et vous, comment allez-vous ?']
+  ["","Բարև ձեզ։","Barév dzez","Bonjour.","Bonjour à-vous."],
+  ["","Բարև։","Barév","Bonjour.","Bonjour."],
+  ["","Ինչպե՞ս եք։","Intchpés éq","Comment allez-vous ?","Comment êtes-vous ?"],
+  ["","Լավ եմ։","Lav ém","Je vais bien.","Bien je-suis."],
+  ["","Դուք ինչպե՞ս եք։","Douq intchpés éq","Vous-même, comment allez-vous ?","Vous comment êtes-vous ?"]
  ],sourceNotes:[
 {number:1,text:'En arménien, l’accent tonique porte sur la dernière syllabe du mot.'},
 {number:2,text:'La ligature և (yev) se prononce « év » dans Բարև (barév), car elle n’est pas au début du mot.'},
@@ -24,11 +24,11 @@ export const armenianSupplementaryLessons = [
 
 ,
  {id:'hy-les-2',sourceLessonNumber:2,level:'A1',title:"Aujourd’hui", sourceTitle:"Այսօր",subtitle:'Parler de la journée et proposer une promenade',sourcePages:{dialogue:[314],grammar:[314],exercises:[315]},dialogue:[
-  ['','Այսօր տոն է։','Aïsor tdon é','Aujourd’hui, c’est un jour de fête.'],
-  ['','Լավ օր է։','Lav or é','C’est une bonne journée.'],
-  ['','Արևը փայլում է։','Arévé païloum é','Le soleil brille.'],
-  ['','Գնանք զբոսնենք։','Genanq zbosnéng','Allons nous promener.'],
-  ['','Միասին գնանք։','Miasin genanq','Allons-y ensemble.']
+  ["","Այսօր տոն է։","Aïsor tdon é","Aujourd’hui c’est fête.","Aujourd’hui fête est."],
+  ["","Լավ օր է։","Lav or é","C’est une bonne journée.","Bon jour est."],
+  ["","Արևը փայլում է։","Arévé païloum é","Le soleil brille.","Soleil-le à-briller est."],
+  ["","Գնանք զբոսնենք։","Genanq zbosnéng","Allons nous promener.","Allons promenons."],
+  ["","Միասին գնանք։","Miasin genanq","Allons-y ensemble.","Ensemble allons."]
  ],sourceNotes:[
 {number:1,text:'օ (o) se prononce toujours « o ». ո (vo) se prononce également « o » lorsqu’il n’est pas en début de mot, comme dans տոն (tdon, « fête »).'},
 {number:2,text:'Les traits de liaison de la translittération indiquent que la consonne finale du premier mot se rattache à la voyelle initiale du suivant.'},
@@ -60,37 +60,12 @@ export const armenianSupplementaryLessons = [
     ]
   },
   "dialogue": [
-    [
-      "",
-      "Աղբյուրի ջուր։",
-      "Aghpiouri djour",
-      "De l’eau de source."
-    ],
-    [
-      "",
-      "Մաքուր ջուր։",
-      "Maqour djour",
-      "De l’eau propre."
-    ],
-    [
-      "",
-      "Սառը ջուր։",
-      "Sarre djour",
-      "De l’eau froide."
-    ],
-    [
-      "",
-      "Գնանք աղբյուրի մոտ։",
-      "Genanq_aghpiouri motd",
-      "Allons près de la source."
-    ],
-    [
-      "",
-      "Աղբյուրի ջուր խմենք։",
-      "Aghpiouri djour kheménq",
-      "Buvons de l’eau de source."
-    ]
-  ],
+  ["","Աղբյուրի ջուր։","Aghpiouri djour","De l’eau de source.","De-source eau."],
+  ["","Մաքուր ջուր։","Maqour djour","De l’eau propre.","Propre eau."],
+  ["","Սառը ջուր։","Sarre djour","De l’eau fraîche.","Fraîche eau."],
+  ["","Գնանք աղբյուրի մոտ։","Genanq_aghpiouri motd","Allons près de la fontaine.","Allons de-fontaine près."],
+  ["","Աղբյուրի ջուր խմենք։","Aghpiouri djour kheménq","Buvons de l’eau de source.","De-source eau buvons."]
+ ],
   "sourceRefs": [
     [],
     [],
@@ -125,12 +100,12 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-4',sourceLessonNumber:4,level:'A1',title:'Mon ami',sourceTitle:'Ընկերս',subtitle:'Présenter un ami et décrire sa famille',sourcePages:{dialogue:[317,318],grammar:[317,318],exercises:[318]},dialogue:[
-['','Ընկերս նկարիչ է։','Enkéres nékaritch_é','Mon ami est peintre.'],
-['','Նա ռուս է։','Na rrous_é','Il est Russe.'],
-['','Աչքերը կապույտ են։','Atchkéré kapbouïtd_én','Il a les yeux bleus.'],
-['','Կինը հայ է։','Kine haï é','Son épouse est Arménienne.'],
-['','Աշխատում ենք միասին։','Achkhatdoum énq miasin','Nous travaillons ensemble.']
-],sourceNotes:[
+  ["","Ընկերս նկարիչ է։","Enkéres nékaritch_é","Mon camarade est peintre.","Camarade-mon peintre est."],
+  ["","Նա ռուս է։","Na rrous_é","Il est Russe.","Lui russe est."],
+  ["","Աչքերը կապույտ են։","Atchkéré kapbouïtd_én","Il a les yeux bleus.","Yeux-les bleu sont."],
+  ["","Կինը հայ է։","Kine haï é","Son épouse est Arménienne.","Épouse-la arménienne est."],
+  ["","Աշխատում ենք միասին։","Achkhatdoum énq miasin","Nous travaillons ensemble.","À-travailler sommes ensemble."]
+ ],sourceNotes:[
 {number:1,text:'L’arménien peut faire entendre un « e » d’appui entre deux consonnes, notamment dans enkéres (« mon camarade ») et nékaritch (« peintre »). La voyelle finale է (é) ne porte pas l’accent tonique.'},
 {number:2,text:'L’adjectif arménien est invariable : կապույտ (kapouït, « bleu ») conserve la même forme devant աչքերը (atchkéré, « les yeux »).'},
 {number:3,text:'Հայ (haï) signifie « arménien » et ռուս (rrous) « russe ». Le manuel montre notamment les structures Ընկերս ռուս է (« Mon camarade est Russe ») et Կինը հայ է (« Son épouse est Arménienne »).'}
@@ -144,12 +119,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Նա … է։',translation:'Il est peintre.',solution:'Նա նկարիչ է։'}
 ]},
 {id:'hy-les-5',sourceLessonNumber:5,level:'A1',title:'L’enseignant',sourceTitle:'Ուսուցիչը',subtitle:'Parler de son métier et de l’apprentissage',sourcePages:{dialogue:[319,320],grammar:[319,320],exercises:[320]},dialogue:[
-['','Ես հայերենի ուսուցիչ եմ։','Yés hayéréni ousoutsitch_ém','Je suis professeur d’arménien.'],
-['','Հայերենը դժվար լեզու չէ։','Hayéréne dejvar lézou tché','L’arménien n’est pas une langue difficile.'],
-['','Շատ աշակերտ չունեմ։','Chatd achakértd tchouném','Je n’ai pas beaucoup d’élèves.'],
-['','Ամեն օր պարապում եմ նրանց հետ։','Amén_or pbarapboum_ém nerants hétd','J’étudie tous les jours avec eux.'],
-['','Եկեք կարդանք միասին։','Yékéq kartanq miasin','Lisons ensemble.']
-],sourceNotes:[
+  ["","Ես հայերենի ուսուցիչ եմ։","Yés hayéréni ousoutsitch_ém","Je suis professeur d’arménien.","Moi d’arménien enseignant je-suis."],
+  ["","Հայերենը դժվար լեզու չէ։","Hayéréne dejvar lézou tché","L’arménien n’est pas une langue difficile.","Arménien-le difficile langue n’est-pas."],
+  ["","Շատ աշակերտ չունեմ։","Chatd achakértd tchouném","Je n’ai pas beaucoup d’élèves.","Beaucoup élève je-n’ai-pas."],
+  ["","Ամեն օր պարապում եմ նրանց հետ։","Amén_or pbarapboum_ém nerants hétd","J’étudie tous les jours avec eux.","Tout jour à-étudier suis d’eux avec."],
+  ["","Եկեք կարդանք միասին։","Yékéq kartanq miasin","Lisons ensemble.","Venez lisons ensemble."]
+ ],sourceNotes:[
 {number:1,text:'L’arménien s’écrit globalement comme il se prononce : il faut prononcer les lettres écrites, voyelles comme consonnes.'},
 {number:2,text:'L’accent tonique se place généralement sur la dernière syllabe du mot, avant le է final lorsqu’il est présent.'},
 {number:3,text:'L’accent d’intonation peut marquer un mot mis en relief, une interpellation ou un ordre. Եկեք (yékéq, « venez ») en est un exemple.'}
@@ -165,12 +140,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ունեմ …։',translation:'J’ai beaucoup d’élèves.',solution:'Ունեմ շատ աշակերտներ։'}
 ]},
 {id:'hy-les-6',sourceLessonNumber:6,level:'A1',title:'Erevan',sourceTitle:'Երևան',subtitle:'Décrire une ville et ses paysages',sourcePages:{dialogue:[320,321],grammar:[320,321],exercises:[321]},dialogue:[
-['','Երևանը Հայաստանի մայրաքաղաքն է։','Yérévane Hayastdani maïraqaghaqn_é','Erevan est la capitale de l’Arménie.'],
-['','Երևանը գեղեցիկ քաղաք է։','Yérévane géghétsik qaghak_é','Erevan est une belle ville.'],
-['','Նրա փողոցները լայն են։','Nera poghotsnére laïn_én','Ses rues sont larges.'],
-['','Այնտեղ կան շատ այգիներ։','Aïntégh kan chatd_aïginér','Là-bas, il y a beaucoup de jardins.'],
-['','Երևանին հաճախ ասում են վարդագույն քաղաք։','Yérévanin hatjakh_asoum_én vartagouïn qaghak','On appelle souvent Erevan la ville rose.']
-],sourceNotes:[
+  ["","Երևանը Հայաստանի մայրաքաղաքն է։","Yérévane Hayastdani maïraqaghaqn_é","Erevan est la capitale de l’Arménie.","Erevan-le d’Arménie capitale-la est."],
+  ["","Երևանը գեղեցիկ քաղաք է։","Yérévane géghétsik qaghak_é","Erevan est une belle ville.","Erevan-le belle ville est."],
+  ["","Նրա փողոցները լայն են։","Nera poghotsnére laïn_én","Ses rues sont larges.","Ses rues-les large sont."],
+  ["","Այնտեղ կան շատ այգիներ։","Aïntégh kan chatd_aïginér","Là-bas, il y a beaucoup de jardins.","Là-bas il-y-a beaucoup jardins."],
+  ["","Երևանին հաճախ ասում են վարդագույն քաղաք։","Yérévanin hatjakh_asoum_én vartagouïn qaghak","On appelle souvent Erevan la ville rose.","À-Erevan-le souvent à-dire sont rose ville."]
+ ],sourceNotes:[
 {number:1,text:'La consonne հ (h) doit toujours être prononcée comme une consonne à part entière, y compris au début du mot.'},
 {number:2,text:'Dans la translittération, l’accent aigu distingue les valeurs de e et de é ; il faut veiller à ne pas les confondre.'},
 {number:3,text:'Այնտեղ (aïntégh) signifie « là-bas ». Կան (kan) signifie « il y a » au pluriel.'}
@@ -188,12 +163,12 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-8',sourceLessonNumber:8,level:'A1',title:'Faisons connaissance',sourceTitle:'Ծանոթանանք',subtitle:'Se présenter et faire connaissance',sourcePages:{dialogue:[323,324],grammar:[323,324],exercises:[324]},dialogue:[
-['','Եկեք ծանոթանանք։','Yékéq tzanotanank','Faisons connaissance.'],
-['','Հաճույքով։','Hatjouïkov','Avec plaisir.'],
-['','Անունս Արամ է, իսկ ձե՞րը։','Anounes Aram é, isk dzére','Mon nom est Aram, et le vôtre ?'],
-['','Իմ անունը Շուշան է։','Im anoune Chouchan é','Mon nom est Chouchan.'],
-['','Ուրախ եմ, շատ գեղեցիկ անուն է։','Ourakh ém, chatd géghétsik anoun é','Enchanté, c’est un très joli nom.']
-],sourceNotes:[
+  ["","Եկեք ծանոթանանք։","Yékéq tzanotanank","Faisons connaissance.","Venez devenons-connus."],
+  ["","Հաճույքով։","Hatjouïkov","Avec plaisir.","Avec-plaisir."],
+  ["","Անունս Արամ է, իսկ ձե՞րը։","Anounes Aram é, isk dzére","Mon nom est Aram, et le vôtre ?","Nom-mon Aram est, mais vôtre-le ?"],
+  ["","Իմ անունը Շուշան է։","Im anoune Chouchan é","Mon nom est Chouchan.","Mon nom-le Chouchan est."],
+  ["","Ուրախ եմ, շատ գեղեցիկ անուն է։","Ourakh ém, chatd géghétsik anoun é","Enchanté, c’est un très joli nom.","Joyeux suis, très joli nom est."]
+ ],sourceNotes:[
 {number:1,text:'Եկեք (yékéq) signifie « venez » et sert ici à proposer une action commune : Եկեք ծանոթանանք (« Faisons connaissance »).'},
 {number:2,text:'Անունս (anounes) signifie « mon nom » ; le suffixe possessif est attaché au nom.'},
 {number:3,text:'Իսկ (isk) signifie « et / quant à », et permet ici de retourner poliment la question : իսկ ձե՞րը (« et le vôtre ? »).'}
@@ -210,12 +185,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Արամը շատ … է։',translation:'Aram est très joyeux.',solution:'Արամը շատ ուրախ է։'}
 ]},
 {id:'hy-les-9',sourceLessonNumber:9,level:'A1',title:'Au téléphone',sourceTitle:'Հեռախոսի մոտ',subtitle:'Téléphoner et laisser un message',sourcePages:{dialogue:[325,326],grammar:[325],exercises:[326]},dialogue:[
-['','Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։','Allo, barév dzéz, Vartane tdann_é','Allô, bonjour, Vartan est-il à la maison ?'],
-['','Բարև ձեզ, իսկ ո՞վ է հարցնում։','Barév dzéz, isk ov é hartsnoum','Bonjour, qui le demande ?'],
-['','Արամն է՝ Վարդանի ընկերը։','Aramn_é, Vartani enkére','C’est Aram, le camarade de Vartan.'],
-['','Ո՛չ, Արամ, Վարդանը տանը չէ։','Votch, Aram, Vartane tdane tché','Non, Aram, Vartan n’est pas à la maison.'],
-['','Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։','Khentroum ém, asatséq irén, vor zangaharél_ém','S’il vous plaît, dites-lui que j’ai téléphoné.']
-],sourceNotes:[
+  ["","Ալո՛, բարև ձեզ, Վարդանը տա՞նն է։","Allo, barév dzéz, Vartane tdann_é","Allô, bonjour, Vartan est-il à la maison ?","Allô, bonjour à-vous, Vartan-le à-la-maison est ?"],
+  ["","Բարև ձեզ, իսկ ո՞վ է հարցնում։","Barév dzéz, isk ov é hartsnoum","Bonjour, qui le demande ?","Bonjour à-vous, mais qui est à-demander ?"],
+  ["","Արամն է՝ Վարդանի ընկերը։","Aramn_é, Vartani enkére","C’est Aram, le camarade de Vartan.","Aram-le est, de-Vartan camarade-le."],
+  ["","Ո՛չ, Արամ, Վարդանը տանը չէ։","Votch, Aram, Vartane tdane tché","Non Aram, Vartan n’est pas à la maison.","Non, Aram, Vartan-le à-la-maison n’est-pas."],
+  ["","Խնդրում եմ, ասացեք իրեն, որ զանգահարել եմ։","Khentroum ém, asatséq irén, vor zangaharél_ém","Je vous en prie, dites-lui que j’ai téléphoné.","À-prier suis, dites à-lui, que téléphoné suis."]
+ ],sourceNotes:[
 {number:1,text:'Après certaines consonnes, les consonnes sonores peuvent se prononcer sourdes ; c’est pourquoi Վարդան (Vardan) se prononce ici Vartan.'},
 {number:2,text:'Ով (ov) signifie « qui ». La particule interrogative se place sur la syllabe concernée.'},
 {number:3,text:'L’article défini arménien s’ajoute à la fin du nom ; sa forme varie selon le contexte phonétique.'}
@@ -232,12 +207,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ալո՛, Վարդանը … է։',translation:'Allô, Vartan est-il à la maison ?',solution:'Ալո՛, Վարդանը տանն է։'}
 ]},
 {id:'hy-les-10',sourceLessonNumber:10,level:'A1',title:'L’anniversaire',sourceTitle:'Տարեդարձ',subtitle:'Parler de l’âge et acheter un cadeau',sourcePages:{dialogue:[327,328],grammar:[327],exercises:[328]},dialogue:[
-['','Այսօր Սեդայի տարեդարձն է։','Aïsor Sédayi tdarédartsn_é','Aujourd’hui, c’est l’anniversaire de Séda.'],
-['','Իսկապե՞ս, նա քանի՞ տարեկան է։','Iskapés, na qani tdarékan_é','Vraiment, quel âge a-t-elle ?'],
-['','Սեդան քսանհինգ տարեկան է։','Sédan qsanhing tdarékan_é','Séda a vingt-cinq ans.'],
-['','Ինչ լավ տարիք է։','Intch lav tdariq_é','Quel bel âge !'],
-['','Այո, պետք է մի լավ նվեր գնել նրա համար։','Ayo, pbétdq_é mi lav nevér genél nera hamar','Oui, il faut lui acheter un beau cadeau.']
-],sourceNotes:[
+  ["","Այսօր Սեդայի տարեդարձն է։","Aïsor Sédayi tdarédartsn_é","Aujourd’hui c’est l’anniversaire de Séda.","Aujourd’hui de-Séda anniversaire-le est."],
+  ["","Իսկապե՞ս, նա քանի՞ տարեկան է։","Iskapés, na qani tdarékan_é","Vraiment, quel âge a-t-elle ?","Vraiment, elle combien annuelle est ?"],
+  ["","Սեդան քսանհինգ տարեկան է։","Sédan qsanhing tdarékan_é","Séda a vingt-cinq ans.","Séda-la vingt-cinq annuelle est."],
+  ["","Ինչ լավ տարիք է։","Intch lav tdariq_é","Quel bel âge !","Quel bon âge est !"],
+  ["","Այո, պետք է մի լավ նվեր գնել նրա համար։","Ayo, pbétdq_é mi lav nevér genél nera hamar","Oui, il faut lui acheter un beau cadeau.","Oui, nécessaire est un bon cadeau acheter à-elle pour."]
+ ],sourceNotes:[
 {number:1,text:'Dans տարեդարձ (tdarédarts, « anniversaire »), la consonne sonore dz devient ts en fin de mot après r.'},
 {number:2,text:'Dans la translittération, les consonnes կ et ք sont distinguées par k et q ; on évite la lettre c française, qui pourrait être lue comme s.'},
 {number:3,text:'Au milieu d’un mot, même après une consonne, ք (q) reste aspiré, comme dans քսանհինգ (qsanhing, « vingt-cinq »). Պետք է (pbétdq é) exprime la nécessité.'}
@@ -254,12 +229,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Սեդայի … է։',translation:'C’est l’anniversaire de Séda.',solution:'Սեդայի տարեդարձն է։'}
 ]},
 {id:'hy-les-11',sourceLessonNumber:11,level:'A1',title:'Au café',sourceTitle:'Սրճարանում',subtitle:'Commander une boisson et demander une table',sourcePages:{dialogue:[329,330],grammar:[329,330],exercises:[330]},dialogue:[
-['','Բարի երեկո, այս սեղանն ազա՞տ է։','Bari yéréko, aïs séghann azatd é','Bonsoir, cette table est-elle libre ?'],
-['','Այո, համեցեք նստեցեք, ի՞նչ եք ցանկանում։','Ayo, hamétséq nestdétséq, intch éq tsankanoum','Oui, asseyez-vous, je vous en prie. Que désirez-vous ?'],
-['','Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։','Mi chich sarre garédjour yév mi bajak sourtj','Une bouteille de bière froide et une tasse de café.'],
-['','Կներեք, բայց այսօր սառը գարեջուր չունենք։','Kenéréq, baïts aïsor sarre garédjour tchounénq','Excusez-moi, mais aujourd’hui nous n’avons pas de bière froide.'],
-['','Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։','Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq','Il n’y a même pas de bière froide dans un café ? Avez-vous au moins de l’eau minérale froide ?']
-],sourceNotes:[
+  ["","Բարի երեկո, այս սեղանն ազա՞տ է։","Bari yéréko, aïs séghann azatd é","Bonsoir, cette table est-elle libre ?","Bon soir, cette table-la libre est ?"],
+  ["","Այո, համեցեք նստեցեք, ի՞նչ եք ցանկանում։","Ayo, hamétséq nestdétséq, intch éq tsankanoum","Oui, asseyez-vous, je vous en prie, que désirez-vous ?","Oui, daignez asseyez-vous, quoi êtes à-désirer ?"],
+  ["","Մի շիշ սառը գարեջուր և մի բաժակ սուրճ։","Mi chich sarre garédjour yév mi bajak sourtj","Une bouteille de bière fraîche et une tasse de café.","Une bouteille fraîche bière et un verre café."],
+  ["","Կներեք, բայց այսօր սառը գարեջուր չունենք։","Kenéréq, baïts aïsor sarre garédjour tchounénq","Excusez-moi, mais aujourd’hui nous n’avons pas de bière fraîche.","Vous-excuserez, mais aujourd’hui fraîche bière n’avons-pas."],
+  ["","Սրճարանում էլ սառը գարեջուր չլինի՞, իսկ գոնե սառը հանքային ջուր ունե՞ք։","Sertjaranoum él sarre garédjour tchelini, isk goné sarre hangayin djour ounéq","Il n’y a même pas de bière fraîche dans un café, mais avez-vous au moins de l’eau minérale fraîche ?","En-café même fraîche bière qu’il-ne-soit-pas, mais au-moins fraîche minérale eau avez-vous ?"]
+ ],sourceNotes:[
 {number:1,text:'Dans Այս (aïs, « cette »), la lettre ս (s) se prononce rapidement ; l’accent tonique porte sur ա (a). Les sons յ (y) et ս (s) restent néanmoins distincts et audibles.'},
 {number:2,text:'L’article défini final -ը (-e) est remplacé par -ն (-n) lorsque le mot suivant commence par une voyelle : սեղանն ազատ է (« la table est libre »).'},
 {number:3,text:'Le signe interrogatif se place sur la dernière syllabe du mot concerné et s’accompagne d’une intonation montante.'},
@@ -277,12 +252,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Բարի երեկո, … ազատ է։',translation:'Bonsoir, la table est-elle libre ?',solution:'Բարի երեկո, սեղանն ազատ է։'}
 ]},
 {id:'hy-les-12',sourceLessonNumber:12,level:'A1',title:'La réunion',sourceTitle:'Ժողովը',subtitle:'Dire l’heure et parler du début d’une réunion',sourcePages:{dialogue:[331,332],grammar:[331],exercises:[332]},dialogue:[
-['','Ժամը քանի՞սն է։','Jame qanisn é','Quelle heure est-il ?'],
-['','Ժամը տասն է։','Jame tdasn é','Il est dix heures.'],
-['','Մեր ժողովը ե՞րբ պետք է սկսվի։','Mér joghove yérp pbétdq é skesvi','Quand notre réunion doit-elle commencer ?'],
-['','Կես ժամից, ժամը տասն անց կեսին։','Kés jamits, jame tdasn ants késin','Dans une demi-heure, à dix heures et demie.'],
-['','Հուսով եմ, որ այսօր «ջուր չենք ծեծելու»։','Housov ém, vor aïsor djour tchéng tzétzélou','J’espère qu’aujourd’hui nous ne parlerons pas inutilement.']
-],sourceNotes:[
+  ["","Ժամը քանի՞սն է։","Jame qanisn é","Quelle heure est-il ?","Heure-la combien-la est ?"],
+  ["","Ժամը տասն է։","Jame tdasn é","Il est dix heures.","Heure-la dix-la est."],
+  ["","Մեր ժողովը ե՞րբ պետք է սկսվի։","Mér joghove yérp pbétdq é skesvi","Quand notre réunion doit-elle commencer ?","Notre réunion-la quand nécessaire est qu’elle-se-commence ?"],
+  ["","Կես ժամից, ժամը տասն անց կեսին։","Kés jamits, jame tdasn ants késin","Dans une demi-heure, à dix heures et demie.","Demi d’heure, heure-la dix passé à-demie-la."],
+  ["","Հուսով եմ, որ այսօր «ջուր չենք ծեծելու»։","Housov ém, vor aïsor djour tchéng tzétzélou","J’espère qu’aujourd’hui nous ne parlerons pas inutilement.","Avec-espoir suis, que aujourd’hui “eau ne-sommes-pas pour-battre”."]
+ ],sourceNotes:[
 {number:1,text:'L’arménien possède trois séries de consonnes : sonores, intermédiaires et sourdes. La consonne intermédiaire տ (td), dans տաս (tdas, « dix »), se prononce entre դ (d) et թ (t).'},
 {number:2,text:'Dans պետք է (pbétdq é, « il faut / il est nécessaire »), le groupe initial pb note une consonne intermédiaire entre թ (t) et փ (p aspiré).'},
 {number:3,text:'Ջուր ծեծել (« battre de l’eau ») est une expression populaire qui signifie perdre son temps ou parler pour ne rien dire.'}
@@ -299,12 +274,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'… չենք ծեծելու։',translation:'Nous ne parlerons pas pour ne rien dire (litt. « nous ne battrons pas de l’eau »).',solution:'Ջուր չենք ծեծելու։'}
 ]},
 {id:'hy-les-13',sourceLessonNumber:13,level:'A1',title:'Au magasin de vêtements',sourceTitle:'Հագուստեղենի խանութում',subtitle:'Acheter une robe et demander conseil',sourcePages:{dialogue:[333,334],grammar:[333,334],exercises:[334]},dialogue:[
-['','Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։','Yés ketsankanayi amarrayin mi géghétsik zgéstd genél','Je désirerais acheter une jolie robe d’été.'],
-['','Խնդրեմ, իսկ ո՞րն է ձեր չափսը։','Khentrem, isk vorn é dzér tchapse','Je vous en prie, quelle est votre taille ?'],
-['','Չափսս չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։','Tchahpses tchegitdém, baïts kartzoum ém, vor aïs kapouïtd zgéstdn indz harmar é','Je ne connais pas ma taille, mais je pense que cette robe bleue me va.'],
-['','Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։','Douq lav tjachak ounéq, da mér aménagéghétsik zgéstdn é','Vous avez bon goût, c’est notre plus belle robe.'],
-['','Այո, բայց կարծես նաև ամենաթանկը։','Ayo, baïts kartzés nayév aménatanke','Oui, mais on dirait aussi que c’est la plus chère !']
-],sourceNotes:[
+  ["","Ես կցանկանայի ամառային մի գեղեցիկ զգեստ գնել։","Yés ketsankanayi amarrayin mi géghétsik zgéstd genél","Je désirerais acheter une jolie robe d’été.","Moi je-voudrais estivale une belle robe acheter."],
+  ["","Խնդրեմ, իսկ ո՞րն է ձեր չափսը։","Khentrem, isk vorn é dzér tchapse","Je vous en prie, quelle est votre taille ?","Que-je-prie, mais quelle-la est votre taille-la ?"],
+  ["","Չափսս չգիտեմ, բայց կարծում եմ, որ այս կապույտ զգեստն ինձ հարմար է։","Tchahpses tchegitdém, baïts kartzoum ém, vor aïs kapouïtd zgéstdn indz harmar é","Je ne connais pas ma taille, mais je pense que cette robe bleue m’irait.","Taille-ma je-ne-sais-pas, mais à-penser suis, que cette bleue robe-la à-moi adaptée est."],
+  ["","Դուք լավ ճաշակ ունեք, դա մեր ամենագեղեցիկ զգեստն է։","Douq lav tjachak ounéq, da mér aménagéghétsik zgéstdn é","Vous avez bon goût, c’est notre plus belle robe.","Vous bon goût avez, ça notre plus-belle robe-la est."],
+  ["","Այո, բայց կարծես նաև ամենաթանկը։","Ayo, baïts kartzés nayév aménatanke","Oui, mais on dirait aussi que c’est la plus chère !","Oui, mais que-tu-penses aussi, plus-chère-la !"]
+ ],sourceNotes:[
 {number:1,text:'Dans Կցանկանայի (ketsankanayi, « je voudrais »), la consonne կ (k) est intermédiaire : sa prononciation se situe entre գ (g) et ք (q).'},
 {number:2,text:'Dans Կարծում եմ (kartzoum ém, « je pense »), la consonne ծ (tz) est intermédiaire entre ձ (dz) et ց (ts).'},
 {number:3,text:'La consonne ճ (tj), dans ճաշակ (tjachak, « goût »), est intermédiaire entre ջ (dj) et չ (tch).'}
