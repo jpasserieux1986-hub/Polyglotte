@@ -73,19 +73,22 @@ export const germanSupplementaryLessons = [
       "",
       "Hallo Thorsten, hier ist Janina.",
       "",
-      "Allô (Salut) Thorsten, c’est (ici est) Janina."
+      "Allô Thorsten, c’est Janina.",
+      "Salut ; ici est"
     ],
     [
       "",
       "Sag mal, wo bist du?",
       "",
-      "Dis donc (fois), où es-tu ?"
+      "Dis donc, où es-tu ?",
+      "fois"
     ],
     [
       "",
       "Wann kommst du nach Hause?",
       "",
-      "Quand rentreras-tu (viens-tu à maison) ?"
+      "Quand rentreras-tu ?",
+      "viens-tu à maison"
     ],
     [
       "",
@@ -97,7 +100,8 @@ export const germanSupplementaryLessons = [
       "",
       "Ich habe zwei Plätze für die Oper heute Abend.",
       "",
-      "J’ai deux places pour l’opéra ce (aujourd’hui) soir."
+      "J’ai deux places pour l’opéra ce soir.",
+      "aujourd’hui"
     ],
     [
       "",
@@ -115,7 +119,8 @@ export const germanSupplementaryLessons = [
       "",
       "Auf Wiederhören!",
       "",
-      "Au revoir (Au ré-entendre) !"
+      "Au revoir !",
+      "Au ré-entendre"
     ]
   ],
   "sourceRefs": [
