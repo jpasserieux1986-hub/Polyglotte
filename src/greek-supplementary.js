@@ -178,12 +178,12 @@ export const greekSupplementaryLessons = [
   id:'el-les-16',sourceLessonNumber:16,level:'A1',title:'Qui veut un café ?',sourceTitle:'Ποιος θέλει έναν καφέ;',subtitle:'Aller boire quelque chose au bar et trouver une place',
   sourcePages:{dialogue:[49,50],grammar:[49,50],exercises:[51,52]},
   dialogue:[
-   ['','Παιδιά, πάμε να πιούμε κάτι στο μπαρ!','Pedhiá, páme na píoume káti sto bar!','Les amis, allons boire quelque chose au bar !'],
-   ['','Θέλω να πιω έναν καφέ, εσείς;','Thélo na pio énan kafé, esís?','Je voudrais boire un café, et vous ?'],
+   ['','Παιδιά, πάμε να πιούμε κάτι στο μπαρ!','Pedhiá, páme na píoume káti sto bar!','Les amis, allons boire quelque chose au bar !',['enfants','que nous buvions']],
+   ['','Θέλω να πιω έναν καφέ, εσείς;','Thélo na pio énan kafé, esís?','Je voudrais boire un café, et vous ?','je veux que je boive'],
    ['','Κι εγώ. Άντε, πάμε!','Ki egó. Ánde, páme!','Moi aussi. Allez, allons-y !'],
    ['','Ο Κώστας και οι φίλοι του φθάνουν στο μπαρ.','O Kóstas ke i fíli tou fthánoun sto bar.','Kostas et ses amis arrivent au bar.'],
    ['','Πού καθόμαστε;','Pú kathómaste?','Où nous asseyons-nous ?'],
-   ['','Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.','Ekí, kondá sto paráthyro échi éna trapezáki eléfthero.','Là, près de la fenêtre, il y a une petite table libre.']
+   ['','Εκεί, κοντά στο παράθυρο έχει ένα τραπεζάκι ελεύθερο.','Ekí, kondá sto paráthyro échi éna trapezáki eléfthero.','Là, près de la fenêtre, il y a une petite table libre.','petite-table']
   ],
   sourceNotes:[
    {number:1,text:'Παιδιά est le vocatif pluriel de παιδί (« enfant »). Il sert à interpeller familièrement un groupe. En français, on peut le rendre selon le contexte par « les amis », « les enfants » ou « les gars » ; il n’est pas toujours nécessaire de le traduire.'},
@@ -243,7 +243,7 @@ export const greekSupplementaryLessons = [
    ['','Ακούμε πολλές ξένες γλώσσες εδώ.','Akoúme pollés xénes glósses edhó.','On entend beaucoup de langues étrangères ici.'],
    ['','Δεν μου λες, πόσες γλώσσες μιλάς;','Dhen mou les, p óses glósses milás?','Dis-moi, combien de langues parles-tu ?'],
    ['','Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.','Tésseris: elliniká, galliká, angliká ke italiká.','Quatre : le grec, le français, l’anglais et l’italien.'],
-   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.'],
+   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.','en réalité'],
    ['','Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…','A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…','Ah ! Maintenant, je comprends pourquoi tu aimes les langues étrangères…']
   ],
   sourceNotes:[
