@@ -2,7 +2,7 @@
 export const germanSupplementaryLessons = [
  {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
   ['','Bitte, wir möchten zahlen.','','S’il vous plaît, nous voudrions payer.'],
-  ['','Wie viel macht alles zusammen, bitte?','','Combien (comment beaucoup) ça fait en tout (tout ensemble), s’il vous plaît ?'],
+  ['','Wie viel macht alles zusammen, bitte?','','Combien ça fait en tout, s’il vous plaît ?','comment beaucoup ; tout ensemble'],
   ['','Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,','','Oui, alors une bière, une petite cafetière de café et deux saucisses à griller avec des frites,'],
   ['','das macht fünfzehn Euro fünfzig.','','cela fait quinze euros cinquante.'],
   ['','Mist, ich habe kein Geld.','','Zut, je n’ai pas d’argent.'],
@@ -261,9 +261,9 @@ export const germanSupplementaryLessons = [
   ['','Kommt schnell, das Taxi wartet.','','Venez vite, le taxi attend.'],
   ['','Wir sind fertig, aber der Koffer schließt nicht.','','Nous sommes prêts, mais la valise ne ferme pas.'],
   ['','Wie ist das möglich?','','Comment est-ce possible ?'],
-  ['','Zeigt mal!','','Faites voir (montrez-moi) !'],
-  ['','Iiih, was ist das denn?','','Berk, mais qu’est-ce que c’est que ça (donc) ?'],
-  ['','Vorsicht, das sind die Krabben, die leben noch!','','Attention, ce sont les crabes, ils sont encore vivants (ils vivent encore) !']
+  ['','Zeigt mal!','','Faites voir !','montrez-moi'],
+  ['','Iiih, was ist das denn?','','Berk, mais qu’est-ce que c’est que ça ?','donc'],
+  ['','Vorsicht, das sind die Krabben, die leben noch!','','Attention, ce sont les crabes, ils sont encore vivants !','ils vivent encore']
  ],sourceNotes:[
   {number:1,text:'Sein (« être ») est un verbe irrégulier. Au présent, la 2e personne du pluriel est ihr seid (« vous êtes »), tandis que la 3e personne du pluriel est sie sind (« ils/elles sont »).'},
   {number:2,text:'À l’impératif pluriel, on supprime le pronom personnel : ihr kommt devient Kommt! (« Venez ! »). La forme de politesse reprend l’impératif de la 3e personne du pluriel : Kommen Sie!'},
@@ -1157,9 +1157,9 @@ export const germanSupplementaryLessons = [
   dialogue:[
    ['','Guten Tag, kann ich Ihnen helfen?','','Bonjour monsieur, puis-je vous aider ?'],
    ['','Ja, ich suche einen festlichen Anzug.','','Oui, je cherche un costume de cérémonie.'],
-   ['','Schauen Sie mal, hier haben wir einen Smoking.','','Regardez (fois), nous avons un smoking.'],
-   ['','Der Preis ist sehr günstig.','','Le prix est très intéressant (favorable).'],
-   ['','Nein, ich will keinen Smoking, ich habe nach einem Anzug gefragt!','','Non, je ne veux pas de (aucun) smoking, j’ai demandé (après) un costume !'],
+   ['','Schauen Sie mal, hier haben wir einen Smoking.','','Regardez, nous avons un smoking.','fois'],
+   ['','Der Preis ist sehr günstig.','','Le prix est très intéressant.','favorable'],
+   ['','Nein, ich will keinen Smoking, ich habe nach einem Anzug gefragt!','','Non, je ne veux pas de smoking, j’ai demandé un costume !','aucun ; après'],
    ['','Darf ich fragen, für welche Gelegenheit?','','Puis-je vous demander pour quelle occasion ?'],
    ['','Ich will heiraten.','','Je veux me marier.'],
    ['','Oh, wann denn? Ich gratuliere.','','Oh, quand donc ? Mes félicitations.'],
