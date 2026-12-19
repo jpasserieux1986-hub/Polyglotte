@@ -520,13 +520,13 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-26',sourceLessonNumber:26,level:'A1',title:'Dans la nature',sourceTitle:'Բնության գրկում',subtitle:'Proposer une sortie et préparer un pique-nique',sourcePages:{dialogue:[362,363],grammar:[362,363],exercises:[363]},dialogue:[
-['','Արա՛մ, Աստղիկ, Գայանե, այնքան լավ եղանակ է դրսում, ինչո՞ւ եք նստել տանը։','Aram, Astghik, Gayané, aïnqan lav yéghanak é dersoum, intchou éq nestdél tdane','Aram, Astghik, Gayané, il fait tellement beau dehors, pourquoi restez-vous à la maison ?'],
-['','Բայց դու ի՞նչ ես առաջարկում։','Baïts dou intch és arratcharkoum','Mais que proposes-tu ?'],
-['','Եկե՛ք մեկնենք քաղաքից դուրս, բնության գրկում հաճելի ժամանակ անցկացնենք։','Yékéq méknénq kaghakits dours, benoutian gerkoum hatjéli jamanak antskatsnéng','Sortons de la ville et passons un agréable moment dans la nature.'],
-['','Ես հաճույքով բնության մեջ, խոտերի վրա կնախաճաշեի։','Yés hatjouïkov benoutian métch, khotéri vera kenakhatchachéi','Je déjeunerais volontiers dans la nature, sur l’herbe.'],
-['','Վերցնենք մեզ հետ հաց, երշիկ, վարունգ, լոլիկ և խաշած ձու։','Vértsnéng méz hétd hats, yérchik, varoung, lolik yév khachatz dzou','Emportons du pain, du saucisson, des concombres, des tomates et des œufs durs.'],
-['','Հա՛, աղը չմոռանանք։ Գայանեն առանց աղի ոչինչ չի ուտում։','Ha, aghe tchemorranang. Gayanén arrants aghi votchintch tchi outoum','Oui, n’oublions pas le sel ! Gayané ne mange rien sans sel.']
-],sourceNotes:[
+  ["","Արա՛մ, Աստղիկ, Գայանե, այնքան լավ եղանակ է դրսում, ինչո՞ւ եք նստել տանը։","Aram, Astghik, Gayané, aïnqan lav yéghanak é dersoum, intchou éq nestdél tdane","Aram, Astghik, Gayané, il fait tellement beau dehors, pourquoi rester à la maison ?","Aram, Astghik, Gayané, tellement beau temps est en-dehors, pourquoi êtes assis à-maison-la ?"],
+  ["","Բայց դու ի՞նչ ես առաջարկում։","Baïts dou intch és arratcharkoum","Mais que proposes-tu ?","Mais toi quoi es à-proposer ?"],
+  ["","Եկե՛ք մեկնենք քաղաքից դուրս, բնության գրկում հաճելի ժամանակ անցկացնենք։","Yékéq méknénq kaghakits dours, benoutian gerkoum hatjéli jamanak antskatsnéng","Sortons de la ville, passons un moment agréable dans la nature.","Venez partons de-ville hors, de-nature en-sein agréable temps passons."],
+  ["","Ես հաճույքով բնության մեջ, խոտերի վրա կնախաճաշեի։","Yés hatjouïkov benoutian métch, khotéri vera kenakhatchachéi","Moi je déjeunerais bien dans la nature, sur l’herbe.","Moi avec-plaisir de-nature dans, des-herbes sur je-déjeunerais."],
+  ["","Վերցնենք մեզ հետ հաց, երշիկ, վարունգ, լոլիկ և խաշած ձու։","Vértsnéng méz hétd hats, yérchik, varoung, lolik yév khachatz dzou","Emportons du pain, du saucisson, des concombres, des tomates et des œufs durs.","Prenons à-nous avec pain, saucisson, concombre, tomate et bouilli œuf."],
+  ["","Հա՛, աղը չմոռանանք։ Գայանեն առանց աղի ոչինչ չի ուտում։","Ha, aghe tchemorranang. Gayanén arrants aghi votchintch tchi outoum","Oui, n’oublions pas le sel ! Gayané ne mange rien sans sel !","Oui, sel-le n’oublions-pas ! Gayané-la sans de-sel rien n’est-pas à-manger !"]
+ ],sourceNotes:[
 {number:1,text:'Առաջարկել signifie « proposer ». Dans ի՞նչ ես առաջարկում (« que proposes-tu ? »), l’auxiliaire ես précède le participe առաջարկում parce qu’il est attiré par le mot interrogatif ի՞նչ.'},
 {number:2,text:'Քաղաքից (« de la ville ») est à l’ablatif, marqué ici par la désinence -ից (-its). Ce cas indique le point de départ, l’éloignement ou l’origine.'},
 {number:3,text:'Կն… est ici une forme conditionnelle : կնախաճաշեի (« je déjeunerais »). Le futur correspondant serait կնախաճաշեմ (« je déjeunerai »).'},
@@ -545,13 +545,13 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Վերցնենք հաց, երշիկ, … և …։',translation:'Prenons du pain, du saucisson, des concombres et des tomates.',solution:'Վերցնենք հաց, երշիկ, վարունգ և լոլիկ։'}
 ]},
 {id:'hy-les-27',sourceLessonNumber:27,level:'A1',title:'Quelle saison est la plus favorable ?',sourceTitle:'Տարվա ո՞ր եղանակն է հարմար',subtitle:'Parler des saisons et organiser les fêtes de fin d’année',sourcePages:{dialogue:[364,365,366,367],grammar:[364,365,366],exercises:[366,367]},dialogue:[
-['','Արա՛մ, դու հաճախ ես լինում Զանգեզուրում, քո կարծիքով տարվա ո՞ր եղանակն է ամենից ավելի հարմար այնտեղ գնալու համար։','Aram, dou hatjakh és linoum Zangézouroum, qo kartziqov tdarva vor yéghanakn é aménits avéli harmar aïntégh genalou hamar','Aram, tu vas souvent au Zanguézour. D’après toi, quelle est la saison la plus favorable pour y aller ?'],
-['','Աշունը, իհարկե, աշնանը բնությունը հատկապես գեղեցիկ է այնտեղ, եղանակը մեղմ է, մրգերը՝ առատ։','Achoune, iharké, achnane benoutioune hatdkapbés géghétsik é aïntégh, yéghanake méghm é, merqére arratd','L’automne, bien sûr. En automne, la nature y est particulièrement belle, le temps est doux et les fruits abondants.'],
-['','Ինչպես գիտես, ես ազգականներ ունեմ Գորիսում և շատ եմ ուզում Սուրբ Ծննդյան և Ամանորի տոները անցկացնել նրանց հետ։','Intchpbés gitdés, yés azgakannér ouném Gorisoum yév chatd ém ouzoum Sourp Tsnendian yév Amanori tdonére antskatsnél nerants hétd','Comme tu le sais, j’ai des parents à Goris et j’aimerais beaucoup passer avec eux les fêtes de Noël et du Nouvel An.'],
-['','Այդ դեպքում խորհուրդ եմ տալիս վերցնել տաք հագուստներ, ձմեռը շատ խիստ է Զանգեզուրում, որքան որ հիշում եմ…','Aïd dépbqoum khorhourt ém tdalis vértsnél tdaq hagoustdnér, dzemérre chatd khist é Zangézouroum, vorqan vor hichoum ém','Dans ce cas, je te conseille de prendre des vêtements chauds ; l’hiver est très rude au Zanguézour, autant que je me souvienne…'],
-['','Այո, որքան որ հիշում ես, ես ձյան և ցրտի ընկեր չեմ։ Ինչպես տեսնում ես, պետք է հետաձգեմ իմ գնալը մինչև գարուն կամ ամառ։','Ayo, vorqan vor hichoum és, yés dzian yév sertdi yéngér tchém. Intchpbés tdésnoum és, pbétdq é hétdadzegém im genale mintchév garoun kam amarr','Oui, autant que tu te souviennes, je ne suis pas ami de la neige ni du froid. Comme tu vois, je dois repousser mon départ jusqu’au printemps ou à l’été.'],
-['','Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։','Ourémen tdarévertchi tdonére ménq kanskatsnéng miasin','Alors, nous passerons les fêtes de fin d’année ensemble.']
-],sourceNotes:[
+  ["","Արա՛մ, դու հաճախ ես լինում Զանգեզուրում, քո կարծիքով տարվա ո՞ր եղանակն է ամենից ավելի հարմար այնտեղ գնալու համար։","Aram, dou hatjakh és linoum Zangézouroum, qo kartziqov tdarva vor yéghanakn é aménits avéli harmar aïntégh genalou hamar","Aram, tu es souvent au Zanguézour, d’après toi quelle est la saison la plus favorable de l’année pour aller là-bas ?","Aram, toi souvent es à-être en-Zanguézour, ton avec-opinion d’année quelle saison-la est de-toutes plus commode là-bas d’aller pour ?"],
+  ["","Աշունը, իհարկե, աշնանը բնությունը հատկապես գեղեցիկ է այնտեղ, եղանակը մեղմ է, մրգերը՝ առատ։","Achoune, iharké, achnane benoutioune hatdkapbés géghétsik é aïntégh, yéghanake méghm é, merqére arratd","L’automne bien sûr, en automne la nature est particulièrement belle là-bas, le temps y est doux, les fruits abondants.","Automne-le, bien-sûr, à-automne-le nature-la particulièrement belle est là-bas, temps-le doux est, fruits-les, abondant."],
+  ["","Ինչպես գիտես, ես ազգականներ ունեմ Գորիսում և շատ եմ ուզում Սուրբ Ծննդյան և Ամանորի տոները անցկացնել նրանց հետ։","Intchpbés gitdés, yés azgakannér ouném Gorisoum yév chatd ém ouzoum Sourp Tsnendian yév Amanori tdonére antskatsnél nerants hétd","Comme tu le sais, j’ai des parents à Goris et j’aimerais beaucoup passer avec eux les fêtes de Noël et du Nouvel An.","Comme sais, moi parents ai en-Goris et beaucoup suis à-vouloir de-Sainte Nativité et du-Nouvel-An fêtes-les passer d’eux avec."],
+  ["","Այդ դեպքում խորհուրդ եմ տալիս վերցնել տաք հագուստներ, ձմեռը շատ խիստ է Զանգեզուրում, որքան որ հիշում եմ…","Aïd dépbqoum khorhourt ém tdalis vértsnél tdaq hagoustdnér, dzemérre chatd khist é Zangézouroum, vorqan vor hichoum ém","Dans ce cas, je te conseille de prendre des vêtements chauds, l’hiver est très rude au Zanguézour et autant que je me souvienne...","Ce en-cas conseil suis à-donner prendre chaud vêtements, hiver-le très rude est en-Zanguézour et autant que à-souvenir suis..."],
+  ["","Այո, որքան որ հիշում ես, ես ձյան և ցրտի ընկեր չեմ։ Ինչպես տեսնում ես, պետք է հետաձգեմ իմ գնալը մինչև գարուն կամ ամառ։","Ayo, vorqan vor hichoum és, yés dzian yév sertdi yéngér tchém. Intchpbés tdésnoum és, pbétdq é hétdadzegém im genale mintchév garoun kam amarr","Oui, autant que tu te souviennes, je n’aime pas la neige et le froid, non ! Il me semble que je vais repousser mon départ jusqu’au printemps ou à l’été.","Oui, autant que à-souvenir es, moi de-neige et de-froid avec ami ne-suis-pas ; non ! Comme à-voir suis, nécessaire est que-je-diffère mon partir-le jusque printemps ou été."],
+  ["","Ուրեմն տարեվերջի տոները մենք կանցկացնենք միասին։","Ourémen tdarévertchi tdonére ménq kanskatsnéng miasin","Donc nous passerons les fêtes de fin d’année ensemble.","Donc de-fin-d’année fêtes-les nous passerons ensemble."]
+ ],sourceNotes:[
 {number:1,text:'Les noms des saisons se déclinent : աշուն (achoun, « automne ») devient աշնան (achnan) au génitif et աշնանը (achnane) au datif. Les saisons ձմեռ (« hiver ») et ամառ (« été ») présentent généralement une autre forme de génitif en -վա.'},
 {number:2,text:'Խորհուրդ եմ տալիս signifie « je conseille ». Հագուստ signifie « vêtement » ; տաք հագուստներ, « vêtements chauds ».'},
 {number:3,text:'Մինչև signifie « jusqu’à ». Տարեվերջի տոները signifie « les fêtes de fin d’année ».'},
@@ -569,15 +569,15 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Մրգերը … են։',translation:'Les fruits sont abondants.',solution:'Մրգերը առատ են։'}
 ]},
 {id:'hy-les-29',sourceLessonNumber:29,level:'A1',title:'Essayons de monter !',sourceTitle:'Փորձե՛ք բարձրանալ',subtitle:'Trouver une chambre d’hôtel et demander un aménagement',sourcePages:{dialogue:[370,371],grammar:[370,371],exercises:[371]},dialogue:[
-['','Ներողություն, դուք ազատ սենյակ ունե՞ք։','Néroghoutioun, douq azatd séniak ounéq','Pardon, avez-vous des chambres libres ?'],
-['','Տարվա այս եղանակին մի քիչ դժվար է, բայց ձեզ համար մի բան կանենք։','Tdarva aïs yéghanakin mi qitch dejvar é, baïts dzéz hamar mi ban kanénq','À cette saison de l’année, c’est un peu difficile, mais nous allons faire quelque chose pour vous.'],
-['','Իսկ քանի՞ տեղանոց սենյակ է պետք, երկու՞։','Isk qani tdéghanots séniak é pbétdq, yérkou','Pour combien de personnes vous faut-il une chambre, deux ?'],
-['','Այո, ինչպես տեսնում եք, տիկնոջս հետ եմ։','Ayo, intchpbés tdésnoum éq, tdiknojs hétd ém','Oui, comme vous le voyez, je suis avec mon épouse.'],
-['','Շատ լավ սենյակ ունեմ յոթերորդ հարկում, բայց վերելակը չի աշխատում, ոչի՞նչ։','Chatd lav séniak ouném yotérort harkoum, baïts vérélake tchi achkhatoum, votchintch','J’ai une très belle chambre au septième étage, mais l’ascenseur ne fonctionne pas. Cela ne vous dérange pas ?'],
-['','Գուցե ժամանակավորապես վերցնենք, մինչև ուրիշ սենյակ ազատվի…','Goutsé jamanakavorapbés vértsnéng, mintchév ourich séniak azatdvi','Nous allons peut-être la prendre provisoirement, en attendant qu’une autre chambre se libère…'],
-['','Մենք դեռ տաս օր այստեղ ենք։','Ménq dérr tdas or aïstégh énq','Nous sommes encore ici pour dix jours.'],
-['','Շատ լավ, այդ դեպքում վերցնենք ձեր իրերը և… փորձենք բարձրանալ։','Chatd lav, aïd dépbqoum vértsnéng dzér irére yév… portséng bardzranal','Très bien, dans ce cas prenons vos affaires et… essayons de monter !']
-],sourceNotes:[
+  ["","Ներողություն, դուք ազատ սենյակ ունե՞ք։","Néroghoutioun, douq azatd séniak ounéq","Pardon, avez-vous des chambres libres ?","Excuse, vous libre chambre avez ?"],
+  ["","Տարվա այս եղանակին մի քիչ դժվար է, բայց ձեզ համար մի բան կանենք։","Tdarva aïs yéghanakin mi qitch dejvar é, baïts dzéz hamar mi ban kanénq","En cette saison de l’année c’est un peu difficile, mais pour vous nous allons faire quelque chose...","D’année cette à-saison-la un peu difficile est, mais à-vous pour une chose nous-ferons..."],
+  ["","Իսկ քանի՞ տեղանոց սենյակ է պետք, երկու՞։","Isk qani tdéghanots séniak é pbétdq, yérkou","Il vous faut une chambre pour combien de personnes, deux ?","À-vous combien de-place chambre est nécessaire, deux ?"],
+  ["","Այո, ինչպես տեսնում եք, տիկնոջս հետ եմ։","Ayo, intchpbés tdésnoum éq, tdiknojs hétd ém","Oui, vous voyez bien que je suis avec mon épouse.","Oui, comme à-voir êtes d’épouse-mon avec suis."],
+  ["","Շատ լավ սենյակ ունեմ յոթերորդ հարկում, բայց վերելակը չի աշխատում, ոչի՞նչ։","Chatd lav séniak ouném yotérort harkoum, baïts vérélake tchi achkhatoum, votchintch","J’ai une très belle chambre au septième étage, mais l’ascenseur ne fonctionne pas, ça ne vous dérange pas ?","Une très belle chambre ai septième en-étage, mais ascenseur-le n’est-pas à-travailler, rien ?"],
+  ["","Գուցե ժամանակավորապես վերցնենք, մինչև ուրիշ սենյակ ազատվի…","Goutsé jamanakavorapbés vértsnéng, mintchév ourich séniak azatdvi","Nous allons peut-être la prendre provisoirement en attendant qu’une autre chambre se libère...","Peut-être provisoirement prenons, jusque autre chambre que-se-libère..."],
+  ["","Մենք դեռ տաս օր այստեղ ենք։","Ménq dérr tdas or aïstégh énq","Nous sommes encore là pour dix jours.","Nous encore dix jour ici sommes."],
+  ["","Շատ լավ, այդ դեպքում վերցնենք ձեր իրերը և… փորձենք բարձրանալ։","Chatd lav, aïd dépbqoum vértsnéng dzér irére yév… portséng bardzranal","Très bien, dans ce cas prenons vos affaires et... essayons de monter !","Très bien, ce en-cas prenons vos affaires-les et... essayons monter !"]
+ ],sourceNotes:[
 {number:1,text:'Տարվա այս եղանակին signifie « à cette saison de l’année ». եղանակ (« saison ») se décline ici au locatif.'},
 {number:2,text:'Տեղանոց qualifie une capacité : քանի տեղանոց սենյակ (« une chambre pour combien de personnes »).'},
 {number:3,text:'Ժամանակավորապես signifie « provisoirement ». Մինչև signifie « jusqu’à / en attendant que ».'},
@@ -593,13 +593,13 @@ export const armenianSupplementaryLessons = [
 
 ]},
 {id:'hy-les-30',sourceLessonNumber:30,level:'A1',title:'Je ne peux pas aller à l’école',sourceTitle:'Դպրոց գնալ չեմ կարող',subtitle:'Parler de symptômes et de santé',sourcePages:{dialogue:[372,373,374],grammar:[373,374],exercises:[374]},dialogue:[
-['','Ես այսօր դպրոց գնալ չեմ կարող, կոկորդս ցավում է, իսկ երբ փորձում եմ վեր կենալ, գլուխս է պտտվում։','Yés aïsor depbrots genal tchém karogh, kokortes tsavoum é, isk yérp portsoum ém vér kénal, geloukhes é pbetdetdvoum','Aujourd’hui, je ne peux pas aller à l’école : j’ai mal à la gorge et, quand j’essaie de me lever, j’ai la tête qui tourne.'],
-['','Եկ, նախ ջերմությունդ չափենք, իսկ հետո գուցե պետք լինի բժիշկ կանչել. ասում են, թե հիմա օդի մեջ մանրէներ շատ կան։','Yék, nakh tdagoutiouned tchapénq, isk hétdo goutsé pbétdq lini béjichk kantchél, asoum én té hima oti métch manrénér chatd kan','Viens, prenons d’abord ta température, puis il faudra peut-être appeler un médecin ; il paraît qu’il y a beaucoup de microbes dans l’air en ce moment.'],
-['','Չէ՛, ոչինչ էլ պետք չէ, վաղը կլավանամ։','Tché, votchintch él pbétdq tché, vaghe kelavanam','Non, ce n’est pas nécessaire, demain j’irai mieux.'],
-['','Ահա թե ինչ։ Իսկ ի՞նչ դասեր ունես այսօր։','Aha té intch. Isk intch dasér ounés aïsor','Ah, je vois. Et quelles leçons as-tu aujourd’hui ?'],
-['','Աշխարհագրություն, պատմություն և… թվաբանություն։','Achkharhagroutioun, pbatmoutioun yév… tevabanoutioun','Géographie, histoire et… arithmétique.'],
-['','Լավ, հասկացա։ Ինձ թվում է, թե դու պարզապես երևակայական հիվանդ ես. վեր կաց շուտ, լվացվի՛ր, հագնվի՛ր և վազի՛ր դպրոց։','Lav, haskatsa. Indz tvoum é, té dou parzabés yérévakayakan hivand és. Vér kats choutd, levatsvir, haghnvir yév vazir depbrots','Bon, j’ai compris. Il me semble que tu es simplement un malade imaginaire : lève-toi vite, lave-toi, habille-toi et cours à l’école !']
-],sourceNotes:[
+  ["","Ես այսօր դպրոց գնալ չեմ կարող, կոկորդս ցավում է, իսկ երբ փորձում եմ վեր կենալ, գլուխս է պտտվում։","Yés aïsor depbrots genal tchém karogh, kokortes tsavoum é, isk yérp portsoum ém vér kénal, geloukhes é pbetdetdvoum","Aujourd’hui je ne peux pas aller à l’école, j’ai mal à la gorge et quand j’essaie de me lever, j’ai la tête qui tourne.","Moi aujourd’hui école aller ne-suis capable, gorge-ma à-faire-mal est, mais quand à-essayer suis debout se-tenir, tête-ma est à-tourner."],
+  ["","Եկ, նախ ջերմությունդ չափենք, իսկ հետո գուցե պետք լինի բժիշկ կանչել. ասում են, թե հիմա օդի մեջ մանրէներ շատ կան։","Yék, nakh tdagoutiouned tchapénq, isk hétdo goutsé pbétdq lini béjichk kantchél, asoum én té hima oti métch manrénér chatd kan","Prenons d’abord ta température, ensuite il faudra peut-être appeler un médecin ; il paraît qu’il y a beaucoup de microbes dans l’air en ce moment.","Viens d’abord température-ta mesurons, mais ensuite peut-être et nécessaire sera médecin appeler ; à-dire sont, que maintenant d’air dans microbes beaucoup y-sont."],
+  ["","Չէ՛, ոչինչ էլ պետք չէ, վաղը կլավանամ։","Tché, votchintch él pbétdq tché, vaghe kelavanam","Non, non, ce n’est pas la peine, demain j’irai mieux.","Non, non, rien aussi nécessaire n’est-pas, demain deviendrai-mieux."],
+  ["","Ահա թե ինչ։ Իսկ ի՞նչ դասեր ունես այսօր։","Aha té intch. Isk intch dasér ounés aïsor","Tiens donc ! Mais qu’as-tu comme cours aujourd’hui ?","Voilà que quoi ! Mais quelle leçons tu-as aujourd’hui ?"],
+  ["","Աշխարհագրություն, պատմություն և… թվաբանություն։","Achkharhagroutioun, pbatmoutioun yév… tevabanoutioun","Géographie, histoire et, et... mathématique.","Géographie, histoire et, et... arithmétique."],
+  ["","Լավ, հասկացա։ Ինձ թվում է, թե դու պարզապես երևակայական հիվանդ ես. վեր կաց շուտ, լվացվի՛ր, հագնվի՛ր և վազի՛ր դպրոց։","Lav, haskatsa. Indz tvoum é, té dou parzabés yérévakayakan hivand és. Vér kats choutd, levatsvir, haghnvir yév vazir depbrots","Bon, j’ai compris, il me semble que tu n’es qu’un malade imaginaire ; lève-toi vite, lave-toi, habille-toi et cours à l’école !","Bien, je-compris, à-moi à-sembler est, que toi simplement imaginaire malade es ; debout tiens-toi vite, lave-toi, habille-toi et cours école !"]
+ ],sourceNotes:[
 {number:1,text:'Կոկորդս ցավում է signifie « j’ai mal à la gorge » ; le suffixe possessif indique ici « ma gorge ».'},
 {number:2,text:'Փորձել + infinitif signifie « essayer de faire quelque chose ». Վեր կենալ signifie « se lever ».'},
 {number:3,text:'La négation peut se construire avec ոչինչ (« rien ») et le verbe négatif : ոչինչ պետք չէ (« rien n’est nécessaire »).'},
@@ -618,14 +618,14 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'… ցավում է։',translation:'J’ai mal à la gorge.',solution:'Կոկորդս ցավում է։'}
 ]},
 {id:'hy-les-31',sourceLessonNumber:31,level:'A1',title:'La photo de famille',sourceTitle:'Ընտանեկան լուսանկարը',subtitle:'Présenter les membres de sa famille',sourcePages:{dialogue:[375,376],grammar:[375,376],exercises:[376]},dialogue:[
-['','Սա ձեր ընտանիքի լուսանկա՞րն է։','Sa dzér entdanigi lousankarn é','C’est la photo de votre famille ?'],
-['','Այո, այս կինը, որին տեսնում եք լուսանկարի կենտրոնում, մայրս է, իսկ նրա կողքի տղամարդը՝ հայրս։','Ayo, aïs kine, vorin tdésnoum éq lousankari kéntdronoum, maïres é, isk nera koghqi tdeghamarté, haïres','Oui, cette dame que vous voyez au centre de la photo est ma mère, et l’homme à côté d’elle est mon père.'],
-['','Որքա՜ն երիտասարդ են ձեր ծնողները, իսկ այս գեղեցկադեմ օրիորդը ձեր քույրը չէ՞։','Vorqan yéritdasart én dzér tzenoghnére, isk aïs géghétskadém oriorté dzér qouïre tché','Comme vos parents sont jeunes ! Et cette jolie demoiselle, n’est-ce pas votre sœur ?'],
-['','Ճիշտ է, քույրս է՝ Հասմիկը, իսկ հորս կողքի երիտասարդը եղբայրս է՝ Լևոնը։','Tchicht é, qouïres é, Hasmike, isk hores koghqi yéritdasarté yéghpaïres é, Lévone','Exactement, c’est ma sœur, Hasmik, et le jeune homme à côté de mon père est mon frère, Lévon.'],
-['','Եղբայրս ամուսնացած է, ահա նրա կինը և քենին։','Yéghpaïres amousnatsatz é, aha nera kine yév génin','Mon frère est marié ; voici sa femme et sa belle-sœur.'],
-['','Իսկ ո՞վ է ձեր քրոջ կողքին կանգնած այս տարեց կինը։','Isk ov é dzér qroj koghqin kangnatz aïs tdaréts kine','Et qui est cette dame âgée debout à côté de votre sœur ?'],
-['','Հորաքույրս է, նա շատ կապված է մեր ընտանիքի հետ։','Horaqouïres é, na chatd kapbvatz é mér entdanigi hétd','C’est ma tante paternelle ; elle est très attachée à notre famille.']
-],sourceNotes:[
+  ["","Սա ձեր ընտանիքի լուսանկա՞րն է։","Sa dzér entdanigi lousankarn é","C’est la photo de votre famille ?","Ça votre de-famille photo-la est ?"],
+  ["","Այո, այս կինը, որին տեսնում եք լուսանկարի կենտրոնում, մայրս է, իսկ նրա կողքի տղամարդը՝ հայրս։","Ayo, aïs kine, vorin tdésnoum éq lousankari kéntdronoum, maïres é, isk nera koghqi tdeghamarté, haïres","Oui, la dame que vous voyez au centre de la photo est ma mère, l’homme à côté d’elle, c’est mon père.","Oui, cette dame-la, dont à-voir êtes de-photo en-centre, mère-ma est, mais son de-côté homme-le, père-mon."],
+  ["","Որքա՜ն երիտասարդ են ձեր ծնողները, իսկ այս գեղեցկադեմ օրիորդը ձեր քույրը չէ՞։","Vorqan yéritdasart én dzér tzenoghnére, isk aïs géghétskadém oriorté dzér qouïre tché","Comme ils sont jeunes, vos parents ! Et cette jolie demoiselle n’est-elle pas votre sœur ?","Combien jeune sont vos parents-les ! Mais cette au-beau-visage demoiselle-là votre sœur-la n’est-pas ?"],
+  ["","Ճիշտ է, քույրս է՝ Հասմիկը, իսկ հորս կողքի երիտասարդը եղբայրս է՝ Լևոնը։","Tchicht é, qouïres é, Hasmike, isk hores koghqi yéritdasarté yéghpaïres é, Lévone","Très juste, c’est ma sœur, Hasmik, et le jeune à côté de mon père, c’est mon frère, Lévon.","Juste est, sœur-ma est, Hasmik-la, mais de-père-mon de-côté jeune-le frère-mon est, Lévon-le."],
+  ["","Եղբայրս ամուսնացած է, ահա նրա կինը և քենին։","Yéghpaïres amousnatsatz é, aha nera kine yév génin","Mon frère est marié, voici sa femme et sa belle-sœur.","Frère-mon marié est, voici son épouse-la et sœur-de-sa-femme-la."],
+  ["","Իսկ ո՞վ է ձեր քրոջ կողքին կանգնած այս տարեց կինը։","Isk ov é dzér qroj koghqin kangnatz aïs tdaréts kine","Qui est cette dame âgée debout à côté de votre sœur ?","Mais qui est votre de-sœur à-côté-le debout cette âgée dame-la ?"],
+  ["","Հորաքույրս է, նա շատ կապված է մեր ընտանիքի հետ։","Horaqouïres é, na chatd kapbvatz é mér entdanigi hétd","C’est ma tante (paternelle), elle est très attachée à notre famille.","De-père-sœur-ma est, elle beaucoup attachée est notre de-famille avec"]
+ ],sourceNotes:[
 {number:1,text:'Les suffixes possessifs sont attachés au nom : մայրս (« ma mère »), հայրս (« mon père »), քույրս (« ma sœur »), եղբայրս (« mon frère »).'},
 {number:2,text:'Որին introduit une relative et signifie ici « que ». Le relatif est placé dans la proposition subordonnée.'},
 {number:3,text:'Հորաքույր signifie « tante paternelle ». Քենի désigne la belle-sœur, sœur de l’épouse.'},
@@ -646,13 +646,13 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-32',sourceLessonNumber:32,level:'A1',title:'L’opéra',sourceTitle:'Օպերան',subtitle:'Parler d’un spectacle et de chanteurs',sourcePages:{dialogue:[377,378,379],grammar:[378,379],exercises:[379]},dialogue:[
-['','Կարո՞ղ ես ասել, թե որքան ժամանակ է, որ մենք օպերայում չենք եղել։','Karogh és asél, té vorqan jamanak é, vor ménq opérayoum tchéng yéghél','Peux-tu me dire depuis combien de temps nous ne sommes pas allés à l’opéra ?'],
-['','Եթե չեմ սխալվում, վերջին անգամ մենք օպերայում եղել ենք սրանից մի տարի առաջ՝ «Դավիթ Բեկ»-ի ներկայացման առիթով։ Ինչո՞ւ։','Yété tchém sekhalvoum, vértchin angam ménq opérayoum yéghél énq sranits mi dari arratch, «David Bek»-i nérkayatsman arritov. Intchou','Si je ne me trompe pas, la dernière fois que nous sommes allés à l’opéra, c’était il y a un an, à l’occasion de la représentation de « David Bek ». Pourquoi ?'],
-['','Բանն այն է, որ շուտով ներկայացվելու է «Անուշ»-ի նոր բեմադրությունը, և ես շատ եմ ուզում դա տեսնել։','Bann aïn é, vor choutdov nérkayatsvélou é «Anouch»-i nor bémadroutioune, yév yés chatd ém ouzoum da tdésnel','C’est que la nouvelle mise en scène d’« Anouch » va bientôt être présentée et j’aimerais beaucoup la voir.'],
-['','Իսկապե՞ս։ Իսկ ո՞վ է հանդես գալու գլխավոր հերոսուհու՝ Անուշի դերում։','Iskapés? Isk ov é handés galou glavvor hérosouhou, Anouchi déroum','Vraiment ? Et qui va jouer le rôle de l’héroïne principale, celui d’Anouch ?'],
-['','Որքան որ գիտեմ, երիտասարդ և տաղանդավոր մի երգչուհի է, ասում են նույնիսկ, թե բոլոր տոմսերը սպառված են արդեն։','Vorqan vor gitdém, yéritdasart yév tdaghandavor mi yérqtchouhi é, asoum én nouïnisk, té bolor tdomsére spbarrvatz én artén','Autant que je sache, c’est une jeune chanteuse talentueuse ; on dit même que tous les billets sont déjà vendus.'],
-['','Բայց այդ դեպքում մեր այս ողջ խոսակցությունը իզուր չէ՞։','Baïts aïd dépbqoum mér aïs voghtch khosaktsoutioune izour tché','Mais dans ce cas, toute notre conversation n’est-elle pas inutile ?']
-],sourceNotes:[
+  ["","Կարո՞ղ ես ասել, թե որքան ժամանակ է, որ մենք օպերայում չենք եղել։","Karogh és asél, té vorqan jamanak é, vor ménq opérayoum tchéng yéghél","Peux-tu me dire depuis combien de temps nous n’avons pas été à l’opéra ?","Capable es dire, que combien temps est, que nous en-opéra ne-sommes-pas été ?"],
+  ["","Եթե չեմ սխալվում, վերջին անգամ մենք օպերայում եղել ենք սրանից մի տարի առաջ՝ «Դավիթ Բեկ»-ի ներկայացման առիթով։ Ինչո՞ւ։","Yété tchém sekhalvoum, vértchin angam ménq opérayoum yéghél énq sranits mi dari arratch, «David Bek»-i nérkayatsman arritov. Intchou","Si je ne me trompe pas, c’était il y a un an à l’occasion de la représentation de “David Bek”. Pourquoi ?","Si ne-suis-pas à-se-tromper, dernière fois nous en-opéra été sommes de-cela un an avant de-“Davit Bek” de-représentation avec-occasion. Pourquoi ?"],
+  ["","Բանն այն է, որ շուտով ներկայացվելու է «Անուշ»-ի նոր բեմադրությունը, և ես շատ եմ ուզում դա տեսնել։","Bann aïn é, vor choutdov nérkayatsvélou é «Anouch»-i nor bémadroutioune, yév yés chatd ém ouzoum da tdésnel","Bientôt on doit présenter le nouveau spectacle de “Anouch” et j’aimerais beaucoup le voir.","Chose-la cela est, que bientôt pour-se-présenter est de-“Anouch” nouvelle mise-en-scène-la, et moi beaucoup suis à-vouloir regarder cela."],
+  ["","Իսկապե՞ս։ Իսկ ո՞վ է հանդես գալու գլխավոր հերոսուհու՝ Անուշի դերում։","Iskapés? Isk ov é handés galou glavvor hérosouhou, Anouchi déroum","Vraiment ! Et qui va jouer le rôle de l’héroïne principale, celui d’Anouch ?","Vraiment ! mais qui est cérémonie pour-venir principal de-héroïne, de-Anouch dans-rôle ?"],
+  ["","Որքան որ գիտեմ, երիտասարդ և տաղանդավոր մի երգչուհի է, ասում են նույնիսկ, թե բոլոր տոմսերը սպառված են արդեն։","Vorqan vor gitdém, yéritdasart yév tdaghandavor mi yérqtchouhi é, asoum én nouïnisk, té bolor tdomsére spbarrvatz én artén","Autant que je sache, c’est une jeune et talentueuse chanteuse, on dit même que tous les billets sont déjà vendus.","Autant que je-sais, jeune et talentueuse une chanteuse est, à-dire sont même, que tous billets-les épuisé sont déjà."],
+  ["","Բայց այդ դեպքում մեր այս ողջ խոսակցությունը իզուր չէ՞։","Baïts aïd dépbqoum mér aïs voghtch khosaktsoutioune izour tché","Mais, dans ce cas, toute cette conversation n’est-elle pas inutile ?","Mais ce en-cas notre cette toute conversation-la en-vain n’est-pas ?"]
+ ],sourceNotes:[
 {number:1,text:'Le passé composé de լինել (« être ») se construit avec եղել + auxiliaire : եղել ենք (« nous avons été »).'},
 {number:2,text:'Ներկայացում signifie « représentation / spectacle » ; բեմադրություն signifie « mise en scène ».'},
 {number:3,text:'Le futur proche / futur de présentation peut se former avec une construction en -վելու է : ներկայացվելու է (« va être présenté »).'},
@@ -671,14 +671,14 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Այս ողջ խոսակցությունը … է։',translation:'Toute cette conversation est inutile.',solution:'Այս ողջ խոսակցությունը իզուր է։'}
 ]},
 {id:'hy-les-33',sourceLessonNumber:33,level:'A1',title:'Le nouveau logement',sourceTitle:'Նոր բնակարանը',subtitle:'Parler d’un déménagement et décrire un quartier',sourcePages:{dialogue:[381,382],grammar:[381,382],exercises:[383]},dialogue:[
-['','Իմացա, որ նոր բնակարան եք տեղափոխվել։','Imatsa, vor nor benakaran éq tdéghapokhvél','J’ai appris que vous aviez déménagé.'],
-['','Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։','Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd','Oui, j’habite maintenant dans le centre-ville, près de la place de la République.'],
-['','Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ խանութները, փոստը, շուկան։','Intch lav tdégh éq entdrél! Amén intch motd é: khanoutnére, poste, choukan','Quel bel endroit vous avez choisi ! Tout est proche : les magasins, la poste et le marché.'],
-['','Այո, ամեն ինչ ոտքիս տակ է և նույնիսկ աշխատանքի գնալու համար փոխադրամիջոցներից օգտվելու կարիք չունեմ։','Ayo, amén intch votqis tdak é yév nouïnisk achkhatdangi genalou hamar pokhadramidjotsnérits ogtvelou kariq tchouném','Oui, tout est à deux pas et je n’ai même plus besoin d’utiliser les transports en commun pour aller au travail.'],
-['','Դա իսկապես մեծ առավելություն է։','Da iskapbés métz arravéloutioun é','C’est vraiment un grand avantage !'],
-['','Իսկ քանի՞ սենյակ ունեք, ո՞ր հարկում է գտնվում ձեր բնակարանը։','Isk qani séniak ounéq? Vor harkoum é getdnevoum dzér benakarane','Combien avez-vous de pièces ? À quel étage se trouve votre logement ?'],
-['','Բնակարանս գտնվում է երրորդ հարկում, ունեմ երկու սենյակ և, որ կարևորն է, հյուրասենյակիս լուսամուտները նայում են դեպի հրապարակ։','Benakarans getdnevoum é yérort harkoum, ouném yérkou séniak yév, vor karévoré, hiouraséniakis lousamoutnére naïoum én dépbi herapbarak','Mon appartement se trouve au troisième étage, j’ai deux pièces et, ce qui est important, les fenêtres du salon donnent sur la place.']
-],sourceNotes:[
+  ["","Իմացա, որ նոր բնակարան եք տեղափոխվել։","Imatsa, vor nor benakaran éq tdéghapokhvél","J’ai appris que vous aviez déménagé.","Je-sus, que nouveau logement êtes déménagé."],
+  ["","Այո, այժմ ես բնակվում եմ քաղաքի կենտրոնում՝ Հանրապետության հրապարակի մոտ։","Ayo, aïjm yés benakvoum ém kaghaki kentdronoum, Hanrapétoutian herapbaraki motd","Oui, j’habite maintenant dans le centre-ville, près de la place de la République.","Oui, maintenant moi à-habiter suis de-ville en-centre, de-République de-place près."],
+  ["","Ի՜նչ լավ տեղ եք ընտրել։ Ամեն ինչ մոտ է՝ խանութները, փոստը, շուկան։","Intch lav tdégh éq entdrél! Amén intch motd é: khanoutnére, poste, choukan","Quel bel endroit vous avez choisi là ! Tout y est proche, les magasins, la poste, le marché.","Quel bel endroit êtes choisi ! Toute chose près est de-là-bas, magasins-les, poste-la, marché-le."],
+  ["","Այո, ամեն ինչ ոտքիս տակ է և նույնիսկ աշխատանքի գնալու համար փոխադրամիջոցներից օգտվելու կարիք չունեմ։","Ayo, amén intch votqis tdak é yév nouïnisk achkhatdangi genalou hamar pokhadramidjotsnérits ogtvelou kariq tchouném","Oui, tout est à deux pas et je n’ai même plus besoin d’utiliser de transport en commun pour aller au travail.","Oui, toute chose de-pied-mon dessous est et même au-travail d’aller pour des-transports de-profiter besoin je-n’ai-pas."],
+  ["","Դա իսկապես մեծ առավելություն է։","Da iskapbés métz arravéloutioun é","Ça c’est vraiment un gros avantage !","Ça vraiment grand avantage est !"],
+  ["","Իսկ քանի՞ սենյակ ունեք, ո՞ր հարկում է գտնվում ձեր բնակարանը։","Isk qani séniak ounéq? Vor harkoum é getdnevoum dzér benakarane","Combien avez-vous de pièces ? À quel étage se trouve votre logement ?","Mais combien chambre avez ? Quel en-étage est à-se-trouver votre logement-le ?"],
+  ["","Բնակարանս գտնվում է երրորդ հարկում, ունեմ երկու սենյակ և, որ կարևորն է, հյուրասենյակիս լուսամուտները նայում են դեպի հրապարակ։","Benakarans getdnevoum é yérort harkoum, ouném yérkou séniak yév, vor karévoré, hiouraséniakis lousamoutnére naïoum én dépbi herapbarak","Mon appartement se trouve au troisième étage, j’ai deux pièces et, ce qui est important, les fenêtres du salon donnent sur la place.","Logement-mon à-se-trouver est troisième en-étage, j’ai deux chambre et, que important-le est, de-chambre-d’hôte-ma fenêtres-les à-regarder sont vers place."]
+ ],sourceNotes:[
 {number:1,text:'Տեղափոխվել signifie « déménager / se déplacer ». Բնակվել signifie « habiter ».'},
 {number:2,text:'Քաղաքի կենտրոնում signifie « au centre de la ville » ; -ում marque ici le locatif.'},
 {number:3,text:'Մոտ signifie « près ». Հրապարակ signifie « place ».'},
@@ -753,15 +753,15 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-34',sourceLessonNumber:34,level:'A1',title:'Dans le jardin zoologique',sourceTitle:'Կենդանաբանական այգում',subtitle:'Parler des animaux au zoo',sourcePages:{dialogue:[383,384,385],grammar:[383,384,385],exercises:[385]},dialogue:[
-['','Մայրի՛կ, մայրի՛կ, ինչ է այս երկարավիզ կենդանու անունը։','Maïrik, maïrik, intch é aïs yérkaraviz kéntanou anoune','Maman, maman, comment s’appelle cet animal au long cou ?'],
-['','Իսկ այս մեծ կնճիթովը փիղը չէ՞։','Isk aïs métz kentchitovë pighe tché','Et celui-ci, avec sa grande trompe, n’est-ce pas l’éléphant ?'],
-['','Այո, տղաս, դա փիղն է, իսկ երկարավիզ կենդանու անունը ընձուղտ է, բայց այդ բոլորը դու արդեն սովորել ես դպրոցում։','Ayo, tdeghas, da pighn é, isk yérkaraviz kéntanou anoune endzoukht é, baïts aïd bolore dou artén sovorél és dépbrotsoum','Oui, mon garçon, c’est l’éléphant ; quant à l’animal au long cou, c’est la girafe. Mais tu as déjà appris tout cela à l’école.'],
-['','Կապիկներին էլ եմ ուզում տեսնել, իսկ որտե՞ղ են կոկորդիլոսները, առյուծները, աղվեսները և արջերը։','Kapiknérin él ém ouzoum tdésnél, isk vortdégh én kokordilosnére, arrioutznére, aghvésnére yév artchére','Je veux aussi voir les singes, mais où sont les crocodiles, les lions, les renards et les ours ?'],
-['','Համբերի՛ր և կողքիցս մի՛ հեռացիր, սրանք վտանգավոր կենդանիներ են։','Hampérir yév koghkits mi hérratsir, seranq vdanqavor kéntaninér én','Patiente et ne t’éloigne pas de moi, ce sont des animaux dangereux.'],
-['','Տես, այստեղ վագրերի վանդակն է, իսկ նրա կողքին՝ գայլերինը։','Tés, aïstégh vagréri vandakn é, isk nera koghqin gaïlérine','Regarde, ici c’est la cage des tigres et, à côté, celle des loups.'],
-['','Մայրի՛կ, մայրի՛կ, նայիր այս վագրը որքան նման է մեր կատվին։','Maïrik, maïrik, naïir aïs vagre vorqan neman é mér katdvin','Maman, maman, regarde comme ce tigre ressemble à notre chat !'],
-['','Օ՜, լավ է հիշեցրիր, արդեն մեր կատվին ու շանը կերակրելու ժամանակն է, պետք է շուտ տուն վերադառնանք։','Oh, lav é hichétsrir, artén mér katdvin yév chane kerakrelou jamanakn é, pbétdq é choutd tdoun véradarrnanq','Ah, tu fais bien de me le rappeler, il est déjà l’heure de nourrir notre chat et notre chien ; il faut vite rentrer.']
-],sourceNotes:[
+  ["","Մայրի՛կ, մայրի՛կ, ինչ է այս երկարավիզ կենդանու անունը։","Maïrik, maïrik, intch é aïs yérkaraviz kéntanou anoune","Maman, maman, comment s’appelle cet animal au si long cou ?","Maman, maman, quoi est cet au-long-cou d’animal nom-le ?"],
+  ["","Իսկ այս մեծ կնճիթովը փիղը չէ՞։","Isk aïs métz kentchitovë pighe tché","Et celui-ci, avec une grande trompe, n’est-ce pas l’éléphant ?","Mais ce grand avec-trompe-la éléphant-le n’est-pas ?"],
+  ["","Այո, տղաս, դա փիղն է, իսկ երկարավիզ կենդանու անունը ընձուղտ է, բայց այդ բոլորը դու արդեն սովորել ես դպրոցում։","Ayo, tdeghas, da pighn é, isk yérkaraviz kéntanou anoune endzoukht é, baïts aïd bolore dou artén sovorél és dépbrotsoum","Oui, mon garçon ; c’est l’éléphant, quant au nom de l’animal au long cou c’est la girafe, tu as déjà appris tout cela à l’école.","Oui garçon-mon, ça éléphant-le est, mais au-long-cou d’animal nom-le girafe est, mais ce tout-le toi déjà appris es en-école."],
+  ["","Կապիկներին էլ եմ ուզում տեսնել, իսկ որտե՞ղ են կոկորդիլոսները, առյուծները, աղվեսները և արջերը։","Kapiknérin él ém ouzoum tdésnél, isk vortdégh én kokordilosnére, arrioutznére, aghvésnére yév artchére","Je veux voir aussi les singes. Mais où sont les crocodiles, les lions, les renards et les ours ?","Moi à-singes-les aussi suis à-vouloir voir, mais où sont crocodiles-les, lions-les, renards-les et ours-les ?"],
+  ["","Համբերի՛ր և կողքիցս մի՛ հեռացիր, սրանք վտանգավոր կենդանիներ են։","Hampérir yév koghkits mi hérratsir, seranq vdanqavor kéntaninér én","Patiente et ne t’éloigne pas de moi, ce sont des animaux dangereux.","Patiente et de-côté-mon ne-pas t’éloigne, ceux-ci dangereux animaux sont."],
+  ["","Տես, այստեղ վագրերի վանդակն է, իսկ նրա կողքին՝ գայլերինը։","Tés, aïstégh vagréri vandakn é, isk nera koghqin gaïlérine","Regarde, ici c’est la cage des tigres, à côté, c’est celle des loups.","Voici ici des-tigres cage-la est, mais son à-côté-le, celle-des-loups-la."],
+  ["","Մայրի՛կ, մայրի՛կ, նայիր այս վագրը որքան նման է մեր կատվին։","Maïrik, maïrik, naïir aïs vagre vorqan neman é mér katdvin","Maman, maman, regarde comme ce tigre ressemble à notre chat !","Maman, maman, regarde ce tigre-le combien ressemblant est notre à-chat-le !"],
+  ["","Օ՜, լավ է հիշեցրիր, արդեն մեր կատվին ու շանը կերակրելու ժամանակն է, պետք է շուտ տուն վերադառնանք։","Oh, lav é hichétsrir, artén mér katdvin yév chane kerakrelou jamanakn é, pbétdq é choutd tdoun véradarrnanq","Ah, tu fais bien de me le rappeler, il faut vite rentrer à la maison pour donner à manger au chat et au chien.","Oh, bien est rappelas, déjà notre à-chat-le et à-chien-le de-nourrir temps-le est ; nécessaire est vite maison que-nous-retournions."]
+ ],sourceNotes:[
 {number:1,text:'Երկարավիզ est un composé signifiant « au long cou ». Ընձուղտ signifie « girafe » ; փիղ՝ « éléphant ».'},
 {number:2,text:'Le suffixe -ավոր (-avor) permet de former des adjectifs : վտանգավոր (« dangereux »).'},
 {number:3,text:'L’impératif sert à donner des consignes : համբերի՛ր (« patiente »), մի հեռացիր (« ne t’éloigne pas »), նայիր (« regarde »).'},
@@ -1188,22 +1188,22 @@ export const armenianSupplementaryLessons = [
 {number:5,text:'Le pluriel se forme notamment avec -եր pour les noms monosyllabiques et -ներ pour les autres. L’article défini se forme avec -ը/-ն au singulier et -երը/-ները au pluriel.'}
 ],exercises:[]},
 {id:'hy-les-25',sourceLessonNumber:25,level:'A1',title:'Des mois et quatre saisons',sourceTitle:'Ամիսներ և չորս եղանակ',subtitle:'Apprendre les mois, les saisons et le vocabulaire des fruits',sourcePages:{dialogue:[359,360,361],grammar:[360],exercises:[361]},dialogue:[
-['','Մարտը տալիս է ձնծաղիկ։','Martde tdalis é dzentzaghik','Mars donne le perce-neige.'],
-['','Ապրիլը՝ կապույտ մանուշակ։','Apbrile, kapouïtd manouchak','Avril, la violette bleue.'],
-['','Մայիսին բացվում է վարդը։','Mayisin batsvoum é varte','En mai s’ouvre la rose.'],
-['','Սոխակը երգում է անուշ։','Sokhake yérqoum é anouch','Le rossignol chante gracieusement.'],
-['','Հունիսը մեզ խոտ է տալիս։','Hounise méz khotd é tdalis','Juin nous donne de l’herbe.'],
-['','Իսկ հուլիսը՝ առատ ցորեն։','Isk houlise, arratd tsorén','Et juillet, le blé en abondance.'],
-['','Օգոստոսը՝ տանձ ու խնձոր և ուրիշ շատ հասուն մրգեր։','Ogostdose, tdandz ou khendzor yév ourich chatd hasoun mergér','Août, la poire et la pomme, ainsi que beaucoup d’autres fruits mûrs.'],
-['','Սեպտեմբերը մեզ տալիս է խաղողի բոլոր տեսակը։','Sepbtdémbére méz tdalis é khaghoghi bolor tdésake','Septembre nous donne toutes sortes de raisins.'],
-['','Հոկտեմբերը՝ կարմիր գինին։','Hoktdémbére, karmir ginin','Octobre, le vin rouge.'],
-['','Նոյեմբերը՝ բողկն ու տակը։','Noyémbére, boghken ou tdake','Novembre, le radis et la betterave.'],
-['','Դեկտեմբերին ձյուն է գալիս։','Dékdembérin dzioun é galis','En décembre, il neige.'],
-['','Հունվարին ծածկում է սար ու ձոր։','Hounvarin tzatzkoum é sar ou dzor','En janvier, monts et vallées se couvrent de neige.'],
-['','Փետրվարին սկսվում են փոփոխակի ցուրտ ու տաք օրերը։','Pétdervarin skesvoum én popokhaki tsourtd ou tdaq orére','En février commencent les jours changeants, froids et chauds.'],
-['','Ահա, այսպես բոլոր տարին թավալվում է չորս շրջանում։','Aha, aispbés bolor tdarin tavalvoum é tchors cherdjanoum','Voilà comment toute l’année se déroule en quatre périodes.'],
-['','Այս պատճառով չորս ժամանակ չորս եղանակ է մեզ բերում։','Aïs pbadtjarrov tchors jamanak tchors yéghanak é méz béroum','C’est pourquoi quatre temps nous apportent les quatre saisons.']
-],sourceNotes:[
+  ["","Մարտը տալիս է ձնծաղիկ։","Martde tdalis é dzentzaghik","Mars donne le perce-neige,","Mars-le à-donner est perce-neige,"],
+  ["","Ապրիլը՝ կապույտ մանուշակ։","Apbrile, kapouïtd manouchak","Avril la violette bleue,","Avril-le, bleue violette ;"],
+  ["","Մայիսին բացվում է վարդը։","Mayisin batsvoum é varte","En mai s’ouvre la rose,","À-mai-le à-s’ouvrir est rose-la,"],
+  ["","Սոխակը երգում է անուշ։","Sokhake yérqoum é anouch","Le rossignol chante gracieusement.","Rossignol-le chante doucet."],
+  ["","Հունիսը մեզ խոտ է տալիս։","Hounise méz khotd é tdalis","Juin nous donne de l’herbe,","Juin-le à-nous herbe est à-donner,"],
+  ["","Իսկ հուլիսը՝ առատ ցորեն։","Isk houlise, arratd tsorén","Et juillet le blé en abondance,","Mais juillet-le, abondant blé,"],
+  ["","Օգոստոսը՝ տանձ ու խնձոր և ուրիշ շատ հասուն մրգեր։","Ogostdose, tdandz ou khendzor yév ourich chatd hasoun mergér","Août, la pomme et la poire Et beaucoup d’autres fruits mûrs.",["Août-le, poire et pomme","Et autre beaucoup mûr fruits."]],
+  ["","Սեպտեմբերը մեզ տալիս է խաղողի բոլոր տեսակը։","Sepbtdémbére méz tdalis é khaghoghi bolor tdésake","Septembre nous donne Toute sorte de raisins,",["Septembre-le à-nous à-donner est","De-raisin toute sorte-la ;"]],
+  ["","Հոկտեմբերը՝ կարմիր գինին։","Hoktdémbére, karmir ginin","Octobre, le vin rouge,","Octobre-le, rouge vin-le,"],
+  ["","Նոյեմբերը՝ բողկն ու տակը։","Noyémbére, boghken ou tdake","Novembre, le radis et la betterave.","Novembre-le, radis-le et betterave-la."],
+  ["","Դեկտեմբերին ձյուն է գալիս։","Dékdembérin dzioun é galis","Il neige en décembre,","À-décembre-le neige est à-venir,"],
+  ["","Հունվարին ծածկում է սար ու ձոր։","Hounvarin tzatzkoum é sar ou dzor","Monts et vallées se couvrent en janvier,","À-janvier-le à-couvrir est mont et vallée,"],
+  ["","Փետրվարին սկսվում են փոփոխակի ցուրտ ու տաք օրերը։","Pétdervarin skesvoum én popokhaki tsourtd ou tdaq orére","En février commencent Les jours changeants froids et chauds.",["À-février-le à-se-commencer est","Changeant froid et chaud jour."]],
+  ["","Ահա, այսպես բոլոր տարին թավալվում է չորս շրջանում։","Aha, aispbés bolor tdarin tavalvoum é tchors cherdjanoum","Voilà, ainsi toute l’année Se déroule en quatre périodes,",["Voici, ainsi toute année-la","À-se-dérouler est quatre en-période,"]],
+  ["","Այս պատճառով չորս ժամանակ չորս եղանակ է մեզ բերում։","Aïs pbadtjarrov tchors jamanak tchors yéghanak é méz béroum","Pour cette raison quatre temps Nous apportent les quatre saisons.",["Cette avec-cause quatre temps","Quatre saison est à-nous à-apporter."]]
+ ],sourceNotes:[
 {number:1,text:'Les mois de l’année : հունվար (janvier), փետրվար (février), մարտ (mars), ապրիլ (avril), մայիս (mai), հունիս (juin), հուլիս (juillet), օգոստոս (août), սեպտեմբեր (septembre), հոկտեմբեր (octobre), նոյեմբեր (novembre), դեկտեմբեր (décembre).'},
 {number:2,text:'Les saisons : գարուն (printemps), ամառ (été), աշուն (automne), ձմեռ (hiver).'},
 {number:3,text:'Սար ու ձոր signifie « monts et vallées ». La postposition ու (« et ») relie ici deux éléments complémentaires.'},
