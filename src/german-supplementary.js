@@ -1,13 +1,13 @@
 // Dialogues complémentaires issus du PDF de méthode allemand.
 export const germanSupplementaryLessons = [
  {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
-  ['','Bitte, wir möchten zahlen.','','S’il vous plaît, nous voudrions payer.'],
-  ['','Wie viel macht alles zusammen, bitte?','','Combien ça fait en tout, s’il vous plaît ?',['comment beaucoup','tout ensemble']],
-  ['','Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,','','Oui, alors une bière, une petite cafetière de café et deux saucisses à griller avec des frites,'],
-  ['','das macht fünfzehn Euro fünfzig.','','cela fait quinze euros cinquante.'],
-  ['','Mist, ich habe kein Geld.','','Zut, je n’ai pas d’argent.'],
-  ['','Hast du Geld?','','As-tu de l’argent ?'],
-  ['','Klar, ich bezahle, ich habe genug.','','Bien sûr, je paie, j’ai assez.']
+  ["","Bitte, wir möchten zahlen.","","S’il vous plaît, nous voudrions payer."],
+  ["","Wie viel macht alles zusammen, bitte?","","Combien *(Comment beaucoup)* ça fait en tout *(tout ensemble)*, s’il vous plaît ?"],
+  ["","Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,","","Oui, alors une bière, une petite cafetière [de] café et deux saucisses à griller *(deux-fois rôtie-saucisse)* avec frites,"],
+  ["","das macht fünfzehn Euro fünfzig.","","ça fait 15 euros 50."],
+  ["","Mist, ich habe kein Geld.","","Zut, je n’ai pas d’argent."],
+  ["","Hast du Geld?","","As-tu [de l’]argent ?"],
+  ["","Klar, ich bezahle, ich habe genug.","","Bien sûr *(clair)*, je paie, j’ai assez."]
  ],sourceNotes:[
   {number:1,text:'Vous avez appris que la 3e personne du singulier se forme en ajoutant -t au radical : machen, faire, das macht, cela fait. Hat, il a, est une exception, car le -b de haben, avoir, disparaît. De même pour la 2e personne du singulier : du hast, tu as.'},
   {number:2,text:'Wie viel ?, combien ? (littéralement « comment beaucoup »), est suivi d’un verbe : Wie viel macht das, bitte ?, Combien cela fait-il, s’il vous plaît ?, soit immédiatement d’un nom (sans aucune préposition) : Wie viel Geld hat er ?, Combien d’argent a-t-il ?'},
@@ -28,13 +28,13 @@ export const germanSupplementaryLessons = [
 
 ,
  {id:'de-les-10',sourceLessonNumber:10,level:'A1',title:'Ce n’est pas bête !', sourceTitle:"Das ist nicht dumm!",subtitle:'Parler du dimanche et des économies',dialogue:[
-  ['','Was machst du morgen, Anna?','','Que fais-tu demain, Anna ?'],
-  ['','Ich gehe mit Peter in die Stadt.','','Je vais en ville avec Peter.'],
-  ['','Was macht ihr denn dort?','','Qu’allez-vous donc faire là-bas ?'],
-  ['','Geschäfte ansehen.','','Regarder les magasins.'],
-  ['','Aber morgen ist Sonntag.','','Mais demain, c’est dimanche.'],
-  ['','Die Geschäfte sind geschlossen!','','Les magasins sont fermés !'],
-  ['','Glücklicherweise! Wir müssen sparen.','','Heureusement ! Nous devons économiser (épargner).']
+  ["","Was machst du morgen, Anna?","","Que fais-tu demain, Anna ?"],
+  ["","Ich gehe mit Peter in die Stadt.","","Je vais [aller] en *(dans la)* ville avec Peter."],
+  ["","Was macht ihr denn dort?","","Qu’allez-vous donc faire *(que faites-vous)* là-bas ?"],
+  ["","Geschäfte ansehen.","","Regarder [les] magasins."],
+  ["","Aber morgen ist Sonntag.","","Mais demain, [c’]est dimanche."],
+  ["","Die Geschäfte sind geschlossen!","","Les magasins sont fermés !"],
+  ["","Glücklicherweise! Wir müssen sparen.","","Heureusement ! Nous devons faire des économies *(épargner)*."]
  ],sourceNotes:[
   {number:1,text:'La seule différence entre le nom der Morgen, le matin, et l’adverbe morgen, demain, est la majuscule.'},
   {number:2,text:'Le futur s’exprime souvent en allemand par un présent, du moment qu’il est suggéré par un adverbe ou par le contexte.'},
@@ -69,60 +69,15 @@ export const germanSupplementaryLessons = [
     ]
   },
   "dialogue": [
-    [
-      "",
-      "Hallo Thorsten, hier ist Janina.",
-      "",
-      "Allô Thorsten, c’est Janina.",
-      "Salut ; ici est"
-    ],
-    [
-      "",
-      "Sag mal, wo bist du?",
-      "",
-      "Dis donc, où es-tu ?",
-      "fois"
-    ],
-    [
-      "",
-      "Wann kommst du nach Hause?",
-      "",
-      "Quand rentreras-tu ?",
-      "viens-tu à maison"
-    ],
-    [
-      "",
-      "Dein Handy antwortet nicht.",
-      "",
-      "Ton portable ne répond pas."
-    ],
-    [
-      "",
-      "Ich habe zwei Plätze für die Oper heute Abend.",
-      "",
-      "J’ai deux places pour l’opéra ce soir.",
-      "aujourd’hui"
-    ],
-    [
-      "",
-      "Ruf mich schnell an!",
-      "",
-      "Appelle-moi vite !"
-    ],
-    [
-      "",
-      "Ich bleibe jetzt zu Hause.",
-      "",
-      "Je reste à la maison maintenant."
-    ],
-    [
-      "",
-      "Auf Wiederhören!",
-      "",
-      "Au revoir !",
-      "Au ré-entendre"
-    ]
-  ],
+  ["","Hallo Thorsten, hier ist Janina.","","Allô *(Salut)* Thorsten, c’est *(ici est)* Janina."],
+  ["","Sag mal, wo bist du?","","Dis donc *(fois)*, où es-tu ?"],
+  ["","Wann kommst du nach Hause?","","Quand rentreras-tu *(viens tu à maison)* ?"],
+  ["","Dein Handy antwortet nicht.","","Ton portable ne répond pas."],
+  ["","Ich habe zwei Plätze für die Oper heute Abend.","","J’ai deux places pour l’opéra ce *(aujourd’hui)* soir."],
+  ["","Ruf mich schnell an!","","Appelle-moi vite !"],
+  ["","Ich bleibe jetzt zu Hause.","","Je reste à la maison maintenant."],
+  ["","Auf Wiederhören!","","Au revoir *(Au ré-entendre)* !"]
+ ],
   "sourceRefs": [
     [],
     [
@@ -232,13 +187,13 @@ export const germanSupplementaryLessons = [
 }
 ,
  {id:'de-les-12',sourceLessonNumber:12,level:'A1',title:"C’est toi, Janina ?", sourceTitle:"Bist du es, Janina?",subtitle:'Laisser un message et rappeler quelqu’un',dialogue:[
-  ['','Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.','','Bonjour ! C’est le répondeur de Janina Fischer.','ici est'],
-  ['','Leider habe ich im Moment keine Zeit.','','Malheureusement, je ne suis pas libre pour le moment.','je n’ai aucun temps'],
-  ['','Hinterlassen Sie bitte eine Nachricht!','','Laissez un message, s’il vous plaît !','Derrière-laisser'],
-  ['','Ich rufe zurück. Danke und bis bald!','','Je vous rappellerai. Merci et à bientôt !','j’appelle retour'],
-  ['','Hallo, Janina, ich bin’s, Thorsten.','','Allô, Janina, c’est Thorsten.','je suis cela'],
-  ['','Ich komme gern heute Abend mit.','','Je viendrai volontiers avec toi ce soir.','avec'],
-  ['','Also bis später! Tschüs.','','Alors à plus tard ! Salut.']
+  ["","Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.","","Bonjour ! C’est *(ici est)* le répondeur *(appel-répondeur)* de Janina Fischer."],
+  ["","Leider habe ich im Moment keine Zeit.","","Malheureusement, je ne suis pas libre pour le moment *(ai je au moment aucun temps)*."],
+  ["","Hinterlassen Sie bitte eine Nachricht!","","*(Derrière-)* Laissez un message, s’il vous plaît !"],
+  ["","Ich rufe zurück. Danke und bis bald!","","Je rappellerai *(J’appelle retour)*. Merci et à bientôt !"],
+  ["","Hallo, Janina, ich bin’s, Thorsten.","","Allô, Janina, c’est moi *(je suis ce)*, Thorsten."],
+  ["","Ich komme gern heute Abend mit.","","Je viendrai *(viens)* volontiers *(aujourd’hui)* ce soir avec [toi]."],
+  ["","Also bis später! Tschüs.","","Alors à plus tard ! Salut."]
  ],sourceNotes:[
   {number:1,text:'Dans Bist du’s ?, l’apostrophe marque l’élision d’une lettre, notamment le e du pronom es : Bist du es? devient Bist du’s? (« C’est toi ? »).'},
   {number:2,text:'En allemand, le sujet et le verbe s’inversent pour former une question (Bist du zu Haus?) mais aussi dans une proposition affirmative lorsque le sujet n’occupe pas la première place. Le verbe conjugué garde sa deuxième position : Leider bist du nicht zu Hause.'},
@@ -262,13 +217,13 @@ export const germanSupplementaryLessons = [
 
 ,
  {id:'de-les-13',sourceLessonNumber:13,level:'A1',title:'Fin de vacances', sourceTitle:"Ferienende",subtitle:'Retrouver les enfants et découvrir une valise pleine de crabes',sourcePages:{dialogue:[10,11],grammar:[10,11]},dialogue:[
-  ['','Wo seid ihr, Kinder?','','Où êtes-vous, [les] enfants ?'],
-  ['','Kommt schnell, das Taxi wartet.','','Venez vite, le taxi attend.'],
-  ['','Wir sind fertig, aber der Koffer schließt nicht.','','Nous sommes prêts, mais la valise ne ferme pas.'],
-  ['','Wie ist das möglich?','','Comment est-ce possible ?'],
-  ['','Zeigt mal!','','Faites voir !','montrez-moi'],
-  ['','Iiih, was ist das denn?','','Berk, mais qu’est-ce que c’est que ça ?','donc'],
-  ['','Vorsicht, das sind die Krabben, die leben noch!','','Attention, ce sont les crabes, ils sont encore vivants !','ils vivent encore']
+  ["","Wo seid ihr, Kinder?","","Où êtes-vous, [les] enfants ?"],
+  ["","Kommt schnell, das Taxi wartet.","","Venez vite, le taxi attend."],
+  ["","Wir sind fertig, aber der Koffer schließt nicht.","","Nous sommes prêts, mais la valise ne ferme pas."],
+  ["","Wie ist das möglich?","","Comment est-ce possible ?"],
+  ["","Zeigt mal!","","Faites voir *(Montrez fois)* !"],
+  ["","Iiih, was ist das denn?","","Berk, [mais] qu’est-ce que c’est que ça *(donc)* ?"],
+  ["","Vorsicht, das sind die Krabben, die leben noch!","","Attention, ce sont les crabes, ils *(ceux-ci)* sont encore vivants *(vivent encore)* !"]
  ],sourceNotes:[
   {number:1,text:'Sein (« être ») est un verbe irrégulier. Au présent, la 2e personne du pluriel est ihr seid (« vous êtes »), tandis que la 3e personne du pluriel est sie sind (« ils/elles sont »).'},
   {number:2,text:'À l’impératif pluriel, on supprime le pronom personnel : ihr kommt devient Kommt! (« Venez ! »). La forme de politesse reprend l’impératif de la 3e personne du pluriel : Kommen Sie!'},
@@ -292,19 +247,19 @@ export const germanSupplementaryLessons = [
   id:'de-les-14',sourceLessonNumber:14,level:'A1',title:'Dialogue de révision',sourceTitle:'Warum bleibt er allein?',subtitle:'Parler de ses projets et de ses activités',
   sourcePages:{dialogue:[59],grammar:[57,58]},
   dialogue:[
-   ['','Was machst du denn heute, Thomas?','','Que fais-tu donc aujourd’hui, Thomas ?'],
-   ['','Ich gehe in die Stadt.','','Je vais en ville.'],
-   ['','Gehst du allein?','','Y vas-tu seul ?'],
-   ['','Nein, Julia kommt mit.','','Non, Julia vient avec moi.'],
-   ['','Ihr habt Glück, ihr seid zusammen.','','Vous avez de la chance, vous êtes ensemble.'],
-   ['','Ich bin immer allein. Warum?','','Je suis toujours seul. Pourquoi ?'],
-   ['','Also komm mit!','','Alors viens avec nous !'],
-   ['','Ja, warum nicht?','','Oui, pourquoi pas ?'],
-   ['','Was machen wir denn dort?','','Qu’allons-nous donc faire là-bas ?'],
-   ['','Geschäfte ansehen, ein Bier trinken, oder zwei …','','Regarder les magasins, boire une bière, ou deux…'],
-   ['','Ach, ich habe kein Geld.','','Ah, je n’ai pas d’argent.'],
-   ['','Ich bleibe zu Haus und lerne Deutsch.','','Je reste à la maison et j’apprends l’allemand.']
-  ],
+  ["","Was machst du denn heute, Thomas?","","Que fais-tu donc aujourd’hui, Thomas ?"],
+  ["","Ich gehe in die Stadt.","","Je vais en ville."],
+  ["","Gehst du allein?","","[Y] vas-tu seul ?"],
+  ["","Nein, Julia kommt mit.","","Non, Julia vient avec [moi]."],
+  ["","Ihr habt Glück, ihr seid zusammen.","","Vous avez [de la] chance, vous êtes ensemble."],
+  ["","Ich bin immer allein. Warum?","","[Moi], je suis toujours seul. Pourquoi ?"],
+  ["","Also komm mit!","","Alors viens avec [nous] !"],
+  ["","Ja, warum nicht?","","Oui, pourquoi pas."],
+  ["","Was machen wir denn dort?","","Qu’allons-nous *(donc)* faire là-bas ?"],
+  ["","Geschäfte ansehen, ein Bier trinken, oder zwei …","","Regarder [les] magasins, boire une bière, ou deux…"],
+  ["","Ach, ich habe kein Geld.","","Oh, je n’ai pas d’argent."],
+  ["","Ich bleibe zu Haus und lerne Deutsch.","","Je reste à la maison et [j’] apprends [l’]allemand."]
+ ],
   sourceNotes:[
    {number:1,text:'Le tableau de révision reprend au présent les formes de kommen (« venir »), warten (« attendre »), haben (« avoir ») et sein (« être »), en distinguant les personnes du singulier et du pluriel.'},
    {number:2,text:'Le pronom ihr correspond à la deuxième personne du pluriel familière (« vous » lorsque l’on s’adresse à plusieurs personnes que l’on tutoie). Il se distingue de Sie, pronom de politesse, qui se conjugue comme la troisième personne du pluriel.'},
@@ -317,14 +272,14 @@ export const germanSupplementaryLessons = [
   id:'de-les-15',sourceLessonNumber:15,level:'A1',title:'Excusez-moi, s’il vous plaît, j’ai une question…',sourceTitle:'Entschuldigen Sie bitte, ich habe eine Frage …',subtitle:'Demander son chemin et s’orienter en ville',
   sourcePages:{dialogue:[59,60,61],grammar:[59,60,61],exercises:[63,64]},
   dialogue:[
-   ['','Wo ist bitte eine U-Bahn-Station?','','Où est une station de métro, s’il vous plaît ?'],
-   ['','Aber hier gibt es keine U-Bahn, nur eine Straßenbahn.','','Mais ici, il n’y a pas de métro, seulement un tramway.'],
-   ['','Ach so! Wo ist denn dann bitte die Straßenbahnhaltestelle?','','Ah bon ! Où est donc l’arrêt du tramway, s’il vous plaît ?'],
-   ['','Also, da gehen Sie geradeaus und die zweite Straße rechts,','','Alors, allez tout droit et prenez la deuxième rue à droite,'],
-   ['','dann die erste Straße links und dort sehen Sie schon die Haltestelle.','','puis la première rue à gauche et là, vous verrez déjà l’arrêt.'],
-   ['','Vielen Dank für die Auskunft.','','Merci beaucoup pour le renseignement.'],
-   ['','Keine Ursache!','','Il n’y a pas de quoi !']
-  ],
+  ["","Wo ist bitte eine U-Bahn-Station?","","Où y a-t-il *(est)* une station de métro, s’il vous plaît ?"],
+  ["","Aber hier gibt es keine U-Bahn, nur eine Straßenbahn.","","Mais il n’y a pas de métro ici, seulement un tramway *(rue-train)*."],
+  ["","Ach so! Wo ist denn dann bitte die Straßenbahnhaltestelle?","","Ah bon ! Où est donc *(alors)* l’arrêt du tramway *(rue-train-arrêt-endroit)*, s’il vous plaît ?"],
+  ["","Also, da gehen Sie geradeaus und die zweite Straße rechts,","","Alors, vous allez *(là allez vous)* tout droit *(droit-de)* et [vous prenez] la deuxième rue [à] droite,"],
+  ["","dann die erste Straße links und dort sehen Sie schon die Haltestelle.","","puis la première rue [à] gauche et là-bas, vous allez voir *(voyez vous déjà)* l’arrêt."],
+  ["","Vielen Dank für die Auskunft.","","Merci beaucoup *(beaucoup merci)* pour le renseignement."],
+  ["","Keine Ursache!","","Il n’y a pas de quoi *(Aucune cause)* !"]
+ ],
   sourceNotes:[
    {number:1,text:'L’impératif de politesse se forme avec le verbe conjugué suivi du pronom Sie : Entschuldigen Sie! (« Excusez-moi ! »), Warten Sie! (« Attendez ! »).'},
    {number:2,text:'U-Bahn est l’abréviation de Untergrundbahn (« chemin de fer souterrain », métro). Bahn peut désigner le train, la voie ou le chemin de fer. Straßenbahn signifie tramway ; Straße signifie « rue ».'},
@@ -352,15 +307,15 @@ export const germanSupplementaryLessons = [
   id:'de-les-16',sourceLessonNumber:16,level:'A1',title:'Pourquoi le temps passe-t-il si vite ?',sourceTitle:'Warum vergeht die Zeit so schnell?',subtitle:'Parler des horaires de train et prendre congé',
   sourcePages:{dialogue:[65,67],grammar:[65,66,67],exercises:[67,68]},
   dialogue:[
-   ['','Um wie viel Uhr fährt dein Zug ab?','','À quelle heure part ton train ?'],
-   ['','In drei Minuten, um sechzehn Uhr achtzehn, Gleis zwölf.','','Dans trois minutes, à seize heures dix-huit, voie douze.'],
-   ['','Das ist hier.','','C’est ici.'],
-   ['','Komm, steig schnell ein!','','Viens, monte vite !'],
-   ['','Achtung an Gleis zwölf, die Türen schließen.','','Attention, voie douze, les portes se ferment.'],
-   ['','Der Zug nach Hannover fährt ab.','','Le train pour Hanovre part.'],
-   ['','Gute Reise! Und vergiss nicht: ich liebe dich!','','Bon voyage ! Et n’oublie pas : je t’aime !'],
-   ['','Warte, gib mir noch einen Kuss!','','Attends, donne-moi encore un baiser !']
-  ],
+  ["","Um wie viel Uhr fährt dein Zug ab?","","À quelle *(À combien)* heure part ton train ?"],
+  ["","In drei Minuten, um sechzehn Uhr achtzehn, Gleis zwölf.","","Dans trois minutes, à seize heures dix-huit, voie douze."],
+  ["","Das ist hier.","","C’est ici."],
+  ["","Komm, steig schnell ein!","","Viens, monte vite !"],
+  ["","Achtung an Gleis zwölf, die Türen schließen.","","“Attention *(à)* voie 12, les portes [se] ferment."],
+  ["","Der Zug nach Hannover fährt ab.","","Le train pour *(vers)* Hanovre va partir *(part)*.”"],
+  ["","Gute Reise! Und vergiss nicht: ich liebe dich!","","Bon voyage ! Et n’oublie pas [que] je t’aime !"],
+  ["","Warte, gib mir noch einen Kuss!","","Attends, donne-moi encore un baiser !"]
+ ],
   sourceNotes:[
    {number:1,text:'Fahren signifie « aller » en train, en voiture, etc., mais pas à pied. Abfahren signifie « partir » ; la particule séparable ab exprime ici l’éloignement. Au présent, le a du radical devient ä aux deuxième et troisième personnes du singulier : du fährst, er/sie/es fährt.'},
    {number:2,text:'De treize à dix-neuf, les nombres se composent de l’unité suivie de zehn : dreizehn, vierzehn, fünfzehn, etc. Pour indiquer une heure précise, on emploie um : um sechzehn Uhr achtzehn (« à seize heures dix-huit »).'},
@@ -390,15 +345,15 @@ export const germanSupplementaryLessons = [
   id:'de-les-17',sourceLessonNumber:17,level:'A1',title:'Les chiffres fatiguent',sourceTitle:'Zahlen machen müde',subtitle:'Compter le temps et parler du sommeil',
   sourcePages:{dialogue:[71,73],grammar:[71,72,73],exercises:[73,75]},
   dialogue:[
-   ['','Ein Jahr hat zwölf Monate.','','Une année compte douze mois.'],
-   ['','Ein Monat hat dreißig oder einunddreißig Tage.','','Un mois compte trente ou trente et un jours.'],
-   ['','Pro Tag schläft man acht Stunden.','','On dort huit heures par jour.'],
-   ['','Neunzig Jahre, das macht neunzigmal dreihundertfünfundsechzig Tage:','','Quatre-vingt-dix ans, ça fait quatre-vingt-dix fois trois cent soixante-cinq jours :'],
-   ['','also zweiunddreißigtausendachthundertfünfzig, und man schläft …','','donc trente-deux mille huit cent cinquante, et l’on dort…'],
-   ['','Mensch, bin ich müde!','','Oh là là ! Comme je suis fatigué !'],
-   ['','Ich zähle morgen weiter.','','Je continuerai à compter demain.'],
-   ['','Gute Nacht!','','Bonne nuit !']
-  ],
+  ["","Ein Jahr hat zwölf Monate.","","Une année compte *(a)* douze mois."],
+  ["","Ein Monat hat dreißig oder einunddreißig Tage.","","Un mois compte *(a)* trente ou trente et un jours."],
+  ["","Pro Tag schläft man acht Stunden.","","On dort huit heures par jour *(par jour dort on)*."],
+  ["","Neunzig Jahre, das macht neunzigmal dreihundertfünfundsechzig Tage:","","Quatre-vingt-dix ans, ça fait quatre-vingt-dix fois trois cent soixante-cinq jours :"],
+  ["","also zweiunddreißigtausendachthundertfünfzig, und man schläft …","","donc trente-deux mille huit cent *(et)* cinquante, et on dort…"],
+  ["","Mensch, bin ich müde!","","Oh là là ! [Que] je suis *(Homme suis je)* fatigué !"],
+  ["","Ich zähle morgen weiter.","","Je continue[rai] à compter demain *(Je compte demain plus-loin)*."],
+  ["","Gute Nacht!","","Bonne nuit !"]
+ ],
   sourceNotes:[
    {number:1,text:'Zahl (« chiffre, nombre ») est féminin en allemand : die Zahl. Le verbe correspondant est zählen (« compter »), dérivé du nom.'},
    {number:2,text:'Machen (« faire »), employé avec un adjectif, prend le sens de « rendre » : müde machen (« rendre fatigué », fatiguer), glücklich machen (« rendre heureux »).'},
@@ -428,15 +383,15 @@ export const germanSupplementaryLessons = [
   id:'de-les-18',sourceLessonNumber:18,level:'A1',title:'Une carte postale de Munich',sourceTitle:'Eine Postkarte aus München',subtitle:'Écrire à sa famille et parler de ses études',
   sourcePages:{dialogue:[75,77,78],grammar:[75,77,78],exercises:[77,79,80]},
   dialogue:[
-   ['','Liebe Mutti! Wie geht’s dir?','','Chère maman ! Comment vas-tu ?'],
-   ['','Hier läuft alles fantastisch.','','Ici, tout va à merveille.'],
-   ['','Mein Zimmer ist groß und schön und die Uni ist nicht weit.','','Ma chambre est grande et belle, et la fac n’est pas loin.'],
-   ['','Nächste Woche sehe ich meinen Professor.','','La semaine prochaine, je verrai mon professeur.'],
-   ['','Man sagt, er sieht gut aus und ist nett.','','On dit qu’il est beau et gentil.'],
-   ['','Ich bin ein bisschen aufgeregt.','','J’ai un peu le trac.'],
-   ['','Viele liebe Grüße!','','Je t’embrasse !'],
-   ['','Deine Melanie.','','Ta Mélanie.']
-  ],
+  ["","Liebe Mutti! Wie geht’s dir?","","Chère maman ! Comment vas-tu ?"],
+  ["","Hier läuft alles fantastisch.","","Ici, tout va *(va tout)* à merveille *(fantastiquement)*."],
+  ["","Mein Zimmer ist groß und schön und die Uni ist nicht weit.","","Ma chambre est grande et belle, et la fac n’est pas loin."],
+  ["","Nächste Woche sehe ich meinen Professor.","","[La] semaine prochaine, je verrai *(vois je)* mon professeur."],
+  ["","Man sagt, er sieht gut aus und ist nett.","","On dit [qu’]il est beau *(il a l’air beau)* et gentil."],
+  ["","Ich bin ein bisschen aufgeregt.","","J’ai hâte de le connaître *(Je suis un peu “excitée”)*."],
+  ["","Viele liebe Grüße!","","Je t’embrasse *(beaucoup chères salutations)* !"],
+  ["","Deine Melanie.","","*(Ta)* Melanie."]
+ ],
   sourceNotes:[
    {number:1,text:'Lieb (« cher ») vient du verbe lieben (« aimer »). Meine Liebe signifie « ma chère » et non « mon amour ».'},
    {number:2,text:'Mutti est une abréviation familière de die Mutter (« la mère »), comme Vati est une abréviation de der Vater (« le père »).'},
@@ -467,16 +422,16 @@ export const germanSupplementaryLessons = [
   id:'de-les-19',sourceLessonNumber:19,level:'A1',title:'Manger ? Oui, volontiers ! Mais quoi ?',sourceTitle:'Essen? Ja gern! Aber was?',subtitle:'Parler de la faim, de la soif et chercher quelque chose à manger',
   sourcePages:{dialogue:[79,81,82],grammar:[81,82],exercises:[83,84]},
   dialogue:[
-   ['','Jetzt laufen wir schon zwei Stunden.','','Cela fait déjà deux heures que nous marchons.'],
-   ['','Sag mal, hast du keinen Hunger?','','Dis donc, tu n’as pas faim ?'],
-   ['','Doch, natürlich, und auch Durst.','','Si, bien sûr, et soif aussi.'],
-   ['','Also, was machen wir?','','Alors, qu’est-ce qu’on fait ?'],
-   ['','Kaufen wir etwas zu essen!','','Achetons quelque chose à manger !'],
-   ['','Wo denn? Hier gibt es keinen Supermarkt, keine Kneipe, nichts.','','Où ça ? Ici, il n’y a pas de supermarché, pas de bistrot, rien.'],
-   ['','Suchen wir eine Tankstelle!','','Cherchons une station-service !'],
-   ['','Wozu?','','Pour quoi faire ?'],
-   ['','Dort finden wir sicher was.','','Là-bas, nous trouverons certainement quelque chose.']
-  ],
+  ["","Jetzt laufen wir schon zwei Stunden.","","Ça fait deux heures que nous marchons *(maintenant marchons nous déjà deux heures)*."],
+  ["","Sag mal, hast du keinen Hunger?","","Dis donc *(fois)*, tu n’as pas faim ?"],
+  ["","Doch, natürlich, und auch Durst.","","Si, bien sûr, et soif aussi."],
+  ["","Also, was machen wir?","","Alors, qu’est-ce qu’on fait *(que faisons-nous)* ?"],
+  ["","Kaufen wir etwas zu essen!","","Achetons quelque chose à manger !"],
+  ["","Wo denn? Hier gibt es keinen Supermarkt, keine Kneipe, nichts.","","Où ça *(donc)* ? Ici, il n’y a pas de supermarché, pas de bistro, rien."],
+  ["","Suchen wir eine Tankstelle!","","Cherchons une station-service !"],
+  ["","Wozu?","","Pour quoi [faire] ?"],
+  ["","Dort finden wir sicher was.","","Là-bas, on trouvera *(trouvons nous)* certainement quelque chose."]
+ ],
   sourceNotes:[
    {number:1,text:'Dans certaines expressions sans article, on emploie la négation kein : Zeit haben (« avoir le temps »), keine Zeit haben (« ne pas avoir le temps »), Hunger haben (« avoir faim »), keinen Hunger haben (« ne pas avoir faim »). Hunger est masculin ; à l’accusatif, on emploie keinen Hunger.'},
    {number:2,text:'Doch s’emploie pour répondre positivement à une question négative. À la question Haben Sie keinen Hunger? (« Vous n’avez pas faim ? »), on répond Doch! (« Si ! »).'},
@@ -505,16 +460,16 @@ export const germanSupplementaryLessons = [
   id:'de-les-20',sourceLessonNumber:20,level:'A1',title:'À la gare',sourceTitle:'Am Bahnhof',subtitle:'Parler d’une correspondance et se retrouver à la gare',
   sourcePages:{dialogue:[85,87,88],grammar:[85,86,87,88],exercises:[87,88,89,90]},
   dialogue:[
-   ['','Hallo Gabi! Ich bin am Bahnhof in Köln.','','Salut, Gabi ! Je suis à la gare, à Cologne.'],
-   ['','Ich habe den Anschluss nach Hamburg verpasst.','','J’ai manqué la correspondance pour Hambourg.'],
-   ['','Oh, das ist schade! Welchen Zug nimmst du denn jetzt?','','Oh, c’est dommage ! Quel train prends-tu donc maintenant ?'],
-   ['','Ich nehme den ICE um fünf vor sechs.','','Je prends l’ICE à six heures moins cinq.'],
-   ['','Kommst du mich abholen?','','Tu viens me chercher ?'],
-   ['','Natürlich hole ich dich ab.','','Bien sûr, je viendrai te chercher.'],
-   ['','Um wie viel Uhr kommt dein Zug genau an?','','À quelle heure arrive ton train exactement ?'],
-   ['','Ich glaube um zwanzig nach zehn.','','Je crois qu’il arrive à vingt-deux heures dix.'],
-   ['','Prima! Ich freue mich.','','Super ! Je suis ravi.']
-  ],
+  ["","Hallo Gabi! Ich bin am Bahnhof in Köln.","","Salut, Gabi ! Je suis à la gare, à Cologne."],
+  ["","Ich habe den Anschluss nach Hamburg verpasst.","","J’ai manqué la correspondance pour Hambourg *(J’ai la correspondance vers Hambourg manqué)*."],
+  ["","Oh, das ist schade! Welchen Zug nimmst du denn jetzt?","","Oh, c’est dommage ! Quel train prends-tu *(donc)* maintenant ?"],
+  ["","Ich nehme den ICE um fünf vor sechs.","","Je prends le ICE à six heures moins cinq *(cinq avant six)*."],
+  ["","Kommst du mich abholen?","","Tu viendras *(viens tu)* me chercher ?"],
+  ["","Natürlich hole ich dich ab.","","Bien sûr, je viendrai *(viens je)* te chercher."],
+  ["","Um wie viel Uhr kommt dein Zug genau an?","","À quelle heure arrive ton train exactement ?"],
+  ["","Ich glaube um zwanzig nach zehn.","","Je crois [qu’il arrive] à vingt-deux heures vingt *(vingt après dix)*."],
+  ["","Prima! Ich freue mich.","","Super ! Je suis ravie *(Je réjouis me)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Der Bahnhof (« la gare ») est un mot composé de die Bahn (« le train, la voie ») et der Hof (« la cour »). Am est la contraction de an dem (« à la » dans cette expression).'},
    {number:2,text:'Verpasst (« manqué, raté ») est le participe passé de verpassen. Dans le parfait, le participe passé se place à la fin de la phrase.'},
@@ -556,34 +511,34 @@ export const germanSupplementaryLessons = [
  {
   id:'de-les-22-revision',sourceLessonNumber:22,level:'A1',title:'Dialogue de révision',sourceTitle:'Die Bahnhofsauskunft',subtitle:'Demander des renseignements sur les trains et les voies',
   sourcePages:{dialogue:[95,96]},dialogue:[
-   ['','Guten Morgen, um wie viel Uhr fährt der nächste Zug nach Hamburg, bitte?','','Bonjour, à quelle heure part le prochain train pour Hambourg, s’il vous plaît ?'],
-   ['','Ein ICE fährt um dreizehn Uhr zweiunddreißig.','','Un ICE part à treize heures trente-deux.'],
-   ['','Was? In sechs Stunden? So spät?','','Quoi ? Dans six heures ? Si tard ?'],
-   ['','Gibt es keinen Zug heute Morgen?','','N’y a-t-il pas de train ce matin ?'],
-   ['','Doch, einen Schnellzug, aber der fährt in vier Minuten ab.','','Si, un train express, mais il part dans quatre minutes.'],
-   ['','Prima, den nehme ich.','','Super, je le prends.'],
-   ['','Sagen Sie schnell, welches Gleis?','','Dites vite, quelle voie ?'],
-   ['','Gleis zehn. Sie gehen rechts und dann immer geradeaus!','','Voie dix. Vous allez à droite et puis toujours tout droit !'],
-   ['','Vielen Dank! Sie sind sehr nett.','','Merci beaucoup ! Vous êtes très gentil.'],
-   ['','Keine Ursache, aber verpassen Sie nicht den Zug!','','Il n’y a pas de quoi, mais ne manquez pas le train !'],
-   ['','Laufen Sie! Die Zeit vergeht schnell!','','Courez ! Le temps passe vite !']
-  ],
+  ["","Guten Morgen, um wie viel Uhr fährt der nächste Zug nach Hamburg, bitte?","","Bonjour, quand part le prochain train pour Hambourg, s’il vous plaît ?"],
+  ["","Ein ICE fährt um dreizehn Uhr zweiunddreißig.","","Il y a un T.G.V. *(Un ICE part)* à 13 heures 32."],
+  ["","Was? In sechs Stunden? So spät?","","Quoi ? Dans six heures ? Si tard ?"],
+  ["","Gibt es keinen Zug heute Morgen?","","Il n’y a pas de train ce *(aujourd’hui)* matin ?"],
+  ["","Doch, einen Schnellzug, aber der fährt in vier Minuten ab.","","Si, un express, mais il *(celui-ci)* part dans quatre minutes."],
+  ["","Prima, den nehme ich.","","Super, je le prends *(le prends je)*."],
+  ["","Sagen Sie schnell, welches Gleis?","","Dites[-moi] vite, quelle voie ?"],
+  ["","Gleis zehn. Sie gehen rechts und dann immer geradeaus!","","Voie dix, vous allez à droite et puis toujours tout droit !"],
+  ["","Vielen Dank! Sie sind sehr nett.","","Merci beaucoup ! Vous êtes très gentil."],
+  ["","Keine Ursache, aber verpassen Sie nicht den Zug!","","Il n’y a pas de quoi, mais ne manquez pas le train !"],
+  ["","Laufen Sie! Die Zeit vergeht schnell!","","Courez ! Le temps passe vite !"]
+ ],
   sourceNotes:[],exercises:[]
  },
  {
   id:'de-les-22',sourceLessonNumber:22,level:'A1',title:'La fête d’anniversaire',sourceTitle:'Das Geburtstagsfest',subtitle:'Parler de la chaleur, de l’âge et organiser une fête',
   sourcePages:{dialogue:[95,97,98],grammar:[95,97,98],exercises:[99,100]},
   dialogue:[
-   ['','Was für eine Hitze!','','Quelle chaleur !','Quoi pour une chaleur'],
-   ['','Die Schüler haben Glück, sie haben hitzefrei.','','Les écoliers ont de la chance, ils ont congé à cause de la chaleur.'],
-   ['','Ja, wir sind zu alt, für uns ist das vorbei.','','Oui, nous sommes trop vieux, pour nous c’est fini.'],
-   ['','Sag mal, wie alt bist du eigentlich?','','Dis-moi, quel âge as-tu au fait ?'],
-   ['','Ich bin fünfundzwanzig, aber nicht mehr so lange.','','J’ai vingt-cinq ans, mais plus pour longtemps.'],
-   ['','Warum? Wann ist denn dein Geburtstag?','','Pourquoi ? Quand est donc ton anniversaire ?'],
-   ['','Am 4. August werde ich sechsundzwanzig.','','Le 4 août, j’aurai vingt-six ans.'],
-   ['','Mensch, das ist Samstag!','','Mais c’est samedi !'],
-   ['','Weißt du was, wir geben eine Geburtstagsparty für dich!','','Tu sais quoi, nous donnerons une fête d’anniversaire pour toi !']
-  ],
+  ["","Was für eine Hitze!","","Quelle chaleur *(Quoi pour une chaleur)* !"],
+  ["","Die Schüler haben Glück, sie haben hitzefrei.","","Les écoliers ont de la chance, ils ont congé à cause de la chaleur *(ont chaleur-libre)*."],
+  ["","Ja, wir sind zu alt, für uns ist das vorbei.","","Oui, nous sommes trop vieilles, pour nous c’est *(est ce)* fini."],
+  ["","Sag mal, wie alt bist du eigentlich?","","Dis-[moi], quel âge as-tu *(comment vieux es tu)* au fait ?"],
+  ["","Ich bin fünfundzwanzig, aber nicht mehr so lange.","","J’ai vingt-cinq ans *(je suis vingt-cinq)*, mais *(ne)* plus pour longtemps."],
+  ["","Warum? Wann ist denn dein Geburtstag?","","Pourquoi ? Quand est *(donc)* ton anniversaire ?"],
+  ["","Am 4. August werde ich sechsundzwanzig.","","Le 4 *(Au quatrième)* août, j’aurai *(deviens je)* vingt-six [ans]."],
+  ["","Mensch, das ist Samstag!","","[Mais] *(Homme)* c’est samedi !"],
+  ["","Weißt du was, wir geben eine Geburtstagsparty für dich!","","Tu sais *(Sais tu)* quoi, nous donnerons *(donnons)* une soirée d’anniversaire pour toi !"]
+ ],
   sourceNotes:[
    {number:1,text:'Was für eine… (« quelle… ! ») est une tournure exclamative construite avec l’interrogatif was für (« quel genre de… ») et un article indéfini : Was für eine Hitze! (« Quelle chaleur ! »). Au pluriel, il n’y a pas d’article : Was für Probleme hat er?'},
    {number:2,text:'Zu placé devant un adjectif signifie « trop » : zu heiß (« trop chaud »).'},
@@ -610,15 +565,15 @@ export const germanSupplementaryLessons = [
   id:'de-les-23',sourceLessonNumber:23,level:'A1',title:'Une bonne organisation',sourceTitle:'Eine gute Organisation',subtitle:'Organiser une fête et inviter ses proches',
   sourcePages:{dialogue:[101,102,103,104],grammar:[101,102,103,104],exercises:[103,104,105,106]},
   dialogue:[
-   ['','Möchtest du im Garten oder im Haus feiern?','','Veux-tu faire la fête au jardin ou à la maison ?'],
-   ['','Im Garten. Ich mag Gartenfeste.','','Au jardin. J’aime bien les fêtes au jardin.'],
-   ['','Gut! Wen laden wir ein?','','Bien ! Qui invitons-nous ?'],
-   ['','Klaus und seine Freundin, Sonja und ihren Mann, deine Schwester und ihre Familie, meine Brüder, das Orchester …','','Klaus et son amie, Sonja et son mari, ta sœur et sa famille, mes frères, l’orchestre…'],
-   ['','Wird das nicht zu viel?','','Cela ne fera pas trop ?'],
-   ['','Das wird teuer.','','Ça va coûter cher.'],
-   ['','Nein, das wird lustig.','','Non, ce sera amusant.'],
-   ['','Alle bringen etwas zu essen oder zu trinken mit.','','Tout le monde apportera quelque chose à manger ou à boire.']
-  ],
+  ["","Möchtest du im Garten oder im Haus feiern?","","Veux-tu faire la fête au jardin ou à la maison *(voudrais-tu… fêter)* ?"],
+  ["","Im Garten. Ich mag Gartenfeste.","","Au jardin. J’aime bien [les] fêtes au jardin."],
+  ["","Gut! Wen laden wir ein?","","Bien ! Qui invitons-nous ?"],
+  ["","Klaus und seine Freundin, Sonja und ihren Mann, deine Schwester und ihre Familie, meine Brüder, das Orchester …","","Klaus et son amie, Sonja et son mari *(homme)*, ta sœur et sa famille, mes frères, l’orchestre…"],
+  ["","Wird das nicht zu viel?","","Ce ne sera *(devient ce)* pas trop *(beaucoup)* ?"],
+  ["","Das wird teuer.","","Ça va être *(devient)* cher."],
+  ["","Nein, das wird lustig.","","Non, ce sera *(devient)* amusant."],
+  ["","Alle bringen etwas zu essen oder zu trinken mit.","","Tout le monde apportera *(Tous apportent)* quelque chose à boire ou à manger *(avec)*."]
+ ],
   sourceNotes:[
    {number:1,text:'Ich mag (« j’aime bien ») est la première personne du singulier du présent de l’indicatif de mögen. Vous connaissez aussi la forme de politesse möchte : ich möchte (« je voudrais »), du möchtest (« tu voudrais »).'},
    {number:2,text:'Le pronom interrogatif wer (« qui ? ») se décline comme l’article défini masculin der. Lorsqu’il est complément d’objet direct, il prend la forme wen à l’accusatif : Wen laden wir ein? (« Qui invitons-nous ? »).'},
