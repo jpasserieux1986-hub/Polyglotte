@@ -22,7 +22,6 @@ export const languages = [
 ];
 export const resources = [
  {label:'I Love Languages',url:'https://ilovelanguages.org/'},
- {label:'50study · Speak',url:'https://50study.com/app/speak.html'}
 ];
 export const darijaResources = [
  {label:'Learn Moroccan – Traducteur',url:'https://www.learnmoroccan.com/fr/translator'}
@@ -672,7 +671,7 @@ export const lessonContent = {
       {
         "speaker": "Youssef",
         "original": "إِيِيهْ، تْفَضَّلِي. جْلْسِي.",
-        "latin": "Iyyeh, tfaddli. Jlsi.",
+        "latin": "Iyyeh, tfaddli. Glsi.",
         "fr": "Oui, bien sûr. Assieds-toi."
       },
       {
@@ -714,7 +713,7 @@ export const lessonContent = {
       {
         "speaker": "Nadia",
         "original": "غِيرْ جُوجْ يَامَاتْ. بَاقِي لِيَّا أُسْبُوعْ.",
-        "latin": "Ghir joj yamat. Baqi liya usbou3.",
+        "latin": "Ghir yomayin. Baqi liya usbou3.",
         "fr": "Seulement deux jours. Il me reste une semaine."
       },
       {
