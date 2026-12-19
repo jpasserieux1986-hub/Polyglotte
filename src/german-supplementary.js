@@ -1671,12 +1671,12 @@ export const germanSupplementaryLessons = [
   dialogue:[
    ['','Guten Abend, meine Damen und Herren!','','Bonsoir, mesdames et messieurs !'],
    ['','Herzlich willkommen bei unserer Sendung „Berühmte Deutsche“.','','Bienvenue dans notre émission « Les Allemands célèbres ».'],
-   ['','Wir möchten Ihnen heute einen bedeutenden Dichter vorstellen.','','Aujourd’hui, nous aimerions vous présenter un poète très important.'],
+   ['','Wir möchten Ihnen heute einen bedeutenden Dichter vorstellen.','','Aujourd’hui, nous aimerions vous présenter un poète très important.','significatif'],
    ['','Er ist im Jahre 1749 in Frankfurt geboren.','','Il est né à Francfort en 1749.'],
    ['','Er hat in Straßburg und Leipzig studiert.','','Il a étudié à Strasbourg et à Leipzig.'],
    ['','Mit seinem ersten Roman „Die Leiden des jungen Werther“ ist er berühmt geworden.','','Avec son premier roman « Les Souffrances du jeune Werther », il est devenu célèbre.'],
-   ['','Aber sein Lebenswerk war „Faust“.','','Mais l’œuvre de sa vie a été « Faust ».'],
-   ['','Er hatte viel Einfluss auf seine Generation und die Generationen danach.','','Il a eu beaucoup d’influence sur sa génération et les générations suivantes.'],
+   ['','Aber sein Lebenswerk war „Faust“.','','Mais l’œuvre de sa vie a été « Faust ».','vie-œuvre'],
+   ['','Er hatte viel Einfluss auf seine Generation und die Generationen danach.','','Il a eu beaucoup d’influence sur sa génération et les générations suivantes.','d’après'],
    ['','Die deutsche Klassik hat mit ihm aufgehört.','','Le classicisme allemand s’est arrêté avec lui.'],
    ['','Er ist am 22. März 1832 in Weimar gestorben.','','Il est mort à Weimar le 22 mars 1832.']
   ],
