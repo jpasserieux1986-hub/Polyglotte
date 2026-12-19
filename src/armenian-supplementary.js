@@ -298,12 +298,12 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-15',sourceLessonNumber:15,level:'A1',title:'Thé ou café ?',sourceTitle:'Թեյ թե սուրճ',subtitle:'Commander une boisson et préciser ses goûts',sourcePages:{dialogue:[336,337],grammar:[336,337],exercises:[337]},dialogue:[
-['','Ի՞նչ եք ցանկանում խմել, թեյ թե՞ սուրճ։','Intch éq tsankanoum khemél, téï té sourtj','Que désirez-vous boire, du thé ou du café ?'],
-['','Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։','Sourtj, khentroum_ém, téï artén khemél_ém aïs_arravotd','Du café, s’il vous plaît, j’ai déjà bu du thé ce matin.'],
-['','Սուրճը շաքարո՞վ եք սիրում, թե՞ առանց շաքարի։','Sourtje chaqarov_éq siroum, té arrants chaqari','Vous aimez le café avec ou sans sucre ?'],
-['','Շատ քիչ շաքարով, շնորհակալություն։','Chatd qitch chagarov, chenorhakaloutioun','Avec très peu de sucre, merci.'],
-['','Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դո՞ւք։','Kheménq, qani tdaq_é, yés sourtje tdaq_ém siroum, isk douq','Buvons-le tant qu’il est chaud ; moi, je l’aime bien chaud, et vous ?']
-],sourceNotes:[
+  ["","Ի՞նչ եք ցանկանում խմել, թեյ թե՞ սուրճ։","Intch éq tsankanoum khemél, téï té sourtj","Que désirez-vous boire, du thé ou du café ?","Quoi êtes à-désirez boire, thé ou café ?"],
+  ["","Սուրճ, խնդրում եմ, թեյ արդեն խմել եմ այս առավոտ։","Sourtj, khentroum_ém, téï artén khemél_ém aïs_arravotd","Du café, s’il vous plaît, j’ai déjà bu du thé ce matin.","Café, à-prier suis, thé déjà bu suis ce matin."],
+  ["","Սուրճը շաքարո՞վ եք սիրում, թե՞ առանց շաքարի։","Sourtje chaqarov_éq siroum, té arrants chaqari","Vous aimez le café avec ou sans sucre ?","Café-le avec-sucre êtes à-aimez, ou sans de-sucre ?"],
+  ["","Շատ քիչ շաքարով, շնորհակալություն։","Chatd qitch chagarov, chenorhakaloutioun","Avec très peu de sucre, je vous remercie.","Très peu avec-sucre, remerciement."],
+  ["","Խմենք, քանի տաք է, ես սուրճը տաք եմ սիրում, իսկ դո՞ւք։","Kheménq, qani tdaq_é, yés sourtje tdaq_ém siroum, isk douq","Buvons-le tant qu’il est encore chaud, moi je l’aime bien chaud, pas vous ?","Buvons, tant-que chaud est, moi café-le chaud suis à-aimer, mais vous ?"]
+ ],sourceNotes:[
 {number:1,text:'L’arménien possède quatre lettres associées au son r : ր (r), ռ (rr), ղ (gh) et խ (kh). ր est le r le plus courant ; il se prononce sans roulement marqué, ou avec un roulement très léger.'},
 {number:2,text:'Խնդրում եմ (khentroum ém) signifie littéralement « je vous prie » et s’emploie couramment pour dire « s’il vous plaît ».'},
 {number:3,text:'Շնորհակալություն (chenorhakaloutioun) signifie « merci ». Dans un registre familier, on peut aussi employer մերսի (mersi).'},
@@ -321,12 +321,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'… եք ցանկանում։',translation:'Que désirez-vous ?',solution:'Ի՞նչ եք ցանկանում։'}
 ]},
 {id:'hy-les-16',sourceLessonNumber:16,level:'A1',title:'Dans la boutique de souvenirs',sourceTitle:'Հուշանվերների խանութում',subtitle:'Acheter des bijoux et négocier un prix',sourcePages:{dialogue:[338,339],grammar:[338,339],exercises:[339,340]},dialogue:[
-['','Կարո՞ղ եք ինձ ցույց տալ այս գեղեցիկ ապարանջանը։','Karogh éq indz tsouïts tdal aïs géghétsik aparandjane','Pouvez-vous me montrer ce joli bracelet ?'],
-['','Արծաթյա ապարանջանի՞ մասին է խոսքը։','Artzatia aparandjani masin é khosqe','S’agit-il du bracelet en argent ?'],
-['','Այո, բայց ինձ դուր են գալիս նաև ականջօղերը, մատանին, վզնոցը, արծաթյա շղթան և…','Ayo, baïts indz dour én galis nayév akandjoghére, matdanin, veznotse, artzatia cheghtan yév…','Oui, mais j’aime aussi les boucles d’oreilles, la bague, le collier, la chaîne en argent et…'],
-['','Այդ դեպքում վերցրեք բոլորը։','Aïd dépbqoum vértsréq bolore','Dans ce cas, prenez tout !'],
-['','Համաձայն եմ, պայմանով, որ ինձ մատչելի մի գին առաջարկեք։','Hamadzayn ém, pbaïmanov, vor indz madtchéli mi gin arratcharkéq','Je suis d’accord, à condition que vous me fassiez un prix abordable.']
-],sourceNotes:[
+  ["","Կարո՞ղ եք ինձ ցույց տալ այս գեղեցիկ ապարանջանը։","Karogh éq indz tsouïts tdal aïs géghétsik aparandjane","Pouvez-vous me montrer ce joli bracelet ?","Capable êtes à-moi démonstration donner ce beau bracelet-le ?"],
+  ["","Արծաթյա ապարանջանի՞ մասին է խոսքը։","Artzatia aparandjani masin é khosqe","S’agit-il du bracelet en argent ?","En-argent du-bracelet à-propos est parole-la ?"],
+  ["","Այո, բայց ինձ դուր են գալիս նաև ականջօղերը, մատանին, վզնոցը, արծաթյա շղթան և…","Ayo, baïts indz dour én galis nayév akandjoghére, matdanin, veznotse, artzatia cheghtan yév…","Oui, mais j’aime aussi les boucles d’oreille, la bague, le collier, la chaîne en argent et...","Oui, mais à-moi agréables sont venants également boucles-d’oreille-les, bague-la, collier-le, en-argent chaîne-la et..."],
+  ["","Այդ դեպքում վերցրեք բոլորը։","Aïd dépbqoum vértsréq bolore","Dans ce cas prenez tout !","Ce en-cas prenez tout-le !"],
+  ["","Համաձայն եմ, պայմանով, որ ինձ մատչելի մի գին առաջարկեք։","Hamadzayn ém, pbaïmanov, vor indz madtchéli mi gin arratcharkéq","Je suis d’accord, à condition que vous me fassiez un prix abordable.","D’accord suis, avec-condition, que à-moi abordable un prix que-vous-proposiez."]
+ ],sourceNotes:[
 {number:1,text:'Dans տալ (tdal, « donner »), la lettre տ (td) correspond à un seul son intermédiaire entre t et d. Les deux lettres de la translittération servent à en expliquer la valeur.'},
 {number:2,text:'De même, dans ապարանջան (apbarandjan, « bracelet »), պ (pb) représente un seul son intermédiaire entre p et b.'},
 {number:3,text:'La lettre օ (o) se trouve normalement au début d’un mot. Dans ականջօղ (akandjogh, « boucle d’oreille »), mot composé de ականջ (« oreille ») et օղ (« boucle »), elle apparaît à l’intérieur et conserve sa forme.'}
@@ -345,12 +345,12 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-17',sourceLessonNumber:17,level:'A1',title:'Autant tu connais de langues…',sourceTitle:'Քանի լեզու գիտես…',subtitle:'Parler des langues que l’on comprend et que l’on parle',sourcePages:{dialogue:[340,341],grammar:[340,341],exercises:[341,342]},dialogue:[
-['','Դուք հայերեն հասկանո՞ւմ եք։','Douq hayérén haskanoum éq','Comprenez-vous l’arménien ?'],
-['','Մի քիչ հասկանում եմ, բայց խոսել չեմ կարող։','Mi qitch haskanoum ém, baïts khosél tchém karogh','Je le comprends un peu, mais je ne peux pas le parler.'],
-['','Իսկ ֆրանսերեն և անգլերեն գիտե՞ք։','Isk fransérén yév anglérén gitdéq','Mais connaissez-vous le français et l’anglais ?'],
-['','Այո, և հուսով եմ, որ շուտով հայերեն էլ կխոսեմ։','Ayo, yév housov ém, vor choutdov hayérén él kekhosém','Oui, et j’espère que je parlerai bientôt l’arménien aussi.'],
-['','Ինչո՞ւ չէ, մեզ մոտ ասում են՝ «Քանի լեզու գիտես, այնքան էլ մարդ ես»։','Intchou tché, mez mot asoum én: qani lézou gitdés, aïnqan él mart és','Pourquoi pas ? Chez nous, on dit : « Autant tu connais de langues, autant de fois tu es quelqu’un ! »']
-],sourceNotes:[
+  ["","Դուք հայերեն հասկանո՞ւմ եք։","Douq hayérén haskanoum éq","Comprenez-vous l’arménien ?","Vous arménien à-comprendre êtes ?"],
+  ["","Մի քիչ հասկանում եմ, բայց խոսել չեմ կարող։","Mi qitch haskanoum ém, baïts khosél tchém karogh","Je le comprends un peu, mais je ne peux le parler.","Un peu à-comprendre suis, mais parler je-ne-suis-pas capable."],
+  ["","Իսկ ֆրանսերեն և անգլերեն գիտե՞ք։","Isk fransérén yév anglérén gitdéq","Mais connaissez-vous le français et l’anglais ?","Mais français et anglais connaissez-vous ?"],
+  ["","Այո, և հուսով եմ, որ շուտով հայերեն էլ կխոսեմ։","Ayo, yév housov ém, vor choutdov hayérén él kekhosém","Oui, et j’espère que je parlerai bientôt l’arménien aussi.","Oui, et avec-espoir suis, que bientôt arménien aussi je-parlerai."],
+  ["","Ինչո՞ւ չէ, մեզ մոտ ասում են՝ «Քանի լեզու գիտես, այնքան էլ մարդ ես»։","Intchou tché, mez mot asoum én: qani lézou gitdés, aïnqan él mart és","Pourquoi pas, on dit chez nous : “Autant tu connais de langues, autant de fois tu es quelqu’un !”","Pourquoi pas, à-nous près à-dire sont : “Combien langue tu-connais, autant aussi homme tu-es !”"]
+ ],sourceNotes:[
 {number:1,text:'Հայերեն (hayérén) signifie « en arménien » ; հայ (haï) signifie « Arménien » et Հայաստան (Hayastan), « Arménie ».'},
 {number:2,text:'Le suffixe -երեն (-érén) sert à former les noms de langues : ֆրանսերեն (fransérén, « français ») et անգլերեն (anglérén, « anglais »).'},
 {number:3,text:'Les verbes « pouvoir » et « espérer » se construisent avec des périphrases : կարող եմ (« je peux ») et հուսով եմ (« j’espère »). Եմ est la première personne de l’auxiliaire « être ».'},
@@ -369,12 +369,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Ինչո՞ւ …։',translation:'Pourquoi pas.',solution:'Ինչո՞ւ չէ։'}
 ]},
 {id:'hy-les-18',sourceLessonNumber:18,level:'A1',title:'Dans la rue',sourceTitle:'Փողոցում',subtitle:'Demander son chemin et localiser des lieux',sourcePages:{dialogue:[342,343],grammar:[342,343],exercises:[343,344]},dialogue:[
-['','Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։','Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste','Pardon, pouvez-vous me dire où se trouve la poste ?'],
-['','Փոստն այս փողոցի ձախ անկյունի մեծ սև շենքն է։','Postn aïs poghotsi dzakh ankiouni métz sév chéngn é','La poste est le grand bâtiment noir à l’angle gauche de cette rue.'],
-['','Իսկ դրամատո՞ւնը։','Isk dramatdoune','Et la banque ?'],
-['','Դրամատունը գտնվում է դիմացի մայթին, հանրակառքի կանգառի կողքին։','Dramatdoune getdnevoum é dimatsi maïtin, hanrakarrqi kangarri koghqin','La banque se trouve sur le trottoir d’en face, près de l’arrêt de bus.'],
-['','Շնորհակալ եմ։ Եթե կարելի է, ևս մի հարց՝ մետրոյի կայանն այստեղից շա՞տ հեռու է։','Chenorhakal ém. Yété karéli é, yévés mi harts: métdroyi kayann aïstéghits chatd hérrou é','Merci. Si c’est possible, encore une question : la station de métro est-elle très loin d’ici ?']
-],sourceNotes:[
+  ["","Ներողություն, կարող եք ինձ ասել, թե որտե՞ղ է գտնվում փոստը։","Néroghoutioun, karogh éq indz asél, té vortdégh é getdnevoum poste","Pardon, pouvez-vous me dire où se trouve la poste ?","Excuse, capable êtes à-moi dire, que où est à-se-trouver poste-la ?"],
+  ["","Փոստն այս փողոցի ձախ անկյունի մեծ սև շենքն է։","Postn aïs poghotsi dzakh ankiouni métz sév chéngn é","La poste, c’est le grand bâtiment noir à l’angle gauche de cette rue.","Poste-la cette de-rue gauche d’angle grand noir bâtiment-le est."],
+  ["","Իսկ դրամատո՞ւնը։","Isk dramatdoune","Et la banque ?","Mais banque-la ?"],
+  ["","Դրամատունը գտնվում է դիմացի մայթին, հանրակառքի կանգառի կողքին։","Dramatdoune getdnevoum é dimatsi maïtin, hanrakarrqi kangarri koghqin","La banque se trouve sur le trottoir d’en face, près de l’arrêt du bus.","Banque-la à-se-trouver est d’en-face à-trottoir-le, d’autobus d’arrêt à-côté."],
+  ["","Շնորհակալ եմ։ Եթե կարելի է, ևս մի հարց՝ մետրոյի կայանն այստեղից շա՞տ հեռու է։","Chenorhakal ém. Yété karéli é, yévés mi harts: métdroyi kayann aïstéghits chatd hérrou é","Je vous remercie. Si c’est possible, encore une question : la station de métro est-elle très loin d’ici ?","Reconnaissant suis. Si possible est, encore une question : de-métro station-la d’ici très loin est ?"]
+ ],sourceNotes:[
 {number:1,text:'Որտե՞ղ (vortdégh, « où ») s’emploie pour demander un lieu ou une position, et non un mouvement ou un déplacement.'},
 {number:2,text:'Դրամատուն (dramatdoun, « banque ») se dit aussi plus simplement բանկ (bank).'},
 {number:3,text:'L’article défini -ը (-e) s’ajoute aux noms terminés par une consonne ; -ն (-n) s’emploie après une voyelle : դրամատունը, մատանին.'},
@@ -393,12 +393,12 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'… եմ։',translation:'Je vous remercie.',solution:'Շնորհակալ եմ։'}
 ]},
 {id:'hy-les-19',sourceLessonNumber:19,level:'A1',title:'La famille de Hakop',sourceTitle:'Հակոբի ընտանիքը',subtitle:'Présenter une famille et décrire les professions',sourcePages:{dialogue:[344,345,346],grammar:[344,345],exercises:[345,346]},dialogue:[
-['','Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։','Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha','Hakop et son épouse ont trois enfants : deux filles et un garçon.'],
-['','Հակոբի հետ նույն տան մեջ ապրում են նաև նրա ծնողները։','Hakopi hétd nouïn tdan métch apbroum én nayév nera tzenoghnére','Les parents de Hakop vivent aussi dans la même maison.'],
-['','Պապիկը և տատիկը չեն աշխատում, նրանք թոշակառու են։','Pbabike yév tdatdike tchéng achkhatdoum, nerang tochakarrou én','Le grand-père et la grand-mère ne travaillent pas ; ils sont à la retraite.'],
-['','Հակոբը ճարտարապետ է, իսկ նրա կինը բժիշկուհի է։','Hakobe tjartdarapbétd é, isk nera kine bejechkouhi é','Hakop est architecte et sa femme est médecin.'],
-['','Փոքր տղան մանկապարտեզ է գնում, իսկ աղջիկները արդեն դպրոցական են։','Poqer tdeghan mankapbartdéz é genoum, isk aghtchiknére artén dépbrotsakan én','Le petit garçon va à la maternelle et les filles sont déjà écolières.']
-],sourceNotes:[
+  ["","Հակոբը և իր կինն ունեն երեք երեխա՝ երկու աղջիկ, մի տղա։","Hakobe yév ir kinn ounén yéréq yérékha, yérkou aghtchik, mi tdegha","Hakop et son épouse ont trois enfants, deux filles et un garçon.","Hakop-le et son épouse-la ont trois enfant, deux fille, un garçon."],
+  ["","Հակոբի հետ նույն տան մեջ ապրում են նաև նրա ծնողները։","Hakopi hétd nouïn tdan métch apbroum én nayév nera tzenoghnére","Les parents de Hakop vivent aussi dans la même maison.","De-Hakop avec même de-maison dans à-vivre sont également ses parents-les."],
+  ["","Պապիկը և տատիկը չեն աշխատում, նրանք թոշակառու են։","Pbabike yév tdatdike tchéng achkhatdoum, nerang tochakarrou én","Le grand-père et la grand-mère ne travaillent pas, ils sont à la retraite.","Grand-père-le et grand-mère-la ne-sont-pas à-travailler, ils retraité sont."],
+  ["","Հակոբը ճարտարապետ է, իսկ նրա կինը բժիշկուհի է։","Hakobe tjartdarapbétd é, isk nera kine bejechkouhi é","Hakop est architecte, sa femme est médecin.","Hakop-le architecte est, mais sa femme-la, médecin."],
+  ["","Փոքր տղան մանկապարտեզ է գնում, իսկ աղջիկները արդեն դպրոցական են։","Poqer tdeghan mankapbartdéz é genoum, isk aghtchiknére artén dépbrotsakan én","Le petit garçon va à la maternelle, les filles sont déjà écolières.","Petit garçon-le jardin-d’enfants est à-aller, mais filles-les déjà écolière sont."]
+ ],sourceNotes:[
 {number:1,text:'Le prénom employé comme sujet prend généralement l’article défini : Հակոբը (Hakobe).'},
 {number:2,text:'Le pluriel se forme notamment avec -եր ou -ներ selon la structure du nom : աղջիկ → աղջիկներ (« fille → filles »).'},
 {number:3,text:'Après un nombre, le nom peut rester au singulier en arménien. La traduction littérale conserve parfois cette forme.'},
@@ -416,13 +416,13 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'… է գնում։',translation:'Il va à la maternelle.',solution:'Մանկապարտեզ է գնում։'}
 ]},
 {id:'hy-les-20',sourceLessonNumber:20,level:'A1',title:'Le harissa',sourceTitle:'Հարիսան',subtitle:'Recevoir des invités et parler d’un plat traditionnel',sourcePages:{dialogue:[346,347],grammar:[346,347],exercises:[347,348]},dialogue:[
-['','Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։','Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje','Chers invités, je vous en prie, prenez place autour de la table.'],
-['','Ի՜նչ ճոխ սեղան եք պատրաստել։','Intch tjokh séghan éq pbatdrastdél','Quelle magnifique table vous avez préparée !'],
-['','Եկե՛ք սկսենք այս թեթև ուտեստներից, բայց տեղ պահեք հարիսայի համար։','Yékéq skesénq aïs tétév outdéstdéghénits, baïts tdégh pbahéq harisayi hamar','Commençons par ces légères entrées, mais gardez de la place pour le harissa.'],
-['','Ափսո՜ս, ես հարիսա չեմ սիրում։','Apsos, yés harisa tchém siroum','Quel dommage ! Moi, je n’aime pas le harissa.'],
-['','Ինչպե՞ս թե, կինս ողջ գիշեր չի քնել, հարիսա է պատրաստել, անպայման պետք է ուտե՛ք։','Intchbés té, kines voghtch gichér tchi qenél, harisa é pbatdrastdél, anpbaïman pbétdq é outéq','Comment ça ? Mon épouse n’a pas dormi de la nuit pour préparer le harissa ; il faut absolument que vous en mangiez !'],
-['','Ասացվածքն ասում է. «Հարիսա ուտելը հեշտ է, հարելը՝ դժվար»։','Asatsvatzqn asoum é: harisa outdéle héchtd é, haréle dejvar','Le dicton dit : « Manger le harissa est facile ; le mélanger est plus difficile. »']
-],sourceNotes:[
+  ["","Թանկագին հյուրեր, խնդրեմ, տեղավորվեցեք սեղանի շուրջը։","Tankagin hiourér, khentrem, tdéghavorvétséq séghani chourdje","Chers invités, je vous en prie, prenez place autour de la table.","Chers hôtes, que-je-prie, placez-vous de-table autour-le."],
+  ["","Ի՜նչ ճոխ սեղան եք պատրաստել։","Intch tjokh séghan éq pbatdrastdél","Quelle magnifique table vous avez préparé là !","Quelle magnifique table êtes préparé !"],
+  ["","Եկե՛ք սկսենք այս թեթև ուտեստներից, բայց տեղ պահեք հարիսայի համար։","Yékéq skesénq aïs tétév outdéstdéghénits, baïts tdégh pbahéq harisayi hamar","Commençons par ces légères entrées, mais gardez de la place pour le harissa.","Venez commençons cette légère de-nourriture, mais place que-vous-gardiez de-harissa pour."],
+  ["","Ափսո՜ս, ես հարիսա չեմ սիրում։","Apsos, yés harisa tchém siroum","Quel dommage ! Moi je n’aime pas le harissa.","Dommage ! Moi harissa ne-suis-pas à-aimer."],
+  ["","Ինչպե՞ս թե, կինս ողջ գիշեր չի քնել, հարիսա է պատրաստել, անպայման պետք է ուտե՛ք։","Intchbés té, kines voghtch gichér tchi qenél, harisa é pbatdrastdél, anpbaïman pbétdq é outéq","Comment ça ? Mon épouse n’a pas dormi de la nuit pour préparer le harissa, il faut absolument que vous en mangiez !","Comment ça ? Épouse-mon toute nuit n’a-pas dormi, harissa est préparé, absolument nécessaire est que-vous-mangiez !"],
+  ["","Ասացվածքն ասում է. «Հարիսա ուտելը հեշտ է, հարելը՝ դժվար»։","Asatsvatzqn asoum é: harisa outdéle héchtd é, haréle dejvar","Le dicton dit : “C’est facile de manger le harissa ; le mélanger est plus difficile.”","Dictons-le dit : “Harissa manger-le facile est, battre-le, difficile.”"]
+ ],sourceNotes:[
 {number:1,text:'Le pluriel des noms se forme notamment avec -եր (-er) ou -ներ (-ner). Ainsi, հյուր (hiour, « invité ») devient հյուրեր (hiourer, « invités »).'},
 {number:2,text:'Le signe d’exclamation se place sur la dernière syllabe du mot prononcé avec une intonation exclamative ; il marque aussi une interjection ou un ordre.'},
 {number:3,text:'Ողջ գիշեր (voghtch gichér) signifie « toute la nuit ». Ողջ veut dire « entier / tout » et peut aussi signifier « vivant » dans d’autres contextes.'},
@@ -443,13 +443,13 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-22',sourceLessonNumber:22,level:'A1',title:'Au magasin d’alimentation',sourceTitle:'Մթերային խանութում',subtitle:'Acheter du fromage et faire ses courses',sourcePages:{dialogue:[350,351,352],grammar:[351,352],exercises:[352]},dialogue:[
-['','Ես կուզենայի գնել կես կիլո շվեյցարական պանիր, մի լիտր կաթ և մի կիլո կարագ։','Yés kouzénayi genél kés kilo chvéitsarakan pbanir, mi litér kat yév mi kilo karaq','Je voudrais acheter un demi-kilo de fromage suisse, un litre de lait et un kilo de beurre.'],
-['','Շվեյցարական պանիր այսօր չունեմ։','Chvéitsarakan pbanir aïsor tchouném','Je n’ai pas de fromage suisse aujourd’hui.'],
-['','Դրա փոխարեն կարող եմ առաջարկել ձեզ մեր հայկական լոռին, որը շատ թարմ է, այսօր եմ ստացել։','Dera pokharén karogh ém arratcharkél dzéz mér haïkakan lorrin, vore chatd tarm é, aïsor ém stdatsél','En échange, je peux vous proposer notre lorri arménien, qui est très frais ; je l’ai reçu aujourd’hui.'],
-['','Այդ դեպքում տվեք ինձ, խնդրում եմ, մի կտոր լոռի և մի կտոր էլ այս չանախից, եթե շատ աղի չէ։','Aïd dépbqoum tdevéq indz, khentroum ém, mi ketdor lorri yév mi ketdor él aïs tchanakhits, yété chatd aghi tché','Dans ce cas, donnez-moi, s’il vous plaît, un morceau de lorri et un morceau de ce tchanakh, s’il n’est pas trop salé.'],
-['','Խնդրեմ, ահա ձեզ պանիր, կաթ և կարագ, ամեն ինչ այս տոպրակում է։','Khentrem, aha dzéz pbanir, kat yév karaq, amén intch aïs tdopbrakoum é','Je vous en prie, voici le fromage, le lait et le beurre ; tout est dans ce sac.'],
-['','Շնորհակալ եմ, իսկ ինչքա՞ն պետք է վճարեմ։ Բայց սա ի՞նչ խայտառակություն է… դրամապանակս եմ մոռացել։','Chenorhakal ém, isk intchqan pbétdq é vetjarém? Baïts sa intch khaitdarrakoutioun é… dramapbanakes ém morratsél','Merci, combien dois-je payer ? Mais quelle honte… J’ai oublié mon porte-monnaie !']
-],sourceNotes:[
+  ["","Ես կուզենայի գնել կես կիլո շվեյցարական պանիր, մի լիտր կաթ և մի կիլո կարագ։","Yés kouzénayi genél kés kilo chvéitsarakan pbanir, mi litér kat yév mi kilo karaq","Je voudrais acheter une livre de gruyère, un litre de lait et un kilo de beurre.","Moi je-voudrais acheter demi kilo suisse fromage, un litre lait et un kilo beurre."],
+  ["","Շվեյցարական պանիր այսօր չունեմ։","Chvéitsarakan pbanir aïsor tchouném","Je n’ai pas de gruyère aujourd’hui.","Suisse fromage aujourd’hui je-n’ai-pas."],
+  ["","Դրա փոխարեն կարող եմ առաջարկել ձեզ մեր հայկական լոռին, որը շատ թարմ է, այսօր եմ ստացել։","Dera pokharén karogh ém arratcharkél dzéz mér haïkakan lorrin, vore chatd tarm é, aïsor ém stdatsél","Je peux vous proposer en échange notre “lorri” arménien qui est très frais, je l’ai reçu aujourd’hui.","De-cela en-échange capable suis proposer à-vous notre arménien lorri-le, lequel très frais est, aujourd’hui suis reçu."],
+  ["","Այդ դեպքում տվեք ինձ, խնդրում եմ, մի կտոր լոռի և մի կտոր էլ այս չանախից, եթե շատ աղի չէ։","Aïd dépbqoum tdevéq indz, khentroum ém, mi ketdor lorri yév mi ketdor él aïs tchanakhits, yété chatd aghi tché","Dans ce cas donnez-moi, je vous prie, un morceau de “lorri” et un morceau de ce “tchanakh”, s’il n’est pas trop salé !","Ce en-cas donnez moi, à-prier suis, un morceau lorri et un morceau aussi ce de-tchanakh, si très salé n’est-pas !"],
+  ["","Խնդրեմ, ահա ձեզ պանիր, կաթ և կարագ, ամեն ինչ այս տոպրակում է։","Khentrem, aha dzéz pbanir, kat yév karaq, amén intch aïs tdopbrakoum é","Je vous en prie, voilà pour vous fromage, lait et beurre, tout est dans le sac.","Que-je-prie, voilà à-vous fromage, lait et beurre, toute chose ce en-sac est."],
+  ["","Շնորհակալ եմ, իսկ ինչքա՞ն պետք է վճարեմ։ Բայց սա ի՞նչ խայտառակություն է… դրամապանակս եմ մոռացել։","Chenorhakal ém, isk intchqan pbétdq é vetjarém? Baïts sa intch khaitdarrakoutioun é… dramapbanakes ém morratsél","Je vous remercie, combien vous dois-je ? Mais quelle honte ! ... J’ai oublié mon porte-monnaie !","Reconnaissant suis, mais combien nécessaire est que-je-paie ? Mais ça quelle honte est ! ... Porte-monnaie-mon suis oublié !"]
+ ],sourceNotes:[
 {number:1,text:'Le suffixe -ական (-akan) forme des adjectifs : շվեյցարական պանիր (« fromage suisse »). L’adjectif est invariable et précède généralement le nom.'},
 {number:2,text:'Դրա փոխարեն signifie « en échange / à la place de cela ». Կարող եմ առաջարկել signifie « je peux proposer ».'},
 {number:3,text:'Այս (« ce/cette »), այդ (« ce/cette-là ») et այն (« celui-là ») sont des démonstratifs.'},
@@ -467,14 +467,14 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Պետք է …։',translation:'Je dois payer.',solution:'Պետք է վճարեմ։'}
 ]},
 {id:'hy-les-23',sourceLessonNumber:23,level:'A1',title:'La pluie',sourceTitle:'Անձրևը',subtitle:'Parler du temps et des couleurs de l’arc-en-ciel',sourcePages:{dialogue:[353,354,355],grammar:[353,354,355],exercises:[355]},dialogue:[
-['','Ես քեզ ասում էի, որ այսօր դուրս գալու օր չէր, սև-սև ամպերը ծածկել են ողջ երկինքը։','Yés kéz asoum éi, vor aïsor dours galou or tchér, sév-sév ampbére tzatzkél én voghtch yérkinge','Je te disais que ce n’était pas un jour pour sortir aujourd’hui : des nuages tout noirs ont couvert le ciel.'],
-['','Համոզված եմ, որ անձրևը չի ուշանալու։','Hamozvatz ém, vor andzréve tchi ouchanalou','Je suis persuadé que la pluie ne va pas tarder.'],
-['','Իսկ ինչո՞ւ չհիշեցրիր, որ հովանոց վերցնեմ։ Քո պատճառով նոր զգեստս է թրջվելու։','Isk intchou tchehichetsrir, vor hovanots vértsném? Qo pbadtjarrov nor zgéstdes é tertchvélou','Mais pourquoi ne m’as-tu pas rappelé de prendre un parapluie ? Par ta faute, ma robe neuve va être trempée.'],
-['','Ահա՛, և իսկապես անձրևը սկսվեց և գնալով սաստկանում է։','Aha, yév iskapbés andzréve skesvéts yév genalov sastdkanoum é','Voilà, la pluie a vraiment commencé et elle s’intensifie.'],
-['','Եկե՛ք պատսպարվենք, այսպիսի ուժեղ անձրևը երկար չի տևում։','Yék pbatdespbarvénq, aïspbisi oujégh andzréve yérkar tchi tdévoum','Allons nous abriter ; une pluie aussi forte ne dure pas longtemps.'],
-['','Դու չես սխալվում, այն կարծես թե արդեն սկսում է մեղմանալ և նույնիսկ արևն է դուրս գալու նշաններ ցույց տալիս։','Dou tchés sekhalvoum, aïn kartzés té artén skesoum é méghmanal, yév nouïnisk arevn é dours galou nechannér tsouits tdalis','Tu ne te trompes pas : elle semble déjà s’atténuer et même le soleil montre des signes de retour.'],
-['','Իսկ ծիածանը տեսա՞ր։ Կարմիր, նարնջագույն, դեղին, կանաչ, կապույտ և մանուշակագույն… քանի՜-քանի՜ գույն ունի։','Isk tziatzane tdésar? Karmir, narendjagouïn, déghin, kanatch, kapouïtd yév manouchakagouïn… qani-qani gouïn ouni','Et as-tu vu l’arc-en-ciel ? Rouge, orange, jaune, vert, bleu et violet… que de couleurs !']
-],sourceNotes:[
+  ["","Ես քեզ ասում էի, որ այսօր դուրս գալու օր չէր, սև-սև ամպերը ծածկել են ողջ երկինքը։","Yés kéz asoum éi, vor aïsor dours galou or tchér, sév-sév ampbére tzatzkél én voghtch yérkinge","Je te disais que ce n’était pas un jour pour sortir aujourd’hui – des nuages tout noirs ont couvert le ciel.","Moi à-toi à-dire étais, que aujourd’hui dehors de-sortir jour n’était-pas, noir-noir nuages-les couvert sont tout ciel-le."],
+  ["","Համոզված եմ, որ անձրևը չի ուշանալու։","Hamozvatz ém, vor andzréve tchi ouchanalou","Je suis persuadé que la pluie ne va pas tarder.","Persuadé suis, que pluie-la n’est-pas pour-tarder."],
+  ["","Իսկ ինչո՞ւ չհիշեցրիր, որ հովանոց վերցնեմ։ Քո պատճառով նոր զգեստս է թրջվելու։","Isk intchou tchehichetsrir, vor hovanots vértsném? Qo pbadtjarrov nor zgéstdes é tertchvélou","Mais pourquoi ne m’as-tu pas rappelé de prendre un parapluie ? Par ta faute ma robe neuve va être trempée !","Mais pourquoi ne-me-rappelas-tu-pas, que ombrelle que-je-prenne ? Ta avec-cause neuve robe-ma est pour-se-tremper !"],
+  ["","Ահա՛, և իսկապես անձրևը սկսվեց և գնալով սաստկանում է։","Aha, yév iskapbés andzréve skesvéts yév genalov sastdkanoum é","Voilà, la pluie a vraiment commencé et elle s’intensifie.","Voilà et réellement pluie-la commença et en-allant à-s’amplifier est."],
+  ["","Եկե՛ք պատսպարվենք, այսպիսի ուժեղ անձրևը երկար չի տևում։","Yék pbatdespbarvénq, aïspbisi oujégh andzréve yérkar tchi tdévoum","Allons nous abriter, une pluie aussi forte ne dure pas longtemps.","Viens que-nous-nous-abritions, comme-cela forte pluie-la long n’est-pas à-durer."],
+  ["","Դու չես սխալվում, այն կարծես թե արդեն սկսում է մեղմանալ և նույնիսկ արևն է դուրս գալու նշաններ ցույց տալիս։","Dou tchés sekhalvoum, aïn kartzés té artén skesoum é méghmanal, yév nouïnisk arevn é dours galou nechannér tsouits tdalis","Tu n’as pas tort, on dirait qu’elle s’atténue déjà, et le soleil donne même des signes de vie.","Toi n’est-pas à-te-tromper, elle tu-croirais que déjà à-commencer est s’adoucir, et même soleil-le est dehors de-sortir signes démonstration à-donner."],
+  ["","Իսկ ծիածանը տեսա՞ր։ Կարմիր, նարնջագույն, դեղին, կանաչ, կապույտ և մանուշակագույն… քանի՜-քանի՜ գույն ունի։","Isk tziatzane tdésar? Karmir, narendjagouïn, déghin, kanatch, kapouïtd yév manouchakagouïn… qani-qani gouïn ouni","Tu as vu l’arc-en-ciel ? Rouge, orange, jaune, vert, bleu et violet, que de couleurs !","Mais arc-en-ciel-le tu-vis ? rouge, couleur-d’orange, jaune, vert, bleu et couleur-de-violette, combien-combien couleur a !"]
+ ],sourceNotes:[
 {number:1,text:'La répétition d’un adjectif peut intensifier le sens : սև-սև ամպեր (« des nuages tout noirs »).'},
 {number:2,text:'Հովանոց signifie littéralement « ombrelle », mais désigne aussi un parapluie.'},
 {number:3,text:'Քո պատճառով signifie « à cause de toi ». Չես սխալվում signifie « tu ne te trompes pas ».'},
@@ -492,14 +492,14 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Քանի-քանի գույն ունի …։',translation:'Que de couleurs a l’arc-en-ciel !',solution:'Քանի-քանի գույն ունի ծիածանը։'}
 ]},
 {id:'hy-les-24',sourceLessonNumber:24,level:'A1',title:'Le vol Erevan–Athènes',sourceTitle:'Երևան-Աթենք թռիչքը',subtitle:'Réserver un vol et parler d’un colloque',sourcePages:{dialogue:[356,357,358],grammar:[356,357],exercises:[357,358]},dialogue:[
-['','Կարո՞ղ եք ինձ համար մի տեղ ապահովել Երևան-Աթենք օդանավում։','Karogh éq indz hamar mi tdégh apbahovél Yérévan-Aténg otanavoum','Pouvez-vous me réserver une place dans l’avion Erevan–Athènes ?'],
-['','Իսկ դուք ե՞րբ եք ուզում մեկնել։','Isk douq yérp éq ouzoum méknél','Quand désirez-vous partir ?'],
-['','Ես հրավիրված եմ Աթենք մասնակցելու մի գիտաժողովի գալիք երկուշաբթի օրը։','Yés heravirvatz ém Aténg masnaktsélou mi gitadjoghovi galik yérkouchapti ore','Je suis invité à Athènes pour participer à un colloque lundi prochain.'],
-['','Այդ գիտաժողովը շարունակվելու է մինչև երեքշաբթի կամ չորեքշաբթի։','Aïd gitadjoghove charounakvélou é mintchév yéréqchapti kam tchoréqchapti','Ce colloque va durer jusqu’à mardi ou mercredi.'],
-['','Պարզ է, դուք կցանկանայիք տեղ հասնել մի քանի օր առաջ՝ ուրբաթ, շաբաթ կամ կիրակի։','Parz é, douq ketsankanayiq tdégh hasnél mi qani or arratch, ourpat, chapat kam kiraki','Bien entendu, vous souhaiteriez arriver quelques jours avant : vendredi, samedi ou dimanche.'],
-['','Բայց գիտե՞ք, Երևան-Աթենք թռիչքը միայն հինգշաբթի օրերին է։','Baïts gitdéq, Yérévan-Aténg territchge miain hingchapti orérin é','Mais savez-vous que le vol Erevan–Athènes n’a lieu que le jeudi ?'],
-['','Իսկ այսօր ի՞նչ օր է։ Հինգշաբթի՞։ Տե՛ր Աստված… Ժամը քանի՞սին է թռիչքը, գուցե դեռ կհասցնեմ…','Isk aïsor intch or é? Hingchapti? Tér Astvatz… Jame qanisin é territchge, goutsé dérr kehastseném','Mais quel jour sommes-nous aujourd’hui ? Jeudi ? Seigneur Dieu… À quelle heure est le vol ? Peut-être y arriverai-je encore…']
-],sourceNotes:[
+  ["","Կարո՞ղ եք ինձ համար մի տեղ ապահովել Երևան-Աթենք օդանավում։","Karogh éq indz hamar mi tdégh apbahovél Yérévan-Aténg otanavoum","Pouvez-vous me réserver une place dans l’avion Erevan-Athènes ?","Capable êtes à-moi pour une place assurer Erevan-Athènes dans-avion ?"],
+  ["","Իսկ դուք ե՞րբ եք ուզում մեկնել։","Isk douq yérp éq ouzoum méknél","Quand désirez-vous partir ?","Mais vous quand êtes à-vouloir partir ?"],
+  ["","Ես հրավիրված եմ Աթենք մասնակցելու մի գիտաժողովի գալիք երկուշաբթի օրը։","Yés heravirvatz ém Aténg masnaktsélou mi gitadjoghovi galik yérkouchapti ore","Je suis invité à Athènes pour participer à un colloque lundi prochain.","Moi invité suis Athènes pour-participer un à-colloque prochain lundi jour-le."],
+  ["","Այդ գիտաժողովը շարունակվելու է մինչև երեքշաբթի կամ չորեքշաբթի։","Aïd gitadjoghove charounakvélou é mintchév yéréqchapti kam tchoréqchapti","Ce colloque va durer jusqu’à mardi ou mercredi.","Ce colloque-le pour-continuer est jusqu’à mardi ou mercredi."],
+  ["","Պարզ է, դուք կցանկանայիք տեղ հասնել մի քանի օր առաջ՝ ուրբաթ, շաբաթ կամ կիրակի։","Parz é, douq ketsankanayiq tdégh hasnél mi qani or arratch, ourpat, chapat kam kiraki","Bien entendu, vous désireriez arriver quelques jours avant – vendredi, samedi ou dimanche.","Clair est, vous désireriez lieu arriver un quelque jour avant – vendredi, samedi ou dimanche."],
+  ["","Բայց գիտե՞ք, Երևան-Աթենք թռիչքը միայն հինգշաբթի օրերին է։","Baïts gitdéq, Yérévan-Aténg territchge miain hingchapti orérin é","Mais vous savez, le vol Erevan-Athènes n’est prévu que le jeudi.","Mais savez, Erevan-Athènes vol-le seulement jeudi à-jours-les est."],
+  ["","Իսկ այսօր ի՞նչ օր է։ Հինգշաբթի՞։ Տե՛ր Աստված… Ժամը քանի՞սին է թռիչքը, գուցե դեռ կհասցնեմ…","Isk aïsor intch or é? Hingchapti? Tér Astvatz… Jame qanisin é territchge, goutsé dérr kehastseném","Mais quel jour sommes-nous aujourd’hui ? Jeudi ? Seigneur Dieu... Le vol est à quelle heure ? Peut-être y arriverai-je encore...","Mais aujourd’hui quel jour est ? Jeudi ? Seigneur Dieu... Heure-la à-combien-la est vol-le ? Peut-être encore je-ferai-arriver..."]
+ ],sourceNotes:[
 {number:1,text:'Տեղ ապահովել signifie « réserver une place ». Օդանավում (« dans l’avion ») utilise une forme locative pour situer l’action.'},
 {number:2,text:'Մասնակցել նշանակում է « participer ». Գիտաժողովի (« à un colloque ») est au datif.'},
 {number:3,text:'Մինչև signifie « jusqu’à ». Les jours de la semaine se construisent notamment avec երկուշաբթի (lundi), երեքշաբթի (mardi), չորեքշաբթի (mercredi), հինգշաբթի (jeudi), ուրբաթ (vendredi), շաբաթ (samedi), կիրակի (dimanche).'},
