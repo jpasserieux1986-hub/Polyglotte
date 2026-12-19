@@ -696,15 +696,15 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Մեր բնակարանը … է։',translation:'Notre logement est petit.',solution:'Մեր բնակարանը փոքր է։'}
 ]},
 {id:'hy-les-38',sourceLessonNumber:38,level:'A1',title:'Mes chaussures me font mal',sourceTitle:'Կոշիկներս ցավեցնում են',subtitle:'Demander son chemin dans un magasin et choisir des chaussures',sourcePages:{dialogue:[397,398,399],grammar:[397,398,399],exercises:[399]},dialogue:[
-['','Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։','Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine','Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?'],
-['','Եթե չեմ սխալվում, կոշիկեղենը երկրորդ հարկում է։','Yété tchém sekhalvoum, kochikéghéne yérkrot harkoum é','Si je ne me trompe pas, les chaussures se trouvent au deuxième étage.'],
-['','Երրորդում կահույքն է, չորրորդում՝ ամանեղենը…','Yérortoum kahouïqn é, tchorortoum amanéghéne','Au troisième étage, c’est le mobilier ; au quatrième, la vaisselle…'],
-['','Շնորհակալ եմ, տիկին, բայց ինձ միայն կոշիկներն են հետաքրքրում. սրանք ոտքերս այնպես են ցավեցնում։','Chenorhakal ém, tdikin, baïts indz miain kochiknérn én hétakrqroum, seranq votqéres aïn dés én tsavétsnoum','Merci, madame, mais seules les chaussures m’intéressent ; celles-ci me font tellement mal aux pieds !'],
-['','Բարձրացեք երկրորդ հարկ, այնտեղ շատ նուրբ և նորաձև արտասահմանյան կոշիկներ են վաճառում։','Bartsratséq yérkrort hark, aïntégh chatd nourp yév noradzév artdasahmanian kochiknér én vatjarroum','Montez au deuxième étage ; on y vend des chaussures étrangères très fines et à la mode.'],
-['','Ինձ ավելի շուտ մի զույգ ցածրակրունկ, լայն և հարմարավետ կոշիկ է պետք։','Indz avéli choutd mi zouïq tsatzrakerounk, laïn yév harmaravét kochik é pbétdq','Il me faudrait plutôt une paire de chaussures à talons bas, larges et confortables.'],
-['','Հասկանալի է, այդ դեպքում ես ձեզ խորհուրդ եմ տալիս գնալ դիմացի մարզական ապրանքների խանութը, այնտեղ կգտնեք, ինչ որ ձեզ պետք է։','Haskanali é, aïd dépbqoum yés dzéz khorhourt ém tdalis genal dimatsi marzakan apbrangnéri khanoute, aïntégh kgetdnéq intch vor dzéz pbétdq é','Je comprends ; dans ce cas, je vous conseille d’aller au magasin d’articles de sport en face. Vous y trouverez ce qu’il vous faut.'],
-['','Շնորհակալ եմ, տիկին, դուք ինձ փրկեցիք։','Chenorhakal ém, tdikin, douq indz perkétsiq','Merci, madame, vous m’avez sauvé !']
-],sourceNotes:[
+  ["","Ասացեք, խնդրեմ, որտե՞ղ է գտնվում կոշիկների բաժինը։","Asatséq, khentrem, vortdégh é getdnevoum kochiknéri bajine","Dites-moi, s’il vous plaît, où se trouve le rayon des chaussures ?","Dites que-je-prie, où est à-se-trouver des-chaussures rayon-le ?"],
+  ["","Եթե չեմ սխալվում, կոշիկեղենը երկրորդ հարկում է։","Yété tchém sekhalvoum, kochikéghéne yérkrot harkoum é","Si je ne me trompe pas, les chaussures se trouvent au deuxième étage.","Si ne-suis-pas à-se-tromper chaussure-la deuxième en-étage est."],
+  ["","Երրորդում կահույքն է, չորրորդում՝ ամանեղենը…","Yérortoum kahouïqn é, tchorortoum amanéghéne","Au troisième, c’est le mobilier, au quatrième, la vaisselle...","En-troisième mobilier-le est, en-quatrième, vaisselle-la..."],
+  ["","Շնորհակալ եմ, տիկին, բայց ինձ միայն կոշիկներն են հետաքրքրում. սրանք ոտքերս այնպես են ցավեցնում։","Chenorhakal ém, tdikin, baïts indz miain kochiknérn én hétakrqroum, seranq votqéres aïn dés én tsavétsnoum","Je vous remercie Madame, mais il n’y a que les chaussures qui m’intéressent ; celles-ci me font tellement mal !","Reconnaissant suis Madame, mais à-moi seulement chaussures-les sont à-intéresser ; celles-ci pieds-mes comme-cela sont à-faire-mal !"],
+  ["","Բարձրացեք երկրորդ հարկ, այնտեղ շատ նուրբ և նորաձև արտասահմանյան կոշիկներ են վաճառում։","Bartsratséq yérkrort hark, aïntégh chatd nourp yév noradzév artdasahmanian kochiknér én vatjarroum","Montez au deuxième étage, on y trouve des chaussures d’importation très fines et à la mode.","Montez deuxième étage, là-bas très fines et de-nouvelle-forme d’étranger chaussures sont à-vendre."],
+  ["","Ինձ ավելի շուտ մի զույգ ցածրակրունկ, լայն և հարմարավետ կոշիկ է պետք։","Indz avéli choutd mi zouïq tsatzrakerounk, laïn yév harmaravét kochik é pbétdq","Il me faudrait plutôt une paire de chaussures à talon plat, larges et confortables.","À-moi plus vite une paire à-talon-plat, large et confortable chaussure est nécessaire."],
+  ["","Հասկանալի է, այդ դեպքում ես ձեզ խորհուրդ եմ տալիս գնալ դիմացի մարզական ապրանքների խանութը, այնտեղ կգտնեք, ինչ որ ձեզ պետք է։","Haskanali é, aïd dépbqoum yés dzéz khorhourt ém tdalis genal dimatsi marzakan apbrangnéri khanoute, aïntégh kgetdnéq intch vor dzéz pbétdq é","Je comprends, dans ce cas, allez plutôt au magasin de sport en face, vous y trouverez ce qu’il vous faut.","Compréhensible est, ce en-cas moi à-vous conseil suis à-donner aller d’en-face sportives de-marchandises magasin-le, là-bas vous-trouverez, quoi que à-vous nécessaire est."],
+  ["","Շնորհակալ եմ, տիկին, դուք ինձ փրկեցիք։","Chenorhakal ém, tdikin, douq indz perkétsiq","Merci Madame, vous m’avez sauvé.","Reconnaissant suis Madame, vous me sauvâtes."]
+ ],sourceNotes:[
 {number:1,text:'Բաժին signifie « rayon / département ». Հետաքրքրել signifie « intéresser » : ինձ կոշիկներն են հետաքրքրում (« ce sont les chaussures qui m’intéressent »).'},
 {number:2,text:'L’impératif poli s’emploie pour donner une instruction : բարձրացեք (« montez »).'},
 {number:3,text:'Մի զույգ signifie « une paire ». Հարմարավետ signifie « confortable ».'},
@@ -722,17 +722,17 @@ export const armenianSupplementaryLessons = [
 {direction:'hy-fr',prompt:'Այնտեղ արտասահմանյան կոշիկներ են վաճառում։',solution:'On y vend des chaussures d’importation.'}
 ]},
 {id:'hy-les-39',sourceLessonNumber:39,level:'A1',title:'Quel métier fais-tu ?',sourceTitle:'Ի՞նչ մասնագիտություն ունես',subtitle:'Se retrouver et parler de son métier',sourcePages:{dialogue:[400,401,402],grammar:[400,401],exercises:[402]},dialogue:[
-['','Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։','Vartan, aïd dou és? Haziv tjanatchétsi','Vartan, c’est toi ? Je t’ai à peine reconnu.'],
-['','Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։','Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar','Hakop ! Tu n’as absolument pas changé. Comme je suis heureux que nous nous soyons rencontrés !'],
-['','Պատմի՛ր տեսնեմ, ինչպե՞ս ես, ամուսնացե՞լ ես, թե՞ ոչ, աշխատո՞ւմ ես, թե՞ ուսանում։','Phatdmir tdésném, intchpbés és? Amousnatsél és té votch? Achkhatoum és té ousanoum','Raconte-moi, comment vas-tu ? Es-tu marié ou non ? Travailles-tu ou fais-tu des études ?'],
-['','Այս տարի ավարտեցի համալսարանի պատմության բաժինը և այժմ դասավանդում եմ դպրոցում։','Aïs tdari avartdétsi hamalsarani pbatdmoutian bajine yév aïjm dasavandoum ém dépbrotsoum','Cette année, j’ai terminé la section histoire de l’université et j’enseigne maintenant dans une école.'],
-['','Իսկ ամուսնանալ չեմ շտապում։','Isk amousnanal tchém chtdapboum','Et je ne suis pas pressé de me marier.'],
-['','Իսկ դո՞ւ, ինչ մասնագիտություն ունես։ Իսկ քույրերդ, եղբայրներդ ի՞նչ են անում, ինչպե՞ս են։','Isk dou, intch masnagitdoutioun ounés? Isk qouiréred, yéghpairnéred intch én anoum? Intchpbés én?','Et toi, quel métier fais-tu ? Et tes sœurs, tes frères, que font-ils ? Comment vont-ils ?'],
-['','Ես օդաչու եմ։','Yés olatchou ém','Je suis pilote.'],
-['','Քույրերիցս մեկը լեզվաբան է, մյուսը՝ դերասանուհի։','Qouiréritses méke lézvaban é, miouse dérasanouhi','L’une de mes sœurs est linguiste, l’autre comédienne.'],
-['','Ավագ եղբայրս վարորդ է, իսկ փոքրը պատրաստվում է դառնալ ատամնաբույժ։','Avaq yéghpaïres varort é, isk poghre pbatdrastdvoum é darrnal atamnabouïj','Mon frère aîné est chauffeur et le plus jeune se prépare à devenir dentiste.'],
-['','Դե, իմ կողմից հաջողություն մաղթիր նրան, մեծ ընտանիքում մի ատամնաբույժ անհրաժեշտ է։','Déh, im koghmits hadjoghoutioun maghtir neran, métz entdaniqoum mi atamnabouïj anherajéchtd é','Alors, souhaite-lui bonne chance de ma part ; dans une grande famille, un dentiste est indispensable !']
-],sourceNotes:[
+  ["","Վարդա՛ն, այդ դո՞ւ ես։ Հազիվ ճանաչեցի։","Vartan, aïd dou és? Haziv tjanatchétsi","Vartan, c’est toi ? Je t’ai à peine reconnu.","Vartan, ce toi es ? À-peine je-reconnus."],
+  ["","Հակո՛բ, դու բոլորովին չես փոխվել։ Ինչքա՜ն ուրախ եմ, որ հանդիպեցինք իրար։","Hakop, dou bolorovin tchés pokhvél. Intchqan ourakh ém, vor handipbétsinq irar","Hakop ! Tu n’as absolument pas changé, comme je suis content que nous nous soyons rencontrés.","Hakop ! Toi absolument n’est-pas changé, combien joyeux suis, que rencontrâmes réciproquement."],
+  ["","Պատմի՛ր տեսնեմ, ինչպե՞ս ես, ամուսնացե՞լ ես, թե՞ ոչ, աշխատո՞ւմ ես, թե՞ ուսանում։","Phatdmir tdésném, intchpbés és? Amousnatsél és té votch? Achkhatoum és té ousanoum","Raconte voir, comment vas-tu ? Tu es marié ou non ? Tu travailles ou tu fais des études ?","Raconte que-je-voie, comment es-tu ? Marié es ou non ? À-travailler es, ou à-étudier ?"],
+  ["","Այս տարի ավարտեցի համալսարանի պատմության բաժինը և այժմ դասավանդում եմ դպրոցում։","Aïs tdari avartdétsi hamalsarani pbatdmoutian bajine yév aïjm dasavandoum ém dépbrotsoum","Je suis diplômé de la faculté d’histoire et j’enseigne actuellement dans une école.","Moi cette année je-terminai d’Université d’histoire faculté-la et actuellement à-enseigner suis en-école."],
+  ["","Իսկ ամուսնանալ չեմ շտապում։","Isk amousnanal tchém chtdapboum","Je ne suis pas pressé de me marier.","Mais se-marier je-ne-suis-pas à-se-presser."],
+  ["","Իսկ դո՞ւ, ինչ մասնագիտություն ունես։ Իսկ քույրերդ, եղբայրներդ ի՞նչ են անում, ինչպե՞ս են։","Isk dou, intch masnagitdoutioun ounés? Isk qouiréred, yéghpairnéred intch én anoum? Intchpbés én?","Et toi, quel métier fais-tu ? Et tes sœurs, tes frères, que font-ils ? Comment vont-ils ?","Mais toi, quel spécialité as-tu ? Mais sœurs-tes, frères-tes quoi sont à-faire ? Comment sont ?"],
+  ["","Ես օդաչու եմ։","Yés olatchou ém","Je suis pilote d’avion.","Moi aviateur suis."],
+  ["","Քույրերիցս մեկը լեզվաբան է, մյուսը՝ դերասանուհի։","Qouiréritses méke lézvaban é, miouse dérasanouhi","L’une de mes sœurs est linguiste, l’autre est comédienne.","Des-sœurs-mes une-la linguiste est, l’autre, comédienne."],
+  ["","Ավագ եղբայրս վարորդ է, իսկ փոքրը պատրաստվում է դառնալ ատամնաբույժ։","Avaq yéghpaïres varort é, isk poghre pbatdrastdvoum é darrnal atamnabouïj","Mon frère aîné est chauffeur ; quant au petit, il se prépare à devenir dentiste.","Aîné frère-mon chauffeur est, mais petit-le à-se-préparer est devenir dentiste."],
+  ["","Դե, իմ կողմից հաջողություն մաղթիր նրան, մեծ ընտանիքում մի ատամնաբույժ անհրաժեշտ է։","Déh, im koghmits hadjoghoutioun maghtir neran, métz entdaniqoum mi atamnabouïj anherajéchtd é","Ah ! Tu lui souhaiteras du succès de ma part, dans une grande famille un dentiste est indispensable !","Ah ! Mon de-côté réussite souhaites à-lui, grande dans-famille un dentiste indispensable est !"]
+ ],sourceNotes:[
 {number:1,text:'Ճանաչել signifie « reconnaître / connaître ». Ճանաչեցի est le passé simple, « j’ai reconnu ».'},
 {number:2,text:'Փոխվել signifie « changer ». Հանդիպել իրար signifie « se rencontrer » ; իրար est un pronom réciproque.'},
 {number:3,text:'Իրար et միմյանց sont des pronoms réciproques : selon la personne du verbe, ils signifient « nous nous », « vous vous », « l’un l’autre » ou « les uns les autres ». Le manuel emploie ici l’indicatif, car la rencontre est un fait réel.'},
@@ -782,15 +782,15 @@ export const armenianSupplementaryLessons = [
 {direction:'fr-hy',prompt:'Նրանց կողքին … է։',translation:'À côté d’eux, c’est l’éléphant.',solution:'Նրանց կողքին փիղն է։'}
 ]},
 {id:'hy-les-37',sourceLessonNumber:37,level:'A1',title:'Je préparerai le repas',sourceTitle:'Ճաշը ես կպատրաստեմ',subtitle:'Partager les tâches à la maison et préparer le dîner',sourcePages:{dialogue:[393,394,395],grammar:[393,394,395],exercises:[395]},dialogue:[
-['','Աննա, եթե դեմ չես, այսօր երեկոյան ճաշը ես կպատրաստեմ։','Anna, yété dém tchés, aïsor yérékoyan jache yés kepbatdrastém','Anna, si tu n’y vois pas d’inconvénient, ce soir je préparerai le repas.'],
-['','Ի՜նչ լավ միտք է, վերջերս ես այնքան հոգնած եմ ինձ զգում։','Intch lav mitq é, vértchéres yés aïnqan hognatz ém indz ezgoum','Quelle bonne idée ! Ces derniers temps, je me sens tellement fatiguée.'],
-['','Դու միայն ձուկ և բանջարեղեն գնիր աշխատանքից վերադառնալիս։','Dou miain dzouk yév bandjaréghén genir achkhatdangits véradarnalis','Achète seulement du poisson et des légumes en revenant du travail.'],
-['','Հաց և միրգ էլ չմոռանաս։','Hats yév mirq él tchemorranas','N’oublie pas non plus le pain et les fruits.'],
-['','Աննա, արդեն եկա՞ր։ Իսկ ես դեռ ֆուտբոլն եմ դիտում հեռուստացույցով։','Anna, artén yékar? Isk yés dérr foutdboln ém ditdoum hétroustdatsouitsov','Anna, tu es déjà rentrée ? Moi, je regarde encore le football à la télévision.'],
-['','Սիրելիս, դու միայն ձուկը լվա և բանջարեղենները մաքրիր, ես չեմ կարող ֆուտբոլը կիսատ թողնել…','Sirélis, dou miain dzouke leva yév bandjaréghénnére makrir, yés tchém karogh foutdbole kisatd toghnél','Ma chérie, rince seulement le poisson et nettoie les légumes ; je ne peux pas laisser le match à la moitié…'],
-['','Քիչ անց։ Աշո՛տ, ամեն ինչ պատրաստեցի ինչպես որ ասացիր, քեզ մնում է միայն…','Qitch ants. Achot, amén intch pbatdrastdétsi intchpbés vor asatsir, kéz menoum é miain','Un peu plus tard. Achot, j’ai tout préparé comme tu l’as demandé ; il ne te reste plus qu’à…'],
-['','Այդ դեպքում ճաշը դիր կրակի վրա, ես կհետևեմ։','Aïd dépbqoum tjache dir keraki vera, yés kehétdévém','Dans ce cas, mets le repas sur le feu, je le surveillerai.']
-],sourceNotes:[
+  ["","Աննա, եթե դեմ չես, այսօր երեկոյան ճաշը ես կպատրաստեմ։","Anna, yété dém tchés, aïsor yérékoyan jache yés kepbatdrastém","Anna, si tu n’es pas contre, ce soir c’est moi qui préparerai le repas.","Anna, si contre n’es-pas, aujourd’hui de-soir repas-le moi je-préparerai."],
+  ["","Ի՜նչ լավ միտք է, վերջերս ես այնքան հոգնած եմ ինձ զգում։","Intch lav mitq é, vértchéres yés aïnqan hognatz ém indz ezgoum","Quelle bonne idée ! Je me sens tellement fatiguée ces derniers temps.","Quelle bonne pensée est! Ces-fins-ci moi autant-que-cela fatiguée suis à-moi à-sentir."],
+  ["","Դու միայն ձուկ և բանջարեղեն գնիր աշխատանքից վերադառնալիս։","Dou miain dzouk yév bandjaréghén genir achkhatdangits véradarnalis","Achète seulement du poisson et des légumes en revenant du travail.","Toi seulement poisson et légumes achète du-travail en-revenant."],
+  ["","Հաց և միրգ էլ չմոռանաս։","Hats yév mirq él tchemorranas","Et n’oublie pas aussi de prendre du pain et des fruits.","Pain et fruit aussi n’oublie-pas."],
+  ["","Աննա, արդեն եկա՞ր։ Իսկ ես դեռ ֆուտբոլն եմ դիտում հեռուստացույցով։","Anna, artén yékar? Isk yés dérr foutdboln ém ditdoum hétroustdatsouitsov","Le soir : Anna ! Tu es déjà là ? Et moi je regarde encore le football à la télévision.",["Au-soir :","Anna ! Déjà tu-vins ? Mais moi encore football-le suis à-regarder avec-télévision."]],
+  ["","Սիրելիս, դու միայն ձուկը լվա և բանջարեղենները մաքրիր, ես չեմ կարող ֆուտբոլը կիսատ թողնել…","Sirélis, dou miain dzouke leva yév bandjaréghénnére makrir, yés tchém karogh foutdbole kisatd toghnél","Ma chérie, rince seulement le poisson et nettoie les légumes, je ne peux pas laisser le match à la moitié...","Chérie-ma, toi seulement poisson-le lave et légumes-les nettoie, moi ne-suis-pas capable football-le à-moitié laisser..."],
+  ["","Քիչ անց։ Աշո՛տ, ամեն ինչ պատրաստեցի ինչպես որ ասացիր, քեզ մնում է միայն…","Qitch ants. Achot, amén intch pbatdrastdétsi intchpbés vor asatsir, kéz menoum é miain","Un peu plus tard : Achot, j’ai tout préparé comme tu l’as demandé, il ne te reste qu’à...",["Peu après :","Achot, toute chose je-préparai ainsi que tu-dis, à-toi à-rester est seulement..."]],
+  ["","Այդ դեպքում ճաշը դիր կրակի վրա, ես կհետևեմ։","Aïd dépbqoum tjache dir keraki vera, yés kehétdévém","Dans ce cas, mets le repas sur le feu, je surveillerai.","Ce en-cas repas-le met de-feu sur, moi je-surveillerai."]
+ ],sourceNotes:[
 {number:1,text:'Le futur simple se forme notamment avec une base verbale suivie de la terminaison du futur : կպատրաստեմ (« je préparerai »).'},
 {number:2,text:'Le gérondif en -իս peut exprimer la simultanéité : վերադառնալիս (« en revenant »).'},
 {number:3,text:'L’impératif permet de donner des instructions : գնիր (« achète »), չմոռանաս (« n’oublie pas »), լվա (« lave/rince »), մաքրիր (« nettoie »).'},
@@ -809,15 +809,15 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-36',sourceLessonNumber:36,level:'A1',title:'Je suis de Buenos Aires',sourceTitle:'Ես Բուենոս Այրեսից եմ',subtitle:'Demander son chemin et conseiller des visites à Erevan',sourcePages:{dialogue:[390,391,392],grammar:[390,391,392],exercises:[392]},dialogue:[
-['','Ներողություն, կարո՞ղ եք ասել, թե որտե՞ղ է գտնվում Մեսրոպ Մաշտոցի անվան Մատենադարանը։','Néroghoutioun, karogh éq asél, té vortdégh é getdnevoum Mésrop Machtotsi anvan Maténadarane','Pardon, pouvez-vous me dire où se trouve le Maténadaran Mesrop Machtots ?'],
-['','Եկեք ինձ հետ, ես ճիշտ այդ կողմն եմ գնում։ Դուք Երևանից չե՞ք։','Yékéq indz hétd, yés tchicht aïd koghmn ém genoum. Douq Yérévanits tchéq','Venez avec moi, je vais justement de ce côté. Vous n’êtes pas d’Erevan ?'],
-['','Ոչ, ես Բուենոս Այրեսից եմ, ծագումով՝ հայ։','Votch, yés Bouénos Aïrésits ém, tzagoumov haï','Non, je suis de Buenos Aires, d’origine arménienne.'],
-['','Առաջին անգամն է, որ Երևանում եմ, և ուզում եմ անպայման լինել Մատենադարանում։','Arratchin angamn é, vor Yérévanoum ém, yév ouzoum ém anpbaïman linél Maténadaranoum','C’est la première fois que je suis à Erevan et je veux absolument visiter le Maténadaran.'],
-['','Ես ձեզ խորհուրդ կտամ լինել նաև մեր Ազգային Պատկերասրահում։ Իսկ որքա՞ն ժամանակ եք մնալու այստեղ։','Yés dzéz khorhourt ketdam linél nayév mér Azgayin Patdkérasrahoum. Isk vorqan jamanak éq menalou aïstégh','Je vous conseillerais aussi de visiter notre Galerie nationale. Combien de temps comptez-vous rester ici ?'],
-['','Մնալու եմ երկու շաբաթ։','Menalou ém yérkou chapat','Je compte rester deux semaines.'],
-['','Չմոռանաք ուրեմն այցելել նաև Պատմության և Ժամանակակից Արվեստի թանգարանները, Սպորտային Համալիրը և Մարտիրոս Սարյանի տուն-թանգարանը։','Tchemorranaq ourémen aitsélél nayév Patdmoutian yév Jamanakakits Arvéstdi tangarannére, Sportayin Hamalire yév Martiros Sariani tdoun-tangarane','N’oubliez donc pas de visiter aussi les musées d’Histoire et d’Art moderne, le complexe sportif et la maison-musée de Martiros Sarian.'],
-['','Շատ բարի, խոստանում եմ հետևել ձեր բոլոր խորհուրդներին։','Chatd bari, khostdanoum ém hétdévél dzér bolor khorhourtnérin','Très bien, je vous promets de suivre tous vos conseils.']
-],sourceNotes:[
+  ["","Ներողություն, կարո՞ղ եք ասել, թե որտե՞ղ է գտնվում Մեսրոպ Մաշտոցի անվան Մատենադարանը։","Néroghoutioun, karogh éq asél, té vortdégh é getdnevoum Mésrop Machtotsi anvan Maténadarane","Pardon, pouvez-vous me dire où se trouve le Maténadaran Mesrop Machtots ?","Excuse, capable êtes dire, que où est à-se-trouver Mesrop de-Machtots du-nom Maténadaran-le ?"],
+  ["","Եկեք ինձ հետ, ես ճիշտ այդ կողմն եմ գնում։ Դուք Երևանից չե՞ք։","Yékéq indz hétd, yés tchicht aïd koghmn ém genoum. Douq Yérévanits tchéq","Venez avec moi, je vais justement de ce côté ; vous n’êtes pas d’Erevan ?","Venez à-moi avec, moi juste ce côté-le suis à-aller ; vous d’Erevan n’êtes-pas ?"],
+  ["","Ոչ, ես Բուենոս Այրեսից եմ, ծագումով՝ հայ։","Votch, yés Bouénos Aïrésits ém, tzagoumov haï","Non, je suis de Buenos Aires, d’origine arménienne.","Non, moi de-Buenos Aires suis, avec-origine arménienne."],
+  ["","Առաջին անգամն է, որ Երևանում եմ, և ուզում եմ անպայման լինել Մատենադարանում։","Arratchin angamn é, vor Yérévanoum ém, yév ouzoum ém anpbaïman linél Maténadaranoum","C’est la première fois que je suis à Erevan et je veux voir sans faute le Maténadaran.","Première fois-la est, que en-Erevan suis et à-vouloir suis sans-faute être en-Maténadaran."],
+  ["","Ես ձեզ խորհուրդ կտամ լինել նաև մեր Ազգային Պատկերասրահում։ Իսկ որքա՞ն ժամանակ եք մնալու այստեղ։","Yés dzéz khorhourt ketdam linél nayév mér Azgayin Patdkérasrahoum. Isk vorqan jamanak éq menalou aïstégh","Je vous conseillerais d’aller aussi à la Galerie Nationale, mais combien de temps comptez-vous rester ici ?","Moi à-vous conseil donnerai être également notre Nationale en-Galerie ; mais combien temps êtes pour-rester ici ?"],
+  ["","Մնալու եմ երկու շաբաթ։","Menalou ém yérkou chapat","Je compte rester deux semaines.","Pour-rester suis deux semaine."],
+  ["","Չմոռանաք ուրեմն այցելել նաև Պատմության և Ժամանակակից Արվեստի թանգարանները, Սպորտային Համալիրը և Մարտիրոս Սարյանի տուն-թանգարանը։","Tchemorranaq ourémen aitsélél nayév Patdmoutian yév Jamanakakits Arvéstdi tangarannére, Sportayin Hamalire yév Martiros Sariani tdoun-tangarane","Alors n’oubliez pas de visiter aussi les musées de l’Histoire et de l’Art Moderne, le Complexe Sportif et le Musée Martiros Sarian.","N’oubliez-pas donc visiter également d’Histoire et Moderne d’Art musées-les, Sportif Complexe-le et Martiros de-Sarian maison-musée-le."],
+  ["","Շատ բարի, խոստանում եմ հետևել ձեր բոլոր խորհուրդներին։","Chatd bari, khostdanoum ém hétdévél dzér bolor khorhourtnérin","Très bien, je vous promets de suivre tous vos conseils.","Très gentil, à-promettre suis suivre vos tous à-conseils-les."]
+ ],sourceNotes:[
 {number:1,text:'Ծագումով signifie « d’origine ». Ծագումով հայ նշանակում է « d’origine arménienne ».'},
 {number:2,text:'Անվան signifie « du nom de » ; Մեսրոպ Մաշտոցի անվան Մատենադարան : « le Maténadaran du nom de Mesrop Machtots ».'},
 {number:3,text:'Խորհուրդ տալ signifie « conseiller ». Խորհուրդ կտամ est le futur : « je conseillerai / je vous conseillerais ».'},
@@ -842,16 +842,16 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-40',sourceLessonNumber:40,level:'A1',title:'Je ne mangerai rien !',sourceTitle:'Ոչինչ չեմ ուտի',subtitle:'Se préparer pour un dîner et parler de son apparence',sourcePages:{dialogue:[403,404,405],grammar:[403,404],exercises:[405]},dialogue:[
-['','Սարյանները մեզ ճաշի են սպասում ժամը ութին, իսկ դու դեռ չե՞ս հագնվել։','Sariannére méz tjachi én spasoum jame outin, isk dou dérr tchés haqnevél','Les Sarian nous attendent à dîner à huit heures, et tu n’es pas encore habillée !'],
-['','Ի՞նչ է, դու արդեն պատրա՞ստ ես։ Լավ կանեիր, որ սափրվեիր և վերնաշապիկդ փոխեիր։','Intch é, dou artén pbatdrast és? Lav kelinér, vor sapervéir yév vernachapiked pokhéir','Quoi, tu es déjà prêt ? Tu ferais bien de te raser et de changer de chemise.'],
-['','Սարյանները շատ բծախնդիր մարդիկ են, իսկ ես ոչ մի ներկայացանելի զգեստ չունեմ։','Sariannére chatd betzakhentir martik én, isk yés votch mi nérkayanali zgéstd tchouném','Les Sarian sont des gens très pointilleux, et je n’ai pas une seule robe présentable.'],
-['','Ամեն անգամ միևնույն պատմությունն է։','Amén angam miévnouïn phatdmoutiounn é','Chaque fois, c’est la même histoire.'],
-['','Բանն այն է, որ բոլոր զգեստներս նեղացել են։','Bann aïn é, vor bolor zgéstdnéres néghatsél én','Le problème, c’est que toutes mes robes ont rétréci.'],
-['','Թե՞ դու ես լայնացել։','Té dou és laïnatsél','Ou bien est-ce toi qui as grossi ?'],
-['','Եթե ամեն օր մարզանք անեիր և քիչ ուտեիր…','Yété amén or marzank anéir yév qitch outéir','Si tu faisais de la gymnastique tous les jours et si tu mangeais moins…'],
-['','Ուզում ես ասել, որ ես գեր եմ, որ ներկայացանելի չե՞մ։','Ouzoum és asél, vor yés gér ém, vor nérkayanali tchém','Tu veux dire que je suis grosse, que je ne suis pas présentable ?'],
-['','Այդ դեպքում մենակ գնա Սարյանների ճաշին, իսկ ես կմնամ տանը և ոչինչ չեմ ուտի։','Aïd dépbqoum ménak gena Sariannéri tjachin, isk yés kemenam tdane yév votchintch tchém outdi','Dans ce cas, va seule au dîner des Sarian ; moi, je resterai à la maison et je ne mangerai rien !']
-],sourceNotes:[
+  ["","Սարյանները մեզ ճաշի են սպասում ժամը ութին, իսկ դու դեռ չե՞ս հագնվել։","Sariannére méz tjachi én spasoum jame outin, isk dou dérr tchés haqnevél","Les Sarian nous attendent à huit heures pour dîner et tu n’es pas encore habillée !","Sarian-les à-nous à-dîner sont à-attendre heure-la à-huit-le, mais toi encore n’es-pas habillée !"],
+  ["","Ի՞նչ է, դու արդեն պատրա՞ստ ես։ Լավ կանեիր, որ սափրվեիր և վերնաշապիկդ փոխեիր։","Intch é, dou artén pbatdrast és? Lav kelinér, vor sapervéir yév vernachapiked pokhéir","Quoi, tu es déjà prêt ? Tu ferais bien de te raser et de changer de chemise.","Quoi est, toi déjà prêt es ? Bien il-serait, que tu-te-rasasses et chemise-ta que-tu-changeasses."],
+  ["","Սարյանները շատ բծախնդիր մարդիկ են, իսկ ես ոչ մի ներկայացանելի զգեստ չունեմ։","Sariannére chatd betzakhentir martik én, isk yés votch mi nérkayanali zgéstd tchouném","Les Sarian sont des gens très pointilleux, et je n’ai pas une seule robe présentable.","Sarian-les très pointilleux gens sont, mais moi pas une présentable robe je-n’ai-pas."],
+  ["","Ամեն անգամ միևնույն պատմությունն է։","Amén angam miévnouïn phatdmoutiounn é","Chaque fois c’est la même histoire.","Chaque fois la-même histoire-la est."],
+  ["","Բանն այն է, որ բոլոր զգեստներս նեղացել են։","Bann aïn é, vor bolor zgéstdnéres néghatsél én","Le problème est que toutes mes robes se sont rétrécies.","Chose-la cela est, que toutes robes-mes rétrécies sont."],
+  ["","Թե՞ դու ես լայնացել։","Té dou és laïnatsél","Ou c’est toi qui t’es “élargie”.","Ou toi es “élargie”."],
+  ["","Եթե ամեն օր մարզանք անեիր և քիչ ուտեիր…","Yété amén or marzank anéir yév qitch outéir","Si tu faisais de la gymnastique tous les jours et si tu mangeais moins...","Si tout jour gymnastique tu-faisais et peu tu-mangeais..."],
+  ["","Ուզում ես ասել, որ ես գեր եմ, որ ներկայացանելի չե՞մ։","Ouzoum és asél, vor yés gér ém, vor nérkayanali tchém","Tu veux dire que je suis grosse, que je ne suis pas présentable ?","À-vouloir es dire, que moi grosse suis, que présentable ne-suis-pas ?"],
+  ["","Այդ դեպքում մենակ գնա Սարյանների ճաշին, իսկ ես կմնամ տանը և ոչինչ չեմ ուտի։","Aïd dépbqoum ménak gena Sariannéri tjachin, isk yés kemenam tdane yév votchintch tchém outdi","Dans ce cas, va tout seul au dîner des Sarian, moi je resterai à la maison et je ne mangerai rien !","Ce en-cas, seul-ton va des-Sarian au-dîner-le, mais moi je-resterai à-maison-la et rien je-ne mangerai !"]
+ ],sourceNotes:[
 {number:1,text:'Սպասել (« attendre ») se construit avec le datif : մեզ սպասում են (« ils nous attendent »).'},
 {number:2,text:'Le conditionnel passé permet d’exprimer un conseil ou un reproche atténué : լավ կանեիր (« tu ferais bien de… »).'},
 {number:3,text:'Նեղանալ signifie « se rétrécir » lorsqu’il s’agit d’un vêtement ; լայնանալ signifie « s’élargir ».'},
@@ -907,17 +907,17 @@ export const armenianSupplementaryLessons = [
 
 ,
 {id:'hy-les-41',sourceLessonNumber:41,level:'A1',title:'Le lac Sevan',sourceTitle:'Սևանա լիճը',subtitle:'Raconter ses vacances et proposer un séjour',sourcePages:{dialogue:[406,407,408],grammar:[406,407],exercises:[408]},dialogue:[
-['','Գոհա՛ր, որտե՞ղ ես այսպես սևացել։','Gohar, vortdégh és aispbés sévatsél','Gohar, où as-tu bronzé comme ça ?'],
-['','Սևանում։ Ես համարյա մեկ ամիս անցկացրել եմ հանգստյան տանը։','Sévanoum. Yés hamaria mék amis antskatsrél ém hangestdian tdane','À Sevan. J’ai passé presque un mois dans une maison de repos.'],
-['','Մե՞կ ամիս։ Իսկ չձանձրացա՞ր։','Mék amis? Isk tchedzandzratsar','Un mois ! Et tu ne t’es pas ennuyée ?'],
-['','Ամենևին, ժամանակն անցավ աննկատելի։','Aménévin, jamanakn antsav annekatdéli','Pas du tout, le temps a passé sans que je m’en rende compte.'],
-['','Առավոտյան արթնանում էի ուշ և մարզանքից ու նախաճաշից հետո ամբողջ օրն անցկացնում էի լճի ափին։','Arravotdian artnanoum éi ouch yév marzangits yév nakhatjachits hétdo amboghich orn antskatsnoum éi letchi apin','Le matin, je me réveillais tard et, après la gymnastique et le petit-déjeuner, je passais toute la journée au bord du lac.'],
-['','Սևանում էի արևի տակ, լողանում էի, զբոսնում նավակով կամ էլ կարդում։','Sévanoum éi arévi tdak, loghanoum éi, zbosnoum navakov kam él kartoum','Je bronzais au soleil, je nageais, je me promenais en barque ou je lisais.'],
-['','Երբեմն էլ մագլցում էի կղզու բարձունքների վրա, դեպի եկեղեցիները, և այնտեղից դիտում հիասքանչ տեսարանը։','Yérpémen él mageltsoum éi keghzou bartsoungnéri vera, dépbi yékéghétsinére, yév aïntéghits ditdoum hiasqantch tdésarane','Parfois, je grimpais aussi sur les hauteurs de l’île, vers les églises, et de là je contemplais le magnifique panorama.'],
-['','Ինչպես տեսնում եմ, քո արձակուրդը հիանալի է անցել։','Intchpbés tdésnoum ém, qo artsakourte hianali é antsél','Comme je vois, tes vacances se sont merveilleusement bien passées.'],
-['','Մյուս տարի էլ միասին գնանք Սևան, համաձա՞յն ես։','Mious tdari él miasin genanq Sévan, hamadzayn és','L’année prochaine, allons ensemble à Sevan, d’accord ?'],
-['','Բայց արդյո՞ք ես էլ այդպես լավ կսևանամ։','Baïts artiog yés él aïdpbés lav kesévanam','Mais est-ce que je bronzerai aussi bien ?']
-],sourceNotes:[
+  ["","Գոհա՛ր, որտե՞ղ ես այսպես սևացել։","Gohar, vortdégh és aispbés sévatsél","Gohar, où as-tu bronzé comme ça ?","Gohar, où es comme-ça noirci ?"],
+  ["","Սևանում։ Ես համարյա մեկ ամիս անցկացրել եմ հանգստյան տանը։","Sévanoum. Yés hamaria mék amis antskatsrél ém hangestdian tdane","À Sevan, j’y ai passé presqu’un mois à la maison de repos.","En-Sevan, moi presque un mois fait-passer suis de-repos à-maison-la."],
+  ["","Մե՞կ ամիս։ Իսկ չձանձրացա՞ր։","Mék amis? Isk tchedzandzratsar","Un mois ! Et tu ne t’es pas ennuyée ?","Un mois ! Mais tu-ne-te-lassas-pas ?"],
+  ["","Ամենևին, ժամանակն անցավ աննկատելի։","Aménévin, jamanakn antsav annekatdéli","Pas du tout, le temps a passé très vite.","Du-tout, temps-le passa inaperçu."],
+  ["","Առավոտյան արթնանում էի ուշ և մարզանքից ու նախաճաշից հետո ամբողջ օրն անցկացնում էի լճի ափին։","Arravotdian artnanoum éi ouch yév marzangits yév nakhatjachits hétdo amboghich orn antskatsnoum éi letchi apin","Le matin je me réveillais tard et après la gymnastique et le petit déjeuner je passais toute la journée au bord du lac.","Au-matin à-se-réveiller étais tard et de-gymnastique et de-petit-déjeuner après tout jour-le à-passer étais de-lac à-bord-le."],
+  ["","Սևանում էի արևի տակ, լողանում էի, զբոսնում նավակով կամ էլ կարդում։","Sévanoum éi arévi tdak, loghanoum éi, zbosnoum navakov kam él kartoum","Je bronzais sous le soleil, je nageais, je me promenais en barque, ou alors je lisais.","À-noircir étais du-soleil sous, à-nager étais, à-promener avec-barque, ou aussi à-lire."],
+  ["","Երբեմն էլ մագլցում էի կղզու բարձունքների վրա, դեպի եկեղեցիները, և այնտեղից դիտում հիասքանչ տեսարանը։","Yérpémen él mageltsoum éi keghzou bartsoungnéri vera, dépbi yékéghétsinére, yév aïntéghits ditdoum hiasqantch tdésarane","Parfois aussi je grimpais sur les hauteurs de l’île, vers les églises et de là je contemplais la vue magnifique.","Parfois aussi à-grimper étais d’île des-hauteurs sur, vers églises-les et de-là-bas à-contempler magnifique vue-la."],
+  ["","Ինչպես տեսնում եմ, քո արձակուրդը հիանալի է անցել։","Intchpbés tdésnoum ém, qo artsakourte hianali é antsél","Comme je vois, tes vacances se sont très bien passées.","Comme à-voir suis, ta vacance-la magnifique est passée."],
+  ["","Մյուս տարի էլ միասին գնանք Սևան, համաձա՞յն ես։","Mious tdari él miasin genanq Sévan, hamadzayn és","L’année prochaine nous irons ensemble à Sevan, d’accord ?","Autre année viens ensemble allons Sevan, d’accord es ?"],
+  ["","Բայց արդյո՞ք ես էլ այդպես լավ կսևանամ։","Baïts artiog yés él aïdpbés lav kesévanam","Mais bronzerais-je aussi bien que toi ?","Mais vraiment moi aussi comme-cela bien je-noircirai ?"]
+ ],sourceNotes:[
 {number:1,text:'Le passé en -ում էի exprime une action habituelle ou répétée dans le passé : արթնանում էի (« je me réveillais »), անցկացնում էի (« je passais »).'},
 {number:2,text:'Անցկացնել signifie « passer (du temps) ». Հանգստյան տուն signifie « maison de repos / centre de vacances ».'},
 {number:3,text:'Լճի ափին signifie « au bord du lac ». Արևի տակ signifie « au soleil ».'},
