@@ -232,12 +232,12 @@ export const germanSupplementaryLessons = [
 }
 ,
  {id:'de-les-12',sourceLessonNumber:12,level:'A1',title:"C’est toi, Janina ?", sourceTitle:"Bist du es, Janina?",subtitle:'Laisser un message et rappeler quelqu’un',dialogue:[
-  ['','Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.','','Bonjour ! C’est le répondeur de Janina Fischer.'],
-  ['','Leider habe ich im Moment keine Zeit.','','Malheureusement, je ne suis pas libre pour le moment (je n’ai aucun temps).'],
-  ['','Hinterlassen Sie bitte eine Nachricht!','','Laissez un message, s’il vous plaît !'],
-  ['','Ich rufe zurück. Danke und bis bald!','','Je vous rappellerai. Merci et à bientôt !'],
-  ['','Hallo, Janina, ich bin’s, Thorsten.','','Allô, Janina, c’est Thorsten.'],
-  ['','Ich komme gern heute Abend mit.','','Je viendrai volontiers avec toi ce soir.'],
+  ['','Guten Tag! Hier ist der Anrufbeantworter von Janina Fischer.','','Bonjour ! C’est le répondeur de Janina Fischer.','ici est'],
+  ['','Leider habe ich im Moment keine Zeit.','','Malheureusement, je ne suis pas libre pour le moment.','je n’ai aucun temps'],
+  ['','Hinterlassen Sie bitte eine Nachricht!','','Laissez un message, s’il vous plaît !','Derrière-laisser'],
+  ['','Ich rufe zurück. Danke und bis bald!','','Je vous rappellerai. Merci et à bientôt !','j’appelle retour'],
+  ['','Hallo, Janina, ich bin’s, Thorsten.','','Allô, Janina, c’est Thorsten.','je suis cela'],
+  ['','Ich komme gern heute Abend mit.','','Je viendrai volontiers avec toi ce soir.','avec'],
   ['','Also bis später! Tschüs.','','Alors à plus tard ! Salut.']
  ],sourceNotes:[
   {number:1,text:'Dans Bist du’s ?, l’apostrophe marque l’élision d’une lettre, notamment le e du pronom es : Bist du es? devient Bist du’s? (« C’est toi ? »).'},
