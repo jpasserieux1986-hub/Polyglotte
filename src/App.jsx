@@ -72,7 +72,19 @@ lessonContent.sudanese = { ...(lessonContent.sudanese || {}), ...sudaneseA1Lesso
 
 const languages = [...baseLanguages, {id:'turkish',name:'Turc',levels:['A0'],native:'Türkçe'}].sort((a,b)=>a.name.localeCompare(b.name,'fr'));
 const allSupplementaryLessons = [...supplementaryLessons, ...dutchSupplementaryLessons, ...germanSupplementaryLessons, ...greekSupplementaryLessons, ...portugueseSupplementaryLessons, ...armenianSupplementaryLessons, ...turkishSupplementaryLessons];
-const getSupplementaryLessons = (languageId) => languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : [];
+const getRawSupplementaryLessons = (languageId) => languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : [];
+const getSupplementaryLessons = (languageId) => {
+ const result=[];
+ for(const item of getRawSupplementaryLessons(languageId)){
+  const revision=/r[ée]visions?/i.test(item.title);
+  const index=revision&&item.sourceLessonNumber!=null?result.findIndex(x=>x.sourceLessonNumber===item.sourceLessonNumber&&/r[ée]visions?/i.test(x.title)):-1;
+  if(index<0){result.push(item);continue;}
+  const previous=result[index];
+  const base=/^r[ée]visions?$/i.test(item.title)?item:previous;
+  result[index]={...base,dialogue:[...(previous.dialogue||[]),...(item.dialogue||[])],sourceNotes:[...(previous.sourceNotes||[]),...(item.sourceNotes||[])],exercises:[...(previous.exercises||[]),...(item.exercises||[])]};
+ }
+ return result;
+};
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 const renderFrenchItalics = (value) => String(value ?? '').split(/(\*[^*]+\*)/g).map((part,index) => part.startsWith('*') && part.endsWith('*') ? <em key={index}>{part.slice(1,-1)}</em> : part);
