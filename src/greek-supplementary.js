@@ -243,7 +243,7 @@ export const greekSupplementaryLessons = [
    ['','Ακούμε πολλές ξένες γλώσσες εδώ.','Akoúme pollés xénes glósses edhó.','On entend beaucoup de langues étrangères ici.'],
    ['','Δεν μου λες, πόσες γλώσσες μιλάς;','Dhen mou les, p óses glósses milás?','Dis-moi, combien de langues parles-tu ?'],
    ['','Τέσσερις: ελληνικά, γαλλικά, αγγλικά και ιταλικά.','Tésseris: elliniká, galliká, angliká ke italiká.','Quatre : le grec, le français, l’anglais et l’italien.'],
-   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.','en réalité'],
+   ['','Αλήθεια, οι δύο ωραίες κοπέλες πλάι μας είναι Ιταλίδες, μιλάνε ιταλικά.','Alíthia, i dhío orées kop éles plái mas íne Italídhes, miláne italiká.','D’ailleurs, les deux jolies jeunes filles à côté de nous sont italiennes, elles parlent italien.'],
    ['','Α! Τώρα καταλαβαίνω γιατί σ’ αρέσουν οι ξένες γλώσσες…','A! Tóra katalavéno yiatí s’ arésoun i xénes glósses…','Ah ! Maintenant, je comprends pourquoi tu aimes les langues étrangères…']
   ],
   sourceNotes:[
