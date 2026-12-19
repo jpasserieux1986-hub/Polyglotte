@@ -1533,7 +1533,7 @@ exercises:[
   {number:9,text:'Exagerado peut être adjectif ou nom : um exagerado désigne quelqu’un qui exagère. Queixoso, queixosa signifie « plaintif, qui se plaint souvent », donc « râleur ».'}
  ],
  exercises:[
-{direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont eu souvent mal à la tête.'},
+{direction:'pt-fr',prompt:'Elas têm tido muitas dores de cabeça.',solution:'Elles ont souvent eu mal à la tête.'},
   {direction:'pt-fr',prompt:'Quando fizeram 60 anos, começaram a ter dores nas pernas.',solution:'Quand ils ont eu 60 ans, ils ont commencé à avoir mal aux jambes.'},
   {direction:'pt-fr',prompt:'Eles estão cada vez mais queixosos.',solution:'Ils se plaignent de plus en plus.'},
   {direction:'pt-fr',prompt:'O teu tio tem perdido a memória pouco a pouco.',solution:'Ton oncle perd la mémoire peu à peu.'},
