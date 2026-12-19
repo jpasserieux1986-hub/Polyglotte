@@ -421,7 +421,7 @@ export const dutchSupplementaryLessons = [
   }
 ],sourceNotes:[],sourceRefs:{},notes:['La leçon 7 reprend les notions des six leçons précédentes. Les explications détaillées sur les voyelles brèves et longues, l’orthographe, l’assimilation des consonnes, les articles, les pronoms, les verbes réguliers, irréguliers et séparables sont conservées dans cette synthèse.']},
  {id:'nl-les-8',level:'A1',title:'Amoureuse',sourceTitle:'Verliefd',subtitle:'Parler des sentiments et deviner une nouvelle',dialogue:[
-  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !'],
+  ['Julia','Je mag drie keer raden!','ye makh drie keer raa-den','Tu as trois chances de deviner !','Tu peux trois fois deviner'],
   ['Thomas','Je bent verliefd.','ye bent ver-lieft','Tu es amoureuse.'],
   ['Julia','Precies, maar hoe weet jij dat nou?','pre-sies, maar hou veet yey dat naou','Exactement, mais enfin, comment peux-tu le savoir ?'],
   ['Thomas','Tja… en wie is de gelukkige?','tya… èn vie is de khe-luk-ki-khe','Eh… et qui est l’heureux élu ?'],
@@ -449,13 +449,13 @@ export const dutchSupplementaryLessons = [
   {direction:"fr-nl",prompt:"Madame, d’où venez-vous ? — Mevrouw, waar komt u ___?",solution:"Mevrouw, waar komt u vandaan?"}
 ],sourceNotes:[{"number":1,"text":"Dans l’adjectif verliefd, amoureux/-euse, on retrouve l’adjectif très courant lief, gentil(le), cher, chère, mignon(ne), de la phrase 5."},{"number":2,"text":"N’oubliez pas qu’en néerlandais, l’infinitif est placé à la fin de la phrase."},{"number":3,"text":"Le pronom personnel accentué jij, tu (toi), fait ressortir le pronom personnel et porte ici un accent de phrase. Rappelez-vous qu’on n’ajoute pas de terminaison -t aux verbes qui contiennent déjà un -t dans l’infinitif : weten, savoir → jij weet, tu sais."},{"number":4,"text":"L’adjectif gelukkig, heureux/-euse, est ici utilisé comme nom, précédé de l’article défini de, la, et suivi d’un -e final."},{"number":5,"text":"Vous trouvez la 3e personne du singulier du verbe heten, s’appeler, en enlevant la terminaison -en et en appliquant les règles d’orthographe : heet, s’appelle."}],sourceRefs:{"0":[1,2],"2":[3],"3":[4],"6":[5]},notes:['Le dialogue source présente une femme amoureuse ; l’adjectif verliefd s’accorde en français, mais reste identique en néerlandais.']},
  {id:'nl-les-9',level:'A1',title:'À la plage',sourceTitle:'Op het strand',subtitle:'Parler de la chaleur, de la soif et des affaires oubliées',dialogue:[
-  ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !'],
-  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?'],
-  ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait largement trente degrés.'],
-  ['Julia','Hebben jullie geen dorst?','heb-ben yu-lie khéén dorst','Vous n’avez pas soif ?'],
-  ['Thomas','Jawel, we hebben vreselijke dorst.','ya-vel, ve heb-ben vre-se-lik-ke dorst','Si, nous avons une soif terrible.'],
-  ['Julia','Waar is de koelbox met het water?','vaar is de koul-boks met et vaa-ter','Où est la glacière avec l’eau ?'],
-  ['Thomas','O jee, die staat nog thuis.','o yé, die staat nokh theuys','Oh mince, elle est encore à la maison.']
+  ['Thomas','Wat een hitte!','vat eun hit-te','Quelle chaleur !','Que une'],
+  ['Julia','Nou zeg, warm is het hè?','naou zèkh, varm is et hè','Comme tu dis, il fait chaud, hein ?','Tiers dis ; chaud est il'],
+  ['Thomas','Het is zeker dertig graden.','et is zee-ker der-tikh khraa-den','Il fait largement trente degrés.','il est sûrement'],
+  ['Julia','Hebben jullie geen dorst?','heb-ben yu-lie khéén dorst','Vous n’avez pas soif ?','avez-vous pas soif'],
+  ['Thomas','Jawel, we hebben vreselijke dorst.','ya-vel, ve heb-ben vre-se-lik-ke dorst','Si, nous avons une soif terrible.','soif terrible'],
+  ['Julia','Waar is de koelbox met het water?','vaar is de koul-boks met et vaa-ter','Où est la glacière avec l’eau ?','glace-boîte'],
+  ['Thomas','O jee, die staat nog thuis.','o yé, die staat nokh theuys','Oh mince, elle est encore à la maison.','elle est toujours encore à la maison']
  ],grammar:[
   ['L’exclamation avec wat een','Wat een hitte!','Wat een + nom exprime une exclamation : « quelle… ! ».'],
   ['La négation avec geen','Hebben jullie geen dorst?','Geen est utilisé devant un nom indéfini. La réponse affirmative à une question négative peut commencer par jawel.'],
