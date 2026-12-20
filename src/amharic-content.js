@@ -1,3 +1,4 @@
+import unit7 from './amharic/unit7.js';
 import unit6 from './amharic/unit6.js';
 import unit5 from './amharic/unit5.js';
 import unit4 from './amharic/unit4.js';
@@ -5347,4 +5348,4 @@ const baseAmharicLessons = [
   }
 ];
 
-export const amharicLessons = [...baseAmharicLessons, unit4, unit5, unit6];
+export const amharicLessons = [...baseAmharicLessons, unit4, unit5, unit6, unit7];
