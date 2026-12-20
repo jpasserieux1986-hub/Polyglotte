@@ -1,7 +1,7 @@
 import Georgian from './Georgian.jsx'
 import Amharic from './Amharic.jsx'
 import Albanian from './Albanian.jsx'
-import {albanianLessons} from './albanian-content.js'
+import {albanianLessons as albanianMethodLessons} from './albanian-content.js'
 import EgyptianGrammar from './EgyptianGrammar.jsx'
 import {amharicLessons} from './amharic-content.js'
 import {Reference,LessonNote} from './Reference.jsx'
@@ -92,7 +92,7 @@ const languages = [...baseLanguages, {id:'turkish',name:'Turc',levels:['A0'],nat
 const allSupplementaryLessons = [...supplementaryLessons, ...dutchSupplementaryLessons, ...germanSupplementaryLessons, ...greekSupplementaryLessons, ...portugueseSupplementaryLessons, ...armenianSupplementaryLessons, ...turkishSupplementaryLessons,...russianSupplementaryLessons];
 import {prepareReview} from './reviews.js';
 import {PortugueseBook,BookReader,includeBooks} from './BookReader.jsx';
-const getRawSupplementaryLessons = (languageId) => languageId === 'albanian' ? albanianLessons : languageId === 'amharic' ? amharicLessons : languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : languageId === 'russian' ? russianSupplementaryLessons : [];
+const getRawSupplementaryLessons = (languageId) => languageId === 'albanian' ? albanianMethodLessons : languageId === 'amharic' ? amharicLessons : languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : languageId === 'russian' ? russianSupplementaryLessons : [];
 const getSupplementaryLessons = (languageId) => {
  const result=[];
  for(const item of includeBooks(languageId,getRawSupplementaryLessons(languageId))){
@@ -228,7 +228,7 @@ export default function App(){
  },[verbSearch]);
  const totalLevels=languages.reduce((n,l)=>n+l.levels.length,0);
  const resetExercises=()=>{setAnswers(['','','','']);setSubmitted(false)};
- function changeLanguage(id){const next=languages.find(x=>x.id===id);setLanguageId(id);setLevel(next.levels[0]);setLesson(1);setTool('course');setShowSupplementary(['turkish','amharic','albanian'].includes(id));if(id==='turkish')setSupplementaryId(turkishSupplementaryLessons[0].id);if(id==='amharic')setSupplementaryId(amharicLessons[0].id);if(id==='albanian')setSupplementaryId(albanianLessons[0].id);setSupplementaryTab('dialogue');setMobileOpen(false);setTab('dialogue');resetExercises()}
+ function changeLanguage(id){const next=languages.find(x=>x.id===id);setLanguageId(id);setLevel(next.levels[0]);setLesson(1);setTool('course');setShowSupplementary(['turkish','amharic','albanian'].includes(id));if(id==='turkish')setSupplementaryId(turkishSupplementaryLessons[0].id);if(id==='amharic')setSupplementaryId(amharicLessons[0].id);if(id==='albanian')setSupplementaryId(albanianMethodLessons[0].id);setSupplementaryTab('dialogue');setMobileOpen(false);setTab('dialogue');resetExercises()}
  function changeLevel(nextLevel){setLevel(nextLevel);setLesson(1);setShowSupplementary(false);setTab('dialogue');setSupplementaryTab('dialogue');resetExercises()}
  function updateAnswer(index,value){setAnswers(prev=>prev.map((answer,i)=>i===index?value:answer))}
  const score=content?content.exercises.reduce((total,exercise,index)=>total+(exercise.accepted.some(answer=>normalize(answer)===normalize(answers[index]))?1:0),0):0;
