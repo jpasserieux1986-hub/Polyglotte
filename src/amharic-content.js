@@ -1,4 +1,5 @@
-export const amharicLessons = [
+import unit4 from './amharic/unit4.js';
+const baseAmharicLessons = [
   {
     "id": "am-les-1",
     "level": "A0",
@@ -5343,3 +5344,5 @@ export const amharicLessons = [
     ]
   }
 ];
+
+export const amharicLessons = [...baseAmharicLessons, unit4];
