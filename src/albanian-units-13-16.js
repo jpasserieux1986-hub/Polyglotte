@@ -190,3 +190,407 @@ përtyp|mâcher`),rows:[[
 ]
 }))
 albanianUnits13to16[0].answerPages='286–287'
+albanianUnits13to16.push(unit(14,'p. 130–138','EDHE NE DO TË VINIM NË KINEMA','Nous serions venus au cinéma aussi',{
+reading:true,
+situations:[
+situation(`dënoj|punir
+dikush|quelqu’un
+dikë|quelqu’un (acc.)
+natyrisht|naturellement
+detyrë, -a, -a|devoir
+detyra shtëpie|devoirs à la maison`,`A|Mësuese a do ta dënoje dikë për një gjë që nuk e ka bërë?|Maîtresse, punirais-tu quelqu’un pour quelque chose qu’il n’a pas fait ?
+B|Natyrisht se jo.|Naturellement, non.
+A|Shumë mirë sepse sot nuk i kam bërë detyrat e shtëpisë.|Très bien, parce qu’aujourd’hui je n’ai pas fait mes devoirs.`),
+situation(`që të mos|afin de ne pas
+i bie|je le/la frappe
+gisht, -i, -a/ërinj|doigt
+çekan, -i, -ë|marteau`,`A|Do të jepja çdo gjë ta dija ç’duhet të bëj që të mos u bie gishtave me çekan.|Je donnerais n’importe quoi pour savoir comment éviter de me frapper les doigts avec le marteau.
+B|Është gjë e lehtë. Mbaje çekanin me të dyja duart.|C’est facile. Tiens le marteau des deux mains.`),
+situation(`lag|mouiller, tremper
+lagem|se mouiller, être trempé`,`A|Si kaluat dje në piknik?|Comment s’est passé votre pique-nique hier ?
+B|Do të kishim kaluar shumë më mirë po mos të binte shi.|Nous aurions passé un bien meilleur moment s’il n’avait pas plu.
+A|A ju lagu shiu shumë?|La pluie vous a-t-elle beaucoup mouillés ?
+B|Do të na lagte edhe më shumë po mos të vinte Petriti e të na merrte me veturë.|Elle nous aurait encore plus mouillés si Petrit n’était pas venu nous chercher en voiture.`),
+situation(`do të blija|j’achèterais
+ndihmoj|aider
+i/e varfër|pauvre
+ndërtoj|construire
+shtëpizë, -a, -a|petite maison`,`A|Çka do të bëje po të kishe para?|Que ferais-tu si tu avais de l’argent ?
+B|Do të blija një veturë të re.|J’achèterais une nouvelle voiture.
+A|Po ti?|Et toi ?
+C|Do të blija shumë libra.|J’achèterais beaucoup de livres.
+A|Po ti?|Et toi ?
+D|Do të udhëtoja nëpër botë.|Je voyagerais à travers le monde.
+A|Po ti?|Et toi ?
+E|Do t’u ndihmoja të varfërve.|J’aiderais les pauvres.
+A|Po ti?|Et toi ?
+F|Do ta ndërtoja një shtëpizë në bjeshkë.|Je construirais une petite maison dans les montagnes.`),
+situation(`adresë, -a, -a|adresse`,`A|Po të na kishte shkruar Nora para disa ditësh, sot do ta merrnim letrën.|Si Nora nous avait écrit il y a quelques jours, nous recevrions la lettre aujourd’hui.
+B|Do të na kishte shkruar por sigurisht nuk ka pasur kohë.|Elle nous aurait écrit mais elle n’a certainement pas eu le temps.
+A|Do t’i shkruanim ne por nuk ia dimë adresën.|Nous lui écririons, mais nous ne connaissons pas son adresse.`)
+],
+grammar:[
+tableGrammar('The Conditional Tenses — Present Conditional','Le conditionnel présent se forme avec do suivi du subjonctif imparfait. Il exprime une action qui se produirait si une condition était remplie. Exemple : Sikur të ishte më i talentuar, do të bëhej aktor i mirë. (S’il était plus talentueux, il deviendrait un bon acteur.)', ['Personne','Active (punoj)','Non-active (lahem)'],`1re sing.|do të punoja|do të lahesha
+2e sing.|do të punoje|do të laheshe
+3e sing.|do të punonte|do të lahej
+1re pl.|do të punonim|do të laheshim
+2e pl.|do të punonit|do të laheshit
+3e pl.|do të punonin|do të laheshin`),
+tableGrammar('The Past Conditional','Le conditionnel passé se forme avec le conditionnel présent de kam (verbe actif) ou jam (verbe non actif), suivi du participe. Il exprime une action qui aurait pu se produire si une condition avait été remplie. Exemple : Ta kisha marrë ombrellën me vete, nuk do të isha lagur. (Si j’avais emporté le parapluie, je n’aurais pas été trempé.)', ['Personne','Active (punoj)','Non-active (lahem)'],`1re sing.|do të kisha punuar|do të isha larë
+2e sing.|do të kishe punuar|do të ishe larë
+3e sing.|do të kishte punuar|do të ishte larë
+1re pl.|do të kishim punuar|do të ishim larë
+2e pl.|do të kishit punuar|do të ishit larë
+3e pl.|do të kishin punuar|do të ishin larë`),
+grammar('Conditional clauses — introductions','Les propositions suivies d’un conditionnel peuvent être introduites par (a) le subjonctif présent, (b) le subjonctif passé, éventuellement précédé de po ou sikur, ou (c) në vend tëndin (« à ta place »).',`Të jem si ti, nuk do të rrija këtu.|Si j’étais toi, je ne resterais pas ici.
+Po/Sikur të punoja çdo ditë kështu, do t’i kisha punët më mirë.|Si je travaillais ainsi chaque jour, je m’en sortirais mieux.
+Në vend tëndin unë do të veproja ndryshe.|À ta place, j’agirais autrement.`)
+],
+dialogue:{title:'EDHE NE DO TË VINIM NË KINEMA',frTitle:'Nous serions venus au cinéma aussi',lines:pairs(`|Riçardi, Beti, Meri dhe Agroni sonte ishin në kinema. Ata shikuan filmin «Uka i Bjeshkëve të Nemuna». Filmi u pëlqeu shumë e sidomos pamja madhështore e bjeshkëve. Pasi mbaroi filmi, ata u nisën drejt hotelit. Rrugës po bisedonin për jetën në bjeshkë. Meri tha se po të kishte pasur mundësi ajo do të kishte jetuar gjithnjë në bjeshkë. Agroni i tha se jeta në bjeshkë është shumë e mirë por shtoi se ka edhe vështirësi. Ai e pyeti Merin nëse do të jetonte në bjeshkë gjatë dimrit kur ka shumë borë dhe bën shumë ftohtë; kur disa pjesë mbeten me javë të izoluara tërësisht. Meri mendoi pak dhe, kur e kujtoi të ftohtët, tha se dimrit nuk do të jetonte në bjeshkë…|Ce soir, Richard, Betty, Mary et Agron étaient au cinéma. Ils ont regardé le film « Uka des montagnes Maudites ». Le film leur a beaucoup plu, notamment les paysages grandioses des montagnes. À la fin du film, ils sont partis en direction de l’hôtel. En chemin, ils discutaient de la vie à la montagne. Mary a dit que, si elle en avait eu la possibilité, elle aurait toujours vécu à la montagne. Agron lui a dit que la vie à la montagne était très agréable, mais a ajouté qu’elle présentait aussi des difficultés. Il a demandé à Mary si elle y vivrait pendant l’hiver, quand il y a beaucoup de neige et qu’il fait très froid, quand certaines régions restent complètement isolées pendant des semaines. Mary a réfléchi un peu et, en repensant au froid, a dit qu’en hiver, elle ne vivrait pas à la montagne…
+|Para se të arrinin në hotel, i takuan Markun e Petritin.|Avant d’arriver à l’hôtel, ils ont rencontré Mark et Petrit.
+Marku|Ku ishit?|Où étiez-vous ?
+Riçardi|Në kinema.|Au cinéma.
+Marku|Pse s’na treguat? Ndoshta do të kishim ardhur edhe ne. Ndoshta do të kishin ardhur edhe të tjerët.|Pourquoi ne nous l’avez-vous pas dit ? Peut-être que nous serions venus aussi. Peut-être que les autres seraient aussi venus.
+Beti|S’e kishim ndërmend të shkonim as ne. Rastësisht u takuam me Agronin. Ai na tha se ndoshta filmi do të ishte interesant për ne dhe na propozoi ta shikonim. Ta dinim se po shkonim në kinema, do t’u tregonim të gjithëve.|Nous non plus, nous n’avions pas prévu d’y aller. Nous avons rencontré Agron par hasard. Il nous a dit que le film serait peut-être intéressant pour nous et nous a proposé de le regarder. Si nous avions su que nous allions au cinéma, nous l’aurions dit à tout le monde.
+Meri|Po bisedonim për Bjeshkët e Nemuna ku ishte xhiruar filmi. Ishin vërtet bjeshkë të bukura.|Nous discutions des montagnes Maudites, où le film avait été tourné. C’étaient vraiment de belles montagnes.
+Marku|Edhe unë e Petriti po bisedonim për bjeshkët, por jo për Bjeshkët e Nemuna. Po bisedonim për Brezovicën. Petriti thotë se do të ishte mirë të shkonim në Brezovicë një ditë të gjithë bashkë.|Petrit et moi discutions aussi des montagnes, mais pas des montagnes Maudites. Nous parlions de Brezovica. Petrit dit que ce serait bien que nous allions un jour tous ensemble à Brezovica.
+Meri|Do të ishte mirë të shkojmë të shtunën herët në mëngjes dhe të rrimë deri të dielën në mbrëmje. Kështu do të kishim mundësi të kënaqeshim pak më shumë atje. Unë i dua bjeshkët shumë, sidomos në verë kur nuk është ftohtë.|Ce serait bien d’y aller samedi tôt le matin et d’y rester jusqu’à dimanche soir. Ainsi, nous pourrions en profiter un peu plus là-bas. J’aime beaucoup la montagne, surtout en été quand il ne fait pas froid.
+Marku|Do të shohim pasi të bisedojmë edhe me të tjerët.|Nous verrons après en avoir parlé aussi avec les autres.`),
+vocabulary:pairs(`Bjeshkët e Nemuna|les montagnes Maudites
+sidomos|surtout
+madhështor-e|grandiose, magnifique
+mundësi, -a, -|possibilité
+vështirësi|difficulté
+i/e izoluar|isolé
+tërësisht|complètement
+kujtoj|se souvenir
+të ftohtit|le froid
+as|non plus
+propozoj|proposer
+xhiroj|tourner (un film)
+kënaqem|prendre plaisir, s’amuser`)},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Kush ishte në kinema?|Riçardi, Beti, Meri dhe Agroni ishin në kinema.
+Ç’film shikuan?|Shikuan filmin «Uka i Bjeshkëve të Nemuna».
+A u pëlqeu filmi?|U pëlqeu shumë.
+Çka u pëlqeu veçanërisht?|Veçanërisht u pëlqeu pamja madhështore e bjeshkëve.
+Çka tha Meri për bjeshkët?|Ajo tha se do të kishte jetuar gjithnjë në bjeshkë.
+A do të jetonte ajo në bjeshkë edhe gjatë dimrit?|Gjatë dimrit nuk do të jetonte në bjeshkë.
+Pse?|Sepse ka shumë borë dhe bën ftohtë.
+Me kë u takuan duke shkuar në hotel?|U takuan me Markun e Petritin.
+Për çka po bisedonin Marku e Petriti?|Ata po bisedonin për Brezovicën.
+Çka tha Meri?|Tha se do të ishte mirë të shkonin në Brezovicë të shtunën.`),
+{title:'2. Complete the following sentences with the Present Conditional of the verbs in brackets',example:'Të kisha kohë … prindërit. (vizitoj) → Të kisha kohë do t’i vizitoja prindërit.',rows:[
+['Ta dija se do të vije, … edhe ty. (ftoj)','Ta dija se do të vije, do të të ftoja edhe ty.'],
+['Sikur të kisha kohë, … të mësoj spanjisht. (filloj)','Sikur të kisha kohë, do të filloja të mësoj spanjisht.'],
+['Po të flisja mirë shqip, … nëpër fshatra. (shkoj)','Po të flisja mirë shqip, do të shkoja nëpër fshatra.'],
+['Po të kishte mjaft (assez) para, … në skijim çdo vit. (shkoj)','Po të kishte mjaft para, do të shkonte në skijim çdo vit.'],
+['Po të kishim fotoaparat (appareil photo), … ca fotografi të bukura këtu. (bëj)','Po të kishim fotoaparat, do të bënim ca fotografi të bukura këtu.\nLe corrigé imprime « do të bëja » ; ici la forme correspond au sujet pluriel kishim.'],
+['Po të kishim ngrënë darkë, … nga një gotë. (pi)','Po të kishim ngrënë darkë, do ta pinim nga një gotë.'],
+['Po të mos më duhej të punoja, … në shtrat. (rri)','Po të mos më duhej të punoja, do të rrija në shtrat.'],
+['Po të mos kisha nevojë për para, nuk … fare. (punoj)','Po të mos kisha nevojë për para, nuk do të punoja fare.'],
+['Të ishe më i sjellshëm, gjithkush … (dua)','Të ishe më i sjellshëm, gjithkush do të të donte.'],
+['Të ishim më të gjatë, … basketboll. (luaj)','Të ishim më të gjatë, do të luanim basketboll.']
+]},
+{title:'3. Match the two halves of the following sayings',choices:pairs(`a|… do të udhëtoja me diellin.
+b|… do t’i ushqeja lulet.
+c|… do ta vizitoja çdo lule.
+d|… do t’i thumboja përtacët.
+e|… do ta ngrohja çdo zemër.
+f|… do ta praroja gjithë botën.
+g|… do të flija me qengjin.
+h|… do të këndoja çdo mëngjes.
+i|… do të gjarpëroja nëpër fushë.
+j|… do të vallëzoja me hënën.
+k|… s’do ta haja Kësulkuqen.
+l|… s’do ta përdorja helmin.`),vocabulary:pairs(`flutur, -a, -a|papillon
+luan, -i, -ë|lion
+bletë, -a, -|abeille
+gjarpër, -i, -inj|serpent
+fushë, -a, -a|champ
+yll, -i, yje|étoile
+ujk, -u, ujq|loup
+agim, -i, -e|aube (fém. au pl.)
+ushqej|nourrir
+thumboj|piquer
+ngroh|réchauffer
+praroj|dorer
+qengj, -i, -a|agneau
+vallëzoj|danser
+hënë, -a|lune
+Kësulkuqe, -ja|Petit Chaperon rouge
+përdor|utiliser
+helm, -i, -e|poison (fém. au pl.)`),rows:pairs(`Po të isha flutur …|c. Po të isha flutur, do ta vizitoja çdo lule.
+Po të isha luan …|g. Po të isha luan, do të flija me qengjin.
+Po të isha bletë …|d. Po të isha bletë, do t’i thumboja përtacët.
+Po të isha gjarpër …|l. Po të isha gjarpër, s’do ta përdorja helmin.
+Po të isha lule …|a. Po të isha lule, do të udhëtoja me diellin.
+Po të isha zog …|h. Po të isha zog, do të këndoja çdo mëngjes.
+Po të isha lumë …|i. Po të isha lumë, do të gjarpëroja nëpër fushë.
+Po të isha fushë …|b. Po të isha fushë, do t’i ushqeja lulet.
+Po të isha yll …|j. Po të isha yll, do të vallëzoja me hënën.
+Po të isha diell …|e. Po të isha diell, do ta ngrohja çdo zemër.
+Po të isha ujk …|k. Po të isha ujk, s’do ta haja Kësulkuqen.
+Po të isha agim …|f. Po të isha agim, do ta praroja gjithë botën.`)},
+{title:'4. Reading comprehension',note:'Le manuel fournit le texte et son vocabulaire sans corrigé imprimé. Traduction française proposée pour vérifier la compréhension.',vocabulary:pairs(`befasi, -a, -|surprise
+përdorur (i/e)|d’occasion
+aspak|pas du tout
+testoj|tester
+motor, -i, -ë|moteur
+provoj|essayer, tester
+frena|freins
+ndryshkur (i/e)|rouillé
+pakënaqur (i/e)|mécontent
+mbyll|fermer
+xhamë, -i, -a|vitre, verre
+dyfishtë (i/e)|double
+duhej|devait
+ndërroj|changer
+nxemje, -a|chauffage
+qëndror, -e|central (graphie du manuel)
+parregulluar (i/e)|en désordre
+pasqyrë, -ja, -e|miroir
+dysheme, -ja, -|sol
+shtroj|poser, étendre
+qilim, -i, -a|tapis
+gëlqeros|peindre à la chaux
+garazh, -i, -e|garage (fém. au pl.)
+perde, -ja, -|rideau
+bodrum, -i, -e|cave (fém. au pl.)
+papastër (i/e)|sale
+orendi, -a, -|mobilier`),rows:[[
+'Denisi sot pati dy befasi për gruan e tij. Ai kishte blerë një veturë të përdorur dhe një shtëpi të vjetër. Denisi dhe gruaja e tij u nisën me veturë për ta parë shtëpinë. Së pari, vetura nuk i pëlqeu gruas së Denisit aspak. Kur e pyeti Denisi gruan se ç’është dashur të bënte, ajo tha:\n«Unë do ta kisha testuar veturën te ndonjë mekanik; do t’ia kisha shikuar motorin; do t’ia kisha provuar frenat; do ta kisha shikuar a është e ndryshkur…»\nKur arritën te shtëpia, gruaja e Denisit ishte edhe më e pakënaqur kur pa se dritaret nuk mbylleshin; nuk kishin xhama të dyfishtë, kurse disa duhej të ndërroheshin; nuk kishte nxemje qëndrore; kopshti ishte i parregulluar; në banjë nuk kishte pasqyrë; dyshemetë s’ishin të shtruara me qilima; muret s’ishin të gëlqerosura; nuk kishte garazh; perdet ishin të vjetra; bodrumi ishte i papastër, kurse orendi nuk kishte fare.\nDenisi tha se i kishte ditur të gjitha këto, por gjithashtu e kishte ditur edhe sa të holla kishte.',
+'Aujourd’hui Denis avait deux surprises pour sa femme. Il avait acheté une voiture d’occasion et une vieille maison. Denis et sa femme sont partis en voiture pour aller voir la maison. Tout d’abord, la voiture n’a pas du tout plu à la femme de Denis. Quand Denis a demandé à sa femme ce qu’il aurait dû faire, elle a répondu :\n« Moi, j’aurais fait contrôler la voiture par un mécanicien ; j’aurais examiné le moteur ; j’aurais testé les freins ; j’aurais vérifié si elle était rouillée… »\nArrivés à la maison, la femme de Denis était encore plus mécontente en voyant que les fenêtres ne fermaient pas ; elles n’avaient pas de double vitrage et certaines devaient être changées ; il n’y avait pas de chauffage central ; le jardin n’était pas entretenu ; il n’y avait pas de miroir dans la salle de bains ; les sols n’étaient pas recouverts de tapis ; les murs n’étaient pas blanchis à la chaux ; il n’y avait pas de garage ; les rideaux étaient vieux ; la cave était sale et il n’y avait aucun meuble.\nDenis a dit qu’il savait tout cela, mais qu’il savait aussi de combien d’argent il disposait.'
+]]},
+{title:'5. Translate the following passage into Albanian',vocabulary:pairs(`loto, -ja, -|loterie
+fitoj|gagner
+çmim, -i, -e, shpërblim|prix
+gjithmonë|toujours`),rows:[[
+'Mark et Petrit ont acheté quelques billets de loterie. Ils discutent maintenant de ce qu’ils feraient s’ils gagnaient le premier prix, qui est très important. Mark dit qu’ils devraient le dépenser en voyageant à travers le monde et en visitant tous les pays qu’ils ont toujours souhaité voir. Petrit dit qu’ils ne devraient pas non plus oublier (harroj as) leurs amis. Il ajoute qu’ils devraient peut-être visiter moins de pays, mais y aller ensemble avec leurs amis. Finalement, Mark dit qu’ils devraient peut-être attendre de voir s’ils ont gagné avant de dépenser tout l’argent !',
+'Marku e Petriti blenë disa bileta të lotos. Tash po bisedojnë se çka do të blinin po të fitonin shpërblimin e parë, që është shumë i madh. Marku thotë se duhet ta shpenzojnë duke udhëtuar nëpër botë, dhe t’i vizitojnë të gjitha vendet që gjithmonë kanë dëshiruar t’i shohin. Petriti thotë se nuk duhet t’i harrojnë as shokët e tyre. Ai shton se ndoshta do të duhej të vizitonin më pak vende, por të shkonin me shokët e tyre. Në fund Marku thotë se ndoshta do të duhej të prisnin e të shihnin nëse do të fitonin para se t’i shpenzonin të gjitha të hollat.'
+]]}
+]
+}))
+albanianUnits13to16[1].answerPages='287–288'
+albanianUnits13to16.push(unit(15,'p. 138–147','NË BJESHKË','À la montagne',{
+reading:true,situationHeading:'I/ SITUATIONS AND PROVERBS',
+situations:[
+situation(`merrem (me)|s’occuper de, pratiquer (litt. être pris par)
+në përgjithësi|en général
+skitar, -i, -ë|skieur
+ndër|parmi
+i rrezikshëm|dangereux`,`A|A merresh me sport, Petrit?|Fais-tu du sport, Petrit ?
+B|Merrem nga pak. Sporti, në përgjithësi, më pëlqen shumë.|Un peu. Le sport, en général, me plaît beaucoup.
+A|A të pëlqen skijimi?|Aimes-tu le ski ?
+B|Më pëlqen, por nuk jam skitar i mirë. Agroni është skitari më i mirë ndër ne.|J’aime bien, mais je ne suis pas un bon skieur. Agron est le meilleur skieur parmi nous.
+A|Cili është sporti më i mirë për ty?|Quel est le meilleur sport pour toi ?
+B|Më i miri sport për mua është futbolli, ndërsa më i keqi boksi.|Pour moi, le meilleur sport est le football et le pire, la boxe.
+A|Disa sporte janë bukur të rrezikshme. Edhe skijimi është i rrezikshëm.|Certains sports sont assez dangereux. Le ski est dangereux lui aussi.
+B|Po, kur isha i vogël e theva këmbën në skijim.|Oui, quand j’étais petit, je me suis cassé la jambe en skiant.`),
+situation(`sa më… aq më…|plus… plus…
+i ëmbël|doux, sucré`,`A|Sot dita është edhe më e bukur se kur ishim në Deçan.|Aujourd’hui la journée est encore plus belle que lorsque nous étions à Deçan.
+B|Po. Tash edhe kemi kohë të kënaqemi më shumë.|Oui. Maintenant nous avons aussi le temps de nous amuser davantage.
+A|Por edhe do të lodhemi më shumë.|Mais nous nous fatiguerons aussi davantage.
+B|Sa më e lodhur të jesh, aq më i këndshëm është pushimi.|Plus tu es fatiguée, plus le repos est agréable.
+A|Edhe gjumi është më i ëmbël kur lodhesh, sidomos në bjeshkë.|Le sommeil aussi est plus doux quand on se fatigue, surtout à la montagne.`),
+situation(`meritoj|mériter
+notë, -a, -a|note
+hartim, -i, -e|rédaction, composition
+i ulët|bas`,`A|Nuk mendoj se e kam merituar notën një në këtë hartim.|Je ne pense pas avoir mérité la note de un à cette rédaction.
+B|As unë nuk mendoj se e ke merituar notën një, por kjo është nota më e ulët.|Moi non plus, je ne pense pas que tu aies mérité un, mais c’est la note la plus basse.`),
+situation(`vuaj|souffrir
+amnezi, -a|amnésie
+që sa kohë|depuis combien de temps (litt. depuis combien de temps)`,`A|Doktor, unë vuaj nga amnezia.|Docteur, je souffre d’amnésie.
+B|Që sa kohë?|Depuis combien de temps ?
+A|Që sa kohë çka?!|Depuis combien de temps quoi ?!`),
+situation(`dinar, -i, -ë|dinar
+xhep, -i, -a|poche
+pantallona|pantalon`,`A|Luli, po t’i gjeje tre dinarë në xhepin e majtë dhe dy në xhepin e djathtë, ç’do të kishe?|Luli, si tu trouvais trois dinars dans la poche gauche et deux dans la poche droite, qu’aurais-tu ?
+B|Sigurisht pantallonat e dikujt tjetër.|Sûrement le pantalon de quelqu’un d’autre.`),
+{label:'Proverbs',vocabulary:pairs(`as… as|ni… ni
+budalla, -i, -enj|idiot
+rrëzoj|abattre
+degë, -a, -ë|branche
+vet|propre
+kruaj|gratter`),lines:pairs(`|As ti s’je më i mençur, as unë s’jam më budalla.|(Litt. Ni tu n’es plus intelligent, ni je ne suis plus idiot.)
+|Lisin e madh e rrëzojnë degët e veta.|Un grand chêne est abattu par ses propres branches.
+|Çdo i mençur i ka borxh budallait.|Toute personne intelligente a une dette envers un idiot.
+|Si dora jote s’të kruan e askujt.|La main de personne ne te gratte aussi bien que la tienne.`)}
+],
+grammar:[
+grammar('Comparison of Adjectives — Positive','Le positif est la forme neutre, sans marque particulière de degré.',`shtëpia e vogël|la petite maison
+Nora është e lodhur|Nora est fatiguée
+bjeshkët e larta|les hautes montagnes`),
+grammar('Comparative','Le comparatif se marque en général par më, placé devant l’adjectif. Le second terme de comparaison est introduit par se, sesa ou nga. Pour exprimer « moins… que », on emploie më pak.',`Sot dita ishte më e mirë se dje.|Aujourd’hui la journée était meilleure qu’hier.
+Beti është më e bukur sesa e zgjuar.|Betty est plus belle qu’intelligente.
+Ai është më i shpejt nga unë.|Il est plus rapide que moi.
+Sot Nora ishte më pak e lodhur se ditëve të tjera.|Aujourd’hui Nora était moins fatiguée que les autres jours.
+Ajo është më pak zemërmirë nga e motra.|Elle est moins bienveillante que sa sœur.
+Ai është më pak dinak sesa i rrezikshëm.|Il est moins rusé que dangereux.`),
+grammar('Superlative','Au superlatif, le nom qualifié est à la forme définie, ce qui le distingue du comparatif. Si l’adjectif précède le nom, ce dernier reste invariable tandis que l’adjectif reçoit les désinences normalement portées par le nom.',`Ajo ishte dita më e lumtur e jetës sime.|C’était le jour le plus heureux de ma vie.
+Ajo ishte më e lumtura ditë e jetës sime.|C’était le jour le plus heureux de ma vie.
+Atje e kalova më të mirën pjesë të jetës sime.|C’est là que j’ai passé la meilleure partie de ma vie.
+Ai është më i gjati ndër shokët e tij.|Il est le plus grand parmi ses amis.
+Ajo është më e shpejta në klasë.|Elle est la plus rapide de la classe.
+Ai është më i vjetri në fshat.|Il est le plus âgé du village.
+Kjo është ndërtesa më e lartë në qytet.|C’est le bâtiment le plus haut de la ville.
+Ajo është më e bukura nga të gjithat.|Elle est la plus belle de toutes.
+Marku është më i zgjuari prej nesh.|Mark est le plus intelligent d’entre nous.
+Ai është njëri ndër shkrimtarët më të mëdhenj.|Il est l’un des plus grands écrivains.
+Këto do të jenë kujtime nga më të bukurat.|Ce seront des souvenirs parmi les plus beaux.`),
+grammar('Equating two things','Pour exprimer l’égalité (« aussi… que »), employer (po) aq… sa/si (edhe), sa… aq (edhe), ou (sa)… sa.',`Nora është sa e bukur aq edhe e sjellshme.|Nora est aussi belle que polie.
+Ata janë aq të këqij sa edhe të rrezikshëm.|Ils sont aussi mauvais que dangereux.
+Ai është sa i mirë aq i zgjuar.|Il est aussi bon qu’intelligent.
+Ai është sa i gjerë sa i gjatë.|Il est aussi large que grand.
+Kurrë s’kam qenë e kënaqur sa atë ditë.|Je n’ai jamais été aussi satisfaite que ce jour-là.
+Ai ishte trim si zana.|Il était aussi courageux qu’une fée. (Très courageux, en albanais.)
+Si mund të jesh kaq i keq?|Comment peux-tu être si méchant ? (kaq i keq = à ce point méchant)
+Si mund të ishte aq i qëndrueshëm?|Comment pouvait-il être si ferme ?`),
+grammar('Sa më… aq më… / gjithnjë e më…','Sa më… aq më… exprime une progression proportionnelle (« plus… plus… »). Gjithnjë e më… exprime l’idée de « de plus en plus ».',`Vera është sa më e vjetër aq më e mirë.|Plus le vin est vieux, meilleur il est.
+Ai është gjithnjë e më i suksesshëm.|Il a de plus en plus de succès.`)
+],
+dialogue:{title:'NË BJESHKË',frTitle:'À la montagne',lines:pairs(`|Meri ka shpirt romantik. Ajo gjithashtu është adhuruesja më e madhe e natyrës ndër të gjithë studentët anglezë. Gjatë gjithë ditës dje u kënaq me bukuritë që ofrojnë Bjeshkët e Sharit. Në mbrëmje ra herët në gjumë me qëllim që të ngrihej herët të nesërmen.|Meri a une âme romantique. Elle est aussi la plus grande admiratrice de la nature parmi tous les étudiants anglais. Toute la journée d’hier, elle a profité des beautés qu’offrent les montagnes du Šar. Le soir, elle s’est couchée tôt afin de se lever tôt le lendemain.
+|Agimi sapo ka zënë të zbardhë. Mizëria e yjeve ka zënë të venitet. Vetëm ylli i mëngjesit ende shndrit në qiell. Nga lindja kanë zënë të shihen rrezet e para që thyhen në kreshtat e thepisura të bjeshkëve dhe bien në majën e lartë në anën tjetër duke i dhënë ngjyrë ari. Vesa e bardhë argjend sikur edhe ajo zgjohet nga gjumi dhe pret të derdhen mbi të rrezet e diellit para se të tërhiqet për gjithë ditën.|L’aube commence à peine à poindre. La multitude des étoiles commence à s’estomper. Seule l’étoile du matin brille encore dans le ciel. À l’est apparaissent les premiers rayons, qui se brisent sur les crêtes escarpées des montagnes et tombent sur le haut sommet de l’autre côté, lui donnant une couleur dorée. La rosée d’un blanc argenté semble, elle aussi, s’éveiller de son sommeil et attend que les rayons du soleil se déversent sur elle avant de se retirer pour toute la journée.
+|Është pothuaj qetësi absolute. Vetëm aty-këtu në largësi dëgjohet ndonjë e lehur e rrallë qensh. Këtyre të lehurave herë-herë u bashkohet edhe kënga e zogjve. Dielli nxjerr një sy aty ku priten dy faqe mali dhe e tregon fuqinë e vet mbi errësirën. Natyra merr ngjyrat e veta.|Le calme est presque absolu. Seuls quelques rares aboiements de chiens se font entendre çà et là au loin. Parfois, le chant des oiseaux se joint à ces aboiements. Le soleil montre un œil là où se rejoignent deux versants de montagne et manifeste sa puissance sur l’obscurité. La nature reprend ses couleurs.
+|Kur u ngrit dielli mbi kurorën e pishave shtathedhura, që dukeshin edhe më madhështore me hijet e tyre të zgjatura, e gjeti Merin ulur mbi një shkëmb duke e vështruar këtë bukuri që magjeps.|Lorsque le soleil s’éleva au-dessus de la cime des pins élancés, qui semblaient plus majestueux encore avec leurs ombres allongées, il trouva Meri assise sur un rocher, contemplant cette beauté envoûtante.`),vocabulary:pairs(`shpirt, -i, -ra|âme
+romantik-e|romantique
+gjithashtu|aussi
+adhurues, -i, -|admirateur (masc.)
+adhuruese, -ja, -|admiratrice (fém.)
+natyrë, -a|nature
+bukuri, -a|beauté
+ofroj|offrir
+me qëllim që|afin de
+ngrihem|se lever, se mettre debout
+të nesërmen|le lendemain
+mizëri, -a|multitude, essaim
+venitem|s’estomper
+shndrit|scintiller, briller
+qiell, -i, qiej|ciel
+lindje, -a, -|est, lever du soleil, naissance
+zë + Subjunctive|commencer à…
+rreze, rrezja, -|rayon
+kreshtë, -a, -a|crête
+i/e thepisur|escarpé
+majë, -a, -|sommet
+anë, -a, -|côté
+ngjyrë, -a, -a|couleur
+ar, -i|or
+vesë, -a|rosée
+argjend, -i|argent
+derdh|verser
+tërhiqem|se retirer
+qetësi, -a|calme, tranquillité
+absolut-e|absolu
+aty-këtu|çà et là
+largësi, -a, -|distance
+e lehur, -a|aboiement
+rrallë|rare
+herë-herë|de temps à autre
+bashkohem|se joindre, accompagner
+këngë, -a, -|chant
+nxjerr|sortir
+sy, -ri, -|œil
+pritem|se croiser ; se couper
+faqe, -ja, -|face ; joue
+faqe mali|versant de montagne
+fuqi, -a|force, puissance
+errësirë, -a|obscurité
+kurorë, -a, -a|couronne, cime
+shtathedhur|mince, élancé (lire shtat-hedhur)
+i/e zgjatur|allongé
+shkëmb, -i, -inj|rocher
+vështroj|observer
+magjeps|enchanter`)},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Ç’shpirt ka Meri?|Meri ka shpirt romantik.
+A është ajo adhuruese e natyrës?|Po, ajo është adhuruese e madhe e natyrës.
+Me çka u kënaq dje gjatë gjithë ditës?|Me bukuritë që ofrojnë Bjeshkët e Sharit.
+Ç’bëri në mbrëmje?|Ra herët në gjumë.
+Pse ra herët në gjumë?|Që të ngrihej herët të nesërmen.
+Kur u ngrit të nesërmen?|U ngrit kur kishte zënë të zbardhte agimi.
+Ç’po ndodhte me mizërinë e yjeve?|Mizëria e yjeve kishte zënë të venitej.
+Cili yll shndriste ende?|Vetëm ylli i mëngjesit shndriste ende.
+Çka zuri të shihej nga lindja?|Nga lindja zunë të shiheshin rrezet e para të diellit.
+Ku thyhen rrezet e para të diellit?|Thyhen në kreshtat e thepisura të bjeshkëve.
+Ku bien ato?|Ato bien në majën e lartë në anën tjetër.
+Ç’pret vesa e bardhë?|Pret të derdhen mbi të rrezet e diellit.
+Çka dëgjohet aty-këtu në largësi?|Dëgjohet ndonjë e lehur e rrallë qensh.
+Çka u bashkohet të lehurave të qenve?|U bashkohet kënga e zogjve.
+Ç’bën dielli tash?|Dielli nxjerr një sy ku priten dy faqe mali dhe e tregon fuqinë e vet mbi errësirën.
+Ku e gjeti Merin kur u ngrit dielli mbi kurorën e pishave?|Merin e gjeti ulur mbi një shkëmb.
+Çka po bënte Meri aty?|Po e vështronte bukurinë që magjeps.`),
+{title:'Translate the following questions and then answer them',note:'La méthode invite à deviner le sens des mots avant de consulter le vocabulaire. Il n’y a pas de corrigé officiel pour ces questions personnelles : traduction française et exemple de réponse proposés.',vocabulary:pairs(`perëndim, -i, -e|coucher du soleil
+muzg, -u, muzgje|crépuscule
+i/e kthjellët|clair
+i/e vranët|nuageux
+det, -i, -e|mer
+vërri, -a|plaine
+të nxehtët|chaleur
+bar, -i, -ëra|herbe
+përrua, përroi, përrenj|ruisseau`),rows:pairs(`Më shumë të pëlqen lindja e diellit apo perëndimi i diellit?|Préfères-tu le lever ou le coucher du soleil ? — Më pëlqen më shumë lindja e diellit. (Je préfère le lever du soleil.)
+Më shumë të pëlqen agimi apo muzgu?|Préfères-tu l’aube ou le crépuscule ? — Më pëlqen më shumë agimi. (Je préfère l’aube.)
+Më shumë të pëlqen drita apo errësira?|Préfères-tu la lumière ou l’obscurité ? — Më pëlqen më shumë drita. (Je préfère la lumière.)
+Më shumë të pëlqen dita apo nata?|Préfères-tu le jour ou la nuit ? — Më pëlqen më shumë dita. (Je préfère le jour.)
+Më shumë të pëlqen qielli i kthjellët apo i vranët?|Préfères-tu le ciel dégagé ou nuageux ? — Më pëlqen më shumë qielli i kthjellët. (Je préfère le ciel dégagé.)
+Më shumë të pëlqen ngjyra e bardhë apo e zezë?|Préfères-tu la couleur blanche ou noire ? — Më pëlqen më shumë ngjyra e bardhë. (Je préfère le blanc.)
+Më shumë e do detin apo liqenin?|Préfères-tu la mer ou le lac ? — E dua më shumë detin. (Je préfère la mer.)
+Më shumë e do hënën apo yjet?|Préfères-tu la lune ou les étoiles ? — I dua më shumë yjet. (Je préfère les étoiles.)
+Më shumë e do mëngjesin apo mbrëmjen?|Préfères-tu le matin ou le soir ? — E dua më shumë mëngjesin. (Je préfère le matin.)
+Më shumë e do bjeshkën apo vërrinë?|Préfères-tu la montagne ou la plaine ? — E dua më shumë bjeshkën. (Je préfère la montagne.)
+Më shumë e do shiun apo borën?|Préfères-tu la pluie ou la neige ? — E dua më shumë borën. (Je préfère la neige.)
+Më shumë e do dimrin apo verën?|Préfères-tu l’hiver ou l’été ? — E dua më shumë verën. (Je préfère l’été.)
+Më shumë e do vjeshtën apo pranverën?|Préfères-tu l’automne ou le printemps ? — E dua më shumë pranverën. (Je préfère le printemps.)
+Më shumë e do të ftohtët apo të nxehtët?|Préfères-tu le froid ou la chaleur ? — E dua më shumë të nxehtët. (Je préfère la chaleur.)
+Më shumë i do lulet apo barin?|Préfères-tu les fleurs ou l’herbe ? — I dua më shumë lulet. (Je préfère les fleurs.)
+Më shumë i do lumenjtë apo përrenjtë?|Préfères-tu les rivières ou les ruisseaux ? — I dua më shumë lumenjtë. (Je préfère les rivières.)
+Më shumë të pëlqen puna apo pushimi?|Préfères-tu le travail ou le repos ? — Më pëlqen më shumë pushimi. (Je préfère le repos.)
+Më shumë të pëlqen pushimi në bjeshkë apo në det?|Préfères-tu les vacances à la montagne ou à la mer ? — Më pëlqen më shumë pushimi në bjeshkë. (Je préfère les vacances à la montagne.)
+Më shumë të pëlqen vera e kuqe apo e bardhë?|Préfères-tu le vin rouge ou blanc ? — Më pëlqen më shumë vera e kuqe. (Je préfère le vin rouge.)
+Më shumë të pëlqejnë qytetet apo fshatrat?|Préfères-tu les villes ou les villages ? — Më pëlqejnë më shumë fshatrat. (Je préfère les villages.)`)},
+{title:'2. Make sentences equating the two adjectives',example:'Boksi është i dëmshëm (nuisible), i rrezikshëm. → Boksi është sa i dëmshëm aq edhe i rrezikshëm.',rows:pairs(`Nora është e lumtur dhe e lodhur.|Nora është sa e lumtur aq edhe e lodhur.
+Petriti është djalë i mirë dhe i sjellshëm.|Petriti është djalë sa i mirë aq edhe i sjellshëm.
+Skijimi është sport i mirë dhe i rrezikshëm.|Skijimi është sport sa i mirë aq edhe i rrezikshëm.
+Drita është punëtore (travailleuse) dhe e zgjuar.|Drita është sa punëtore aq edhe e zgjuar.
+Jeta është e ëmbël dhe e vështirë (difficile).|Jeta është sa e ëmbël aq edhe e vështirë.`)},
+{title:'3. Change the following sentences as in the example',example:'I shkrova letër shoqes më të mirë. → I shkrova letër më të mirës shoqe.',rows:pairs(`Ajo është vajza më e mirë.|Ajo është më e mira vajzë.
+E pashë vajzën më të mirë.|E pashë më të mirën vajzë.
+Kjo është shtëpia e vajzës më të mirë.|Kjo është shtëpia e më të mirës vajzë.
+Ia dhashë librin vajzës më të mirë.|Ia dhashë librin më të mirës vajzë.
+E mora një letër prej vajzës më të mirë.|E mora një letër prej më të mirës vajzë.
+Ato janë vajzat më të mira.|Ato janë më të mirat vajza.
+I pashë vajzat më të mira.|I pashë më të mirat vajza.
+Kjo është shtëpia e vajzave më të mira.|Kjo është shtëpia e më të mirave vajza.
+Ua dhashë librin vajzave më të mira.|Ua dhashë librin më të mirave vajza.
+E mora një letër prej vajzave më të mira.|E mora një letër prej më të mirave vajza.`)},
+{title:'4. Translate into French',note:'Consigne adaptée au français ; traduction proposée, le manuel ne donne pas de corrigé pour ce passage.',vocabulary:pairs(`prek|toucher
+i/e caktuar|déterminé(e)
+i/e vlefshme|précieux, précieux pour
+shekull, -i, shekuj|siècle
+përjetoj|vivre, connaître
+zhvillim, -i, -e|développement
+i bujshëm|fulgurant
+njëherit|en même temps
+krijoj|créer
+situatë, -a, -a|situation
+pasojë, -a, -|conséquence
+i paparapashëm|imprévisible
+reagoj|réagir
+shtrenjtë|cher
+e arritur|acquis, réalisation
+aksion, -i, -e|action
+ruajtje, -a|préservation
+interes, -i, -a|intérêt
+momental-e|momentané
+çrregullim, -i, -e|désordre, perturbation
+baraspeshim, -i, -e|équilibre
+gjallesë, -a, -a|être vivant
+përgjegjës-e|responsable
+prandaj|par conséquent
+largpamës-e|prévoyant`),rows:[[
+'Natyra është e bukur derisa nuk e prek dora e njeriut. Njeriu, shpesh duke pasur ndërmend ndonjë qëllim të caktuar, nuk mendon se me dorën e vet po dëmton diçka që është e vlefshme pikërisht për të. Shekulli në të cilin jetojmë ka përjetuar zhvillimin më të bujshëm në shumë fusha, por njëherit ky zhvillim ka krijuar një situatë për pasoja të paparapashme. Nëse nuk reagojmë shpejt, mund t’i paguajmë shtrenjtë të gjitha të arriturat. Aksioni për ruajtjen e natyrës është më i vlefshëm sesa interesi momental për njeriun. Çrregullimi i baraspeshimit natyror nuk e dëmton vetëm njeriun, por edhe gjallesat e tjera. Njeriu është përgjegjës për të gjitha, prandaj duhet ta përdor arsyen dhe të jetë më largpamës.',
+'La nature est belle tant que la main de l’homme n’y touche pas. L’homme, ayant souvent un objectif précis en tête, ne songe pas qu’il endommage de sa propre main quelque chose qui est précieux justement pour lui. Le siècle dans lequel nous vivons a connu un développement fulgurant dans de nombreux domaines, mais en même temps ce développement a créé une situation aux conséquences imprévisibles. Si nous ne réagissons pas rapidement, nous risquons de payer cher tous nos acquis. L’action pour la préservation de la nature est plus précieuse pour l’homme que son intérêt immédiat. La perturbation de l’équilibre naturel ne nuit pas seulement à l’homme, mais aussi aux autres êtres vivants. L’homme est responsable de tout cela : il doit donc faire usage de sa raison et se montrer plus prévoyant.'
+]]}
+]
+}))
+albanianUnits13to16[2].answerPages='288'

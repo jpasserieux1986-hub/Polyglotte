@@ -40,7 +40,7 @@ export default function Albanian({item,url}){
     {currentText.extra?.map((e,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
    </>}
    {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
-    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>}<div>{g.rows.map(([prompt,solution],j)=>{
+    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>} {g.choices?.length>0&&<PairTable rows={g.choices} url={url} headers={["Letter","Options"]} audio={false}/>}<div>{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
      return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere',whiteSpace:'pre-wrap'}}>{j+1}. <Marked text={prompt}/></label>
       <textarea id={'sq-answer-'+key} className="answer-input" rows={prompt.length>180?5:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>
