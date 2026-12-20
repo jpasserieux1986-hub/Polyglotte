@@ -1,0 +1,628 @@
+const pairs=s=>s.trim().split('\n').map(l=>l.split('|'))
+const situation=(v,d)=>({vocabulary:pairs(v),lines:pairs(d)})
+const exercise=(title,rows)=>({title,rows:pairs(rows)})
+const grammar=(title,text,rows)=>({title,text,rows:rows?pairs(rows):[]})
+const unit=(n,sourcePages,sourceTitle,frTitle,sections)=>{
+ const {dialogue,exercises,...rest}=sections
+ return {id:'sq-les-'+n,level:'A0',sourceLessonNumber:n,title:'Unit '+n+' · '+frTitle,sourceTitle,sourcePages,...rest,dialogueSection:dialogue,exerciseGroups:exercises,dialogue:dialogue.lines.map(([speaker,original,fr])=>({speaker,original,fr})),vocabulary:[...rest.situations.flatMap(s=>s.vocabulary),...dialogue.vocabulary,...(dialogue.extra||[]).flatMap(e=>e.rows)].map(([term,meaning])=>({term,meaning})),exercises:[]}
+}
+export const albanianLessons=[
+unit(1,'p. 12–18','NË PRISHTINË','À Pristina',{
+situations:[
+situation(`tungjatjeta|salut, bonjour
+unë|je, moi
+jam|je suis
+ti|tu, toi
+po ti?|et toi ?`,`A|Tungjatjeta! Unë jam Besniku. Po ti?|Bonjour ! Je suis Besnik. Et toi ?
+B|Unë jam Besa.|Je suis Besa.`),
+situation(`a|particule interrogative
+je|tu es
+po|oui
+ky|celui-ci (masc.)
+është|est
+kjo|celle-ci (fém.)
+student|étudiant
+studente|étudiante
+ai|il, celui-là
+ajo|elle, celle-là`,`A|A je ti Marku?|Es-tu Mark ?
+B|Po, unë jam Marku. Ky është Denisi. Denisi është student. Kjo është Nora. Nora është studente. Ai është Xhoni. Ajo është Beti.|Oui, je suis Mark. Voici Denis. Denis est étudiant. Voici Nora. Nora est étudiante. Là, c’est John. Là, c’est Betty.`),
+situation(`jo|non
+këta|ceux-ci (masc. pl.)
+po këta?|et ceux-ci ?
+nuk|ne… pas
+janë|sont
+me|avec
+ne|nous
+ata|ils, ceux-là
+ato|elles, celles-là
+ju|vous`,`A|A është ajo Alisa?|Est-ce Alice ?
+B|Jo, ajo nuk është Alisa.|Non, ce n’est pas Alice.
+A|Po këta?|Et ceux-ci ?
+B|Këta nuk janë me ne.|Ceux-ci ne sont pas avec nous.
+A|A janë ata me ju?|Sont-ils avec vous ?
+B|Jo, ata nuk janë me ne.|Non, ils ne sont pas avec nous.`),
+situation(`si|comment
+shumë|très, beaucoup
+mirë|bien`,`A|Si je?|Comment vas-tu ?
+B|Shumë mirë. Po ti?|Très bien. Et toi ?
+A|Mirë, falemnderit.|Bien, merci.`),
+situation(`e lodhur|fatiguée
+e|et
+pak|un peu
+të lodhura|fatiguées
+i lodhur|fatigué
+të lodhur|fatigués
+këto|celles-ci
+vajza|filles`,`A|A je e lodhur, Nora?|Es-tu fatiguée, Nora ?
+B|Pak. Beti e Meri janë të lodhura.|Un peu. Betty et Mary sont fatiguées.
+A|Po ti, Mark, a je i lodhur?|Et toi, Mark, es-tu fatigué ?
+C|Jo. Riçardi e Denisi janë të lodhur.|Non. Richard et Denis sont fatigués.
+A|A janë këto vajza me ju?|Ces filles sont-elles avec vous ?`),
+],
+grammar:[grammar('The Present Tense of the Verb “to be”','Au présent, le verbe jam (« être ») varie selon la personne. Les sujets masculins et féminins ont la même forme verbale.',`Unë jam|Je suis
+Ti je|Tu es
+Ai është|Il est
+Ajo është|Elle est
+Ne jemi|Nous sommes
+Ju jeni|Vous êtes
+Ata janë|Ils sont
+Ato janë|Elles sont`)],
+dialogue:{title:'NË PRISHTINË',frTitle:'À Pristina',lines:pairs(`Petriti|Mirëdita. Unë jam Petriti. Po ti?|Bonjour. Je suis Petrit. Et toi ?
+Marku|Unë jam Marku.|Je suis Mark.
+Petriti|Si je, Mark?|Comment vas-tu, Mark ?
+Marku|Mirë, falemnderit, po ti?|Bien, merci, et toi ?
+Petriti|Shumë mirë. … Vetëm je?|Très bien. … Es-tu seul ?
+Marku|Jo, jam me disa shokë e shoqe.|Non, je suis avec quelques amis et amies.
+Petriti|A jeni të gjithë nga Londra?|Êtes-vous tous de Londres ?
+Marku|Jo të gjithë. Disa jemi nga Londra, disa nga Oksfordi.|Pas tous. Certains d’entre nous viennent de Londres, d’autres d’Oxford.
+Petriti|Sa veta jeni?|Combien êtes-vous ?
+Marku|Shtatë. Ky është Xhoni. Xhoni është student nga Londra. Kjo është Nora. Nora është studente nga Oksfordi. Të gjithë jemi studentë.|Sept. Voici John. John est étudiant et vient de Londres. Voici Nora. Nora est étudiante et vient d’Oxford. Nous sommes tous étudiants.
+Petriti|Edhe unë jam student. Po ata, me ju janë?|Moi aussi je suis étudiant. Et eux, sont-ils avec vous ?
+Marku|Jo, ata nuk janë me ne.|Non, ils ne sont pas avec nous.
+Petriti|Ku janë të tjerët?|Où sont les autres ?
+Marku|Meri, Riçardi, Beti dhe Denisi janë në hotel. Janë shumë të lodhur.|Mary, Richard, Betty et Denis sont à l’hôtel. Ils sont très fatigués.
+Petriti|A nuk je i lodhur ti?|N’es-tu pas fatigué, toi ?
+Marku|Jo, nuk jam i lodhur.|Non, je ne suis pas fatigué.
+Petriti|Po ti, Nora, a je e lodhur?|Et toi, Nora, es-tu fatiguée ?
+Nora|Jam pakëz, por jo shumë.|Je le suis un peu, mais pas beaucoup.
+Marku|A është Prishtina qytet i madh, Petrit?|Pristina est-elle une grande ville, Petrit ?
+Petriti|Jo, Prishtina nuk është qytet i madh. Është qytet i vogël. Ja, kjo është rruga kryesore. Ai është Fakulteti Filozofik. Ajo është shkollë fillore.|Non, Pristina n’est pas une grande ville. C’est une petite ville. Voici la rue principale. Là, c’est la faculté de philosophie. Là-bas, c’est une école primaire.
+Nora|Bankë është kjo këtu?|Est-ce une banque, ici ?
+Petriti|Po, kjo këtu është bankë. Ai atje është teatër.|Oui, ici, c’est une banque. Là-bas, c’est un théâtre.`),
+vocabulary:pairs(`në Prishtinë|à Pristina
+mirëdita|bonjour, bon après-midi (litt. bonne journée)
+shumë mirë|très bien
+vetëm|seul
+disa|quelques
+shokë|amis
+shoqe|amies
+të gjithë|tous
+nga|de, depuis
+sa|combien
+veta|personnes
+shtatë|sept
+studentë|étudiants
+studente|étudiantes
+edhe|aussi, et
+edhe unë|moi aussi
+ku|où
+të tjerët|les autres
+dhe|et
+në|dans, à
+pakëz|un petit peu
+por|mais
+jo shumë|pas beaucoup
+qytet|ville
+i madh|grand
+i vogël|petit
+ja|voici
+rruga|la rue
+kryesore|principale
+Fakulteti Filozofik|faculté de philosophie
+shkollë|école
+fillore|primaire
+bankë|banque
+këtu|ici
+atje|là-bas
+teatër|théâtre
+mirëmëngjesi|bonjour (le matin)
+mirëmbrëma|bonsoir`)},
+exercises:[
+exercise('1. Answer the following questions on the dialogue',`Si është Marku?|Marku është mirë.
+Ku është Marku me disa shokë dhe shoqe?|Është në Prishtinë.
+A është Marku student?|Po, është student.
+Sa studentë nga Britania e Madhe (Grande-Bretagne) janë në Prishtinë?|Janë shtatë.
+A janë të gjithë nga Londra?|Jo, disa janë nga Londra, disa nga Oksfordi.
+A është Marku i lodhur?|Jo, nuk është i lodhur.
+A është Nora e lodhur?|Po, pakëz.
+A janë Riçardi e Denisi të lodhur?|Po, janë shumë të lodhur.
+A janë Meri e Beti të lodhura?|Po, janë të lodhura.
+Ku janë ato?|Janë në hotel.
+Po Riçardi e Denisi?|Edhe ata janë në hotel.
+A është Petriti student?|Po, është student.
+A është Prishtina qytet i madh?|Jo, është qytet i vogël.
+Po Londra?|Londra është qytet i madh.`),
+exercise('2. Fill in the blanks',`(a) Mirëdita, Brenda. Si je? — …, falemnderit. Vetëm je në Prishtinë? — Jo, jam me … shokë e shoqe. … janë të tjerët? Të tjerët … në hotel.|Mirë; disa; Ku; janë
+(b) …, Mark. … janë disa shokë e shoqe nga Britania e Madhe. … është Nora, … është Denisi, … është Meri, … është Riçardi. Sa … jeni? Jemi … veta. A jeni të gjithë … Londra? … jemi … Londra, … jemi … Oksfordi.|Mirëdita; Këta; Kjo; ky; kjo; ai; veta; pesë; nga; Disa; nga; disa; nga
+(c) Prishtina është … i vogël. Kjo është … kryesore. Kjo … është bankë. … atje është Fakulteti … . Ajo është … fillore.|qytet; rruga; këtu; Ai; Filozofik; shkollë
+(d) Disa studentë dhe studente nga Britania e Madhe … në Prishtinë. Marku … është … lodhur. Ai … (nég.) në hotel. Denisi e Riçardi … në hotel. Ata … . Marku e Nora janë me një shok … Prishtina. Nora nuk është shumë … . Ajo është … e lodhur. Meri e Beti janë të … . Ato … në hotel.|janë; nuk; i; nuk është; janë; janë të lodhur; nga; e lodhur; pak; lodhura; janë`),
+exercise('3. Translate the following sentences into Albanian',`Je suis … (votre prénom).|Unë jam …
+Je viens de Londres.|Unë jam nga Londra.
+Londres est une grande ville.|Londra është qytet i madh.
+Oxford n’est pas une grande ville, Oxford est une petite ville.|Oksfordi nuk është qytet i madh, Oksfordi është qytet i vogël.
+Nora vient d’Oxford.|Nora është nga Oksfordi.
+Mark vient de Londres.|Marku është nga Londra.
+Il est étudiant.|Ai është student.
+Richard et Denis sont aussi étudiants.|Riçardi e Denisi janë edhe studentë.
+Nora et Mary sont étudiantes.|Nora e Meri janë studente.
+Nora est fatiguée, Mary n’est pas fatiguée.|Nora është e lodhur, Meri nuk është e lodhur.
+Betty et Nora sont fatiguées.|Beti e Nora janë të lodhura.
+Mark n’est pas très fatigué.|Marku nuk është shumë i lodhur.
+Denis et Richard sont très fatigués.|Denisi e Riçardi janë shumë të lodhur.
+Petrit est avec quelques amis de Grande-Bretagne.|Petriti është me disa shokë nga Britania e Madhe.`),
+exercise('4. Make sentences using the demonstratives',`Exemple : Marku → Ky është Marku. Ai është Marku. — Student|Ky është student. Ai është student.
+Studentë|Këta janë studentë. Ata janë studentë.
+Studente|Këto janë studente. Ato janë studente.
+Hotel|Ky është hotel. Ai është hotel.
+Rruga kryesore|Kjo është rruga kryesore. Ajo është rruga kryesore.
+Bankë|Kjo është bankë. Ajo është bankë.
+Shkollë|Kjo është shkollë. Ajo është shkollë.`)
+]
+}),
+unit(2,'p. 18–24','TE PETRITI','Chez Petrit',{
+situations:[
+situation(`babai|le père
+yt|ton (nom masc. sing.)
+im|mon (nom masc. sing.)
+ç’|quoi
+mjek|médecin`,`A|A është ky babai yt?|Est-ce ton père ?
+B|Po, ky është babai im.|Oui, c’est mon père.
+A|Ç’është babai yt?|Que fait ton père ?
+B|Babai im është mjek.|Mon père est médecin.`),
+situation(`çanta|le sac
+jote|ta (nom fém. sing.)
+zotëri|monsieur
+ime|ma (nom fém. sing.)
+me nder qofsh|je t’en prie (litt. que tu sois honoré)`,`A|A është kjo çanta jote, zotëri?|Est-ce votre sac, monsieur ?
+B|Po, kjo është çanta ime. Falemnderit.|Oui, c’est mon sac. Merci.
+A|Me nder qofsh.|Je vous en prie.`),
+situation(`vëllai|le frère
+i Petritit|de Petrit (après un nom masc.)
+motra|la sœur
+e Petritit|de Petrit (après un nom fém.)
+i Zanës|de Zana (après un nom masc.)
+nëna|la mère
+e Zanës|de Zana (après un nom fém.)`,`|Ky është vëllai i Petritit.|Voici le frère de Petrit.
+|Kjo është motra e Petritit.|Voici la sœur de Petrit.
+|Ai është babai i Zanës.|C’est le père de Zana.
+|Ajo është nëna e Zanës.|C’est la mère de Zana.`),
+situation(`lapsi|le crayon
+i saj|son (à elle, nom masc.)
+i tij|son (à lui, nom masc.)
+fletorja|le cahier
+e tij|son (à lui, nom fém.)
+e saj|son (à elle, nom fém.)`,`A|A është ky lapsi i saj?|Est-ce son crayon (à elle) ?
+B|Jo, ky nuk është lapsi i saj. Ky është lapsi i tij.|Non, ce n’est pas son crayon à elle. C’est le sien à lui.
+A|A është kjo fletorja e tij?|Est-ce son cahier (à lui) ?
+B|Jo, kjo nuk është fletorja e tij. Kjo është fletorja e saj.|Non, ce n’est pas son cahier à lui. C’est le sien à elle.`)
+],
+grammar:[
+grammar('Possessives','Le lien i s’emploie lorsque l’objet possédé est masculin ; e lorsque l’objet est féminin. Les noms propres du possesseur prennent une terminaison de génitif (détaillée aux unités 4 et 6).',`shoku im / yt / i tij / i saj|mon / ton / son ami (à lui) / son ami (à elle)
+shoqja ime / jote / e tij / e saj|mon / ton / son amie (à lui) / son amie (à elle)
+babai i Agimit / i Markut / i Zanës|le père d’Agim / de Mark / de Zana
+nëna e Agimit / e Markut / e Zanës|la mère d’Agim / de Mark / de Zana`),
+grammar('Numbers to 100','De 11 à 19, le modèle est unité + mbë + dhjetë. De 21 à 29, njëzet e + unité.',`1 një|12 dymbëdhjetë
+2 dy|13 trembëdhjetë
+3 tre (m.) / tri (f.)|14 katërmbëdhjetë
+4 katër|15 pesëmbëdhjetë
+5 pesë|16 gjashtëmbëdhjetë
+6 gjashtë|17 shtatëmbëdhjetë
+7 shtatë|18 tetëmbëdhjetë
+8 tetë|19 nëntëmbëdhjetë
+9 nëntë|20 njëzet
+10 dhjetë|21 njëzet e një
+11 njëmbëdhjetë|22 njëzet e dy
+23 njëzet e tre/tri|30 tridhjetë
+40 dyzet|50 pesëdhjetë
+60 gjashtëdhjetë|70 shtatëdhjetë
+80 tetëdhjetë|90 nëntëdhjetë
+100 njëqind|cent`),
+grammar('Definite and Indefinite Forms of Nouns','L’article défini est suffixé : -i ou -u pour les masculins, -(j)a pour les féminins. Les noms propres possèdent eux aussi une forme définie. On observe parfois une modification du radical : bankë + a → banka ; shoqe + a → shoqja ; motër + a → motra.',`qytet → qyteti|une ville → la ville
+shok → shoku|un ami → l’ami
+fakultet → fakulteti|une faculté → la faculté
+baba → babai|un père → le père
+vëlla → vëllai|un frère → le frère
+laps → lapsi|un crayon → le crayon
+bankë → banka|une banque → la banque
+shoqe → shoqja|une amie → l’amie
+rrugë → rruga|une rue → la rue
+shkollë → shkolla|une école → l’école
+nënë → nëna|une mère → la mère
+motër → motra|une sœur → la sœur
+Petrit → Petriti|Zanë → Zana
+Agron → Agroni|Teutë → Teuta
+Mark → Marku|Dritë → Drita
+Oksford → Oksfordi|Prishtinë → Prishtina
+Prizren → Prizreni|Londër → Londra`)
+],
+dialogue:{title:'TE PETRITI',frTitle:'Chez Petrit',lines:pairs(`Petriti|Nënë, këta janë disa shokë dhe shoqe nga Anglia. Kjo është nëna ime.|Maman, voici quelques amis et amies d’Angleterre. Voici ma mère.
+Nëna|Mirë se vini. Urdhëroni brenda.|Bienvenue. Entrez, je vous en prie.
+Petriti|Ja edhe disa anëtarë të familjes. Kjo është motra ime e vogël, Zana. Ky është vëllai im i madh, Agroni.|Voici aussi quelques membres de la famille. Voici ma petite sœur, Zana. Voici mon grand frère, Agron.
+Nëna|Zana është nxënëse, kurse Agroni është mjek. Uluni, ju lutem.|Zana est élève, tandis qu’Agron est médecin. Asseyez-vous, s’il vous plaît.
+Denisi|Ku është babai yt, Petrit?|Où est ton père, Petrit ?
+Petriti|Në shkollë.|À l’école.
+Denisi|Ç’është ai?|Que fait-il ?
+Petriti|Mësues.|Il est enseignant.
+Meri|Po nëna jote, mësuese është?|Et ta mère, est-elle enseignante ?
+Petriti|Jo, nëna ime nuk është mësuese. Ajo është amvisë.|Non, ma mère n’est pas enseignante. Elle est femme au foyer.
+Beti|Sa vjeçe je, Zanë?|Quel âge as-tu, Zana ?
+Zana|Jam shtatë vjeçe.|J’ai sept ans.
+Beti|Sa vjeç është Petriti?|Quel âge a Petrit ?
+Zana|Ai është njëzet vjeç.|Il a vingt ans.
+Nëna|Sivjet Zana është nxënëse.|Cette année, Zana est élève.
+Nora|A është Zana nxënëse e mirë?|Zana est-elle une bonne élève ?
+Nëna|Po, shumë e mirë.|Oui, très bonne.
+Beti|Zanë, a është shkolla jote larg nga shtëpia?|Zana, ton école est-elle loin de la maison ?
+Zana|Jo, shkolla ime është shumë afër.|Non, mon école est tout près.
+Beti|Sa veta jeni në klasë?|Combien êtes-vous dans la classe ?
+Zana|Në klasë jemi tridhjetë veta.|Nous sommes trente en classe.
+Beti|Sa vajza jeni?|Combien êtes-vous de filles ?
+Zana|Jemi katërmbëdhjetë vajza dhe gjashtëmbëdhjetë djem.|Nous sommes quatorze filles et seize garçons.`),
+vocabulary:pairs(`te|chez
+Anglia|l’Angleterre
+mirë se vini|bienvenue (pl.)
+urdhëroni brenda|entrez
+anëtarë|membres
+të familjes|de la famille
+e vogël|petite
+nxënëse|élève (f.)
+kurse|tandis que
+uluni|asseyez-vous
+ju lutem|s’il vous plaît
+mësues|enseignant
+mësuese|enseignante
+amvisë|femme au foyer
+sa vjeçe je?|quel âge as-tu ? (f.)
+sa vjeç je?|quel âge as-tu ? (m.)
+sivjet|cette année
+e mirë|bonne
+larg|loin
+shtëpia|la maison
+afër|près
+klasë|classe
+vajza|filles
+djem|garçons`),extra:[{title:'Occupations',text:'Les formes se terminant par -e sont féminines.',rows:pairs(`bankier/e|banquier/banquière
+shofer|chauffeur
+inxhinier/e|ingénieur/e
+nëpunës/e|employé/e
+punëtor/e|ouvrier/ouvrière
+gazetar/e|journaliste
+pensionist/e|retraité/e
+mekanik|mécanicien
+kamarier/e|serveur/serveuse
+murator|maçon
+biznesmen|homme d’affaires
+ndërtimtar|constructeur
+sekretar/e|secrétaire
+infermier/e|infirmier/infirmière
+pemëshitës|marchand de légumes
+bukëpjekës|boulanger
+farmacist/e|pharmacien/ne
+shkrimtar/e|écrivain/e`)}]},
+exercises:[
+exercise('1. Answer the questions on the dialogue',`Ç’është babai i Petritit?|Është mësues.
+A është babai i Petritit në shtëpi?|Jo, nuk është në shtëpi.
+Ku është ai?|Në shkollë.
+A është nëna e Petritit mësuese?|Jo, nuk është mësuese.
+Ç’është ajo?|Është amvisë.
+A është ajo në shtëpi?|Po, është në shtëpi.
+Ç’është Zana?|Është nxënëse.
+Sa vjeçe është ajo?|Është shtatë vjeçe.
+A është ajo nxënëse e mirë?|Po, është shumë e mirë.
+A është shkolla e Zanës larg nga shtëpia?|Jo, është shumë afër.
+A është vëllai i madh i Petritit inxhinier?|Jo, nuk është inxhinier.
+Ç’është ai?|Është mjek.`),
+exercise('2. Fill in the blanks',`(a) Nënë, këta janë … shokë … shoqe … Anglia. — … se vini! … brenda. Uluni, … .|disa; dhe; nga; Mirë; Urdhëroni; ju lutem
+(b) Ja çanta …, zotëri. Falemnderit. — … qofsh.|jote; Me nder
+(c) Kjo është shtëpia … Petritit. Ky është babai … Petritit. Motra … vogël … Petritit është nxënëse. Vëllai … madh … Petritit është mjek. Kjo është shkolla … Zanës.|e; i; e; e; i; i; e
+(d) A është shkolla jote … nga shtëpia? Jo, është shumë … . Sa veta jeni … klasë? Tridhjetë. Sa … dhe sa … jeni? Jemi … vajza dhe … djem.|larg; afër; në; vajza; djem; katërmbëdhjetë; gjashtëmbëdhjetë
+(e) … është babai i Petritit? Në shkollë. … ai? Ai është mësues.|Ku; Ç’është`),
+exercise('3. Translate into French',`Petriti dhe Marku janë shokë. Petriti është student nga Prishtina, Marku është student nga Londra. Marku me disa shokë nga Anglia është në Prishtinë. Ata janë te Petriti. Nëna e Petritit, vëllai i madh i Petritit, Agroni, dhe motra e vogël e Petritit, Zana, janë në shtëpi. Babai i Petritit nuk është në shtëpi. Ai është mësues. Ai është në shkollë. Vëllai i madh i Petritit, Agroni, është mjek. Motra e vogël e Petritit, Zana, është nxënëse. Ajo është shtatë vjeçe. Ajo nuk është në shkollë. Shkolla e Zanës është afër. Zana është nxënëse e mirë.|Petrit et Mark sont amis. Petrit est étudiant et vient de Pristina, Mark est étudiant et vient de Londres. Mark est à Pristina avec quelques amis d’Angleterre. Ils sont chez Petrit. La mère de Petrit, son grand frère Agron et sa petite sœur Zana sont à la maison. Son père n’est pas à la maison. Il est enseignant. Il est à l’école. Le grand frère de Petrit, Agron, est médecin. Sa petite sœur Zana est élève. Elle a sept ans. Elle n’est pas à l’école. L’école de Zana est proche. Zana est une bonne élève.`),
+exercise('4. Translate into Albanian',`Nora et Drita sont amies. Elles sont étudiantes. Nora est à Pristina. Drita est à Londres (Londër). La mère de Nora n’est pas femme au foyer. Elle est enseignante. Elle n’est pas à l’école. Elle est à la maison. Le frère de Nora est élève. Il a dix ans. Il est à l’école. Son école est très loin de sa maison.|Nora e Drita janë shoqe. Ato janë studente. Nora është në Prishtinë. Drita është në Londër. Nëna e Norës nuk është amvisë. Ajo është mësuese. Ajo nuk është në shkollë. Ajo është në shtëpi. Vëllai i Norës është nxënës. Ai është dhjetë vjeç. Ai është në shkollë. Shkolla e tij është shumë larg nga shtëpia e tij.`)
+]
+})
+]
+albanianLessons.push(unit(3,'p. 25–32','NORA E DRITA','Nora et Drita',{
+reading:true,
+situations:[
+situation(`ke|tu as
+kam|j’ai
+banesë|appartement
+veturë|voiture`,`A|A ke shtëpi?|As-tu une maison ?
+B|Jo, nuk kam shtëpi. Kam banesë.|Non, je n’ai pas de maison. J’ai un appartement.
+A|Po veturë?|Et une voiture ?
+B|Kam!|J’en ai une !`),
+situation(`quhesh|tu t’appelles
+quhem|je m’appelle
+quhet|il/elle s’appelle`,`A|Si quhesh?|Comment t’appelles-tu ?
+B|Quhem Ylber.|Je m’appelle Ylber.
+A|Si quhet motra jote?|Comment s’appelle ta sœur ?
+B|Ajo quhet Fatmire.|Elle s’appelle Fatmire.`),
+situation(`flet|tu parles, il/elle parle
+flas|je parle
+kupton|tu comprends, il/elle comprend
+shqip|albanais
+por|mais
+kuptoj|je comprends
+anglisht|anglais`,`A|A flet shqip?|Parles-tu albanais ?
+B|Po, flas shqip shumë mirë.|Oui, je parle très bien albanais.
+A|Po ajo, a flet shqip?|Et elle, parle-t-elle albanais ?
+B|Kupton, por nuk flet mirë.|Elle comprend, mais ne parle pas bien.
+A|Edhe unë kuptoj anglisht, por nuk flas mirë.|Moi aussi je comprends l’anglais, mais je ne le parle pas bien.`),
+situation(`çka|quoi
+po bën|il/elle fait, tu fais (actuellement)
+po punon|il/elle travaille, tu travailles (actuellement)
+kopsht|jardin`,`A|Çka po bën Besniku?|Que fait Besnik ?
+B|Po punon në kopsht.|Il travaille dans le jardin.`)
+],
+grammar:[
+grammar('The Present Tense','Cinq modèles du présent : avoir, parler, s’appeler, faire et travailler. Les pronoms sujets entre parenthèses sont facultatifs.',`(Unë) kam|je possède, j’ai
+(Ti) ke|tu as
+(Ai/Ajo) ka|il/elle a
+(Ne) kemi|nous avons
+(Ju) keni|vous avez
+(Ata/Ato) kanë|ils/elles ont
+(Unë) flas|je parle
+(Ti) flet|tu parles
+(Ai/Ajo) flet|il/elle parle
+(Ne) flasim|nous parlons
+(Ju) flisni|vous parlez
+(Ata/Ato) flasin|ils/elles parlent
+(Unë) quhem|je m’appelle
+(Ti) quhesh|tu t’appelles
+(Ai/Ajo) quhet|il/elle s’appelle
+(Ne) quhemi|nous nous appelons
+(Ju) quheni|vous vous appelez
+(Ata/Ato) quhen|ils/elles s’appellent
+(Unë) bëj|je fais
+(Ti) bën|tu fais
+(Ai/Ajo) bën|il/elle fait
+(Ne) bëjmë|nous faisons
+(Ju) bëni|vous faites
+(Ata/Ato) bëjnë|ils/elles font
+(Unë) punoj|je travaille
+(Ti) punon|tu travailles
+(Ai/Ajo) punon|il/elle travaille
+(Ne) punojmë|nous travaillons
+(Ju) punoni|vous travaillez
+(Ata/Ato) punojnë|ils/elles travaillent`),
+grammar('The Present Tense — other verbs','Les verbes suivants se conjuguent comme punoj. Le dictionnaire albanais cite les verbes à la première personne du singulier du présent.',`kuptoj|comprendre
+vizitoj|visiter
+jetoj|vivre
+mësoj|apprendre, enseigner`),
+grammar('The Interrogative','La particule a précède le verbe, ou l’interrogation est indiquée seulement par l’intonation.',`A flet shqip? / Flet shqip?|Parles-tu albanais ?`),
+grammar('The Negative','La particule nuk ou s’ se place avant le verbe.',`Nuk flas anglisht. / S’flas anglisht.|Je ne parle pas anglais.`)
+],
+dialogue:{title:'NORA E DRITA',frTitle:'Nora et Drita',lines:pairs(`|Nora ka një shoqe në Prizren. Shoqja e Norës quhet Drita. Nora e Drita janë moshatare. Ato janë shoqe shumë të mira. Çdo verë ato vizitojnë njëra-tjetrën. Këtë verë Nora është mysafire e Dritës. Sot ajo shkon me autobus nga Prishtina në Prizren.|Nora a une amie à Prizren. L’amie de Nora s’appelle Drita. Nora et Drita sont du même âge. Elles sont de très bonnes amies. Chaque été elles se rendent visite. Cet été Nora est l’invitée de Drita. Aujourd’hui elle va de Pristina à Prizren en autobus.
+|Prizreni është një qytet i vogël por shumë i bukur. Prindërit e Dritës kanë shtëpi. Ata janë shumë mikpritës. Drita ka dy vëllezër dhe dy motra. Njëri vëlla i saj quhet Ylber. Ai është farmacist dhe punon në barnatore. Tjetri quhet Agim. Ai është mësues. Njëra motër e Dritës quhet Fatmire. Tjetra quhet Bardha. Bardha është nxënëse kurse Fatmirja është mjeke dhe punon në spital. Fatmirja është e martuar. Burri i saj, Skënderi, është piktor. Fatmirja e Skënderi kanë dy fëmijë. Ata jetojnë në një banesë.|Prizren est une petite ville, mais très belle. Les parents de Drita ont une maison. Ils sont très accueillants. Drita a deux frères et deux sœurs. L’un de ses frères s’appelle Ylber. Il est pharmacien et travaille dans une pharmacie. L’autre s’appelle Agim. Il est enseignant. L’une des sœurs de Drita s’appelle Fatmire. L’autre s’appelle Bardha. Bardha est élève, tandis que Fatmire est médecin et travaille à l’hôpital. Fatmire est mariée. Son mari, Skënder, est peintre. Fatmire et Skënder ont deux enfants. Ils vivent dans un appartement.
+|Nora është angleze. Ajo është studente e letërsisë. Drita është shqiptare. Ajo është studente e gjuhës angleze. Nora mëson shqip, kurse Drita mëson anglisht. Nora kupton nga pak shqip, por nuk flet mirë. Kur janë në Prizren, Nora e Drita flasin shqip. Kur janë në Angli, ato flasin anglisht.|Nora est anglaise. Elle étudie la littérature. Drita est albanaise. Elle étudie la langue anglaise. Nora apprend l’albanais, tandis que Drita apprend l’anglais. Nora comprend un peu l’albanais, mais ne le parle pas bien. Quand elles sont à Prizren, Nora et Drita parlent albanais. Quand elles sont en Angleterre, elles parlent anglais.`),vocabulary:pairs(`moshatare|du même âge (f.)
+çdo|chaque
+verë|été
+njëra-tjetrën|l’une l’autre
+këtë|ce, cette
+mysafir|invité
+mysafire|invitée
+sot|aujourd’hui
+autobus|autobus
+i bukur|beau
+prindërit|les parents
+mikpritës|hospitalier, accueillant
+vëllezër|frères
+motra|sœurs
+njëri|l’un (m.)
+farmacist|pharmacien
+barnatore|pharmacie
+tjetri|l’autre (m.)
+njëra|l’une (f.)
+tjetra|l’autre (f.)
+spital|hôpital
+i/e martuar|marié/e
+burri|le mari
+piktor|peintre
+fëmijë|enfant(s)
+jetojnë|ils/elles vivent
+anglez|anglais
+angleze|anglaise
+e letërsisë|de la littérature
+shqiptar|albanais (m.)
+shqiptare|albanaise
+e gjuhës|de la langue
+mëson|apprend
+kupton|comprend
+nga pak|un peu
+nga|de, d’où
+kur|quand`),extra:[{title:'Countries and Provinces — Nationalities — Languages',text:'Les formes définies des pays sont indiquées à l’aide du suffixe. Les nationalités féminines se terminent en -e. Les appellations géopolitiques anciennes sont conservées telles que dans le manuel.',rows:pairs(`Shqipëri, -a — shqiptar/e — shqip|Albanie — albanais — albanais
+Bullgari, -a — bullgar/e — bullgarisht|Bulgarie — bulgare — bulgare
+Kinë, -a — kinez/e — kinezisht|Chine — chinois — chinois
+Çekosllovaki, -a — çekosllovak/e — çekisht|Tchécoslovaquie — tchécoslovaque — tchèque
+Danimarkë, -a — danez/e — danisht|Danemark — danois — danois
+Angli, -a — anglez/e — anglisht|Angleterre — anglais — anglais
+Finlandë, -a — finlandez/e — finlandisht|Finlande — finlandais — finnois
+Francë, -a — frëng/e — frëngjisht|France — français — français
+Gjermani, -a — gjerman/e — gjermanisht|Allemagne — allemand — allemand
+Greqi, -a — grek/e — greqisht|Grèce — grec — grec
+Holandë, -a — holandez/e — holandisht|Pays-Bas — néerlandais — néerlandais
+Hungari, -a — hungarez/e — hungarisht|Hongrie — hongrois — hongrois
+Itali, -a — italian/e — italisht|Italie — italien — italien
+Japoni, -a — japonez/e — japonisht|Japon — japonais — japonais
+Norvegji, -a — norvegjez/e — norvegjisht|Norvège — norvégien — norvégien
+Poloni, -a — polonez/e — polonisht|Pologne — polonais — polonais
+Rumani, -a — rumun/e — rumanisht|Roumanie — roumain — roumain
+Bashkimi Sovjetik — rus/e — rusisht|Union soviétique — russe — russe
+Spanjë, -a — spanjol/e — spanjisht|Espagne — espagnol — espagnol
+Suedi, -a — suedez/e — suedisht|Suède — suédois — suédois
+Zvicër, -a — zviceran/e|Suisse — suisse
+Turqi, -a — turk/e — turqisht|Turquie — turc — turc
+Shtetet e Bashkuara — amerikan/e — anglisht|États-Unis — américain — anglais
+Jugosllavi, -a — jugosllav/e|Yougoslavie — yougoslave
+Serbi, -a — serb/e — serbokroatisht|Serbie — serbe — serbo-croate
+Kosovë, -a — kosovar/e|Kosovo — kosovar
+Vojvodinë, -a — vojvodinas/e|Voïvodine — voïvodin
+Kroaci, -a — kroat/e — serbokroatisht|Croatie — croate — serbo-croate
+Slloveni, -a — slloven/e — sllovenisht|Slovénie — slovène — slovène
+Bosnjë e Hercegovinë — boshnjak/e, hercegovas/e — serbokroatisht|Bosnie-Herzégovine — bosniaque, herzégovinien — serbo-croate
+Mali i Zi — malazias/e — serbokroatisht|Monténégro — monténégrin — serbo-croate
+Maqedoni, -a — maqedon/e — maqedonisht|Macédoine — macédonien — macédonien`)}]},
+exercises:[
+exercise('1. Answer the questions on the reading passage',`Nga është shoqja e Norës?|Nga Prizreni.
+Si quhet ajo?|Quhet Drita.
+A janë Nora e Drita moshatare?|Po, janë moshatare.
+A janë ato shoqe të mira?|Po, janë shoqe shumë të mira.
+A është Drita angleze?|Jo, është shqiptare.
+A është Nora shqiptare?|Jo, është angleze.
+Ku shkon Nora sot?|Në Prizren.
+Si shkon Nora në Prizren?|Me autobus.
+A kanë prindërit e Dritës banesë?|Jo, kanë shtëpi.
+Sa vëllezër ka Drita?|Dy.
+Si quhen ata?|Ylber dhe Agim.
+Ç’është Ylberi dhe ku punon ai?|Është farmacist dhe punon në barnatore.
+Ç’është Agimi?|Është mësues.
+Sa motra ka Drita?|Dy.
+Si quhen ato?|Fatmire dhe Bardha.
+Ç’është Fatmirja dhe ku punon ajo?|Është mjeke dhe punon në spital.
+Ç’është Bardha?|Është nxënëse.
+A është Fatmirja e martuar?|Po.
+Si quhet burri i saj?|Skënder.
+Sa fëmijë kanë Fatmirja e Skënderi?|Dy.
+A kanë ata shtëpi?|Jo, jetojnë në një banesë.
+A është Nora studente e letërsisë?|Po.
+A është Drita studente e letërsisë?|Jo, është studente e gjuhës angleze.
+A mëson Nora shqip?|Po.
+A flet ajo shqip?|Po, por nuk flet mirë.
+Si flasin Nora e Drita kur janë në Prizren?|Flasin shqip.
+Si flasin ato kur janë në Angli?|Flasin anglisht.`),
+exercise('2. Fill in the blanks',`(a) Kjo … shoqja ime, Nora. Unë … Nora … shoqe shumë të mira. Ne jemi … . Nora … shqip, por nuk … mirë. Unë dhe Nora çdo verë vizitojmë … . Kur jemi në Prizren … shqip. Kur jemi në Angli, flasim … . Nora është …, kurse unë jam shqiptare. Nora është … e letërsisë. Unë jam studente … angleze.|është; e; jemi; moshatare; kupton; flet; njëra-tjetrën; flasim; anglisht; angleze; studente; e gjuhës
+(b) Drita ka dy … dhe dy … . Vëllezërit e Dritës … Ylber dhe Agim. Njëri vëlla i Dritës është farmacist, kurse … është … . … motër e Dritës është mjeke, kurse tjetra është nxënëse.|vëllezër; motra; quhen; tjetri; mësues; Njëra
+(c) Motra e Dritës, Fatmirja, është … martuar. Burri … quhet Skënder. Ai është … . Fatmirja e Skënderi kanë dy … . Ata jetojnë në një … .|e; i saj; piktor; fëmijë; banesë
+(d) Prindërit e Dritës … në Prizren. Ata kanë … . Ata janë shumë … .|jetojnë; shtëpi; mikpritës
+(e) Ti je shoku im. Ti … Agim. Unë … Mark. Ajo … Arta. Arta është shumë … bukur.|quhesh; quhem; quhet; e`),
+exercise('3. Make sentences using the given example as a model',`Exemple : unë/laps → Unë kam një laps. Ky është lapsi im. — ti/motër|Ti ke një motër. Kjo është motra jote.
+ai/fletore|Ai ka një fletore. Kjo është fletorja e tij.
+ajo/shtëpi|Ajo ka një shtëpi. Kjo është shtëpia e saj.
+ti/shok|Ti ke një shok. Ky është shoku yt.
+ajo/shoqe|Ajo ka një shoqe. Kjo është shoqja e saj.
+unë/vëlla|Unë kam një vëlla. Ky është vëllai im.`),
+exercise('4. Translate into French',`Kam dy shokë në Prishtinë. Njëri është student dhe quhet Fatmir, kurse tjetri është mjek dhe quhet Gazmend. Fatmiri është student i gjuhës frënge, por ai mëson edhe anglisht. Ai është student shumë i mirë. Gazmendi punon në një spital. Këtë verë ai vjen në Angli. Ai ka disa shokë në Angli. Disa janë nga Londra kurse disa janë nga Oksfordi.|J’ai deux amis à Pristina. L’un est étudiant et s’appelle Fatmir, tandis que l’autre est médecin et s’appelle Gazmend. Fatmir étudie le français, mais il apprend aussi l’anglais. C’est un très bon étudiant. Gazmend travaille dans un hôpital. Cet été il vient en Angleterre. Il a quelques amis en Angleterre. Certains viennent de Londres, d’autres d’Oxford.`),
+exercise('5. Translate into Albanian',`Je vis en Angleterre. Je suis anglais et je parle anglais. J’apprends l’albanais. Je ne parle pas bien albanais, mais je comprends un peu. J’ai quelques amis albanais. Ils vivent au Kosovo. Je vais au Kosovo chaque été. J’ai des amis dans chaque ville du Kosovo. Certains parlent un peu anglais, d’autres ne parlent pas anglais. Quand je suis au Kosovo, je parle albanais.|Jetoj në Angli. Jam anglez dhe flas anglisht. Mësoj shqip. Nuk flas mirë shqip, por kuptoj nga pak. Kam disa shokë shqiptarë. Ata jetojnë në Kosovë. Shkoj në Kosovë çdo verë. Kam shokë në çdo qytet të Kosovës. Disa flasin pak anglisht, disa nuk flasin anglisht. Kur jam në Kosovë, flas shqip.`)
+]
+}))
+
+// Verified against the printed Key to Exercises, pp. 268–273.
+// For translations from Albanian, the English answer key is rendered in French.
+const official=(n,group,answers)=>{
+ const rows=albanianLessons[n-1].exerciseGroups[group-1].rows
+ if(rows.length!==answers.length)throw Error('Correction count mismatch, unit '+n+' exercise '+group)
+ rows.forEach((row,i)=>row[1]=answers[i])
+}
+albanianLessons[0].answerPages='268–269'
+albanianLessons[1].answerPages='270–271'
+albanianLessons[2].answerPages='271–273'
+official(1,1,`Marku është mirë.
+Në Prishtinë.
+Po, Marku është student.
+Shtatë.
+Jo, disa janë nga Londra, disa nga Oksfordi.
+Jo, Marku nuk është i lodhur.
+Nora është pakëz e lodhur.
+Po, ata janë shumë të lodhur.
+Po, ato janë shumë të lodhura.
+Ato janë në hotel.
+Edhe ata janë në hotel.
+Po, Petriti është student.
+Jo, Prishtina nuk është qytet i madh.
+Londra është qytet shumë i madh.`.split('\n'))
+official(1,2,[
+ 'Mirëdita, Brenda.\nMirëdita, Agron. Si je?\nMirë, falemnderit.\nVetëm je në Prishtinë?\nJo, jam me disa shokë e shoqe.\nKu janë të tjerët?\nNë hotel.',
+ 'Mirëdita, Petrit.\nMirëdita, Mark.\nKëta janë disa shokë e shoqe nga Britania e Madhe.\nKjo është Nora, ky është Denisi, ajo është Meri, ai është Riçardi.\nSa veta jeni?\nJemi shtatë veta.\nA jeni të gjithë nga Londra?\nDisa jemi nga Londra, disa jemi nga Oksfordi.',
+ 'Prishtina është qytet i vogël. Kjo është rruga kryesore. Kjo këtu është bankë. Ai atje është Fakulteti Filozofik. Ajo është shkollë fillore.',
+ 'Disa studentë dhe studente nga Britania e Madhe janë në Prishtinë. Marku nuk është i lodhur. Ai nuk është në hotel. Denisi e Riçardi janë në hotel. Ata janë të lodhur. Marku e Nora janë me një shok nga Prishtina. Nora nuk është shumë e lodhur. Ajo është pakëz e lodhur. Meri e Beti janë të lodhura. Ato janë në hotel.'
+])
+albanianLessons[0].exerciseGroups[1].rows[0][0]='(a) Mirëdita, Brenda. — …, Agron. Si je? — …, falemnderit. Vetëm je në Prishtinë? — Jo, jam me … shokë e shoqe. … janë të tjerët? … hotel.'
+albanianLessons[0].exerciseGroups[1].rows[1][0]='(b) …, Petrit. — Mirëdita, Mark. … janë disa shokë e shoqe nga Britania e Madhe. … është Nora, … është Denisi, … është Meri, … është Riçardi. Sa … jeni? Jemi … veta. A jeni të gjithë … Londra? … jemi … Londra, … jemi … Oksfordi.'
+official(1,3,`Unë jam …
+Jam nga Londra.
+Londra është qytet i madh.
+Oksfordi nuk është qytet i madh, Oksfordi është qytet i vogël.
+Nora është nga Oksfordi.
+Marku është nga Londra.
+Ai është student.
+Edhe Riçardi e Denisi janë studentë.
+Nora e Meri janë studente.
+Nora është e lodhur, Meri nuk është e lodhur.
+Beti e Nora janë të lodhura.
+Marku nuk është shumë i lodhur.
+Denisi e Riçardi janë shumë të lodhur.
+Petriti është me disa shokë nga Britania e Madhe.`.split('\n'))
+official(1,4,`Ky/Ai është student.
+Këta/Ata janë studentë.
+Kjo/Ajo është studente.
+Ky/Ai është hotel.
+Kjo/Ajo është rruga kryesore.
+Kjo/Ajo është bankë.
+Kjo/Ajo është shkollë.`.split('\n'))
+albanianLessons[0].exerciseGroups[3].rows.unshift(['Nora','Kjo/Ajo është Nora.'])
+official(2,1,`Babai i Petritit është mësues.
+Jo, babai i Petritit nuk është në shtëpi.
+Në shkollë.
+Jo, nëna e Petritit nuk është mësuese.
+Ajo është amvisë.
+Po, ajo është në shtëpi.
+Zana është nxënëse.
+Ajo është shtatë vjeçe.
+Po, ajo është nxënëse shumë e mirë.
+Jo, shkolla e Zanës është afër.
+Jo, ai nuk është inxhinier.
+Ai është mjek.`.split('\n'))
+official(2,2,[
+ 'A: Nënë, këta janë disa shokë e shoqe nga Anglia.\nB: Mirë se vini. Urdhëroni brenda. Uluni, ju lutem.',
+ 'A: Ja çanta jote, zotëri.\nB: Falemnderit.\nA: Me nder qofsh.',
+ 'Kjo është shtëpia e Petritit.\nKy është babai i Petritit.\nMotra e vogël e Petritit është nxënëse.\nVëllai i madh i Petritit është mjek.\nKjo është shkolla e Zanës.',
+ 'A: A është shkolla jote larg nga shtëpia?\nB: Jo, është shumë afër.\nA: Sa veta jeni në klasë?\nB: Tridhjetë.\nA: Sa vajza dhe sa djem jeni?\nB: Jemi katërmbëdhjetë vajza dhe gjashtëmbëdhjetë djem.',
+ 'A: Ku është babai i Petritit?\nB: Në shkollë.\nA: Ç’është ai?\nB: Ai është mësues.'
+])
+official(2,4,['Nora e Drita janë shoqe. Ato janë studente. Nora është në Prishtinë. Drita është në Londër. Nëna e Norës nuk është amvisë. Ajo është mësuese. Ajo nuk është në shkollë. Ajo është në shtëpi. Vëllai i Norës është nxënës. Ai është dhjetë vjeç. Ai është në shkollë. Shkolla e tij është shumë larg nga shtëpia.'])
+official(3,1,`Shoqja e Norës është nga Prizreni.
+Ajo quhet Drita.
+Po, ato janë moshatare.
+Po, ato janë shoqe shumë të mira.
+Jo, Drita nuk është angleze.
+Jo, Nora nuk është shqiptare.
+Sot Nora shkon në Prizren.
+Ajo shkon me autobus.
+Jo, ata kanë shtëpi.
+Drita ka dy vëllezër.
+Ata quhen Ylber dhe Agim.
+Ylberi është farmacist dhe punon në barnatore.
+Agimi është mësues.
+Drita ka dy motra.
+Ato quhen Fatmire dhe Bardha.
+Fatmirja është mjeke dhe punon në spital.
+Bardha është nxënëse.
+Po, Fatmirja është e martuar.
+Burri i saj quhet Skënder.
+Fatmirja e Skënderi kanë dy fëmijë.
+Jo, ata kanë banesë.
+Po, ajo është studente e letërsisë.
+Jo, Drita nuk është studente e letërsisë.
+Po, Nora mëson shqip.
+Ajo kupton nga pak por nuk flet mirë shqip.
+Kur janë në Prizren ato flasin shqip.
+Kur janë në Angli flasin anglisht.`.split('\n'))
+official(3,2,[
+ 'Kjo është shoqja ime, Nora. Unë e Nora jemi shoqe shumë të mira. Ne jemi moshatare. Nora kupton shqip por nuk flet mirë. Unë dhe Nora çdo verë vizitojmë njëra-tjetrën. Kur jemi në Prizren flasim shqip. Kur jemi në Angli, flasim anglisht. Nora është angleze, kurse unë jam shqiptare. Nora është studente e letërsisë. Unë jam studente e gjuhës angleze.',
+ 'Drita ka dy vëllezër dhe dy motra. Vëllezërit e Dritës quhen Ylber dhe Agim. Njëri vëlla i Dritës është farmacist, kurse tjetri është mësues. Njëra motër e Dritës është mjeke, kurse tjetra është nxënëse.',
+ 'Motra e Dritës, Fatmirja, është e martuar. Burri i saj quhet Skënder. Ai është piktor. Fatmirja e Skënderi kanë dy fëmijë. Ata jetojnë në një banesë.',
+ 'Prindërit e Dritës jetojnë në Prizren. Ata kanë shtëpi. Ata janë shumë mikpritës.',
+ 'Ti je shoku im. Ti quhesh Agim. Unë quhem Mark. Ajo quhet Arta. Arta është shumë e bukur.'
+])
+official(3,5,['Unë jetoj në Angli. Jam anglez dhe flas anglisht. Po mësoj shqip. Nuk flas shqip mirë por kuptoj nga pak. Kam disa shokë shqiptarë. Ata jetojnë në Kosovë. Unë shkoj në Kosovë çdo verë. Kam shokë në çdo qytet në Kosovë. Disa flasin anglisht nga pak, disa nuk flasin anglisht. Kur jam në Kosovë, flas shqip.'])
