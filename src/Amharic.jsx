@@ -40,7 +40,7 @@ export default function Amharic({item,url}){
    {tab===4&&<><p className="muted">Corrections du manuel : {item.answerPages}. Les exercices ouverts ne comportent pas de corrigé officiel.</p>
     {item.exercises.map((group,i)=><section key={i} style={{marginTop:24}}><h3>{group.title}</h3><p>{group.instruction}</p>{group.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
-     return <article className="exercise-card" key={key}><label htmlFor={'am-answer-'+key} style={{fontSize:/[\u1200-\u137f]/.test(prompt)?18:14,display:'block',marginBottom:8,overflowWrap:'anywhere'}}>{j+1}. {prompt}</label>
+     return <article className="exercise-card" key={key}><label htmlFor={'am-answer-'+key} style={{fontSize:/[\u1200-\u137f]/.test(prompt)?18:14,display:'block',marginBottom:8,overflowWrap:'anywhere',whiteSpace:'pre-line'}}>{j+1}. {prompt}</label>
       <textarea id={'am-answer-'+key} className="answer-input" rows={solution?2:4} style={{width:'100%',boxSizing:'border-box',fontSize:18}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>
       {solution?<details style={{marginTop:10}}><summary style={{cursor:'pointer'}}>Voir la correction</summary><p className="answer-feedback correct" style={{fontSize:18,overflowWrap:'anywhere'}}>{solution}</p></details>:<p className="muted">Exercice ouvert, pas de corrigé dans le manuel.</p>}
      </article>
