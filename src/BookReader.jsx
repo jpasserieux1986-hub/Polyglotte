@@ -14,7 +14,7 @@ for(const [lang,prefix,k,n,starts,last,shared] of collections){
   const scans=pages(k,start,end,k==='t'?1:starts[0])
   if(k==='a'&&num===20)scans.push(...pages('t',1,3,1))
   const revision=lang!=='georgian'&&num%7===0
-  const name=lang==='georgian'?['Au travail','Au téléphone','Chez Tamazi','Le pain au four','Au marché des producteurs','Louer un appartement','À la librairie','À la banque','À la cafétéria','Les transports'][i]:''
+  const name=lang==='georgian'?['Rencontre dans la rue','Au téléphone','Chez Tamaz','Le pain du four traditionnel','Au marché des producteurs','Louer un appartement','À la librairie','À la banque','À la cafétéria','Les transports'][i]:''
   list.push({id:prefix+'-les-'+num,sourceLessonNumber:num,level:['armenian','german'].includes(lang)?'A1':'A0',
     title:revision?'Révisions '+num/7:'Leçon '+num+(name?' · '+name:''),dialogue:[],scans,grammar:[],exercises:[]})
  })
