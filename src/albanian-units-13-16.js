@@ -594,3 +594,361 @@ largpamës-e|prévoyant`),rows:[[
 ]
 }))
 albanianUnits13to16[2].answerPages='288'
+albanianUnits13to16.push(unit(16,'p. 148–159','KTHIMI NË ANGLI','Le retour en Angleterre',{
+reading:true,
+situations:[
+situation(`lirisht|librement
+dashurohem|tomber amoureux
+fatkeqësisht|malheureusement
+vë veshin|prêter attention
+ia bëj|faire quelque chose à ce sujet
+disi|d’une manière ou d’une autre
+bind|convaincre
+seriozisht|sérieusement`,`A|S’e di a mund të të tregoj diçka.|Je ne sais pas si je peux te dire quelque chose.
+B|Fol lirisht.|Parle librement.
+A|Jam dashuruar keq.|Je suis éperdument amoureux.
+B|S’ka asgjë të keqe në këtë.|Il n’y a rien de mal à cela.
+A|Por, fatkeqësisht, ajo që e dashuroj unë nuk ma vë veshin fare.|Mais malheureusement celle que j’aime ne fait absolument pas attention à moi.
+B|Ani, si do t’ia bësh?|Alors, comment vas-tu faire ?
+A|Nuk di. Do të përpiqem disi ta bind se e dua seriozisht.|Je ne sais pas. Je vais essayer d’une manière ou d’une autre de la convaincre que je l’aime sérieusement.`),
+situation(`mërzit|ennuyer
+së tepërmi|énormément
+ditë për ditë|tous les jours
+bie në dashuri|tomber amoureux
+shpreh|exprimer
+hapur|ouvertement
+rast, -i, -e|occasion
+kalimthi|en passant
+i turpshëm|timide
+fort i mirë|très bon
+me kohë|avec le temps
+i/e afërt|proche`,`A|Më ka mërzitur së tepërmi Ylberi.|Ylber m’a énormément ennuyée.
+B|Pse?|Pourquoi ?
+A|Ditë për ditë më thërret me telefon.|Il m’appelle chaque jour au téléphone.
+B|Mos, ndoshta, ka rënë në dashuri me ty?|Ne serait-il pas tombé amoureux de toi ?
+A|Ndoshta, por nuk po e shpreh këtë hapur.|Peut-être, mais il ne l’exprime pas ouvertement.
+B|Do të ishte mirë t’i japësh rast.|Il serait bon que tu lui donnes une chance.
+A|E kam takuar disa herë kalimthi, por duket se është i turpshëm.|Je l’ai rencontré plusieurs fois en passant, mais il semble timide.
+B|Po a të pëlqen ty ai?|Mais est-ce qu’il te plaît ?
+A|Më pëlqen bukur shumë. Më kanë thënë se është djalë fort i mirë.|Il me plaît beaucoup. On m’a dit que c’était un très bon garçon.
+B|Sigurisht me kohë do të jeni më të afërt.|Avec le temps vous serez certainement plus proches.`),
+situation(`ditë-ditë|il y a des jours
+kështu|ainsi
+përtaci, -a|paresse
+luftoj|combattre
+heq qafe|se débarrasser de (litt. retirer du cou)
+merru!|occupe-toi de quelque chose !
+kot|en vain`,`A|Ditë-ditë më duket se nuk kalon koha fare.|Il y a des jours où il me semble que le temps ne passe pas du tout.
+B|Kështu më duket edhe mua nganjëherë. Zakonisht kjo ndodh kur nuk di çka të bësh.|Cela me semble parfois ainsi à moi aussi. Cela arrive généralement quand on ne sait pas quoi faire.
+A|Kurrë më parë s’më ka ndodhur kështu.|Cela ne m’était encore jamais arrivé ainsi.
+B|Mos të ka zënë përtacia? Nuk është lehtë të luftosh me përtacinë.|Ne serais-tu pas gagné par la paresse ? Il n’est pas facile de lutter contre la paresse.
+A|Ndoshta, por duhet ta heq qafe disi.|Peut-être, mais je dois m’en débarrasser d’une façon ou d’une autre.
+B|Merru me diçka. Puno diçka. Thonë se më mirë është të punosh kot sesa të rrish kot.|Occupe-toi de quelque chose. Travaille à quelque chose. On dit qu’il vaut mieux travailler en vain que rester sans rien faire.`),
+situation(`i kam punët mirë|bien s’entendre
+dorë për dore|main dans la main
+ngaherë|depuis longtemps
+vërej|remarquer
+i humbur|perdu
+i hareshëm|joyeux`,`A|Duket se Ylberi i ka punët mirë me Lulen.|Il semble que Ylber s’entende bien avec Lule.
+B|Vërtet?|Vraiment ?
+A|E pashë dje dorë për dore me të.|Je l’ai vu hier main dans la main avec elle.
+B|Shumë mirë, sepse ngaherë s’kam parë njeri më të dashuruar se Ylberin.|Très bien, car depuis longtemps je n’ai vu personne de plus amoureux que Ylber.
+A|Ashtu është. Të gjithë e kemi vërejtur këtë. Sa herë që e takoja, fliste ngadalë dhe pak si i humbur.|C’est vrai. Nous l’avons tous remarqué. Chaque fois que je le rencontrais, il parlait lentement et semblait un peu perdu.
+B|Shpresoj se tash përsëri do të jetë i hareshëm.|J’espère que maintenant il sera de nouveau joyeux.`)
+],
+grammar:[
+grammar('Adverbs — (a) Simple adverbs','Les adverbes sont invariables. Ils peuvent indiquer la manière, la quantité, la localisation dans le temps ou dans l’espace. Certains adverbes simples se forment en supprimant l’article adjectival i/e.',`afër|près
+atje|là-bas
+larg|loin
+aty|là
+keq|mal
+këtu|ici
+mirë|bien
+prapa|derrière
+lart|en haut
+pas|après
+poshtë|en bas
+rrotull|autour
+krejt|entièrement
+rreth|autour
+fare|du tout
+rrafsh|à plat
+andej|par là
+këndej|par ici
+ashtu|comme cela
+kështu|comme ceci
+sot|aujourd’hui
+dje|hier
+sonte|ce soir
+pardje|avant-hier
+nesër|demain
+vjet|l’année dernière
+pasnesër|après-demain
+sivjet|cette année
+nesër mbrëma|demain soir
+mbrëmë|hier soir
+moti|il y a longtemps
+herët|tôt
+vonë|tard`),
+grammar('(b) Adverbs derived from different cases of nouns or adjectives','Adverbes issus de formes casuelles de noms ou d’adjectifs.',`ditën|le jour
+një ditë|un jour
+natën|la nuit
+një natë|une nuit
+një kohë|un temps, autrefois
+një mbrëmje|un soir
+anash|de côté
+së bashku|ensemble
+së tepërmi|(trop) beaucoup
+së paku|au moins
+së andejmi|de là, par conséquent
+së fundi|enfin
+së këndejmi|d’ici, par conséquent`),
+grammar('(c) Participles used as adverbs','Participes employés comme adverbes.',`hapur|ouvertement
+fshehur|en cachette
+kaluar|à cheval
+papritur|à l’improviste
+shkoqur|clairement
+parreshtur|sans arrêt`),
+grammar('(d) Adverbs formed with characteristic suffixes','Les suffixes caractéristiques sont -(i)sht, -as/-azi, -thi et -çe.',`hollësisht|en détail
+fatmirësisht|heureusement
+gjerësisht|longuement, largement
+fatkeqësisht|malheureusement
+barkas, barkazi|en rampant
+fshehtas, fshehtazi|secrètement
+gjunjas, gjunjazi|à genoux
+radhas, radhazi|à tour de rôle
+majtas, majtazi|à gauche
+djathtas, djathtazi|à droite
+fytas, fytazi|en se prenant à la gorge
+fluturimthi|rapidement
+kalimthi|en passant
+rrëmbimthi|précipitamment
+arithi|debout, droit
+qençe|comme un chien
+fshatarçe/fshaçe|comme au village`),
+tableGrammar('(e) Compound adverbs','Adverbes composés : décomposition et signification.', ['Composition','Adverb','Français'],`gjith- + -ashtu|gjithashtu|aussi
+gjith- + -një|gjithnjë|toujours
+gjith- + -monë|gjithmonë|toujours
+gjith- + -herë|gjithherë|toujours
+kur- + -do|kurdo|n’importe quand
+ku- + -do|kudo|partout
+si- + -do|sido|de toute manière
+qysh- + -do|qyshdo|de n’importe quelle façon
+nga- + -do|ngado|n’importe où
+sa- + -do|sado|si… que, quelle que soit la quantité
+kur — do — herë|kurdoherë|à tout moment
+nga — ndonjë — herë|ngandonjëherë|parfois
+di — kur|dikur|à un certain moment
+di — si|disi|d’une certaine manière
+ndo — kund|ndokund|quelque part
+di — kund|dikund|quelque part
+di — ku|diku|quelque part
+as — gjë — kundi|asgjëkundi|nulle part
+as — kund|askund|nulle part
+kurr — kund|kurrkund|nulle part
+as — kurr — kund|askurrkund|nulle part
+gjë — kundi|gjëkundi|quelque part
+tjetër — kund|tjetërkund|ailleurs
+një- + -herë|njëherë|une fois
+asnjë- + -herë|asnjëherë|jamais
+menjë- + -herë|menjëherë|immédiatement
+nga- + -herë|ngaherë|il y a longtemps
+për- + -herë|përherë|toujours, tout le temps
+kurdo- + -herë|kurdoherë|à tout moment
+përnjë- + -herë|përnjëherë|tout à coup
+shpesh- + -herë|shpeshherë|souvent
+rrallë- + -herë|rrallëherë|rarement
+për- + -ballë|përballë|en face
+për- + -bri|përbri|à côté
+për- + -dhe|përdhe|par terre
+për- + -fundi|përfundi|en dessous
+për- + -krahu|përkrahu|par le bras
+për- + -mes|përmes|au moyen de
+për- + -qark|përqark|autour
+për- + -rreth|përreth|autour
+për- + -ditë|përditë|chaque jour
+për- + -natë|përnatë|chaque nuit
+për- + -herë|përherë|toujours
+ndër — kaq|ndërkaq|cependant
+do — si — do|dosido|n’importe comment
+një — lloj|njëlloj|pareillement
+kësi — soj|kësisoj|de cette façon
+si — do — ku — do|sidokudo|quoi qu’il en soit
+vet — vetiu|vetvetiu|spontanément
+anë — e — kënd|anekënd|partout
+buz — a — gaz|buzagaz|en souriant`),
+grammar('(f) Hyphenated adverbs','La plupart de ces adverbes sont formés par redoublement.',`copë-copë|en morceaux
+palë-palë|par paires
+copa-copa|en morceaux
+tufë-tufë|en bouquets, en groupes
+flokë-flokë|en flocons
+shumë-shumë|tout au plus
+shkallë-shkallë|pas à pas
+aty-këtu|çà et là
+grupe-grupe|par groupes
+vende-vende|par endroits
+herë-herë|parfois
+dita-ditës|jour après jour
+pjesë-pjesë|morceau par morceau
+dredha-dredha|en zigzags`),
+grammar('(g) Phrasal adverbs','Locutions adverbiales.',`me natë|avant l’aube
+me vrap|rapidement, en courant
+me kohë|à temps
+me ngut|à la hâte
+me pahir|involontairement
+me të egër|avec sauvagerie
+me të mirë|gentiment
+me të keq|méchamment
+me të qetë|calmement
+me të shpejtë|rapidement
+me të butë|doucement
+për bukuri|magnifiquement
+për turp|honteusement
+për së largu|de loin
+për së ngushti|de justesse, étroitement
+për së gjeri|dans le sens de la largeur
+për së shpejti|rapidement, bientôt
+për së tepërmi|excessivement
+për së gjati|dans le sens de la longueur
+për së larti|de haut
+prej kohe/kohësh|depuis longtemps
+më këmbë|à pied
+më dysh|en deux
+më tresh|en trois
+më katërsh|en quatre
+rreth e rreth|tout autour
+varg e varg/vistër|en rangées
+ditë (e) natë|jour et nuit
+fund e krye|de la tête aux pieds
+hundë e buzë|la face contre terre
+orë e çast|de temps à autre
+shkel e shko|à la va-vite
+dimër e verë|hiver et été
+verë e dimër|été et hiver
+poshtë e lart|de haut en bas
+pranë e pranë|côte à côte
+mirë e mirë|bien suffisamment
+ditë për ditë|chaque jour
+natë për natë|chaque nuit
+mëngjes për mëngjes|chaque matin
+javë për javë|chaque semaine
+dorë për dore|main dans la main
+fjalë për fjalë|mot à mot
+kokë për kokë|tête à tête
+pikë për pikë|exactement
+drejt për drejt|directement
+brenda për brenda|de l’intérieur
+tani për tani|pour le moment
+breg më breg|de colline en colline
+degë më degë|de branche en branche
+shpat më shpat|de versant en versant
+shteg më shteg|de sentier en sentier
+skaj më skaj|d’un bout à l’autre
+gju më gju|genou à genou
+gojë më gojë|de bouche à bouche
+sy më sy|les yeux dans les yeux
+buzë më buzë|lèvre contre lèvre
+faqe më faqe|joue contre joue
+kot më kot|en vain
+dita me ditë|au jour le jour
+kurrën e kurrës|jamais au grand jamais
+pak nga pak|petit à petit
+nga dita në ditë|de jour en jour
+nga çasti në çast|d’instant en instant
+nga viti në vit|d’année en année`),
+grammar('(h) Number + Ablative of fije/fill','Un nombre suivi de l’ablatif du nom fije/fill (fil).',`njëfish|simple
+dyfish|double
+trefish|triple`),
+grammar('Comparison of Adverbs','Certains adverbes ont un comparatif et même un superlatif, selon des constructions similaires à celles des adjectifs (voir l’unité précédente).',`Ai është i shpejtë.|Il est rapide.
+Ai vrapon shpejt.|Il court vite.
+Ai është më i shpejtë se unë.|Il est plus rapide que moi.
+Ai vrapon më shpejt se unë.|Il court plus vite que moi.
+Ai është më i shpejti.|Il est le plus rapide.
+Ai vrapon më shpejt nga të gjithë.|Il court plus vite que tous les autres.
+Ai vrapon më së shpejti.|Il court le plus vite.`)
+],
+dialogue:{title:'KTHIMI NË ANGLI',frTitle:'Le retour en Angleterre',lines:pairs(`|Studentët anglezë po e përfundojnë vizitën e tyre në Kosovë. Sot ata udhëtojnë për në Angli. Aq sa janë të gëzuar që po kthehen në vendlindje, aq janë të pikëlluar që po ndahen nga shokët e tyre.|Les étudiants anglais terminent leur visite au Kosovo. Aujourd’hui ils partent pour l’Angleterre. Ils sont aussi heureux de rentrer dans leur pays natal que tristes de se séparer de leurs amis.
+|Ndër të gjithë, Nora është më e gëzuara. Ajo po kthehet në Angli së bashku me Dritën. Drita ka qenë në Angli edhe më parë, por asnjëherë nuk ka kaluar shumë kohë në Londër sepse Nora jetonte me prindërit në Jork. Tash Drita do të kalojë dy javë në Londër sepse Nora studion atje. Drita pret me padurim të vizitojë pjesët më interesante të Londrës, muzetë, galeritë e arteve, sheshet madhështore, parqet, etj., për të cilat ka dëgjuar shumë.|De tous, Nora est la plus heureuse. Elle retourne en Angleterre avec Drita. Drita a déjà été en Angleterre, mais elle n’a jamais passé beaucoup de temps à Londres, car Nora vivait avec ses parents à York. Maintenant Drita passera deux semaines à Londres, car Nora y étudie. Drita attend avec impatience de visiter les endroits les plus intéressants de Londres, les musées, les galeries d’art, les places majestueuses, les parcs, etc., dont elle a beaucoup entendu parler.
+|Studentët do të fluturojnë me aeroplan nga Prishtina në Beograd prej ku pastaj kanë aeroplan për Londër. Shumë nga shokët e tyre shqiptarë kanë dalë në aeroportin e Prishtinës në Sllatinë për t’i përcjellë.|Les étudiants prendront l’avion de Pristina à Belgrade, d’où ils auront ensuite un autre vol pour Londres. Beaucoup de leurs amis albanais sont venus à l’aéroport de Pristina, à Slatina, pour leur dire au revoir.
+|Marku do të kthehet në Prishtinë përsëri pas disa javësh. Ai dëshiron ta studiojë gjuhën shqipe. Nora për pak nuk mbeti në Prishtinë sepse mezi e gjeti biletën në çantën e saj bukur të madhe të dorës.|Mark reviendra à Pristina dans quelques semaines. Il souhaite étudier la langue albanaise. Nora a bien failli rester à Pristina, car elle a eu du mal à retrouver son billet dans son sac à main assez grand.
+|Erdhi koha të përshëndeteshin, dhe ndarja, si çdo ndarje, ishte e pikëllueshme. Disa u larguan të përlotur, disa mbetën të përlotur…|Le moment de se dire au revoir arriva, et la séparation, comme toute séparation, fut triste. Certains partirent en larmes, certains restèrent en larmes…
+|Aeroplani u nis, mori hovin e duhur dhe lehtas u shkëput nga toka. Ata që kishin dalë t’i përcillnin shokët dhe shoqet e tyre që po udhëtonin, e shikuan aeroplanin duke u ngritur në qiellin e kaltër dhe duke u zvogëluar pak nga pak në largësi.|L’avion se mit en route, prit l’élan nécessaire et quitta le sol avec facilité. Ceux qui étaient venus dire au revoir à leurs amis et amies en partance regardèrent l’avion s’élever dans le ciel bleu et devenir de plus en plus petit au loin.`),
+vocabulary:pairs(`përfundoj|terminer
+vendlindje, -a, -|lieu de naissance, pays natal
+i/e pikëlluar|triste
+ndahem|se séparer
+asnjëherë|jamais
+studioj|étudier
+muze, -u, -|musée
+galeri, -a, -|galerie
+art, -i, -e|art (fém. au pl.)
+shesh, -i, -e|place (fém. au pl.)
+park, -u, parqe|parc (fém. au pl.)
+etj. (e të tjerë-a)|etc.
+fluturoj|voler
+aeroplan, -i, -ë|avion
+aeroport, -i, -e|aéroport (fém. au pl.)
+përcjell|raccompagner, dire au revoir
+mezi|à peine, avec difficulté
+përshëndetem|se saluer
+ndarje, -a, -|séparation
+e pikëllueshme|triste
+largohem|s’éloigner
+i/e përlotur|en larmes
+hov, -i, -e|élan, prise d’élan (fém. au pl.)
+i/e duhur|nécessaire
+lehtas|facilement
+shkëputem|se détacher, décoller
+tokë, -a|sol, terre
+zvogëlohem|devenir plus petit`)},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Kur kthehen studentët anglezë në Angli?|Sot kthehen studentët anglezë në Angli.
+Me çka do të udhëtojnë ata?|Me aeroplan.
+Ku do ta ndërrojnë aeroplanin?|Në Beograd.
+Kush ka dalë në Sllatinë t’i përcjellë?|Shumë shokë të tyre shqiptarë.
+A janë ata të gëzuar apo të pikëlluar?|Ata janë të pikëlluar.
+Pse është Nora më e gëzuara?|Sepse po kthehet në Angli së bashku me Dritën.
+A ka qenë Drita në Angli më parë?|Po, Drita ka qenë Angli më parë.
+A ka kaluar shumë kohë në Londër?|Jo, ajo asnjëherë nuk ka kaluar shumë kohë në Londër.
+Ku ka jetuar Nora më parë?|Më parë Nora ka jetuar në Jork.
+Pse tash jeton në Londër?|Sepse ajo tash studion në Londër.
+Sa kohë do të qëndrojë (rester) Drita në Londër?|Dy javë.
+Çka shpreson të vizitojë?|Shpreson të vizitojë pjesët më interesante të Londrës.
+Kush do të kthehet në Prishtinë përsëri pas disa javësh?|Marku do të kthehet përsëri në Prishtinë pas disa javësh.
+Pse do të kthehet?|Sepse ai do ta studiojë gjuhën shqipe në Prishtinë.
+Çfarë është moti?|Moti është i mirë.`),
+{title:'2. Change the following sentences using adverbs instead of adjectives',example:'Nora është e ngadalshme (lente). (ecën) → Nora ecën ngadalë.',note:'La phrase 6 est au féminin, mais le corrigé imprimé utilise le masculin « Ai ». La forme « Ajo » convient aussi.',rows:pairs(`Marku është i shpejtë. (vrapon)|Marku vrapon shpejt.
+Kënga e Betit është e bukur. (këndon)|Beti këndon bukur.
+Fjala e tij është e hapur. (flet)|Ai flet hapur.
+Ajo ishte e lirë në bisedë (conversation). (fliste)|Ajo fliste lirisht.
+Takimi (rencontre) ynë ishte i rastit. (u takuam)|U takuam rastësisht.
+Vonesa (retard) e saj është e zakonshme. (vonohet)|Ai zakonisht vonohet.
+Ky libër është i shtrenjtë (cher). (kushton)|Ky libër kushton shtrenjtë.`)},
+{title:'3. Substitute an appropriate adverb for the words in italics',example:'Sot në mbrëmje do të shkoj në kino. → Sonte do të shkoj në kino.',rows:pairs(`**Para dy ditësh** isha te Petriti.|pardje
+**Dje në mbrëmje** e takova Agronin.|mbrëmë
+**Pas dy ditësh** do të kthehemi në Angli.|pasnesër
+**Vitin e kaluar** isha në Spanjë.|vjet
+Ka **shumë kohë** që nuk jemi parë.|kaherë
+**Nesër në mbrëmje** do të shkojmë në teatër.|nesër mbrëma
+**Gjatë ditës** bën shumë nxehtë (chaud).|ditën
+**Gjatë natës** bën freskët.|natën
+**Gjatë verës** shkoj në Detin Adriatik.|verës
+**Gjatë dimrit** shkoj në skijim.|dimrit`)},
+{title:'4. Complete the following sentences with the opposite adverb',example:'Ose është poshtë, ose është … → Ose është poshtë, ose është lart.',rows:pairs(`Kur ka dëshirë, punon mirë, kur nuk ka dëshirë, punon …|keq
+Kur është moti i mirë shkoj atje, kur nuk është, rri …|këtu
+Nëse punon kështu, të ndihmoj, nëse punon … nuk të ndihmoj.|ashtu
+Kur flet shpejt nuk e kuptoj, kur flet … e kuptoj.|ngadalë
+Kur jam afër e dëgjoj, kur jam …, nuk e dëgjoj.|larg
+Kur punoj shumë ndihem i lodhur, kur punoj … nuk ndihem i lodhur.|pak
+Kur çohem (me lever) herët, shkoj në punë me kohë, kur çohem … vonohem.|vonë
+Kur jemi bashkë, më kalon koha shpejt, kur jam … nuk më kalon koha fare.|vetëm
+Nëse shkon këndej, ndoshta takohemi, nëse shkon … sigurisht nuk do të takohemi.|andej
+Ai na foli shkurtimisht (brièvement), unë pata dëshirë të na fliste …|gjerësisht
+Është mirë kur e takon dikë qëllimisht (exprès), por shpesh është edhe më mirë kur e takon dikë …|rastësisht`)},
+{title:'5. Translate the following into Albanian',rows:[[
+'Sam est employé dans un bureau (zyrë). Il va travailler chaque jour, mais il n’aime pas beaucoup son travail. Il lit toujours le journal au travail. Quand il arrive au bureau, il fait d’abord les mots croisés (e plotësoj fjalëkryqin) dans le journal. Chaque jour, il rentre chez lui à 15 h 30. Il n’aide jamais sa femme dans la cuisine. Il regarde généralement la télévision le soir. Il est toujours très heureux lorsque c’est le week-end. Il va à la pêche chaque dimanche, mais il ne rapporte jamais rien à la maison.',
+'Samiu është nëpunës në një zyrë. Ai shkon në punë çdo ditë por nuk i pëlqen puna shumë. Ai gjithnjë e lexon gazetën në punë. Kur shkon në zyrë ai së pari e plotëson fjalëkryqin në gazetë. Çdo ditë kthehet në shtëpi në orën 3:30. Ai kurrë nuk i ndihmon gruas në kuzhinë. Në mbrëmje zakonisht shikon televizionin. Kur është vikend ai gjithnjë është i lumtur. Çdo të diel shkon në peshkim, por kurrë nuk sjell gjë në shtëpi.'
+]]}
+]
+}))
+albanianUnits13to16[3].answerPages='289'
