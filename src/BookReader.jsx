@@ -1,3 +1,4 @@
+import {transcripts} from './transcripts.js'
 import React,{useEffect,useState} from 'react'
 
 const collections=[["turkish","tr","a",8,[20,23,26,29,32,34,37,41,44,47,50,52,55],55,[20,34,52,55]],["turkish","tr","t",21,[3,8,11,14,16,19,21,24,28,32,35,39,42,46,49,54,59,62,66,70,74,78,82,85,89,93,96,101,104,108],111,[3,11,21,24,42,49,54,85,89,96,108]],["russian","ru","r",3,[5,7,9,11,13,15,18,20,22,24,27,29,32,34,36,39,41,44,46,49,51,53,55,57,59,61,63,65,67,69,70,72,75,77,79,81,84,86,88,90,93,95,98,100,102,105,108,111],113,[15,22,24,34,36,41,46,70,72,77,79,81,95,102,111]],["georgian","ka","g",1,[1,16,28,42,56,68,84,96,110,122],135,[]],["armenian","hy","f",53,[445,449,453,456,458,462,466,470,473,476,480,482,486,491,494,497,501,504,506,510,513,516,519,523,526,528,531,535,538,541,545,549,552],555,[445,449,453,456,458,462,466,470,473,476,480,482,486,491,494,497,501,504,506,510,513,516,519,523,526,528,531,535,538,541,545,549,552]],["armenian","hy","f",3,[316],317,[]],["german","de","f",11,[5],7,[]]]
@@ -28,7 +29,10 @@ export function includeBooks(lang,existing){
   const num=fixes[item.id]??item.sourceLessonNumber??Number(item.id.match(/^(?:nl|wo)-les-([0-9]+)/)?.[1])
   return num?{...item,sourceLessonNumber:num}:item
  })
- return [...normalized,...(byLanguage[lang]||[]).filter(x=>!normalized.some(a=>a.id===x.id))]
+ const books=byLanguage[lang]||[]
+ const originals=new Map(books.map(x=>[x.id,x]))
+ return [...normalized.map(x=>originals.has(x.id)?{...originals.get(x.id),...x}:x),
+   ...books.filter(x=>!normalized.some(a=>a.id===x.id)).map(x=>transcripts[x.id]?{...x,...transcripts[x.id]}:x)]
 }
 export function BookReader({item,language}){
  const [zoom,setZoom]=useState(1),[imgs,setImgs]=useState(null),[retry,setRetry]=useState(0)
