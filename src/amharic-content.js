@@ -3262,5 +3262,2084 @@ export const amharicLessons = [
         "Nous avons"
       ]
     ]
+  },
+  {
+    "id": "am-les-3",
+    "level": "A0",
+    "sourceLessonNumber": 3,
+    "title": "Leçon 3 · Une rencontre fortuite",
+    "sourceTitle": "ድንገተኛ ግንኙነት",
+    "latinTitle": "dïngätäñña gïnïññunnät",
+    "sourcePages": "PDF p. 66–87 · imprimé p. 53–74",
+    "answerPages": "Imprimé p. 333–336",
+    "dialogues": [
+      {
+        "title": "Poser des questions",
+        "audio": "1.17 et 1.18",
+        "intro": "Almaz et Hiywet rencontrent M. Mulugeta.",
+        "lines": [
+          [
+            "አልማዝ · Almaz",
+            "እንግዲህ አሁን ምግብ ቤቱ ደረስን።",
+            "ïngïdih, ahun mïgïb betu därräsïn.",
+            "Bon, nous voilà arrivées au restaurant."
+          ],
+          [
+            "ሕይወት · Hiywät",
+            "አዎ፥ መልካም ነው። እዚህ ቦታ አለ።",
+            "awo, mälkam näw. ïzzih bota allä.",
+            "Oui, très bien. Il y a de la place ici."
+          ],
+          [
+            "አልማዝ · Almaz",
+            "ኧረ! አቶ ሙሉጌታ አሉ። እሳቸው ካባቴ ጓደኞች አንዱ ናቸው። እንደምን ዋሉ አቶ ሙሉጌታ? ደህና ነዎት?",
+            "ärä! ato Mulugeta allu. ïssaččäw kabbate gwaddäññočč andu naččäw … ïndämïn walu ato Mulugeta? dähna näwot?",
+            "Oh ! Monsieur Mulugeta est ici. C'est l'un des amis de mon père… Comment allez-vous, Monsieur Mulugeta ? Vous allez bien ?"
+          ],
+          [
+            "አቶ ሙሉጌታ · Ato Mulugeta",
+            "ጤና ይስጥልኝ አልማዝ። ደህና ነኝ። እግዜር ይመስገን። እንደምን ዋልሽ? አንቺ ዛሬ ትምሕርት የለሽም እንዴ?",
+            "t’ena yïst’ïllïñ Almaz. dähna näñ, ïgzer yïmmäsgän. ïndämïn walš? anči zare tïmhïrt yälläšïm ïnde?",
+            "Bonjour, Almaz. Je vais bien, merci. Comment vas-tu ? Tu n'as pas cours aujourd'hui, dis donc ?"
+          ],
+          [
+            "አልማዝ · Almaz",
+            "ደህና ነኝ እግዜር ይመስገን። አይ፥ ዛሬ ከሰዓት በኋላ ክፍል የለንም። ሕይወት ጓደኛዬ ናት። እሷም እንደኔ ተማሪ ናት። እኔና ሕይወት ወደ አንድ ሌላ ምግብ ቤት ሄድን ነገር ግን ቦታ አላገኘንም። ምሳ መብላት ፈለግን።",
+            "dähna näñ, ïgzer yïmmäsgän. ay, zare käsäat bähwala kïfïl yällänïm. Hïywät gwaddäññaye nat. ïsswamm ïndäne tämari nat. ïnenna Hïywät wädandï lela mïgïb bet hedïn, nägär gïn bota alagäññänïmm. mïsa mäblat fällägïn.",
+            "Je vais bien, merci. Non, nous n'avons pas cours cet après-midi. Hiywet est mon amie. Nous sommes toutes les deux étudiantes. Hiywet et moi sommes allées dans un autre restaurant, mais nous n'avons pas trouvé de place. Nous voulions déjeuner."
+          ],
+          [
+            "አቶ ሙሉጌታ · Ato Mulugeta",
+            "እባካቸሁ፥ ኖር! እኔም ከናንተ ትምህርት ቤት ከብዙ ዓመት በፊት ነበርኩ። እኔና ያልማዝ አባት አብረን ተማርን። አገርሽ ዬት ነው ሕይወት? አዲስ አበባ?",
+            "ïbakkaččuh, nor! … ïnemm kännantä tïmhïrtï bet käbïzu amät bäfit näbbärkw. ïnenna y-Almaz abbat abrän tämarn. agärïš yet näw Hïywät? Addis Abäba?",
+            "Je vous en prie, joignez-vous à moi ! J'ai moi aussi fréquenté votre école il y a de nombreuses années. Le père d'Almaz et moi avons étudié ensemble. D'où viens-tu, Hiywet ? D'Addis-Abeba ?"
+          ],
+          [
+            "ሕይወት · Hiywät",
+            "አይደለም፥ አገሬ ጂማ ነው። የዛሬ ሁለት ሳምንት አዲስ አበባ ገባሁ። አባቴ በጂማ የመንግሥት ሠራተኛ ናቸው፥ ነገር ግን እዚህ አዲስ አበባ ተወለዱ። ወደዚህ ከተማ መምጣት አልፈለግሁም። አሁን ግን ካልማዝ ጋር ተዋወቅንና የከተማውን ኑሮ በጣም ለመድኩት። ትምሕርቴንም ስጨርስ እዚህ ለመኖር እፈልጋለሁ።",
+            "aydälläm, agäre Jimma näw. yäzare hulätt sammïnt Addis Abäba gäbbahw. abbate bäJimma yämängïst särratäñña naččäw, nägär gïn ïzzih Addis Abäba täwällädu. wädäzzih kätäma mämt’at alfälläghum. ahun gïn k-Almaz gar täwawwäk’ïnïnna yäkätämawn nuro bät’am lämmädkut. tïmhïrtenïmm sïč’ärrïs ïzzih lämänor ïfällïgallähw.",
+            "Non, je viens de Jimma. Je suis arrivée à Addis-Abeba il y a deux semaines. Mon père est fonctionnaire à Jimma, mais il est né ici, à Addis-Abeba. Au départ, je ne voulais pas venir en ville. Mais maintenant, j'ai fait connaissance avec Almaz et je me suis bien habituée à la vie citadine. Lorsque j'aurai terminé mes études, je voudrais vivre ici."
+          ]
+        ]
+      }
+    ],
+    "readings": [
+      {
+        "title": "Lecture · Le premier livre de Terrefe",
+        "intro": "Texte de lecture en fin d’unité, traduction française réalisée d’après le corrigé du manuel. La source ne propose pas de translittération pour cette lecture.",
+        "lines": [
+          [
+            "የተረፈ አባት የመንግሥት ሠራተኛ ነበረ ።",
+            "",
+            "Le père de Terrefe était fonctionnaire."
+          ],
+          [
+            "እናቱም ባንድ ትልቅ ቢሮ ፀሐፊ ነበረች ።",
+            "",
+            "Sa mère était secrétaire dans un grand bureau."
+          ],
+          [
+            "ሁለታቸው በከተማ ውስጥ ሠሩ ።",
+            "",
+            "Tous les deux travaillaient en ville."
+          ],
+          [
+            "አባትና እናቱ በጣም ደግ ሰዎች ነበሩ ።",
+            "",
+            "Son père et sa mère étaient des gens très gentils."
+          ],
+          [
+            "አንድ ቀን አባትዬው ከሥራው ገባና አንድ ትልቅ መጽሐፍ ለልጁ ሰጠው ።",
+            "",
+            "Un jour, son père rentra du travail et donna un grand livre à son fils."
+          ],
+          [
+            "ይህም መጽሐፍ ገና ዛሬ አለው ።",
+            "",
+            "Il possède encore ce livre aujourd'hui."
+          ],
+          [
+            "በዚህም መጽሐፍ ብዙዎች ቆንጆዎች ሥዕሎች አሉ ።",
+            "",
+            "Dans ce livre, il y a de nombreuses belles images."
+          ],
+          [
+            "ስለዚህም ተረፈ መጽሐፉን በጣም ወደደ ።",
+            "",
+            "Terrefe aime donc beaucoup ce livre."
+          ],
+          [
+            "የመጀመሪያው መጽሐፉ ነበረው ።",
+            "",
+            "C'était son premier livre."
+          ]
+        ]
+      }
+    ],
+    "vocabularyGroups": [
+      {
+        "title": "Dialogue",
+        "words": [
+          [
+            "እንግዲህ",
+            "ïngïdih",
+            "Eh bien, bon alors"
+          ],
+          [
+            "መልካም",
+            "mälkam",
+            "Excellent, bien"
+          ],
+          [
+            "አንዱ",
+            "andu",
+            "L’un de (avec la préposition ከ, ici « parmi, de »)"
+          ],
+          [
+            "እንዴ",
+            "ïnde",
+            "Comment ! Particule de surprise ; seule ou en fin d’énoncé, ex. አይደሉም እንዴ (aydällum ïnde!)"
+          ],
+          [
+            "ዛሬ",
+            "zare",
+            "Aujourd’hui"
+          ],
+          [
+            "ክፍል",
+            "kïfïl",
+            "Classe, section, pièce"
+          ],
+          [
+            "ነገር ግን",
+            "nägär gïn",
+            "Mais, cependant"
+          ],
+          [
+            "ግን",
+            "gïn",
+            "Mais, cependant (souvent après le premier mot ou groupe de la phrase)"
+          ],
+          [
+            "እባካችሁ",
+            "ïbakkaččuh",
+            "S’il vous plaît (plur. familier)"
+          ],
+          [
+            "እባክህ",
+            "ïbakkïh",
+            "S’il te plaît (masc.)"
+          ],
+          [
+            "እባክሽ",
+            "ïbakkïš",
+            "S’il te plaît (fém.)"
+          ],
+          [
+            "እባክዎ",
+            "ïbakkïwo",
+            "S’il vous plaît (poli)"
+          ],
+          [
+            "ያው",
+            "yaw",
+            "Le même ; démonstratif ያ + ‑w. ወደዚያው est ወደ + ያው."
+          ],
+          [
+            "አገር",
+            "agär",
+            "Pays, terre, région d’origine"
+          ],
+          [
+            "ሳምንት",
+            "sammïnt",
+            "Semaine"
+          ],
+          [
+            "የዛሬ ሁለት ሳምንት",
+            "yäzare hulätt sammïnt",
+            "Il y a deux semaines (litt. aujourd'hui deux semaines)"
+          ],
+          [
+            "መንግሥት",
+            "mängïst",
+            "Gouvernement, État"
+          ],
+          [
+            "ሠራተኛ",
+            "särratäñña",
+            "Travailleur"
+          ],
+          [
+            "ኑሮ",
+            "nuro",
+            "Vie, mode de vie"
+          ]
+        ]
+      },
+      {
+        "title": "Formes verbales",
+        "words": [
+          [
+            "ደረስን",
+            "därräsïn",
+            "Nous sommes arrivés ; un bref ï facilite la prononciation du groupe final sn, comme dans hedïn et fällägïn."
+          ],
+          [
+            "ደረስኩ",
+            "därräskw",
+            "Je suis arrivé (‑ኩ se prononce ‑kw si aucun suffixe ne suit)"
+          ],
+          [
+            "ገባሁ",
+            "gäbbahw",
+            "Je suis entré, arrivé"
+          ],
+          [
+            "ሄድን",
+            "hedïn",
+            "Nous sommes allés"
+          ],
+          [
+            "ሄድኩ",
+            "hedkw",
+            "Je suis allé"
+          ],
+          [
+            "ነበርኩ",
+            "näbbärkw",
+            "J’étais"
+          ],
+          [
+            "ፈለግን",
+            "fällägïn",
+            "Nous voulions"
+          ],
+          [
+            "መብላት ፈለግን",
+            "mäblat fällägïn",
+            "Nous voulions manger"
+          ],
+          [
+            "አልፈለግሁም",
+            "alfälläghum",
+            "Je ne voulais pas"
+          ],
+          [
+            "መምጣት አልፈለግሁም",
+            "mämt’at alfälläghum",
+            "Je ne voulais pas venir"
+          ],
+          [
+            "አላገኘንም",
+            "alagäññänïm",
+            "Nous n’avons pas trouvé"
+          ],
+          [
+            "ተማርን",
+            "tämarn",
+            "Nous avons étudié"
+          ],
+          [
+            "አብረን ተማርን",
+            "abrän tämarn",
+            "Nous avons étudié ensemble (litt. étant ensemble, nous avons étudié)"
+          ],
+          [
+            "ተወለዱ",
+            "täwällädu",
+            "Il est né (poli)"
+          ],
+          [
+            "ተዋወቅን",
+            "täwawwäk’ïn",
+            "Nous avons fait connaissance"
+          ],
+          [
+            "ለመድኩ",
+            "lämmädkw",
+            "Je me suis habitué, familiarisé"
+          ],
+          [
+            "ለመድኩት",
+            "lämmädkut",
+            "Je m’y suis habitué"
+          ],
+          [
+            "ስጨርስ",
+            "sïč’ärrïs",
+            "Quand je termine"
+          ],
+          [
+            "መቀመጥ",
+            "mäk’k’ämät’",
+            "Habiter, s’installer"
+          ],
+          [
+            "የለሽም",
+            "yälläšïm",
+            "Tu n’as pas (fém.)"
+          ],
+          [
+            "የለንም",
+            "yällänïm",
+            "Nous n’avons pas"
+          ],
+          [
+            "ኖር",
+            "nor",
+            "Bienvenue ! Formule d’accueil à une personne qui arrive"
+          ]
+        ]
+      },
+      {
+        "title": "Verbes usuels au passé simple (forme de citation)",
+        "words": [
+          [
+            "ነገረ",
+            "näggärä",
+            "Parler"
+          ],
+          [
+            "አወቀ",
+            "awwak’ä",
+            "Savoir, connaître"
+          ],
+          [
+            "ወሰደ",
+            "wässädä",
+            "Prendre, emporter"
+          ],
+          [
+            "ወጣ",
+            "wät’t’a",
+            "Monter, sortir"
+          ],
+          [
+            "በላ",
+            "bälla",
+            "Manger"
+          ],
+          [
+            "ጠጣ",
+            "t’ät’t’a",
+            "Boire"
+          ],
+          [
+            "ገዛ",
+            "gäzza",
+            "Acheter"
+          ],
+          [
+            "ሼጠ",
+            "šet’ä",
+            "Vendre"
+          ],
+          [
+            "ጀመረ",
+            "jämmärä",
+            "Commencer"
+          ],
+          [
+            "ጨረሰ",
+            "č’ärräsä",
+            "Finir"
+          ],
+          [
+            "ሰማ",
+            "sämma",
+            "Entendre"
+          ],
+          [
+            "አየ",
+            "ayyä",
+            "Voir"
+          ],
+          [
+            "ከፈተ",
+            "käffätä",
+            "Ouvrir"
+          ],
+          [
+            "ዘጋ",
+            "zägga",
+            "Fermer"
+          ],
+          [
+            "ሠራ",
+            "särra",
+            "Faire, travailler"
+          ],
+          [
+            "ቆየ",
+            "k’oyyä",
+            "Attendre, rester sur place"
+          ],
+          [
+            "ጻፈ",
+            "s’afä",
+            "Écrire"
+          ],
+          [
+            "ላከ",
+            "lakä",
+            "Envoyer"
+          ]
+        ]
+      },
+      {
+        "title": "Lecture",
+        "words": [
+          [
+            "ተመለሰ",
+            "tämälläsä",
+            "Il est retourné, revenu"
+          ],
+          [
+            "ሰጠው",
+            "sät’t’äw",
+            "Il lui a donné"
+          ]
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Objectifs de l’unité",
+        "text": "Exprimer la possession avec les équivalents d’« avoir », conjuguer le passé simple et utiliser l’article défini."
+      },
+      {
+        "title": "1 · Un des amis de mon père",
+        "text": "ካባቴ ጓደኞች አንዱ (kabbate gwaddäññočč andu) signifie « un des amis de mon père », littéralement « l’un parmi les amis de mon père ». La préposition possessive የ‑ disparaît si une autre préposition est ajoutée au début du groupe : ያባቴ ጓደኞች (yabbate gwaddäññočč) les amis de mon père ; ካባቴ ጓደኞች (kabbate gwaddäññočč) parmi les amis de mon père."
+      },
+      {
+        "title": "2 · Accueillir une personne",
+        "text": "ኖር (nor) signifie « bienvenue ! » lorsqu’un visiteur rejoint un groupe. Les personnes assises se lèvent généralement. Certaines régions emploient ኑሩ (nuru) ou ይኑሩ (yïnuru, poli), formes liées au verbe ኖረ (norä), rester. On peut répondre በግዜር (bägzer) ou በግዜር አይገባም (bägzer ayïggäbbam), littéralement « par Dieu, ce n’est pas juste ! ». Une formule plus générale est እንኳን ደኅና መጡ (ïnkwan dähna mät’t’u), littéralement « comme c’est bien que vous soyez arrivé sain et sauf ! ».",
+        "headers": [
+          "Registre",
+          "Forme du verbe venir",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Masculin familier",
+            "መጣህ",
+            "mät’t’ah"
+          ],
+          [
+            "Féminin familier",
+            "መጣሽ",
+            "mät’t’aš"
+          ],
+          [
+            "Pluriel familier",
+            "መጣችሁ",
+            "mät’t’aččuh"
+          ],
+          [
+            "Poli",
+            "መጡ",
+            "mät’t’u"
+          ]
+        ]
+      },
+      {
+        "title": "3 · Les verbes réciproques",
+        "text": "ካልማዝ ጋር ተዋወቅን (k-Almaz gar täwawwäk’ïn) signifie « j’ai fait connaissance avec Almaz », littéralement « nous avons fait connaissance l’un avec l’autre, avec Almaz ». Puisque l’action implique les deux personnes, le verbe est à la première personne du pluriel même si Hiywet parle d’elle seule. De même, ተገናኘ (tägänaññä) signifie se rencontrer ; ካንተ ጋር ተገናኘን (kantä gar tägänaññän) : littéralement « nous nous sommes rencontrés avec toi », donc « je t’ai rencontré »."
+      },
+      {
+        "title": "Repères de compréhension",
+        "text": "Le manuel prévoit une pratique de compréhension (audio 1.19). La photographie de la page 58 porte la légende ባሕላዊ ምግብ, nourriture traditionnelle. La lecture finale est présentée dans l’onglet Dialogue sans scan. Son texte ne comporte pas de transcription latine dans le manuel."
+      }
+    ],
+    "grammar": [
+      {
+        "title": "Exprimer la possession : avoir",
+        "text": "Il n’existe pas de verbe autonome « avoir » : on emploie አለ (il y a), ou son négatif የለም, avec un suffixe qui désigne le possesseur. Le sujet est la chose possédée ; le verbe s’accorde avec elle au masculin, au féminin ou au pluriel. አንድ ልጅ አለኝ (andï lïjj alläñ) : j’ai un fils ; ሁለት ልጆች አሉኝ (hulätt lïjjočč alluñ) : j’ai deux fils ; አንዲት ልጅ አለችኝ (andit lïjj alläččïñ) : j’ai une fille. Le suffixe du possesseur se place avant le -ም négatif : መጽሐፍ አለኝ (mäs’haf alläñ) / መጽሐፍ የለኝም (mäs’haf yälläñïm).",
+        "headers": [
+          "Possesseur",
+          "Terminaison"
+        ],
+        "rows": [
+          [
+            "À moi",
+            "-ñ, -ïñ"
+          ],
+          [
+            "À toi (m.)",
+            "-h, -ïh"
+          ],
+          [
+            "À toi (f.)",
+            "-š, -ïš"
+          ],
+          [
+            "À lui",
+            "-w (m.), -ïw (f.), -t (pl.)"
+          ],
+          [
+            "À elle",
+            "-at"
+          ],
+          [
+            "À nous",
+            "-n, -ïn"
+          ],
+          [
+            "À vous (pl.)",
+            "-aččuh"
+          ],
+          [
+            "À eux/elles",
+            "-aččäw"
+          ],
+          [
+            "À vous (poli)",
+            "-wo/-wot"
+          ],
+          [
+            "À lui/elle (poli)",
+            "-aččäw"
+          ]
+        ],
+        "after": "Les suffixes -h, -š, -n prennent ï après les formes féminines አለች, የለች-, ነበረች et አልነበረች-."
+      },
+      {
+        "title": "Avoir : tableau affirmatif",
+        "headers": [
+          "Possesseur",
+          "Objet masc.",
+          "Objet fém.",
+          "Objet pluriel"
+        ],
+        "rows": [
+          [
+            "Je",
+            "አለኝ · alläñ",
+            "አለችኝ · alläččïñ",
+            "አሉኝ · alluñ"
+          ],
+          [
+            "Tu (m.)",
+            "አለህ · alläh",
+            "አለችህ · alläččïh",
+            "አሉህ · alluh"
+          ],
+          [
+            "Tu (f.)",
+            "አለሽ · alläš",
+            "አለችሽ · alläččïš",
+            "አሉሽ · alluš"
+          ],
+          [
+            "Il",
+            "አለው · alläw",
+            "አለችው · alläččïw",
+            "አሉት · allut"
+          ],
+          [
+            "Elle",
+            "አላት · allat",
+            "አለቻት · alläččat",
+            "አሉዋት · alluwat"
+          ],
+          [
+            "Nous",
+            "አለን · alläñ (transcription imprimée ; lire allän)",
+            "አለችን · alläččïn",
+            "አሉን · allun"
+          ],
+          [
+            "Vous (pl.)",
+            "አላችሁ · allaččuh",
+            "አለቻችሁ · alläččaččuh",
+            "አሉዋችሁ · alluwaččuh"
+          ],
+          [
+            "Ils/elles",
+            "አላቸው · allaččäw",
+            "አለቻቸው · alläččaččäw",
+            "አሉዋቸው · alluwaččäw"
+          ],
+          [
+            "Vous (poli)",
+            "አለዎ · alläwo",
+            "አለችዎ · alläččwo",
+            "አሉዎ · alluwo"
+          ]
+        ],
+        "after": "አለህ, አለሽ, አላችሁ et አለን peuvent, selon le contexte, exprimer « être » ou « avoir ». Le registre poli de la 3e personne correspond au pluriel."
+      },
+      {
+        "title": "Ne pas avoir : tableau négatif",
+        "headers": [
+          "Possesseur",
+          "Objet masc.",
+          "Objet fém.",
+          "Objet pluriel"
+        ],
+        "rows": [
+          [
+            "Je",
+            "የለኝም · yälläñïm",
+            "የለችኝም · yälläččïñïm",
+            "የሉኝም · yälluñïm"
+          ],
+          [
+            "Tu (m.)",
+            "የለህም · yällähïm",
+            "የለችህም · yälläččïhïm",
+            "የሉህም · yälluhïm"
+          ],
+          [
+            "Tu (f.)",
+            "የለሽም · yälläšïm",
+            "የለችሽም · yälläččïšïm",
+            "የሉሽም · yällušïm"
+          ],
+          [
+            "Il",
+            "የለውም · yälläwm",
+            "የለችውም · yälläččïwm",
+            "የሉትም · yällutïm"
+          ],
+          [
+            "Elle",
+            "የላትም · yällatïm",
+            "የለቻትም · yälläččatïm",
+            "የሉዋትም · yälluwatïm"
+          ],
+          [
+            "Nous",
+            "የለንም · yällänïm",
+            "የለችንም · yälläččïnïm",
+            "የሉንም · yällunïm"
+          ],
+          [
+            "Vous (pl.)",
+            "የላችሁም · yällaččïhum",
+            "የለቻችሁም · yälläččaččïhum",
+            "የሉዋችሁም · yälluwaččïhum"
+          ],
+          [
+            "Ils/elles",
+            "የላቸውም · yällaččäwm",
+            "የለቻቸውም · yälläččaččäwm",
+            "የሉዋቸውም · yälluwaččäwm"
+          ],
+          [
+            "Vous (poli)",
+            "የለዎትም · yälläwotïm",
+            "የለችዎትም · yälläččwotïm",
+            "የሉዎትም · yälluwotïm"
+          ]
+        ]
+      },
+      {
+        "title": "Avoir au passé",
+        "text": "Remplacer አለ, አለች, አሉ par ነበረ, ነበረች, ነበሩ (näbbärä, näbbäräčč, näbbäru). Au négatif : አልነበረ-, አልነበረች-, አልነበሩ- et ajouter -ም après le suffixe du possesseur. ልጅ ነበረኝ (lïjj näbbäräñ) : j’avais un fils ; ልጅ አልነበረኝም (lïjj alnäbbäräñïm) : je n’avais pas de fils."
+      },
+      {
+        "title": "Le passé simple : les six classes",
+        "text": "Le passé simple (perfectif) est le temps de base. La troisième personne masculine est la forme de citation dans les dictionnaires. Les verbes de trois consonnes (trilitères) ont trois signes du premier ordre ; les bilitères présentent cinq formes. Apprendre la classe aide à former les autres temps. Certains verbes sont dérivés, par exemple አገኘ de *ገኘ (2-lit2), ተማረ de *ማረ (2-lit3), ተዋወቀ de አወቀ et ተወለደ de ወለደ.",
+        "headers": [
+          "Classe",
+          "Exemple",
+          "Radical"
+        ],
+        "rows": [
+          [
+            "3-lit",
+            "ደረሰ, ፈለገ",
+            "därräs-, fälläg-"
+          ],
+          [
+            "2-lit1",
+            "መጣ (1er + 4e ordre)",
+            "mät’t’a-"
+          ],
+          [
+            "2-lit2",
+            "ሰጠ (1er + 1er ordre)",
+            "sät’t’ä-"
+          ],
+          [
+            "2-lit3",
+            "ጻፈ (4e + 1er ordre)",
+            "s’af-"
+          ],
+          [
+            "2-lit4",
+            "ሄደ (5e + 1er ordre)",
+            "hed-"
+          ],
+          [
+            "2-lit5",
+            "ሆነ (7e + 1er ordre)",
+            "hon-"
+          ]
+        ],
+        "after": "Les classes 2-lit1 et 2-lit2 ont un radical terminé par une voyelle ; les autres par une consonne. አለ (allä-) ressemble à un passé simple de classe 2-lit2 mais signifie « être » au présent."
+      },
+      {
+        "title": "Terminaisons personnelles du passé simple",
+        "headers": [
+          "Personne",
+          "Terminaison"
+        ],
+        "rows": [
+          [
+            "Je",
+            "-hw, -kw (après consonne seulement)"
+          ],
+          [
+            "Tu (m.)",
+            "-h, -k (après consonne seulement)"
+          ],
+          [
+            "Tu (f.)",
+            "-š"
+          ],
+          [
+            "Il",
+            "-ä"
+          ],
+          [
+            "Elle",
+            "-äčč"
+          ],
+          [
+            "Nous",
+            "-n, -ïn"
+          ],
+          [
+            "Vous",
+            "-aččuh"
+          ],
+          [
+            "Ils/elles et formes polies",
+            "-u (remplace la voyelle finale)"
+          ]
+        ],
+        "after": "La voyelle ï évite certains groupes consonantiques : ነገርን (näggärn), nous avons parlé ; ደረስን (därräsïn), nous sommes arrivés. Sauf ነው, les verbes utilisent la 3e personne plurielle aux 2e et 3e personnes polies."
+      },
+      {
+        "title": "3-lit · ደረሰ — arriver",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "ደረስኩ/ደረስሁ",
+            "därräskw, därräshw"
+          ],
+          [
+            "Tu (m.)",
+            "ደረስክ/ደረስህ",
+            "därräsk, därräsh"
+          ],
+          [
+            "Tu (f.)",
+            "ደረስሽ",
+            "därräsš"
+          ],
+          [
+            "Il",
+            "ደረሰ",
+            "därräsä"
+          ],
+          [
+            "Elle",
+            "ደረሰች",
+            "därräsäčč"
+          ],
+          [
+            "Nous",
+            "ደረስን",
+            "därräsïn"
+          ],
+          [
+            "Vous (pl.)",
+            "ደረሳችሁ",
+            "därräsaččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "ደረሱ",
+            "därräsu"
+          ]
+        ]
+      },
+      {
+        "title": "2-lit1 · መጣ — venir",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "መጣሁ",
+            "mät’t’ahw"
+          ],
+          [
+            "Tu (m.)",
+            "መጣህ",
+            "mät’t’ah"
+          ],
+          [
+            "Tu (f.)",
+            "መጣሽ",
+            "mät’t’aš"
+          ],
+          [
+            "Il",
+            "መጣ",
+            "mät’t’a"
+          ],
+          [
+            "Elle",
+            "መጣች",
+            "mät’t’ačč"
+          ],
+          [
+            "Nous",
+            "መጣን",
+            "mät’t’an"
+          ],
+          [
+            "Vous (pl.)",
+            "መጣችሁ",
+            "mät’t’aččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "መጡ",
+            "mät’t’u"
+          ]
+        ]
+      },
+      {
+        "title": "2-lit2 · ሰጠ — donner",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "ሰጠሁ",
+            "sät’t’ähw"
+          ],
+          [
+            "Tu (m.)",
+            "ሰጠህ",
+            "sät’t’äh"
+          ],
+          [
+            "Tu (f.)",
+            "ሰጠሽ",
+            "sät’t’äš"
+          ],
+          [
+            "Il",
+            "ሰጠ",
+            "sät’t’ä"
+          ],
+          [
+            "Elle",
+            "ሰጠች",
+            "sät’t’äčč"
+          ],
+          [
+            "Nous",
+            "ሰጠን",
+            "sät’t’än"
+          ],
+          [
+            "Vous (pl.)",
+            "ሰጣችሁ",
+            "sät’t’aččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "ሰጡ",
+            "sät’t’u"
+          ]
+        ]
+      },
+      {
+        "title": "2-lit3 · ጻፈ — écrire",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "ጻፍኩ/ጻፍሁ",
+            "s’afkw, s’afhw"
+          ],
+          [
+            "Tu (m.)",
+            "ጻፍክ/ጻፍህ",
+            "s’afk, s’afh"
+          ],
+          [
+            "Tu (f.)",
+            "ጻፍሽ",
+            "s’afš"
+          ],
+          [
+            "Il",
+            "ጻፈ",
+            "s’afä"
+          ],
+          [
+            "Elle",
+            "ጻፈች",
+            "s’afäčč"
+          ],
+          [
+            "Nous",
+            "ጻፍን",
+            "s’afïn"
+          ],
+          [
+            "Vous (pl.)",
+            "ጻፋችሁ",
+            "s’afaččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "ጻፉ",
+            "s’afu"
+          ]
+        ]
+      },
+      {
+        "title": "2-lit4 · ሄደ — aller",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "ሄድኩ/ሄድሁ",
+            "hedkw, hedhw"
+          ],
+          [
+            "Tu (m.)",
+            "ሄድክ/ሄድህ",
+            "hedk, hedh"
+          ],
+          [
+            "Tu (f.)",
+            "ሄድሽ",
+            "hedš"
+          ],
+          [
+            "Il",
+            "ሄደ",
+            "hedä"
+          ],
+          [
+            "Elle",
+            "ሄደች",
+            "hedäčč"
+          ],
+          [
+            "Nous",
+            "ሄድን",
+            "hedïn"
+          ],
+          [
+            "Vous (pl.)",
+            "ሄዳችሁ",
+            "hedaččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "ሄዱ",
+            "hedu"
+          ]
+        ]
+      },
+      {
+        "title": "2-lit5 · ሆነ — devenir",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "ሆንኩ/ሆንሁ",
+            "honkw, honhw"
+          ],
+          [
+            "Tu (m.)",
+            "ሆንክ/ሆንህ",
+            "honk, honh"
+          ],
+          [
+            "Tu (f.)",
+            "ሆንሽ",
+            "honš"
+          ],
+          [
+            "Il",
+            "ሆነ",
+            "honä"
+          ],
+          [
+            "Elle",
+            "ሆነች",
+            "honäčč"
+          ],
+          [
+            "Nous",
+            "ሆንን/ሆን",
+            "honïn, honn"
+          ],
+          [
+            "Vous (pl.)",
+            "ሆናችሁ",
+            "honaččuh"
+          ],
+          [
+            "Ils/elles, poli",
+            "ሆኑ",
+            "honu"
+          ]
+        ]
+      },
+      {
+        "title": "Le passé simple négatif",
+        "text": "Ajouter le préfixe አል- et le suffixe -ም : ነበረ (näbbärä, il était) → አልነበረም (alnäbbäräm, il n’était pas). Si le verbe débute par l, le double l peut s’écrire አልለመደም ou አለመደም (allämmädäm, il ne s’est pas habitué) ; አልላከም ou አላከም (allakäm, il n’a pas envoyé). Avec a initial : አወቀ (awwäk’ä, il savait) → አላወቀም (alawwäk’äm, il ne savait pas). Exemple : ፈለገ (vouloir).",
+        "headers": [
+          "Personne",
+          "Amharique",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "Je",
+            "አልፈለግሁም",
+            "alfälläghum"
+          ],
+          [
+            "Tu (m.)",
+            "አልፈለግህም",
+            "alfälläghïm"
+          ],
+          [
+            "Tu (f.)",
+            "አልፈለግሽም",
+            "alfällägšïm"
+          ],
+          [
+            "Il",
+            "አልፈለገም",
+            "alfällägäm"
+          ],
+          [
+            "Elle",
+            "አልፈለገችም",
+            "alfällägäččïm"
+          ],
+          [
+            "Nous",
+            "አልፈለግንም",
+            "alfällägnïm"
+          ],
+          [
+            "Vous (pl.)",
+            "አልፈለጋችሁም",
+            "alfällägaččïhum"
+          ],
+          [
+            "Ils/elles, poli",
+            "አልፈለጉም",
+            "alfällägum"
+          ]
+        ],
+        "after": "Au négatif, les finales de la 1re personne du singulier et de la 2e du pluriel se prononcent comme elles s’écrivent : ከፈልኩ (käffälkw, j’ai payé) → አልከፈልኩም (alkäffälkum) ; ከፈላችሁ (käffälaččuh) → አልከፈላችሁም (alkäffälaččïhum)."
+      },
+      {
+        "title": "L’article défini",
+        "text": "L’article défini est un suffixe du nom ou du pronom et s’emploie pour une chose déjà connue des interlocuteurs, moins souvent qu’en français. Masculin et pluriel : -u après consonne, -w après voyelle ; féminin : -wa.",
+        "headers": [
+          "Suffixe",
+          "Amharique",
+          "Translittération",
+          "Français"
+        ],
+        "rows": [
+          [
+            "-u",
+            "ቤቱ",
+            "betu",
+            "la maison"
+          ],
+          [
+            "-u",
+            "ልጁ",
+            "lïjju",
+            "l’enfant, le garçon"
+          ],
+          [
+            "-u",
+            "ቤቶቹ",
+            "betočču",
+            "les maisons"
+          ],
+          [
+            "-u",
+            "ከተማዎቹ",
+            "kätämawočču",
+            "les villes"
+          ],
+          [
+            "-w",
+            "ተማሪው",
+            "tämariw",
+            "l’étudiant"
+          ],
+          [
+            "-w",
+            "ምሳው",
+            "mïsaw",
+            "le déjeuner"
+          ],
+          [
+            "-w",
+            "ኑሮው",
+            "nurow",
+            "la vie"
+          ],
+          [
+            "-wa",
+            "ከተማዋ",
+            "kätämawa",
+            "la ville"
+          ],
+          [
+            "-wa",
+            "ልጅዋ",
+            "lïjjwa",
+            "la fille"
+          ]
+        ],
+        "after": "Autres formes féminines : -itu / -itwa (après voyelle -yitu / -yitwa) : ልጂቱ, ልጂቷ (lïjjitu, lïjjitwa) ; ከተማዪቱ, ከተማዪቷ (kätämayitu, kätämayitwa). Formes étendues : ሰውዬው (säwïyyew, l’homme), ሴትዮዋ (setïyyowa, la femme), አባትዬው (abbatïyyew, le père), እናትዮዋ (ïnnatïyyowa, la mère). Avec un adjectif, l’article se reporte sur lui : ትልቁ ቤት (tïllïk’u bet, la grande maison) ; ትንሽዋ ልጅ (tïnnïšwa lïjj, la petite fille)."
+      },
+      {
+        "title": "Suffixes possessifs",
+        "text": "L’usage le plus courant est le suffixe possessif : የኔ ስም (yäne sïm) = ስሜ (sïme), mon nom. Dans le dialogue : አባቴ, mon père ; አገሬ, ma région natale ; አገርሽ, ta région natale ; ሁለታችን, nous deux. Pour -aččïn/-aččuh/-aččäw, après o/u on insère w, après i/e on insère y, après a on élide le a du suffixe.",
+        "headers": [
+          "Possesseur",
+          "Après consonne",
+          "Après voyelle",
+          "Exemples"
+        ],
+        "rows": [
+          [
+            "Mon",
+            "-e",
+            "-ye",
+            "ቤቴ, ተማሪዬ · bete, tämariye"
+          ],
+          [
+            "Ton (m.)",
+            "-ïh",
+            "-h",
+            "ቤትህ, ተማሪህ · betïh, tämarih"
+          ],
+          [
+            "Ton (f.)",
+            "-ïš",
+            "-š",
+            "ቤትሽ, ተማሪሽ · betïš, tämariš"
+          ],
+          [
+            "Son (à lui)",
+            "-u",
+            "-w",
+            "ቤቱ, ተማሪው · betu, tämariw"
+          ],
+          [
+            "Son (à elle)",
+            "-wa",
+            "-wa",
+            "ቤትዋ, ተማሪዋ · betwa, tämariwa"
+          ],
+          [
+            "Son (poli)",
+            "-aččäw",
+            "-aččäw/-yaččäw/-waččäw",
+            "ቤታቸው, ተማሪያቸው, ዳቦዋቸው · betaččäw, tämariyaččäw, dabbowaččäw"
+          ],
+          [
+            "Notre",
+            "-aččïn",
+            "-aččïn/-yaččïn/-waččïn",
+            "ቤታችን, ተማሪያችን, ዳቦዋችን · betaččïn, tämariyaččïn, dabbowaččïn"
+          ],
+          [
+            "Votre (pl.)",
+            "-aččuh",
+            "-aččuh/-yaččuh/-waččuh",
+            "ቤታችሁ, ተማሪያችሁ, ዳቦዋችሁ · betaččuh, tämariyaččuh, dabbowaččuh"
+          ],
+          [
+            "Leur",
+            "-aččäw",
+            "-aččäw/-yaččäw/-waččäw",
+            "ቤታቸው, ተማሪያቸው, ዳቦዋቸው · betaččäw, tämariyaččäw, dabbowaččäw"
+          ],
+          [
+            "Votre (poli)",
+            "-wo",
+            "-wo",
+            "ቤትዎ, ተማሪዎ · betwo, tämariwo"
+          ]
+        ],
+        "after": "Les suffixes de 3e personne singulière et les articles définis ont la même forme : ተማሪው = l’étudiant ou son étudiant (à lui) ; መኪናዋ = la voiture ou sa voiture (à elle) ; ልጆቹ = les enfants ou ses enfants (à lui)."
+      },
+      {
+        "title": "Adjectifs et noms avec possessif",
+        "text": "Un nom portant un possessif est défini ; l’adjectif qui l’accompagne porte donc l’article défini.",
+        "headers": [
+          "Amharique",
+          "Translittération",
+          "Français"
+        ],
+        "rows": [
+          [
+            "ቤቴ",
+            "bete",
+            "ma maison"
+          ],
+          [
+            "ትልቁ ቤት",
+            "tïllïk’u bet",
+            "la grande maison"
+          ],
+          [
+            "ትልቁ ቤቴ",
+            "tïllïk’u bete",
+            "ma grande maison"
+          ],
+          [
+            "እኅትህ",
+            "ïhïtïh",
+            "ta sœur"
+          ],
+          [
+            "ትንሽዋ እኅት",
+            "tïnnïšwa ïhït",
+            "la petite sœur"
+          ],
+          [
+            "ትንሽዋ እኅትህ",
+            "tïnnïšwa ïhïtïh",
+            "ta petite sœur"
+          ],
+          [
+            "ተማሪዎቻችን",
+            "tämariwoččaččïn",
+            "nos étudiants"
+          ],
+          [
+            "ትጉዎቹ ተማሪዎች",
+            "tïguwočču tämariwočč",
+            "les étudiants travailleurs"
+          ],
+          [
+            "ትጉዎቹ ተማሪዎቻችን",
+            "tïguwočču tämariwoččaččïn",
+            "nos étudiants travailleurs"
+          ]
+        ]
+      },
+      {
+        "title": "Écriture : les lettres homophones",
+        "text": "ትምሕርት et ትምህርት se prononcent tïmhïrt. Plusieurs signes anciennement distincts en guèze représentent aujourd’hui le même son en amharique ; certains restent distincts en tigrinya. Les graphies varient : ሦስት et ሶስት (sost, trois). Les appellations traditionnelles distinguent les signes, avec des variantes.",
+        "headers": [
+          "Signe",
+          "Nom",
+          "Translittération"
+        ],
+        "rows": [
+          [
+            "ሰ",
+            "ሰ እሳት / እሳቱ ሰ",
+            "sä ïsat / ïsatu sä"
+          ],
+          [
+            "ሠ",
+            "ሠ ንጉሥ / ንጉሡ ሠ",
+            "sä nïgus / nïgusu sä"
+          ],
+          [
+            "ጸ",
+            "ጸ ጸሎት / ጸሎቱ ጸ",
+            "s’ä s’älot / s’älotu s’ä"
+          ],
+          [
+            "ፀ",
+            "ፀ ፀሐይ / ፀሐዩ ፀ",
+            "s’ä s’ähay / s’ähayu s’ä"
+          ],
+          [
+            "አ",
+            "አ አሌፍ / አሌፉ አ",
+            "a alef / alefu a"
+          ],
+          [
+            "ዐ",
+            "ዐ ዓይን / ዓይኑ ዐ",
+            "a ayn / aynu a"
+          ],
+          [
+            "ሀ",
+            "ሀ ሃሌታ / ሃሌታው ሀ",
+            "ha halleta / halletaw ha"
+          ],
+          [
+            "ሐ",
+            "ሐ ሐመር / ሐመሩ ሐ",
+            "ha hamär / hamäru ha"
+          ],
+          [
+            "ኀ",
+            "ኀ ብዙኃን / ብዙኃኑ ኀ",
+            "ha bïzuhan / bïzuhanu ha"
+          ],
+          [
+            "ኸ",
+            "ኸ",
+            "hä"
+          ]
+        ],
+        "after": "Le quatrième signe de h, ኸ, se prononce hä au premier ordre et c’est aussi son nom."
+      }
+    ],
+    "exercises": [
+      {
+        "title": "Exercice 1",
+        "instruction": "Complétez les phrases avec la forme correcte de « avoir ».",
+        "rows": [
+          [
+            "እኔ ወንድም __________ ።",
+            "አለኝ"
+          ],
+          [
+            "እኛ ዛሬ ትምሕርት __________ ።",
+            "አለን"
+          ],
+          [
+            "አልማዝ ትንሽ እኅት __________ ።",
+            "አለቻት"
+          ],
+          [
+            "ተረፈ ስንት መጽሐፍ __________ ?",
+            "አለው"
+          ],
+          [
+            "አንተ ሁለት መኪናዎች __________ ?",
+            "አሉህ"
+          ],
+          [
+            "ወይዘሮ ፀሐይ ሁለት ልጆች __________ ።",
+            "አሉዋቸው"
+          ],
+          [
+            "አንቺ ብዙ ገንዘብ __________ ? አዎ ፥ ብዙ ገንዘብ __________ ።",
+            "አለሽ — አለኝ"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 2",
+        "instruction": "Reprenez les phrases de l’exercice 1 : a) mettez-les à la forme négative ; b) mettez-les au passé.",
+        "rows": [
+          [
+            "እኔ ወንድም __________ ።",
+            "a) የለኝም ። b) ነበረኝ ።"
+          ],
+          [
+            "እኛ ዛሬ ትምሕርት __________ ።",
+            "a) የለንም ። b) ነበረንም ። (forme imprimée dans le corrigé ; attendu au passé affirmatif : ነበረን)"
+          ],
+          [
+            "አልማዝ ትንሽ እኅት __________ ።",
+            "a) የለቻትም ። b) ነበረቻት ።"
+          ],
+          [
+            "ተረፈ ስንት መጽሐፍ __________ ?",
+            "a) የለውም? b) ነበረው?"
+          ],
+          [
+            "አንተ ሁለት መኪናዎች __________ ?",
+            "a) የሉህም? b) ነበሩህ?"
+          ],
+          [
+            "ወይዘሮ ፀሐይ ሁለት ልጆች __________ ።",
+            "a) የሉዋቸውም ። b) ነበሩዋቸው ።"
+          ],
+          [
+            "አንቺ ብዙ ገንዘብ __________ ? አዎ ፥ ብዙ ገንዘብ __________ ።",
+            "a) የለሽም? አይደለም … የለኝም ። b) ነበረሸ? አዎ ፥ … ነበረኝ ።"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 3",
+        "instruction": "Comment diriez-vous en amharique ?",
+        "rows": [
+          [
+            "Asäffa et Hirut ont quatre enfants.",
+            "አሰፋና ኂሩት አራት ልጆች አሉዋቸው ።"
+          ],
+          [
+            "Nous n’avons pas beaucoup d’argent.",
+            "ብዙ ገንዘብ የለንም ።"
+          ],
+          [
+            "La femme de M. Mulugeta a une voiture rouge.",
+            "ያቶ ሙሉጌታ ሚስት ቀይ መኪና አላቸው/አላት ።"
+          ],
+          [
+            "J’ai eu beaucoup de cours hier.",
+            "ትናንትና ብዙ ትምሕርት (ክፍሎች) ነበረኝ/ነበሩኝ ።"
+          ],
+          [
+            "Mme Tsehay avait un beau restaurant.",
+            "ወይዘሮ ፀሐይ ቆንጆ ምግብ ቤት ነበራት/ነበራቸው ።"
+          ],
+          [
+            "L’enseignant n’avait pas de livres.",
+            "አስተማሪው መጽሐፍ አልነበራቸውም/አልነበረውም ።"
+          ],
+          [
+            "As-tu beaucoup de frères ? Non, je n’ai pas de frère.",
+            "ብዙ ውንድሞች አሉህ/አሉሽ/አሉዎ? አይ ፥ ወንድም የለኝም ።"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 4",
+        "instruction": "Dites en amharique a) que vous avez les éléments suivants ; b) que vous ne les avez pas.",
+        "rows": [
+          [
+            "አዲስ መኪና",
+            "a) አለኝ b) የለኝም (formes données par le manuel)"
+          ],
+          [
+            "ሦስት ሚስቶች",
+            "a) አሉኝ b) የሉኝም"
+          ],
+          [
+            "ሁለት ወንድሞችና አንዲት እህት",
+            "a) አሉኝ b) የሉኝም"
+          ],
+          [
+            "ጥሩ መንግሥት",
+            "a) አለኝ b) የለኝም"
+          ],
+          [
+            "ብዙ ኢትዮጵያውያን አስተማሪዎች",
+            "a) አሉኝ b) የሉኝም"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 5",
+        "instruction": "Réécrivez chaque phrase en conjuguant le verbe entre parenthèses. Vous pouvez consulter le glossaire si nécessaire.",
+        "rows": [
+          [
+            "ሕይወት ምሳ (አልፈለገም) ።",
+            "አልፈለገችም"
+          ],
+          [
+            "እኔና ተረፈ ወደ ፖስታ ቤት (ሄደ) ።",
+            "ሄድን"
+          ],
+          [
+            "አቶ ሙሉጌታ ስንት ገንዘብ (አለው)? ብዙ ገንዘብ (የለውም) ።",
+            "አላቸው — የላቸውም"
+          ],
+          [
+            "አንተ ምሳ መቼ (በላ)? ከሁለት ሰዓት በፊት (በላ) ።",
+            "በላህ — በላሁ"
+          ],
+          [
+            "እነዚህ ተማሪዎች ዳቦ (በላ)ና ቡና (ጠጣ) ።",
+            "በሉ — ጠጡ"
+          ],
+          [
+            "እናቴ ቡናና ስኳር (ገዛ) ።",
+            "ገዛች"
+          ],
+          [
+            "እናንተ ከዬት (ደረሰ)? ከአሥመራ (ደረሰ) ።",
+            "ደረሳችሁ — ደረስን"
+          ],
+          [
+            "አቶ ከበደ ነጋዴ ነበሩ ፤ ሻይና ቡና (ሼጠ) ።",
+            "ሼጡ"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 6",
+        "instruction": "Comment diriez-vous en amharique ?",
+        "rows": [
+          [
+            "Je ne voulais pas déjeuner.",
+            "ምሳ ለመብላት አልፈለግሁም ።"
+          ],
+          [
+            "Almaz et Kebbede ont acheté une voiture neuve.",
+            "አልማዝና ከበደ አዲስ መኪና ገዙ ።"
+          ],
+          [
+            "Mme Tsehay est allée à la poste.",
+            "ወይዘሮ ፀሐይ ወደ ፖስታ ቤት ሔደች ።"
+          ],
+          [
+            "As-tu pris du café ?",
+            "ቡና ጠጣህ/ጠጣሽ/ጠጡ?"
+          ],
+          [
+            "Où sont allés les étudiants ?",
+            "ተማሪዎቹ ወዴት ሔዱ?"
+          ],
+          [
+            "M. Mohammed n’a pas payé l’addition.",
+            "አቶ መሐመድ ሒሳቡን አልከፈሉም ።"
+          ],
+          [
+            "Almaz, quand as-tu vu le film ?",
+            "አልማዝ ፡ ፊልሙን መቼ አየሽ?"
+          ],
+          [
+            "Ma mère a ouvert la porte.",
+            "እናቴ በሩን ከፈተች ።"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 7",
+        "instruction": "Transformez les possessifs en የ- en suffixes possessifs, puis traduisez en français.",
+        "rows": [
+          [
+            "የኔ አባት አስተማሪ ናቸው ።",
+            "አባቴ አስተማሪ ናቸው ። — Mon père est enseignant."
+          ],
+          [
+            "ይቺ ያንቺ መኪና ነች?",
+            "ይቺ መኪናሽ ነች? — Est-ce ta voiture ?"
+          ],
+          [
+            "የሱ ትልቅ ወንድም ከአዲስ አበባ ደረሰ ።",
+            "ትልቁ ወንድሙ ከአዲስ አበባ ደረሰ ። — Son grand frère est arrivé d’Addis-Abeba (le corrigé anglais indique « à Addis-Abeba »)."
+          ],
+          [
+            "የርስዎ ተማሪዎች ትጉ ናቸው? አዎ ፥ የኔ ተማሪዎች በጣም ትጉ ናቸው ።",
+            "ተማሪዎችዎ ትጉ ናቸው? አዎ ፡ ተማሪዎቼ በጣም ትጉ ናቸው ። — Vos étudiants sont-ils travailleurs ? Oui, mes étudiants sont très travailleurs."
+          ],
+          [
+            "የኔ እናት ወዴት ሄደች? ወደርስዋ እኅት ቤት ሄደች ።",
+            "እናቴ ወዴት ሄደች? ወደእኅትዋ ቤት ሄደች ። — Où est allée ma mère ? Elle est allée chez sa sœur."
+          ],
+          [
+            "የነርሱ ጓደኛ ብዙ ገንዘብ አለው ።",
+            "ጓደኛቸው ብዙ ገንዘብ አለው ። — Leur ami a beaucoup d’argent."
+          ],
+          [
+            "ያንተ ስም ማን ነው? የኔ ስም ዳዊት ነው ።",
+            "ስምህ ማን ነው? ስሜ ዳዊት ነው ። — Comment t’appelles-tu ? Je m’appelle Dawit."
+          ],
+          [
+            "መላኩ ከርሱ ወንድም ጋር ወደ ሲኒማ ቤት ሔደ ።",
+            "መላኩ ከወንድሙ ጋር ወደ ሲኒማ ቤት ሔደ ። — Melaku est allé au cinéma avec son frère."
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 8",
+        "instruction": "Associez les adjectifs aux noms déjà pourvus de suffixes possessifs, puis traduisez. Exemple : ልጅዋ → ትንሹ ልጅዋ (sa petite fille). Adjectifs : አዲስ addis (neuf), አሮጌ aroge (vieux), ሀብታም habtam (riche), ድሃ dïha (pauvre), ቀይ k’äyy (rouge), ጥቁር t’ïk’ur (noir), ጥሩ t’ïru (bon), መጥፎ mät’fo (mauvais), ትልቅ tïllïk’ (grand), ትንሽ tïnnïš (petit). D’autres réponses sont possibles.",
+        "rows": [
+          [
+            "__________ መኪናዬ ።",
+            "ቀዩ መኪናዬ — ma voiture rouge"
+          ],
+          [
+            "__________ ጃኬትህ ።",
+            "አዲሱ ጃኬትህ — ta veste neuve"
+          ],
+          [
+            "__________ ወንድማችን ።",
+            "ትልቁ ወንድማችን — notre grand frère"
+          ],
+          [
+            "__________ ልብስዋ ።",
+            "ጥቁሩ ልብስዋ — sa robe noire"
+          ],
+          [
+            "__________ ቤታችሁ ።",
+            "አሮጌው ቤታችሁ — votre vieille maison"
+          ],
+          [
+            "__________ ጓደኛችን ።",
+            "ሀብታሙ ጓደኛችን — notre ami riche"
+          ],
+          [
+            "__________ ከተማው ።",
+            "ትንሹ ከተማው — sa petite ville"
+          ],
+          [
+            "__________ አገሬ ።",
+            "ድሃው አገሬ — mon pays pauvre"
+          ],
+          [
+            "__________ ክፍላቸው ።",
+            "ትልቁ ክፍላቸው — leur grande pièce/classe"
+          ],
+          [
+            "__________ እኅቱ ።",
+            "ትንሸዋ እኅቱ — sa petite sœur"
+          ]
+        ]
+      },
+      {
+        "title": "Exercice 9",
+        "instruction": "Réécrivez les mots avec les lettres homophones lorsque c’est possible. Consultez le glossaire pour les mots inconnus. D’autres réponses sont possibles.",
+        "rows": [
+          [
+            "ሠራተኛ",
+            "ሰራተኛ"
+          ],
+          [
+            "ዓለም",
+            "አለም"
+          ],
+          [
+            "ጽጌረዳ",
+            "ፅጌረዳ"
+          ],
+          [
+            "ውሐ",
+            "ውሃ/ውሀ"
+          ],
+          [
+            "መሀንድስ",
+            "መሐንዲስ"
+          ],
+          [
+            "ኃይለኛ",
+            "ሐይለኛ/ሃይለኛ"
+          ],
+          [
+            "ሲሶ",
+            "ሢሦ"
+          ],
+          [
+            "ፀሐፊ",
+            "ጸሃፊ"
+          ],
+          [
+            "ገለጸ",
+            "ገለፀ"
+          ],
+          [
+            "ስራ",
+            "ሥራ"
+          ],
+          [
+            "ሥነ ፅሑፍ",
+            "ስነ ጽሁፍ"
+          ],
+          [
+            "ሰንደቅ አላማ",
+            "ሠንደቅ ዓላማ"
+          ],
+          [
+            "መስሪያ ቤት",
+            "መሥሪያ ቤት"
+          ],
+          [
+            "ህንፃ",
+            "ሕንጻ/ኅንጻ"
+          ],
+          [
+            "ሕዝብ",
+            "ህዝብ"
+          ]
+        ]
+      }
+    ],
+    "dialogue": [
+      [
+        "አልማዝ · Almaz",
+        "እንግዲህ አሁን ምግብ ቤቱ ደረስን።",
+        "ïngïdih, ahun mïgïb betu därräsïn.",
+        "Bon, nous voilà arrivées au restaurant."
+      ],
+      [
+        "ሕይወት · Hiywät",
+        "አዎ፥ መልካም ነው። እዚህ ቦታ አለ።",
+        "awo, mälkam näw. ïzzih bota allä.",
+        "Oui, très bien. Il y a de la place ici."
+      ],
+      [
+        "አልማዝ · Almaz",
+        "ኧረ! አቶ ሙሉጌታ አሉ። እሳቸው ካባቴ ጓደኞች አንዱ ናቸው። እንደምን ዋሉ አቶ ሙሉጌታ? ደህና ነዎት?",
+        "ärä! ato Mulugeta allu. ïssaččäw kabbate gwaddäññočč andu naččäw … ïndämïn walu ato Mulugeta? dähna näwot?",
+        "Oh ! Monsieur Mulugeta est ici. C'est l'un des amis de mon père… Comment allez-vous, Monsieur Mulugeta ? Vous allez bien ?"
+      ],
+      [
+        "አቶ ሙሉጌታ · Ato Mulugeta",
+        "ጤና ይስጥልኝ አልማዝ። ደህና ነኝ። እግዜር ይመስገን። እንደምን ዋልሽ? አንቺ ዛሬ ትምሕርት የለሽም እንዴ?",
+        "t’ena yïst’ïllïñ Almaz. dähna näñ, ïgzer yïmmäsgän. ïndämïn walš? anči zare tïmhïrt yälläšïm ïnde?",
+        "Bonjour, Almaz. Je vais bien, merci. Comment vas-tu ? Tu n'as pas cours aujourd'hui, dis donc ?"
+      ],
+      [
+        "አልማዝ · Almaz",
+        "ደህና ነኝ እግዜር ይመስገን። አይ፥ ዛሬ ከሰዓት በኋላ ክፍል የለንም። ሕይወት ጓደኛዬ ናት። እሷም እንደኔ ተማሪ ናት። እኔና ሕይወት ወደ አንድ ሌላ ምግብ ቤት ሄድን ነገር ግን ቦታ አላገኘንም። ምሳ መብላት ፈለግን።",
+        "dähna näñ, ïgzer yïmmäsgän. ay, zare käsäat bähwala kïfïl yällänïm. Hïywät gwaddäññaye nat. ïsswamm ïndäne tämari nat. ïnenna Hïywät wädandï lela mïgïb bet hedïn, nägär gïn bota alagäññänïmm. mïsa mäblat fällägïn.",
+        "Je vais bien, merci. Non, nous n'avons pas cours cet après-midi. Hiywet est mon amie. Nous sommes toutes les deux étudiantes. Hiywet et moi sommes allées dans un autre restaurant, mais nous n'avons pas trouvé de place. Nous voulions déjeuner."
+      ],
+      [
+        "አቶ ሙሉጌታ · Ato Mulugeta",
+        "እባካቸሁ፥ ኖር! እኔም ከናንተ ትምህርት ቤት ከብዙ ዓመት በፊት ነበርኩ። እኔና ያልማዝ አባት አብረን ተማርን። አገርሽ ዬት ነው ሕይወት? አዲስ አበባ?",
+        "ïbakkaččuh, nor! … ïnemm kännantä tïmhïrtï bet käbïzu amät bäfit näbbärkw. ïnenna y-Almaz abbat abrän tämarn. agärïš yet näw Hïywät? Addis Abäba?",
+        "Je vous en prie, joignez-vous à moi ! J'ai moi aussi fréquenté votre école il y a de nombreuses années. Le père d'Almaz et moi avons étudié ensemble. D'où viens-tu, Hiywet ? D'Addis-Abeba ?"
+      ],
+      [
+        "ሕይወት · Hiywät",
+        "አይደለም፥ አገሬ ጂማ ነው። የዛሬ ሁለት ሳምንት አዲስ አበባ ገባሁ። አባቴ በጂማ የመንግሥት ሠራተኛ ናቸው፥ ነገር ግን እዚህ አዲስ አበባ ተወለዱ። ወደዚህ ከተማ መምጣት አልፈለግሁም። አሁን ግን ካልማዝ ጋር ተዋወቅንና የከተማውን ኑሮ በጣም ለመድኩት። ትምሕርቴንም ስጨርስ እዚህ ለመኖር እፈልጋለሁ።",
+        "aydälläm, agäre Jimma näw. yäzare hulätt sammïnt Addis Abäba gäbbahw. abbate bäJimma yämängïst särratäñña naččäw, nägär gïn ïzzih Addis Abäba täwällädu. wädäzzih kätäma mämt’at alfälläghum. ahun gïn k-Almaz gar täwawwäk’ïnïnna yäkätämawn nuro bät’am lämmädkut. tïmhïrtenïmm sïč’ärrïs ïzzih lämänor ïfällïgallähw.",
+        "Non, je viens de Jimma. Je suis arrivée à Addis-Abeba il y a deux semaines. Mon père est fonctionnaire à Jimma, mais il est né ici, à Addis-Abeba. Au départ, je ne voulais pas venir en ville. Mais maintenant, j'ai fait connaissance avec Almaz et je me suis bien habituée à la vie citadine. Lorsque j'aurai terminé mes études, je voudrais vivre ici."
+      ]
+    ],
+    "vocabulary": [
+      [
+        "እንግዲህ",
+        "ïngïdih",
+        "Eh bien, bon alors"
+      ],
+      [
+        "መልካም",
+        "mälkam",
+        "Excellent, bien"
+      ],
+      [
+        "አንዱ",
+        "andu",
+        "L’un de (avec la préposition ከ, ici « parmi, de »)"
+      ],
+      [
+        "እንዴ",
+        "ïnde",
+        "Comment ! Particule de surprise ; seule ou en fin d’énoncé, ex. አይደሉም እንዴ (aydällum ïnde!)"
+      ],
+      [
+        "ዛሬ",
+        "zare",
+        "Aujourd’hui"
+      ],
+      [
+        "ክፍል",
+        "kïfïl",
+        "Classe, section, pièce"
+      ],
+      [
+        "ነገር ግን",
+        "nägär gïn",
+        "Mais, cependant"
+      ],
+      [
+        "ግን",
+        "gïn",
+        "Mais, cependant (souvent après le premier mot ou groupe de la phrase)"
+      ],
+      [
+        "እባካችሁ",
+        "ïbakkaččuh",
+        "S’il vous plaît (plur. familier)"
+      ],
+      [
+        "እባክህ",
+        "ïbakkïh",
+        "S’il te plaît (masc.)"
+      ],
+      [
+        "እባክሽ",
+        "ïbakkïš",
+        "S’il te plaît (fém.)"
+      ],
+      [
+        "እባክዎ",
+        "ïbakkïwo",
+        "S’il vous plaît (poli)"
+      ],
+      [
+        "ያው",
+        "yaw",
+        "Le même ; démonstratif ያ + ‑w. ወደዚያው est ወደ + ያው."
+      ],
+      [
+        "አገር",
+        "agär",
+        "Pays, terre, région d’origine"
+      ],
+      [
+        "ሳምንት",
+        "sammïnt",
+        "Semaine"
+      ],
+      [
+        "የዛሬ ሁለት ሳምንት",
+        "yäzare hulätt sammïnt",
+        "Il y a deux semaines (litt. aujourd'hui deux semaines)"
+      ],
+      [
+        "መንግሥት",
+        "mängïst",
+        "Gouvernement, État"
+      ],
+      [
+        "ሠራተኛ",
+        "särratäñña",
+        "Travailleur"
+      ],
+      [
+        "ኑሮ",
+        "nuro",
+        "Vie, mode de vie"
+      ],
+      [
+        "ደረስን",
+        "därräsïn",
+        "Nous sommes arrivés ; un bref ï facilite la prononciation du groupe final sn, comme dans hedïn et fällägïn."
+      ],
+      [
+        "ደረስኩ",
+        "därräskw",
+        "Je suis arrivé (‑ኩ se prononce ‑kw si aucun suffixe ne suit)"
+      ],
+      [
+        "ገባሁ",
+        "gäbbahw",
+        "Je suis entré, arrivé"
+      ],
+      [
+        "ሄድን",
+        "hedïn",
+        "Nous sommes allés"
+      ],
+      [
+        "ሄድኩ",
+        "hedkw",
+        "Je suis allé"
+      ],
+      [
+        "ነበርኩ",
+        "näbbärkw",
+        "J’étais"
+      ],
+      [
+        "ፈለግን",
+        "fällägïn",
+        "Nous voulions"
+      ],
+      [
+        "መብላት ፈለግን",
+        "mäblat fällägïn",
+        "Nous voulions manger"
+      ],
+      [
+        "አልፈለግሁም",
+        "alfälläghum",
+        "Je ne voulais pas"
+      ],
+      [
+        "መምጣት አልፈለግሁም",
+        "mämt’at alfälläghum",
+        "Je ne voulais pas venir"
+      ],
+      [
+        "አላገኘንም",
+        "alagäññänïm",
+        "Nous n’avons pas trouvé"
+      ],
+      [
+        "ተማርን",
+        "tämarn",
+        "Nous avons étudié"
+      ],
+      [
+        "አብረን ተማርን",
+        "abrän tämarn",
+        "Nous avons étudié ensemble (litt. étant ensemble, nous avons étudié)"
+      ],
+      [
+        "ተወለዱ",
+        "täwällädu",
+        "Il est né (poli)"
+      ],
+      [
+        "ተዋወቅን",
+        "täwawwäk’ïn",
+        "Nous avons fait connaissance"
+      ],
+      [
+        "ለመድኩ",
+        "lämmädkw",
+        "Je me suis habitué, familiarisé"
+      ],
+      [
+        "ለመድኩት",
+        "lämmädkut",
+        "Je m’y suis habitué"
+      ],
+      [
+        "ስጨርስ",
+        "sïč’ärrïs",
+        "Quand je termine"
+      ],
+      [
+        "መቀመጥ",
+        "mäk’k’ämät’",
+        "Habiter, s’installer"
+      ],
+      [
+        "የለሽም",
+        "yälläšïm",
+        "Tu n’as pas (fém.)"
+      ],
+      [
+        "የለንም",
+        "yällänïm",
+        "Nous n’avons pas"
+      ],
+      [
+        "ኖር",
+        "nor",
+        "Bienvenue ! Formule d’accueil à une personne qui arrive"
+      ],
+      [
+        "ነገረ",
+        "näggärä",
+        "Parler"
+      ],
+      [
+        "አወቀ",
+        "awwak’ä",
+        "Savoir, connaître"
+      ],
+      [
+        "ወሰደ",
+        "wässädä",
+        "Prendre, emporter"
+      ],
+      [
+        "ወጣ",
+        "wät’t’a",
+        "Monter, sortir"
+      ],
+      [
+        "በላ",
+        "bälla",
+        "Manger"
+      ],
+      [
+        "ጠጣ",
+        "t’ät’t’a",
+        "Boire"
+      ],
+      [
+        "ገዛ",
+        "gäzza",
+        "Acheter"
+      ],
+      [
+        "ሼጠ",
+        "šet’ä",
+        "Vendre"
+      ],
+      [
+        "ጀመረ",
+        "jämmärä",
+        "Commencer"
+      ],
+      [
+        "ጨረሰ",
+        "č’ärräsä",
+        "Finir"
+      ],
+      [
+        "ሰማ",
+        "sämma",
+        "Entendre"
+      ],
+      [
+        "አየ",
+        "ayyä",
+        "Voir"
+      ],
+      [
+        "ከፈተ",
+        "käffätä",
+        "Ouvrir"
+      ],
+      [
+        "ዘጋ",
+        "zägga",
+        "Fermer"
+      ],
+      [
+        "ሠራ",
+        "särra",
+        "Faire, travailler"
+      ],
+      [
+        "ቆየ",
+        "k’oyyä",
+        "Attendre, rester sur place"
+      ],
+      [
+        "ጻፈ",
+        "s’afä",
+        "Écrire"
+      ],
+      [
+        "ላከ",
+        "lakä",
+        "Envoyer"
+      ],
+      [
+        "ተመለሰ",
+        "tämälläsä",
+        "Il est retourné, revenu"
+      ],
+      [
+        "ሰጠው",
+        "sät’t’äw",
+        "Il lui a donné"
+      ]
+    ]
   }
 ];

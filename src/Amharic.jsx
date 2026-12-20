@@ -28,6 +28,12 @@ export default function Amharic({item,url}){
       </div>
     </article>)}
    </section>)}
+   {tab===0&&item.readings?.map((r,i)=><section key={'reading-'+i} style={{marginTop:24}}>
+    <h3>{r.title}</h3><p className="muted">{r.intro}</p>
+    {r.lines.map(([original,latin,fr],j)=><article key={j} style={{paddingBlock:12,borderTop:'1px solid #ccd5dc',display:'grid',gridTemplateColumns:'minmax(0,1.1fr) minmax(0,1fr)',gap:14}}>
+     <Original text={original} latin={latin} url={url}/><p className="french-line" style={{fontSize:12,margin:0,lineHeight:1.6}}>{fr}</p>
+    </article>)}
+   </section>)}
    {tab===1&&item.vocabularyGroups.map(g=><section key={g.title} style={{marginTop:24}}><h3>{g.title}</h3><div className="supplementary-table-wrap"><table className="supplementary-table"><thead><tr><th>Amharique et translittération</th><th>Français</th></tr></thead><tbody>{g.words.map(([w,l,f],i)=><tr key={i}><td><Original text={w} latin={l} url={url}/></td><td style={{fontSize:12,lineHeight:1.6}}>{f}</td></tr>)}</tbody></table></div></section>)}
    {tab===2&&<StudySections sections={item.notes}/>}
    {tab===3&&<StudySections sections={item.grammar}/>}
