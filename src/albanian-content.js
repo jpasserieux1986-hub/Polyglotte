@@ -4,7 +4,7 @@ const exercise=(title,rows)=>({title,rows:pairs(rows)})
 const grammar=(title,text,rows)=>({title,text,rows:rows?pairs(rows):[]})
 const unit=(n,sourcePages,sourceTitle,frTitle,sections)=>{
  const {dialogue,exercises,...rest}=sections
- return {id:'sq-les-'+n,level:'A0',sourceLessonNumber:n,title:'Unit '+n+' · '+frTitle,sourceTitle,sourcePages,...rest,dialogueSection:dialogue,exerciseGroups:exercises,dialogue:dialogue.lines.map(([speaker,original,fr])=>({speaker,original,fr})),vocabulary:[...rest.situations.flatMap(s=>s.vocabulary),...dialogue.vocabulary,...(dialogue.extra||[]).flatMap(e=>e.rows)].map(([term,meaning])=>({term,meaning})),exercises:[]}
+ return {id:'sq-les-'+n,level:'A0',sourceLessonNumber:n,title:'Unit '+n+' · '+frTitle,sourceTitle,sourcePages,...rest,dialogueSection:dialogue,exerciseGroups:exercises,dialogue:dialogue.lines.map(([speaker,original,fr])=>({speaker,original,fr})),vocabulary:[...rest.situations.flatMap(s=>s.vocabulary),...(rest.readingSection?.vocabulary||[]),...dialogue.vocabulary,...(dialogue.extra||[]).flatMap(e=>e.rows)].map(([term,meaning])=>({term,meaning})),exercises:[]}
 }
 export const albanianLessons=[
 unit(1,'p. 12–18','NË PRISHTINË','À Pristina',{
@@ -1528,3 +1528,216 @@ Do të mësoj frëngjisht / bashkë turqisht|Mos mëso frëngjisht. Të mësojm�
 ]
 }))
 albanianLessons[6].answerPages='277–278'
+albanianLessons.push(unit(8,'p. 73–83','ZANA E BËN BLERJEN','Zana fait les courses',{
+situations:[
+situation(`humbur|perdu
+shpallje|annonce
+sa vlen|à quoi bon ?
+lexoj|lire`,`A|Më ka humbur qeni.|J’ai perdu mon chien.
+B|Pse s’e jep një shpallje në gazetë?|Pourquoi ne passes-tu pas une annonce dans le journal ?
+A|Sa vlen? Qeni im s’di të lexojë.|À quoi bon ? Mon chien ne sait pas lire.`),
+situation(`shpejtësi|vitesse
+dritë|lumière
+arrij|arriver
+tepër herët|trop tôt`,`Mësuesi|A di të më tregosh me ç’shpejtësi udhëton drita?|Sais-tu me dire à quelle vitesse se propage la lumière ?
+Nxënësi|Jo, por e di se këtu arrin tepër herët.|Non, mais je sais qu’ici elle arrive trop tôt.`),
+situation(`njerëz|gens
+duke|en, pendant que
+kafe|café
+i pari|le premier
+tha|dit (passé)
+aq … sa|si … que
+(i/e) mençur|intelligent
+ta dërgoj|l’envoyer
+u merr erë|les renifle
+kuti|boîte
+(i/e) freskët|frais
+i dyti|le deuxième
+gjithnjë|toujours
+cigare|cigarette
+më së shumti|le plus
+të dy|tous les deux
+pyes|demander
+i treti|le troisième
+dëgjoj|entendre
+për ndonjë qen|au sujet d’un chien quelconque
+njeri|homme, personne
+e mundshme|possible (fém.)
+udhëheq|diriger
+dyqan|magasin
+blerje|courses, achats`,`|Disa njerëz, duke pirë kafe, bisedojnë për qentë e tyre. I pari tha:|Quelques personnes, en buvant du café, discutent de leurs chiens. Le premier dit :
+I pari|Qeni im është aq i mençur sa që mund ta dërgoj të më blejë vezë. Ai u merr erë kutive dhe nuk i merr vezët nëse nuk janë të freskëta.|Mon chien est si intelligent que je peux l’envoyer m’acheter des œufs. Il renifle les boîtes et ne prend pas les œufs s’ils ne sont pas frais.
+I dyti|Qeni im është aq i mençur sa që gjithnjë shkon të më blejë cigare. Ai e di cilat më pëlqejnë më së shumti.|Mon chien est si intelligent qu’il va toujours m’acheter des cigarettes. Il sait lesquelles je préfère.
+Të dy njerëzit|A ke dëgjuar për ndonjë qen që është më i mençur sesa qentë tanë?|As-tu entendu parler d’un chien plus intelligent que les nôtres ?
+Njeriu i tretë|Është vetëm një qen më i mençur sesa qentë tuaj. Qeni im.|Il n’existe qu’un seul chien plus intelligent que les vôtres. Le mien.
+Dy njerëzit e tjerë|Nuk është e mundshme.|Ce n’est pas possible.
+I treti|Qeni im e udhëheq dyqanin ku e bëjnë blerjen qentë tuaj.|Mon chien dirige le magasin où vos chiens font leurs courses.`)
+],
+grammar:[
+{title:'The Simple Past (Past Definite)',text:'Le passé simple (aoriste, e kryera e thjeshtë) emploie les séries de terminaisons suivantes. Pour les verbes dont le radical se termine par une voyelle, on insère souvent la consonne v à la première et à la deuxième personne du singulier. Certains verbes ont une formation irrégulière.',headers:['Personne','Singular','Plural'],rows:pairs(`1re|-a|-am/-ëm/-më
+2e|-e|-at/-ët/-të
+3e|-i/-u|-an/-ën/-në`)},
+{title:'I. Example: punoj',text:'Tous les verbes dont la première personne du singulier au présent finit en -oj se conjuguent ainsi : bisedoj (discuter), çoj (emmener, envoyer), dërgoj (envoyer), dëshiroj (désirer).',headers:['Singular','Plural'],rows:pairs(`punova|punuam
+punove|punuat
+punoi|punuan`)},
+{title:'II. Example: gjej',text:'Autres verbes du même type : mbaj (tenir, garder), di (savoir), luaj (jouer).',headers:['Singular','Plural'],rows:pairs(`gjeta|gjetëm
+gjete|gjetët
+gjeti|gjetën`)},
+{title:'III. Example: blej',text:'Autres verbes du même type : kthej (tourner, retourner), këmbej (échanger), fryj (souffler).',headers:['Singular','Plural'],rows:pairs(`bleva|blemë
+bleve|bletë
+bleu|blenë`)},
+{title:'IV. Example: shkruaj',text:'Paguaj (payer) se conjugue de la même façon.',headers:['Singular','Plural'],rows:pairs(`shkrova|shkruam
+shkrove|shkruat
+shkroi|shkruan`)},
+{title:'V. Example: hyj',text:'Hyj (entrer). Le verbe bëj (faire) se conjugue de la même façon.',headers:['Singular','Plural'],rows:pairs(`hyra|hymë
+hyre|hytë
+hyri|hynë`)},
+{title:'VI. Example: lut',text:'Lut (prier, supplier, demander). Les verbes fal (donner, pardonner) et nis (commencer, envoyer) se conjuguent ainsi.',headers:['Singular','Plural'],rows:pairs(`luta|lutëm
+lute|lutët
+luti|lutën`)},
+{title:'VII. Example: marr',text:'Ces verbes changent de radical, mais suivent les terminaisons précédentes. Exemples : zgjedh — zgjodha (choisir), heq — hoqa (enlever), sjell — solla (apporter), flas — fola (parler), shes — shita (vendre), pres — prita (attendre), zë — zura (attraper), vë — vura (mettre), dua — desha (vouloir, aimer). Note : le manuel imprime morëm à la 3e personne du pluriel, ici corrigé en morën.',headers:['Singular','Plural'],rows:pairs(`mora|morëm
+more|morët
+mori|morën`)},
+{title:'VIII. Example: ha',text:'Pour certains verbes, le changement de radical est plus important, parfois complet. Autres exemples : rri — ndenja (rester), vij — erdha (venir). Les terminaisons restent celles des autres verbes.',headers:['Singular','Plural'],rows:pairs(`hëngra|hëngrëm
+hëngre|hëngrët
+hëngri|hëngrën`)},
+{title:'IX. Example: them',text:'Autres verbes du même type : jap — dhashë (donner), shoh — pashë (voir), lë — lashë (laisser).',headers:['Singular','Plural'],rows:pairs(`thashë|thamë
+the|thatë
+tha|thanë`)},
+{title:'The Simple Past of jam and kam',text:'Être et avoir au passé simple.',headers:['jam (sing.)','jam (pl.)','kam (sing.)','kam (pl.)'],rows:pairs(`qeshë|qemë|pata|patëm
+qe|qetë|pate|patët
+qe|qenë|pati|patën`)}
+],
+readingSection:{title:'ZANA NË DYQANIN E PEMËVE DHE PERIMEVE',frTitle:'Zana au magasin de fruits et légumes',lines:pairs(`|Sot Zana do ta bëjë blerjen për herë të parë. Ajo mendon se tash është e madhe dhe di ta bëjë blerjen. Nëna e lejoi ta bëjë blerjen pa qenë e sigurt se do ta bëjë si duhet.|Aujourd’hui, Zana va faire les courses pour la première fois. Elle pense qu’elle est grande maintenant et qu’elle sait faire les courses. Sa mère l’a autorisée à les faire sans être sûre qu’elle s’y prendra correctement.
+|Zana mori paratë dhe shportën, veshi pallton, mbathi këpucët dhe shkoi. Dyqani i pemëve dhe perimeve nuk është larg shtëpisë së Zanës. Nëna e Zanës e njeh pemëshitësin. Ai quhet Shpend. Shpendi është një njeri shumë i mirë dhe i sjellshëm. Ai i njeh pothuaj të gjithë blerësit, të cilët e duan dhe e nderojnë shumë. Të gjithë blerësit e quajnë Baca Shpend. Ai gjithnjë shet pemë dhe perime të freskëta. Nga pemët shet mollë, dardhë, rrush, limonë, qershi, portokaj, banane, fiq, kumbulla, pjeshkë e të tjera. Nga perimet shet speca, hudhra, qepë, domate, patate, tranguj, karota, groshë e të tjera. Shpendi ndonjëherë shet edhe bulmete të ndryshme si qumësht, kos, gjalpë, djathë e të tjera.|Zana a pris l’argent et le panier, a mis son manteau et ses chaussures, puis est partie. Le magasin de fruits et légumes n’est pas loin de chez Zana. Sa mère connaît le marchand de fruits et légumes. Il s’appelle Shpend. Shpend est un homme très gentil et poli. Il connaît presque tous ses clients, qui l’aiment et le respectent beaucoup. Tous les clients l’appellent Oncle Shpend. Il vend toujours des fruits et légumes frais. Parmi les fruits, il vend des pommes, poires, raisins, citrons, cerises, oranges, bananes, figues, prunes, pêches et autres. Parmi les légumes, il vend des poivrons, de l’ail, des oignons, des tomates, pommes de terre, concombres, carottes, haricots et autres. Shpend vend aussi parfois différents produits laitiers, comme du lait, du yaourt, du beurre, du fromage, etc.
+|Meqë nëna e Zanës e njeh Shpendin, edhe nëse bën Zana ndonjë gabim në blerje, nuk prish punë.|Puisque la mère de Zana connaît Shpend, même si Zana se trompe en faisant ses courses, ce n’est pas grave.`),vocabulary:pairs(`pemë|fruit
+perime|légume
+për herë të parë|pour la première fois
+mendoj|penser
+lejoj|permettre, laisser
+i/e sigurt|sûr
+si duhet|comme il faut
+shportë|panier
+vesh|mettre (un vêtement)
+pallto|manteau
+mbath|chausser, enfiler (chaussettes)
+këpucë|chaussures
+njoh|connaître (quelqu’un)
+pemëshitës|marchand de fruits et légumes
+njeri|homme, personne
+i sjellshëm|poli (masc.)
+pothuaj|presque
+blerës|acheteur, client
+nderoj|respecter
+Bacë|« oncle », appellation affectueuse pour un aîné ou un frère
+gjithnjë|toujours
+shes|vendre
+i/e freskët|frais
+mollë|pomme
+dardhë|poire
+rrush|raisin
+limonë|citron(s)
+qershi|cerise
+portokall|orange
+banane|banane
+fik|figue
+kumbull|prune
+pjeshkë|pêche
+e të tjera|et ainsi de suite
+spec|poivron vert
+hudhër|ail
+qepë|oignon
+domate|tomate
+trangull|concombre
+karotë|carotte
+groshë|haricot
+bulmet|produit laitier
+të ndryshme|différents (fém. pl.)
+qumësht|lait
+kos|lait fermenté, yaourt
+gjalpë|beurre
+djathë|fromage
+gabim|erreur
+nuk prish punë|ce n’est pas grave`)},
+dialogue:{title:'ZANA E BËN BLERJEN',frTitle:'Zana fait les courses',lines:pairs(`Petriti|Ku shkoi Zana, nënë?|Où est allée Zana, maman ?
+Nëna|Shkoi në dyqanin e Bacës Shpend.|Elle est allée au magasin d’Oncle Shpend.
+Petriti|Çka i the të blejë?|Qu’est-ce que tu lui as dit d’acheter ?
+Nëna|I thashë të na blejë ca pemë e perime.|Je lui ai dit de nous acheter quelques fruits et légumes.
+Petriti|Nuk besoj se Zana di ta bëjë blerjen.|Je ne crois pas que Zana sache faire les courses.
+Nëna|As unë, por nuk prish punë edhe nëse gabon. Shpendi na njeh.|Moi non plus, mais ce n’est pas grave même si elle se trompe. Shpend nous connaît.
+Petriti|Ja po vjen Zana me shportën plot. Eja, Zanë, e na trego si e bëre blerjen?|Voilà Zana qui arrive avec le panier plein. Viens, Zana, et raconte-nous comment tu as fait les courses.
+Zana|Prit… Sapo hyra në dyqan, i thashë Bacës Shpend, «Puna mbarë, Baca Shpend!». Ai më tha, «Mbarë paç, çupa ime. Urdhëro, ç’dëshiron të blesh?». Pastaj unë i kërkova një kilogram rrush, gjysmë kilogrami qepë, dy kilogramë mollë… krejt çka më porositi nëna. Ja, këtu i kam të gjitha në shportë.|Attends… Dès que je suis entrée dans le magasin, j’ai dit à Oncle Shpend : « Bon travail, Oncle Shpend ! » Il m’a dit : « Que tout aille bien pour toi, ma petite. Je t’en prie, que veux-tu acheter ? » Ensuite, je lui ai demandé un kilo de raisin, un demi-kilo d’oignons, deux kilos de pommes… tout ce que maman m’avait demandé. Voilà, j’ai tout ici dans le panier.
+Petriti|Sa kushtuan të gjitha këto, Zanë?|Combien tout cela a-t-il coûté, Zana ?
+Zana|Nuk di. Baca Shpend nuk më tregoi.|Je ne sais pas. Oncle Shpend ne me l’a pas dit.
+Petriti|Pse nuk e pyete kur ia dhe të hollat, Zanë?|Pourquoi ne lui as-tu pas demandé quand tu lui as donné l’argent, Zana ?
+Zana|Uh, paskam harruar t’ia jap të hollat. Më fal nënë…|Oh, j’ai oublié de lui donner l’argent ! Pardonne-moi, maman…
+Nëna|S’ka gjë, bija ime. Ia jap unë më vonë. Por, mos harro, kur të blesh diçka, duhet edhe të paguash.|Ce n’est rien, ma fille. Je le lui donnerai plus tard. Mais n’oublie pas, quand tu achètes quelque chose, tu dois aussi payer.`),vocabulary:pairs(`besoj|croire
+as unë|moi non plus
+gaboj|se tromper
+plot|plein
+prit!|attends !
+sapo|dès que
+hyj (në)|entrer (dans)
+puna mbarë!|bon travail ! Que votre travail aille bien !
+mbarë paç|que tout aille bien pour toi (réponse à la formule précédente)
+çupë|petite fille (terme affectueux)
+urdhëro|je t’en prie, que puis-je faire pour toi ?
+kërkoj|demander, réclamer
+kilogram|kilogramme
+krejt|entièrement, tout
+porosit|commander
+kushtoj|coûter
+të holla|argent (seulement au pluriel)
+paskam|j’ai (forme exprimant la surprise)
+s’ka gjë|ce n’est rien, ce n’est pas grave
+gjë|chose
+më vonë|plus tard
+diçka|quelque chose
+paguaj|payer`),extra:[{title:'Notice',text:'Les expressions de poids sont suivies du nominatif.',rows:[['një kilogram rrush','un kilo de raisin']]}]},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Çka do të bëjë Zana sot?|Sot Zana do ta bëjë blerjen.
+Çka mendon ajo?|Mendon se tash është e madhe dhe di ta bëjë blerjen.
+Si e lejon nëna ta bëjë blerjen?|E lejon pa qenë e sigurt se do ta bëjë si duhet.
+Çka mori Zana?|Zana e mori shportën.
+Çka veshi ajo?|Ajo veshi pallton.
+Çka mbathi ajo?|Ajo mbathi këpucët.
+Ku është dyqani i pemëve dhe perimeve?|Është afër shtëpisë së Zanës.
+A e njeh nëna e Zanës pemëshitësin?|Po, e njeh.
+Si quhet pemëshitësi?|Pemëshitësi quhet Shpend.
+Si e quajnë blerësit atë?|Atë blerësit e quajnë Baca Shpend.
+Çfarë është ai? (Comment est-il ?)|Ai është njeri i mirë dhe i sjellshëm.
+A e nderojnë blerësit atë?|Po, e nderojnë.
+Çka shet Shpendi nga pemët?|Nga pemët shet: mollë, dardhë, rrush, limonë, qershi, portokaj, banane, fiq, kumbulla, pjeshkë e të tjera.
+Po nga perimet?|Nga perimet shet: speca, hudhra, qepë, domate, patate, tranguj, karota, groshë e të tjera.
+Çka shet tjetër ndonjëherë?|Ndonjëherë shet edhe bulmete të ndryshme.`),
+exercise('2. Fill in the blanks',`(a) Sot Zana … blerjen për … të parë. Ajo … se di … blerjen. Nëna e … ta bëjë blerjen pa … e sigurt se do ta bëjë si … .|Sot Zana do ta bëjë blerjen për herë të parë. Ajo mendon se di ta bëjë blerjen. Nëna e lejoi ta bëjë blerjen pa qenë e sigurt se do ta bëjë si duhet.
+(b) Zana … shportën, … pallton, … këpucët dhe … .|Zana mori shportën, veshi pallton, mbathi këpucët dhe shkoi.
+(c) Dyqani … dhe … nuk është larg … së … . Nëna e Zanës … pemëshitësin. Ai … Shpend. Shpendi është … shumë i mirë dhe … . Ai … pothuaj të gjithë … . Ai shet … dhe perime … . Ndonjëherë shet edhe … të ndryshme.|Dyqani i pemëve dhe perimeve nuk është larg shtëpisë së Zanës. Nëna e Zanës e njeh pemëshitësin. Ai quhet Shpend. Shpendi është njeri shumë i mirë dhe i sjellshëm. Ai i njeh pothuaj të gjithë blerësit. Ai shet pemë dhe perime të freskëta. Ndonjëherë shet edhe bulmete të ndryshme.
+(d) Sapo hyri në dyqan, Zana i tha pemëshitësit: «…». Pemëshitësësi i tha Zanës: «…».|Sapo hyri në dyqan, Zana i tha pemëshitësit: «Puna mbarë, Baca Shpend». Pemëshitësësi i tha Zanës: «Mbarë paç, çupa ime. Ç’dëshiron të blesh?»
+(e) Zana i … shitësit një … rrush, … kilogrami qepë dhe dy … mollë.|Zana i kërkoi shitësit një kilogram rrush, gjysmë kilogrami qepë dhe dy kilogramë mollë.
+(f) Zana … t’ia japë të hollat shitësit. Nëna e Zanës … më vonë.|Zana harroi t’ia japë të hollat shitësit. Nëna e Zanës ia jep më vonë.`),
+{title:'3. Change the person in the following sentences as in the example',example:'Punova në kopsht. (Ai) → Punoi në kopsht.',rows:pairs(`Bleva një libër. (Ti)|Bleve një libër.
+E takova Petritin. (Ne)|E takuam Petritin.
+Shkova në kinema. (Ata)|Shkuan në kinema.
+Më tha ta takoj këtu. (Ata)|Më thanë ta takoj këtu.
+Erdha vonë. (Ju)|Erdhët vonë.
+Fola me Petritin. (Ne)|Folëm me Petritin.
+Hyra në dhomë. (Ata)|Hynë në dhomë.
+Lexova një libër. (Ai)|Lexoi një libër.
+I shkrova shokut një letër. (Ai)|I shkroi shokut një letër.
+Mora një letër nga prindërit. (Ne)|Morëm një letër nga prindërit.`)},
+{title:'4. Put the verb in the Simple Past as in the example',example:'Çdo ditë shkoj në punë në orën nëntë. (Sot … në dhjetë) → Sot shkova në orën dhjetë.',rows:[
+['Çdo ditë e lexoj gazetën. (Sot …, forme négative)','Sot nuk e lexova gazetën.'],
+['Çdo javë i vizitoj prindërit. (Këtë javë …, forme négative)','Këtë javë nuk i vizitova prindërit.'],
+['Zakonisht ha drekë në shtëpi. (Sot … në restorant)','Sot hëngra drekë në restorant.'],
+['Çdo të diel shkojnë në peshkim. (Këtë të diel …, forme négative)','Këtë të diel nuk shkuan në peshkim.\nLe corrigé du livre imprime « nuk shkova » (1re personne) ; ici la forme est adaptée au sujet pluriel shkojnë.'],
+['Petriti zë shumë peshq. (Këtë të diel …, forme négative)','Këtë të diel Petriti nuk zuri shumë peshq.'],
+['Zakonisht nëna e bën blerjen. (Sot … Zana)','Sot Zana e bëri blerjen.'],
+['Çdo mbrëmje jam në shtëpi. (Dje — hier — …, forme négative)','Dje nuk qeshë në shtëpi.'],
+['Çdo ditë kam shumë punë. (Sot …, forme négative)','Sot nuk pata shumë punë.'],
+['Çdo ditë shkoj në punë me veturë. (Sot … me autobus)','Sot shkova në punë me autobus.'],
+['Çdo ditë vij në shkollë në orën dhjetë. (Sot … në orën njëmbëdhjetë)','Sot erdha në shkollë në orën njëmbëdhjetë.']
+]}
+]
+}))
+albanianLessons[7].answerPages='278–280'

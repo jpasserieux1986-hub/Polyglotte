@@ -18,27 +18,29 @@ function Lines({rows,url}){
  </article>)}</div>
 }
 export default function Albanian({item,url}){
- const tabs=['I/ SITUATIONS','II/ GRAMMATICAL PATTERNS',item.reading?'III/ READING PASSAGE':'III/ DIALOGUE','IV/ EXERCISES']
+ const tabs=['I/ SITUATIONS','II/ GRAMMATICAL PATTERNS',...(item.readingSection?['III/ READING PASSAGE','IV/ DIALOGUE','V/ EXERCISES']:[item.reading?'III/ READING PASSAGE':'III/ DIALOGUE','IV/ EXERCISES'])]
  const [tab,setTab]=useState(0),[answers,setAnswers]=useState({})
  const dialogue=item.dialogueSection
+ const currentText=tab===2&&item.readingSection?item.readingSection:dialogue
+ const textTab=tab===2||(item.readingSection&&tab===3)
  return <section className="supplementary-workspace" style={{minWidth:0}}>
   <nav className="tabs" aria-label="Rubriques de l’unité d’albanais" style={{flexWrap:'wrap'}}>{tabs.map((t,i)=><button type="button" className={tab===i?'active':''} aria-pressed={tab===i} key={t} onClick={()=>setTab(i)}>{t}</button>)}</nav>
   <section className="paper" style={{minWidth:0}}>
    <small className="muted">Colloquial Albanian · Isa Zymberi · {item.sourcePages}</small>
    <h3>Unit {item.sourceLessonNumber}</h3>
-   <h3 lang="sq" style={{fontSize:14}}>{item.sourceTitle}</h3>
-   <p className="title-translation" style={{fontSize:12}}>{dialogue.frTitle}</p>
+   <h3 lang="sq" style={{fontSize:14}}>{textTab?currentText.title:item.sourceTitle}</h3>
+   <p className="title-translation" style={{fontSize:12}}>{textTab?currentText.frTitle:dialogue.frTitle}</p>
    {tab===0&&item.situations.map((s,i)=><section key={i} style={{marginTop:24}}>
     <h3>Situation {i+1}</h3><PairTable rows={s.vocabulary} url={url}/><Lines rows={s.lines} url={url}/>
    </section>)}
    {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows?.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
-   {tab===2&&<>
-    <Lines rows={dialogue.lines} url={url}/>
-    {dialogue.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3><PairTable rows={dialogue.vocabulary} url={url}/></section>}
-    {dialogue.extra?.map((e,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
+   {textTab&&<>
+    <Lines rows={currentText.lines} url={url}/>
+    {currentText.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3><PairTable rows={currentText.vocabulary} url={url}/></section>}
+    {currentText.extra?.map((e,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
    </>}
-   {tab===3&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
-    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.rows.map(([prompt,solution],j)=>{
+   {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
+    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
      return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere'}}>{j+1}. <Marked text={prompt}/></label>
       <textarea id={'sq-answer-'+key} className="answer-input" rows={prompt.length>180?5:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>
