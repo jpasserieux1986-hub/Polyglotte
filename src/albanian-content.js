@@ -626,3 +626,203 @@ official(3,2,[
  'Ti je shoku im. Ti quhesh Agim. Unë quhem Mark. Ajo quhet Arta. Arta është shumë e bukur.'
 ])
 official(3,5,['Unë jetoj në Angli. Jam anglez dhe flas anglisht. Po mësoj shqip. Nuk flas shqip mirë por kuptoj nga pak. Kam disa shokë shqiptarë. Ata jetojnë në Kosovë. Unë shkoj në Kosovë çdo verë. Kam shokë në çdo qytet në Kosovë. Disa flasin anglisht nga pak, disa nuk flasin anglisht. Kur jam në Kosovë, flas shqip.'])
+albanianLessons.push(unit(4,'p. 32–39','NORA NË PRIZREN','Nora à Prizren',{
+situations:[
+situation(`kush|qui
+i/e kujt|à qui, de qui`,`A|Kush është ky?|Qui est-ce ?
+B|Ky është shoku im, Agroni.|C’est mon ami, Agron.
+A|I kujt është ky laps?|À qui est ce crayon ?
+B|I Zanës.|À Zana.
+A|E kujt është kjo fletore?|À qui est ce cahier ?
+B|E Gencit.|À Genc.`),
+situation(`cili|lequel, qui (m.)
+cila|laquelle, qui (f.)`,`A|Cili është shoku i Riçardit?|Lequel est l’ami de Richard ?
+B|Ai atje.|Celui-là.
+A|Cila është shoqja e Merit?|Laquelle est l’amie de Mary ?
+B|Kjo këtu.|Celle-ci.`),
+situation(`qeni|le chien
+i ziu|le noir
+i bardhi|le blanc
+macja|le chat
+e zeza|la noire
+e bardha|la blanche`,`|Cili është qeni yt?|Lequel est ton chien ?
+|I ziu. / I bardhi.|Le noir. / Le blanc.
+|Cila është macja jote?|Laquelle est ta chatte ?
+|E zeza. / E bardha.|La noire. / La blanche.`),
+situation(`kë|qui (complément)
+me Petritin|avec Petrit (préposition + accusatif)`,`A|Me kë është Denisi?|Avec qui est Denis ?
+B|Denisi është me Petritin.|Denis est avec Petrit.
+A|Me kë është Agimi?|Avec qui est Agim ?
+B|Agimi është me Zanën.|Agim est avec Zana.
+A|Me kë janë Nora e Drita?|Avec qui sont Nora et Drita ?
+B|Ato janë me Markun.|Elles sont avec Mark.
+A|Me kë janë Meri e Beti?|Avec qui sont Mary et Betty ?
+B|Me Denisin.|Avec Denis.`),
+situation(`tash|maintenant
+hamë|nous mangeons
+drekë|déjeuner
+pastaj|ensuite
+pushojmë|nous nous reposons
+ha|je mange, tu manges, il/elle mange
+restorant|restaurant
+hani|vous mangez
+hanë|ils/elles mangent`,`A|Tash hamë drekë, pastaj pushojmë. Ku ha drekë ti?|Maintenant nous déjeunons, puis nous nous reposons. Où déjeunes-tu ?
+B|Në shtëpi. Nuk ha drekë në restorant. Petriti ha drekë në restorant.|À la maison. Je ne déjeune pas au restaurant. Petrit déjeune au restaurant.
+A|A hani ju drekë në restorant?|Déjeunez-vous au restaurant ?
+B|Jo. Ata hanë drekë në restorant.|Non. Eux déjeunent au restaurant.`)
+],
+grammar:[
+grammar('Nominative, Accusative and Genitive of Singular Nouns','Les trois cas présentés ici sont le nominatif (sujet), l’accusatif (objet) et le génitif (possession). Voici les formes interrogatives, indéfinies et définies ; au génitif i/e dépend du genre du nom possédé.',`kush|kë · i/e kujt
+cili|cilin · i/e cilit
+cila|cilën · i/e cilës
+(një) student|një student · i/e një studenti
+(një) shok|një shok · i/e një shoku
+(një) vajzë|një vajzë · i/e një vajze
+(një) shoqe|një shoqe · i/e një shoqeje
+studenti|studentin · i/e studentit
+shoku|shokun · i/e shokut
+vajza|vajzën · i/e vajzës
+shoqja|shoqen · i/e shoqes
+Petriti|Petritin · i/e Petritit
+Marku|Markun · i/e Markut
+Zana|Zanën · i/e Zanës`),
+grammar('The Present Tense of ha and vij','Conjugaisons au présent de ha (« manger ») et vij (« venir »).',`(Unë) ha|je mange
+(Ti) ha|tu manges
+(Ai/Ajo) ha|il/elle mange
+(Ne) hamë|nous mangeons
+(Ju) hani|vous mangez
+(Ata/Ato) hanë|ils/elles mangent
+(Unë) vij|je viens
+(Ti) vjen|tu viens
+(Ai/Ajo) vjen|il/elle vient
+(Ne) vijmë|nous venons
+(Ju) vini|vous venez
+(Ata/Ato) vijnë|ils/elles viennent`)
+],
+dialogue:{title:'NORA NË PRIZREN',frTitle:'Nora à Prizren',lines:pairs(`Drita|Nënë, sa është ora?|Maman, quelle heure est-il ?
+Nëna|Dhjetë.|Dix heures.
+Drita|Po shkoj në stacionin e autobusëve. Sot vjen Nora.|Je vais à la gare routière. Nora arrive aujourd’hui.
+Nëna|Ani, bija ime. Ti shko në stacion, e unë po e bëj drekën gati.|Très bien, ma fille. Va à la gare, et moi je prépare le déjeuner.
+Drita|Mirë se vjen, Norë.|Bienvenue, Nora.
+Nora|Dritë, unë flas shumë pak shqip. Çka duhet të them?|Drita, je parle très peu albanais. Que dois-je dire ?
+Drita|Thuaj, “Mirë se të gjej!”.|Dis : « Heureuse de te retrouver ! »
+Nora|Mirë se të gjej, Dritë. Si je?|Heureuse de te retrouver, Drita. Comment vas-tu ?
+Drita|Shumë mirë. Po ti?|Très bien. Et toi ?
+Nora|Mirë jam, por pak e lodhur.|Je vais bien, mais je suis un peu fatiguée.
+Drita|Tash shkojmë në shtëpi dhe pushojmë.|Maintenant, nous allons à la maison et nous nous reposons.
+Nora|A është shtëpia jote larg?|Ta maison est-elle loin ?
+Drita|Jo, është shumë afër. Shkojmë më këmbë. Për pesë minuta jemi atje.|Non, elle est tout près. Nous y allons à pied. Dans cinq minutes nous y serons.
+Nora|Por valixhja ime është e rëndë.|Mais ma valise est lourde.
+Drita|Shkojmë ngadalë.|Nous allons marcher lentement.
+Nëna|Mirë se vjen, Norë.|Bienvenue, Nora.
+Nora|Prit. … Mirë se ju gjej. … Si jeni?|Attends. … Heureuse de vous retrouver. … Comment allez-vous ?
+Nëna|Mirë jemi. Po ti?|Nous allons bien. Et toi ?
+Nora|Shumë mirë.|Très bien.
+Drita|Nënë, Nora është pak e lodhur. Po shkojmë në dhomën e saj.|Maman, Nora est un peu fatiguée. Nous allons dans sa chambre.
+Nëna|Ani, bija ime. Shkoni e pushoni pak.|Très bien, ma fille. Allez vous reposer un peu.
+Drita|Eja, Norë. … Ja, këtu kemi tri dhoma të fjetjes. Atje është banja. Poshtë është kuzhina dhe dhoma e ndejës. Kjo është dhoma jote. Ky është shtrati yt. Ky është dollapi. Nëse ke të ftohtë, në dollap është një batanije. Kjo është tryeza. Kjo është karrigia. Dritarja shikon nga kopshti.|Viens, Nora. … Voici, nous avons ici trois chambres à coucher. Là-bas, c’est la salle de bains. En bas se trouvent la cuisine et le salon. Voici ta chambre. Voici ton lit. Voici l’armoire. Si tu as froid, il y a une couverture dans l’armoire. Voici la table. Voici la chaise. La fenêtre donne sur le jardin.
+Nëna|Dritë, dreka është gati.|Drita, le déjeuner est prêt.
+Drita|Ani, nënë, tash po vijmë edhe ne.|D’accord, maman, nous arrivons aussi.`),vocabulary:pairs(`ora|l’heure, la montre, l’horloge
+po|particule progressive
+po shkoj|je vais (en ce moment)
+stacion|gare, station
+stacion i autobusëve|gare routière
+në stacionin e autobusëve|à la gare routière
+ani|d’accord
+bija|la fille
+bija ime|ma fille
+unë po e bëj|je fais
+gati|prêt
+se|que
+duhet|il faut, devoir
+të them|dire (que je dise)
+thuaj!|dis !
+mirë se të gjej!|heureux de te retrouver (litt. puissé-je te trouver en bonne santé)
+pushojmë|nous nous reposons
+këmbë|pied, jambe
+më këmbë|à pied
+për|pour, en
+minuta|minutes
+për pesë minuta|en cinq minutes
+valixhja|la valise
+e rëndë|lourde
+ngadalë|lentement
+prit!|attends !
+dhomë|pièce, chambre
+eja!|viens !
+dhoma të fjetjes|chambres à coucher
+banja|la salle de bains
+poshtë|en bas
+kuzhina|la cuisine
+dhoma e ndejës|le salon
+shtrati|le lit
+dollapi|l’armoire
+nëse|si
+batanije|couverture
+tryeza|la table
+karrigia|la chaise
+dritarja|la fenêtre
+shikoj|regarder
+nga|vers, en direction de
+kopshti|le jardin`)},
+exercises:[
+exercise('1. Answer the following questions on the dialogue',`Sa është ora?|Dhjetë.
+Ku shkon Drita?|Drita shkon në stacionin e autobusëve.
+Kush vjen në Prizren sot?|Sot Nora vjen në Prizren.
+A është Nora e lodhur?|Po, ajo është pak e lodhur.
+A është shtëpia e Dritës larg?|Jo, shtëpia e Dritës është shumë afër.
+Si shkojnë Nora e Drita në shtëpi?|Më këmbë.
+Për sa minuta shkojnë në shtëpi?|Për pesë minuta.
+A është valixhja e Dritës e rëndë? (Le manuel écrit Drita ; dans le dialogue c’est la valise de Nora.)|Po, valixhja e Dritës është e rëndë.
+Sa dhoma të fjetjes kanë prindërit e Dritës?|Ata kanë tri dhoma të fjetjes.
+Çka ka Nora në dhomën e saj?|Ka një shtrat, një dollap, një tryezë dhe një karrige.
+Çka ka në dollap?|Në dollap ka një batanije.
+Nga shikon dritarja?|Dritarja shikon nga kopshti.`),
+{title:'2. Fill in the blanks',rows:[]},
+exercise('3. Fill in the blanks with the appropriate interrogative (cili, cila, çka, ku, i/e kujt, sa, si)',`… shkon në Prizren sot? — Nora.|Cila
+… shkon Nora në Prizren? — Me autobus.|Si
+… është ora? — Dhjetë.|Sa
+… është qeni yt? — I ziu.|Cili
+… është ky laps? — I Petritit.|I kujt
+… është macja jote? — E zeza.|Cila
+… është kjo shtëpi? — E Gencit.|E kujt
+… është Marku? — Me Petritin.|Ku
+… është kjo fletore? — E një shoqeje.|E kujt
+… është shoqja jote? — Studente.|Çka
+… po bën Petriti? — Po punon në kopsht.|Çka`),
+exercise('4. Change the following sentences as in the given example',`Exemple : Marku e Petriti po flasin shqip. → Marku po flet shqip me Petritin. — Nora e Drita po shkojnë në shtëpi.|Nora po shkon në shtëpi me Dritën.
+Beti e Denisi po hanë drekë.|Beti po ha drekë me Denisin.
+Agroni e Genci po pushojnë në kopsht.|Agroni po pushon në kopsht me Gencin.
+Zana e Teuta po vijnë në shtëpi.|Zana po vjen në shtëpi me Teutën.
+Meri e Marku po mësojnë shqip.|Meri po mëson shqip me Markun.
+Nora e nëna po e bëjnë drekën gati.|Nora po e bën drekën gati me nënën.
+Riçardi e Marku nuk po flasin.|Riçardi nuk po flet me Markun.
+Meri, Beti e Riçardi po pushojnë.|Meri po pushon me Betin e Riçardin.
+Drita e Nora janë moshatare.|Drita është moshatare me Norën.
+Genci e Zana shkojnë në shkollë.|Genci shkon në shkollë me Zanën.`),
+exercise('5. Put the nouns in brackets in their possessive form',`Ky është lapsi (një shoqe) …|i një shoqeje
+Kjo është motra (një shoku) …|e një shoku
+Ai është kopshti (Mark) …|i Markut
+Ajo është shkolla (Zanë) …|e Zanës
+Shtëpia (mësuesi) … është e vogël.|e mësuesit
+Burri (Fatmire) … është piktor.|i Fatmirës
+Vëllai (një shok) … është mjek.|i një shoku
+Dritarja (dhoma) … është e madhe.|e dhomës
+Kopshti (Fatmir) … është i bukur.|i Fatmirit
+Valixhja (Nora) … është e rëndë.|e Norës`),
+exercise('6. Translate into French',`Sot Nora është në Prizren. Ajo është te shoqja e saj, Drita. Në shtëpi janë vetëm Nora, Drita dhe nëna e saj. Babai i Dritës nuk është në shtëpi. Motra e Dritës është te një shoqe. Nëna e Dritës është në kuzhinë. Ajo po e bën drekën gati. Nora është në dhomë me Dritën. Ato po pushojnë.|Aujourd’hui Nora est à Prizren. Elle est chez son amie Drita. Seules Nora, Drita et sa mère sont à la maison. Le père de Drita n’est pas à la maison. La sœur de Drita est chez une amie. La mère de Drita est dans la cuisine. Elle prépare le déjeuner. Nora est dans la chambre avec Drita. Elles se reposent.`),
+exercise('7. Translate into Albanian',`Il est dix heures maintenant. À onze heures, je vais à Oxford en autobus. J’y ai quelques amis. Ils sont tous étudiants. Ils sont très accueillants. Oxford est une belle ville et elle n’est pas grande. Oxford n’est pas loin de Londres. En une heure de bus, tu y es. Il y a un très grand théâtre à Oxford. J’y vais chaque été avec Mark et Betty. Mark est étudiant en littérature anglaise, tandis que Betty étudie le russe.|Tash ora është dhjetë. Në njëmbëdhjetë shkoj në Oksford me autobus. Kam disa shokë atje. Ata të gjithë janë studentë. Janë shumë mikpritës. Oksfordi është qytet i bukur dhe nuk është shumë i madh. Oksfordi nuk është larg nga Londra. Për një orë me autobus je atje. Është një teatër shumë i madh në Oksford. Shkoj atje çdo verë me Markun e Betin. Marku është student i letërsisë angleze, kurse Beti është studente e rusishtes.`)
+]
+}))
+albanianLessons[3].answerPages='273–274'
+// The answer key for exercise 2 uses line breaks. The compact pair format above
+// is kept for the source prompt, with the full keyed solution restored here.
+albanianLessons[3].exerciseGroups[1].rows = [
+ ['(a) A: Mirë se vjen, Norë. B: …, Dritë. …? A: … . Po ti? B: … jam, por … e lodhur. A: … shkojmë në shtëpi dhe … . Shtëpia ime është … . Shkojmë më … . Për pesë … jemi atje. B: … është e rëndë.', 'A: Mirë se vjen, Norë.\nB: Mirë se të gjej, Dritë. Si je?\nA: Mirë, falemnderit. Po ti?\nB: Mirë jam, por pak e lodhur.\nA: Tash shkojmë në shtëpi dhe pushojmë. Shtëpia ime është afër. Shkojmë më këmbë. Për pesë minuta jemi atje.\nB: Valixhja ime është e rëndë.\nA: Shkojmë ngadalë.'],
+ ['(b) A: Nënë, Nora është … e lodhur. Po shkojmë në … e saj. B: Ani, … ime. Ju …, e unë po e bëj … gati.', 'A: Nënë, Nora është pak e lodhur. Po shkojmë në dhomën e saj.\nB: Ani, bija ime. Ju pushoni, e unë po e bëj drekën gati.'],
+ ['(c) A: Dritë, dreka … gati. B: …, nënë. Tash po … edhe ne.', 'A: Dritë, dreka është gati.\nB: Ani, nënë. Tash po vijmë edhe ne.']
+]
+
+const cases=albanianLessons[3].grammar[0]
+cases.headers=['Nominative','Accusative','Genitive']
+cases.rows=cases.rows.map(([nom,other])=>[nom,...other.split(' · ')])

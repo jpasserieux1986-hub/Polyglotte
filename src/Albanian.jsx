@@ -6,7 +6,7 @@ function Audio({text,url}){
  return <a lang="sq" href={url('albanian',text)} target="_blank" rel="noreferrer" aria-label={'Ouvrir dans Google Traduction : '+text} style={size}>{text} <small aria-hidden="true">▶</small></a>
 }
 function PairTable({rows,url,headers=['Albanais','Français'],audio=true}){
- return <div className="supplementary-table-wrap"><table className="supplementary-table" style={tables}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map(([sq,fr],i)=><tr key={i}><td style={size}>{audio?<Audio text={sq} url={url}/>:sq}</td><td style={size}>{fr}</td></tr>)}</tbody></table></div>
+ return <div className="supplementary-table-wrap"><table className="supplementary-table" style={tables}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j} style={size}>{j===0&&audio?<Audio text={cell} url={url}/>:cell}</td>)}</tr>)}</tbody></table></div>
 }
 function Lines({rows,url}){
  return <div style={{marginTop:8}}>{rows.map(([who,sq,fr],i)=><article key={i} style={{paddingBlock:12,borderTop:'1px solid #ccd5dc'}}>
@@ -30,7 +30,7 @@ export default function Albanian({item,url}){
    {tab===0&&item.situations.map((s,i)=><section key={i} style={{marginTop:24}}>
     <h3>Situation {i+1}</h3><PairTable rows={s.vocabulary} url={url}/><Lines rows={s.lines} url={url}/>
    </section>)}
-   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows.length>0&&<PairTable rows={s.rows} url={url} headers={s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée']} audio={false}/>}</section>)}
+   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
    {tab===2&&<>
     <Lines rows={dialogue.lines} url={url}/>
     {dialogue.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3><PairTable rows={dialogue.vocabulary} url={url}/></section>}
