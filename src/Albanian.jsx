@@ -36,17 +36,17 @@ export default function Albanian({item,url}){
    {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows?.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
    {textTab&&<>
     <Lines rows={currentText.lines} url={url}/>
-    {currentText.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3><PairTable rows={currentText.vocabulary} url={url}/></section>}
+    {currentText.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3>{currentText.note&&<p className="muted" style={size}>{currentText.note}</p>}<PairTable rows={currentText.vocabulary} url={url}/></section>}
     {currentText.extra?.map((e,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
    </>}
    {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
-    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.rows.map(([prompt,solution],j)=>{
+    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>}<div>{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
-     return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere'}}>{j+1}. <Marked text={prompt}/></label>
+     return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere',whiteSpace:'pre-wrap'}}>{j+1}. <Marked text={prompt}/></label>
       <textarea id={'sq-answer-'+key} className="answer-input" rows={prompt.length>180?5:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>
       {solution&&<details style={{marginTop:10}}><summary style={{cursor:'pointer'}}>Voir la correction</summary><p className="answer-feedback correct" style={{fontSize:12,whiteSpace:'pre-wrap',overflowWrap:'anywhere'}}>{solution}</p></details>}
      </article>
-    })}</section>)}</>}
+    })}</div></section>)}</>}
   </section>
  </section>
 }
