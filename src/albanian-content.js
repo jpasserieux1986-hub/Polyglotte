@@ -826,3 +826,491 @@ albanianLessons[3].exerciseGroups[1].rows = [
 const cases=albanianLessons[3].grammar[0]
 cases.headers=['Nominative','Accusative','Genitive']
 cases.rows=cases.rows.map(([nom,other])=>[nom,...other.split(' · ')])
+
+albanianLessons.push(unit(5,'p. 40–49','Ç’DO TË BËJMË SOT?','Qu’allons-nous faire aujourd’hui ?',{
+situations:[
+situation(`të dehur|ivres (masc. pl.)
+bisedojnë|ils discutent
+kafene|café
+më fal|excuse-moi
+më falni|excusez-moi (pluriel ou politesse)
+a e di|sais-tu`,`|Dy të dehur bisedojnë në një kafene:|Deux hommes ivres discutent dans un café :
+A|Më fal, a e di sa është ora?|Excuse-moi, sais-tu quelle heure il est ?
+B|Po.|Oui.
+A|Falemnderit.|Merci.`),
+situation(`dëshiroj|je désire, je souhaite
+të shkoj|aller
+kinema|cinéma
+sonte|ce soir
+më vjen keq|je suis désolé(e)
+kohë|temps
+ndonjëherë tjetër|une autre fois`,`A|Dëshiroj të shkoj në kinema sonte. A vjen edhe ti?|Je voudrais aller au cinéma ce soir. Tu viens aussi ?
+B|Më vjen keq, por nuk kam kohë. Shkojmë ndonjëherë tjetër.|Je suis désolé, mais je n’ai pas le temps. Nous irons une autre fois.`),
+situation(`pse|pourquoi
+i mërzitur|qui s’ennuie (masc. sing.)
+rrimë|nous restons
+asgjë|rien
+të të këndoj|veux-tu que je te chante… ?
+këngë|chanson
+mos, të lutem|non, s’il te plaît
+të shëtisim|allons-nous nous promener ?
+bën ftohtë|il fait froid
+darkë|dîner
+të hamë darkë?|dînons-nous ?
+herët|tôt
+atëherë|alors
+të bisedojmë|discutons
+për|pour, au sujet de`,`A|Pse je i mërzitur?|Pourquoi t’ennuies-tu ?
+B|Ja, rrimë këtu e s’bëjmë asgjë.|Eh bien, nous restons ici sans rien faire.
+A|Të të këndoj një këngë?|Veux-tu que je te chante une chanson ?
+B|O, jo. Mos, të lutem.|Oh, non. S’il te plaît, ne fais pas ça.
+A|Të shëtisim pak?|Allons-nous nous promener un peu ?
+B|Jo, bën shumë ftohtë.|Non, il fait très froid.
+A|Të hamë darkë?|On dîne ?
+B|Jo, është herët.|Non, il est tôt.
+A|Ç’të bëjmë atëherë?|Que faisons-nous alors ?
+B|Të bisedojmë.|Discutons.
+A|Për çka?|De quoi ?`),
+situation(`do të bëjmë|nous ferons
+nesër|demain
+bjeshkë|montagne
+do të ecim|nous marcherons
+pasnesër|après-demain
+a do të vijsh|viendras-tu
+do të vij|je viendrai
+do të udhëtojmë|nous voyagerons
+bashkë|ensemble`,`A|Çka do të bëjmë nesër, Dritë?|Que ferons-nous demain, Drita ?
+B|Do të shkojmë në bjeshkë.|Nous irons à la montagne.
+A|Si do të shkojmë?|Comment irons-nous ?
+B|Me veturë. Pastaj do të ecim.|En voiture. Puis nous marcherons.
+A|A do të vijsh pasnesër në Prishtinë?|Viendras-tu après-demain à Pristina ?
+B|Po, do të vij.|Oui, je viendrai.
+A|Shumë mirë. Do të udhëtojmë bashkë.|Très bien. Nous voyagerons ensemble.`),
+situation(`doni|vous voulez
+të pini|boire
+kafe|café
+sheqer|sucre
+zakonisht|habituellement
+pa|sans`,`A|Çka doni të pini?|Que voulez-vous boire ?
+B|Një kafe me pak sheqer, ju lutem. Zakonisht pi kafe pa sheqer.|Un café avec un peu de sucre, s’il vous plaît. D’habitude, je bois le café sans sucre.`)
+],
+grammar:[
+grammar('The Present Tense of di, eci and dua','Les verbes bisedoj (discuter), dëshiroj (désirer) et peshkoj (pêcher) se conjuguent comme punoj. Pi (boire) et rri (rester) se conjuguent comme di. Voici les paradigmes irréguliers.'),
+grammar('di — know','Savoir.',`(Unë) di|je sais
+(Ti) di|tu sais
+(Ai/Ajo) di|il/elle sait
+(Ne) dimë|nous savons
+(Ju) dini|vous savez
+(Ata/Ato) dinë|ils/elles savent`),
+grammar('eci — walk','Marcher.',`(Unë) eci|je marche
+(Ti) ecën|tu marches
+(Ai/Ajo) ecën|il/elle marche
+(Ne) ecim|nous marchons
+(Ju) ecni|vous marchez
+(Ata/Ato) ecin|ils/elles marchent`),
+grammar('dua — want','Vouloir.',`(Unë) dua|je veux
+(Ti) do|tu veux
+(Ai/Ajo) do|il/elle veut
+(Ne) duam|nous voulons
+(Ju) doni|vous voulez
+(Ata/Ato) duan|ils/elles veulent`),
+grammar('The Progressive Form of the Verb','Pour exprimer une action en cours au présent, on peut placer la particule po devant le verbe. Cette construction correspond à la forme anglaise en -ing.',`Po punoj.|Je suis en train de travailler.`),
+grammar('The Subjunctive','Le subjonctif joue notamment le rôle de l’infinitif français après les verbes exprimant une intention. Il se construit avec të et les formes du présent, sauf certaines formes de deuxième et troisième personnes du singulier. À partir de cette unité, les pronoms sujets sont omis dans les tableaux du manuel.',`Dëshiroj të punoj në kopsht.|Je voudrais travailler dans le jardin.`),
+{title:'Subjunctive — punoj, jam, kam',text:'Travailler, être et avoir, conjugués au subjonctif.',headers:['Personne','punoj','jam','kam'],rows:pairs(`1re sing.|të punoj|të jem|të kem
+2e sing.|të punosh|të jesh|të kesh
+3e sing.|të punojë|të jetë|të ketë
+1re pl.|të punojmë|të jemi|të kemi
+2e pl.|të punoni|të jeni|të keni
+3e pl.|të punojnë|të jenë|të kenë`)},
+grammar('Future Tense','Le futur est formé en faisant précéder le subjonctif de la particule do.',`do të punoj|je travaillerai
+do të punosh|tu travailleras
+do të punojë|il/elle travaillera
+do të punojmë|nous travaillerons
+do të punoni|vous travaillerez
+do të punojnë|ils/elles travailleront`),
+grammar('Sa është ora? — What time is it?','Dire l’heure en albanais.',`Ora është dy.|2 h
+dy e pesë (minuta)|2 h 05
+dy e dhjetë (minuta)|2 h 10
+dy e një çerek|2 h 15
+dy e njëzet e pesë (minuta)|2 h 25
+dy e gjysmë (e tridhjetë minuta)|2 h 30
+tre pa njëzet (minuta)|2 h 40
+tre pa një çerek|2 h 45
+tre pa pesë (minuta)|2 h 55
+tre|3 h
+nëntë në mëngjes|9 h du matin
+nëntë në mbrëmje|21 h
+çerek|quart
+mesditë|midi
+mesnatë|minuit`),
+{title:'Definite and Indefinite Forms of Nouns',text:'Le tableau distingue singulier et pluriel, formes indéfinie et définie. Les noms masculins terminés par [k], [g], [h] ou une voyelle accentuée prennent généralement -u au défini singulier (shok — shoku, mi — miu), avec des exceptions comme vëlla — vëllai, pasha — pashai, baba — babai et sy — syri. Des sons non accentués peuvent disparaître : shoqe — shoqja, motër — motra, teatër — teatri, djalë — djali, vajzë — vajza. Les pluriels masculins typiques sont -ë et -a, féminins -e et -a. Certains pluriels inanimés en -e deviennent féminins (hotel, qytet). L’article défini pluriel est -t(ë) ou -(i)t.',headers:['Sing. indéfini','Sing. défini','Pl. indéfini','Pl. défini'],rows:pairs(`banesë|banesa|banesa|banesat
+motër|motra|motra|motrat
+amvisë|amvisja|amvise|amviset
+mësuese|mësuesja|mësuese|mësueset
+mjeke|mjekja|mjeke|mjeket
+letërsi|letërsia|letërsi|letërsitë
+shtëpi|shtëpia|shtëpi|shtëpitë
+autobus|autobusi|autobusë|autobusët
+mjek|mjeku|mjekë|mjekët
+burrë|burri|burra|burrat
+hotel|hoteli|hotele|hotelet
+kat (étage)|kati|kate|katet
+qytet|qyteti|qytete|qytetet
+spital|spitali|spitale|spitalet
+mësues|mësuesi|mësues|mësuesit
+nxënës|nxënësi|nxënës|nxënësit
+baba|babai|baballarë|baballarët
+djalë|djali|djem|djemtë
+vëlla|vëllai|vëllezër|vëllezërit
+teatër|teatri|teatro|teatrot
+fëmijë|fëmija|fëmijë|fëmijët`)},
+{title:'Nouns and adjective agreement',text:'Le nombre, le genre et le caractère défini ou indéfini du nom déterminent la forme des adjectifs.',headers:['Masculine','Feminine'],rows:pairs(`student i mirë|studente e mirë
+studenti i mirë|studentja e mirë
+studentë të mirë|studente të mira
+studentët e mirë|studentet e mira`)},
+{title:'Proper Names',text:'En albanais, les noms propres ont aussi une forme indéfinie et une forme définie. Le manuel indique Unë quhem Petrit (Je m’appelle Petrit), mais Unë jam Petriti (Je suis Petrit).',headers:['Indéfini','Défini','Indéfini','Défini'],rows:pairs(`Agim|Agimi|Agron|Agroni
+Zanë|Zana|Fatmire|Fatmirja
+Mark|Marku|Dimitër|Dimitri
+Arbër|Arbri|Norë|Nora
+Londër|Londra|Oksford|Oksfordi
+Prishtinë|Prishtina|Prizren|Prizreni`)}
+],
+dialogue:{title:'Ç’DO TË BËJMË SOT?',frTitle:'Qu’allons-nous faire aujourd’hui ?',lines:pairs(`|Është ora tetë në mëngjes. Studentët anglezë janë në restorantin e hotelit. Ata po hanë mëngjes dhe po bisedojnë për planet e sotme.|Il est huit heures du matin. Les étudiants anglais sont au restaurant de l’hôtel. Ils prennent leur petit-déjeuner et discutent des projets pour aujourd’hui.
+Marku|Ku do të shkosh sot ti, Meri?|Où iras-tu aujourd’hui, Mary ?
+Meri|Te një shoqe.|Chez une amie.
+Marku|Cila është ajo?|Qui est-ce ?
+Meri|Quhet Merita. Është studente e gjuhës angleze. Ajo shpesh shkon në fshat. Gjyshi e gjyshja e saj jetojnë në fshat. Do të shkojmë në fshat sot.|Elle s’appelle Merita. Elle étudie l’anglais. Elle va souvent à la campagne. Son grand-père et sa grand-mère vivent au village. Nous irons à la campagne aujourd’hui.
+Beti|Edhe unë kam dëshirë të shkoj në fshat.|Moi aussi, j’ai envie d’aller à la campagne.
+Meri|Eja me ne. Babai i Meritës na çon me veturë. Ka vend edhe për ty.|Viens avec nous. Le père de Merita nous emmène en voiture. Il y a de la place pour toi aussi.
+Nora|Po ti, Denis, ç’do të bësh?|Et toi, Denis, que feras-tu ?
+Denisi|Do të shkoj me Antonin në Deçan. Është një manastir i vjetër atje.|J’irai avec Anton à Deçan. Il y a là-bas un vieux monastère.
+Marku|Mos shko sot në Deçan, Denis. Atje do të shkojmë një ditë tjetër të gjithë bashkë. Unë e Petriti do të shkojmë në peshkim. Ejani edhe ju me ne.|Ne va pas aujourd’hui à Deçan, Denis. Nous y irons tous ensemble un autre jour. Petrit et moi, nous irons pêcher. Venez aussi avec nous.
+Denisi|Ide e mirë! Po me Norën ç’do të bëjmë?|Bonne idée ! Mais qu’allons-nous faire avec Nora ?
+Nora|Jam pak e lodhur. Ndoshta rri në hotel e pushoj.|Je suis un peu fatiguée. Peut-être vais-je rester à l’hôtel et me reposer.
+Marku|Mos rri vetëm, Norë. Eja edhe ti me ne.|Ne reste pas seule, Nora. Viens aussi avec nous.
+Nora|Mirë, atëherë. Po vij edhe unë me ju. Derisa ju peshkoni, unë do të pushoj.|D’accord, alors. Je viens aussi avec vous. Pendant que vous pêcherez, je me reposerai.
+Riçardi|Ç’të bëj unë? Unë s’kam asnjë plan.|Que vais-je faire, moi ? Je n’ai aucun projet.
+Nora|Ti zgjedh. Ose shko me Merin e Betin, ose eja me ne.|À toi de choisir. Soit tu vas avec Mary et Betty, soit tu viens avec nous.
+Riçardi|Po shkoj me Merin e Betin.|Je vais avec Mary et Betty.
+Marku|Petriti do të vijë në orën nëntë. Në nëntë e gjysmë do të nisemi. Më mirë të nisemi herët sesa vonë.|Petrit viendra à neuf heures. À neuf heures et demie, nous partirons. Mieux vaut partir tôt que tard.`),vocabulary:pairs(`mëngjes|petit-déjeuner, matin
+planet|les projets
+planet e sotme|les projets d’aujourd’hui
+shpesh|souvent
+fshat|village, campagne
+gjyshi|le grand-père
+gjyshja|la grand-mère
+dëshirë|souhait, désir
+na çon|nous emmène
+vend|place
+ka vend|il y a de la place
+për ty|pour toi
+manastir|monastère
+i vjetër|vieux, ancien
+mos shko|ne va pas
+ditë|jour
+tjetër|autre
+peshkim|pêche
+ejani!|venez !
+ide e mirë|bonne idée
+ndoshta|peut-être
+mos|ne… pas (impératif)
+derisa|pendant que
+asnjë|aucun
+zgjedh!|choisis !
+ose|ou
+ose … ose|soit… soit
+do të nisemi|nous partirons
+më mirë|mieux
+sesa|que (comparaison)
+vonë|tard
+sot|aujourd’hui
+i sotëm|d’aujourd’hui (m. sing.)
+e sotme|d’aujourd’hui (f. sing.)
+të sotëm|d’aujourd’hui (m. pl.)
+të sotme|d’aujourd’hui (f. pl.)
+plani i sotëm|le projet d’aujourd’hui
+gazeta e sotme|le journal d’aujourd’hui`)},
+exercises:[
+exercise('1. Answer the following questions on the dialogue',`Sa është ora?|Ora është tetë në mëngjes.
+Ku janë studentët anglezë?|Në restorantin e hotelit.
+Çka po bëjnë ata?|Po bisedojnë.
+Për çka po bisedojnë?|Për planet e sotme.
+Kush do të shkojë në fshat?|Meri do të shkojë në fshat.
+A ka Beti dëshirë të shkojë në fshat?|Po, Beti ka dëshirë të shkojë në fshat.
+A ka vend për Betin në veturë?|Po, ka.
+Kush tjetër shkon me Merin e Betin?|Riçardi shkon me Merin e Betin.
+A do të shkojnë Denisi me Antonin në Deçan sot?|Jo, do të shkojnë një ditë tjetër.
+Kush do të shkojë në peshkim?|Marku e Petriti do të shkojnë në peshkim.
+Ku do të shkojnë Denisi, Antoni e Nora?|Edhe ata do të shkojnë në peshkim.
+Çka do të bëjë Nora derisa të tjerët peshkojnë?|Derisa të tjerët peshkojnë, Nora do të pushojë.
+Në orën sa do të vijë Petriti? (à quelle heure)|Petriti do të vijë në orën nëntë.
+Në orën sa do të nisen?|Në nëntë e gjysmë.`),
+{title:'2. Fill in the blanks',rows:[
+['(a) A: …, a shkon ky autobus për Prizren? B: Po.','A: Më falni, a shkon ky autobus për Prizren?\nB: Po.'],
+['(b) A: Çka doni …? B: Një kafe me pak sheqer, … .','A: Çka doni të pini?\nB: Një kafe me pak sheqer, ju lutem.'],
+['(c) Studentët anglezë po hanë … në restorant. Ata po bisedojnë për … e sotme. Meri … te një shoqe. Ajo … Merita. Gjyshi dhe … e saj jetojnë në fshat. Edhe Beti dëshiron … në fshat.','Studentët anglezë po hanë mëngjes në restorant. Ata po bisedojnë për planet e sotme. Meri do të shkojë te një shoqe. Ajo quhet Merita. Gjyshi dhe gjyshja e saj jetojnë në fshat. Edhe Beti dëshiron të shkojë në fshat.'],
+['(d) Nora dëshiron … në hotel …, por edhe ajo shkon në peshkim me Markun e Petritin. Ajo thotë (dit) : « Derisa ju …, unë … ».','Nora dëshiron të rrijë në hotel e të pushojë, por edhe ajo shkon në peshkim me Markun e Petritin. Ajo thotë: «Derisa ju peshkoni unë do të pushoj.»']
+]},
+exercise('3. Put the following sentences in the Future Tense',`Exemple : Sot po punoj në kopsht. — Nesër/punoj → Nesër do të punoj në kopsht. — Unë zakonisht ha drekë në shtëpi. (Nesër/restorant)|Nesër do të ha drekë në restorant.
+Ai shpesh shkon në teatër. (Nesër/kinema)|Nesër do të shkojë në kinema.
+Ata shpesh shkojnë në kafene. (Nesër/teatër)|Nesër do të shkojnë në teatër.
+Sot vjen Meri nga fshati. (Nesër/Nora e Drita nga Prizreni)|Nesër Nora e Drita do të vijnë nga Prizreni.
+Tash po flasim shqip. (Pastaj/anglisht)|Pastaj do të flasim anglisht.`)
+]
+}))
+albanianLessons[4].answerPages='275'
+
+albanianLessons.push(unit(6,'p. 49–63','HOBI I SKËNDERIT','Le loisir de Skënder',{
+reading:true,
+situations:[
+situation(`më jep|donne-moi
+biletë|billet
+në orën sa|à quelle heure
+doni biletën|vous voulez le billet
+ka|il y a, il/elle a
+urdhëroni|voici, tenez
+sa bën|combien cela coûte-t-il ?
+treqind|trois cents
+dinar|dinar
+ditën e mirë|bonne journée (en partant)
+rruga e mbarë|bon voyage`,`A|Më jep një biletë për Pejë, të lutem.|Donne-moi un billet pour Pejë, s’il te plaît.
+B|Për në orën sa e doni biletën?|Pour quelle heure souhaitez-vous le billet ?
+A|Për në orën tetë.|Pour huit heures.
+B|Më vjen keq, por nuk ka vend në autobusin e orës tetë.|Je suis désolé, mais il n’y a plus de place dans le bus de huit heures.
+A|Kur ka autobus tjetër për Pejë?|Quand y a-t-il un autre bus pour Pejë ?
+B|Në orën nëntë.|À neuf heures.
+A|Atëherë më jep një biletë për orën nëntë.|Alors donne-moi un billet pour neuf heures.
+B|Urdhëroni.|Tenez.
+A|Falemnderit. Sa bën?|Merci. Combien cela coûte-t-il ?
+B|Treqind dinarë.|Trois cents dinars.
+A|Ditën e mirë!|Bonne journée !
+B|Ditën e mirë. Rruga e mbarë!|Bonne journée. Bon voyage !`),
+situation(`a të pëlqen|aimes-tu ?
+më pëlqen|j’aime
+muzika angleze|la musique anglaise
+Bardhës|à Bardha
+a i pëlqen|aime-t-elle ?`,`A|A të pëlqen muzika angleze?|Aimes-tu la musique anglaise ?
+B|Po, më pëlqen shumë.|Oui, je l’aime beaucoup.
+A|Po Bardhës, a i pëlqen muzika angleze?|Et Bardha, aime-t-elle la musique anglaise ?
+B|Po, edhe Bardhës i pëlqen shumë muzika angleze.|Oui, Bardha aime également beaucoup la musique anglaise.`),
+situation(`Shtëpia e Mallrave|grand magasin
+blesh|tu achètes
+do t’i blej|je lui achèterai (à lui/elle)
+dhuratë|cadeau
+ditëlindje|anniversaire`,`A|Ku po shkon?|Où vas-tu ?
+B|Në Shtëpinë e Mallrave.|Au grand magasin.
+A|Çka do të blesh?|Qu’achèteras-tu ?
+B|Do t’i blej Norës një dhuratë për ditëlindje.|J’achèterai à Nora un cadeau pour son anniversaire.`),
+situation(`ç’i do|pourquoi les veux-tu ?
+kartolina|cartes postales
+do t’u shkruaj|je leur écrirai
+shokëve|aux amis (datif)
+e ka ditëlindjen|c’est son anniversaire
+këto ditë|ces jours-ci`,`A|Ç’i do ato kartolina?|Pourquoi veux-tu ces cartes postales ?
+B|Do t’u shkruaj shokëve në Angli. Njëra është për Gencin. Ai e ka ditëlindjen këto ditë.|J’écrirai à mes amis en Angleterre. L’une est pour Genc. C’est son anniversaire ces jours-ci.`)
+],
+grammar:[
+grammar('Case Endings for Nouns','L’albanais possède cinq cas. Le nominatif marque le sujet, l’accusatif l’objet direct, le datif l’objet indirect, le génitif la possession et l’ablatif s’emploie surtout après des prépositions, notamment prej (« de »). Plusieurs cas partagent les mêmes formes.',`Mësuesi ia jep librin studentit.|L’enseignant donne le livre à l’étudiant. (Sujet : Mësuesi ; clitique : ia ; objet direct : librin ; objet indirect : studentit.)
+Mësuesi i Zanës ia jep librin e Teutës vëllait të Dritës.|L’enseignant de Zana donne le livre de Teuta au frère de Drita.
+Studenti e merr librin prej mësuesit.|L’étudiant prend le livre de l’enseignant.`),
+{title:'I — Masculine singular nouns',text:'Modèle student.',headers:['Case','Indefinite','Definite'],rows:pairs(`Nom.|(një) student|studenti
+Acc.|(një) student|studentin
+Gen.|(i/e) një studenti|studentit
+Dat.|një studenti|studentit
+Abl.|prej një studenti|studentit`)},
+{title:'II — Masculine singular nouns',text:'Modèle shok.',headers:['Case','Indefinite','Definite'],rows:pairs(`Nom.|(një) shok|shoku
+Acc.|(një) shok|shokun
+Gen.|(i/e) një shoku|shokut
+Dat.|një shoku|shokut
+Abl.|prej një shoku|shokut`)},
+{title:'III — Feminine singular nouns',text:'Modèle studente.',headers:['Case','Indefinite','Definite'],rows:pairs(`Nom.|(një) studente|studentja
+Acc.|(një) studente|studenten
+Gen.|(i/e) një studenteje|studentes
+Dat.|një studenteje|studentes
+Abl.|prej një studenteje|studentes`)},
+{title:'IV — Neuter singular nouns',text:'Modèle të ftohtë.',headers:['Case','Indefinite','Definite'],rows:pairs(`Nom.|(një) të ftohtë|të ftohtët
+Acc.|(një) të ftohtë|të ftohtët
+Gen.|(i/e) një të ftohti|të ftohtit
+Dat.|një të ftohti|të ftohtit
+Abl.|prej një të ftohti|të ftohtit`)},
+{title:'V — Plural nouns',text:'Au pluriel, la forme ablative en -sh est facultative. Il n’existe pas de pluriel neutre ; les noms se déclinent de la même façon quel que soit leur genre.',headers:['Case','Indefinite','Definite'],rows:pairs(`Nom.|(ca) studentë|studentët
+Acc.|(ca) studentë|studentët
+Gen.|(i/e) ca studentëve|studentëve
+Dat.|ca studentëve|studentëve
+Abl.|prej ca studentëve / studentësh|studentëve`)},
+grammar('Case endings — examples','Observer les différents cas dans des phrases indéfinies et définies, au singulier et au pluriel.',`Një djalë i një fshati merr një lule prej një kopshti dhe ia jep një vajze të një qyteti.|Un garçon d’un village prend une fleur dans un jardin et la donne à une fille d’une ville.
+Djali i fshatit e merr lulen prej kopshtit dhe ia jep vajzës së qytetit.|Le garçon du village prend la fleur du jardin et la donne à la fille de la ville.
+Ca djem të ca fshatrave marrin ca lule prej ca kopshtesh dhe ua japin ca vajzave të ca qyteteve.|Des garçons de certains villages prennent des fleurs dans des jardins et les donnent à des filles de certaines villes.
+Djemtë e fshatrave i marrin lulet prej kopshteve dhe ua japin vajzave të qyteteve.|Les garçons des villages prennent les fleurs dans les jardins et les donnent aux filles des villes.`),
+{title:'The Genitive Particle — NOM. followed by GEN.',text:'La particule du génitif peut être i, e, të ou së suivant genre, nombre, détermination et cas du nom qui précède.',headers:['Genre / nombre','Indefinite','Definite'],rows:pairs(`Masc. sing.|një student i një kolegji|studenti i kolegjit
+Masc. pl.|ca studentë të ca kolegjeve|studentët e kolegjeve
+Fém. sing.|një studente e një shkolle|studentja e shkollës
+Fém. pl.|ca studente të ca shkollave|studentet e shkollave`)},
+{title:'ACC. followed by GEN.',text:'Alternance de të et e selon la détermination.',headers:['Genre / nombre','Indefinite','Definite'],rows:pairs(`Masc. sing.|një student të një kolegji|studentin e kolegjit
+Masc. pl.|ca studentë të ca kolegjeve|studentët e kolegjeve
+Fém. sing.|një studente të një shkolle|studenten e shkollës
+Fém. pl.|ca studente të ca shkollave|studentet e shkollave`)},
+{title:'GEN./DAT./ABL. followed by GEN.',text:'Rappel : i/e précède le génitif, prej l’ablatif. Au féminin singulier défini, la particule devient së.',headers:['Genre / nombre','Indefinite','Definite'],rows:pairs(`Masc. sing.|një studenti të një kolegji|studentit të kolegjit
+Masc. pl.|ca studentëve (ou studentësh) të ca kolegjeve|studentëve të kolegjeve
+Fém. sing.|një studenteje të një shkolle|studentes së shkollës
+Fém. pl.|ca studenteve (ou studentesh) të ca shkollave|studenteve të shkollave`)},
+grammar('The Declension of Personal Pronouns and Clitics','Les clitiques sont des formes de pronoms personnels placées avant le verbe. Ils s’emploient avec un objet défini ou un objet indéfini particularisé. Avec un objet indirect au datif, un clitique datif est obligatoire.',`unë bleva libër|J’ai acheté un livre.
+unë e bleva një libër|J’ai acheté un livre (un livre précis ou particulier).
+unë i shkrova nënës|J’ai écrit à ma mère.`),
+{title:'Singular — personal pronouns and clitics',text:'Chaque cellule présente le pronom puis son clitique (quand il existe).',headers:['Case','1re pers.','2e pers.','3e masc.','3e fém.'],rows:pairs(`Nom.|unë —|ti —|ai —|ajo —
+Acc.|mua / më|ty / të|atë / e|atë / e
+Gen.|—|—|—|—
+Dat.|mua / më|ty / të|atij / i|asaj / i
+Abl.|meje —|teje —|(a)tij —|(a)saj —`)},
+{title:'Plural — personal pronouns and clitics',text:'Chaque cellule présente le pronom puis son clitique (quand il existe).',headers:['Case','1re pers.','2e pers.','3e masc.','3e fém.'],rows:pairs(`Nom.|ne —|ju —|ata —|ato —
+Acc.|ne / na|ju / ju|ata / i|ato / i
+Gen.|—|—|—|—
+Dat.|neve / na|juve / ju|atyre / u|atyre / u
+Abl.|nesh —|jush —|(a)tyre —|(a)tyre —`)},
+{title:'Combination of two clitics',text:'Le clitique datif précède l’accusatif et les deux fusionnent, sauf na e et na i qui restent en deux mots. Petriti ia jep librin Markut. (Petrit donne le livre à Mark.)',headers:['Dative + accusative','Combined form','Example'],rows:pairs(`më + e|ma|Ma jep librin
+të + e|ta|Ta jep librin
+i + e|ia|Ia jep librin
+na + e|na e|Na e jep librin
+ju + e|jua|Jua jep librin
+u + e|ua|Ua jep librin
+më + i|m’i|M’i jep librat
+të + i|t’i|T’i jep librat
+i + i|ia|Ia jep librat
+na + i|na i|Na i jep librat
+ju + i|jua|Jua jep librat
+u + i|ua|Ua jep librat`)},
+{title:'Demonstratives — Singular',text:'Déclinaison des démonstratifs.',headers:['Case','ky','kjo','ai','ajo'],rows:pairs(`Nom.|ky|kjo|ai|ajo
+Acc.|këtë|këtë|atë|atë
+Gen./Dat./Abl.|këtij|kësaj|atij|asaj`)},
+{title:'Demonstratives — Plural',text:'Les formes du génitif, du datif et de l’ablatif sont identiques (précédées de i/e au génitif et prej à l’ablatif).',headers:['Case','këta','këto','ata','ato'],rows:pairs(`Nom.|këta|këto|ata|ato
+Acc.|këta|këto|ata|ato
+Gen./Dat./Abl.|këtyre|këtyre|atyre|atyre`)},
+{title:'Possessive Adjectives',text:'Formes du nominatif selon le genre et le nombre de l’objet possédé et défini. Ky është libri im (Voici mon livre) ; Kjo është shkolla ime (Voici mon école) ; Këta janë lapsat e mi (Voici mes crayons) ; Këto janë fletoret e mia (Voici mes cahiers).',headers:['Possesseur','Masc. sing.','Fém. sing.','Masc. pl.','Fém. pl.'],rows:pairs(`Mon/mes|im|ime|e mi|e mia
+Ton/tes|yt|jote|e tu|e tua
+Son/ses (lui)|i tij|e tij|e tij|e tij
+Son/ses (elle)|i saj|e saj|e saj|e saj
+Notre/nos|ynë|jonë|tanë|tona
+Votre/vos|juaj|juaj|tuaj|tuaja
+Leur/leurs|i tyre|e tyre|e tyre|e tyre`)},
+grammar('Construction with the verb pëlqej','La formulation est littéralement « La musique plaît à moi / à toi / à lui, etc. ».',`(Mua) më pëlqen muzika.|J’aime la musique.
+(Ty) të pëlqen muzika.|Tu aimes la musique.
+(Atij) i pëlqen muzika.|Il aime la musique.`)
+],
+dialogue:{title:'HOBI I SKËNDERIT',frTitle:'Le loisir de Skënder',lines:pairs(`|Fqinji i Petritit, Skënderi, ka një hobi të vjetër. Ai çdo të diel shkon në peshkim. Zakonisht shkon vetëm në peshkim. Ndonjëherë e merr edhe Petritin me vete. Skënderi nuk ka fat në peshkim. Shpesh në grep i bie ndonjë çizme e vjetër. Petriti është peshkatar i mirë. Ai zë shumë peshq.|Skënder, le voisin de Petrit, a un loisir de longue date. Il va à la pêche tous les dimanches. Habituellement il va pêcher seul. Parfois il emmène aussi Petrit avec lui. Skënder n’a pas de chance à la pêche. Il attrape souvent une vieille botte à son hameçon. Petrit est un bon pêcheur. Il attrape beaucoup de poissons.
+|Skënderi vetëm e kalon kohën e lirë në peshkim. Ai nuk ka shumë dëshirë të zërë shumë peshq. Pasi që i zë ai shpesh i lëshon peshqit përsëri në ujë. Shokët ndonjëherë e tallin për këtë, por ai nuk lodhet për talljet e tyre.|Skënder ne fait que passer son temps libre à la pêche. Il ne tient pas particulièrement à attraper beaucoup de poissons. Après les avoir attrapés, il les relâche souvent dans l’eau. Ses amis se moquent parfois de lui à ce sujet, mais il ne s’inquiète pas de leurs moqueries (litt. ne se fatigue pas).
+|Të dielën e ardhshme Skënderi do të shkojë në peshkim me Petritin dhe disa nga shokët e tij anglezë. Ata do të nisen herët në mëngjes dhe nuk do të kthehen deri në mbrëmje. Nuk do të marrin ushqim me vete. Drekë do të hanë në një motel buzë liqenit. Shpresojnë se moti do të jetë i mirë. Skënderi pret me padurim t’i takojë shokët e Petritit nga Anglia.|Dimanche prochain, Skënder ira pêcher avec Petrit et quelques-uns de ses amis anglais. Ils partiront tôt le matin et ne rentreront que le soir. Ils n’emporteront pas de nourriture. Ils déjeuneront dans un motel au bord du lac. Ils espèrent qu’il fera beau. Skënder est impatient de rencontrer les amis de Petrit venus d’Angleterre.`),vocabulary:pairs(`hobi|loisir
+fqinji|le voisin
+e diel|dimanche
+peshkim|pêche
+ndonjëherë|parfois
+e|le/la (clitique accusatif)
+me vete|avec lui, avec soi
+fat|chance
+grep|hameçon
+i|à lui/elle (clitique datif)
+i bie|lui tombe, lui arrive
+ndonjë|quelque
+çizme|botte
+peshkatar|pêcheur
+zë|attrape
+peshq|poissons (pl. de peshk)
+kaloj|passer
+kohë e lirë|temps libre
+zërë|attraper
+pasi që|puisque, après
+i lëshon|il les relâche
+përsëri|de nouveau
+ujë|eau
+e tallin|ils se moquent de lui
+nuk lodhet|cela ne le préoccupe pas (litt. ne se fatigue pas)
+tallje|moquerie
+e ardhshme|prochaine (litt. future)
+kthehen|ils reviennent
+deri|jusqu’à
+mbrëmje|soir
+do të marrin|ils prendront
+ushqim|nourriture
+motel|motel
+buzë liqenit|au bord du lac
+shpresojnë|ils espèrent
+se|que
+moti|le temps (météo)
+pret|attend
+me padurim|avec impatience
+t’i takojë|les rencontrer`),extra:[
+{title:'The Year — Seasons',rows:pairs(`viti|l’année
+stinët|les saisons
+pranvera|printemps
+vera|été
+vjeshta|automne
+dimri|hiver`)},
+{title:'The Year — Months',rows:pairs(`muajt|les mois
+janar|janvier
+shkurt|février
+mars|mars
+prill|avril
+maj|mai
+qershor|juin
+korrik|juillet
+gusht|août
+shtator|septembre
+tetor|octobre
+nëntor|novembre
+dhjetor|décembre`)},
+{title:'The Year — Days of the week',rows:pairs(`ditët e javës|jours de la semaine
+e hënë|lundi
+e martë|mardi
+e mërkurë|mercredi
+e enjte|jeudi
+e premte|vendredi
+e shtunë|samedi
+e diel|dimanche`) }
+]},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Si quhet fqinji i Petritit?|Fqinji i Petritit quhet Skënder.
+Cili është hobi i tij i vjetër?|Hobi i tij i vjetër është peshkimi.
+Ç’ditë shkon ai në peshkim?|Çdo të diel.
+A shkon vetëm apo (ou) me shokë?|Zakonisht shkon vetëm.
+Kë e merr me vete ndonjëherë?|Ndonjëherë e merr Petritin me vete.
+A ka Skënderi fat në peshkim?|Jo, Skënderi nuk ka fat në peshkim.
+A është Petriti peshkatar i mirë?|Po, Petriti është peshkatar i mirë.
+Ç’i bie ndonjëherë në grep Skënderit?|Ndonjë çizme e vjetër.
+A ka dëshirë Skënderi të zërë peshq?|Jo, nuk ka.
+Ç’bën ai shpesh me peshqit kur i zë?|Shpesh i lëshon në ujë.
+A e tallin shokët shpesh?|Po, e tallin.
+A lodhet ai për talljet e tyre?|Jo, ai nuk lodhet për talljet e tyre.
+Me kë do të shkojë Skënderi në peshkim të dielën e ardhshme?|Me Petritin dhe disa nga shokët e tij anglezë.
+A do të marrin ushqim me vete?|Jo, nuk do të marrin.
+Ku do të hanë drekë?|Në një motel buzë liqenit.
+Si do të jetë moti?|Shpresojnë se do të jetë i mirë.
+A pret Skënderi me padurim t’i takojë shokët e Petritit?|Po, Skënderi pret me padurim t’i takojë shokët e Petritit.`),
+exercise('2. Fill in the blanks with the appropriate form of the pronoun',`Norë, eja me … (unë).|mua
+Ti, Riçard shko me … (ai).|atë
+Mësuesi do të na japë disa libra … (ne), e jo … (ju).|neve ; juve
+Ky nuk është libri im, është libri … (ajo).|i saj
+Kjo nuk është shkolla juaj, është shkolla … (ata).|e tyre
+…, (ti) të kam shok të mirë, por edhe … (ai) e kam shok të mirë.|ty ; atë
+Ti do të marrësh disa libra prej … (unë).|meje
+Unë do të marr disa fletore prej … (ti).|teje
+Ata mund (peuvent) të marrin disa lapsa prej … (ne).|nesh
+Dëshiroj të marr një kartolinë prej … (ju).|jush`),
+exercise('3. Put the appropriate pronoun instead of the names given in bold script',`Shtëpia **e Dritës** është e bukur.|e saj
+Do t’u jap **Dritës e Norës** dy bileta për teatër.|atyre
+Kjo është shkolla ime dhe **e Gencit**.|jonë
+Këta janë shokët e mi dhe **të Agronit**.|tanë
+Këto janë fletoret e mia dhe **të Zanës**.|tona
+Ky është fakulteti im dhe **i Agimit**.|ynë
+Ky është vëllai **i Teutës**.|i saj
+Kjo është motra **e Skënderit**.|e tij`),
+exercise('4. Construct sentences using the verb pëlqej',`Exemple : Unë / muzika klasike → Mua më pëlqen muzika klasike. — Ti / neg. peshkimi|Ty nuk të pëlqen peshkimi.
+Ne / filmat e vjetër|Neve na pëlqejnë filmat e vjetër.
+Ai / të shkojë në fshat|Atij i pëlqen të shkojë në fshat.
+Ato / të punojnë në kopsht|Atyre u pëlqen të punojnë në kopsht.
+Ju / të vizitoni shokët|Juve ju pëlqen të vizitoni shokët.
+Ato / teatri|Atyre u pëlqen teatri.
+Ajo / të lexojë libra|Asaj i pëlqen të lexojë libra.
+Unë / neg. të shikoj televizionin|Mua nuk më pëlqen të shikoj televizionin.`),
+exercise('5. Translate into Albanian',`Agim a une sœur. Sa sœur est mariée et vit dans un village non loin de la ville. Agim rend souvent visite à sa sœur. En été, il va au village tous les dimanches. Il y reste généralement toute la journée. Sa sœur a trois enfants, deux garçons et une fille. Quand il fait beau, Agim et les enfants vont pêcher. Quand ils ont de la chance, ils attrapent un poisson.|Agimi ka një motër. Motra e tij është e martuar dhe jeton në një fshat jo larg nga qyteti. Agimi shpesh e viziton motrën. Në verë shkon në fshat çdo të diel. Ai zakonisht rri atje gjithë (tërë) ditën. Motra e tij ka tre fëmijë, dy djem dhe një vajzë. Kur moti është i mirë Agimi dhe fëmijët shkojnë në peshkim. Kur kanë fat e zënë një peshk.`)
+]
+}))
+albanianLessons[5].answerPages='276–277'

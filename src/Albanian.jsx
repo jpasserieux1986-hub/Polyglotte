@@ -2,11 +2,12 @@ import React,{useState} from 'react'
 
 const tables={width:'100%',tableLayout:'fixed',overflowWrap:'anywhere'}
 const size={fontSize:12,lineHeight:1.55,verticalAlign:'top'}
+function Marked({text}){return String(text).split(/(\*\*[^*]+\*\*)/).map((part,i)=>part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part)}
 function Audio({text,url}){
  return <a lang="sq" href={url('albanian',text)} target="_blank" rel="noreferrer" aria-label={'Ouvrir dans Google Traduction : '+text} style={size}>{text} <small aria-hidden="true">▶</small></a>
 }
 function PairTable({rows,url,headers=['Albanais','Français'],audio=true}){
- return <div className="supplementary-table-wrap"><table className="supplementary-table" style={tables}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j} style={size}>{j===0&&audio?<Audio text={cell} url={url}/>:cell}</td>)}</tr>)}</tbody></table></div>
+ return <div className="supplementary-table-wrap" style={{overflowX:"auto"}}><table className="supplementary-table" style={{...tables,minWidth:headers.length>=4?headers.length*115:undefined}}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j} style={size}>{j===0&&audio?<Audio text={cell} url={url}/>:cell}</td>)}</tr>)}</tbody></table></div>
 }
 function Lines({rows,url}){
  return <div style={{marginTop:8}}>{rows.map(([who,sq,fr],i)=><article key={i} style={{paddingBlock:12,borderTop:'1px solid #ccd5dc'}}>
@@ -30,7 +31,7 @@ export default function Albanian({item,url}){
    {tab===0&&item.situations.map((s,i)=><section key={i} style={{marginTop:24}}>
     <h3>Situation {i+1}</h3><PairTable rows={s.vocabulary} url={url}/><Lines rows={s.lines} url={url}/>
    </section>)}
-   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
+   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows?.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
    {tab===2&&<>
     <Lines rows={dialogue.lines} url={url}/>
     {dialogue.vocabulary.length>0&&<section style={{marginTop:24}}><h3 lang="en">Vocabulary</h3><PairTable rows={dialogue.vocabulary} url={url}/></section>}
@@ -39,7 +40,7 @@ export default function Albanian({item,url}){
    {tab===3&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
     {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:24}}><h3 lang="en">{g.title}</h3>{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
-     return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere'}}>{j+1}. {prompt}</label>
+     return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere'}}>{j+1}. <Marked text={prompt}/></label>
       <textarea id={'sq-answer-'+key} className="answer-input" rows={prompt.length>180?5:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>
       {solution&&<details style={{marginTop:10}}><summary style={{cursor:'pointer'}}>Voir la correction</summary><p className="answer-feedback correct" style={{fontSize:12,whiteSpace:'pre-wrap',overflowWrap:'anywhere'}}>{solution}</p></details>}
      </article>
