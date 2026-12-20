@@ -1741,3 +1741,361 @@ Mora një letër nga prindërit. (Ne)|Morëm një letër nga prindërit.`)},
 ]
 }))
 albanianLessons[7].answerPages='278–280'
+albanianLessons.push(unit(9,'p. 83–90','NË PIKNIK','Au pique-nique',{
+reading:true,
+situations:[
+situation(`konstruktoj|construire, fabriquer
+kompjuter|ordinateur
+sillet|se comporte
+si ashtu|comment ça ?
+sa herë|chaque fois que
+fajësoj|accuser, rejeter la faute sur`,`A|E kam konstruktuar një kompjuter që sillet pothuaj si njeri.|J’ai construit un ordinateur qui se comporte presque comme un être humain.
+B|Si ashtu?|Comment ça ?
+A|Sa herë bën ndonjë gabim, e fajëson kompjuterin tjetër.|Chaque fois qu’il fait une erreur, il accuse l’autre ordinateur.`),
+situation(`heq|enlever, retirer
+gjips|plâtre
+duart|les mains
+kurrë|jamais`,`A|Shok mjek, kur të ma hiqni gjipsin nga duart, a do të mund të luaj në piano?|Camarade docteur, quand vous m’aurez enlevé le plâtre des mains, pourrai-je jouer du piano ?
+B|Sigurisht.|Bien sûr.
+A|Shumë mirë. Më parë kurrë s’kam mundur të luaj në piano.|Très bien. Avant, je n’ai jamais su jouer du piano.`),
+{vocabulary:[],lines:pairs(`Babai|Çka ke mësuar sot, Luli?|Qu’as-tu appris aujourd’hui, Luli ?
+Luli|Sot mësova të shkruaj.|Aujourd’hui, j’ai appris à écrire.
+Babai|O, shumë mirë. Çka shkrove?|Oh, très bien. Qu’as-tu écrit ?
+Luli|Nuk di. Ende nuk kam mësuar të lexoj.|Je ne sais pas. Je n’ai pas encore appris à lire.`)},
+situation(`kanal|chaîne
+televizor|téléviseur`,`A|Ku është Kanali Anglez?|Où est la chaîne anglaise ?
+B|Nuk di, nuk na e zë televizori.|Je ne sais pas, notre téléviseur ne la capte pas.`),
+situation(`duke + participe|indique une action en cours
+mbrapsht|à l’envers
+po si jo|bien sûr
+lehtë|facile`,`A|A e di se je duke e lexuar gazetën mbrapsht?|Sais-tu que tu lis le journal à l’envers ?
+B|E di, po si jo. Mos po mendon se është lehtë.|Je le sais, bien sûr. Ne va pas croire que c’est facile.`)
+],
+grammar:[
+{title:'The Simple Past of Non-active Verbs',text:'Comparaison du passé simple de laj (laver, actif) et lahem (se laver, être lavé, non actif). Les terminaisons sont identiques, sauf à la troisième personne du singulier de la forme non active, qui n’a pas de terminaison. Toutes les formes non actives sont précédées du clitique u. U lava veut dire « je me suis lavé » ou « j’ai été lavé ».',headers:['laj (sing.)','laj (pl.)','lahem (sing.)','lahem (pl.)'],rows:pairs(`lava|lamë|u lava|u lamë
+lave|latë|u lave|u latë
+lau|lanë|u la|u lanë`)},
+{title:'The third person singular — active and non-active',text:'La connaissance du participe aide à deviner la forme du passé simple.',headers:['Active','Non-active','Français'],rows:pairs(`punoi|u punua|a travaillé / a été travaillé
+gjeti|u gjet|a trouvé / a été trouvé
+bleu|u ble|a acheté / a été acheté
+shkroi|u shkrua|a écrit / a été écrit
+foli|u fol|a parlé / a été parlé
+mori|u mor|a pris / a été pris
+zgjodhi|u zgjodh|a choisi / a été choisi`)},
+{title:'The Plural of Nouns',text:'Voici quelques terminaisons caractéristiques du pluriel. Certains noms masculins au singulier deviennent féminins au pluriel avec -e, comme kujtim. La terminaison -a s’utilise avec les noms féminins et masculins, sans forcément changer le genre du nom. Les autres terminaisons données avant -a sont masculines.',headers:['Ending','Singular','Plural','Français'],rows:pairs(`-ë|fshatar|fshatarë|villageois
+-nj|bari|barinj|berger
+-enj|lumë|lumenj|rivière
+-inj|shkop|shkopinj|bâton
+-llarë|baba|baballarë|père
+-rë|bri|brirë|corne
+-ër|prind|prindër|parent
+-a|vajzë|vajza|fille
+-e|kujtim|kujtime|souvenir
+-ra|gjë|gjëra|chose
+—|shtëpi|shtëpi|maison`)},
+{title:'Changes in the stem',text:'Certains noms forment leur pluriel en modifiant le radical. Ils constituent parfois de petits groupes qui facilitent la mémorisation.',headers:['Singular','Plural','Français'],rows:pairs(`fik|fiq|figue
+mik|miq|ami
+armik|armiq|ennemi
+zog|zogj|oiseau
+portokall|portokaj|orange
+shekull|shekuj|siècle
+buall|buaj|buffle
+bir|bij|fils
+lepur|lepuj|lièvre, lapin`)},
+{title:'Changes in the stem and plural ending',text:'D’autres noms combinent modification du radical et terminaison du pluriel.',headers:['Singular','Plural','Français'],rows:pairs(`rrezik|rreziqe|danger
+lëng|lëngje|jus
+breg|brigje|colline`)},
+{title:'Irregular plurals',text:'Le pluriel sera désormais indiqué avec chaque nouveau nom dans le vocabulaire du manuel. Le mieux est de l’apprendre en même temps que le singulier.',headers:['Singular','Plural','Français'],rows:pairs(`dorë|duar|main
+derë|dyer|porte
+grua|gra|femme
+djalë|djem|garçon
+dash|desh|bélier
+thes|thasë|sac
+kalë|kuaj|cheval
+ka|qe|bœuf
+rreth|rrathë|cercle`)}
+],
+dialogue:{title:'NË PIKNIK',frTitle:'Au pique-nique',lines:pairs(`|Dje, të rinjtë dhe të rejat nga Anglia, bashkë me disa shokë e shoqe nga Prishtina, e kaluan një ditë në piknik. Herët në mëngjes u takuan para hotelit.|Hier, les jeunes gens et les jeunes filles venus d’Angleterre ont passé une journée en pique-nique avec quelques amis et amies de Pristina. Tôt le matin, ils se sont retrouvés devant l’hôtel.
+|Në orën tetë u nisën për në Deçan. Deçani është një qytezë rreth pesëmbëdhjetë kilometra larg Pejës. Aty gjendet një manastir i vjetër të cilin e vizituan studentët sapo arritën atje. Manastiri ndodhet në një grykë të bukur malesh. Nëpër grykë gjarpëron një lumë i vogël me ujë të pastër si loti.|À huit heures, ils sont partis pour Deçan. Deçan est une petite ville à environ quinze kilomètres de Peja. Il s’y trouve un ancien monastère que les étudiants ont visité dès leur arrivée. Le monastère est situé dans de magnifiques gorges montagneuses. Une petite rivière serpente dans les gorges, dont l’eau est limpide comme une larme.
+|Pak më lart nga manastiri, midis pishave të larta, është një motel. Aty studentët hëngrën drekë pasi që e vizituan manastirin. Pas drekës ata shëtitën nëpër malin me drunj të lartë dhe buzë lumit. Pas një shëtitjeje bukur të gjatë shumica u ndien të lodhur, veçanërisht Nora. Pastaj të gjithë zbritën buzë lumit, gjetën një vend të përshtatshëm dhe u ulën për të pushuar. Pushuan aty disa orë duke dëgjuar muzikë, duke biseduar, duke treguar shaka. Me vete patën lëngje pemësh dhe pije të tjera. Disa prej tyre patën aparate fotografike dhe bënë shumë fotografi të bukura. Moti qe i bukur, me diell. Të gjithë u kënaqën.|Un peu plus haut que le monastère, au milieu de grands pins, se trouve un motel. Les étudiants y ont déjeuné après avoir visité le monastère. Après le déjeuner, ils se sont promenés dans la forêt aux grands arbres et au bord de la rivière. Après une assez longue promenade, la plupart se sont sentis fatigués, particulièrement Nora. Puis ils sont tous descendus au bord de la rivière, ont trouvé un endroit approprié et se sont assis pour se reposer. Ils s’y sont reposés quelques heures en écoutant de la musique, en discutant et en racontant des blagues. Ils avaient emporté du jus de fruits et d’autres boissons. Certains avaient des appareils photo et ont pris beaucoup de belles photographies. Il faisait beau et ensoleillé. Tous ont passé un bon moment.
+|Rreth orës pesë pasdite u nisën për në Prishtinë. Në Prishtinë arritën rreth orës shtatë.|Vers cinq heures de l’après-midi, ils sont repartis pour Pristina. Ils y sont arrivés vers sept heures.`),
+vocabulary:pairs(`piknik, -ë|pique-nique
+të rinjtë|les jeunes (masc. pl.)
+të rejat|les jeunes (fém. pl.)
+kaloj|passer (du temps)
+nis|commencer, partir
+për në|vers, pour
+qytezë, -a|petite ville
+rreth|environ, autour
+kilometër, -ra|kilomètre
+aty|là
+gjendem|se trouver
+ndodhem|se trouver
+grykë, -a|gorge
+mal, -e|forêt (fém. au pluriel), montagne
+nëpër|à travers, dans
+gjarpëroj|serpenter
+lumë, -enj|rivière
+ujë, -ra|eau
+i/e pastër|propre, limpide
+lot, -|larme
+pak më lart|un peu plus haut
+midis|au milieu de
+pishë, -a|pin
+lartë|haut, élevé
+pas|après
+dru, druri, drunj|arbre
+buzë lumit|au bord de la rivière
+shëtitje, -|promenade
+gjatë|long
+shumica|la plupart
+ndihem|se sentir
+veçanërisht|particulièrement
+zbres|descendre
+i përshtatshëm|approprié (masc.)
+e përshtatshme|appropriée (fém.)
+duke dëgjuar|en écoutant
+duke treguar|en racontant
+shaka, -ja, -|blague
+lëng pemësh|jus de fruits
+pije, -|boisson
+aparate fotografike|appareils photo
+me diell|ensoleillé
+kënaqem|s’amuser, passer un bon moment
+pasdite|après-midi`)},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Çka bënë dje të rinjtë dhe të rejat nga Anglia?|Shkuan në piknik.
+Me kë shkuan në piknik?|Me disa shokë e shoqe nga Prishtina.
+Ku shkuan në piknik?|Në Deçan.
+Ku është Deçani?|Deçani është pesëmbëdhjetë kilometra larg Pejës.
+Çka ka në Deçan?|Aty gjendet një manastir i vjetër.
+Çka bënë studentët pasi që e vizituan manastirin?|Hëngrën drekë në një motel.
+Po pasi që hëngrën drekë?|Shëtitën nëpër malin me drunj të lartë dhe buzë lumit.
+A u ndien të lodhur pas shëtisë?|Po, shumica u ndien të lodhur.
+Kush qe veçanërisht e lodhur?|Veçanërisht qe e lodhur Nora.
+Ku shkuan pastaj?|Shkuan buzë lumit dhe u ulën për të pushuar.
+Çka bënë aty?|Dëgjuan muzikë, biseduan, treguan shaka.
+Kur u nisën për në Prishtinë?|Rreth orës pesë pasdite.
+Kur arritën në Prishtinë?|Në Prishtinë arritën rreth orës shtatë.`),
+{title:'2. Put the object noun in the plural',example:'E dua shokun. → I dua shokët.',rows:pairs(`E pashë një student.|I pashë ca studentë.
+E takova shoqen.|I takova shoqet.
+Bleva një libër.|Bleva ca libra.
+Mora një letër.|Mora ca letra.
+Hëngra një mollë.|Hëngra ca mollë.
+Bleva një gazetë.|Bleva ca gazeta.
+Vizitova një fshat.|Vizitova ca fshatra.
+E kuptova mësimin (leçon).|I kuptova mësimet.
+Bisedova me një djalë.|Bisedova me ca djem.`)},
+{title:'3. Change the following sentences using the dative case instead of the accusative',example:'Po flas me shokun. → Po i flas shokut.',rows:pairs(`Po flas me Norën.|Po i flas Norës.
+Po flas me ty.|Po të flas ty.
+Po flas me disa shokë.|Po u flas disa shokëve.
+Po flas me ty e me Denisin.|Po të flas ty e Denisit.
+Po flas me motrat.|Po u flas motrave.
+Po flas me vëllanë.|Po i flas vëllait.
+Po flas me nënën.|Po i flas nënës.
+Po flas me Merin shqip.|Po i flas Merit shqip.
+Drita po flet me Norën anglisht.|Drita po i flet Norës anglisht.
+Nora po flet me Dritën shqip.|Nora po i flet Dritës shqip.`)},
+{title:'4. Put the noun in brackets in the right case',example:'Pushojmë buzë (lumë). → Pushojmë buzë lumit.',rows:pairs(`Po shkojmë te (Petrit).|Po shkojmë te Petriti.
+Erdha nga (Prizren).|Erdha nga Prizreni.
+Nora është nga (Londër).|Nora është nga Londra.
+Ky libër është (Zanë).|Ky libër është i Zanës.
+Ia dhashë gazetën (Riçard).|Ia dhashë gazetën Riçardit.
+U nisën për në (Deçan).|U nisën për në Deçan.
+E mora librin prej një (shok).|E mora librin prej një shoku.
+U shkrova një letër (prindër).|U shkrova një letër prindërve.
+I telefonova (motër).|I telefonova motrës.
+E mora një kartolinë prej një (studente).|E mora një kartolinë prej një studenteje.`)},
+{title:'5. Make sentences following the pattern in the example',example:'Bardhi — kafe, çaj → Bardhi e do kafenë, por më shumë i pëlqen çaji.',rows:pairs(`Ata — skijim (ski), not (natation)|Ata e duan skijimin, por më shumë u pëlqen noti.
+Unë — futboll, basketboll|Unë e dua futbollin, por më shumë më pëlqen basketbolli.
+Beti — qytet, fshat|Beti e do qytetin, por më shumë i pëlqen fshati.
+Ai — shi (pluie), dëborë (neige)|Ai e do shiun, por më shumë i pëlqen dëbora.
+Marku — film, teatër|Marku e do filmin, por më shumë i pëlqen teatri.
+Riçardi — punë, pushim|Riçardi e do punën, por më shumë i pëlqen pushimi.
+Petriti — televizion, radio|Petriti e do televizionin, por më shumë i pëlqen radioja.
+Meri — Londër, Oksford|Meri e do Londrën, por më shumë i pëlqen Oksfordi.
+Ti — pemë (pl.), perime|Ti i do pemët, por më shumë të pëlqejnë perimet.
+Ajo — mollë (pl.), portokaj|Ajo i do mollët, por më shumë i pëlqejnë portokajt.`)}
+]
+}))
+albanianLessons[8].answerPages='280–281'
+albanianLessons.push(unit(10,'p. 90–98','NËNA E BRENGOSUR','La mère inquiète',{
+reading:true,situationHeading:'I/ SITUATIONS AND PROVERBS',
+situations:[
+situation(`koprrac, -ë|avare (homme)
+nga një gotë|un verre chacun
+tavolinë|table
+pranë|à côté de
+sharmante|charmante (fém.)
+liker|liqueur
+thërras|inviter, appeler
+edhe pak|encore un peu
+mu|juste, précisément
+kam ndërmend|avoir l’intention de`,`|Dy koprracë po e pinin nga një gotë në një kafene. Në tavolinën pranë tyre dy shoqe sharmante po pinin kafe e liker.|Deux avares buvaient chacun un verre dans un café. À la table voisine, deux charmantes amies buvaient du café et de la liqueur.
+Njëri|A t’i thërrasim në tavolinën tonë?|Les invitons-nous à notre table ?
+Tjetri|Më mirë të presim edhe pak. Mu tash e kanë ndërmend të paguajnë.|Mieux vaut attendre encore un peu. Justement, elles s’apprêtent à payer.`),
+situation(`përgjigjem|répondre
+thirrje|appel
+ishte|était
+bukuroshe, -|belle femme, beauté
+përtej|de l’autre côté
+desha|je voulus (le manuel indique « imparfait » ; il s’agit du passé simple)
+gjithçka|tout
+fik|éteindre`,`|Derisa burri po shikonte në dritare, gruaja iu përgjigj thirrjes në telefon.|Pendant que son mari regardait par la fenêtre, la femme répondit au téléphone.
+Burri|Kush ishte?|Qui était-ce ?
+Gruaja|Bukuroshja e shtëpisë përtej rrugës.|La belle femme de la maison de l’autre côté de la rue.
+Burri|Ç’deshi në këtë kohë?|Que voulait-elle à cette heure-ci ?
+Gruaja|Pyeti a shikove gjithçka dhe a mund ta fikë dritën tash.|Elle a demandé si tu avais tout vu et si elle pouvait maintenant éteindre la lumière.`),
+{label:'Proverb',vocabulary:pairs(`hap|ouvrir
+pus, -e|puits (fém. au pluriel)
+(i) ri|nouveau
+pështyj|cracher
+i vjetri|l’ancien (masc.)`),lines:pairs(`|Nëse hap pus të ri, mos pështyj në të vjetrin.|Si tu creuses un nouveau puits, ne crache pas dans l’ancien.`)}
+],
+grammar:[
+{title:'The Imperfect',text:'L’imparfait correspond aux actions habituelles ou en cours dans le passé. Voici ses terminaisons caractéristiques.',headers:['Singular','Plural'],rows:pairs(`-ja|-nim
+-je|-nit
+-te/-nte/-ste|-nin`)},
+{title:'Example: punoj',text:'Exemple avec punoj (travailler).',headers:['Singular','Plural'],rows:pairs(`punoja|punonim
+punoje|punonit
+punonte|punonin`)},
+{title:'The Imperfect of jam, kam and them',text:'Seul l’imparfait de jam, kam et them diffère un peu de celui des autres verbes.',headers:['jam (sing.)','jam (pl.)','kam (sing.)','kam (pl.)','them (sing.)','them (pl.)'],rows:pairs(`isha|ishim|kisha|kishim|thosha|thoshim
+ishe|ishit|kishe|kishit|thoshe|thoshit
+ishte|ishin|kishte|kishin|thoshte|thoshin`)},
+{title:'Changes in the stem',text:'Pour les verbes dont la deuxième personne du pluriel du présent change de radical, ce changement se maintient à toutes les personnes de l’imparfait.',headers:['Verb','Present (2nd pl.)','Imperfect (1st sing.)','Français'],rows:pairs(`heq|hiqni|hiqja|enlever, retirer
+blej|blini|blija|acheter
+pjek|piqni|piqja|cuire
+vras|vritni|vritja|tuer
+zë|zini|zija|attraper
+bie|bini|bija|apporter, tomber
+dua|doni|doja|vouloir
+djeg|digjni|digjja|brûler`)},
+{title:'The Imperfect of non-active verbs',text:'Voici les terminaisons de l’imparfait des verbes non actifs.',headers:['Singular','Plural'],rows:pairs(`-(h)esha|-(h)eshim
+-(h)eshe|-(h)eshit
+-(h)ej|-(h)eshin`)},
+{title:'Active and non-active forms of laj',text:'Comparaison du verbe laj (laver) et lahem (se laver / être lavé).',headers:['Active (sing.)','Active (pl.)','Non-active (sing.)','Non-active (pl.)'],rows:pairs(`laja|lanim|lahesha|laheshim
+laje|lanit|laheshe|laheshit
+lante|lanin|lahej|laheshin`)},
+grammar('Uses of the Imperfect','L’imparfait décrit une action qui se déroule dans le passé, sans préciser son début ou sa fin. Avec la particule po, il exprime une action en cours à un moment donné. Il exprime aussi une habitude passée et s’utilise au discours indirect en concordance avec le temps du verbe principal.',`po punoja|je travaillais
+po lahesha|je me lavais / j’étais lavé
+Atëherë shkoja shpesh në teatër.|À cette époque, j’allais souvent au théâtre.
+Atëherë lahesha shpesh në lumë.|À cette époque, je me baignais souvent dans la rivière.
+Nora tha se nuk donte të shkonte në peshkim.|Nora a dit qu’elle ne voulait pas aller à la pêche.
+Nora tha se donte të lahej.|Nora a dit qu’elle voulait se laver.`),
+{title:'The Imperfect Subjunctive',text:'Le subjonctif imparfait se forme en ajoutant të devant les formes de l’imparfait.',headers:['punoj (sing.)','punoj (pl.)','nisem (sing.)','nisem (pl.)'],rows:pairs(`të punoja|të punonim|të nisesha|të niseshim
+të punoje|të punonit|të niseshe|të niseshit
+të punonte|të punonin|të nisej|të niseshin`)},
+grammar('Uses of the Imperfect Subjunctive','Le subjonctif imparfait est souvent employé en concordance avec le passé simple ou l’imparfait du verbe principal.',`Filloi të punonte në kopsht.|Il/elle commença à travailler dans le jardin.
+Filloi të zhdukej në errësirë.|Il/elle commença à disparaître dans l’obscurité.`)
+],
+dialogue:{title:'NËNA E BRENGOSUR',frTitle:'La mère inquiète',lines:pairs(`|Një mbrëmje, Vjollca u brengos shumë për birin e saj, Shkumbinin. Shkumbini rrallëherë del në mbrëmje. Pothuaj kurrë nuk shkon në kafene me shokë. Nuk pi alkohol, nuk pi cigare, është i përpiktë në çdo punë.|Un soir, Vjollca s’inquiéta beaucoup pour son fils, Shkumbin. Shkumbin sort rarement le soir. Il ne va presque jamais au café avec ses amis. Il ne boit pas d’alcool, ne fume pas et est toujours ponctuel.
+|Vjollca kishte arsye të brengosej. Kur u bë bukur vonë, ajo filloi t’u telefononte shokëve të Shkumbinit. Të gjithë shokët e Shkumbinit i thanë se nuk dinin gjë për të. «Diçka nuk është në rregull», mendoi ajo. «Do ta qortoj kur të vijë në shtëpi», tha me vete.|Vjollca avait de bonnes raisons de s’inquiéter. Lorsqu’il se fit assez tard, elle commença à téléphoner aux amis de Shkumbin. Tous lui dirent qu’ils ne savaient rien à son sujet. « Quelque chose ne va pas », pensa-t-elle. « Je vais le gronder lorsqu’il rentrera à la maison », se dit-elle.
+|Ora ishte gati dymbëdhjetë kur cingëroi zilja e derës. Vjollca e hapi derën. Ishte Shkumbini. Në fytyrë i vërehej një ndjenjë faji. Kundërmonte alkohol.|Il était presque minuit lorsque la sonnette de la porte retentit. Vjollca ouvrit la porte. C’était Shkumbin. On lisait un sentiment de culpabilité sur son visage. Il sentait l’alcool.
+|«Mos je i dehur, Shkumbin?» e pyeti Vjollca.|« Tu ne serais pas ivre, Shkumbin ? », demanda Vjollca.
+|«Jo, nuk jam i dehur fare», u përgjigj ai.|« Non, je ne suis pas du tout ivre », répondit-il.
+|«Po të vjen era alkohol», i tha e ëma.|« Mais tu sens l’alcool », lui dit sa mère.
+|«E piva vetëm një gotë me një shok», shtoi Shkumbini.|« J’ai seulement bu un verre avec un ami », ajouta Shkumbin.
+|«Me cilin shok ishe? U telefonova të gjithë shokëve të tu. Ulu dhe më trego ku ke qenë», i tha ajo.|« Avec quel ami étais-tu ? J’ai téléphoné à tous tes amis. Assieds-toi et raconte-moi où tu étais », lui dit-elle.
+|«Në të vërtetë isha me një shoqe», tha Shkumbini turpshëm.|« En réalité, j’étais avec une amie », dit timidement Shkumbin.
+|«S’ka asgjë të keqe në këtë, biri i nënës, por ti kurrë nuk shkon në kafene.»|« Il n’y a rien de mal à cela, mon fils, mais tu ne vas jamais au café. »
+|«E di, nënë, është dashur të të lajmëroj se do të vonohem», tha Shkumbini pa pritur ta mbarojë fjalën e ëma.|« Je sais, maman, j’aurais dû te prévenir que j’allais rentrer tard », dit Shkumbin sans attendre que sa mère termine sa phrase.
+|«A s’do të më tregosh cila është ajo shoqe?» e pyeti e ëma.|« Ne vas-tu pas me dire qui est cette amie ? », lui demanda sa mère.
+|«Do të të tregoj, nënë, por jo tash. Ende është herët. Çdo gjë me kohë», tha Shkumbini.|« Je te le dirai, maman, mais pas maintenant. C’est encore trop tôt. Chaque chose en son temps », dit Shkumbin.
+|«Ani, biri im. Ti e di më së miri. Kur ta merr mendja se është koha, mund ta sjellësh në drekë. Do t’ju bëj një drekë të mirë», i tha e ëma.|« D’accord, mon fils. Tu sais mieux que moi. Quand tu penseras que le moment est venu, tu pourras l’amener déjeuner. Je vous préparerai un bon déjeuner », lui dit sa mère.
+|«Falemnderit, nënë», i tha Shkumbini nënës së tij të zhbrengosur.|« Merci, maman », dit Shkumbin à sa mère rassurée.`),
+vocabulary:pairs(`i/e brengosur|inquiet
+brengosem|s’inquiéter
+bir, bij|fils
+rrallëherë|rarement
+dal|sortir
+alkohol|alcool
+pi cigare|fumer
+i/e përpiktë|ponctuel
+arsye, -|raison
+u bë vonë|il s’est fait tard
+filloj|commencer
+në rregull|en ordre, ça va
+qortoj|gronder
+me vete|à soi-même
+cingëroj|sonner
+zile, -|sonnette
+fytyrë, -a|visage
+vërehem|être remarqué
+ndjenjë, -a|sentiment
+faj, -e|faute, culpabilité (fém. au pl.)
+kundërmoj|sentir, exhaler une odeur
+pyes|demander
+fare|du tout
+erë, -ra|odeur, parfum ; vent
+të vjen era|tu sens (une odeur)
+e ëma|sa mère
+shtoj|ajouter
+në të vërtetë|en réalité
+turpshëm|timidement
+s’ka asgjë të keqe|il n’y a rien de mal
+është dashur të …|j’aurais dû …
+lajmëroj|informer, prévenir
+vonohem|être en retard
+pa pritur|sans attendre
+mbaroj|finir
+mbaroj fjalën|finir de parler (litt. terminer la parole)
+çdo gjë me kohë|chaque chose en son temps
+më së miri|le mieux
+mendje, -|esprit
+ma merr mendja|je pense
+sjell|apporter, amener
+i/e zhbrengosur|rassuré, apaisé`)},
+exercises:[
+exercise('1. Answer the following questions on the reading passage',`Për kë u brengos Vjollca një mbrëmje?|Për birin e saj, Shkumbinin.
+A del Shkumbini shpesh?|Jo, ai nuk del shpesh.
+A shkon ai shpesh në kafene me shokë?|Jo, pothuaj kurrë nuk shkon në kafene me shokë.
+Çfarë është Shkumbini?|Është i përpiktë.
+Ç’bëri Vjollca kur u bë vonë?|U telefonoi shokëve të Shkumbinit.
+Ç’i thanë shokët e Shkumbinit?|I thanë se nuk dinin gjë për të.
+Ç’tha ajo me vete?|Tha: «Diçka nuk është në rregull».
+Sa ishte ora kur erdhi Shkumbini në shtëpi?|Ora ishte gati dymbëdhjetë.
+Ç’i vërehej në fytyrë Shkumbinit?|Një ndjenjë faji.
+Me kë ishte Shkumbini në kafene?|Me një shoqe.`),
+{title:'2. Put the following sentences into indirect speech',example:'Mos je i dehur? Vjollca e pyeti Shkumbinin … → Vjollca e pyeti Shkumbinin mos ishte i dehur.',rows:pairs(`Nuk jam i dehur fare. Shkumbini i tha Vjollcës se …|Shkumbini i tha Vjollcës se nuk ishte i dehur.
+Me cilin shok ishe? Vjollca e pyeti Shkumbinin …|Vjollca e pyeti Shkumbinin me cilin shok ishte.
+Ulu dhe më trego ku ke qenë. Vjollca i tha Shkumbinit të ulej dhe …|Vjollca i tha Shkumbinit të ulej dhe t’i tregonte ku kishte qenë.
+Në të vërtetë isha me një shoqe. Shkumbini i tha Vjollcës se …|Shkumbini i tha Vjollcës se në të vërtetë ishte me një shoqe.
+Ti kurrë nuk shkon në kafene. Vjollca i tha Shkumbinit se …|Vjollca i tha Shkumbinit se ai kurrë nuk shkonte në kafene.`)},
+{title:'3. Put the following sentences into indirect speech',example:'Po e lexoj një libër. → Tha se po e lexonte një libër.',rows:pairs(`Po mësoj shqip.|Tha se po mësonte shqip.
+Po u shkruaj prindërve.|Tha se po u shkruante prindërve.
+Po punoj në kopsht.|Tha se po punonte në kopsht.
+Qeni po luan me macen.|Tha se qeni po luante me macen.
+Po e shikoj një film në televizion.|Tha se po e shikonte një film në televizion.
+Po blej ca pemë e perime.|Tha se po blinte ca pemë e perime.
+Po pi kafe me Petritin.|Tha se po pinte kafe me Petritin.
+Nora e Drita po hanë drekë.|Tha se Nora e Drita po hanin drekë.
+Riçardi e Denisi po pushojnë.|Tha se Riçardi e Denisi po pushonin.
+Drita po bisedon me disa turistë.|Tha se Drita po bisedonte me turistë.`)},
+{title:'4. Complete the following sentences with the imperfect subjunctive',example:'Filloi / shkruaj një letër → Filloi të shkruante një letër.',rows:[
+['Desha / blej një libër','Desha të blija një libër.'],
+['Shkuan / luaj futboll','Shkuan të luanin futboll.'],
+['U ulëm / pushoj nën hije (à l’ombre)','U ulëm të pushonim nën hije.\nLe corrigé imprime « të pushonin » ; la forme est adaptée au sujet de la première personne du pluriel.'],
+['Doli / blej gazetën','Doli ta blinte gazetën.\nLe corrigé imprime « ta blinin » ; la forme est adaptée au sujet singulier.'],
+['Erdhën / bisedoj me ne','Erdhën të bisedonin me ne.'],
+['U ulën / ha darkë','U ulën të hanin darkë.'],
+['Filluan / analizoj (analyser) filmin','Filluan ta analizonin filmin.'],
+['Deshën / shpëtoj (sauver) shokun','Deshën ta shpëtonin shokun.'],
+['Erdhën / rri me mua','Erdhën të rrinin me mua.'],
+['Më thanë / marr ombrellën (parapluie) me vete','Më thanë ta merrja ombrellën me vete.']
+]},
+exercise('5. Translate the following sentences into Albanian',`Quand la sonnette a retenti, j’étais en train de m’habiller (vishem).|Kur cingëroi zilja, unë po vishesha.
+Quand le téléphone a sonné, il était en train de se raser (rruhem).|Kur cingëroi telefoni, ai po rruhej.
+Quand Drita est arrivée, Nora se lavait.|Kur erdhi Drita, Nora po lahej.
+Quand maman est arrivée, Drita se coiffait (krihem).|Kur erdhi nëna, Drita po krihej.
+Quand Mary est arrivée, Betty se reposait (çlodhem).|Kur erdhi Meri, Beti po pushonte.
+Quand nous sommes sortis, il pleuvait (bie shi).|Kur dolëm jashtë, po binte shi.
+Quand Liz est rentrée, Nora dormait (fle).|Kur u kthye Liza, Nora po flinte.
+Quand Nora s’est réveillée (zgjohem), Liz lisait.|Kur u zgjua Nora, Liza po lexonte.`),
+exercise('6. Translate into Albanian',`Mark devait se laver et s’habiller rapidement ce matin. Il devait se rendre à Brighton aujourd’hui pour rendre visite à un ami. En sortant, il vit qu’il pleuvait. Il rentra et prit son parapluie. Ensuite, il courut (vrapoj) pour attraper le train. Lorsqu’il arriva, le train attendait encore. Il n’eut pas le temps d’acheter son billet, mais il savait qu’il pouvait l’acheter dans le train. Lorsqu’il arriva à Brighton, son ami l’attendait à la gare. Ils avaient beaucoup de choses à se raconter (njëri-tjetrin), car leur dernière (fundit) rencontre remontait à juin dernier (kaluar). Mark raconta à son ami sa visite au Kosovo. Ils passèrent toute la journée ensemble. Mark rentra chez lui en train. Lorsqu’il arriva chez lui vers dix heures et demie, il pleuvait encore.|Marku duhej të lahej e të vishej shpejt këtë mëngjes. I duhej të shkonte në Brajton ta vizitonte një shok. Kur doli jashtë pa se po binte shi. U kthye dhe e mori ombrellën. Pastaj vrapoi që ta zinte trenin. Kur arriti treni ende po priste. Nuk pati kohë ta blinte biletën por e dinte se mund ta blinte në tren. Kur arriti në Brajton shoku po e priste në stacion. Patën shumë t’i tregonin njëri-tjetrit sepse hera e fundit që u takuan ishte në qershorin e kaluar. Marku i tregoi shokut për vizitën në Kosovë. E kaluan gjithë ditën bashkë. Marku u kthye në shtëpi me tren. Kur arriti në shtëpi rreth orës dhjetë e gjysmë ende po binte shi.`),
+{title:'7. Translate into French',note:'Le manuel indique qu’à partir de cette unité, les traductions vers l’anglais ne figurent plus dans le corrigé. La traduction française proposée ci-dessous est donc une adaptation, non un corrigé imprimé.',rows:[[
+'Dje, Petriti e Marku shkuan e i morën fotografitë që i bënë në Deçan. Kur u kthyen te hoteli, i gjetën shokët dhe shoqet e tyre ulur përjashta. Ata po pinin kafe dhe po bisedonin. Marku e Petriti u ulën me ta. Marku i nxori fotografitë nga çanta dhe filluan t’i shikonin. Kishte shumë fotografi. Të gjitha ishin të bukura. Fotografitë kalonin nga dora në dorë. Në një fotografi shiheshin disa prej tyre duke pushuar pranë lumit. Në një tjetër Meri e Beti po freskoheshin në lumë. Në shumë prej tyre shihej mali me pisha të larta.\n«Shikoni sa bukur ka dalë Nora këtu!» tha njëri.\n«Nuk po shihet se është e lodhur fare», tha tjetri.\n«Shikojeni këtë», tha një tjetër. «A nuk po shihet këtu se Riçardi ka uri (faim)?»\nTë gjithë qeshën (rire). Ata vazhduan (continuer) t’i shikonin fotografitë, të talleshin (plaisanter) e të qeshnin deri sa erdhi koha të shkonin në darkë.',
+'Hier, Petrit et Mark sont allés chercher les photographies qu’ils avaient prises à Deçan. En revenant à l’hôtel, ils ont trouvé leurs amis et amies assis dehors. Ils buvaient du café et discutaient. Mark et Petrit se sont assis avec eux. Mark a sorti les photographies de son sac et ils ont commencé à les regarder. Il y en avait beaucoup. Elles étaient toutes belles. Les photos passaient de main en main. Sur l’une des photos, on voyait certains d’entre eux se reposer près de la rivière. Sur une autre, Mary et Betty se rafraîchissaient dans la rivière. Sur beaucoup d’entre elles, on voyait la forêt aux grands pins.\n« Regardez comme Nora est réussie sur cette photo ! », dit l’un.\n« On ne voit pas du tout qu’elle est fatiguée », dit l’autre.\n« Regardez celle-ci », dit un autre. « Ne voit-on pas ici que Richard a faim ? »\nTous éclatèrent de rire. Ils continuèrent à regarder les photos, à plaisanter et à rire jusqu’à l’heure du dîner.'
+]]}
+]
+}))
+albanianLessons[9].answerPages='281–283'
