@@ -1314,3 +1314,217 @@ exercise('5. Translate into Albanian',`Agim a une sœur. Sa sœur est mariée et
 ]
 }))
 albanianLessons[5].answerPages='276–277'
+
+albanianLessons.push(unit(7,'p. 64–72','NORA U SHKRUAN PRINDËRVE','Nora écrit à ses parents',{
+situations:[
+situation(`sa bëjnë|combien coûtent-ils ?
+vetë|les œufs
+të thyerat|les cassés (f. pl.)
+m’i thyej|casse-les-moi`,`A|Sa bëjnë vetë?|Combien coûtent les œufs ?
+B|Tridhjetë dinarë.|Trente dinars.
+A|Po këto të thyerat?|Et ceux-ci, les cassés ?
+B|Pesëmbëdhjetë.|Quinze.
+A|M’i thyej njëzet, të lutem.|Casse-m’en vingt, s’il te plaît.`),
+situation(`duhet të shkoj|je dois aller
+mund|pouvoir
+mund të shkosh|tu peux aller
+taksi, -a|taxi
+para (+ Abl.)|devant`,`A|Duhet të shkoj te Petriti, por nuk ka autobus.|Je dois aller chez Petrit, mais il n’y a pas de bus.
+B|Mund të shkosh me taksi.|Tu peux y aller en taxi.
+A|Ku mund të gjej taksi?|Où puis-je trouver un taxi ?
+B|Para hotelit.|Devant l’hôtel.`),
+situation(`sepse|parce que
+shoh|je vois
+përditë|tous les jours`,`A|Pse nuk shkon me shokët e tu?|Pourquoi ne vas-tu pas avec tes amis ?
+B|Sepse ata i shoh përditë, kurse ty nuk të shoh përditë. Dua të jem me ty sot.|Parce que je les vois tous les jours, alors que je ne te vois pas tous les jours. Je veux être avec toi aujourd’hui.`),
+situation(`ke qenë|tu as été
+më parë|auparavant
+hera e parë|la première fois
+ndonjëherë|quelquefois, déjà
+kam qenë|j’ai été
+herë|fois`,`A|A ke qenë më parë në Kosovë?|As-tu déjà été au Kosovo ?
+B|Jo, kjo është hera e parë. Po ti, a ke qenë ndonjëherë në Angli?|Non, c’est la première fois. Et toi, es-tu déjà allé en Angleterre ?
+A|Po, kam qenë dy herë në Angli.|Oui, je suis allé deux fois en Angleterre.`),
+situation(`kam punuar|j’ai travaillé
+gjatë (+ Abl.)|pendant
+vikend|week-end
+çka keni bërë|qu’avez-vous fait
+kam shkuar|je suis allé
+kam pushuar|je me suis reposé
+gjithë|tout, entier
+pakëz|un peu`,`Genci|Unë kam punuar në kopsht gjatë vikendit. Po ju, çka keni bërë?|J’ai travaillé dans le jardin pendant le week-end. Et vous, qu’avez-vous fait ?
+Marku|Unë kam shkuar në kinema me Merin.|Je suis allé au cinéma avec Mary.
+Beti|Unë kam shkuar në restorant me Riçardin.|Je suis allée au restaurant avec Richard.
+Nora|Unë kam pushuar gjatë gjithë vikendit dhe përsëri jam pakëz e lodhur.|Je me suis reposée tout le week-end et je suis encore un peu fatiguée.`)
+],
+grammar:[
+grammar('Modal Verbs','Duhet et mund s’utilisent comme verbes modaux ; devant un verbe principal, leur forme ne varie pas selon les personnes. Le verbe principal est toujours au subjonctif. Avec duhet, la présence du clitique et de patjetër indique différents degrés d’obligation.',`duhet të shkoj|je devrais aller
+më duhet të shkoj|je dois aller
+më duhet patjetër (par tous les moyens) të shkoj|il faut absolument que j’y aille
+A mund të vijsh nesër tek unë?|Peux-tu venir chez moi demain ?
+Po, mund të vij. / Po, mundem.|Oui, je peux. (Sans verbe principal, mund prend les terminaisons personnelles.)`),
+grammar('The Perfect Tense','Le parfait correspond généralement au passé composé français. Il se forme avec kam (« avoir ») et le participe pour les verbes actifs, jam (« être ») et le participe pour les verbes non actifs, c’est-à-dire passifs et réfléchis. Le participe de punoj est punuar.',`kam punuar|j’ai travaillé
+ke punuar|tu as travaillé
+ka punuar|il/elle a travaillé
+kemi punuar|nous avons travaillé
+keni punuar|vous avez travaillé
+kanë punuar|ils/elles ont travaillé`),
+grammar('Perfect of a non-active verb — quhem','Exemple : quhem, s’appeler. Ne pas confondre le parfait non actif avec le passif au présent.',`jam quajtur|je me suis appelé
+je quajtur|tu t’es appelé
+është quajtur|il/elle s’est appelé(e)
+jemi quajtur|nous nous sommes appelés
+jeni quajtur|vous vous êtes appelés
+janë quajtur|ils/elles se sont appelés
+Quaj.|J’appelle (quelqu’un d’un nom).
+Kam quajtur.|J’ai appelé (quelqu’un d’un nom).
+Quhem.|Je m’appelle.
+Jam quajtur.|Je me suis appelé.`),
+grammar('Perfect and adjective derived from a participle','Le parfait non actif se distingue de jam suivi d’un adjectif dérivé d’un participe. Lodh signifie fatiguer, lodhem se fatiguer.',`Jam i lodhur.|Je suis fatigué.
+Jam lodhur.|Je me suis fatigué.`),
+{title:'Present, Participle, Imperative',text:'Liste des verbes introduits jusque-là, avec participe et impératif singulier. L’impératif sera traité en détail à l’unité 21.',headers:['Present','Participle','Imperative','Meaning (français)'],rows:pairs(`bisedoj|biseduar|bisedo|discuter
+çoj|çuar|ço|emmener, envoyer
+dërgoj|dërguar|dërgo|envoyer
+dëshiroj|dëshiruar|dëshiro|souhaiter
+jetoj|jetuar|jeto|vivre
+punoj|punuar|puno|travailler
+shkoj|shkuar|shko|aller
+shkruaj|shkruar|shkruaj|écrire
+dua|dashur|duaj|vouloir
+eci|ecur|ec|marcher
+fal|falur|fal|donner, pardonner
+flas|folur|fol|parler
+di|ditur|di|savoir
+gjej|gjetur|gjej|trouver
+luaj|luajtur|luaj|jouer
+lodh|lodhur|lodh|fatiguer quelqu’un
+përshëndet|përshëndetur|përshëndet|saluer
+pres|pritur|prit|attendre
+shes|shitur|shit|vendre
+shëtit|shëtitur|shëtit|se promener
+zgjedh|zgjedhur|zgjedh|choisir
+ul|ulur|ul|asseoir
+vij|ardhur|eja|venir
+rri|ndenjur|rri|rester
+këmbej|këmbyer|këmbe|échanger
+thyej|thyer|thyej|casser
+bëj|bërë|bëj|faire
+blej|blerë|blij|acheter
+pi|pirë|pi|boire
+zë|zënë|zër|attraper
+ha|ngrënë|ha|manger
+bie|rënë|bjer|tomber
+jap|dhënë|jep|donner
+them|thënë|thuaj|dire
+shoh|parë|shih|voir
+marr|marrë|merr|prendre
+jam|qenë|ji|être
+kam|pasur|ki|avoir`)}
+],
+dialogue:{title:'NORA U SHKRUAN PRINDËRVE',frTitle:'Nora écrit à ses parents',lines:pairs(`Nora|Merita, a vjen me mua? Më duhet të blej disa zarfa.|Merita, viens-tu avec moi ? Je dois acheter quelques enveloppes.
+Merita|Do të shkruash letra?|Vas-tu écrire des lettres ?
+Nora|Po, kam disa shokë e shoqe të cilëve më duhet t’u shkruaj. Por së pari do t’u shkruaj prindërve. Nuk i kam shkruar askujt qysh se kam ardhur. Përtoj të shkruaj letra.|Oui, j’ai quelques amis et amies auxquels je dois écrire. Mais d’abord, j’écrirai à mes parents. Je n’ai écrit à personne depuis que je suis arrivée. J’ai la flemme d’écrire des lettres.
+Merita|Edhe unë jam përtace. Shumë rrallë shkruaj letra. Por gëzohem shumë kur marr letra.|Moi aussi, je suis paresseuse. J’écris très rarement des lettres. Mais je suis très contente quand j’en reçois.
+Nora|Edhe unë jam e tillë. Përtoj të shkruaj, por më pëlqen të marr letra.|Moi aussi, je suis comme ça. J’ai la flemme d’écrire, mais j’aime recevoir des lettres.
+Merita|Unë shpesh nuk di çka të shkruaj.|Souvent, je ne sais pas quoi écrire.
+Nora|Edhe mua shpesh më ndodh ashtu. Por tash kam çka t’u tregoj prindërve. Do t’u tregoj se po kaloj shumë mirë në Kosovë. Do t’u tregoj se e kam vizituar Dritën në Prizren; se prindërit e Dritës më kanë pritur mirë. Do t’u tregoj se kemi qenë në peshkim. A kam çka t’u tregoj tjetër?|Cela m’arrive souvent aussi. Mais maintenant, j’ai des choses à raconter à mes parents. Je leur dirai que je passe un très bon séjour au Kosovo, que j’ai rendu visite à Drita à Prizren, que les parents de Drita m’ont bien accueillie. Je leur dirai que nous sommes allés pêcher. Ai-je autre chose à leur raconter ?
+Merita|Sigurisht do t’u shkruash për motin. Për ju anglezët moti është shumë me rëndësi.|Tu leur écriras certainement au sujet du temps. Pour vous, les Anglais, la météo est très importante.
+Nora|O po, patjetër. Do t’u shkruaj se moti ka qenë i mirë; se kemi pasur ditë të bukura me diell.|Oh oui, absolument. Je leur écrirai qu’il a fait beau et que nous avons eu de belles journées ensoleillées.
+Merita|A kanë shkuar prindërit e tu në pushim këtë verë?|Tes parents sont-ils partis en vacances cet été ?
+Nora|Jo, ende nuk kanë shkuar. Ndoshta do të shkojnë kur të kthehem unë. Ata zakonisht shkojnë në Spanjë.|Non, ils ne sont pas encore partis. Peut-être partiront-ils quand je rentrerai. D’habitude, ils vont en Espagne.
+Merita|Përshëndeti prindërit për mua, të lutem.|Salue tes parents de ma part, s’il te plaît.
+Nora|Gjithsesi. Ti i ke takuar prindërit e mi kur ke qenë në Angli.|Certainement. Tu as rencontré mes parents quand tu étais en Angleterre.
+Merita|Po. Ke prindër shumë të mirë. A di çka, Norë. Po u dërgoj një kartolinë. A t’u dërgoj një kartolinë me një pamje të qytetit apo një me veshje kombëtare?|Oui. Tu as de très gentils parents. Tu sais quoi, Nora ? Je vais leur envoyer une carte postale. Dois-je leur envoyer une carte avec une vue de la ville ou une carte montrant un costume national ?
+Nora|Një me veshje kombëtare do t’u pëlqejë më shumë. Merita, mos të harrojmë të kthejmë në bankë pastaj. Do të këmbej ca para. I kam shpenzuar gati të gjitha.|Une carte avec un costume national leur plaira davantage. Merita, n’oublions pas de passer à la banque ensuite. Je vais changer de l’argent. Je l’ai presque entièrement dépensé.
+Merita|Ani, Norë, pasi t’i blejmë zarfat e pullat postale, shkojmë në bankë.|D’accord, Nora, après avoir acheté les enveloppes et les timbres, nous irons à la banque.`),vocabulary:pairs(`zarfa|enveloppes
+letra|lettres
+të cilëve|auxquels (pl.)
+së pari|d’abord
+prindërve|aux parents
+askujt|à personne / à qui que ce soit
+qysh se|depuis que
+përtoj|j’ai la flemme
+përtace|paresseuse
+rrallë|rarement
+gëzohem|je me réjouis
+marr letra|recevoir des lettres
+e tillë|telle, ainsi (f.)
+më ndodh|cela m’arrive
+ashtu|ainsi
+tjetër|autre
+se|que
+çka tjetër|quoi d’autre
+sigurisht|certainement
+me rëndësi|important (litt. avec importance)
+patjetër|absolument
+pushim|vacances
+ende|encore
+ndoshta|peut-être
+përshëndeti|salue-les (impératif)
+gjithsesi|bien sûr, certainement
+a di çka|tu sais quoi
+pamje|vue
+veshje kombëtare|costume national
+mos të harrojmë|n’oublions pas
+këmbej ca para|je change de l’argent
+i kam shpenzuar|je les ai dépensés
+gati të gjitha|presque tous/toutes
+pasi|après
+pullat postale|les timbres`)},
+exercises:[
+exercise('1. Answer the following questions on the dialogue',`Çka i duhet Norës të blejë?|Norës i duhet të blejë disa zarfa.
+Kujt do t’i shkruajë Nora?|Do t’u shkruajë disa shokëve e shoqeve.
+Kujt do t’i shkruajë së pari?|Së pari do t’u shkruajë prindërve.
+A i ka shkruar kujt qysh se ka ardhur në Kosovë?|Jo, nuk i ka shkruar askujt.
+Pse nuk shkruan ajo letra shpesh?|Sepse është përtace.
+A shkruan Merita letra shpesh?|Jo, Merita nuk shkruan letra shpesh.
+A u pëlqen Norës e Meritës të marrin letra?|Po, atyre u pëlqen të marrin letra.
+Çka do t’u tregojë Nora prindërve?|Do t’u tregojë se po kalon mirë në Kosovë.
+A do t’u shkruajë për motin?|Patjetër.
+Si ka qenë moti?|Moti ka qenë i mirë.
+Ku shkojnë zakonisht prindërit e Norës në pushim?|Në Spanjë.
+A i ka takuar Merita prindërit e Norës?|Po, i ka takuar.
+Kur i ka takuar?|Kur ka qenë në Angli.
+Çka thotë ajo për prindërit e Norës?|Thotë se Nora ka prindër shumë të mirë.
+Çka do t’u dërgojë ajo atyre?|Do t’u dërgojë një kartolinë.
+Ku do të shkojnë Nora e Merita pasi t’i blejnë zarfat e pullat postale?|Ato do të shkojnë në bankë.
+Pse do të shkojnë atje?|Nora do të këmbejë ca para.`),
+exercise('2. Put the following sentences in the second and third person singular',`Exemple : Unë do të punoj në kopsht. → Ti do të punosh në kopsht. Ai/ajo do të punojë në kopsht. — Do të lexoj (lire) një libër.|do të lexosh / do të lexojë
+Do të blej një veturë.|do të blesh / do të blejë
+Do të ha drekë në restorant.|do të hash / do të hajë
+Do t’i shkruaj një letër shoqes.|do t’i shkruash / do t’i shkruajë
+Do të këmbej ca para në bankë.|do të këmbesh / do të këmbejë
+Do t’i dërgoj vëllait një dhuratë për ditëlindje.|do t’i dërgosh / do t’i dërgojë
+Do të zgjedh ca kartolina për shokët.|do të zgjedhësh / do të zgjedhë
+Sot do të flas shqip.|do të flasësh / do të flasë
+Nesër do të rri në shtëpi.|do të rrish / do të rrijë`),
+exercise('3. Supply the Perfect Tense of the verbs in brackets',`(unë) Para disa ditësh (il y a quelques jours) e … (lexoj) një libër.|kam lexuar
+Ky libër më … (pëlqej) shumë.|ka pëlqyer
+Kur e … (vizitoj) Nora shokun?|ka vizituar
+I … (tregoj) shokut se do të vijsh.|kam treguar
+Nora e Riçardi … (shkoj) në restorant.|kanë shkuar
+Nora … (pushoj) por përsëri është e lodhur.|ka pushuar
+Petriti e Genci i … (dërgoj) një letër shokut në shqip.|kanë dërguar
+Unë e ti nuk … (marr) letër nga shoku.|kemi marrë
+A … (zë) peshq ndonjëherë, Mark?|ke zënë
+(unë) E … (gjej) një restorant të mirë. Quhet ‘Tratoria Romantika’.|kam gjetur
+(unë) Ende nuk e … (takoj) shoqen e saj.|kam takuar
+(ata) Nuk e … (kuptoj) mësimin mirë.|kanë kuptuar
+Ai gjithnjë (toujours) … (dëshiroj) të bëhet (devenir) mjek.|ka dëshiruar
+Ju e … (shëtit) gjithë Evropën.|keni shëtitur`),
+exercise('4. Do as in the example',`Exemple : Do të shkoj në kino / bashkë në teatër → Mos shko në kino. Të shkojmë bashkë në teatër. — Sot do të udhëtoj për Prizren / nesër bashkë|Mos udhëto sot për Prizren. Të udhëtojmë nesër bashkë.
+Do të shkoj me autobus / bashkë me taksi|Mos shko me autobus. Të shkojmë bashkë me taksi.
+Do të blej cigare / çokolatë|Mos blij cigare. Të blejmë çokolatë.
+Do të flas anglisht / shqip|Mos fol anglisht. Të flasim shqip.
+Do të zë peshq sot / bashkë të dielën|Mos zër peshq sot. Të zëmë bashkë të dielën.
+Do t’i dërgoj Norës një kartolinë nesër / një bashkë sot|Mos i dërgo Norës një kartolinë nesër. T’i dërgojmë një bashkë sot.
+Do të mësoj frëngjisht / bashkë turqisht|Mos mëso frëngjisht. Të mësojmë bashkë turqisht.`),
+{title:'5. Complete the following situations using the Perfect Tense',rows:[
+['(a) Moti … (jam) shumë i keq (mauvais). Ka qenë ftohtë dhe nuk … (shkoj) në kinema unë e Agimi.','Moti ka qenë shumë i keq. Ka qenë ftohtë dhe nuk kemi shkuar në kinema unë e Agimi.'],
+['(b) — Je e lodhur, Norë. — Sigurisht. … (punoj) në kopsht dy orë.','— Je e lodhur, Norë.\n— Sigurisht. Kam punuar në kopsht dy orë.'],
+['(c) — Je i gëzuar, Genc. — Sigurisht. … (marr) një dhuratë për ditëlindje nga një shoqe angleze.','— Je i gëzuar, Genc.\n— Sigurisht. Kam marrë një dhuratë për ditëlindje nga një shoqe angleze.'],
+['(d) — Kur e ke … (blej) këtë veturë? — Para tri vjetësh. — A të ka … (punoj) mirë? — Shumë mirë.','— Kur e ke blerë këtë veturë?\n— Para tri vjetësh.\n— A të ka punuar mirë?\n— Shumë mirë.'],
+['(e) — A ke … (ha) drekë? — Jo, nuk kam … (ha) ende. — Pse? — Nuk dëshiroj të ha vetëm.','— A ke ngrënë drekë?\n— Jo, nuk kam ngrënë ende.\n— Pse?\n— Nuk dëshiroj të ha vetëm.']
+]}
+]
+}))
+albanianLessons[6].answerPages='277–278'
