@@ -186,10 +186,14 @@ export default function App(){
  const availableLevels=[...new Set([...language.levels,...visibleSupplementaryLessons.map(item=>item.level)])].sort((a,b)=>cefrOrder.indexOf(a)-cefrOrder.indexOf(b));
  const lessonOptionGroups=levelGroups.map(group=>({label:group.join(' – '),levels:group.filter(l=>availableLevels.includes(l)).map(l=>{
   const existing=Object.keys(lessonContent[languageId]?.[l]||{}).map(Number).filter(Number.isFinite).sort((a,b)=>a-b);
-  const standardLessons=(existing.length?existing:['turkish','amharic','albanian'].includes(languageId)?[]:[1,2,3,4,5]).map(n=>({key:'lesson:'+l+':'+n,level:l,lesson:n,supplementary:false,label:l+' – Leçon '+n}));
-  const bonuses=visibleSupplementaryLessons.filter(item=>item.level.split(/[-–]/)[0]===l).map((item,index)=>({key:'supp:'+item.id,level:l,lesson:item.sourceLessonNumber||(languageId==='darija'?visibleSupplementaryLessons.indexOf(item)+1:standardLessons.length+index+1),supplementary:true,id:item.id,label:languageId==='albanian'?item.title+' *':l+' – '+(/r[ée]visions?/i.test(item.title)?'Révisions '+(visibleSupplementaryLessons.slice(0,visibleSupplementaryLessons.indexOf(item)+1).filter(entry=>/r[ée]visions?/i.test(entry.title)).length):'Leçon '+(item.sourceLessonNumber||(languageId==='darija'?visibleSupplementaryLessons.indexOf(item)+1:standardLessons.length+index+1)))+(languageId==='darija'?' · '+item.title:languageId==='amharic'?' · '+item.title.replace(/^Leçon \d+ · /,''):item.id==='pt-les-1'?' · Exercices':'')+' *'}));
-  return {level:l,options:[...standardLessons,...bonuses]};
- })})).filter(group=>group.levels.length);
+  return {level:l,options:existing.map(n=>({key:'lesson:'+l+':'+n,level:l,lesson:n,supplementary:false,label:l+' – Leçon '+n}))};
+ }).filter(l=>l.options.length)})).filter(group=>group.levels.length);
+ let methodNumber=0, reviewNumber=0;
+ const methodOptions=visibleSupplementaryLessons.map((item,index)=>{
+  const review=item.isReview||/r[ée]visions?/i.test(item.title);
+  return {key:'supp:'+item.id,level:item.level.split(/[-–]/)[0],lesson:item.sourceLessonNumber||index+1,supplementary:true,id:item.id,label:review?'Révision '+(++reviewNumber):'Méthode '+(++methodNumber)};
+ });
+ if(methodOptions.length)lessonOptionGroups.push({label:'Méthodes',levels:[{level:'method',options:methodOptions}]});
  const lessonOptions=lessonOptionGroups.flatMap(group=>group.levels.flatMap(level=>level.options));
  const selectedLessonKey=showSupplementary?'supp:'+supplementaryId:'lesson:'+level+':'+lesson;
  const selectedLessonIndex=Math.max(0,lessonOptions.findIndex(item=>item.key===selectedLessonKey));
@@ -250,7 +254,7 @@ export default function App(){
     <select id="lesson" value={selectedLessonKey} onChange={e=>selectLessonOption(lessonOptions.find(option=>option.key===e.target.value))}>
      {lessonOptionGroups.map(group=><optgroup key={group.label} label={group.label}>{group.levels.map(level=>level.options.map(option=><option key={option.key} value={option.key}>{option.label}</option>))}</optgroup>)}
     </select>
-    {visibleSupplementaryLessons.length>0&&<small className="sidebar-note">* Dialogue complémentaire issu d’un livre intégré</small>}
+    
     <div className="progress-card"><div className="progress-top"><span>VOTRE CARNET</span><b>{content?'Leçon disponible':'0 / 5'}</b></div><div className="progress-track"><i style={{width:content?'20%':'0%'}}/></div><small>{content?'Première étape de votre parcours.':'Votre progression apparaîtra ici.'}</small></div>
     <div className="sidebar-note">✧ &nbsp; Apprendre au fil des rencontres.</div>
    </aside>
