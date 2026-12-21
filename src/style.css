@@ -585,3 +585,17 @@ body{background:#f7f9f8;color:#24352f}
   line-height: 1.35;
   font-weight: 400;
 }
+
+
+/* Study mode: neutral reading surface, restrained contrast and no texture. */
+:root{color:#24332f;background:#edf2f0}
+body,.app-shell{background:#edf2f0;color:#24332f}
+.topbar,.course-navigation{background:#f8faf9;border-color:#d6e0dc}
+.paper{background:#fff;background-image:none;border:1px solid #d6e0dc;border-radius:8px;box-shadow:0 2px 8px #24332f08;color:#24332f}
+.paper h3,.lesson-heading h2{color:#263e36}
+.original-line{color:#202e29}.french-line{color:#34463f}.transliteration{color:#596b63}
+.dialogue-line{border-bottom-color:#e4ebe7}
+.tabs button{color:#52645b}.tabs button.active{color:#245e4b;border-color:#397e65}
+.course-navigation select{background:#fff;color:#24332f;border-color:#bdcec5}
+.course-navigation select:focus-visible,.tabs button:focus-visible{outline:2px solid #397e65;outline-offset:2px}
+.dialogue-line.dialogue-line-bilingual .original-line:lang(am){font-size:18px!important;line-height:1.65}
