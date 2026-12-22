@@ -15,7 +15,7 @@ export default function Amharic({item,url}){
  return <section className="supplementary-workspace" style={{minWidth:0}}>
   <nav className="tabs" aria-label="Rubriques de la leçon d’amharique" style={{flexWrap:'wrap'}}>{tabs.map((t,i)=><button type="button" className={tab===i?'active':''} aria-pressed={tab===i} key={t} onClick={()=>setTab(i)}>{t}</button>)}</nav>
   <section className="paper" style={{minWidth:0}}>
-   <div className="section-kicker">Amharique · Unité {item.sourceLessonNumber}</div>
+   <div className="section-kicker">Amharique · Méthode {item.sourceLessonNumber}</div>
    <h3 lang="am" style={{fontSize:18}}>{item.sourceTitle}</h3>
    <p className="title-translation" style={{fontSize:12}}>{item.latinTitle} · {item.title.replace(/^Leçon \d+ · /,'')}</p>
    <small className="muted">Colloquial Amharic, 3e éd. · {item.sourcePages}</small>
