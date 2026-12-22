@@ -599,3 +599,18 @@ body,.app-shell{background:#edf2f0;color:#24332f}
 .course-navigation select{background:#fff;color:#24332f;border-color:#bdcec5}
 .course-navigation select:focus-visible,.tabs button:focus-visible{outline:2px solid #397e65;outline-offset:2px}
 .dialogue-line.dialogue-line-bilingual .original-line:lang(am){font-size:18px!important;line-height:1.65}
+
+/* Reading theme — warm paper and sage, shared by every language. */
+:root{--muted:#716858;color:#40382e;background:#eee9dc}
+body,.app-shell{background:#eee9dc;color:#40382e}
+.topbar,.course-navigation,.translation-bar{background:#f8f4e9;border-color:#dcd4c4}
+.hero-strip{background:#e5e8d9}
+.paper,.lesson-card{background-color:#fffdf5;background-image:repeating-linear-gradient(0deg,transparent 0px,transparent 3px,#79654b03 4px);border-color:#ded6c6;box-shadow:0 2px 8px #51453809;color:#40382e}
+.paper h3,.lesson-heading h2,.brand,.hero-inner h1{color:#465a42}
+.original-line{color:#40382e}.french-line{color:#514538}.transliteration,.muted,.title-translation{color:#716858}
+.dialogue-line,.tabs,footer{border-color:#e4ddce}
+.section-kicker,.line-number,.lesson-number,.brand-mark{color:#596e50}
+.tabs button{color:#655c50}.tabs button.active{color:#465e3f;border-color:#73836b}
+.course-navigation select,.sidebar select,.translation-input{background:#fffdf5;color:#40382e;border-color:#cfc6b4}
+.course-navigation select:focus-visible,.tabs button:focus-visible{outline:2px solid #73836b;outline-offset:2px}
+.exercise-card,.grammar-point,.progress-card{border-color:#ded6c6;background-color:#faf7ef}
