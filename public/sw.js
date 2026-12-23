@@ -1,37 +1,28 @@
-const CACHE_NAME = 'polyglotte-offline-v1';
-const APP_SHELL = ['/', '/index.html'];
-
-self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting()));
+const info=typeof BUILD==='undefined'?{version:'dev',assets:['/index.html'],bytes:0}:BUILD;
+const CACHE='polyglotte-offline-'+info.version;
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+ const cache=await caches.open(CACHE);
+ try{await cache.addAll(info.assets.map(path=>new Request(path,{cache:'reload'})));}
+ catch(error){await caches.delete(CACHE);throw error;}
+ await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ await Promise.all((await caches.keys()).filter(k=>k.startsWith('polyglotte-')&&k!==CACHE).map(k=>caches.delete(k)));
+ await self.clients.claim();
+})()));
+self.addEventListener('message',event=>{
+ if(event.data==='OFFLINE_STATUS') event.waitUntil((async()=>{
+ const cache=await caches.open(CACHE);
+ const ready=(await Promise.all(info.assets.map(p=>cache.match(p)))).every(Boolean);
+ event.ports[0]?.postMessage({ready,bytes:info.bytes,version:info.version});
+ })());
 });
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith('polyglotte-') && key !== CACHE_NAME).map((key) => caches.delete(key)))).then(() => self.clients.claim()));
-});
-
-self.addEventListener('fetch', (event) => {
-  const request = event.request;
-  if (request.method !== 'GET') return;
-  const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return;
-
-  if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).then((response) => {
-      const copy = response.clone();
-      caches.open(CACHE_NAME).then((cache) => cache.put('/index.html', copy));
-      return response;
-    }).catch(() => caches.match('/index.html').then((cached) => cached || caches.match('/'))));
-    return;
-  }
-
-  event.respondWith(caches.match(request).then((cached) => {
-    if (cached) return cached;
-    return fetch(request).then((response) => {
-      if (response && response.ok) {
-        const copy = response.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-      }
-      return response;
-    });
-  }));
+self.addEventListener('fetch',event=>{
+ const req=event.request;
+ if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
+ event.respondWith((async()=>{
+ const cache=await caches.open(CACHE);
+ if(req.mode==='navigate')return await cache.match('/index.html')||fetch(req);
+ return await cache.match(req)||fetch(req);
+ })());
 });
