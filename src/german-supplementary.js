@@ -35,7 +35,7 @@ export const germanSupplementaryLessons = [
   ["","Aber morgen ist Sonntag.","","Mais demain, [c’]est dimanche."],
   ["","Die Geschäfte sind geschlossen!","","Les magasins sont fermés !"],
   ["","Glücklicherweise! Wir müssen sparen.","","Heureusement ! Nous devons faire des économies *(épargner)*."]
- ],sourceNotes:[
+ ],sourceInlineRefs:[[["morgen",[1]]],[["gehe",[2]]],[["ihr",[3]]],[["ansehen",[4]]],[],[["geschlossen",[5]]],[["Glücklicherweise",[6]],["sparen",[4]]]],sourceNotes:[
   {number:1,text:'La seule différence entre le nom der Morgen, le matin, et l’adverbe morgen, demain, est la majuscule.'},
   {number:2,text:'Le futur s’exprime souvent en allemand par un présent, du moment qu’il est suggéré par un adverbe ou par le contexte.'},
   {number:3,text:'Attention, ici, il ne s’agit pas de la forme de politesse que l’on trouve avec Sie. Ihr, vous, est le pronom de du, tu, c’est-à-dire la 2e personne du pluriel, qui s’emploie pour s’adresser à plusieurs personnes que l’on tutoie.'},
