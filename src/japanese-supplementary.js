@@ -147,5 +147,189 @@ export const japaneseSupplementaryLessons = [
     ],
     "subtitle": "Japonais · 1 · p. 1–4",
     "partial": false
+  },
+  {
+    "id": "ja-manuel-2",
+    "sourceLessonNumber": 2,
+    "title": "L’exposition Picasso",
+    "sourceTitle": "ピカソ展",
+    "sourceTitleLatin": "pikaso ten [pikasso tèn’]",
+    "titleGloss": "Picasso exposition",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "見ました か。",
+        "mimashita ka [mimach’ta ka]",
+        "[L’]avez-vous vue *(avoir-regardé [question])* ?"
+      ],
+      [
+        "",
+        "何 を。",
+        "nani o [nani o]",
+        "Quoi *(quoi [objet])* ?"
+      ],
+      [
+        "",
+        "ピカソ 展。",
+        "pikaso ten [pikasso tèn’]",
+        "L’exposition Picasso *(Picasso exposition)*."
+      ],
+      [
+        "",
+        "まだ です。",
+        "mada desu [mada dèss’]",
+        "Pas encore *(pas-encore c’est)*."
+      ],
+      [
+        "",
+        "いい です よ。",
+        "ii desu yo [ii dèss’ yo]",
+        "Elle est vraiment bien *(être-bien c’est [engagement])* !"
+      ],
+      [
+        "",
+        "そう です か。",
+        "sô desu ka [soo dèss’ ka]",
+        "Ah bon *(ainsi c’est [question])* ?"
+      ],
+      [
+        "",
+        "あした 行きます。",
+        "ashita ikimasu [ach’ta ikimass’]",
+        "J’irai demain *(demain aller)*."
+      ]
+    ],
+    "furigana": [
+      {
+        "見": "み"
+      },
+      {
+        "何": "なに"
+      },
+      {
+        "展": "てん"
+      },
+      {},
+      {},
+      {},
+      {
+        "行": "い"
+      }
+    ],
+    "sourceInlineRefs": [
+      [
+        [
+          "か",
+          [
+            1
+          ]
+        ]
+      ],
+      [],
+      [
+        [
+          "展",
+          [
+            2
+          ]
+        ]
+      ],
+      [],
+      [
+        [
+          "よ",
+          [
+            3
+          ]
+        ]
+      ],
+      [
+        [
+          "そう",
+          [
+            4
+          ]
+        ]
+      ],
+      []
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "La particule finale か (ka) marque une interrogation."
+      },
+      {
+        "number": 2,
+        "text": "Le hiragana ん représente un n final et non une syllabe entière."
+      },
+      {
+        "number": 3,
+        "text": "La particule finale よ (yo) souligne l’opinion ou l’engagement du locuteur, contrairement à ね qui sollicite l’accord."
+      },
+      {
+        "number": 4,
+        "text": "Dans そう (sô), le caractère う sert à allonger la voyelle o de そ."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "見ました か。",
+        "solution": "Vous l’avez vu ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "まだ 見ません。",
+        "solution": "Pas encore.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "見ました か。",
+        "solution": "Vous l’avez vu ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "見ました。",
+        "solution": "Oui.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "そう です か。",
+        "solution": "Ah bon !",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Avez-vous vu ?",
+        "prompt": "mimashita …",
+        "solution": "ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J’ai vu.",
+        "prompt": "mimashi …",
+        "solution": "ta",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C’est bien ?",
+        "prompt": "ii desu …",
+        "solution": "ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C’est vraiment bien !",
+        "prompt": "ii desu …",
+        "solution": "yo",
+        "direction": "fr-ja"
+      }
+    ],
+    "leaves": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "subtitle": "Japonais · 2 · p. 5–8",
+    "partial": false
   }
 ];
