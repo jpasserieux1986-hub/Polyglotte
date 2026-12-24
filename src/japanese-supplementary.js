@@ -564,5 +564,197 @@ export const japaneseSupplementaryLessons = [
     ],
     "subtitle": "Japonais · 3 · p. 9–14",
     "partial": false
+  },
+  {
+    "id": "ja-manuel-4",
+    "sourceLessonNumber": 4,
+    "title": "À la douane",
+    "sourceTitle": "税関",
+    "sourceTitleLatin": "zeikan",
+    "titleGloss": "douane",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "カメラ を 持って います か。",
+        "kamera o motte imasu ka",
+        "Avez-vous un appareil photo ?"
+      ],
+      [
+        "",
+        "はい、持って います。",
+        "hai, motte imasu",
+        "Oui, j’en ai un."
+      ],
+      [
+        "",
+        "どこ に あります か。",
+        "doko ni arimasu ka",
+        "Où est-il ?"
+      ],
+      [
+        "",
+        "トランク の 中 に あります。",
+        "toranku no naka ni arimasu",
+        "Il est dans ma valise."
+      ],
+      [
+        "",
+        "トランク の 中 に 何 が あります か。",
+        "toranku no naka ni nani ga arimasu ka",
+        "Qu’y a-t-il dans votre valise ?"
+      ],
+      [
+        "",
+        "服 と 本 が あります。",
+        "fuku to hon ga arimasu",
+        "Il y a des vêtements et des livres."
+      ],
+      [
+        "",
+        "それ だけ です か。",
+        "sore dake desu ka",
+        "C’est tout ?"
+      ],
+      [
+        "",
+        "はい、そう です。",
+        "hai, sô desu",
+        "Oui, c’est tout."
+      ],
+      [
+        "",
+        "お酒？",
+        "osake",
+        "De l’alcool ?"
+      ],
+      [
+        "",
+        "ありません。",
+        "arimasen",
+        "Je n’en ai pas."
+      ],
+      [
+        "",
+        "はい、けっこう です。",
+        "hai, kekkô desu",
+        "Bon, ça va."
+      ]
+    ],
+    "furigana": [
+      {
+        "持": "も"
+      },
+      {
+        "持": "も"
+      },
+      {},
+      {
+        "中": "なか"
+      },
+      {
+        "中": "なか",
+        "何": "なに"
+      },
+      {
+        "服": "ふく",
+        "本": "ほん"
+      },
+      {},
+      {},
+      {
+        "酒": "さけ"
+      },
+      {},
+      {}
+    ],
+    "sourceInlineRefs": [
+      [
+        [
+          "持って",
+          [
+            1
+          ]
+        ]
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Dans 持って (motte), le petit っ indique le redoublement de la consonne suivante. Il est plus petit que le caractère つ (tsu). Voir aussi けっこう (kekkô), phrase 11."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "服 を 持って います か。",
+        "solution": "Avez-vous des vêtements ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "はい、持って います。",
+        "solution": "Oui, j’en ai.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どこ に あります か。",
+        "solution": "Où sont-ils ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "あそこ に あります。",
+        "solution": "Ils sont là-bas.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Avez-vous des livres ?",
+        "prompt": "hon o motte imasu …",
+        "solution": "ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J’ai une valise.",
+        "prompt": "toranku … motte imasu",
+        "solution": "o",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Où est-elle ?",
+        "prompt": "… ni arimasu ka",
+        "solution": "doko",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Elle est là-bas.",
+        "prompt": "asoko ni ari …",
+        "solution": "masu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Avez-vous un appareil photo ? — Non.",
+        "prompt": "kamera … motte imasu ka — motte ima …",
+        "solution": "o — sen",
+        "direction": "fr-ja"
+      }
+    ],
+    "leaves": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "subtitle": "Japonais · 4 · p. 13–18",
+    "partial": true
   }
 ];
