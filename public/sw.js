@@ -22,7 +22,7 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
  event.respondWith((async()=>{
  const cache=await caches.open(CACHE);
- if(req.mode==='navigate')return await cache.match('/index.html')||fetch(req);
+ if(req.mode==='navigate'){try{const response=await fetch(req,{cache:'no-store'});if(response.ok)return response;}catch(error){}return await cache.match('/index.html')||Response.error();}
  return await cache.match(req)||fetch(req);
  })());
 });
