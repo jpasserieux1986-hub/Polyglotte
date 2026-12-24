@@ -78,29 +78,7 @@ export const germanSupplementaryLessons = [
   ["","Ich bleibe jetzt zu Hause.","","Je reste à la maison maintenant."],
   ["","Auf Wiederhören!","","Au revoir *(Au ré-entendre)* !"]
  ],
-  "sourceRefs": [
-    [],
-    [
-      1,
-      2
-    ],
-    [
-      7
-    ],
-    [
-      5
-    ],
-    [
-      5
-    ],
-    [
-      6
-    ],
-    [
-      7
-    ],
-    []
-  ],
+  "sourceInlineRefs": [[],[["Sag mal",[1]],["du",[2]]],[],[["Handy",[3]],["antwortet",[4]]],[["Plätze",[5]]],[["an",[6]]],[["Hause",[7]]],[]],
   "sourceNotes": [
     {
       "number": 1,
@@ -111,13 +89,15 @@ export const germanSupplementaryLessons = [
       "text": "Mal, « fois », pour le renforcer — disent les uns —, pour l’adoucir — disent les autres. Mal est d’ailleurs une forme abrégée de einmal, « une fois » (voir leçon 9, note 3)."
     },
     {
-      "number": 3,
+      "number": 2,
       "text": "Voici la 2e personne du singulier de sein, « être » : du bist, « tu es »."
     },
+    {"number":3,"text":"das Handy, le portable ; die Handys, les portables. Le mot anglais handy signifie pratique, commode."},
     {
-      "number": 5,
+      "number": 4,
       "text": "Pour les verbes dont le radical se termine par -t ou -d, un e vient s’intercaler entre le radical et la terminaison aux 2e et 3e personnes du singulier et à la 2e personne du pluriel : du antwortest, « tu réponds », er antwortet, « il répond », ihr antwortet, « vous répondez »."
     },
+    {"number":5,"text":"Le singulier de die Plätze est der Platz, la place."},
     {
       "number": 6,
       "text": "L’infinitif de ruf an!, « appelle ! », est anrufen, « appeler » (par téléphone), et non rufen qui veut dire appeler dans le sens de crier. La particule an se sépare du verbe de base rufen dans toute la conjugaison : ich rufe an, « j’appelle », du rufst an, etc. S’il y a d’autres éléments, ils se mettent entre le verbe de base et la particule qui se retrouve toujours à la fin de la phrase : Rufen Sie mich schnell an!, « Appelez-moi vite ! ». Notez aussi que l’accent porte sur la particule ! Nous reparlerons bientôt de cette histoire de particules."
