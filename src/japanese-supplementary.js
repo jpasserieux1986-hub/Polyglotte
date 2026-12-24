@@ -1232,5 +1232,167 @@ export const japaneseSupplementaryLessons = [
       33,
       34
     ]
+  },
+  {
+    "id": "ja-manuel-8",
+    "sourceLessonNumber": 8,
+    "title": "Le cinéma",
+    "sourceTitle": "映画",
+    "sourceTitleLatin": "eiga",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "昨日 何 を しました か。",
+        "kinô nani o shimashita ka",
+        "Qu’avez-vous fait hier ?"
+      ],
+      [
+        "",
+        "友達 が 来ました。",
+        "tomodachi ga kimashita",
+        "Un ami est venu."
+      ],
+      [
+        "",
+        "一緒 に 映画 に 行きました。",
+        "issho ni eiga ni ikimashita",
+        "Nous sommes allés ensemble au cinéma."
+      ],
+      [
+        "",
+        "何 の 映画 を 見ました か。",
+        "nan no eiga o mimashita ka",
+        "Quel film avez-vous vu ?"
+      ],
+      [
+        "",
+        "アメリカ の 映画 を 見ました。",
+        "amerika no eiga o mimashita",
+        "Nous avons vu un film américain."
+      ],
+      [
+        "",
+        "チャップリン の「モダン タイムズ」を 見ました。",
+        "chappurin no modan taimuzu o mimashita",
+        "Nous avons vu Les Temps modernes de Chaplin."
+      ],
+      [
+        "",
+        "おもしろかった です か。",
+        "omoshirokatta desu ka",
+        "C’était intéressant ?"
+      ],
+      [
+        "",
+        "わかりません。",
+        "wakarimasen",
+        "Je ne sais pas."
+      ],
+      [
+        "",
+        "眼鏡 を 忘れました。",
+        "megane o wasuremashita",
+        "J’avais oublié mes lunettes."
+      ],
+      [
+        "",
+        "よく 見えません でした。",
+        "yoku miemasen deshita",
+        "Je ne voyais pas bien."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "La particule ni peut introduire la destination ou le but d’un déplacement."
+      },
+      {
+        "number": 2,
+        "text": "一緒に signifie ensemble."
+      },
+      {
+        "number": 3,
+        "text": "何 se lit nani ou nan selon le contexte."
+      },
+      {
+        "number": 4,
+        "text": "映画 désigne le cinéma ou un film."
+      },
+      {
+        "number": 5,
+        "text": "Les crochets japonais 「 」 servent de guillemets."
+      },
+      {
+        "number": 6,
+        "text": "見える exprime la possibilité de voir, contrairement à 見る, regarder."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "友達 と 一緒 に 買物 に 行きました。",
+        "solution": "Je suis allé faire des courses avec un ami.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "何 を 買いました か。",
+        "solution": "Qu’avez-vous acheté ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "映画 の 本 を 買いました。",
+        "solution": "J’ai acheté un livre sur le cinéma.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "眼鏡 を 買いました か。",
+        "solution": "Avez-vous acheté des lunettes ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "買いません でした。",
+        "solution": "Non.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Avez-vous vu un film de Chaplin ?",
+        "prompt": "chappurin … … o mimashita ka",
+        "solution": "no eiga",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Est-ce que vous avez bien vu ?",
+        "prompt": "… mie … ka",
+        "solution": "yoku — mashita",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Qu’est-ce que vous avez acheté comme livre ?",
+        "prompt": "… … hon o kaimashita ka",
+        "solution": "nan no",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Un ami est venu.",
+        "prompt": "tomodachi … … mashita",
+        "solution": "ga ki",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je n’y suis pas allé.",
+        "prompt": "iki … …",
+        "solution": "masen deshita",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
   }
 ];
