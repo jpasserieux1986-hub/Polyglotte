@@ -1,6 +1,6 @@
 // Dialogues complémentaires issus du PDF de méthode allemand.
 export const germanSupplementaryLessons = [
- {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",subtitle:"Payer l’addition et parler d’argent",dialogue:[
+ {id:'de-les-9',sourceLessonNumber:9,level:'A1',title:"Qui a de l’argent ?", sourceTitle:"Wer hat Geld?",sourceTitleRefs:[1],subtitle:"Payer l’addition et parler d’argent",dialogue:[
   ["","Bitte, wir möchten zahlen.","","S’il vous plaît, nous voudrions payer."],
   ["","Wie viel macht alles zusammen, bitte?","","Combien *(Comment beaucoup)* ça fait en tout *(tout ensemble)*, s’il vous plaît ?"],
   ["","Ja, also ein Bier, ein Kännchen Kaffee und zweimal Bratwurst mit Pommes,","","Oui, alors une bière, une petite cafetière [de] café et deux saucisses à griller *(deux-fois rôtie-saucisse)* avec frites,"],
@@ -8,7 +8,7 @@ export const germanSupplementaryLessons = [
   ["","Mist, ich habe kein Geld.","","Zut, je n’ai pas d’argent."],
   ["","Hast du Geld?","","As-tu [de l’]argent ?"],
   ["","Klar, ich bezahle, ich habe genug.","","Bien sûr *(clair)*, je paie, j’ai assez."]
- ],sourceNotes:[
+ ],sourceInlineRefs:[[],[["Wie viel",[2]]],[["zweimal",[3]]],[["Euro",[4]]],[["Mist",[5]],["Geld",[6]]],[],[]],sourceNotes:[
   {number:1,text:'Vous avez appris que la 3e personne du singulier se forme en ajoutant -t au radical : machen, faire, das macht, cela fait. Hat, il a, est une exception, car le -b de haben, avoir, disparaît. De même pour la 2e personne du singulier : du hast, tu as.'},
   {number:2,text:'Wie viel ?, combien ? (littéralement « comment beaucoup »), est suivi d’un verbe : Wie viel macht das, bitte ?, Combien cela fait-il, s’il vous plaît ?, soit immédiatement d’un nom (sans aucune préposition) : Wie viel Geld hat er ?, Combien d’argent a-t-il ?'},
   {number:3,text:'Einmal, une fois, zweimal, deux fois, dreimal, trois fois… Rien ne vous empêche de continuer vous-même : viermal, fünfmal… Les chiffres en bas de page vous aideront.'},
