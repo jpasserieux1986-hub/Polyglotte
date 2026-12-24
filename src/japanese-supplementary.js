@@ -984,5 +984,253 @@ export const japaneseSupplementaryLessons = [
     ],
     "subtitle": "Japonais · 5 · p. 17–24",
     "partial": true
+  },
+  {
+    "id": "ja-manuel-6",
+    "sourceLessonNumber": 6,
+    "title": "Tōkyō Sky Tree",
+    "sourceTitle": "東京 スカイ ツリー",
+    "sourceTitleLatin": "tôkyô sukai tsurî",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "東京 スカイ ツリー を 知って います か。",
+        "tôkyô sukai tsurî o shitte imasu ka",
+        "Connaissez-vous Tōkyō Sky Tree ?"
+      ],
+      [
+        "",
+        "はい、知って います。",
+        "hai, shitte imasu",
+        "Oui, je connais."
+      ],
+      [
+        "",
+        "ここ から どう 行きます か。",
+        "koko kara dô ikimasu ka",
+        "D’ici, comment y va-t-on ?"
+      ],
+      [
+        "",
+        "まず 船橋 駅 まで バス で 行きます。",
+        "mazu funabashi eki made basu de ikimasu",
+        "D’abord on va en bus à la gare de Funabashi."
+      ],
+      [
+        "",
+        "近い です。",
+        "chikai desu",
+        "C’est tout près."
+      ],
+      [
+        "",
+        "そこ から 押上 駅 まで 電車 で 行きます。",
+        "soko kara oshiage eki made densha de ikimasu",
+        "De là, on va en train jusqu’à la gare d’Oshiage."
+      ],
+      [
+        "",
+        "それから 押上 駅 から スカイ ツリー まで 歩きます。",
+        "sorekara oshiage eki kara sukai tsurî made arukimasu",
+        "Puis on marche de la gare d’Oshiage jusqu’à Sky Tree."
+      ],
+      [
+        "",
+        "スカイ ツリー に 水族館 が あります。",
+        "sukai tsurî ni suizokukan ga arimasu",
+        "Au Sky Tree, il y a un aquarium."
+      ],
+      [
+        "",
+        "おもしろい です。",
+        "omoshiroi desu",
+        "Il est intéressant."
+      ],
+      [
+        "",
+        "おみやげ の 店 も たくさん あります。",
+        "omiyage no mise mo takusan arimasu",
+        "Il y a aussi de nombreuses boutiques de souvenirs."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Les petits kana permettent de transcrire certains sons étrangers en katakana, notamment dans ツリー."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "デパート へ 行きます。",
+        "solution": "Je vais au grand magasin.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "着きました。",
+        "solution": "Je suis arrivé.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "入りました。",
+        "solution": "Je suis entré.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "駅 まで 歩きました。",
+        "solution": "J’ai marché jusqu’à la gare.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "あそこ に 店 が たくさん あります。",
+        "solution": "Là-bas, il y a beaucoup de magasins.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je vais à Funabashi.",
+        "prompt": "funabashi … ikimasu",
+        "solution": "e",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je suis allé à Funabashi.",
+        "prompt": "funabashi e iki …",
+        "solution": "mashita",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je suis allé de Funabashi à Oshiage.",
+        "prompt": "funabashi … oshiage … iki …",
+        "solution": "kara — made — mashita",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J’y vais en bus.",
+        "prompt": "basu … ikimasu",
+        "solution": "de",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Allons-y en bus !",
+        "prompt": "basu de iki …",
+        "solution": "mashô",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  {
+    "id": "ja-manuel-7",
+    "sourceLessonNumber": 7,
+    "title": "Révision 1",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "どこ へ 行きました か。",
+        "doko e ikimashita ka",
+        "Où êtes-vous allé ?"
+      ],
+      [
+        "",
+        "デパート へ 行きました。",
+        "depâto e ikimashita",
+        "Au grand magasin."
+      ],
+      [
+        "",
+        "カメラ を 買います か。",
+        "kamera o kaimasu ka",
+        "Vous achetez un appareil photo ?"
+      ],
+      [
+        "",
+        "高い です よ。買いません。",
+        "takai desu yo. kaimasen",
+        "C’est cher ! Je n’en achète pas."
+      ],
+      [
+        "",
+        "東京 スカイ ツリー の 中 に 店 が あります か。",
+        "tôkyô sukai tsurî no naka ni mise ga arimasu ka",
+        "Y a-t-il des magasins à Tōkyō Sky Tree ?"
+      ],
+      [
+        "",
+        "はい、たくさん あります。",
+        "hai, takusan arimasu",
+        "Oui, il y en a beaucoup."
+      ],
+      [
+        "",
+        "あした 何 を 見ます か。",
+        "ashita nani o mimasu ka",
+        "Qu’allez-vous voir demain ?"
+      ],
+      [
+        "",
+        "わかりません。",
+        "wakarimasen",
+        "Je ne sais pas."
+      ],
+      [
+        "",
+        "船橋 駅 まで 歩きます か。",
+        "funabashi eki made arukimasu ka",
+        "Vous marchez jusqu’à la gare de Funabashi ?"
+      ],
+      [
+        "",
+        "歩きません。電車 で 行きます。",
+        "arukimasen. densha de ikimasu",
+        "Non, j’y vais en train."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Formes verbales polies : -masu (affirmatif), -masen (négatif), -mashita (passé), -mashô (invitation)."
+      },
+      {
+        "number": 2,
+        "text": "Arimasu indique l’existence ou la présence d’objets inanimés."
+      },
+      {
+        "number": 3,
+        "text": "Le sujet est souvent omis lorsque le contexte permet de le comprendre."
+      },
+      {
+        "number": 4,
+        "text": "On répond à une question en reprenant le verbe affirmatif ou négatif."
+      },
+      {
+        "number": 5,
+        "text": "Particules : ka (question), ne (accord), yo (insistance), o (objet), ga (sujet), ni (lieu), e (direction), kara (origine), made (limite), de (moyen)."
+      },
+      {
+        "number": 6,
+        "text": "Écriture : voyelles longues, petit tsu et petits kana contractés."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ]
   }
 ];
