@@ -2331,5 +2331,148 @@ export const japaneseSupplementaryLessons = [
       75,
       76
     ]
+  },
+  {
+    "id": "ja-manuel-16",
+    "sourceLessonNumber": 16,
+    "title": "Le pique-nique",
+    "sourceTitle": "ピクニック",
+    "sourceTitleLatin": "pikunikku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "ピクニック に 行きましょう か。",
+        "pikunikku ni ikimashô ka",
+        "Si nous faisions un pique-nique ?"
+      ],
+      [
+        "",
+        "いい です ね。",
+        "ii desu ne",
+        "Oh oui, d'accord."
+      ],
+      [
+        "",
+        "田中 さん と 山本 さん を 誘いましょう。",
+        "tanaka san to yamamoto san o sasoimashô",
+        "Si nous invitions M. Tanaka et Mme Yamamoto ?"
+      ],
+      [
+        "",
+        "ああ、それ は いい 考え です ね。",
+        "aa sore wa ii kangae desu ne",
+        "Ah, c'est une bonne idée."
+      ],
+      [
+        "",
+        "どこ へ 行きましょう か。",
+        "doko e ikimashô ka",
+        "Où allons-nous ?"
+      ],
+      [
+        "",
+        "江ノ島 は いかが です か。",
+        "enoshima wa ikaga desu ka",
+        "Que diriez-vous d'Enoshima ?"
+      ],
+      [
+        "",
+        "何 を 持って 行きましょう か。",
+        "nani o motte ikimashô ka",
+        "Qu'est-ce que nous emportons ?"
+      ],
+      [
+        "",
+        "サンドイッチ に お寿司 に みかん に お菓子。",
+        "sandoitchi ni osushi ni mikan ni okashi",
+        "Des sandwichs, des sushis, des mandarines, des gâteaux."
+      ],
+      [
+        "",
+        "子供 の ため に ジュース も 持って 行きましょう。",
+        "kodomo no tame ni jûsu mo motte ikimashô",
+        "Nous emporterons aussi des jus de fruits pour les enfants."
+      ],
+      [
+        "",
+        "田中 さん と 山本 さん に すぐ 電話 を かけましょう。",
+        "tanaka san to yamamoto san ni sugu denwa o kakemashô",
+        "Je téléphone tout de suite à M. Tanaka et Mme Yamamoto."
+      ],
+      [
+        "",
+        "はい、お願い します。",
+        "hai onegai shimasu",
+        "Oui, s'il vous plaît."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "今日 は お天気 が いい です ね。",
+        "solution": "Il fait très beau aujourd'hui !",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "サンドイッチ を 持って 行きましょう。",
+        "solution": "Emportons des sandwichs.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "山本 さん の 友達 を 誘いましょう。",
+        "solution": "Invitons l'ami de M. Yamamoto.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "小林 さん の ため に 買いました。",
+        "solution": "Je l'ai acheté pour M. Kobayashi.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "すぐ 行きましょう。",
+        "solution": "Allons-y tout de suite.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "J'ai téléphoné à M. Yamada.",
+        "prompt": "yamada … … … … kakemashita",
+        "solution": "san ni denwa o",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Aujourd'hui c'est dimanche.",
+        "prompt": "kyô … … desu",
+        "solution": "wa nichiyôbi",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J'emporte des livres pour mon ami.",
+        "prompt": "tomodachi … … … hon o … ikimasu",
+        "solution": "no tame ni — motte",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je téléphone tout de suite.",
+        "prompt": "… denwa o …",
+        "solution": "sugu — kakemasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Oui s'il vous plaît.",
+        "prompt": "hai … …",
+        "solution": "onegai shimasu",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+    ]
   }
 ];
