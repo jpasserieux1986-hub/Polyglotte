@@ -756,5 +756,233 @@ export const japaneseSupplementaryLessons = [
     ],
     "subtitle": "Japonais · 4 · p. 13–18",
     "partial": true
+  },
+  {
+    "id": "ja-manuel-5",
+    "sourceLessonNumber": 5,
+    "title": "Les courses",
+    "sourceTitle": "買物",
+    "sourceTitleLatin": "kaimono",
+    "titleGloss": "achats",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "どこ へ 行きます か。",
+        "doko e ikimasu ka",
+        "Où allez-vous ?"
+      ],
+      [
+        "",
+        "デパート へ 行きます。",
+        "depâto e ikimasu",
+        "Je vais au grand magasin."
+      ],
+      [
+        "",
+        "一緒 に 行きます。",
+        "issho ni ikimasu",
+        "J’y vais avec vous."
+      ],
+      [
+        "",
+        "何 を 買います か。",
+        "nani o kaimasu ka",
+        "Qu’est-ce que vous achetez ?"
+      ],
+      [
+        "",
+        "靴下 を 買います。",
+        "kutsushita o kaimasu",
+        "J’achète des chaussettes."
+      ],
+      [
+        "",
+        "着きました。",
+        "tsukimashita",
+        "Nous y sommes !"
+      ],
+      [
+        "",
+        "入りましょう。",
+        "hairimashô",
+        "Entrons !"
+      ],
+      [
+        "",
+        "ここ に 靴下 が あります。",
+        "koko ni kutsushita ga arimasu",
+        "Ici il y a des chaussettes."
+      ],
+      [
+        "",
+        "でも 高い です ね。",
+        "demo takai desu ne",
+        "Mais c’est cher !"
+      ],
+      [
+        "",
+        "そう です ね。",
+        "sô desu ne",
+        "Oh alors !"
+      ],
+      [
+        "",
+        "やめます。",
+        "yamemasu",
+        "J’abandonne !"
+      ]
+    ],
+    "furigana": [
+      {
+        "行": "い"
+      },
+      {
+        "行": "い"
+      },
+      {
+        "一緒": "いっしょ",
+        "行": "い"
+      },
+      {
+        "何": "なに",
+        "買": "か"
+      },
+      {
+        "靴下": "くつした",
+        "買": "か"
+      },
+      {
+        "着": "つ"
+      },
+      {
+        "入": "はい"
+      },
+      {
+        "靴下": "くつした"
+      },
+      {
+        "高": "たか"
+      },
+      {},
+      {}
+    ],
+    "sourceInlineRefs": [
+      [],
+      [
+        [
+          "デパート",
+          [
+            1
+          ]
+        ]
+      ],
+      [
+        [
+          "一緒",
+          [
+            2
+          ]
+        ]
+      ],
+      [],
+      [],
+      [],
+      [
+        [
+          "入りましょう",
+          [
+            3
+          ]
+        ]
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Le signe ー en katakana indique une voyelle longue."
+      },
+      {
+        "number": 2,
+        "text": "Le petit ょ se combine avec le caractère précédent pour former un son contracté, comme dans しょ."
+      },
+      {
+        "number": 3,
+        "text": "Les lectures des kanji peuvent varier selon les mots et les composés."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "あそこ に 靴下 が あります。",
+        "solution": "Là-bas, il y a des chaussettes.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ここ に トランク が あります。",
+        "solution": "Ici, il y a des valises.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どこ へ 行きます か。",
+        "solution": "Où allez-vous ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "服 を 買います。",
+        "solution": "J’achète des vêtements.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どこ に あります か。",
+        "solution": "Où y en a-t-il ?",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Qu’est-ce que vous achetez ?",
+        "prompt": "nani … kaimasu ka",
+        "solution": "o",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Qu’est-ce que vous mangez ?",
+        "prompt": "… o tabemasu ka",
+        "solution": "nani",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Où allez-vous ?",
+        "prompt": "doko … ikimasu …",
+        "solution": "e — ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je vais là-bas.",
+        "prompt": "… e ikimasu",
+        "solution": "asoko",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C’est cher !",
+        "prompt": "takai desu …",
+        "solution": "ne",
+        "direction": "fr-ja"
+      }
+    ],
+    "leaves": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "subtitle": "Japonais · 5 · p. 17–24",
+    "partial": true
   }
 ];
