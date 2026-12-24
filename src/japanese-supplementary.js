@@ -331,5 +331,238 @@ export const japaneseSupplementaryLessons = [
     ],
     "subtitle": "Japonais · 2 · p. 5–8",
     "partial": false
+  },
+  {
+    "id": "ja-manuel-3",
+    "sourceLessonNumber": 3,
+    "title": "Le petit-déjeuner",
+    "sourceTitle": "朝食",
+    "sourceTitleLatin": "chôshoku [tchoochokou]",
+    "titleGloss": "petit-déjeuner",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "おはよう ございます。",
+        "ohayô gozaimasu [ohayoo gozaïmass’]",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "おはよう ございます。",
+        "ohayô gozaimasu [ohayoo gozaïmass’]",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "パン を 食べます か。",
+        "pan o tabemasu ka [pan.n’ o tabémass’ ka]",
+        "Voulez-vous du pain *(pain [objet] manger [question])* ?"
+      ],
+      [
+        "",
+        "食べます。",
+        "tabemasu [tabémass’]",
+        "Oui *(manger)*."
+      ],
+      [
+        "",
+        "コーヒー を 飲みます か。",
+        "kôhî o nomimasu ka [koohii o nomimass’ ka]",
+        "Voulez-vous du café *(café [objet] boire [question])* ?"
+      ],
+      [
+        "",
+        "飲みます。",
+        "nomimasu [nomimass’]",
+        "Oui *(boire)*."
+      ],
+      [
+        "",
+        "ビール を 飲みます か。",
+        "bîru o nomimasu ka [biilou o nomimass’ ka]",
+        "Voulez-vous de la bière *(bière [objet] boire [question])* ?"
+      ],
+      [
+        "",
+        "飲みません。",
+        "nomimasen [nomimassèn’]",
+        "Non *(ne-pas-boire)*."
+      ],
+      [
+        "",
+        "りんご を 食べます か。",
+        "ringo o tabemasu ka [lin’go o tabémass’ ka]",
+        "Voulez-vous une pomme *(pomme [objet] manger [question])* ?"
+      ],
+      [
+        "",
+        "食べません。",
+        "tabemasen [tabémassèn’]",
+        "Non *(ne-pas-manger)*."
+      ],
+      [
+        "",
+        "それでは 卵 を 食べます か。",
+        "soredewa tamago o tabemasu ka [solédéoua tamago o tabémass’ ka]",
+        "Alors, voulez-vous des œufs *(alors œuf [objet] manger [question])* ?"
+      ],
+      [
+        "",
+        "食べます。",
+        "tabemasu [tabémass’]",
+        "Oui *(manger)*."
+      ]
+    ],
+    "furigana": [
+      {},
+      {},
+      {
+        "食": "た"
+      },
+      {
+        "食": "た"
+      },
+      {
+        "飲": "の"
+      },
+      {
+        "飲": "の"
+      },
+      {
+        "飲": "の"
+      },
+      {
+        "飲": "の"
+      },
+      {
+        "食": "た"
+      },
+      {
+        "食": "た"
+      },
+      {
+        "卵": "たまご",
+        "食": "た"
+      },
+      {
+        "食": "た"
+      }
+    ],
+    "sourceInlineRefs": [
+      [
+        [
+          "おはよう",
+          [
+            1
+          ]
+        ],
+        [
+          "ございます",
+          [
+            2
+          ]
+        ]
+      ],
+      [],
+      [],
+      [],
+      [
+        [
+          "コーヒー",
+          [
+            3
+          ]
+        ]
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "En hiragana, よう se prononce yô, avec un o long : よ (yo) + う (u). Voir la leçon 2, note 4."
+      },
+      {
+        "number": 2,
+        "text": "おはよう ございます est une salutation matinale employée lors de la première rencontre de la journée."
+      },
+      {
+        "number": 3,
+        "text": "En katakana, le signe ー indique une voyelle longue : コー (kô), ヒー (hî), ビー (bî). Voir la phrase 7."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "コーヒー を 飲みます か。",
+        "solution": "Voulez-vous du café ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "飲みます。",
+        "solution": "Oui.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "コーヒー を 飲みます。",
+        "solution": "Je bois du café.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ビール を 飲みます か。",
+        "solution": "Buvez-vous de la bière ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "飲みません。",
+        "solution": "Non.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je mange des œufs.",
+        "prompt": "tamago … tabemasu",
+        "solution": "o",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Voulez-vous du pain ?",
+        "prompt": "pan o tabemasu …",
+        "solution": "ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Oui.",
+        "prompt": "tabe …",
+        "solution": "masu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Buvez-vous du café ?",
+        "prompt": "kôhî o nomi … ka",
+        "solution": "masu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Non.",
+        "prompt": "nomi …",
+        "solution": "masen",
+        "direction": "fr-ja"
+      }
+    ],
+    "leaves": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "subtitle": "Japonais · 3 · p. 9–14",
+    "partial": false
   }
 ];
