@@ -2474,5 +2474,130 @@ export const japaneseSupplementaryLessons = [
       83,
       84
     ]
+  },
+  {
+    "id": "ja-manuel-17",
+    "sourceLessonNumber": 17,
+    "title": "Le marché aux puces",
+    "sourceTitle": "のみの市",
+    "sourceTitleLatin": "nomi no ichi",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "その 箱 の 右 の 茶碗 は いくら です か。",
+        "sono hako no migi no chawan wa ikura desu ka",
+        "La tasse, là, à droite de cette boîte, combien vaut-elle ?"
+      ],
+      [
+        "",
+        "これ です か。",
+        "kore desu ka",
+        "Celle-ci ?"
+      ],
+      [
+        "",
+        "いいえ、その 左 の 茶碗 です。",
+        "iie, sono hidari no chawan desu",
+        "Non, la tasse à gauche."
+      ],
+      [
+        "",
+        "ええと… これ は 三 万 円 です。",
+        "eeto kore wa san man en desu",
+        "Euh… c'est 30 000 yens."
+      ],
+      [
+        "",
+        "三 万 円 です か。高い です ね。",
+        "san man en desu ka. takai desu ne",
+        "30 000 yens ? C'est cher !"
+      ],
+      [
+        "",
+        "あ、ごめん なさい。三 千 円 です。",
+        "a, gomen nasai. san zen en desu",
+        "Oh, pardon. C'est 3 000 yens."
+      ],
+      [
+        "",
+        "ちょっと 見せて ください。",
+        "chotto misete kudasai",
+        "Montrez-la-moi un peu."
+      ],
+      [
+        "",
+        "はい、どうぞ。",
+        "hai, dôzo",
+        "Oui, tenez."
+      ],
+      [
+        "",
+        "古い もの です か。",
+        "furui mono desu ka",
+        "C'est un objet ancien ?"
+      ],
+      [
+        "",
+        "そう です よ。江戸 時代 の もの です。",
+        "sô desu yo. edo jidai no mono desu",
+        "Oh oui. C'est un objet de l'époque d'Edo."
+      ],
+      [
+        "",
+        "では これ を 下さい。はい、三 千 円。",
+        "dewa kore o kudasai. hai, san zen en",
+        "Alors, je la prends. Voici 3 000 yens."
+      ],
+      [
+        "",
+        "どうも ありがとう ございます。",
+        "dômo arigatô gozaimasu",
+        "Merci beaucoup."
+      ],
+      [
+        "",
+        "あれ、茶碗 の 裏 に「Made in Hong-Kong」と 書いて ある。やられた。",
+        "are, chawan no ura ni made in Hong-Kong to kaite aru. yarareta",
+        "Tiens ! Sous la tasse, il y a écrit « Made in Hong-Kong ». Je me suis fait avoir."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "この 魚 は 高い です ね。",
+        "solution": "Ce poisson est bien cher !",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ちょっと 待って ください。",
+        "solution": "Attendez un instant, s'il vous plaît.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "喫茶店 は すぐ 左 に あります。",
+        "solution": "Le café est tout de suite à gauche.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "右 の 本 を 見せて ください。",
+        "solution": "Montrez-moi le livre de droite.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "寿司屋 は デパート の 裏 に あります。",
+        "solution": "Le restaurant de sushis se trouve derrière le grand magasin.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ]
   }
 ];
