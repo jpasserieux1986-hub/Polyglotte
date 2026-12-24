@@ -2126,5 +2126,99 @@ export const japaneseSupplementaryLessons = [
       67,
       68
     ]
+  },
+  {
+    "id": "ja-manuel-14",
+    "sourceLessonNumber": 14,
+    "title": "Révision 2",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "昨日 の 朝 八 時 に 起きました。",
+        "kinô no asa hachi ji ni okimashita",
+        "Hier matin je me suis levé à huit heures."
+      ],
+      [
+        "",
+        "夜 何 時 から 何 時 まで テレビ を 見ます か。",
+        "yoru nan ji kara nan ji made terebi o mimasu ka",
+        "Le soir, de quelle heure à quelle heure regardez-vous la télévision ?"
+      ],
+      [
+        "",
+        "デパート で 働いて います。",
+        "depâto de hataraite imasu",
+        "Je travaille dans un grand magasin."
+      ],
+      [
+        "",
+        "アメリカ 人 の 友達 も デパート で 働いて います。",
+        "amerika jin no tomodachi mo depâto de hataraite imasu",
+        "Mon ami américain aussi travaille dans un grand magasin."
+      ],
+      [
+        "",
+        "バス で 来ません でした。",
+        "basu de kimasen deshita",
+        "Je ne suis pas venu en bus."
+      ],
+      [
+        "",
+        "電話 が できません でした。",
+        "denwa ga dekimasen deshita",
+        "Je n'ai pas pu téléphoner."
+      ],
+      [
+        "",
+        "駅 の 前 で 二 時間 待ちました。",
+        "eki no mae de ni jikan machimashita",
+        "J'ai attendu deux heures devant la gare."
+      ],
+      [
+        "",
+        "私 は コーヒー と お菓子 に します。",
+        "watashi wa kôhî to okashi ni shimasu",
+        "Pour moi, ce sera un café et des gâteaux."
+      ],
+      [
+        "",
+        "お箸 で 食べません。フォーク を 下さい。",
+        "ohashi de tabemasen. fôku o kudasai",
+        "Je ne mange pas avec des baguettes. Donnez-moi une fourchette, s'il vous plaît."
+      ],
+      [
+        "",
+        "今日 の 午後 買物 に 行きましょう。",
+        "kyô no gogo kaimono ni ikimashô",
+        "Allons faire des courses cet après-midi."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Orthographe des hiragana et katakana : syllabes complexes, consonnes sourdes et sonores."
+      },
+      {
+        "number": 2,
+        "text": "Particules enclitiques で et に."
+      },
+      {
+        "number": 3,
+        "text": "Expression そうですか."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ]
   }
 ];
