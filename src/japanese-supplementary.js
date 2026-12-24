@@ -1394,5 +1394,166 @@ export const japaneseSupplementaryLessons = [
       39,
       40
     ]
+  },
+  {
+    "id": "ja-manuel-9",
+    "sourceLessonNumber": 9,
+    "title": "Au restaurant chinois",
+    "sourceTitle": "中華料理",
+    "sourceTitleLatin": "chûka ryôri",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "今晩 中華 料理 を 食べましょう か。",
+        "konban chûka ryôri o tabemashô ka",
+        "On va au restaurant chinois ce soir ?"
+      ],
+      [
+        "",
+        "ああ、いい です ね。",
+        "aa, ii desu ne",
+        "Ah ! Quelle bonne idée !"
+      ],
+      [
+        "",
+        "中華 料理 が 大好き です。",
+        "chûka ryôri ga daisuki desu",
+        "J'adore la cuisine chinoise."
+      ],
+      [
+        "",
+        "私 も。",
+        "watakushi mo",
+        "Moi aussi."
+      ],
+      [
+        "",
+        "スープ と 肉 と 魚 を とりましょう。",
+        "sûpu to niku to sakana o torimashô",
+        "Nous prendrons du potage, de la viande et du poisson."
+      ],
+      [
+        "",
+        "そう です ね。",
+        "sô desu ne",
+        "Oui."
+      ],
+      [
+        "",
+        "お箸 で 食べます か。",
+        "ohashi de tabemasu ka",
+        "Vous mangez avec des baguettes ?"
+      ],
+      [
+        "",
+        "いいえ、フォーク で 食べます。",
+        "iie, fôku de tabemasu",
+        "Non, je mange avec une fourchette."
+      ],
+      [
+        "",
+        "おねがい します。フォーク を 下さい。",
+        "onegai shimasu. fôku o kudasai",
+        "S'il vous plaît ! Une fourchette."
+      ],
+      [
+        "",
+        "はい、どうぞ。",
+        "hai, dôzo",
+        "Oui, voici."
+      ],
+      [
+        "",
+        "ありがとう。",
+        "arigatô",
+        "Merci."
+      ],
+      [
+        "",
+        "おいしい です か。",
+        "oishii desu ka",
+        "Est-ce que c'est bon ?"
+      ],
+      [
+        "",
+        "とても おいしい です。",
+        "totemo oishii desu",
+        "C'est délicieux."
+      ],
+      [
+        "",
+        "また 来ましょう。",
+        "mata kimashô",
+        "Nous reviendrons."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "テレビ が 大好き です。",
+        "solution": "J'adore la télé.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "とても 暑い です ね。",
+        "solution": "Il fait très chaud !",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "昨日 スープ と 魚 を 食べました。",
+        "solution": "Hier j'ai mangé du potage et du poisson.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "フォーク で 食べません。",
+        "solution": "Je ne mange pas avec une fourchette.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "お箸 を 下さい。",
+        "solution": "Des baguettes, s'il vous plaît.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "J'adore la viande.",
+        "prompt": "niku … daisuki desu",
+        "solution": "ga",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "On mange le poisson avec une fourchette.",
+        "prompt": "sakana … fôku … tabe …",
+        "solution": "o — de — masu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est très bon.",
+        "prompt": "… oishii desu",
+        "solution": "totemo",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Du pain, s'il vous plaît.",
+        "prompt": "pan o …",
+        "solution": "kudasai",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Demain, je vais au restaurant chinois. — Bonne idée !",
+        "prompt": "ashita chûka ryôri … … — … desu …",
+        "solution": "ni ikimasu — ii — ne",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
   }
 ];
