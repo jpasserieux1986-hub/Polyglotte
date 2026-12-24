@@ -1555,5 +1555,142 @@ export const japaneseSupplementaryLessons = [
       45,
       46
     ]
+  },
+  {
+    "id": "ja-manuel-10",
+    "sourceLessonNumber": 10,
+    "title": "La télévision",
+    "sourceTitle": "テレビ",
+    "sourceTitleLatin": "terebi",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "お相撲 を 見ました か。",
+        "osumô o mimashita ka",
+        "Avez-vous vu du sumô ?"
+      ],
+      [
+        "",
+        "はい、テレビ で 見ました。",
+        "hai, terebi de mimashita",
+        "Oui, j'en ai vu à la télévision."
+      ],
+      [
+        "",
+        "また お相撲 の シーズン です ね。",
+        "mata osumô no shîzun desu ne",
+        "C'est de nouveau la saison du sumô."
+      ],
+      [
+        "",
+        "そう です ね。",
+        "sô desu ne",
+        "C'est vrai."
+      ],
+      [
+        "",
+        "よく テレビ を 見ます か。",
+        "yoku terebi o mimasu ka",
+        "Vous regardez souvent la télévision ?"
+      ],
+      [
+        "",
+        "時々 見ます。",
+        "tokidoki mimasu",
+        "Quelquefois."
+      ],
+      [
+        "",
+        "テレビ で 何 を 見ます か。",
+        "terebi de nani o mimasu ka",
+        "Qu'est-ce que vous regardez à la télévision ?"
+      ],
+      [
+        "",
+        "ニュース と ドラマ を 見ます。",
+        "nyûsu to dorama o mimasu",
+        "Je regarde les informations et les séries télévisées."
+      ],
+      [
+        "",
+        "どちら が 好き です か。",
+        "dochira ga suki desu ka",
+        "Qu'est-ce que vous préférez ?"
+      ],
+      [
+        "",
+        "どちら も 好き です。",
+        "dochira mo suki desu",
+        "J'aime les deux."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "どちら が 高い です か。",
+        "solution": "Lequel des deux est le plus cher ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "よく テレビ を 見ます。",
+        "solution": "Je regarde souvent la télévision.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "テレビ で 映画 を 見ました。",
+        "solution": "J'ai vu un film à la télévision.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "テレビ が 大好き です。",
+        "solution": "J'adore la télévision.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "テレビ の ニュース が 好き です。",
+        "solution": "J'aime les informations télévisées.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Regardez-vous souvent le sumô ?",
+        "prompt": "osumô … … … ka",
+        "solution": "o yoku mimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je regarde les informations et les films.",
+        "prompt": "… … eiga o mimasu",
+        "solution": "nyûsu to",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Lequel des deux est le plus petit ?",
+        "prompt": "… … chiisai desu ka",
+        "solution": "dochira ga",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je l'ai vu à la télévision.",
+        "prompt": "… … mimashita",
+        "solution": "terebi de",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Ah bon !",
+        "prompt": "… desu ka",
+        "solution": "sô",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ]
   }
 ];
