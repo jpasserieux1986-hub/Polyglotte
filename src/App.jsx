@@ -63,6 +63,7 @@ function TurkishReview(){
  <button aria-pressed={zoom} onClick={()=>setZoom(!zoom)}>{zoom?'Ajuster à la largeur':'Agrandir le texte'}</button>
  <div style={{overflowX:'auto',maxWidth:'100%'}}>{pages.map((src,i)=><img key={i} src={src} style={{display:'block',width:zoom?'1120px':'100%',maxWidth:'none',margin:'12px auto'}} alt={'Révisions 1 · '+['Ordre des mots, article, genre et nombre','Pluriel et cas','Pronoms personnels et verbe','Interrogation et harmonie vocalique','Démonstratifs et nombres'][i]}/>)}</div></>}</section>
 }
+import { swahiliSupplementaryLessons } from './swahili-supplementary';
 import { wolofSupplementaryLessons } from './wolof-supplementary';
 import { hebrewA1Lessons } from './hebrew-a1';
 import { hebrewA2Lessons } from './hebrew-a2';
@@ -92,7 +93,7 @@ const languages = [...baseLanguages, {id:'turkish',name:'Turc',levels:['A0'],nat
 const allSupplementaryLessons = [...supplementaryLessons, ...dutchSupplementaryLessons, ...germanSupplementaryLessons, ...greekSupplementaryLessons, ...portugueseSupplementaryLessons, ...armenianSupplementaryLessons, ...turkishSupplementaryLessons,...russianSupplementaryLessons];
 import {prepareReview} from './reviews.js';
 import {PortugueseBook,BookReader,includeBooks} from './BookReader.jsx';
-const getRawSupplementaryLessons = (languageId) => languageId === 'albanian' ? albanianMethodLessons : languageId === 'amharic' ? amharicLessons : languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : languageId === 'russian' ? russianSupplementaryLessons : [];
+const getRawSupplementaryLessons = (languageId) => languageId === 'albanian' ? albanianMethodLessons : languageId === 'amharic' ? amharicLessons : languageId === 'darija' ? supplementaryLessons : languageId === 'dutch' ? dutchSupplementaryLessons : languageId === 'swahili' ? swahiliSupplementaryLessons : languageId === 'wolof' ? wolofSupplementaryLessons : languageId === 'german' ? germanSupplementaryLessons : languageId === 'greek' ? greekSupplementaryLessons : languageId === 'portuguese' ? portugueseSupplementaryLessons : languageId === 'armenian' ? armenianSupplementaryLessons : languageId === 'turkish' ? turkishSupplementaryLessons : languageId === 'russian' ? russianSupplementaryLessons : [];
 const getSupplementaryLessons = (languageId) => {
  const result=[];
  for(const item of includeBooks(languageId,getRawSupplementaryLessons(languageId))){
