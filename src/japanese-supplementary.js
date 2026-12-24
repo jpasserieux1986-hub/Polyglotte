@@ -1692,5 +1692,141 @@ export const japaneseSupplementaryLessons = [
       51,
       52
     ]
+  },
+  {
+    "id": "ja-manuel-11",
+    "sourceLessonNumber": 11,
+    "title": "Le matin",
+    "sourceTitle": "朝",
+    "sourceTitleLatin": "asa",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "朝 何 時 に 起きます か。",
+        "asa nan ji ni okimasu ka",
+        "Vous vous levez à quelle heure le matin ?"
+      ],
+      [
+        "",
+        "十一 時 に 起きます。",
+        "jû ichi ji ni okimasu",
+        "Je me lève à onze heures."
+      ],
+      [
+        "",
+        "遅い です ね。",
+        "osoi desu ne",
+        "C'est tard !"
+      ],
+      [
+        "",
+        "夜 何 時 に 寝ます か。",
+        "yoru nan ji ni nemasu ka",
+        "Le soir, vous vous couchez à quelle heure ?"
+      ],
+      [
+        "",
+        "夜中 の 三 時 に 寝ます。",
+        "yonaka no san ji ni nemasu",
+        "Je me couche à trois heures du matin."
+      ],
+      [
+        "",
+        "でも 今日 は 十 時 に 起きました。",
+        "demo kyô wa jû ji ni okimashita",
+        "Mais aujourd'hui je me suis levé à dix heures."
+      ],
+      [
+        "",
+        "それでも 遅い です ね。",
+        "soredemo osoi desu ne",
+        "C'est tout de même tard."
+      ],
+      [
+        "",
+        "午後 から 夜中 まで バー で 働いて います。",
+        "gogo kara yonaka made bâ de hataraite imasu",
+        "Je travaille dans un bar à partir de l'après-midi jusqu'à une heure tardive."
+      ],
+      [
+        "",
+        "それなら わかります。",
+        "sorenara wakarimasu",
+        "Dans ce cas, je comprends."
+      ],
+      [
+        "",
+        "大変 です ね。",
+        "taihen desu ne",
+        "C'est terrible !"
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "夜 早く 寝ます。",
+        "solution": "Le soir je me couche de bonne heure.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "昨日 早く 起きません でした。",
+        "solution": "Hier je ne me suis pas levé tôt.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "八 時 に 起きます。",
+        "solution": "Je me lève à huit heures.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どこ で 働いて います か。",
+        "solution": "Où travaillez-vous ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "何 時 に 買物 に 行きます か。",
+        "solution": "À quelle heure allez-vous faire des courses ?",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je travaille dans un magasin.",
+        "prompt": "mise … hataraite imasu",
+        "solution": "de",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "À quelle heure vous levez-vous ?",
+        "prompt": "… … … okimasu ka",
+        "solution": "nan ji ni",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Vous couchez-vous de bonne heure ?",
+        "prompt": "… nemasu ka",
+        "solution": "hayaku",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Mon ami vient à une heure.",
+        "prompt": "tomodachi ga … … … kimasu",
+        "solution": "ichi ji ni",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Qu'est-ce que vous faites le soir ?",
+        "prompt": "… … … shimasu ka",
+        "solution": "yoru nani o",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      52,
+      53,
+      54,
+      55,
+      56
+    ]
   }
 ];
