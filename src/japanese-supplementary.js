@@ -2220,5 +2220,116 @@ export const japaneseSupplementaryLessons = [
       71,
       72
     ]
+  },
+  {
+    "id": "ja-manuel-15",
+    "sourceLessonNumber": 15,
+    "title": "Présentation",
+    "sourceTitle": "紹介",
+    "sourceTitleLatin": "shôkai",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "小林 道子 と 申します。",
+        "kobayashi michiko to môshimasu",
+        "Je m'appelle Kobayashi Michiko."
+      ],
+      [
+        "",
+        "東京 に 住んで います。",
+        "tôkyô ni sunde imasu",
+        "J'habite à Tokyo."
+      ],
+      [
+        "",
+        "三 年 前 に 結婚 しました。",
+        "san nen mae ni kekkon shimashita",
+        "Je me suis mariée il y a trois ans."
+      ],
+      [
+        "",
+        "子供 が 二人 います。",
+        "kodomo ga futari imasu",
+        "J'ai deux enfants."
+      ],
+      [
+        "",
+        "女 の 子 と 男 の 子 です。",
+        "onna no ko to otoko no ko desu",
+        "Une fille et un garçon."
+      ],
+      [
+        "",
+        "お嬢さん は いくつ です か。",
+        "ojôsan wa ikutsu desu ka",
+        "Quel âge a votre fille ?"
+      ],
+      [
+        "",
+        "今 十五 歳 です。",
+        "ima jû go sai desu",
+        "Elle a maintenant quinze ans."
+      ],
+      [
+        "",
+        "え？",
+        "e",
+        "Hein ?"
+      ],
+      [
+        "",
+        "はい、実 は 三 年 前 に 再婚 しました。",
+        "hai, jitsu wa san nen mae ni saikon shimashita",
+        "Oui. En réalité, il y a trois ans, je me suis remariée."
+      ],
+      [
+        "",
+        "お坊ちゃん は いくつ です か。",
+        "obôchan wa ikutsu desu ka",
+        "Et votre petit garçon, il a quel âge ?"
+      ],
+      [
+        "",
+        "まだ 一 歳 です。",
+        "mada issai desu",
+        "Il n'a encore qu'un an."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "女 の 子 が います。",
+        "solution": "Il a une fille.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "いくつ です か。",
+        "solution": "Elle a quel âge ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "六 歳 です。",
+        "solution": "Six ans.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "今 どこ に 住んで います か。",
+        "solution": "Où habitez-vous maintenant ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "三 年 前 に この カメラ を 買いました。",
+        "solution": "Il y a trois ans j'ai acheté cet appareil photo.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      73,
+      74,
+      75,
+      76
+    ]
   }
 ];
