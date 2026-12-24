@@ -1828,5 +1828,166 @@ export const japaneseSupplementaryLessons = [
       55,
       56
     ]
+  },
+  {
+    "id": "ja-manuel-12",
+    "sourceLessonNumber": 12,
+    "title": "Au café",
+    "sourceTitle": "喫茶店",
+    "sourceTitleLatin": "kissaten",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "こんにちは。",
+        "konnichiwa",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "こんにちは。",
+        "konnichiwa",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "あそこ の 喫茶店 へ 行きましょう。",
+        "asoko no kissaten e ikimashô",
+        "Allons dans ce café."
+      ],
+      [
+        "",
+        "いらっしゃいませ。",
+        "irasshaimase",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "山田 さん は 何 に します か。",
+        "yamada san wa nani ni shimasu ka",
+        "Qu'est-ce que vous prenez ?"
+      ],
+      [
+        "",
+        "私 は コーヒー。",
+        "watashi wa kôhî",
+        "Pour moi, ce sera un café."
+      ],
+      [
+        "",
+        "じゃあ、コーヒー と ビール を 下さい。",
+        "jâ, kôhî to bîru o kudasai",
+        "Bien, un café et une bière, s'il vous plaît."
+      ],
+      [
+        "",
+        "お菓子 を 食べましょう か。",
+        "okashi o tabemashô ka",
+        "On prend des gâteaux ?"
+      ],
+      [
+        "",
+        "いいえ、けっこう です。",
+        "iie, kekkô desu",
+        "Non, pas pour moi, merci."
+      ],
+      [
+        "",
+        "本当 です か。",
+        "hontô desu ka",
+        "Vraiment ?"
+      ],
+      [
+        "",
+        "ええ、本当 に けっこう です。今 ダイエット を して います。",
+        "ee, hontô ni kekkô desu. ima daietto o shite imasu",
+        "Oui, vraiment. En ce moment je suis au régime."
+      ],
+      [
+        "",
+        "ああ、そう です か。いつ から？",
+        "aa, sô desu ka. itsu kara",
+        "Ah bon ! Depuis quand ?"
+      ],
+      [
+        "",
+        "昨日 から。",
+        "kinô kara",
+        "Depuis hier."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "お菓子 も 食べます。",
+        "solution": "Je prendrai aussi des gâteaux.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "コーヒー が 好き です か。大好き です。",
+        "solution": "Aimez-vous le café ? J'adore ça.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "あそこ の 店 で カメラ を 買いました。",
+        "solution": "J'ai acheté un appareil photo dans ce magasin là-bas.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "いつ から 働いて います か。わかりません。",
+        "solution": "Depuis quand travaillez-vous ? Je ne sais pas.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "テレビ を 見ません か。",
+        "solution": "Ne regardez-vous pas la télévision ?",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Bonjour !",
+        "prompt": "…",
+        "solution": "konnichiwa",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Achèterons-nous aussi des pommes ?",
+        "prompt": "ringo … kai … ka",
+        "solution": "mo — mashô",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je vais à ce magasin là-bas.",
+        "prompt": "… … mise e ikimasu",
+        "solution": "asoko no",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Jusqu'à quand faites-vous votre régime ?",
+        "prompt": "… made daietto o shimasu ka",
+        "solution": "itsu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Quand est-il venu ?",
+        "prompt": "… ki … ka",
+        "solution": "itsu — mashita",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Aimez-vous le cinéma ?",
+        "prompt": "eiga … … … ka",
+        "solution": "ga suki desu",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ]
   }
 ];
