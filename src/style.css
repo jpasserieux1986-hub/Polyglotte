@@ -686,7 +686,7 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .dialogue-line.dialogue-line-bilingual .original-line:lang(he){font-size:20px!important;line-height:1.75}
 .dialogue-line.dialogue-line-bilingual .transliteration{font-size:12px!important;font-style:italic;line-height:1.55}
 
-.compact-source-grammar{margin-top:12px;gap:4px;font-size:10px;line-height:1.35}.compact-source-grammar .grammar-point{padding:3px 0;gap:6px;margin:0}.compact-source-grammar .grammar-point :is(h4,p,div,em){font-size:10px;line-height:1.35;margin:0}.language-resource-inline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}.language-resource-inline:empty{display:none}
+.compact-source-grammar{margin-top:12px;gap:4px;font-size:11px;line-height:1.35}.compact-source-grammar .grammar-point{padding:3px 0;gap:6px;margin:0}.compact-source-grammar .grammar-point :is(h4,p,div,em){font-size:11px;line-height:1.35;margin:0}.language-resource-inline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}.language-resource-inline:empty{display:none}
 
 /* Latin-script dialogue: distinguish original from French */
 .dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)) {font-weight:600!important}
