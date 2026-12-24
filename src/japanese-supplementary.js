@@ -2599,5 +2599,168 @@ export const japaneseSupplementaryLessons = [
       89,
       90
     ]
+  },
+  {
+    "id": "ja-manuel-18",
+    "sourceLessonNumber": 18,
+    "title": "À la librairie",
+    "sourceTitle": "本屋",
+    "sourceTitleLatin": "hon'ya",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "いらっしゃいませ。",
+        "irasshaimase",
+        "Bonjour !"
+      ],
+      [
+        "",
+        "トルストイ の「戦争 と 平和」は あります か。",
+        "torusutoi no sensô to heiwa wa arimasu ka",
+        "Avez-vous Guerre et Paix de Tolstoï ?"
+      ],
+      [
+        "",
+        "「戦争 と 平和」です か。",
+        "sensô to heiwa desu ka",
+        "Guerre et Paix ?"
+      ],
+      [
+        "",
+        "はい、あります。",
+        "hai, arimasu",
+        "Oui, je l'ai."
+      ],
+      [
+        "",
+        "しょうしょう お 待ち ください。",
+        "shôshô omachi kudasai",
+        "Attendez un instant."
+      ],
+      [
+        "",
+        "それから 料理 の 本 を 見せて ください。",
+        "sorekara ryôri no hon o misete kudasai",
+        "Et puis, montrez-moi un livre de cuisine."
+      ],
+      [
+        "",
+        "日本 料理 です か、フランス 料理 です か、中華 料理 です か。",
+        "nihon ryôri desu ka, furansu ryôri desu ka, chûka ryôri desu ka",
+        "De cuisine japonaise, française ou chinoise ?"
+      ],
+      [
+        "",
+        "実 は 今 家内 が 留守 です。",
+        "jitsu wa ima kanai ga rusu desu",
+        "C'est qu'en fait ma femme est absente."
+      ],
+      [
+        "",
+        "自分 で 料理 を しなければ なりません。",
+        "jibun de ryôri o shinakereba narimasen",
+        "Je dois faire la cuisine moi-même."
+      ],
+      [
+        "",
+        "それでは この 本 を おすすめ します。",
+        "soredewa kono hon o osusume shimasu",
+        "Dans ce cas, je vous conseille ce livre."
+      ],
+      [
+        "",
+        "実 は 私 も これ で 作ります。",
+        "jitsu wa watakushi mo kore de tsukurimasu",
+        "En fait, moi aussi j'utilise ce livre."
+      ],
+      [
+        "",
+        "簡単 に できます。",
+        "kantan ni dekimasu",
+        "On y arrive facilement."
+      ],
+      [
+        "",
+        "それでは これ に します。",
+        "soredewa kore ni shimasu",
+        "Alors je le prends."
+      ],
+      [
+        "",
+        "毎度 ありがとう ございます。",
+        "maido arigatô gozaimasu",
+        "Merci beaucoup."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "留守 です。",
+        "solution": "Il est absent.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "今 山田 さん は 留守 です。",
+        "solution": "En ce moment M. Yamada est absent.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "これ は 魚 です か、肉 です か。",
+        "solution": "C'est du poisson ou de la viande ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "お菓子 を 自分 で 作ります。",
+        "solution": "Je fais moi-même mes gâteaux.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "映画 の 本 を 見せて ください。",
+        "solution": "Montrez-moi un livre sur le cinéma.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "C'est un garçon ou une fille ?",
+        "prompt": "otoko no ko … …, onna no ko … …",
+        "solution": "desu ka — desu ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je prendrai ce livre-ci.",
+        "prompt": "… hon … …",
+        "solution": "kono — ni shimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Moi aussi, ma femme est absente.",
+        "prompt": "watakushi … … ga rusu desu",
+        "solution": "mo — kanai",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Avez-vous Guerre et Paix ?",
+        "prompt": "sensô to heiwa … … ka",
+        "solution": "wa arimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est Guerre et Paix ?",
+        "prompt": "sensô to heiwa … ka",
+        "solution": "desu",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
   }
 ];
