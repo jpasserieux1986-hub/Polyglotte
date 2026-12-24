@@ -1,0 +1,1998 @@
+export const bulgarianSupplementaryLessons = [
+  {
+    "id": "bg-manuel-1",
+    "sourceLessonNumber": 1,
+    "title": "Среща — Rencontre",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добър ден. (1)",
+        "Dobœr dèn.",
+        "Bonjour *(Bon jour)*."
+      ],
+      [
+        "2",
+        "Добър ден.",
+        "Dobœr dèn.",
+        "Bonjour *(Bon jour)*."
+      ],
+      [
+        "3",
+        "Как сте? (2)",
+        "Kak sté?",
+        "Comment allez-vous *(Comment êtes)* ?"
+      ],
+      [
+        "4",
+        "Добре съм. Благодаря. А Вие? (3)",
+        "Dòbrè sœm. Blagodarièu. A vié?",
+        "Je vais bien *(Bien suis)*. Merci *(Remercie)*. Et vous ?"
+      ],
+      [
+        "5",
+        "И аз съм добре. (4)",
+        "I as sœm dòbrè.",
+        "Moi aussi, ça va bien *(et je suis bien)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Добър ден est la salutation employée pendant la journée."
+      },
+      {
+        "number": 2,
+        "text": "Как сте? signifie littéralement « Comment êtes ? ». Le pronom sujet est souvent omis ; Вие peut être ajouté."
+      },
+      {
+        "number": 3,
+        "text": "Les formes non accentuées du verbe être au présent ne commencent pas la phrase. Благодаря est une formule de remerciement ; мерси est courant. Вие prend une majuscule dans le vouvoiement de politesse. А introduit un contraste."
+      },
+      {
+        "number": 4,
+        "text": "Аз signifie je ou moi ; и signifie et ou aussi. On peut dire добре съм ou аз съм добре."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Как сте?",
+        "solution": "Comment allez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Благодаря, добре съм.",
+        "solution": "Je vais bien, merci.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "А Вие, как сте?",
+        "solution": "Et vous, comment allez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "И аз съм добре.",
+        "solution": "Moi aussi, je vais bien.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Bonjour !",
+        "prompt": "Д–б–р д–н!",
+        "solution": "Добър ден!",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Comment allez-vous ?",
+        "prompt": "К–к ст–?",
+        "solution": "Как сте?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Bien.",
+        "prompt": "До–ре с–м.",
+        "solution": "Добре съм.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Merci.",
+        "prompt": "Бл–го–ар–.",
+        "solution": "Благодаря.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      }
+    ],
+    "writingPractice": [
+      "ден",
+      "добре",
+      "съм",
+      "аз",
+      "среща"
+    ],
+    "sourcePrintedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-2",
+    "sourceLessonNumber": 2,
+    "title": "Аз съм от София — Je suis de Sofia",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Откъде сте? (1)",
+        "Otkœdé sté?",
+        "D’où êtes[-vous] ?"
+      ],
+      [
+        "2",
+        "От София. А Вие?",
+        "Ot Sofia. A vié?",
+        "De Sofia. Et vous ?"
+      ],
+      [
+        "3",
+        "Аз съм от Варна.",
+        "As sœm ot Varna.",
+        "Moi, [je] suis de Varna."
+      ],
+      [
+        "4",
+        "Как се казвате? (2)",
+        "Kak sé kazvaté?",
+        "Comment [vous] appelez-vous *(se dites)* ?"
+      ],
+      [
+        "5",
+        "Казвам се Ана. (3)",
+        "Kazvam sé Ana.",
+        "Je m’appelle Ana *(Dis se Ana)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Откъде (d’où) combine от (provenance) et къде (où). Le sujet Вие est omis."
+      },
+      {
+        "number": 2,
+        "text": "Le pronom réfléchi се reste identique à toutes les personnes. Il est inaccentué et ne peut pas commencer la phrase."
+      },
+      {
+        "number": 3,
+        "text": "Казвам се et аз се казвам sont deux constructions possibles. Les verbes du troisième groupe ont une première personne du singulier en -м : казвам ; deuxième personne du pluriel : казвате."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Как се казвате?",
+        "solution": "Comment vous appelez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Аз се казвам Васил.",
+        "solution": "Je m’appelle Vassil.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Откъде сте?",
+        "solution": "D’où êtes-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "От Варна. А Вие?",
+        "solution": "De Varna. Et vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Аз съм от София.",
+        "solution": "Je suis de Sofia.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "D’où êtes-vous ?",
+        "prompt": "Отк–д– с–е?",
+        "solution": "Откъде сте?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "De Sofia.",
+        "prompt": "От С–ф–я.",
+        "solution": "От София.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Comment vous appelez-vous ?",
+        "prompt": "К–к се к–з–а–е?",
+        "solution": "Как се казвате?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Je m’appelle Ana.",
+        "prompt": "К–зв–м се –н–.",
+        "solution": "Казвам се Ана.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Bonjour !",
+        "prompt": "Добър ... !",
+        "solution": "Добър ден!",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "D’où êtes-vous ?",
+        "prompt": "Откъде ... ?",
+        "solution": "Откъде сте?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Comment vous appelez-vous ?",
+        "prompt": "Как .. казвате?",
+        "solution": "Как се казвате?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je m’appelle Ana.",
+        "prompt": "...... се Ана.",
+        "solution": "Казвам се Ана.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "Вие",
+      "Варна",
+      "сте",
+      "откъде",
+      "казва"
+    ],
+    "sourcePrintedPages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-3",
+    "sourceLessonNumber": 3,
+    "title": "Добре дошли — Bienvenue",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добре дошли в България! (1)",
+        "Dobrè dochli vBœlgaria!",
+        "Bienvenue en Bulgarie *(Bien venus dans Bulgarie)*."
+      ],
+      [
+        "2",
+        "Благодаря.",
+        "Blagodarièu.",
+        "Merci *(Remercie)*."
+      ],
+      [
+        "3",
+        "Коя е столицата на България? (2)",
+        "Kôia é stolitsata na Bœlgaria?",
+        "Quelle est la capitale de [la] Bulgarie *(Qui est capitale-la de Bulgarie)* ?"
+      ],
+      [
+        "4",
+        "София.",
+        "Sofia.",
+        "Sofia."
+      ],
+      [
+        "5",
+        "„София“ е красиво име, нали? (3)",
+        "Sofia é krassivo imé, nali?",
+        "Sofia est [un] joli nom, n’est-ce pas ?"
+      ],
+      [
+        "6",
+        "Да, наистина. (4)",
+        "Da, naistina.",
+        "Oui, vraiment *(en-vérité)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "La préposition в se prononce avec le mot suivant. Les noms propres comme България ne prennent pas d’article défini."
+      },
+      {
+        "number": 2,
+        "text": "Le bulgare possède trois genres. Les féminins se terminent souvent en -а ou -я. Коя est le féminin de кой, interrogatif qui s’accorde avec le nom. L’article défini féminin -та est suffixé au nom : столицата."
+      },
+      {
+        "number": 3,
+        "text": "Име est neutre, comme l’indique sa terminaison -е."
+      },
+      {
+        "number": 4,
+        "text": "Dans наистина, les voyelles а et и se prononcent séparément."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Казвам се София.",
+        "solution": "Je m’appelle Sophie.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Добре дошли в България.",
+        "solution": "Bienvenue en Bulgarie.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "София е столицата на България, нали?",
+        "solution": "Sofia est la capitale de la Bulgarie, n’est-ce pas ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Вие сте от Варна, нали?",
+        "solution": "Vous êtes de Varna, n’est-ce pas ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Sofia est la capitale de la Bulgarie.",
+        "prompt": "С–ф–я е с–оли–а–а на Б–л–ари–.",
+        "solution": "София е столицата на България.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Bienvenue en Bulgarie.",
+        "prompt": "До–р– до–л– в Б–лг–ри–.",
+        "solution": "Добре дошли в България.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Ana est un joli nom.",
+        "prompt": "Ан– е кр–с–во и–е.",
+        "solution": "Ана е красиво име.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Bienvenue en Bulgarie !",
+        "prompt": "Добре дошли в ........ !",
+        "solution": "Добре дошли в България!",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "La capitale de la Bulgarie est Sofia.",
+        "prompt": "........ на България е София.",
+        "solution": "Столицата на България е София.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Sofia est un joli nom.",
+        "prompt": "София е ....... име.",
+        "solution": "София е красиво име.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "София",
+      "България",
+      "благодаря",
+      "коя",
+      "име"
+    ],
+    "sourcePrintedPages": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-4",
+    "sourceLessonNumber": 4,
+    "title": "В офиса — Au bureau",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Здравейте! (1)",
+        "Zdravèïté!",
+        "Salut !"
+      ],
+      [
+        "2",
+        "Здравейте! Къде отивате? (2)",
+        "Zdravèïté! Kœdè ôtivaté?",
+        "Salut ! Où allez[-vous] ?"
+      ],
+      [
+        "3",
+        "На работа. (3)",
+        "Na rabôta.",
+        "Au *(à)* travail."
+      ],
+      [
+        "4",
+        "Къде е офисът Ви? (4)",
+        "Kœdè é ofissœt Vi?",
+        "Où se trouve votre bureau *(Où est bureau-le à vous)* ?"
+      ],
+      [
+        "5",
+        "В центъра, на булевард „Витоша“ № 2. (5)",
+        "Ftsèntœrœ, na boulévart Vitôcha nomér dvè.",
+        "Dans le centre, au 2, boulevard Vitocha *(Dans centre-le, à boulevard Vitocha numéro 2)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Здравейте est une salutation courante, au pluriel ou de politesse ; здравей est le singulier familier."
+      },
+      {
+        "number": 2,
+        "text": "Отивам (je vais) appartient au troisième groupe ; отивате signifie vous allez."
+      },
+      {
+        "number": 3,
+        "text": "На et в expriment des rapports de lieu ou de temps. На работа exprime ici le but du déplacement ; работа ne porte pas d’article."
+      },
+      {
+        "number": 4,
+        "text": "Le possessif court Ви suit le nom muni de son article défini : офисът Ви."
+      },
+      {
+        "number": 5,
+        "text": "В indique notamment l’intérieur d’un lieu. Les noms masculins se terminent souvent par une consonne. Leur article défini a une forme longue pour le sujet (-ът) et courte ailleurs (-а), comme офисът et центъра. Dans une adresse, на précède булевард et le numéro vient à la fin ; le nom de voie suivi d’un nom propre ne prend pas d’article."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Къде отивате?",
+        "solution": "Où allez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "На работа.",
+        "solution": "Au travail.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "В центъра.",
+        "solution": "Dans le centre.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "На булевард Витоша.",
+        "solution": "Boulevard Vitocha.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Salut !",
+        "prompt": "З–р–ве–те!",
+        "solution": "Здравейте!",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Où allez-vous ?",
+        "prompt": "К–де о–и–ат–?",
+        "solution": "Къде отивате?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Dans le centre.",
+        "prompt": "В –е–т–ра.",
+        "solution": "В центъра.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Boulevard Vitocha.",
+        "prompt": "На б–л–в–р– „В–то–а“.",
+        "solution": "На булевард „Витоша“.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Où allez-vous ?",
+        "prompt": "Къде .......?",
+        "solution": "Къде отивате?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Au bureau.",
+        "prompt": ". офиса.",
+        "solution": "В офиса.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Où est votre bureau ?",
+        "prompt": "Къде е офисът ..?",
+        "solution": "Къде е офисът Ви?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Dans le centre.",
+        "prompt": "В ....... .",
+        "solution": "В центъра.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "офис",
+      "работа",
+      "къде",
+      "център",
+      "булевард"
+    ],
+    "sourcePrintedPages": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques",
+    "pronunciationNote": "В se lie au mot suivant et peut se prononcer f, notamment dans в офиса ; les consonnes sonores s’assourdissent devant une consonne sourde."
+  },
+  {
+    "id": "bg-manuel-5",
+    "sourceLessonNumber": 5,
+    "title": "Колко е часът? — Quelle heure est-il ?",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Колко е часът? (1)",
+        "Kolkô é tchas seut?",
+        "Quelle heure est-il *(Combien est heure-la)* ?"
+      ],
+      [
+        "2",
+        "Два без пет. (2)",
+        "Dva bés pèt.",
+        "Deux [heures] moins cinq."
+      ],
+      [
+        "3",
+        "Ти бързаш ли? (3)",
+        "Ti beurzach li?",
+        "Tu es pressé *(Tu se-dépêches est-ce-que)* ?"
+      ],
+      [
+        "4",
+        "Да. Тръгвам за Бургас. (4)",
+        "Da. Treugvam za Bourgas.",
+        "Oui. [Je] pars pour Bourgas."
+      ],
+      [
+        "5",
+        "В колко часа тръгваш? (5)",
+        "Fkolkô tchasseu treugvach?",
+        "À quelle heure pars-tu *(Dans combien heure-la pars)* ?"
+      ],
+      [
+        "6",
+        "В шест часа. Ела с мене. (6)",
+        "Fchès tchasseu. Éla smèné.",
+        "À six heures *(Dans six heure-la)*. Viens avec moi."
+      ],
+      [
+        "7",
+        "Не мога. (7)",
+        "Né mogœ.",
+        "[Je] ne peux pas."
+      ],
+      [
+        "8",
+        "А Петър?",
+        "A Pètœr?",
+        "Et Pèter ?"
+      ],
+      [
+        "9",
+        "Ние сме заети. (8)",
+        "Nié smé zaèti.",
+        "Nous sommes pris *(occupés)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Колко е часът? est la formule usuelle pour demander l’heure. Колко signifie combien. L’article masculin long -ът porte ici l’accent."
+      },
+      {
+        "number": 2,
+        "text": "Без signifie moins. Два accompagne les noms masculins désignant des objets ; две accompagne les noms neutres et féminins."
+      },
+      {
+        "number": 3,
+        "text": "Ти est le pronom de deuxième personne du singulier. Бързам, бързаш, бързате : se dépêcher. Le dictionnaire donne la première personne du présent plutôt que l’infinitif. Ли suit le verbe pour former une interrogation, sauf avec être au présent."
+      },
+      {
+        "number": 4,
+        "text": "За indique la destination ou le destinataire."
+      },
+      {
+        "number": 5,
+        "text": "В sert à demander et à indiquer l’heure."
+      },
+      {
+        "number": 6,
+        "text": "Ела et елате sont des impératifs irréguliers empruntés au grec. Мене est la forme longue de moi, obligatoire après une préposition."
+      },
+      {
+        "number": 7,
+        "text": "Не signifie non ou marque la négation devant le verbe. Avec être au présent, les formes verbales prennent exceptionnellement l’accent."
+      },
+      {
+        "number": 8,
+        "text": "Ние signifie nous. Заeт, заета, заето, заети : accord de l’adjectif au masculin, féminin, neutre et pluriel."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Колко е часът?",
+        "solution": "Quelle heure est-il ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Три без десет.",
+        "solution": "Trois heures moins dix.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бързаш ли? – Да, бързам.",
+        "solution": "Tu es pressé ? – Oui, je suis pressé.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Тръгваш ли?",
+        "solution": "Tu pars ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, в пет и десет тръгвам за Бургас.",
+        "solution": "Oui, à cinq heures dix, je pars pour Bourgas.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Quelle heure est-il ?",
+        "prompt": "–о–к– е часът?",
+        "solution": "Колко е часът?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "À quelle heure partez-vous pour Varna ?",
+        "prompt": "В колко –ас– тр–гва–– за Варна?",
+        "solution": "В колко часа тръгвате за Варна?",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Viens avec moi !",
+        "prompt": "Е–– с ме– –.",
+        "solution": "Ела с мене.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Nous sommes pris.",
+        "prompt": "Н–е сме з–ет–.",
+        "solution": "Ние сме заети.",
+        "direction": "fr-bg",
+        "exerciseType": "lettres"
+      },
+      {
+        "translation": "Quelle heure est-il ?",
+        "prompt": "Колко е .....?",
+        "solution": "Колко е часът?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Deux heures moins dix.",
+        "prompt": "... без десет.",
+        "solution": "Два без десет.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je pars pour Sofia.",
+        "prompt": "....... за София.",
+        "solution": "Тръгвам за София.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous êtes pris ?",
+        "prompt": "Вие заети .. сте?",
+        "solution": "Вие заети ли сте?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "колко",
+      "час",
+      "ела",
+      "тръгвам",
+      "зает"
+    ],
+    "sourcePrintedPages": [
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "accents à contrôler",
+    "pronunciationNote": "Le т final de шест est souvent omis dans la conversation. С se lie au mot suivant."
+  },
+  {
+    "id": "bg-manuel-6",
+    "sourceLessonNumber": 6,
+    "title": "Ана и Георги — Ana et Guéorgui",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Имаш ли писмо от Ана? (1)",
+        "Imach li pismo ot Ana?",
+        "Est-ce que tu as reçu une lettre d’Ana *(As est-ce-que lettre de Ana)* ?"
+      ],
+      [
+        "2",
+        "Не, нямам. А ти, имаш ли? (2)",
+        "Né, niamam. A ti imach li?",
+        "Non *(Non, n’ai-pas)*. Et toi, tu [en] as reçu *(as est-ce-que)* ?"
+      ],
+      [
+        "3",
+        "Не, имам факс. (3)*",
+        "Né, imam faks.",
+        "Non. J’ai reçu un fax *(Non, ai fax)*."
+      ],
+      [
+        "4",
+        "Така ли? (4)",
+        "Taka li?",
+        "Ah bon *(Ainsi est-ce-que)* ?"
+      ],
+      [
+        "5",
+        "Тя пристига в петък с Георги. (5)",
+        "Tia pristiga fpèteuk sGuéorgui.",
+        "Elle arrive *(dans)* vendredi avec Guéorgui."
+      ],
+      [
+        "6",
+        "А после, те къде отиват? (6)",
+        "A poslè, tè keudè otivat?",
+        "Et après, où vont-ils *(ils où vont)* ?"
+      ],
+      [
+        "7",
+        "На море. (7)",
+        "Na morè.",
+        "À [la] mer."
+      ],
+      [
+        "8",
+        "Кога точно? (8)",
+        "Koga totchno?",
+        "Quand exactement ?"
+      ],
+      [
+        "9",
+        "В събота.",
+        "Fseubota.",
+        "Samedi *(Dans samedi)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Писмо désigne une lettre au sens de missive. C’est un nom neutre."
+      },
+      {
+        "number": 2,
+        "text": "Нямам est le verbe négatif correspondant à имам (avoir). Не signifie non."
+      },
+      {
+        "number": 3,
+        "text": "Факс est un emprunt lié aux nouvelles technologies ; le manuel signale l’influence de l’anglais."
+      },
+      {
+        "number": 4,
+        "text": "Така ли? exprime la surprise ou permet de vérifier une information."
+      },
+      {
+        "number": 5,
+        "text": "В s’emploie devant les jours de la semaine. Тя signifie elle, той il au masculin et то au neutre."
+      },
+      {
+        "number": 6,
+        "text": "Те signifie ils ou elles : le pluriel ne distingue pas les genres."
+      },
+      {
+        "number": 7,
+        "text": "На sans article est employé pour aller à la mer (на море), à la montagne (на планина) ou au travail."
+      },
+      {
+        "number": 8,
+        "text": "Кога permet de poser une question sur le temps."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Имаш ли факс от Ана?",
+        "solution": "As-tu [reçu] un fax d’Ana ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не, нямам.",
+        "solution": "Non, je n’en ai pas [reçu].",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Имам писмо.",
+        "solution": "J’ai [reçu] une lettre.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Тя пристига в София.",
+        "solution": "Elle arrive à Sofia.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Къде отивате?",
+        "solution": "Où allez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Ana part à deux heures.",
+        "prompt": "Ана тръгва в ... часа.",
+        "solution": "Ана тръгва в два часа.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce qu’elle arrive à Sofia ?",
+        "prompt": "Тя ........ ли в София?",
+        "solution": "Тя пристига ли в София?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que tu as [reçu] un fax ?",
+        "prompt": ".... ли факс?",
+        "solution": "Имаш ли факс?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Non, je n’en ai pas [reçu].",
+        "prompt": "Не, ...... .",
+        "solution": "Не, нямам.",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Où vont-ils ?",
+        "prompt": "Къде ...... те?",
+        "solution": "Къде отиват те?",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "писмо",
+      "имам",
+      "петък",
+      "събота",
+      "кога"
+    ],
+    "sourcePrintedPages": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "accents à contrôler"
+  },
+  {
+    "id": "bg-manuel-7",
+    "sourceLessonNumber": 7,
+    "title": "Révision 1 — Преговор",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Добър ден! (1)",
+        "",
+        "Bonjour *(Bon jour)* !"
+      ],
+      [
+        "2",
+        "Добър ден!",
+        "",
+        "Bonjour !"
+      ],
+      [
+        "3",
+        "Как се казвате? (2)",
+        "",
+        "Comment vous appelez-vous *(Comment se dites)* ?"
+      ],
+      [
+        "4",
+        "Казвам се Иван. А Вие? (2)(1)",
+        "",
+        "Je m’appelle Ivan *(Dis se Ivan)*. Et vous ?"
+      ],
+      [
+        "5",
+        "Ива.",
+        "",
+        "Iva."
+      ],
+      [
+        "6",
+        "Ива... Красиво име! (3)",
+        "",
+        "Iva... Joli prénom !"
+      ],
+      [
+        "7",
+        "И Иван е красиво.",
+        "",
+        "Ivan aussi, c’est joli *(Et Ivan est joli)*."
+      ],
+      [
+        "8",
+        "Откъде сте? (2)",
+        "",
+        "D’où êtes-vous *(D’où êtes)* ?"
+      ],
+      [
+        "9",
+        "От София. (2) Вие къде отивате? На работа (4), така ли? (6) Къде е офисът Ви? (4)",
+        "",
+        "De Sofia. Où allez-vous ? Au travail, c’est ça ? Où se trouve votre bureau *(De Sofia. Vous où allez ? À travail, ainsi est-ce-que ? Où est bureau-le à-vous)* ?"
+      ],
+      [
+        "10",
+        "В центъра на София. На булевард „Витоша“ № 2. (4)",
+        "",
+        "Au centre de Sofia. Au 2, boulevard Vitocha *(Dans centre-le de Sofia. Dans boulevard Vitocha N° 2)*."
+      ],
+      [
+        "11",
+        "И аз отивам в центъра. (4)",
+        "",
+        "Moi aussi, je vais dans le centre *(Et moi vais dans centre-le)*."
+      ],
+      [
+        "12",
+        "О, аз не отивам в офиса. Тръгвам за Бургас. (5) Отивам на море. (6)",
+        "",
+        "Oh, je ne vais pas au bureau *(dans bureau-le)*. [Je] pars pour Bourgas. [Je] vais à la mer *(à mer)*."
+      ],
+      [
+        "13",
+        "И бързате, нали? (5)",
+        "",
+        "Et vous êtes pressé *(se-dépêchez)*, n’est-ce pas ?"
+      ],
+      [
+        "14",
+        "И да, и не.",
+        "",
+        "Oui et non."
+      ],
+      [
+        "15",
+        "В колко часа тръгвате? (5)",
+        "",
+        "À quelle heure partez-vous *(Dans combien heure-la partez)* ?"
+      ],
+      [
+        "16",
+        "В четиринайсет часа. Елате с мене. (5)",
+        "",
+        "À quatorze heures *(Dans quatorze heure-la)*. Venez avec moi."
+      ],
+      [
+        "17",
+        "Не мога, заета съм. (5)",
+        "",
+        "Je ne peux pas. Je suis prise *(Ne peux, occupée suis)*."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "writingPractice": [],
+    "sourcePrintedPages": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "notesStatus": "Résumé des rubriques du manuel",
+    "pronunciationStatus": "Le dialogue de révision ne comporte pas de translittération dans le manuel",
+    "course": "# Prononciation\nRévision des lettres cyrilliques, de l’assimilation des consonnes et de l’accent tonique, qui influence la prononciation des voyelles.\n# 1. Pronoms personnels\nаз (je), ти (tu), той (il), тя (elle), то (neutre), ние (nous), вие (vous), те (ils/elles). Le sujet est souvent omis. Formes longues après les prépositions : с мене (avec moi), за мене (pour moi), на мене (à moi).\n# 2. Verbe être\nаз съм, ти си, той/тя е, ние сме, вие сте, те са. Ces formes sont inaccentuées.\n# 3. Mots interrogatifs\nкак (comment), къде (où), откъде (d’où), кой/коя (qui), колко (combien), кога (quand), ли (est-ce que), нали (n’est-ce pas).\n# 4. Verbes du troisième groupe\nL’infinitif a disparu de la langue courante : les verbes sont cités à la première personne du singulier au présent. казвам се, тръгвам, имам, нямам, бързам, пристигам, отивам. Terminaisons du présent de пристигам : пристигам, пристигаш, пристига, пристигаме, пристигате, пристигат. Autres verbes : мога, благодаря. Impératifs : ела, елате. Affirmation : тръгвам ; négation : не тръгвам ; interrogation : тръгваш ли?\n# 5. Noms\nMasculin (consonne) : ден, офис, център, булевард, час, факс. Féminin (-а, -я) : работа, столица. Neutre (-о, -е) : име, писмо, море.\n# 6. Adjectifs\nзает (-а, -о), красив (-а, -о), добър (добра, добро). Féminin en -а, neutre en -о. Вие сте красива! Вие зает ли сте?\n# 7. Article\nPas d’article indéfini ; nuance numérale avec един, една, едно. Article défini postposé : féminin -та (работата), neutre -то (морето), masculin forme longue -ът pour le sujet et courte -а autrement (центърът е красив ; в центъра).\n# 8. Expressions\nне, да, добър ден, здравейте, добре дошли. Prénoms : Ана, Петър, Георги. Lieux : България, София, Варна, Бургас, Витоша.\n# 9. Jours de la semaine\nпонеделник (lundi), вторник (mardi), сряда (mercredi), четвъртък (jeudi), петък (vendredi), събота (samedi), неделя (dimanche).\n# 10. Chiffres\n1 един (една, едно), 2 две (féminin et neutre), два (masculin inanimé), 3 три, 4 четири, 5 пет, 6 шест, 7 седем, 8 осем, 9 девет, 10 десет.",
+    "sourceTitle": "И да, и не...",
+    "partial": false
+  },
+  {
+    "id": "bg-manuel-8",
+    "sourceLessonNumber": 8,
+    "title": "На панаира — À la foire",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добро утро! (1)",
+        "Dòbro outró!",
+        "Bonjour *(Bon matin)* !"
+      ],
+      [
+        "2",
+        "Добро утро!",
+        "Dòbro outró!",
+        "Bonjour *(Bon matin)* !"
+      ],
+      [
+        "3",
+        "Свободен ли си днес? (2)",
+        "Sfòbodén li si dnès?",
+        "Es-tu libre *(Libre es est-ce-que)* aujourd’hui ?"
+      ],
+      [
+        "4",
+        "Не, не съм. Имам среща в девет часа и половина. (3)",
+        "Nè, né seum. Imam srèchta vdévét tchasseu i polòvina.",
+        "Non *(non, ne suis)*. J’ai rendez-vous *(Ai rencontre)* à neuf heures et demie."
+      ],
+      [
+        "5",
+        "Цял ден ли си зает? (4)",
+        "Tsial dèn li si zaèt?",
+        "Tu es pris toute la journée *(Toute journée est-ce-que es pris)* ?"
+      ],
+      [
+        "6",
+        "Да, цял ден. След срещата отивам в Пловдив. (5)",
+        "Da, tsial dèn. Slét srèchtata òtivam fPlovdif.",
+        "Oui *(Oui, toute journée)*. Après le rendez-vous, je vais à Plovdiv *(Après rendez-vous-le vais à Plovdiv)*."
+      ],
+      [
+        "7",
+        "Защо? (6)",
+        "Zachto?",
+        "Pourquoi ?"
+      ],
+      [
+        "8",
+        "Защото започва панаирът. (7)",
+        "Zachtotò zapotchva panairœt.",
+        "Parce que la foire commence *(Parce-que commence foire-la)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Добро утро s’emploie le matin, jusqu’à environ 10–11 heures. L’accent de добър ден est exceptionnel, celui de добро утро est normal."
+      },
+      {
+        "number": 2,
+        "text": "Dans les adjectifs en -ен, le е disparaît généralement hors du masculin : свободен, свободна, свободно, свободни. Свободна ли сте? Заeт ли сте?"
+      },
+      {
+        "number": 3,
+        "text": "En bulgare, on reprend souvent le membre de phrase interrogé dans la réponse : Не, не съм. В девет часа и половина peut se raccourcir en в девет и половина ; часа s’abrège ч. Pas d’article indéfini avec имам среща ou имам работа."
+      },
+      {
+        "number": 4,
+        "text": "Цял ден ne comporte pas d’article défini."
+      },
+      {
+        "number": 5,
+        "text": "След exprime la postériorité : След срещата отивам в Пловдив."
+      },
+      {
+        "number": 6,
+        "text": "Защо signifie pourquoi."
+      },
+      {
+        "number": 7,
+        "text": "Защото signifie parce que et répond à защо."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Днес свободен ли си?",
+        "solution": "Tu es libre aujourd’hui ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, свободен съм.",
+        "solution": "Oui.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Утре свободна ли сте?",
+        "solution": "Demain, vous êtes libre ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Цял ден ли сте заета?",
+        "solution": "Vous êtes prise toute la journée ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Кога отивате в Пловдив?",
+        "solution": "Quand allez-vous à Plovdiv ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Защо отивате в Пловдив?",
+        "solution": "Pourquoi allez-vous à Plovdiv ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Bonjour (Bon matin) !",
+        "prompt": "Добро ... !",
+        "solution": "утро",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tu es libre aujourd’hui ?",
+        "prompt": "Свободен ли си ... ?",
+        "solution": "днес",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Non.",
+        "prompt": "Не, ... ... .",
+        "solution": "не съм",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "À quelle heure as-tu rendez-vous ?",
+        "prompt": "В колко часа имаш ... ?",
+        "solution": "среща",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "À neuf heures et demie.",
+        "prompt": "В 9 ч. и ... .",
+        "solution": "половина",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "днес",
+      "свободен",
+      "защо",
+      "среща",
+      "девет",
+      "Пловдив",
+      "започва",
+      "цял",
+      "утро",
+      "зает"
+    ],
+    "sourcePrintedPages": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-9",
+    "sourceLessonNumber": 9,
+    "title": "В Пловдив — À Plovdiv",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде беше вчера? (1)",
+        "Kœdè bèché ftchèra?",
+        "Où étais-[tu] hier ?"
+      ],
+      [
+        "2",
+        "Бях в Пловдив. (2)",
+        "Biakh fPlovdif.",
+        "[J’]étais à Plovdiv."
+      ],
+      [
+        "3",
+        "Беше ли в къщата на Ламартин? (3)",
+        "Bèché li fkeuchtata na Lamartin?",
+        "Étais-[tu] dans la maison *(maison-la)* de Lamartine ?"
+      ],
+      [
+        "4",
+        "Не, не бях. Нямах време. (4)",
+        "Nè, né biakh. Niamakh vrèmè.",
+        "Non *(Non, n’étais-pas)*. Je n’avais pas le temps *(N’avais-pas temps)*."
+      ],
+      [
+        "5",
+        "Панаирът беше много голям и интересен. (5)",
+        "Panairœt bèché mnogò gòliam i intèrèssén.",
+        "La foire *(Foire-la)* était très grande et intéressante."
+      ],
+      [
+        "6",
+        "Колко дена беше там? (6)",
+        "Kolkò dèna bèché tam?",
+        "Combien de jours as-tu été là-bas *(Combien jours étais là-bas)* ?"
+      ],
+      [
+        "7",
+        "Два дена. (7)",
+        "Dva dèna.",
+        "Deux jours."
+      ],
+      [
+        "8",
+        "Кога свършва панаирът? (8)",
+        "Kòga sfeurchva panairœt?",
+        "Quand la foire se termine-t-elle *(termine foire-la)* ?"
+      ],
+      [
+        "9",
+        "Утре.",
+        "Outrè.",
+        "Demain."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Беше est l’imparfait de съм aux deuxième et troisième personnes du singulier. Къде беше той/тя? Къде беше ти?"
+      },
+      {
+        "number": 2,
+        "text": "Бях est la première personne du singulier de l’imparfait de съм."
+      },
+      {
+        "number": 3,
+        "text": "La particule interrogative ли se place après le verbe, sauf avec être au présent. Къщата contient l’article -та. Вкъщи signifie chez soi : Беше ли вкъщи вчера? Отивам вкъщи."
+      },
+      {
+        "number": 4,
+        "text": "La négation se forme avec не devant le verbe : Не, не бях. Нямах est l’imparfait de нямам. Dans нямам време, le nom ne porte pas d’article."
+      },
+      {
+        "number": 5,
+        "text": "Голям signifie grand, par la taille ou l’âge. Много signifie très devant un adjectif ou un adverbe et beaucoup de devant un nom sans article."
+      },
+      {
+        "number": 6,
+        "text": "Après колко, няколко et les nombres, ден prend le pluriel numéral дена, comme les noms masculins d’objets inanimés. Там (là) s’oppose à тук (ici) ; тук-там signifie çà et là."
+      },
+      {
+        "number": 7,
+        "text": "Два précède un nom masculin inanimé ; две précède un nom féminin ou neutre : един час, два часа ; един факс, два факса ; една къща, две къщи."
+      },
+      {
+        "number": 8,
+        "text": "Свършвам (se terminer) n’est pas pronominal en bulgare. Son contraire est започвам (commencer)."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Къде беше вчера?",
+        "solution": "Où étais-tu hier ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бях в Пловдив.",
+        "solution": "J’étais à Plovdiv.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Беше ли в центъра?",
+        "solution": "Étais-tu au centre-ville ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Колко дена беше там?",
+        "solution": "Combien de jours as-tu été là-bas ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бяхте ли на панаира?",
+        "solution": "Étiez-vous à la foire ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Кога свършва панаирът?",
+        "solution": "Quand la foire se termine-t-elle ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Où étiez-vous hier ?",
+        "prompt": "Къде бяхте ... ?",
+        "solution": "вчера",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’étais à Sofia.",
+        "prompt": "... в София.",
+        "solution": "Бях",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tu étais à Bourgas ? – Non, (n’étais).",
+        "prompt": "Беше ли в Бургас? – Не, ... ... .",
+        "solution": "не бях",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Pourquoi ? – Je n’avais pas le temps.",
+        "prompt": "Защо? – ... време.",
+        "solution": "Нямах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Combien de jours as-tu été à Plovdiv ?",
+        "prompt": "Колко дена ... в Пловдив?",
+        "solution": "беше",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "вчера",
+      "бях",
+      "беше",
+      "къща",
+      "два",
+      "нямах",
+      "време",
+      "свършва",
+      "утре",
+      "панаир"
+    ],
+    "sourcePrintedPages": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-10",
+    "sourceLessonNumber": 10,
+    "title": "В кафето — Au café",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Извинете, имате ли кроасани? (1)",
+        "Izvinété, imaté li kroassani?",
+        "Excusez[-moi], [vous] avez [des] croissants ?"
+      ],
+      [
+        "2",
+        "Да, има. Колко кроасана искате? (2)",
+        "Da, ima. Kolkô kroassana iskate?",
+        "Oui *(il-y-a)*. Combien [de] croissants voulez[-vous] ?"
+      ],
+      [
+        "3",
+        "Дайте ми два кроасана, моля. (3)",
+        "Daïté mi dva kroassana, moliœ.",
+        "Donnez-moi deux croissants, s’il vous plaît *(je-prie)*."
+      ],
+      [
+        "4",
+        "А кафе, чай, мляко? (4)",
+        "A kafè, tchaï, mliakô?",
+        "Et [du] café, [du] thé, [du] lait ?"
+      ],
+      [
+        "5",
+        "Едно кафе, ако обичате, еспресо. (5)",
+        "Édno kafè, ako ôbitchaté, èsprèssô.",
+        "Un café, s’il vous plaît *(si vous-aimez)*, expresso."
+      ],
+      [
+        "6",
+        "Заповядайте. А Вие какво желаете? (6)",
+        "Zapôviadaïté. A Vié kakvo jélaété?",
+        "Voici. Et vous, que désirez[-vous] ?"
+      ],
+      [
+        "7",
+        "Два сандвича и един чай.",
+        "Dva sandvitcha i édin tchaï.",
+        "Deux sandwiches et un thé."
+      ],
+      [
+        "8",
+        "Какъв чай? Билков или черен? (7)",
+        "Kakeuf tchaï? Bilkôv ili tchèrèn?",
+        "Quel thé ? De la tisane *(De-plante)* ou du [thé] noir ?"
+      ],
+      [
+        "9",
+        "Черен, моля. Колко струва всичко? (8)",
+        "Tchèrèn, moliœ. Kolkô strouva fsitchkô?",
+        "Noir, s’il vous plaît. Combien coûte [le] tout ?"
+      ],
+      [
+        "10",
+        "Два лева. (9)",
+        "Dva lèva.",
+        "Deux levas."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Извинете est un impératif pluriel de politesse ; ме est sous-entendu. Le pluriel de кроасан est кроасани. La terminaison -и est fréquente pour les masculins polysyllabiques et les féminins. Le bulgare ne possède ni article indéfini ni partitif."
+      },
+      {
+        "number": 2,
+        "text": "Има, troisième personne du singulier de имам, signifie il y a ; няма signifie il n’y a pas. Après колко, le masculin inanimé prend le pluriel numéral : кроасана."
+      },
+      {
+        "number": 3,
+        "text": "Дайте ми est un impératif pluriel. Моля sert à demander poliment, à répondre à un remerciement et dans la formule téléphonique да, моля."
+      },
+      {
+        "number": 4,
+        "text": "Кафе et мляко sont neutres. Les neutres en -е prennent généralement -ета au pluriel, ceux en -о prennent -а : кафета, морета, млека."
+      },
+      {
+        "number": 5,
+        "text": "Едно est ici le numéral un. Ако обичате est une formule de politesse équivalente à моля."
+      },
+      {
+        "number": 6,
+        "text": "Заповядайте sert à présenter quelque chose ou à inviter à entrer ou à se servir. Желая appartient au premier groupe : аз желая, той/тя желае."
+      },
+      {
+        "number": 7,
+        "text": "Какъв (féminin каква, neutre какво, pluriel какви) interroge sur la qualité. Черен perd son е dans черна, черно, черни."
+      },
+      {
+        "number": 8,
+        "text": "Струвам signifie coûter."
+      },
+      {
+        "number": 9,
+        "text": "Лев est la monnaie bulgare présentée dans le manuel ; son pluriel numéral est лева."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Какво желаете?",
+        "solution": "Que désirez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Дайте ми два сандвича, моля.",
+        "solution": "Donnez-moi deux sandwiches, s’il vous plaît.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Чай, кафе?",
+        "solution": "Du thé, du café ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "А Вие какво искате?",
+        "solution": "Et vous, que voulez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Един кроасан и едно кафе.",
+        "solution": "Un croissant et un café.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Que voulez-vous (aimez-vous) ?",
+        "prompt": "Какво ... ?",
+        "solution": "обичате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Donnez-moi deux croissants, s’il vous plaît.",
+        "prompt": "... ... два кроасана, моля.",
+        "solution": "Дайте ми",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Et du thé, du café, du lait, vous en voulez ?",
+        "prompt": "А кафе, чай, ... искате ли?",
+        "solution": "мляко",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Un café, s’il vous plaît (si vous aimez).",
+        "prompt": "Едно кафе, ... ... .",
+        "solution": "ако обичате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Merci.",
+        "prompt": "..........",
+        "solution": "Благодаря",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "извинете",
+      "кроасани",
+      "чай",
+      "мляко",
+      "обичате",
+      "заповядайте",
+      "какво",
+      "какъв",
+      "струва",
+      "всичко"
+    ],
+    "sourcePrintedPages": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-11",
+    "sourceLessonNumber": 11,
+    "title": "В хотела — À l’hôtel",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде е хотел “София”, моля?",
+        "Kœdè é khôtèl “Sofia”, moliœ?",
+        "Où est [l’]hôtel Sofia, s’il vous plaît ?"
+      ],
+      [
+        "2",
+        "На площад “Народно Събрание”, до университета. (1)",
+        "Na plôchtat “Narodnô sœbranié”, dô ounivérsitétœ.",
+        "Place de l’Assemblée nationale, près de l’université *(À place “Assemblée Nationale”, près université-la)*."
+      ],
+      [
+        "3",
+        "(На информацията:) (2)\nДобър вечер! (3)",
+        "(Na informatsiata:)\nDobœr vètchér!",
+        "(À la réception *(À information-la)* :)\nBonsoir *(Bon soir)* !"
+      ],
+      [
+        "4",
+        "Имате ли свободен апартамент, моля?",
+        "Imaté li svôbodén apartamènt, moliœ?",
+        "Avez[-vous] une suite (appartement) libre, s’il vous plaît ?"
+      ],
+      [
+        "5",
+        "Не, нямаме. Апартаментите са заети. (4)",
+        "Nè, niamamé. Apartamèntité sœ zaèti.",
+        "Non *(n’avons pas)*. Les suites sont prises *(Appartements-les sont pris)*."
+      ],
+      [
+        "6",
+        "Тогава една голяма стая. (5)",
+        "Tôgava édna gôliama staia.",
+        "Alors une grande chambre."
+      ],
+      [
+        "7",
+        "С колко легла? (6)",
+        "Skolkô légla?",
+        "Avec combien [de] lits ?"
+      ],
+      [
+        "8",
+        "С едно. Сам съм. Има и телефон, хладилник, нали? (7)",
+        "Sédno. Sam sœm. Ima i téléfon, khladilnik, nali?",
+        "Avec un [lit]. Je suis seul *(Seul suis)*. Il y a aussi [un] téléphone, [un] réfrigérateur, n’est-ce pas ?"
+      ],
+      [
+        "9",
+        "Да, разбира се. Хотелът е с три звезди. (8)",
+        "Da, razbira sé. Khôtèlœt é stri zvézdi.",
+        "Oui, bien sûr. C’est un hôtel trois étoiles *(Hôtel-le est avec trois étoiles)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Хотел et площад ne prennent pas l’article défini lorsqu’ils sont précisés par leur nom. На introduit une adresse ; до signifie près de, ou jusqu’à dans от… до."
+      },
+      {
+        "number": 2,
+        "text": "Les féminins en -ция correspondent souvent aux mots français en -tion : информация, information."
+      },
+      {
+        "number": 3,
+        "text": "L’accent de добър est exceptionnellement placé sur la première syllabe."
+      },
+      {
+        "number": 4,
+        "text": "Les adjectifs s’accordent au pluriel en -и : апартаменти – заети."
+      },
+      {
+        "number": 5,
+        "text": "Един garde son sens numéral. Стая est féminin en -я ; son pluriel est стаи."
+      },
+      {
+        "number": 6,
+        "text": "Легло est neutre ; son pluriel est легла."
+      },
+      {
+        "number": 7,
+        "text": "Сам (-а, -о, -и) signifie seul. Хладилник devient хладилници au pluriel : -к devient -ц devant -и. Le pluriel numéral est хладилника."
+      },
+      {
+        "number": 8,
+        "text": "Звезда (pluriel звезди) signifie étoile. Хотел с пет звезди : hôtel cinq étoiles."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Къде е хотел “София”?",
+        "solution": "Où est l’hôtel “Sofia” ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "До Университета.",
+        "solution": "Près de l’université.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "С колко звезди е хотелът?",
+        "solution": "Combien d’étoiles a-t-il ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Имате ли свободна стая?",
+        "solution": "Avez-vous une chambre libre ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Каква е стаята?",
+        "solution": "Comment est la chambre ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какъв е апартаментът?",
+        "solution": "Comment est la suite (l’appartement) ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Où est l’hôtel “Continental” ?",
+        "prompt": "Къде е ... “Континентал”?",
+        "solution": "хотел",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Combien d’étoiles a l’hôtel ? (Avec combien d’étoiles est l’hôtel ?)",
+        "prompt": "С колко ... е хотелът?",
+        "solution": "звезди",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que l’hôtel est grand ?",
+        "prompt": "... ли е хотелът?",
+        "solution": "Голям",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Oui, il est grand.",
+        "prompt": "Да, голям ... .",
+        "solution": "е",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "C’est une chambre avec combien de lits ?",
+        "prompt": "С колко ... е стаята?",
+        "solution": "легла",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "хотел",
+      "моля",
+      "площад",
+      "университет",
+      "вечер",
+      "информация",
+      "апартамент",
+      "голяма",
+      "хладилник",
+      "звезди"
+    ],
+    "sourcePrintedPages": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-12",
+    "sourceLessonNumber": 12,
+    "title": "Лесен език — Une langue facile",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Говорите ли български език? (1)",
+        "Gôvorité li beulgarski ézik?",
+        "Parlez[-vous] bulgare (langue) ?"
+      ],
+      [
+        "2",
+        "Говоря, но малко. (2)",
+        "Gôvoriœ, no malkô.",
+        "Je [le] parle, mais un peu."
+      ],
+      [
+        "3",
+        "Сега уча. (3)",
+        "Séga outchœ.",
+        "En ce moment [j’]étudie."
+      ],
+      [
+        "4",
+        "Всеки ден чета, пиша, слушам диалога и повтарям. (4)",
+        "Fsèki dèn tchéteu, pichœ, sloucham dialogœ i pôftariam.",
+        "Chaque jour, [je] lis, [j’]écris, [j’]écoute le dialogue et [je] répète."
+      ],
+      [
+        "5",
+        "Защо учите български?",
+        "Zachto outchité beulgarski?",
+        "Pourquoi apprenez[-vous] [le] bulgare ?"
+      ],
+      [
+        "6",
+        "Защото след три месеца откриваме бюро в София. (5)",
+        "Zachtotô slét tri mèssétsa ôtkrivamé biouro fSofia.",
+        "Parce que dans (après) trois mois [nous] ouvrons [un] bureau à (dans) Sofia."
+      ],
+      [
+        "7",
+        "А, добре. Но много българи говорят френски. (6)",
+        "A, dôbrè. Nô mnogô beulgari gôvoriœt frènski.",
+        "Ah, bien. Mais beaucoup [de] Bulgares parlent français."
+      ],
+      [
+        "8",
+        "Да, но аз искам да зная български. (7)",
+        "Da, nô as iskam da znaiœ beulgarski.",
+        "Oui mais je veux (que) connaître (sais) [le] bulgare."
+      ],
+      [
+        "9",
+        "Много добре. Труден ли Ви е този език или лесен? (8)",
+        "Mnogô dôbrè. Troudén li Vi é tozi ézik ili lèssén?",
+        "Très bien. Est-ce que cette langue est difficile pour vous *(Difficile est-ce-que à-vous est cette langue ou facile)* ?"
+      ],
+      [
+        "10",
+        "Не много труден. Казват, че французите бързо започват да говорят български. (9)",
+        "Né mnogô troudén. Kazvat, tché frantsouzité beurzô zapotchvat da gôvoriœt beulgarski.",
+        "Pas très difficile. On dit que [les] Français commencent vite à parler bulgare *(Disent que Français-les vite commencent que parlent bulgare)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Говоря appartient au deuxième groupe, caractérisé par -и à la troisième personne du singulier. Български език signifie langue bulgare ; език est souvent omis."
+      },
+      {
+        "number": 2,
+        "text": "Но introduit une objection, tandis que а marque un contraste. Малко signifie un peu, peu, par opposition à много."
+      },
+      {
+        "number": 3,
+        "text": "Уча (-и), apprendre ou étudier, appartient au deuxième groupe."
+      },
+      {
+        "number": 4,
+        "text": "Всеки signifie chaque et ne s’emploie qu’au singulier. Повтарям et слушам appartiennent au troisième groupe ; пиша et чета au premier, caractérisé par -е à la troisième personne du singulier. Диалога porte l’article défini court."
+      },
+      {
+        "number": 5,
+        "text": "Три месеца illustre le pluriel numéral masculin des noms d’objets en -а. След signifie après, ici dans. Откривам (-а) signifie ouvrir au sens d’inaugurer."
+      },
+      {
+        "number": 6,
+        "text": "Добре est un adverbe, distinct du neutre добро. Много devant un nom signifie beaucoup de. Les noms de peuples en -ин perdent le -н au pluriel et ne prennent pas de majuscule."
+      },
+      {
+        "number": 7,
+        "text": "L’infinitif est remplacé par да suivi du verbe conjugué. Да conjonction est inaccentué, contrairement à да signifiant oui."
+      },
+      {
+        "number": 8,
+        "text": "Труден et лесен perdent le -е aux autres formes : трудна, трудно, трудни ; лесна, лесно, лесни. Ви signifie ici pour vous. Този, тази, това, тези sont les démonstratifs."
+      },
+      {
+        "number": 9,
+        "text": "Казвам (-а), dire ; казват sans sujet exprimé signifie on dit. Че introduit une proposition après les verbes de déclaration et d’opinion, précédé d’une virgule. Французите porte l’article pluriel -те. Бързо signifie vite, opposé à бавно."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Всеки ден чета и пиша.",
+        "solution": "Chaque jour, je lis et j’écris.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Слушам диалога и повтарям.",
+        "solution": "J’écoute le dialogue et je répète.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Вие учите ли всеки ден?",
+        "solution": "Est-ce que vous étudiez tous les jours ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Говорите ли български?",
+        "solution": "Vous parlez bulgare ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Казват, че българският език не е труден.",
+        "solution": "On dit que la langue bulgare n’est pas difficile.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Chaque jour, j’écoute le dialogue et je répète.",
+        "prompt": "Всеки ден ... диалога и ... .",
+        "solution": "слушам — повтарям",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quelle langue parlez-vous ?",
+        "prompt": "Какъв език ... ?",
+        "solution": "говорите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Pourquoi apprenez-vous [le] bulgare ?",
+        "prompt": "Защо ... български?",
+        "solution": "учите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Parce que nous ouvrons un bureau dans trois mois.",
+        "prompt": "Защото след ... ... ... бюро.",
+        "solution": "три месеца откриваме",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que vous écoutez le dialogue tous les jours ?",
+        "prompt": "Всеки ден ли ... диалога?",
+        "solution": "слушате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "writingPractice": [
+      "лесен",
+      "български",
+      "уча",
+      "чета",
+      "пиша",
+      "слушам",
+      "месец",
+      "французи",
+      "бързо"
+    ],
+    "sourcePrintedPages": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "notesStatus": "résumées",
+    "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  }
+];
