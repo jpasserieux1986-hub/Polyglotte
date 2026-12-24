@@ -1989,5 +1989,142 @@ export const japaneseSupplementaryLessons = [
       61,
       62
     ]
+  },
+  {
+    "id": "ja-manuel-13",
+    "sourceLessonNumber": 13,
+    "title": "Le rendez-vous",
+    "sourceTitle": "約束",
+    "sourceTitleLatin": "yakusoku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "今朝 フランス 人 の 友達 を デパート の 前 で 一時間 待ちました。",
+        "kesa furansu jin no tomodachi o depâto no mae de ichi jikan machimashita",
+        "Ce matin j'ai attendu mon ami français pendant une heure devant le grand magasin."
+      ],
+      [
+        "",
+        "随分 待ちました ね。",
+        "zuibun machimashita ne",
+        "Vous avez attendu longtemps !"
+      ],
+      [
+        "",
+        "はい。",
+        "hai",
+        "Oui."
+      ],
+      [
+        "",
+        "来ました か。",
+        "kimashita ka",
+        "Il est venu ?"
+      ],
+      [
+        "",
+        "いいえ、来ません でした。",
+        "iie, kimasen deshita",
+        "Non, il n'est pas venu."
+      ],
+      [
+        "",
+        "どう した の でしょう。",
+        "dô shita no deshô",
+        "Comment cela se fait-il ?"
+      ],
+      [
+        "",
+        "わかりません。",
+        "wakarimasen",
+        "Je ne sais pas."
+      ],
+      [
+        "",
+        "こまりました ね。",
+        "komarimashita ne",
+        "C'est ennuyeux !"
+      ],
+      [
+        "",
+        "ええ、買物 が できません でした。",
+        "ee, kaimono ga dekimasen deshita",
+        "Eh oui, je n'ai pas pu faire mes courses."
+      ],
+      [
+        "",
+        "今晩 友達 に 電話 を します。",
+        "konban tomodachi ni denwa o shimasu",
+        "Je lui téléphonerai ce soir."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "買物 が できました か。",
+        "solution": "Avez-vous pu faire vos achats ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "アメリカ 人 の 友達 が 来ました。",
+        "solution": "Mon ami américain est venu.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "デパート の 中 で 待ちました。",
+        "solution": "J'ai attendu dans le grand magasin.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "何 時間 待ちました か。わかりません。",
+        "solution": "Combien d'heures avez-vous attendu ? Je ne sais pas.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "デパート に 行きません でした。",
+        "solution": "Je ne suis pas allé au grand magasin.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "J'ai attendu deux heures devant un magasin.",
+        "prompt": "mise … … … ni … machimashita",
+        "solution": "no mae de — ni jikan",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Savez-vous cuisiner chinois ?",
+        "prompt": "chûka ryôri … … ka",
+        "solution": "ga dekimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Votre ami américain est-il venu ?",
+        "prompt": "amerika … … tomodachi ga kimashita ka",
+        "solution": "jin no",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Ce soir je vais au cinéma.",
+        "prompt": "… hitori … eiga … ikimasu",
+        "solution": "konban — de — ni",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je n'ai pas attendu.",
+        "prompt": "machi … …",
+        "solution": "masen deshita",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ]
   }
 ];
