@@ -77,6 +77,7 @@ exported.russianSupplementaryBase=(await import(new URL('../src/russian-suppleme
 exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
+exported.cultureNotes={};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
 const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers','sourceAnchorReconstructedNumbers','sourcePronunciationStatus','sourceContext','sourceEditorialNote','sourceAdditionalReading','sourceGrammarRecap','sourceUnpairedCorrections','writingPractice','sourceMethodNotes','titleOriginal','pronunciationNotes']);
 for(const file of layers){
@@ -93,6 +94,20 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='cultureNotes'){
+   assert(op.exportName==='cultureNotes'&&op.notes&&typeof op.notes==='object','Invalid private culture notes');
+   const allowed=new Set(['german','bulgarian','armenian','japanese','russian','portuguese','greek','dutch','romanian','swahili','turkish']);
+   let count=0;
+   for(const [language,lessons] of Object.entries(op.notes)){
+    assert(allowed.has(language)&&lessons&&typeof lessons==='object','Invalid culture language');
+    const dest=exported.cultureNotes[language]??={};
+    for(const [n,notes] of Object.entries(lessons)){
+     assert(/^\d+$/.test(n)&&+n>0&&+n<=100&&Array.isArray(notes)&&notes.length&&notes.every(x=>typeof x.title==='string'&&typeof x.text==='string'&&x.text.trim()&&(typeof x.pages==='string'||Array.isArray(x.pages))),'Invalid culture passage');
+     dest[n]=notes;count+=notes.length;
+    }
+   }
+   console.log('Polyglotte: layer '+layerNo+' '+count+' verified culture passages.');continue;
+  }
   if(op.kind==='georgianPatch'){
    assert(op.exportName==='georgianCourseData'&&op.patch&&typeof op.patch==='object','Invalid Georgian patch');const data=exported.georgianCourseData,p=op.patch;
    const change=(e,field,value,expected)=>{assert(e.lesson>=1&&e.lesson<=10&&Number.isInteger(e.turn)&&e.turn>0,'Invalid Georgian source turn');const lines=data[e.lesson][0].split('\n'),i=e.turn+1;assert(i<lines.length,'Unknown Georgian dialogue row');const row=lines[i].split('|');assert(row.length>=3&&(!expected||row[field]===expected),'Georgian source changed');row[field]=value;lines[i]=row.join('|');data[e.lesson][0]=lines.join('\n');};

@@ -27,3 +27,5 @@ export const albanianMethodAdditions=[];
 export {default as georgianCourseData} from './kaContent.js';
 export const georgianSourceLatin={};
 export const albanianReadingAdditions=[];
+
+export const cultureNotes={};

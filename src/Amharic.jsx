@@ -1,4 +1,5 @@
 import React,{useState} from 'react'
+import {CulturePanel} from './Reference.jsx'
 const baseTabs=['Dialogue','Vocabulaire','Notes','Grammaire','Exercices']
 function Original({text,latin,url}){
  return <div><a lang="am" href={url('amharic',text)} target="_blank" rel="noreferrer" style={{fontSize:18,lineHeight:1.55,overflowWrap:'anywhere'}} aria-label={'Ouvrir dans Google Traduction : '+text}>{text} <small aria-hidden="true">▶</small></a>{latin&&<div style={{fontSize:12,opacity:.8,marginTop:3}}>{latin}</div>}</div>
@@ -11,12 +12,12 @@ function StudySections({sections}){
 }
 export default function Amharic({item,url}){
  const [tab,setTab]=useState(0),[answers,setAnswers]=useState({})
- const tabs=item.dialogues.length?baseTabs:['Lectures',...baseTabs.slice(1)]
+ const tabs=[...(item.dialogues.length?baseTabs:['Lectures',...baseTabs.slice(1)]),'Clin d’œil']
  return <section className="supplementary-workspace" style={{minWidth:0}}>
   <nav className="tabs" aria-label="Rubriques de la leçon d’amharique" style={{flexWrap:'wrap'}}>{tabs.map((t,i)=><button type="button" className={tab===i?'active':''} aria-pressed={tab===i} key={t} onClick={()=>setTab(i)}>{t}</button>)}</nav>
-  <section className="paper" style={{minWidth:0}}>
-   <h3 lang="am" style={{fontSize:18}}>{item.sourceTitle}</h3>
-   <p className="title-translation" style={{fontSize:12}}>{item.latinTitle} · {item.title.replace(/^Leçon \d+ · /,'')}</p>
+  {tab===5&&<CulturePanel language="amharic" item={item}/>}
+  <section className="paper" hidden={tab===5} style={{minWidth:0}}>
+   
    {tab===0&&item.dialogues.map((d,i)=><section key={i} className="method-study-section">
     <h3>Dialogue {i+1} · {d.title}</h3>
     <p className="muted">{d.intro} <small>Audio du manuel : {d.audio}</small></p>

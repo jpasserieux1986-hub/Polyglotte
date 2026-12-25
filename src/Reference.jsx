@@ -1,5 +1,6 @@
 import React,{useState,useMemo} from 'react'
 import './reference.css'
+import {cultureNotes} from './private-methods.js'
 
 const stories=[
  [
@@ -231,27 +232,29 @@ export function lookup(index,q,mode){
   return {row,score:Math.min(a,b),reverse:b<a}
  }).filter(r=>r.score<9).sort((a,b)=>a.score-b.score||Number(a.row.example)-Number(b.row.example)||a.row.term.localeCompare(b.row.term))
 }
-function Note({data}){
- const [lang,n,page,title,body]=data
- return <aside className="pg-note"><div className="section-kicker">Pour aller plus loin · Leçon {n}</div><h3>{title}</h3><p><em>{body}</em></p><small>Extrait du manuel · {lang==='turkish'?(+n<21?'Turc 1 à 20':'Turc 21 à 50'):lang==='russian'?'Russe 1 à 50':'Recueil multilingue'} · page PDF {page}</small></aside>
+const legacyStory = ([lang,n,page,title,text])=>({title,text,pages:'PDF '+page,source:lang==='turkish'?(+n<21?'Turc 1 à 20':'Turc 21 à 50'):lang==='russian'?'Russe 1 à 50':'Recueil multilingue'});
+function cultureFor(language,lesson){
+ const verified=cultureNotes[language]?.[String(lesson)];
+ if(Array.isArray(verified)&&verified.length)return verified;
+ return stories.filter(([lang,n])=>language===lang&&Number(n)===Number(lesson)).map(legacyStory);
 }
-export function LessonNote({language,item}){
- const data=stories.find(([lang,n])=>language===lang&&Number(n)===item.sourceLessonNumber)
- return data?<Note data={data}/>:null
+function Note({data,lesson}){
+ return <article className="culture-note"><h3>{data.title||'Repère culturel'}</h3><p>{data.text}</p><small>{['Manuel · Leçon '+lesson,data.source,Array.isArray(data.pages)?data.pages.join(', '):data.pages].filter(Boolean).join(' · ')}</small></article>
+}
+export function CulturePanel({language,item,options,go}){
+ const id=typeof language==='string'?language:language.id;
+ const n=item?.sourceLessonNumber;
+ if(item){const data=cultureFor(id,n);return <section className="paper culture-panel" aria-label="Clin d’œil">{data.length?data.map((note,i)=><Note key={i} data={note} lesson={n}/>):<p className="muted">Aucun passage culturel intégré à cette leçon.</p>}</section>}
+ const nums=[...new Set([...stories.filter(([lang])=>lang===id).map(([,n])=>Number(n)),...Object.keys(cultureNotes[id]||{}).map(Number)])].filter(Number.isFinite).sort((a,b)=>a-b);
+ return <section className="paper culture-panel" aria-label="Clin d’œil">{!nums.length&&<p className="muted">Aucun repère culturel intégré pour cette langue.</p>}{nums.map(n=><section key={n}>{cultureFor(id,n).map((note,i)=><Note key={i} data={note} lesson={n}/>)}{options?.find(o=>o.supplementary&&o.lesson===n)&&go&&<button className="pg-jump" onClick={()=>go(options.find(o=>o.supplementary&&o.lesson===n))}>Ouvrir la leçon {n} →</button>}</section>)}</section>
 }
 export function Reference({language,options,base,books,special,go,audio,tool}){
  const [q,setQ]=useState(''),[mode,setMode]=useState('both'),[limit,setLimit]=useState(25)
  const index=useMemo(()=>buildIndex(options,base,books,special),[language.id])
  const results=useMemo(()=>lookup(index,q,mode),[index,q,mode])
- const notes=stories.filter(([id])=>id===language.id)
  const count=index.filter(r=>!r.example).length
  const reverse=mode==='fr'
- if(tool==='notes')return <main className="content pg-ref"><section className="paper"><div className="section-kicker">{language.name} · Pour aller plus loin</div>
- {!notes.length&&<p>Aucun extrait culturel transcrit pour cette langue pour le moment.</p>}
- {notes.map(data=>{
- const o=options.find(x=>x.supplementary&&x.lesson===Number(data[1]))
- return <article key={data[1]}><Note data={data}/>{o&&<button className="pg-jump" onClick={()=>go(o)}>Ouvrir la leçon {data[1]} →</button>}</article>
- })}</section></main>
+ if(tool==='notes')return <main className="content pg-ref"><CulturePanel language={language} options={options} go={go}/></main>
  return <main className="content pg-ref"><section className="paper">
  <div className="section-kicker">{language.name} ↔ Français</div><h3>Dictionnaire des leçons</h3>
  <input autoFocus type="search" dir="auto" aria-label="Rechercher dans le dictionnaire" placeholder="Mot, expression ou translittération…" value={q} onChange={e=>{setQ(e.target.value);setLimit(25)}}/>
