@@ -2983,5 +2983,169 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-19",
+    "sourceLessonNumber": 19,
+    "title": "Планове за ваканцията — Projets de vacances",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде ще бъдеш през ваканцията? (1)",
+        "Kade shte badesh prez vakantsiyata?",
+        "Où seras-tu pendant les vacances ?"
+      ],
+      [
+        "2",
+        "Ще бъдем с Лили в Троянския манастир.",
+        "Shte badem s Lili v Troyanskiya manastir.",
+        "Avec Lili, nous serons au monastère de Troyan."
+      ],
+      [
+        "3",
+        "Предпочитаме планината. А ти? (2)",
+        "Predpochitame planinata. A ti?",
+        "Nous préférons la montagne. Et toi ?"
+      ],
+      [
+        "4",
+        "Ще бъда на море. Аз и жена ми обичаме морето. (3)",
+        "Shte bada na more. Az i zhena mi obichame moreto.",
+        "Je serai à la mer. Ma femme et moi aimons la mer."
+      ],
+      [
+        "5",
+        "Искате ли да отидем това лято в „Златни пясъци“?",
+        "Iskate li da otidem tova lyato v Zlatni pyasatsi?",
+        "Voulez-vous que nous allions cet été aux Sables d’or ?"
+      ],
+      [
+        "6",
+        "Вие ще бъдете на хотел в планината, а ние ще бъдем до морето. (4)",
+        "Vie shte badete na hotel v planinata, a nie shte badem do moreto.",
+        "Vous serez à l’hôtel à la montagne et nous, nous serons près de la mer."
+      ],
+      [
+        "7",
+        "Предложението ти ми харесва. (5)",
+        "Predlozhenieto ti mi haresva.",
+        "Ta proposition me plaît."
+      ],
+      [
+        "8",
+        "Всяка вечер можем да бъдем заедно. Ще бъде по-весело. (6)",
+        "Vsyaka vecher mozhem da badem zaedno. Shte bade po-veselo.",
+        "Tous les soirs nous pourrons être ensemble. Ce sera plus gai."
+      ],
+      [
+        "9",
+        "Кога мислите да пътувате?",
+        "Koga mislite da patuvate?",
+        "Quand pensez-vous voyager ?"
+      ],
+      [
+        "10",
+        "През септември: морето е още топло, времето е хубаво и хотелите са по-евтини. (7)",
+        "Prez septemvri: moreto e oshte toplo, vremeto e hubavo i hotelite sa po-evtini.",
+        "En septembre : la mer est encore chaude, il fait beau et les hôtels sont moins chers."
+      ],
+      [
+        "11",
+        "И ние сме свободни по същото време. Ще дойдем!",
+        "I nie sme svobodni po sashtoto vreme. Shte doydem!",
+        "Nous aussi, nous sommes libres à la même époque. Nous viendrons !"
+      ],
+      [
+        "12",
+        "Нали няма да се откажете? (8)",
+        "Nali nyama da se otkazhete?",
+        "Vous n’allez pas renoncer, n’est-ce pas ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "През : pendant, préposition temporelle."
+      },
+      {
+        "number": 2,
+        "text": "Троянски : adjectif dérivé du nom de la ville de Troyan."
+      },
+      {
+        "number": 3,
+        "text": "На море : à la mer ; жена ми : ma femme."
+      },
+      {
+        "number": 4,
+        "text": "Отида : aller, verbe perfectif ; лято : été."
+      },
+      {
+        "number": 5,
+        "text": "Предложението ти : ta proposition ; ми харесва : me plaît."
+      },
+      {
+        "number": 6,
+        "text": "Le comparatif se forme avec по- devant l’adjectif ou l’adverbe."
+      },
+      {
+        "number": 7,
+        "text": "През септември : en septembre ; евтин : bon marché."
+      },
+      {
+        "number": 8,
+        "text": "Откажа се : renoncer ; нали sollicite une confirmation."
+      }
+    ],
+    "exercises": [
+      {
+        "translation": "Où seras-tu demain ?",
+        "prompt": "Утре къде ... ...?",
+        "solution": "ще бъдеш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Avec Lili, nous serons au concert.",
+        "prompt": "С Лили ... ... на концерт.",
+        "solution": "ще бъдем",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je préfère que nous allions au cinéma.",
+        "prompt": "Аз предпочитам да ... на кино.",
+        "solution": "отидем",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ta proposition est très bonne.",
+        "prompt": "... ти е много хубаво.",
+        "solution": "Предложението",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "As-tu des projets pour les vacances ?",
+        "prompt": "Имаш ли ... за ваканцията?",
+        "solution": "планове",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
