@@ -3385,5 +3385,168 @@ export const japaneseSupplementaryLessons = [
       121,
       122
     ]
+  },
+  {
+    "id": "ja-manuel-23",
+    "sourceLessonNumber": 23,
+    "title": "Le travail",
+    "sourceTitle": "仕事",
+    "sourceTitleLatin": "shigoto",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "上 の 息子 さん は お元気 です か。",
+        "ue no musuko san wa ogenki desu ka",
+        "Comment va votre fils aîné ?"
+      ],
+      [
+        "",
+        "今年 大学 を 卒業 しました。",
+        "kotoshi daigaku o sotsugyô shimashita",
+        "Il a terminé l'université cette année."
+      ],
+      [
+        "",
+        "東大 でした ね。",
+        "tôdai deshita ne",
+        "C'était bien l'université de Tokyo ?"
+      ],
+      [
+        "",
+        "はい、そう です。",
+        "hai, sô desu",
+        "Oui, c'est ça."
+      ],
+      [
+        "",
+        "それ は おめでとう ございます。",
+        "sore wa omedetô gozaimasu",
+        "Toutes mes félicitations !"
+      ],
+      [
+        "",
+        "どこ に お勤め です か。",
+        "doko ni otsutome desu ka",
+        "Où travaille-t-il ?"
+      ],
+      [
+        "",
+        "四月 から 自動車 関係 の 会社 に 勤めて います。",
+        "shigatsu kara jidôsha kankei no kaisha ni tsutomete imasu",
+        "Depuis avril, il travaille dans une société d'automobiles."
+      ],
+      [
+        "",
+        "それ は よろしい です ね。",
+        "sore wa yoroshii desu ne",
+        "C'est vraiment bien."
+      ],
+      [
+        "",
+        "でも 今 入院 して います。",
+        "demo ima nyûin shite imasu",
+        "Mais en ce moment il est à l'hôpital."
+      ],
+      [
+        "",
+        "五月 に 交通 事故 に あいました。",
+        "gogatsu ni kôtsû jiko ni aimashita",
+        "En mai, il a eu un accident de la circulation."
+      ],
+      [
+        "",
+        "それ は お気の毒 に。",
+        "sore wa okinodoku ni",
+        "C'est vraiment ennuyeux !"
+      ],
+      [
+        "",
+        "その後 いかが です か。",
+        "sonogo ikaga desu ka",
+        "Depuis, comment va-t-il ?"
+      ],
+      [
+        "",
+        "おかげさま で、よく なりました。来週 退院 します。",
+        "okagesama de, yoku narimashita. raishû taiin shimasu",
+        "Dieu merci, il va mieux. Il sort la semaine prochaine."
+      ],
+      [
+        "",
+        "安心 しました。",
+        "anshin shimashita",
+        "Je suis rassuré."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "昨日 の 朝 でした。",
+        "solution": "C'était hier matin.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "来週 から 勤務 します。",
+        "solution": "À partir de la semaine prochaine, je travaille.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "自動車 は 五月 に 買いました。",
+        "solution": "J'ai acheté ma voiture en mai.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "いつ 大学 を 卒業 しました か。",
+        "solution": "Quand avez-vous terminé l'université ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "お坊ちゃん は お元気 です か。おかげさま で、元気 です。",
+        "solution": "Comment va votre petit garçon ? Très bien, merci.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Où travaille votre fils aîné ?",
+        "prompt": "ue no musuko … … doko ni otsutome desu ka",
+        "solution": "san wa",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J'habite à Tokyo depuis cette année.",
+        "prompt": "… … tôkyô ni sunde …",
+        "solution": "kotoshi kara — imasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'était une société d'automobiles.",
+        "prompt": "… kankei no kaisha deshita",
+        "solution": "jidôsha",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Il ira en avril ou en mai.",
+        "prompt": "shi … ka … … ni ikimasu",
+        "solution": "gatsu — go gatsu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J'attendrai jusqu'à dimanche prochain.",
+        "prompt": "raishû … … machimasu",
+        "solution": "no nichiyôbi made",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ]
   }
 ];
