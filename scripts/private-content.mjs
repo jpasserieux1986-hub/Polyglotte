@@ -121,7 +121,7 @@ for(const file of layers){
   }else if(op.kind==='patch'){
    for(const entry of op.entries){
     const matches=list.filter(x=>x.id===entry.id);
-    assert.equal(matches.length,1,'Unknown lesson for private layer');
+    assert.equal(matches.length,1,'Unknown lesson for private layer '+op.exportName+' '+entry.id);
     assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
     const fields=Object.entries(entry.fields);
     assert(fields.every(([k])=>patchable.has(k)),'Private layer attempted disallowed field');

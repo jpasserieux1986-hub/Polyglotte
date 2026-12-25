@@ -114,7 +114,7 @@ const getSupplementaryLessons = (languageId) => {
   const speaker=item.dialogue?.length?item:previous;
   result[index]={...base,dialogueTitle:speaker.sourceTitle,sourceRefs:speaker.sourceRefs,sourceInlineRefs:speaker.sourceInlineRefs,dialogue:[...(previous.dialogue||[]),...(item.dialogue||[])],sourceNotes:[...(previous.sourceNotes||[]),...(item.sourceNotes||[])],exercises:[...(previous.exercises||[]),...(item.exercises||[])]};
  }
- return result.map(prepareReview);
+ return result.map(item=>item.id==='pt-les-1'?{...item,partial:true,partialNotes:[item.partialNotes,'Le PDF fourni commence aux pages imprimées 3–4, à la fin de la leçon 1. Les pages 1–2 (dialogue et premières notes) ne figurent pas dans le document.'].filter(Boolean).join(' · '),missingSourcePages:[1,2]}:item).map(prepareReview);
 };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();

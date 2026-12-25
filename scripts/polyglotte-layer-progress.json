@@ -19,15 +19,15 @@
       "keyName": "POLYGLOTTE_OVERLAY_KEY_L0002",
       "scope": {
         "zulu": "16–25",
-        "romanian": "22–46 (27 partial: printed pp101–102 missing)",
-        "turkish": "15–33",
-        "russian": "7–33 (21 partial: printed pp95–96 missing)",
+        "romanian": "22–50 (27 partial: printed pp101–102 missing)",
+        "turkish": "15–36",
+        "russian": "7–38 (21 partial: printed pp95–96 missing)",
         "xhosa": "patches 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; some passages and audio tasks remain partial",
         "armenian": "patches 1,2,3,4,5,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
         "japanese": "patches 29,30,33,34,36,37,39,40,41,43,44,45,46,47,15,17,26,27,31,32,38,50,7,35,42; printed pp77–78 absent (15–16)",
         "german": "patches 9",
         "greek": "patches 10",
-        "portuguese": "patches 1,2",
+        "portuguese": "patches 2; lesson 1 source gap shown in UI",
         "hausa": "5 original course corrections"
       }
     }
