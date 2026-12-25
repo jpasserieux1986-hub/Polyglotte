@@ -4605,5 +4605,156 @@ export const japaneseSupplementaryLessons = [
       185,
       186
     ]
+  },
+  {
+    "id": "ja-manuel-32",
+    "sourceLessonNumber": 32,
+    "title": "L'autoroute",
+    "sourceTitle": "高速道路",
+    "sourceTitleLatin": "kôsoku dôro",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "伯父 が 自動車 を 貸して くれた ので、",
+        "oji ga jidôsha o kashite kureta node",
+        "Comme mon oncle m'avait prêté sa voiture,"
+      ],
+      [
+        "",
+        "先週 の 週末、会社 の 同僚 と 関西 旅行 を する つもり で 出発 しました。",
+        "senshû no shûmatsu, kaisha no dôryô to kansai ryokô o suru tsumori de shuppatsu shimashita",
+        "Je suis parti le week-end dernier avec l'intention de visiter le Kansai avec un collègue."
+      ],
+      [
+        "",
+        "いかが でした か。",
+        "ikaga deshita ka",
+        "Comment cela s'est-il passé ?"
+      ],
+      [
+        "",
+        "最初 は 国道 を 走りました が、混んで いました ので、",
+        "saisho wa kokudô o hashirimashita ga, konde imashita node",
+        "Au début, j'ai pris la nationale, mais elle était encombrée,"
+      ],
+      [
+        "",
+        "高速道路 で 行く こと に しました。",
+        "kôsoku dôro de iku koto ni shimashita",
+        "J'ai décidé de prendre l'autoroute."
+      ],
+      [
+        "",
+        "高速道路 で は スピード 制限 が 八十 キロ な ので、はやく 走れません でした。",
+        "kôsoku dôro de wa supîdo seigen ga hachijû kiro na node, hayaku hashiremasen deshita",
+        "La vitesse étant limitée à 80 km/h, je ne pouvais pas rouler vite."
+      ],
+      [
+        "",
+        "それに トラック が たくさん 走って いました。",
+        "soreni torakku ga takusan hashitte imashita",
+        "De plus, il y avait beaucoup de camions."
+      ],
+      [
+        "",
+        "トラック を 追い越す こと は むずかしい です。",
+        "torakku o oikosu koto wa muzukashii desu",
+        "Il est difficile de dépasser les camions."
+      ],
+      [
+        "",
+        "すぐ スピード 違反 に なります。",
+        "sugu supîdo ihan ni narimasu",
+        "On dépasse vite la vitesse autorisée."
+      ],
+      [
+        "",
+        "ですから 日本 で の 自動車 旅行 は 時間 が かかります。",
+        "desukara nihon de no jidôsha ryokô wa jikan ga kakarimasu",
+        "Les voyages en voiture au Japon prennent donc du temps."
+      ],
+      [
+        "",
+        "急いで いる 時 は 汽車 か 飛行機 で 旅行 した 方 が 速い です。",
+        "isoide iru toki wa kisha ka hikôki de ryokô shita hô ga hayai desu",
+        "Quand on est pressé, le train ou l'avion est plus rapide."
+      ],
+      [
+        "",
+        "それに 高速道路 は いつも 有料 です から 高く つきます。",
+        "soreni kôsoku dôro wa itsumo yûryô desu kara takaku tsukimasu",
+        "De plus, les autoroutes sont payantes, cela revient cher."
+      ],
+      [
+        "",
+        "関西 は いかが でした か。",
+        "kansai wa ikaga deshita ka",
+        "Comment était le Kansai ?"
+      ],
+      [
+        "",
+        "それ が… 静岡 辺り で スピード 違反 で パトカー に 捕まって しまいました。",
+        "sore ga shizuoka atari de supîdo ihan de patokâ ni tsukamatte shimaimashita",
+        "Aux environs de Shizuoka, la police m'a arrêté pour excès de vitesse."
+      ],
+      [
+        "",
+        "すごい 罰金 を 払う こと に なりました。",
+        "sugoi bakkin o harau koto ni narimashita",
+        "J'ai dû payer une grosse amende."
+      ],
+      [
+        "",
+        "それで 予算 が 足りなく なった ので、",
+        "sorede yosan ga tarinaku natta node",
+        "Comme mon budget ne suffisait plus,"
+      ],
+      [
+        "",
+        "そのまま 東京 に 戻りました。",
+        "sonomama tôkyô ni modorimashita",
+        "Je suis rentré directement à Tokyo."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "姉 は いい 店 を 教えて くれました。",
+        "solution": "Ma sœur m'a indiqué un bon magasin.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "汽車 で 行った 方 が 便利 です。",
+        "solution": "Il est plus pratique d'y aller en train.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "雨 が 降って いました から、地下鉄 で 行く こと に しました。",
+        "solution": "Comme il pleuvait, j'ai décidé d'y aller en métro.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "今日 は 日曜日 な ので、銀行 は お休み です。",
+        "solution": "Comme c'est dimanche, la banque est fermée.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "予算 が 足りなく なった の です。",
+        "solution": "Mon budget est devenu insuffisant.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194
+    ]
   }
 ];
