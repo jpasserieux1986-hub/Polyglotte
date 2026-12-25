@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/offline-build.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prebuild": "node scripts/private-japanese.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "latest",

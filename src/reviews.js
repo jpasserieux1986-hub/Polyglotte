@@ -490,5 +490,5 @@ const russian=[
 export function prepareReview(item){
  if(!/r[ée]visions?/i.test(item.title)&&!item.reviewPages)return item
  const dialogue=item.id.startsWith('ru-les-')&&russian[item.sourceLessonNumber/7-1]
- return {...item,isReview:true,course:courses[item.id],...(dialogue?{dialogue,dialogueTitle:'Заключительный диалог'}:{})}
+ return {...item,isReview:true,course:item.course??courses[item.id],...(dialogue?{dialogue,dialogueTitle:'Заключительный диалог'}:{})}
 }
