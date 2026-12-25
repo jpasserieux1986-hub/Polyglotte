@@ -70,7 +70,7 @@ exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
-const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages']);
+const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers']);
 for(const file of layers){
  const layerNo=file.match(/(\d{4})\.enc$/)[1];
  const envKey='POLYGLOTTE_OVERLAY_KEY_L'+layerNo;
@@ -118,6 +118,14 @@ for(const file of layers){
     ids.add(item.id);list.push(item);last=item.sourceLessonNumber;
    }
    console.log('Polyglotte: layer '+layerNo+' '+op.exportName+' appended '+op.entries.length+' lessons through '+last);
+  }else if(op.kind==='insert'){
+   // The original Turkish revision 7 was a UI scan placeholder, not a row
+   // in the private append sequence 11–50. Insert only this verified lesson.
+   assert(op.exportName==='turkishSupplementaryAdditions'&&op.entries.length===1,'Unsupported private insertion');
+   const item=op.entries[0];assert(item.id==='tr-les-7'&&item.sourceLessonNumber===7&&item.isReview===true,'Invalid revision insertion');
+   assert(!list.some(x=>x.id===item.id||x.sourceLessonNumber===7),'Duplicate inserted revision');
+   assert(Array.isArray(item.dialogue)&&Array.isArray(item.exercises)&&Array.isArray(item.grammar)&&item.grammar.length===11,'Incomplete Turkish source revision');
+   list.push(item);console.log('Polyglotte: layer '+layerNo+' inserted verified Turkish revision 7.');
   }else if(op.kind==='patch'){
    for(const entry of op.entries){
     const matches=list.filter(x=>x.id===entry.id);
