@@ -3709,5 +3709,249 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-24",
+    "level": "A1",
+    "sourceLessonNumber": 24,
+    "title": "Близнаци — Des jumeaux",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Здравей, Мария. Защо бързаш толкова?",
+        "Zdravey, Mariya. Zashto barzash tolkova?",
+        "Salut, Maria. Pourquoi te dépêches-tu autant ?"
+      ],
+      [
+        "2",
+        "Дъщеря ми е болна. Сега е при майка ми и баща ми. (1)",
+        "Dashterya mi e bolna. Sega e pri mayka mi i bashta mi.",
+        "Ma fille est malade. Elle est chez ma mère et mon père."
+      ],
+      [
+        "3",
+        "Бързам да я прибера у нас. Вие как сте? (2)",
+        "Barzam da ya pribera u nas. Vie kak ste?",
+        "J’ai hâte de la ramener chez nous. Et vous, comment allez-vous ?"
+      ],
+      [
+        "4",
+        "Добре сме. По-големият ни син следва математика. (3)",
+        "Dobre sme. Po-golemiyat ni sin sledva matematika.",
+        "Nous allons bien. Notre fils aîné étudie les mathématiques."
+      ],
+      [
+        "5",
+        "Той е студент, в първи курс. (4)",
+        "Toy e student, v parvi kurs.",
+        "Il est étudiant en première année."
+      ],
+      [
+        "6",
+        "А близнаците? На колко години са? (5)",
+        "A bliznatsite? Na kolko godini sa?",
+        "Et les jumeaux ? Quel âge ont-ils ?"
+      ],
+      [
+        "7",
+        "Близнаците са на седем години. (6)",
+        "Bliznatsite sa na sedem godini.",
+        "Les jumeaux ont sept ans."
+      ],
+      [
+        "8",
+        "Десислава все чете някоя книжка, а на брат ѝ само му се играе. (7)",
+        "Desislava vse chete nyakoya knizhka, a na brat i samo mu se igrae.",
+        "Desislava lit toujours un livre, mais son frère ne pense qu’à jouer."
+      ],
+      [
+        "9",
+        "Ще му мине! Такива са малките момчета, казват! (8)",
+        "Shte mu mine! Takiva sa malkite momcheta, kazvat!",
+        "Ça lui passera ! Les petits garçons sont comme ça, dit-on !"
+      ],
+      [
+        "10",
+        "Момичетата са по-сериозни. (9)",
+        "Mom ichetata sa po-seriozni.",
+        "Les filles sont plus sérieuses !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Дъщеря : fille ; болен : malade."
+      },
+      {
+        "number": 2,
+        "text": "Прибера : ramener ; у нас : chez nous."
+      },
+      {
+        "number": 3,
+        "text": "По-голям : plus grand, aîné."
+      },
+      {
+        "number": 4,
+        "text": "Първи курс : première année universitaire."
+      },
+      {
+        "number": 5,
+        "text": "Близнак : jumeau."
+      },
+      {
+        "number": 6,
+        "text": "На седем години : âgé de sept ans."
+      },
+      {
+        "number": 7,
+        "text": "Някоя : une certaine ; книжка : petit livre ; му се играе : il a envie de jouer."
+      },
+      {
+        "number": 8,
+        "text": "Мине : passer."
+      },
+      {
+        "number": 9,
+        "text": "По-сериозни : plus sérieux."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-25",
+    "level": "A1",
+    "sourceLessonNumber": 25,
+    "title": "Луиза — Louisa",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Кажи ми какво правиш цял ден в неделя? (1)",
+        "Kazhi mi kakvo pravish tsyal den v nedelya?",
+        "Dis-moi ce que tu fais toute la journée le dimanche."
+      ],
+      [
+        "2",
+        "Ставам късно. Щом стана, бързо се мия. (2)",
+        "Stavam kasno. Shtom stana, barzo se miya.",
+        "Je me lève tard. Dès que je me lève, je me lave vite."
+      ],
+      [
+        "3",
+        "Като се измия, влизам в кухнята, пия кафето си с удоволствие. (3)",
+        "Kato se izmiya, vlizam v kuhnyata, piya kafeto si s udovolstvie.",
+        "Une fois lavé, j’entre dans la cuisine et bois mon café avec plaisir."
+      ],
+      [
+        "4",
+        "Сам ли пиеш кафето си?",
+        "Sam li piesh kafeto si?",
+        "Tu bois ton café tout seul ?"
+      ],
+      [
+        "5",
+        "Не, с Луиза. Луиза е котката ми.",
+        "Ne, s Luiza. Luiza e kotkata mi.",
+        "Non, avec Louisa. Louisa est mon chat."
+      ],
+      [
+        "6",
+        "След като закусиш, не излизаш ли поне за малко? (4)",
+        "Sled kato zakusish, ne izl izash li pone za malko?",
+        "Après le petit déjeuner, ne sors-tu pas au moins un peu ?"
+      ],
+      [
+        "7",
+        "За малко ли? Като изляза, не ми се прибира. (5)",
+        "Za malko li? Kato izlyaza, ne mi se pribira.",
+        "Un peu ? Une fois sorti, je n’ai pas envie de rentrer."
+      ],
+      [
+        "8",
+        "И къде скиташ? (6)",
+        "I kade skitash?",
+        "Et où vas-tu vadrouiller ?"
+      ],
+      [
+        "9",
+        "Разхождам се по булевард „Витоша“. (7)",
+        "Razhozhdam se po bulevard Vitosha.",
+        "Je me promène boulevard Vitosha."
+      ],
+      [
+        "10",
+        "Разглеждам магазините, бутиците, художествените галерии. (8)",
+        "Razglezhdam magazinite, butitsite, hudozhestvenite galerii.",
+        "Je regarde les magasins, les boutiques et les galeries d’art."
+      ],
+      [
+        "11",
+        "Ясно, ти не скучаеш. Блазе ти! (9)",
+        "Yasno, ti ne skuchaesh. Blaze ti!",
+        "Je vois que tu ne t’ennuies pas. Veinard !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Кажи : impératif de кажа."
+      },
+      {
+        "number": 2,
+        "text": "Ставам : se lever ; щом : dès que."
+      },
+      {
+        "number": 3,
+        "text": "Като : quand ; си : possessif réfléchi."
+      },
+      {
+        "number": 4,
+        "text": "След като : après que."
+      },
+      {
+        "number": 5,
+        "text": "Не ми се прибира : je n’ai pas envie de rentrer."
+      },
+      {
+        "number": 6,
+        "text": "Скитам : vadrouiller."
+      },
+      {
+        "number": 7,
+        "text": "Разхождам се : se promener."
+      },
+      {
+        "number": 8,
+        "text": "Разглеждам : regarder, examiner."
+      },
+      {
+        "number": 9,
+        "text": "Блазе ти : tu as de la chance."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
