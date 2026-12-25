@@ -6952,5 +6952,223 @@ export const japaneseSupplementaryLessons = [
     ],
     "partial": true,
     "notesStatus": "résumées ; mots à mots, furigana et exercice 2 à compléter"
+  },
+  {
+    "id": "ja-manuel-51",
+    "sourceLessonNumber": 51,
+    "title": "Chercher son chemin",
+    "sourceTitle": "道を探す",
+    "sourceTitleLatin": "michi o sagasu",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "遅いですね。急いでください。",
+        "osoi desu ne. isoide kudasai",
+        "Vous êtes en retard ! Dépêchez-vous !"
+      ],
+      [
+        "2",
+        "約束の時間に間に合いませんよ。",
+        "yakusoku no jikan ni ma ni aimasen yo",
+        "On ne sera jamais à temps au rendez-vous !"
+      ],
+      [
+        "3",
+        "大丈夫でしょう。場所はどこですか。",
+        "daijôbu deshô. basho wa doko desu ka",
+        "Pas de problème ! Où est-ce ?"
+      ],
+      [
+        "4",
+        "ナポレオンという名前のフランス料理のレストランです。",
+        "naporeon to iu namae no furansu ryôri no resutoran desu",
+        "C’est un restaurant français qui s’appelle Le Napoléon."
+      ],
+      [
+        "5",
+        "どの辺にあるのですか。",
+        "dono hen ni aru no desu ka",
+        "Ça se trouve dans quel coin ?"
+      ],
+      [
+        "6",
+        "サントリー美術館のすぐそばにあると聞きました。",
+        "santorî bijutsukan no sugu soba ni aru to kikimashita",
+        "On m’a dit que c’était juste à côté du musée Suntory."
+      ],
+      [
+        "7",
+        "あ、港区にある美術館ですね。",
+        "a, minato ku ni aru bijutsukan desu ne",
+        "Ah ! C’est ce musée qui se trouve dans Minato-ku ?"
+      ],
+      [
+        "8",
+        "（美術館の前）",
+        "bijutsukan no mae",
+        "(Devant le musée)"
+      ],
+      [
+        "9",
+        "ここがサントリー美術館です。これからどう行きますか。",
+        "koko ga santorî bijutsukan desu. kore kara dô ikimasu ka",
+        "Voilà le musée Suntory. Maintenant comment on y va ?"
+      ],
+      [
+        "10",
+        "これが住所です。",
+        "kore ga jûsho desu",
+        "Voilà l’adresse."
+      ],
+      [
+        "11",
+        "住所だけではわからないな。",
+        "jûsho dake de wa wakaranai na",
+        "Avec seulement l’adresse, on ne sait pas comment y aller."
+      ],
+      [
+        "12",
+        "携帯 (1) で電話かけてみよう (2)。",
+        "keitai de denwa kakete miyô",
+        "Je vais appeler avec mon portable."
+      ],
+      [
+        "13",
+        "あっ、しまった。充電がもうありません。",
+        "a, shimatta. jûden ga mô arimasen",
+        "Ah nous voilà bien ! Je n’ai plus de batterie."
+      ],
+      [
+        "14",
+        "この辺はとてもにぎやかですね。",
+        "kono hen wa totemo nigiyaka desu ne",
+        "Ce quartier est vraiment très animé !"
+      ],
+      [
+        "15",
+        "あそこの店でくわしい道を聞いてみましょう。",
+        "asoko no mise de kuwashii michi o kiite mimashô",
+        "Demandons notre chemin dans ce magasin là-bas."
+      ],
+      [
+        "16",
+        "（道を聞いてから (3)）",
+        "michi o kiite kara",
+        "(Une fois le chemin demandé)"
+      ],
+      [
+        "17",
+        "ちょっと遠いから急いでタクシーを見つけましょう。",
+        "chotto tô i kara isoide takushî o mitsukemashô",
+        "C’est plutôt loin, essayons vite de trouver un taxi !"
+      ],
+      [
+        "18",
+        "（タクシーを降りてから）",
+        "takushî o orite kara",
+        "(Une fois descendus du taxi)"
+      ],
+      [
+        "19",
+        "最初からタクシーに乗ることにすればよかったのに (4)…",
+        "saisho kara takushî ni noru koto ni sureba yokatta no ni",
+        "On aurait mieux fait de décider de prendre un taxi dès le début !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "携帯 : abréviation de 携帯電話, téléphone portable."
+      },
+      {
+        "number": 2,
+        "text": "Forme en て suivie de みる : essayer de faire une action, faire pour voir."
+      },
+      {
+        "number": 3,
+        "text": "Forme en て suivie de から : après que, une fois que."
+      },
+      {
+        "number": 4,
+        "text": "すればよかったのに : expression familière du regret, on aurait dû."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "電話をかけたいと思いましたが、充電がもうなかったので、できませんでした。",
+        "solution": "Je voulais téléphoner, mais comme je n’avais plus de batterie, je n’ai pas pu.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どこで降りるのですか。",
+        "solution": "Où descendez-vous ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "タクシーに乗って行きましたけれども、遅れてしまいました。",
+        "solution": "J’y suis allé en taxi, mais je suis pourtant arrivé en retard.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ちょっと待ってください。すぐ調べてみます。",
+        "solution": "Attendez un instant ! Je vais chercher tout de suite.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この有名な村はにぎやかで、とてもきれいです。",
+        "solution": "Ce célèbre village est plein d’animation et vraiment magnifique.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je vais lui parler.",
+        "prompt": "hanashi …",
+        "solution": "te mimasu",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je regrette mais j’ai complètement oublié l’adresse.",
+        "prompt": "sumimasen ga, …",
+        "solution": "jûsho o wasurete shimaimashita",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "La voiture bleue qui se trouve à côté du vieux camion est un taxi et la voiture rouge qui se trouve derrière, est-elle aussi un taxi ?",
+        "prompt": "… aoi …, sono … ni aru …",
+        "solution": "furui torakku no soba ni aru — jidôsha wa takushî de, — ushiro — akai jidôsha mo takushî desu ka",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quand j’habitais Shizuoka, je travaillais dans une société australienne qui s’appelait Plazza.",
+        "prompt": "…",
+        "solution": "shizuoka ni sunde ita toki, puraza to iu ôsutoraria no kaisha de hataraite imashita",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Avec seulement dix mille yens, c’est impensable.",
+        "prompt": "…, muri desu",
+        "solution": "ichi man en dake de wa",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      }
+    ],
+    "leaves": [
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332
+    ],
+    "partial": true,
+    "notesStatus": "résumées ; furigana et mots à mots à compléter"
   }
 ];
