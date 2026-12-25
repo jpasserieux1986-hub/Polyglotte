@@ -3866,5 +3866,124 @@ export const japaneseSupplementaryLessons = [
       139,
       140
     ]
+  },
+  {
+    "id": "ja-manuel-26",
+    "sourceLessonNumber": 26,
+    "title": "Voyage en Chine",
+    "sourceTitle": "中国へ行く",
+    "sourceTitleLatin": "chûgoku e iku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "来年 の 春 に 中国 へ 行く つもり でした。",
+        "rainen no haru ni chûgoku e iku tsumori deshita",
+        "J'avais l'intention d'aller en Chine au printemps prochain."
+      ],
+      [
+        "",
+        "中国語 は できます か。",
+        "chûgokugo wa dekimasu ka",
+        "Vous parlez chinois ?"
+      ],
+      [
+        "",
+        "私 は できません。",
+        "watakushi wa dekimasen",
+        "Moi, non."
+      ],
+      [
+        "",
+        "けれども 息子 は よく できます から、つれて 行く つもり でした。",
+        "keredomo musuko wa yoku dekimasu kara, tsurete iku tsumori deshita",
+        "Mais comme mon fils le parle très bien, j'avais l'intention de l'emmener."
+      ],
+      [
+        "",
+        "しかし 息子 は 都合 が 悪く なりました。",
+        "shikashi musuko wa tsugô ga waruku narimashita",
+        "Or, il se trouve qu'il a un empêchement."
+      ],
+      [
+        "",
+        "中国 へ 何 を し に 行きます か。",
+        "chûgoku e nani o shi ni ikimasu ka",
+        "Qu'est-ce que vous allez faire en Chine ?"
+      ],
+      [
+        "",
+        "仕事 と 観光 です。",
+        "shigoto to kankô desu",
+        "J'y vais pour le travail et pour le tourisme."
+      ],
+      [
+        "",
+        "私 は 中国語 が 少し できます から、お供 しましょう か。",
+        "watakushi wa chûgokugo ga sukoshi dekimasu kara, otomo shimashô ka",
+        "Comme je connais un peu le chinois, je pourrais aller avec vous ?"
+      ],
+      [
+        "",
+        "それに 来年 の 春 は 暇 です。",
+        "soreni rainen no haru wa hima desu",
+        "De plus, je suis libre au printemps prochain."
+      ],
+      [
+        "",
+        "それ は たすかります。ぜひ お願い します。",
+        "sore wa tasukarimasu. zehi onegai shimasu",
+        "Ah, vous me sauvez ! Je vous en prie."
+      ],
+      [
+        "",
+        "今度 の 日曜日 の 晩 一緒 に 食事 を しましょう。",
+        "kondo no nichiyôbi no ban issho ni shokuji o shimashô",
+        "Dimanche prochain, dînons ensemble."
+      ],
+      [
+        "",
+        "はい、そう しましょう。",
+        "hai, sô shimashô",
+        "Oui, d'accord."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "イギリス人 の 友達 を ピクニック に 誘う つもり です。",
+        "solution": "J'ai l'intention d'inviter mon ami anglais à un pique-nique.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "息子 さん は フランス語 が できます か。",
+        "solution": "Votre fils parle-t-il français ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "本屋 へ 何 を 買い に 行きます か。",
+        "solution": "Qu'allez-vous acheter à la librairie ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "暇 です から、映画 を 見 に 行きましょう。",
+        "solution": "Puisque nous sommes libres, allons au cinéma.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "郵便局 へ 行きます。子供 を つれて 行きます。",
+        "solution": "Je vais à la poste. J'emmène les enfants.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146
+    ]
   }
 ];
