@@ -1994,5 +1994,153 @@ export const bulgarianSupplementaryLessons = [
     ],
     "notesStatus": "résumées",
     "pronunciationStatus": "transcription du manuel à contrôler pour les accents typographiques"
+  },
+  {
+    "id": "bg-manuel-13",
+    "sourceLessonNumber": 13,
+    "title": "В града — En ville",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде живеете? (1)",
+        "Kǎde zhiveete?",
+        "Où habitez-vous (vivez) ?"
+      ],
+      [
+        "2",
+        "На улица „Елин Пелин“ № 28, в „Лозенец“. (2)",
+        "Na ulitsa Elin Pelin nomer dvadeset i osem, v Lozenets.",
+        "Au 28, rue Elin-Pelin, à Lozenets."
+      ],
+      [
+        "3",
+        "Хубав ли е кварталът? (3)",
+        "Hubav li e kvartalǎt?",
+        "Le quartier est beau ?"
+      ],
+      [
+        "4",
+        "Да, тих е и е близо до центъра. (4)",
+        "Da, tih e i e blizo do tsentǎra.",
+        "Oui, il est tranquille et près du centre."
+      ],
+      [
+        "5",
+        "С какво отивате до там? (5)",
+        "S kakvo otivate do tam?",
+        "Avec quoi allez-vous jusque-là ?"
+      ],
+      [
+        "6",
+        "С трамвай № 2 или № 19, но когато имам време, ходя пеша. (6)",
+        "S tramvay nomer dve ili nomer devetnadeset, no kogato imam vreme, hodya pesha.",
+        "Avec le tramway nº 2 ou nº 19, mais lorsque j'ai le temps, je vais à pied."
+      ],
+      [
+        "7",
+        "И аз обичам да ходя пеша. (7)",
+        "I az obicham da hodya pesha.",
+        "Moi aussi, j'aime aller à pied."
+      ],
+      [
+        "8",
+        "А Вие къде живеете?",
+        "A Vie kǎde zhiveete?",
+        "Et vous, où habitez-vous ?"
+      ],
+      [
+        "9",
+        "На площад „Славейков“ № 9.",
+        "Na ploshtad Slaveykov nomer devet.",
+        "Au 9, place Slaveykov."
+      ],
+      [
+        "10",
+        "Шумно е, но съм близо до офиса.",
+        "Shumno e, no sǎm blizo do ofisa.",
+        "C'est bruyant, mais je suis près du bureau."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Живея signifie vivre ou habiter."
+      },
+      {
+        "number": 2,
+        "text": "Les noms de rues et de quartiers sont généralement précédés de на et в respectivement. Les noms de famille bulgares ont souvent une forme masculine et féminine."
+      },
+      {
+        "number": 3,
+        "text": "Квартал : quartier. Хубав : beau."
+      },
+      {
+        "number": 4,
+        "text": "Тих : tranquille, paisible. Близо до : près de."
+      },
+      {
+        "number": 5,
+        "text": "Какво est la forme neutre de l'interrogatif какъв. С какво : avec quoi ?"
+      },
+      {
+        "number": 6,
+        "text": "Трамвай : tramway ; pluriel трамваи. Когато : lorsque. Ходя пеша : aller à pied."
+      },
+      {
+        "number": 7,
+        "text": "Обичам да suivi du verbe conjugué exprime le goût pour une activité."
+      }
+    ],
+    "exercises": [
+      {
+        "translation": "Vous habitez près du centre ?",
+        "prompt": "... ... центъра ли живеете?",
+        "solution": "Близо до",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que c'est dans ce quartier que vous habitez ?",
+        "prompt": "В ... квартал ли живеете?",
+        "solution": "този",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Le quartier est-il calme ?",
+        "prompt": "Кварталът ... ли е?",
+        "solution": "тих",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Aimez-vous marcher à pied ?",
+        "prompt": "Обичате ли да ходите ...?",
+        "solution": "пеша",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Aimez-vous aller à pied ?",
+        "prompt": "Обичате ли да ... пеша?",
+        "solution": "ходите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire, prononciation du manuel à contrôler",
+    "partial": true
   }
 ];
