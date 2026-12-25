@@ -4466,5 +4466,144 @@ export const japaneseSupplementaryLessons = [
       177,
       178
     ]
+  },
+  {
+    "id": "ja-manuel-31",
+    "sourceLessonNumber": 31,
+    "title": "Les soldes",
+    "sourceTitle": "バーゲン",
+    "sourceTitleLatin": "bâgen",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "旅行 に 出る 前 に、小さい 手提袋 と タオル を 三枚 と 香水 が 買いたい です。",
+        "ryokô ni deru mae ni, chiisai tesagebukuro to taoru o san mai to kôsui ga kaitai desu",
+        "Avant de partir en voyage, je veux acheter un petit sac, trois serviettes et du parfum."
+      ],
+      [
+        "",
+        "今 三越 デパート が バーゲン を して います から、そこで 買いましょう。",
+        "ima mitsukoshi depâto ga bâgen o shite imasu kara, soko de kaimashô",
+        "En ce moment, c'est les soldes chez Mitsukoshi, allons y faire nos achats."
+      ],
+      [
+        "",
+        "散歩 がてら 東京 駅 から 歩いて 行きましょう。",
+        "sanpo gatera tôkyô eki kara aruite ikimashô",
+        "Allons-y à pied depuis la gare de Tokyo, en nous promenant."
+      ],
+      [
+        "",
+        "それ は いい 考え です ね。",
+        "sore wa ii kangae desu ne",
+        "C'est une bonne idée !"
+      ],
+      [
+        "",
+        "あ、雨 が 降って きました から、地下鉄 に 乗りましょう。",
+        "a, ame ga futte kimashita kara, chikatetsu ni norimashô",
+        "Ah, il se met à pleuvoir, prenons le métro."
+      ],
+      [
+        "",
+        "タオル は どんな 色 が いい です か。",
+        "taoru wa donna iro ga ii desu ka",
+        "Vous voulez des serviettes de quelle couleur ?"
+      ],
+      [
+        "",
+        "あそこ に かかって いる 赤い タオル と 青い タオル を ペア で 買いましょう。",
+        "asoko ni kakatte iru akai taoru to aoi taoru o pea de kaimashô",
+        "Prenons la serviette rouge et la bleue qui sont accrochées là-bas."
+      ],
+      [
+        "",
+        "それ と 三枚目 に は その 横 に ある 白い タオル は いかが。",
+        "sore to sanmaime ni wa sono yoko ni aru shiroi taoru wa ikaga",
+        "Et pour la troisième, que pensez-vous de la blanche qui est à côté ?"
+      ],
+      [
+        "",
+        "あ、この 傘 は 安い です ね。",
+        "a, kono kasa wa yasui desu ne",
+        "Ah, ce parapluie n'est vraiment pas cher !"
+      ],
+      [
+        "",
+        "主人 が この 間 姉 から もらった 傘 を 電車 に 忘れた の です よ。",
+        "shujin ga kono aida ane kara moratta kasa o densha ni wasureta no desu yo",
+        "Il y a peu, mon mari a oublié dans le train le parapluie que sa sœur lui avait donné."
+      ],
+      [
+        "",
+        "あら、この 水色 の 襟 が 付いた ガウン も 安い です ね。",
+        "ara, kono mizuiro no eri ga tsuita gaun mo yasui desu ne",
+        "Oh, cette robe de chambre avec un col bleu clair n'est pas chère non plus."
+      ],
+      [
+        "",
+        "一時間 後",
+        "ichi jikan go",
+        "Une heure plus tard."
+      ],
+      [
+        "",
+        "さあ 帰りましょう。",
+        "saa kaerimashô",
+        "Bon, rentrons !"
+      ],
+      [
+        "",
+        "帰り に 銀行 に 寄って も いい です か。",
+        "kaeri ni ginkô ni yotte mo ii desu ka",
+        "Pourrait-on passer à la banque en rentrant ?"
+      ],
+      [
+        "",
+        "お金 を 全部 使って しまいました ので…",
+        "okane o zenbu tsukatte shimaimashita node",
+        "J'ai dépensé tout mon argent…"
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "散歩 がてら 仕事 を する つもり です。",
+        "solution": "J'ai l'intention de travailler tout en me promenant.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "誕生日 に 姉 から 傘 を もらいました。",
+        "solution": "Pour mon anniversaire, ma sœur m'a offert un parapluie.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "毎朝 雨 が 降ります。",
+        "solution": "Il pleut tous les matins.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ジャズ の コンサート が 聞きたい な。",
+        "solution": "J'aimerais écouter un concert de jazz.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "夜 寝る 前 に コーヒー は 飲みません。",
+        "solution": "Le soir, avant de dormir, je ne bois pas de café.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186
+    ]
   }
 ];
