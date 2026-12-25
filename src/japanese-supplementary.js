@@ -4863,5 +4863,130 @@ export const japaneseSupplementaryLessons = [
       201,
       202
     ]
+  },
+  {
+    "id": "ja-manuel-34",
+    "sourceLessonNumber": 34,
+    "title": "Chez l'agent immobilier",
+    "sourceTitle": "不動産屋さん",
+    "sourceTitleLatin": "fudôsan'ya san",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "青山 辺り に 家 を 探して いる の です が。",
+        "aoyama atari ni ie o sagashite iru no desu ga",
+        "Je cherche une maison du côté d'Aoyama."
+      ],
+      [
+        "",
+        "何か ありません か。",
+        "nanika arimasen ka",
+        "Vous n'auriez pas quelque chose ?"
+      ],
+      [
+        "",
+        "アパート です か、一軒家 です か。",
+        "apâto desu ka, ikken'ya desu ka",
+        "Un appartement ou une maison individuelle ?"
+      ],
+      [
+        "",
+        "庭 つき の 一軒家 に 住みたい です。",
+        "niwa tsuki no ikken'ya ni sumitai desu",
+        "Je voudrais habiter une maison avec jardin."
+      ],
+      [
+        "",
+        "庭 は 大きい 方 が いい です。",
+        "niwa wa ôkii hô ga ii desu",
+        "Je préfère un grand jardin."
+      ],
+      [
+        "",
+        "ダイニング と リビング は 別れて いる 方 が いい です。",
+        "dainingu to ribingu wa wakarete iru hô ga ii desu",
+        "Je préfère que la salle à manger et le salon soient séparés."
+      ],
+      [
+        "",
+        "妻 が お茶 と お花 を します から、",
+        "tsuma ga ocha to ohana o shimasu kara",
+        "Comme ma femme pratique la cérémonie du thé et l'art floral,"
+      ],
+      [
+        "",
+        "八畳 ぐらい の 和室 も ほしい です。",
+        "hachijô gurai no washitsu mo hoshii desu",
+        "Je voudrais aussi une pièce japonaise de huit tatamis environ."
+      ],
+      [
+        "",
+        "車 が 二台 入る ガレージ も 必要 です。",
+        "kuruma ga nidai hairu garêji mo hitsuyô desu",
+        "Il faut aussi un garage pour deux voitures."
+      ],
+      [
+        "",
+        "台所 は どう します か。",
+        "daidokoro wa dô shimasu ka",
+        "Et pour la cuisine ?"
+      ],
+      [
+        "",
+        "お客 が 多い ので 便利 に 使える 台所 が いい です。",
+        "okyaku ga ôi node benri ni tsukaeru daidokoro ga ii desu",
+        "Comme nous recevons beaucoup, je voudrais une cuisine pratique."
+      ],
+      [
+        "",
+        "家賃 は どのぐらい に なります か。",
+        "yachin wa dono gurai ni narimasu ka",
+        "À combien s'élèvera le loyer ?"
+      ],
+      [
+        "",
+        "一か月 百万円 です。",
+        "ikkagetsu hyakuman en desu",
+        "Un million de yens par mois."
+      ],
+      [
+        "",
+        "それに 敷金 と 礼金 は 二か月分 です。",
+        "soreni shikikin to reikin wa nikagetsubun desu",
+        "En plus, la caution et les honoraires représentent deux mois de loyer."
+      ],
+      [
+        "",
+        "だから 入居 する 時 全部 で 五百万円 に なります。",
+        "dakara nyûkyo suru toki zenbu de gohyakuman en ni narimasu",
+        "Au moment d'emménager, cela fera cinq millions de yens en tout."
+      ],
+      [
+        "",
+        "そんな に 高い の です か。",
+        "sonna ni takai no desu ka",
+        "C'est si cher que ça ?"
+      ],
+      [
+        "",
+        "私 に は 払う こと が できません。あきらめます。",
+        "watakushi ni wa harau koto ga dekimasen. akiramemasu",
+        "Je ne peux pas payer. Je renonce."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208
+    ]
   }
 ];
