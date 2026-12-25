@@ -4756,5 +4756,112 @@ export const japaneseSupplementaryLessons = [
       193,
       194
     ]
+  },
+  {
+    "id": "ja-manuel-33",
+    "sourceLessonNumber": 33,
+    "title": "Hachikō",
+    "sourceTitle": "ハチ公",
+    "sourceTitleLatin": "hachikô",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "渋谷 駅 の 前 に ある 犬 の 銅像 は 何 です か。",
+        "shibuya eki no mae ni aru inu no dôzô wa nan desu ka",
+        "Qu'est-ce que cette statue de chien devant la gare de Shibuya ?"
+      ],
+      [
+        "",
+        "これ は ハチ公 と いう 犬 の 銅像 です。",
+        "kore wa hachikô to iu inu no dôzô desu",
+        "C'est la statue d'un chien nommé Hachikō."
+      ],
+      [
+        "",
+        "なぜ 犬 の 銅像 など を つくった の です か。",
+        "naze inu no dôzô nado o tsukutta no desu ka",
+        "Pourquoi a-t-on fait une statue de chien ?"
+      ],
+      [
+        "",
+        "これ は 話す と 長く なります。",
+        "kore wa hanasu to nagaku narimasu",
+        "C'est une longue histoire."
+      ],
+      [
+        "",
+        "ハチ公 と いう 犬 は とても 忠心 な 犬 でした。",
+        "hachikô to iu inu wa totemo chûshin na inu deshita",
+        "Hachikō était un chien très fidèle."
+      ],
+      [
+        "",
+        "随分 昔 の こと です。",
+        "zuibun mukashi no koto desu",
+        "Cela remonte à très longtemps."
+      ],
+      [
+        "",
+        "上野 英三郎 さん と いう 大学 の 先生 が いました。",
+        "ueno eizaburô san to iu daigaku no sensei ga imashita",
+        "Il y avait un professeur d'université nommé Eizaburō Ueno."
+      ],
+      [
+        "",
+        "ハチ公 と いう 犬 を 飼って いました。",
+        "hachikô to iu inu o katte imashita",
+        "Il avait un chien nommé Hachikō."
+      ],
+      [
+        "",
+        "毎朝 上野 さん が 大学 へ 行く 時、",
+        "maiasa ueno san ga daigaku e iku toki",
+        "Tous les matins, lorsque M. Ueno partait à l'université,"
+      ],
+      [
+        "",
+        "ハチ公 は いつも 駅 まで 送って 行きました。",
+        "hachikô wa itsumo eki made okutte ikimashita",
+        "Hachikō l'accompagnait toujours jusqu'à la gare."
+      ],
+      [
+        "",
+        "夕方 上野 さん が 大学 から 帰って くる 時、",
+        "yûgata ueno san ga daigaku kara kaette kuru toki",
+        "Le soir, lorsque M. Ueno rentrait de l'université,"
+      ],
+      [
+        "",
+        "ハチ公 は かならず 迎え に 行きました。",
+        "hachikô wa kanarazu mukae ni ikimashita",
+        "Hachikō allait toujours à sa rencontre."
+      ],
+      [
+        "",
+        "かわいい 犬 です ね。",
+        "kawaii inu desu ne",
+        "Quel gentil chien !"
+      ],
+      [
+        "",
+        "続く",
+        "tsuzuku",
+        "À suivre."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202
+    ]
   }
 ];
