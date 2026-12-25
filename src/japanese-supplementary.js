@@ -6380,5 +6380,124 @@ export const japaneseSupplementaryLessons = [
       293,
       294
     ]
+  },
+  {
+    "id": "ja-manuel-47",
+    "sourceLessonNumber": 47,
+    "title": "La musique",
+    "sourceTitle": "音楽",
+    "sourceTitleLatin": "ongaku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "（カクテル パーティー で）",
+        "kakuteru pâtî de",
+        "Lors d'un cocktail."
+      ],
+      [
+        "",
+        "何か お飲み に なります か。シャンペン は お好き です か。",
+        "nanika onomi ni narimasu ka. shanpen wa osuki desu ka",
+        "Vous désirez boire quelque chose ? Aimez-vous le champagne ?"
+      ],
+      [
+        "",
+        "加藤 さん から 音楽 が お好き だ と うかがいました が。",
+        "katô san kara ongaku ga osuki da to ukagaimashita ga",
+        "M. Katō m'a dit que vous aimiez la musique."
+      ],
+      [
+        "",
+        "はい、特に クラシック 音楽 が 好き です。",
+        "hai, toku ni kurashikku ongaku ga suki desu",
+        "Oui, surtout la musique classique."
+      ],
+      [
+        "",
+        "何か 楽器 を なさいます か。",
+        "nanika gakki o nasaimasu ka",
+        "Jouez-vous d'un instrument ?"
+      ],
+      [
+        "",
+        "はい、オーボエ を 趣味 で やっています。",
+        "hai, ôboe o shumi de yatte imasu",
+        "Oui, je joue du hautbois pour mon plaisir."
+      ],
+      [
+        "",
+        "もう どのぐらい なさって いる の です か。",
+        "mô dono gurai nasatte iru no desu ka",
+        "Depuis combien de temps en jouez-vous ?"
+      ],
+      [
+        "",
+        "五、六年 です。高校 の 時 の クラブ 活動 で 始めた の が きっかけ です。",
+        "go rokunen desu. kôkô no toki no kurabu katsudô de hajimeta no ga kikkake desu",
+        "Cinq ou six ans. J'ai commencé dans un club au lycée."
+      ],
+      [
+        "",
+        "卒業 して から なかなか 吹く 機会 が ありません。",
+        "sotsugyô shite kara nakanaka fuku kikai ga arimasen",
+        "Depuis la fin de mes études, j'ai peu d'occasions d'en jouer."
+      ],
+      [
+        "",
+        "ですから 最近 は 自分 で 吹く より、",
+        "desukara saikin wa jibun de fuku yori",
+        "Ces derniers temps, plutôt que de jouer moi-même,"
+      ],
+      [
+        "",
+        "もっぱら CD や インターネット で 聞いて います。",
+        "moppara shîdî ya intânetto de kiite imasu",
+        "j'écoute surtout des CD ou de la musique sur Internet."
+      ],
+      [
+        "",
+        "インターネット では いろいろ な 音楽 の ダウンロード が できます。",
+        "intânetto de wa iroiro na ongaku no daunrôdo ga dekimasu",
+        "Sur Internet, on peut télécharger toutes sortes de musique."
+      ],
+      [
+        "",
+        "毎週 日曜日 に 音楽 好き の 仲間 が 十人 ぐらい 私 の 家 で 集まります。",
+        "maishû nichiyôbi ni ongaku zuki no nakama ga jûnin gurai watakushi no ie de atsumarimasu",
+        "Chaque dimanche, une dizaine d'amateurs de musique se réunissent chez moi."
+      ],
+      [
+        "",
+        "よろしかったら、いらっしゃいません か。",
+        "yoroshikattara, irasshaimasen ka",
+        "Si cela vous intéresse, pourquoi ne viendriez-vous pas ?"
+      ],
+      [
+        "",
+        "ぜひ 仲間 に 入れて ください。",
+        "zehi nakama ni irete kudasai",
+        "Je serais ravi de me joindre à vous."
+      ],
+      [
+        "",
+        "その 方 が 一人 で 練習 する より 楽しい です。",
+        "sono hô ga hitori de renshû suru yori tanoshii desu",
+        "C'est plus agréable que de s'exercer seul."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302
+    ]
   }
 ];
