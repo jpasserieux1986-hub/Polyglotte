@@ -9,6 +9,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  await Promise.all((await caches.keys()).filter(k=>k.startsWith('polyglotte-')&&k!==CACHE).map(k=>caches.delete(k)));
  await self.clients.claim();
+
 })()));
 self.addEventListener('message',event=>{
  if(event.data==='OFFLINE_STATUS') event.waitUntil((async()=>{
@@ -19,7 +20,11 @@ self.addEventListener('message',event=>{
 });
 self.addEventListener('fetch',event=>{
  const req=event.request;
- if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
+ const url=new URL(req.url);
+ if(req.method!=='GET'||url.origin!==self.location.origin)return;
+ if(['/actualiser.html','/sw.js','/offline-assets.json'].includes(url.pathname)){
+  event.respondWith(fetch(req,{cache:'no-store',redirect:'manual'}));return;
+ }
  event.respondWith((async()=>{
  const cache=await caches.open(CACHE);
  if(req.mode==='navigate'){
