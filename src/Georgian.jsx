@@ -19,14 +19,14 @@ export default function Georgian({item,url,Course}){
  {title?<><h3 lang="ka">{title}</h3><p className="title-translation">{latin(title)} · {fr}</p></>:<h3>{item.title}</h3>}
  <div key={tab} className="ka-study" style={{fontSize:tab===0?12:15,lineHeight:1.6,overflowWrap:'anywhere'}}>
  <style>{'.ka-study p,.ka-study td,.ka-study th{line-height:1.65}.ka-study td,.ka-study th{font-size:15px}.ka-study a[lang=ka]{white-space:normal;word-break:normal}.ka-study details{margin:8px 0}.ka-study summary{cursor:pointer}.ka-study textarea{padding:8px;border-radius:8px;border:1px solid #96a9b5}'}</style>
- {tab===0?<><p>Traduction française d’après l’anglais du manuel. Le mot à mot entre parenthèses est une aide ajoutée.{n>1?' Translittération ajoutée selon les conventions de la première leçon.':''}</p>
+ {tab===0?<><p>Traduction française d’après l’anglais du manuel. Les mots à mots ne sont affichés que lorsqu’ils figurent dans le manuel.{n>1?' Translittération ajoutée selon les conventions de la première leçon.':''}</p>
  {[intro,...lines].map((line,i)=>{
  if(line==='||')return null
  const [who,s,f,g]=(i?line:'|'+line).split('|')
  return <article key={i} style={{paddingBlock:12,borderTop:'1px solid #ccd5dc'}}>
  {who&&<strong>{String(i).padStart(2,'0')} · {who} · {latin(who)}</strong>}
  <div style={{display:'grid',gridTemplateColumns:'minmax(0,1.1fr) minmax(0,1fr)',gap:14}}>
- <Original s={s} url={url}/><div>{f}<div><em>({g})</em></div></div></div></article>})}</>:
+ <Original s={s} url={url}/><div>{n===5&&f?.includes('Monsieur, combien coûte le fromage ?')?<>{f.split('Monsieur,')[0]}Monsieur <em>(litt. : oncle)</em>,{f.split('Monsieur,')[1]}</>:f}</div></div></article>})}</>:
  tab===3?lesson[tab].split("\n\n").map((text,i)=><Course key={i} text={text}/>):<>
  {tab===4&&<p>Écris ta réponse, puis compare-la à la correction proposée pour Polyglotte.</p>}
  {lesson[tab].split('\n').map((line,i)=>{

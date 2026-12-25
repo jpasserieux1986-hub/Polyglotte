@@ -10,7 +10,7 @@ function PairTable({rows,url,headers=['Albanais','Français'],audio=true}){
  return <div className="supplementary-table-wrap" style={{overflowX:"auto"}}><table className="supplementary-table" style={{...tables,minWidth:headers.length>=4?headers.length*115:undefined}}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j} style={size}>{j===0&&audio?<Audio text={cell} url={url}/>:cell}</td>)}</tr>)}</tbody></table></div>
 }
 function Lines({rows,url}){
- return <div className="dialogue-list">{rows.map(([who,sq,fr],i)=><article key={i} className="dialogue-line dialogue-line-bilingual"><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={sq} url={url}/></div><p className="french-line">{fr}</p></article>)}</div>
+ return <div className="dialogue-list">{rows.map(([who,sq,fr],i)=><article key={i} className="dialogue-line dialogue-line-bilingual"><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={sq} url={url}/></div><p className="french-line">{(fr??'').replace(' (litt. ne se fatigue pas)','').replace(' (formules de malédiction employées ici affectueusement)','')}</p></article>)}</div>
 }
 export default function Albanian({item,url}){
  const tabs=[item.situationHeading||'I/ SITUATIONS','II/ GRAMMATICAL PATTERNS',...(item.readingSection?['III/ READING PASSAGE','IV/ DIALOGUE','V/ EXERCISES']:[item.reading?'III/ READING PASSAGE':'III/ DIALOGUE','IV/ EXERCISES'])]
