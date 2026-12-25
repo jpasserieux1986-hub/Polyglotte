@@ -2949,5 +2949,186 @@ export const japaneseSupplementaryLessons = [
       103,
       104
     ]
+  },
+  {
+    "id": "ja-manuel-20",
+    "sourceLessonNumber": 20,
+    "title": "Interdit de fumer",
+    "sourceTitle": "禁煙",
+    "sourceTitleLatin": "kin'en",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "この 辺 に タバコ屋 が あります か。",
+        "kono hen ni tabakoya ga arimasu ka",
+        "Y a-t-il un bureau de tabac dans les environs ?"
+      ],
+      [
+        "",
+        "あります。",
+        "arimasu",
+        "Oui."
+      ],
+      [
+        "",
+        "遠い です か。",
+        "tôi desu ka",
+        "Est-ce loin ?"
+      ],
+      [
+        "",
+        "いいえ、そんな に 遠く ありません。",
+        "iie, sonna ni tôku arimasen",
+        "Non, pas tellement."
+      ],
+      [
+        "",
+        "どこ です か。",
+        "doko desu ka",
+        "Où est-il ?"
+      ],
+      [
+        "",
+        "本屋 の 隣 です。",
+        "hon'ya no tonari desu",
+        "À côté de la librairie."
+      ],
+      [
+        "",
+        "まず この 道 を まっすぐ 行きます。",
+        "mazu kono michi o massugu ikimasu",
+        "D'abord vous prenez cette rue, tout droit."
+      ],
+      [
+        "",
+        "それから 左 に まがります。",
+        "sorekara hidari ni magarimasu",
+        "Puis vous tournez à gauche."
+      ],
+      [
+        "",
+        "右側 に 大きい 本屋 が あります。",
+        "migigawa ni ôkii hon'ya ga arimasu",
+        "Sur la droite, il y a une grande librairie."
+      ],
+      [
+        "",
+        "その 隣 です。",
+        "sono tonari desu",
+        "C'est juste à côté."
+      ],
+      [
+        "",
+        "ありがとう ございます。たすかりました。",
+        "arigatô gozaimasu. tasukarimashita",
+        "Merci. Je suis sauvé !"
+      ],
+      [
+        "",
+        "三日 前 から 禁煙 して いました が、",
+        "mikka mae kara kin'en shite imashita ga",
+        "J'avais arrêté de fumer depuis trois jours, mais…"
+      ],
+      [
+        "",
+        "続きません でした。",
+        "tsuzukimasen deshita",
+        "Je n'ai pas tenu."
+      ],
+      [
+        "",
+        "つらい です ね。",
+        "tsurai desu ne",
+        "C'est dur, oui."
+      ],
+      [
+        "",
+        "僕 も 禁煙 して います が、",
+        "boku mo kin'en shite imasu ga",
+        "Moi aussi, j'ai arrêté de fumer, mais…"
+      ],
+      [
+        "",
+        "タバコ が すいたい な。",
+        "tabako ga suitai na",
+        "J'ai envie d'une cigarette !"
+      ],
+      [
+        "",
+        "それでは 一緒 に タバコ屋 へ 行きましょう。",
+        "soredewa issho ni tabakoya e ikimashô",
+        "Alors, allons ensemble au bureau de tabac."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "今 何 を して います か。",
+        "solution": "Qu'est-ce que vous faites en ce moment ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "二十 年 前 から 東京 に 住んで います。",
+        "solution": "J'habite à Tokyo depuis vingt ans.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "田中 さん を 待って います が、来ません。",
+        "solution": "J'attends M. Tanaka, mais il ne vient pas.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "本屋 は 喫茶店 の 隣 に あります。",
+        "solution": "La librairie est à côté du café.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この トランク は そんな に 高く ありません。",
+        "solution": "Cette valise n'est pas tellement chère.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Ce n'est pas amusant.",
+        "prompt": "omoshiroku …",
+        "solution": "arimasen",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je suis en train de prendre mon petit-déjeuner.",
+        "prompt": "chôshoku o tabe … …",
+        "solution": "te imasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est une grande gare.",
+        "prompt": "… … desu",
+        "solution": "ôkii eki",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je travaille dans ce magasin depuis 6 ans.",
+        "prompt": "… … … kono mise de hataraite imasu",
+        "solution": "roku nen mae kara",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est la rue de droite ou de gauche ?",
+        "prompt": "… … no michi desu ka, … … … desu ka",
+        "solution": "migi — hidari no michi",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ]
   }
 ];
