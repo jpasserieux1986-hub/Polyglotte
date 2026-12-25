@@ -2313,5 +2313,180 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "rubriques et résumés provisoires",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-15",
+    "sourceLessonNumber": 15,
+    "title": "Времето — Le temps",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Какво е времето в Сребърна? (1)",
+        "Kakvo e vremeto v Srebarna?",
+        "Quel temps fait-il à Srebarna ?"
+      ],
+      [
+        "2",
+        "Вали дъжд, студено е. (2)",
+        "Vali dazhd, studeno e.",
+        "Il pleut, il fait froid."
+      ],
+      [
+        "3",
+        "Има ли вятър? (3)",
+        "Ima li vyatar?",
+        "Y a-t-il du vent ?"
+      ],
+      [
+        "4",
+        "Да, има силен вятър.",
+        "Da, ima silen vyatar.",
+        "Oui, il souffle un vent fort."
+      ],
+      [
+        "5",
+        "От време на време дъждът спира и има слънце. (4)",
+        "Ot vreme na vreme dazhdat spira i ima slantse.",
+        "De temps en temps, la pluie cesse et il y a du soleil."
+      ],
+      [
+        "6",
+        "Ела при мене. (5)",
+        "Ela pri mene.",
+        "Viens me voir."
+      ],
+      [
+        "7",
+        "Но времето не е хубаво.",
+        "No vremeto ne e hubavo.",
+        "Mais il ne fait pas beau."
+      ],
+      [
+        "8",
+        "Трябва да нося пуловер, яке. (6)",
+        "Tryabva da nosya pulover, yake.",
+        "Je dois emporter un pull-over, un blouson."
+      ],
+      [
+        "9",
+        "Не се колебай! (7)",
+        "Ne se kolebay!",
+        "N'hésite pas !"
+      ],
+      [
+        "10",
+        "Вземи ги и тръгвай! (8)",
+        "Vzemi gi i tragvay!",
+        "Prends-les et pars !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Какво est la forme neutre de l'interrogatif какъв ; време est neutre."
+      },
+      {
+        "number": 2,
+        "text": "Вали дъжд : il pleut. Студено е : il fait froid, construction impersonnelle."
+      },
+      {
+        "number": 3,
+        "text": "Вятър : vent ; pluriel ветрове."
+      },
+      {
+        "number": 4,
+        "text": "От време на време : de temps en temps. Спирам : s'arrêter."
+      },
+      {
+        "number": 5,
+        "text": "При мене : chez moi."
+      },
+      {
+        "number": 6,
+        "text": "Трябва да suivi du verbe conjugué exprime l'obligation."
+      },
+      {
+        "number": 7,
+        "text": "Не се колебай : impératif négatif du verbe réfléchi колебая се."
+      },
+      {
+        "number": 8,
+        "text": "Вземи et тръгвай sont des impératifs ; ги est le pronom complément pluriel."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Какво е времето?",
+        "solution": "Quel temps fait-il ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Времето е студено.",
+        "solution": "Il fait froid.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Времето е хубаво.",
+        "solution": "Il fait beau.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Има ли слънце?",
+        "solution": "Y a-t-il du soleil ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Има ли вятър?",
+        "solution": "Y a-t-il du vent ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Quel temps fait-il à Sofia ?",
+        "prompt": "... е времето в София?",
+        "solution": "Какво",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il pleut, il fait froid.",
+        "prompt": "... ... , студено е.",
+        "solution": "Вали дъжд",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il y a un vent fort.",
+        "prompt": "... ... вятър.",
+        "solution": "Има силен",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Mais de temps en temps, la pluie cesse et il y a du soleil.",
+        "prompt": "Но ... ... ... дъждът спира и има слънце.",
+        "solution": "от време на време",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Viens me rejoindre.",
+        "prompt": "Ела ... ... .",
+        "solution": "при мене",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
