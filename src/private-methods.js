@@ -5,3 +5,9 @@ export { bulgarianSupplementaryLessons } from './bulgarian-supplementary.js';
 export { swahiliSupplementaryLessons } from './swahili-supplementary.js';
 export { wolofSupplementaryLessons } from './wolof-supplementary.js';
 export { supplementaryLessons } from './supplementary-darija.js';
+
+export const xhosaSupplementaryLessons=[];
+export const shonaSupplementaryLessons=[];
+export const zuluSupplementaryLessons=[];
+export const hausaCourse={};
+export const farsiCourse={};

@@ -31,9 +31,33 @@ for(const [file,spec] of files){
    return row;
  });
  assert.equal(seen.size,Object.keys(spec.changes).length,'Private overlay IDs not found');
+ const append=spec.append||[];
+ assert(Array.isArray(append),'Invalid appended method entries');
+ const ids=new Set(next.map(x=>x.id));
+ for(const item of append){
+   assert(item&&typeof item.id==='string'&&!ids.has(item.id),'Duplicate appended lesson: '+item?.id);
+   assert(Number.isInteger(item.sourceLessonNumber)&&item.sourceLessonNumber>0&&typeof item.title==='string','Invalid appended method');
+   assert(Array.isArray(item.dialogue)&&Array.isArray(item.exercises),'Invalid appended lesson sections');
+   ids.add(item.id);next.push(item);
+ }
  output.push('export const '+spec.exportName+' = '+JSON.stringify(next)+';');
  const lines=next.filter(x=>!x.isReview).reduce((n,x)=>n+(x.dialogue?.length||0),0);
  console.log('Polyglotte: '+file+' updated '+seen.size+' entries; '+lines+' dialogue rows.');
 }
+const allowedExtras=['xhosaSupplementaryLessons','shonaSupplementaryLessons','zuluSupplementaryLessons','hausaCourse','farsiCourse'];
+const extra=payload.extraExports||{};
+for(const name of allowedExtras){
+ const value=extra[name]??(name.endsWith('Lessons')?[]:{});
+ assert(typeof value==='object'&&value!==null,'Invalid new language data');
+ if(name.endsWith('Lessons')){
+   assert(Array.isArray(value));
+   const ids=new Set();
+   for(const lesson of value){assert(typeof lesson.id==='string'&&!ids.has(lesson.id),'Invalid new lesson ID');ids.add(lesson.id);assert(Array.isArray(lesson.dialogue)&&Array.isArray(lesson.exercises),'Missing method sections');}
+ }
+ output.push('export const '+name+' = '+JSON.stringify(value)+';');
+ if(name.endsWith('Lessons'))console.log('Polyglotte: '+name+' '+value.length+' source lessons.');
+ else console.log('Polyglotte: '+name+' '+Object.values(value).reduce((n,l)=>n+Object.keys(l).length,0)+' original lessons.');
+}
+assert(Object.keys(extra).every(k=>allowedExtras.includes(k)),'Unexpected extra language export');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
-console.log('Polyglotte: authenticated private content applied to 7 language modules.');
+console.log('Polyglotte: authenticated private content and added languages applied.');
