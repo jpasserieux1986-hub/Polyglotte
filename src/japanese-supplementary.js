@@ -3987,6 +3987,139 @@ export const japaneseSupplementaryLessons = [
     ]
   },
   {
+    "id": "ja-manuel-27",
+    "sourceLessonNumber": 27,
+    "title": "Arrivée à l'aéroport",
+    "sourceTitle": "飛行場に着く",
+    "sourceTitleLatin": "hikôjô ni tsuku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "もしもし、正子 です。",
+        "moshimoshi, masako desu",
+        "Allô ! C'est Masako."
+      ],
+      [
+        "",
+        "飛行機 は 決まりました か。いつ 着きます か。",
+        "hikôki wa kimarimashita ka. itsu tsukimasu ka",
+        "Tu as décidé pour ton avion ? Tu arrives quand ?"
+      ],
+      [
+        "",
+        "JAL の 四百五十三 便、あさって の 午前 七時 十五分 に 成田 空港 に 着きます。",
+        "jaru no yonhyaku gojûsan bin, asatte no gozen shichi ji jûgo fun ni narita kûkô ni tsukimasu",
+        "J'arriverai à Narita après-demain à sept heures quinze, par le vol JAL 453."
+      ],
+      [
+        "",
+        "飛行場 まで 迎え に 行きます から ね。",
+        "hikôjô made mukae ni ikimasu kara ne",
+        "J'irai te chercher à l'aéroport."
+      ],
+      [
+        "",
+        "朝 早い から、箱崎 の エアターミナル まで リムジン バス で 行きます。そこで 会いましょう。",
+        "asa hayai kara, hakozaki no ea tâminaru made rimujin basu de ikimasu. soko de aimashô",
+        "Comme c'est tôt le matin, je prendrai le bus jusqu'au terminal de Hakozaki. Retrouvons-nous là-bas."
+      ],
+      [
+        "",
+        "大丈夫 です よ。早く 会いたい から 飛行場 まで 行きます。",
+        "daijôbu desu yo. hayaku aitai kara hikôjô made ikimasu",
+        "Non, ça va. J'ai hâte de te retrouver, j'irai à l'aéroport."
+      ],
+      [
+        "",
+        "必ず 行きます から、待って ください。",
+        "kanarazu ikimasu kara, matte kudasai",
+        "J'irai sans faute, alors attends-moi."
+      ],
+      [
+        "",
+        "そう です か。悪い わ ね。",
+        "sô desu ka. warui wa ne",
+        "Bon. Mais ça me gêne."
+      ],
+      [
+        "",
+        "荷物 は たくさん あります か。",
+        "nimotsu wa takusan arimasu ka",
+        "Tu as beaucoup de bagages ?"
+      ],
+      [
+        "",
+        "小さい バッグ 二つ だけ です。",
+        "chiisai baggu futatsu dake desu",
+        "Seulement deux petits sacs."
+      ],
+      [
+        "",
+        "えっ、それ だけ？ おみやげ は？",
+        "e, sore dake? omiyage wa?",
+        "Quoi ? Seulement ? Et les cadeaux ?"
+      ],
+      [
+        "",
+        "心配 しないで。いい 物 を 買って 来ました。",
+        "shinpai shinaide. ii mono o katte kimashita",
+        "Ne t'en fais pas. J'ai acheté de belles choses."
+      ],
+      [
+        "",
+        "じゃ、兄 と 一緒 に 飛行機 を 降りる 所 で 待って います。",
+        "ja, ani to issho ni hikôki o oriru tokoro de matte imasu",
+        "Bon, je t'attendrai avec mon frère à la sortie de l'avion."
+      ],
+      [
+        "",
+        "それでは、よろしく お願い します。",
+        "soredewa, yoroshiku onegai shimasu",
+        "Bon, alors, d'accord."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "写真 が たくさん あります。",
+        "solution": "Il y a beaucoup de photos.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "飛行機 が 見えました か。",
+        "solution": "Avez-vous vu les avions ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この アパート は 小さい から 買いません。",
+        "solution": "Je n'achète pas cet appartement parce qu'il est petit.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "今日 行く 会社 は ここ から 近い です。",
+        "solution": "La société où je vais aujourd'hui est près d'ici.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "明日 の 午前 八時 三十五分 に 着く と 思います。",
+        "solution": "Je pense qu'il arrivera demain matin à huit heures trente-cinq.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154
+    ]
+  },
+  {
     "id": "ja-manuel-28",
     "sourceLessonNumber": 28,
     "title": "Révision 4",
