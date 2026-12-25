@@ -15,11 +15,10 @@ export default function Georgian({item,url,Course}){
  return <section className="supplementary-workspace" style={{minWidth:0}}>
  <nav className="tabs" style={{flexWrap:'wrap'}} aria-label="Leçon de géorgien">{tabs.map((t,i)=><button key={i} aria-pressed={i===tab} className={i===tab?'active':''} onClick={()=>set(i)}>{t}</button>)}</nav>
  <section className="paper" style={{minWidth:0}}>
- <div className="section-kicker">Géorgien · Méthode {n}</div>
  {title?<><h3 lang="ka">{title}</h3><p className="title-translation">{source?.title??latin(title)} · {fr}</p></>:<h3>{item.title}</h3>}
  <div key={tab} className="ka-study" style={{fontSize:12,lineHeight:1.6,overflowWrap:'anywhere'}}>
  <style>{'.ka-study p,.ka-study td,.ka-study th{line-height:1.65}.ka-study td,.ka-study th{font-size:12px}.ka-study a[lang=ka]{white-space:normal;word-break:normal}.ka-study details{margin:8px 0}.ka-study summary{cursor:pointer}.ka-study textarea{padding:8px;border-radius:8px;border:1px solid #96a9b5}'}</style>
- {tab===0?<><p>Traduction française d’après l’anglais du manuel. Les mots à mots ne sont affichés que lorsqu’ils figurent dans le manuel.{n>1?' Translittération ajoutée selon les conventions de la première leçon.':' Translittération imprimée du manuel.'}{n===10?' À la réplique 15, le texte géorgien indique le troisième arrêt ; la traduction anglaise imprimée indique le deuxième. Le français suit le géorgien.':''}</p>
+ {tab===0?<>
  {[intro,...lines].map((line,i)=>{
  if(line==='||')return null
  const [who,s,f,g]=(i?line:'|'+line).split('|')
@@ -36,5 +35,5 @@ export default function Georgian({item,url,Course}){
  {tab===4?<><label style={{display:'block',fontSize:16}}>{s}<textarea rows={2} style={{display:'block',width:'100%',boxSizing:'border-box',fontSize:18}} lang="ka" defaultValue={answers[i]||''} onChange={e=>{answers[i]=e.target.value}}/></label><details><summary>Voir la correction</summary><Original s={f} url={url}/></details></>:
  <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:12}}><Original s={s} url={url}/><div><strong>{f}</strong><div>{note}</div></div></div>}
  </article>})}</>}
- </div></section></section>
+ </div><details className="lesson-source-details"><summary>Source et remarques du document</summary><p>Géorgien · Méthode {n}</p><p>Traduction française d’après l’anglais du manuel. Les mots à mots ne sont affichés que lorsqu’ils figurent dans le manuel.{n>1?' Translittération ajoutée selon les conventions de la première leçon.':' Translittération imprimée du manuel.'}{n===10?' À la réplique 15, le texte géorgien indique le troisième arrêt ; la traduction anglaise imprimée indique le deuxième. Le français suit le géorgien.':''}</p></details></section></section>
 }

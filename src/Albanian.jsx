@@ -15,7 +15,7 @@ function Lines({rows,url}){
 }
 export default function Albanian({item,url}){
  const tabs=['I · Situations','II · Grammaire',...(item.readingSection?['III · Lecture','IV · Dialogue','V · Exercices']:[item.reading?'III · Lecture':'III · Dialogue','IV · Exercices'])]
- const [tab,setTab]=useState(0),[answers,setAnswers]=useState({})
+ const [tab,setTab]=useState(item.readingSection?3:2),[answers,setAnswers]=useState({})
  if(item.sourceSupplementaryReading)return <section className="supplementary-workspace"><section className="paper"><div className="section-kicker">ALBANAIS · LECTURES COMPLÉMENTAIRES</div><h3>{item.title}</h3><p className="muted">{item.sourcePages} · {item.sourceTranslationStatus}</p>{item.readingGroups.map((g,i)=><section key={i}><h3 lang="sq">{g.title}</h3><p className="title-translation">{g.frTitle}</p>{g.credit&&<p className="muted">{g.credit}</p>}<Lines rows={g.lines} url={url}/></section>)}</section></section>;
  const dialogue=item.dialogueSection
  const currentText=tab===2&&item.readingSection?item.readingSection:dialogue
@@ -23,8 +23,6 @@ export default function Albanian({item,url}){
  return <section className="supplementary-workspace" style={{minWidth:0}}>
   <nav className="tabs" aria-label="Rubriques de l’unité d’albanais" style={{flexWrap:'wrap'}}>{tabs.map((t,i)=><button type="button" className={tab===i?'active':''} aria-pressed={tab===i} key={t} onClick={()=>setTab(i)}>{t}</button>)}</nav>
   <section className="paper" style={{minWidth:0}}>
-   <small className="muted">Colloquial Albanian · Isa Zymberi · {item.sourcePages}</small>
-   <h3>Unité {item.sourceLessonNumber}</h3>
    <h3 lang="sq" style={{fontSize:12}}>{textTab?currentText.title:item.sourceTitle}</h3>
    <p className="title-translation" style={{fontSize:12}}>{textTab?currentText.frTitle:dialogue.frTitle}</p>
    {tab===0&&item.situations.map((s,i)=><section key={i} style={{marginTop:10}}>
@@ -36,6 +34,7 @@ export default function Albanian({item,url}){
     {currentText.vocabulary.length>0&&<section style={{marginTop:10}}><h3>Vocabulaire</h3>{currentText.note&&<p className="muted" style={size}>{currentText.note}</p>}<PairTable rows={currentText.vocabulary} url={url}/></section>}
     {currentText.extra?.map((e,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
    </>}
+   <details className="lesson-source-details"><summary>Source du document</summary><p>Unité {item.sourceLessonNumber} · Colloquial Albanian · Isa Zymberi · {item.sourcePages}</p></details>
    {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>{item.sourceAnswerNotes?.length>0&&<aside className="muted"><h4>Remarques sur le corrigé imprimé</h4>{item.sourceAnswerNotes.map((n,i)=><p key={i}>{n}</p>)}</aside>}
     {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>} {g.choices?.length>0&&<PairTable rows={g.choices} url={url} headers={["Lettre","Options"]} audio={false}/>}<div>{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
