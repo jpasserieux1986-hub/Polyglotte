@@ -6688,5 +6688,102 @@ export const japaneseSupplementaryLessons = [
       309,
       310
     ]
+  },
+  {
+    "id": "ja-manuel-49",
+    "sourceLessonNumber": 49,
+    "title": "Révision 7 — Les verbes",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "今晩 早く 帰りたい なあ。",
+        "konban hayaku kaeritai naa",
+        "Comme je voudrais rentrer à la maison de bonne heure ce soir !"
+      ],
+      [
+        "2",
+        "帰る。帰ります。帰らない。",
+        "kaeru. kaerimasu. kaeranai",
+        "Je rentre (degré moins). Je rentre (degré moyen). Je ne rentre pas."
+      ],
+      [
+        "3",
+        "いろいろ な 質問 を した けれども、子供 が 答えなかった。",
+        "iroiro na shitsumon o shita keredomo, kodomo ga kotaenakatta",
+        "J’ai posé toutes sortes de questions, mais l’enfant n’a pas répondu."
+      ],
+      [
+        "4",
+        "答える。答えます。答えない。答えたい。",
+        "kotaeru. kotaemasu. kotaenai. kotaetai",
+        "Je réponds. Je réponds. Je ne réponds pas. Je veux répondre."
+      ],
+      [
+        "5",
+        "とても こまって います よ。ホテル が 皆 混んで いる ので、来月 の 予約 が できなかった の です。",
+        "totemo komatte imasu yo. hoteru ga minna konde iru node, raigetsu no yoyaku ga dekinakatta no desu",
+        "Je suis très ennuyé. Comme les hôtels sont tous pleins, je n’ai pas pu faire de réservation pour le mois prochain."
+      ],
+      [
+        "6",
+        "できる。できます。できない。",
+        "dekiru. dekimasu. dekinai",
+        "Être possible. Être possible. Ne pas être possible."
+      ],
+      [
+        "7",
+        "足 が 痛い から、病院 まで 歩かない。バス で 行く わ。",
+        "ashi ga itai kara, byôin made arukanai. basu de iku wa",
+        "Comme j’ai mal aux pieds, je ne marche pas jusqu’à l’hôpital. J’y vais en bus."
+      ],
+      [
+        "8",
+        "歩く。歩きます。歩かなかった。歩きたい。",
+        "aruku. arukimasu. arukanakatta. arukitai",
+        "Je marche. Je marche. Je n’ai pas marché. Je veux marcher."
+      ],
+      [
+        "9",
+        "この 本 は すすめない よ。全然 おもしろくない 本 だ よ。",
+        "kono hon wa susumenai yo. zenzen omoshirokunai hon da yo",
+        "Je ne te recommande pas ce livre. C’est vraiment un livre sans intérêt."
+      ],
+      [
+        "10",
+        "すすめる。すすめます。すすめなかった。",
+        "susumeru. susumemasu. susumenakatta",
+        "Je recommande. Je recommande. Je n’ai pas recommandé."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Les verbes : les suffixes s’ajoutent à une ou plusieurs bases. Le degré moyen utilise ます et ses dérivés."
+      },
+      {
+        "number": "1.1",
+        "text": "Suffixes au degré moins : ない (négation), なかった (négation passée), たい (désir). Exemples : 行かない, 出なかった, 会いたい."
+      },
+      {
+        "number": "1.2",
+        "text": "Les deux sortes de verbes : base unique (出る → 出ます, 出ない, 出た, 出たい ; 食べる ; 見る) ou changement de voyelle (行く → 行きます, 行きたい, 行かない). Les terminaisons en iru ou eru ne suffisent pas à identifier le premier groupe."
+      },
+      {
+        "number": "1.3",
+        "text": "Le degré plus : certains verbes ont des équivalents spécifiques, par exemple なさる, うかがう, いらっしゃる, でございます. Les formes honorifiques et humbles distinguent les actions de l’interlocuteur et celles du locuteur, contrairement au degré moyen."
+      }
+    ],
+    "exercises": [],
+    "leaves": [
+      311,
+      312,
+      313,
+      314,
+      315,
+      316
+    ],
+    "partial": true,
+    "notesStatus": "résumé des sections originales, transcription intégrale et furigana à compléter"
   }
 ];
