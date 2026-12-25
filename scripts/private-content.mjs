@@ -66,6 +66,10 @@ assert(Object.keys(extra).every(k=>allowedExtras.includes(k)),'Unexpected extra 
 for(const [file,name] of [['german-supplementary','germanSupplementaryLessons'],['greek-supplementary','greekSupplementaryLessons'],['portuguese-supplementary','portugueseSupplementaryLessons']]){
  const source=(await import(new URL('../src/'+file+'.js',here).href))[name];assert(Array.isArray(source),'Missing method '+name);exported[name]=source;
 }
+exported.darijaSourceMeta={questionDetails:{},vocabularyPatches:{},sourceExercisePatches:{}};
+exported.originalCourseAdditions={};
+exported.albanianMethodAdditions=[];
+exported.originalCourseMetadata={titles:{},corrections:[]};
 exported.russianSupplementaryBase=(await import(new URL('../src/russian-supplementary.js',here).href)).russianSupplementaryLessons;
 exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
@@ -86,6 +90,41 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='albanianRestore'){
+   assert(op.exportName==='albanianMethodAdditions'&&Array.isArray(op.entries),'Invalid Albanian restoration');
+   const list=exported.albanianMethodAdditions;let last=list.at(-1)?.sourceLessonNumber??16;
+   for(const item of op.entries){assert(item.id==='sq-les-'+(last+1)&&item.sourceLessonNumber===last+1&&typeof item.sourceTitle==='string'&&Array.isArray(item.grammar)&&Array.isArray(item.situations)&&Array.isArray(item.exerciseGroups)&&Array.isArray(item.dialogue)&&Array.isArray(item.vocabulary),'Invalid Albanian source unit');list.push(item);last++;}
+   console.log('Polyglotte: layer '+layerNo+' restored Albanian source units through '+last);continue;
+  }
+  if(op.kind==='darijaPatch'){
+   assert(op.exportName==='supplementaryLessons'&&Array.isArray(op.entries)&&Array.isArray(op.newLessons),'Invalid Darija patch');
+   const list=exported.supplementaryLessons;assert(Array.isArray(list));const ids=new Set(list.map(x=>x.id));
+   const dialogueValid=rows=>Array.isArray(rows)&&rows.every(r=>Array.isArray(r)&&r.length===4&&r.every(v=>typeof v==='string'));
+   for(const e of op.entries){const item=list.find(x=>x.id===e.id);assert(item&&Object.keys(e.fields).every(k=>['dialogue','questions'].includes(k))&&dialogueValid(e.fields.dialogue)&&Array.isArray(e.fields.questions),'Invalid source Darija lesson');Object.assign(item,e.fields,{auditNotes:e.auditNotes||[],sourceAudit:true});}
+   for(const item of op.newLessons){assert(/^darija-docx-[a-z-]+$/.test(item.id)&&!ids.has(item.id)&&dialogueValid(item.dialogue)&&Array.isArray(item.questions)&&typeof item.title==='string','Invalid new Darija source');ids.add(item.id);list.push({...item,sourceAudit:true});}
+   const meta=op.meta;assert(meta&&Object.keys(meta).every(k=>['questionDetails','vocabularyPatches','sourceExercisePatches','sourceGrammarTable'].includes(k)),'Unexpected Darija meta');
+   for(const [id,rows]of Object.entries(meta.questionDetails)){assert(ids.has(id)&&Array.isArray(rows)&&rows.every(q=>['fr','darija','latin','answerDarija','answerLatin','answerFr'].every(k=>typeof q[k]==='string')),'Invalid Darija source questions');}
+   for(const [id,rows]of Object.entries(meta.vocabularyPatches)){assert(ids.has(id)&&Array.isArray(rows)&&rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')),'Invalid source vocabulary');}
+   for(const id of Object.keys(meta.sourceExercisePatches))assert(ids.has(id),'Unknown Darija exercise lesson');
+   Object.assign(exported.darijaSourceMeta,meta);
+   console.log('Polyglotte: layer '+layerNo+' Darija '+op.entries.length+' source audits and '+op.newLessons.length+' additional lessons.');continue;
+  }
+  if(op.kind==='originalCourses'){
+   assert(op.exportName==='originalCourseAdditions'&&op.courses&&typeof op.courses==='object','Invalid original course bundle');
+   for(const [language,levels]of Object.entries(op.courses)){
+    assert(/^[a-z]+$/.test(language));const current=exported.originalCourseAdditions[language]??={};
+    for(const [level,lessons]of Object.entries(levels)){assert(/^(A0|A1|A2|B1|B2|C1|C2)$/.test(level)&&!Object.hasOwn(current,level),'Duplicate original course level');assert.deepEqual(Object.keys(lessons),['1','2','3','4','5']);
+     for(const lesson of Object.values(lessons)){assert(typeof lesson.title==='string'&&typeof lesson.titleFr==='string'&&typeof lesson.setting==='string'&&lesson.dialogue?.length===10&&lesson.dialogue.every(r=>['speaker','original','fr'].every(k=>typeof r[k]==='string')&&(language==='portuguese'?r.latin==null||r.latin==='':typeof r.latin==='string'))&&lesson.grammar?.length&&lesson.vocabulary?.length&&lesson.exercises?.length,'Incomplete original lesson');}
+     current[level]=lessons;
+    }
+   }
+   console.log('Polyglotte: layer '+layerNo+' new original courses '+Object.keys(op.courses).length+' languages.');continue;
+  }
+  if(op.kind==='originalMetadata'){
+   assert(op.exportName==='originalCourseMetadata'&&op.titles&&Array.isArray(op.corrections),'Invalid original metadata');
+   for(const levels of Object.values(op.titles))for(const lessons of Object.values(levels))for(const data of Object.values(lessons))assert(typeof data.title==='string'&&typeof data.titleFr==='string','Invalid bilingual title');
+   exported.originalCourseMetadata={titles:op.titles,corrections:op.corrections};console.log('Polyglotte: layer '+layerNo+' verified bilingual titles and corrections.');continue;
+  }
   if(op.kind==='coursePatch'){
    assert(op.exportName==='hausaCourse','Only the original Hausa course is patchable by this operation');
    assert(Array.isArray(op.entries),'Missing course patch entries');

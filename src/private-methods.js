@@ -20,3 +20,7 @@ export { germanSupplementaryLessons } from './german-supplementary.js';
 export { greekSupplementaryLessons } from './greek-supplementary.js';
 export { portugueseSupplementaryLessons } from './portuguese-supplementary.js';
 export { russianSupplementaryLessons as russianSupplementaryBase } from './russian-supplementary.js';
+export const darijaSourceMeta={questionDetails:{},vocabularyPatches:{},sourceExercisePatches:{}};
+export const originalCourseAdditions={};
+export const originalCourseMetadata={titles:{},corrections:[]};
+export const albanianMethodAdditions=[];

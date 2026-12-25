@@ -213,7 +213,7 @@ export function buildIndex(options,base,books,special){
    for(const pair of extra[o.id]?.split(';')||[])add(...pair.split('='))
   }
   for(const d of x.dialogue||[]){
-   if(Array.isArray(d))add(d[1],d[3]??d[2],d.length>3?d[2]:'','Dialogue',true)
+   if(Array.isArray(d)){if(x.id?.startsWith('wo-'))add(d[1],d[2],'','Dialogue',true);else add(d[1],d[3]??d[2],d.length>3?d[2]:'','Dialogue',true)}
    else add(d.original,d.fr,d.latin,'Dialogue',true)
   }
   for(const e of x.exercises||[]){
@@ -256,11 +256,11 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  <div className="section-kicker">{language.name} ↔ Français</div><h3>Dictionnaire des leçons</h3>
  <input autoFocus type="search" dir="auto" aria-label="Rechercher dans le dictionnaire" placeholder="Mot, expression ou translittération…" value={q} onChange={e=>{setQ(e.target.value);setLimit(25)}}/>
  <div className="pg-modes">{[['both','Les deux sens'],['local',language.name+' → Français'],['fr','Français → '+language.name]].map(([id,label])=><button key={id} aria-pressed={mode===id} onClick={()=>{setMode(id);setLimit(25)}}>{label}</button>)}</div>
- <p className="muted" role="status">{q?results.length+' résultat(s)':count+' mots et expressions · '+(index.length-count)+' exemples'}</p>
+ <p className="muted" role="status">{q?results.length+' résultat(s)':count?count+' mots et expressions · '+(index.length-count)+' exemples':index.length+' phrases et exemples (lexique à compléter)'}</p>
  {books.some(b=>b.scans||b.reviewPages)&&<small>Les pages en image sont partiellement indexées.</small>}
  {!results.length&&<p>Essaie une forme plus courte ou les deux sens de recherche.</p>}
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
- const local=<div><a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>{r.latin&&language.id!=='portuguese'&&<small dir="ltr">{r.latin}</small>}</div>
+ const local=<div><a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
  const french=<div>{r.fr}</div>
  return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{r.kind||(r.example?'Exemple':'Lexique')}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}

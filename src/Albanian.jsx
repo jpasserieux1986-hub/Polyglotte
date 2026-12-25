@@ -3,17 +3,18 @@ import React,{useState} from 'react'
 const tables={width:'100%',tableLayout:'fixed',overflowWrap:'anywhere'}
 const size={fontSize:12,lineHeight:1.55,verticalAlign:'top'}
 function Marked({text}){return String(text).split(/(\*\*[^*]+\*\*)/).map((part,i)=>part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part)}
+function French({text}){return String(text??'').split(/(\*[^*]+\*|\(litt\.[^)]*\))/g).map((part,i)=>part.startsWith('*')&&part.endsWith('*')?<em key={i}>{part.slice(1,-1)}</em>:part.startsWith('(litt.')?<em key={i}>{part}</em>:part)}
 function Audio({text,url}){
- return <a lang="sq" href={url('albanian',text)} target="_blank" rel="noreferrer" aria-label={'Ouvrir dans Google Traduction : '+text} className="original-line" style={{fontSize:14,lineHeight:1.35,background:"transparent",boxShadow:"none",textDecoration:"none"}}>{text} <small aria-hidden="true">▶</small></a>
+ return <a lang="sq" href={url('albanian',text)} target="_blank" rel="noreferrer" aria-label={'Ouvrir dans Google Traduction : '+text} className="original-line" style={{fontSize:12,lineHeight:1.35,background:"transparent",boxShadow:"none",textDecoration:"none"}}>{text} <small aria-hidden="true">▶</small></a>
 }
 function PairTable({rows,url,headers=['Albanais','Français'],audio=true}){
  return <div className="supplementary-table-wrap" style={{overflowX:"auto"}}><table className="supplementary-table" style={{...tables,minWidth:headers.length>=4?headers.length*115:undefined}}><thead><tr>{headers.map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j} style={size}>{j===0&&audio?<Audio text={cell} url={url}/>:cell}</td>)}</tr>)}</tbody></table></div>
 }
 function Lines({rows,url}){
- return <div className="dialogue-list">{rows.map(([who,sq,fr],i)=><article key={i} className="dialogue-line dialogue-line-bilingual"><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={sq} url={url}/></div><p className="french-line">{(fr??'').replace(' (litt. ne se fatigue pas)','').replace(' (formules de malédiction employées ici affectueusement)','')}</p></article>)}</div>
+ return <div className="dialogue-list">{rows.map(([who,sq,fr],i)=><article key={i} className="dialogue-line dialogue-line-bilingual"><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={sq} url={url}/></div><p className="french-line"><French text={fr}/></p></article>)}</div>
 }
 export default function Albanian({item,url}){
- const tabs=[item.situationHeading||'I/ SITUATIONS','II/ GRAMMATICAL PATTERNS',...(item.readingSection?['III/ READING PASSAGE','IV/ DIALOGUE','V/ EXERCISES']:[item.reading?'III/ READING PASSAGE':'III/ DIALOGUE','IV/ EXERCISES'])]
+ const tabs=['I · Situations','II · Grammaire',...(item.readingSection?['III · Lecture','IV · Dialogue','V · Exercices']:[item.reading?'III · Lecture':'III · Dialogue','IV · Exercices'])]
  const [tab,setTab]=useState(0),[answers,setAnswers]=useState({})
  const dialogue=item.dialogueSection
  const currentText=tab===2&&item.readingSection?item.readingSection:dialogue
@@ -22,20 +23,20 @@ export default function Albanian({item,url}){
   <nav className="tabs" aria-label="Rubriques de l’unité d’albanais" style={{flexWrap:'wrap'}}>{tabs.map((t,i)=><button type="button" className={tab===i?'active':''} aria-pressed={tab===i} key={t} onClick={()=>setTab(i)}>{t}</button>)}</nav>
   <section className="paper" style={{minWidth:0}}>
    <small className="muted">Colloquial Albanian · Isa Zymberi · {item.sourcePages}</small>
-   <h3>Unit {item.sourceLessonNumber}</h3>
-   <h3 lang="sq" style={{fontSize:14}}>{textTab?currentText.title:item.sourceTitle}</h3>
+   <h3>Unité {item.sourceLessonNumber}</h3>
+   <h3 lang="sq" style={{fontSize:12}}>{textTab?currentText.title:item.sourceTitle}</h3>
    <p className="title-translation" style={{fontSize:12}}>{textTab?currentText.frTitle:dialogue.frTitle}</p>
    {tab===0&&item.situations.map((s,i)=><section key={i} style={{marginTop:10}}>
     <h3>{s.label||("Situation "+(i+1))}</h3>{s.vocabulary.length>0&&<PairTable rows={s.vocabulary} url={url}/>}<Lines rows={s.lines} url={url}/>
    </section>)}
-   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows?.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Numbers','Numbers']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
+   {tab===1&&item.grammar.map((s,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{s.title}</h3><p>{s.text}</p>{s.rows?.length>0&&<PairTable rows={s.rows} url={url} headers={s.headers||(s.title==='Numbers to 100'?['Nombres','Nombres']:['Albanais','Équivalent / forme associée'])} audio={false}/>}</section>)}
    {textTab&&<>
     <Lines rows={currentText.lines} url={url}/>
-    {currentText.vocabulary.length>0&&<section style={{marginTop:10}}><h3 lang="en">Vocabulary</h3>{currentText.note&&<p className="muted" style={size}>{currentText.note}</p>}<PairTable rows={currentText.vocabulary} url={url}/></section>}
+    {currentText.vocabulary.length>0&&<section style={{marginTop:10}}><h3>Vocabulaire</h3>{currentText.note&&<p className="muted" style={size}>{currentText.note}</p>}<PairTable rows={currentText.vocabulary} url={url}/></section>}
     {currentText.extra?.map((e,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{e.title}</h3>{e.text&&<p>{e.text}</p>}<PairTable rows={e.rows} url={url}/></section>)}
    </>}
-   {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>
-    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>} {g.choices?.length>0&&<PairTable rows={g.choices} url={url} headers={["Letter","Options"]} audio={false}/>}<div>{g.rows.map(([prompt,solution],j)=>{
+   {tab===tabs.length-1&&<><p className="muted">Corrigé du manuel : pages {item.answerPages}. Les exercices de traduction vers l’anglais sont adaptés au français.</p>{item.sourceAnswerNotes?.length>0&&<aside className="muted"><h4>Remarques sur le corrigé imprimé</h4>{item.sourceAnswerNotes.map((n,i)=><p key={i}>{n}</p>)}</aside>
+    {item.exerciseGroups.map((g,i)=><section key={i} style={{marginTop:10}}><h3 lang="en">{g.title}</h3>{g.example&&<p style={size}>{g.example}</p>}{g.note&&<p className="muted" style={size}>{g.note}</p>}{g.vocabulary?.length>0&&<PairTable rows={g.vocabulary} url={url}/>} {g.choices?.length>0&&<PairTable rows={g.choices} url={url} headers={["Lettre","Options"]} audio={false}/>}<div>{g.rows.map(([prompt,solution],j)=>{
      const key=i+'-'+j
      return <article className="exercise-card" key={key}><label htmlFor={'sq-answer-'+key} style={{fontSize:12,display:'block',marginBottom:8,overflowWrap:'anywhere',whiteSpace:'pre-wrap'}}>{j+1}. <Marked text={prompt}/></label>
       <textarea id={'sq-answer-'+key} className="answer-input" rows={prompt.length>180?5:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>

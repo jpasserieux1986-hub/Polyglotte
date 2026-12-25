@@ -72,6 +72,18 @@
         "russian": "early source 1–6",
         "romanian": "source corrections 1 and 3"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0006.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0006",
+      "scope": {
+        "darija": "22 existing source audits, 15 source additions, source question/vocabulary/exercise metadata",
+        "bulgarian": "5–14 source audit complete",
+        "russian": "5 final audit corrections",
+        "turkish": "5 complete revision sections; source anchors/nonreview corrections",
+        "albanian": "restored source 17–20, new checked source 21–22",
+        "originalCourses": "60 new original lessons, requested levels and bilingual titles audit"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
