@@ -6092,5 +6092,126 @@ export const japaneseSupplementaryLessons = [
       279,
       280
     ]
+  },
+  {
+    "id": "ja-manuel-45",
+    "sourceLessonNumber": 45,
+    "title": "La banque",
+    "sourceTitle": "銀行",
+    "sourceTitleLatin": "ginkô",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "度々 日本 に 来る から、口座 を 開きたい の です が。",
+        "tabitabi nihon ni kuru kara, kôza o hirakitai no desu ga",
+        "Comme je viens souvent au Japon, je voudrais ouvrir un compte."
+      ],
+      [
+        "",
+        "口座 は 簡単 に 開く こと が できます か。",
+        "kôza wa kantan ni hiraku koto ga dekimasu ka",
+        "Est-ce qu'on peut facilement ouvrir un compte ?"
+      ],
+      [
+        "",
+        "はい、普通 口座 なら、外国人 でも 開く こと が できます。",
+        "hai, futsû kôza nara, gaikokujin demo hiraku koto ga dekimasu",
+        "Oui, même un étranger peut ouvrir un compte courant."
+      ],
+      [
+        "",
+        "それでは、私 も 口座 を 開きましょう。",
+        "soredewa, watakushi mo kôza o hirakimashô",
+        "Alors, je vais ouvrir un compte moi aussi."
+      ],
+      [
+        "",
+        "後 二日 で カナダ へ 帰ります。",
+        "ato futsuka de kanada e kaerimasu",
+        "Dans deux jours, je rentre au Canada."
+      ],
+      [
+        "",
+        "帰国 の 前 に、残った 日本円 を 預けて いく こと に しました。",
+        "kikoku no mae ni, nokotta nihon en o azukete iku koto ni shimashita",
+        "Avant de rentrer, j'ai décidé de déposer les yens qui me restent."
+      ],
+      [
+        "",
+        "普通 口座 でも 利子 が つきます から、",
+        "futsû kôza demo rishi ga tsukimasu kara",
+        "Comme même un compte courant rapporte des intérêts,"
+      ],
+      [
+        "",
+        "来年 の 冬 また 日本 に 遊び に 来る 時、",
+        "rainen no fuyu mata nihon ni asobi ni kuru toki",
+        "lorsque vous reviendrez au Japon l'hiver prochain,"
+      ],
+      [
+        "",
+        "お金 が 増えて います。",
+        "okane ga fuete imasu",
+        "votre argent aura fructifié."
+      ],
+      [
+        "",
+        "じゃ、明日 一時 半 に 銀行 の 前 で 会いましょう。",
+        "ja, ashita ichiji han ni ginkô no mae de aimashô",
+        "Alors, retrouvons-nous demain à une heure et demie devant la banque."
+      ],
+      [
+        "",
+        "翌日、銀行 の 前 で",
+        "yokujitsu, ginkô no mae de",
+        "Le lendemain, devant la banque."
+      ],
+      [
+        "",
+        "予定外 の 買物 を した ので、お金 が すっかり なく なって しまいました。",
+        "yoteigai no kaimono o shita node, okane ga sukkari nakunatte shimaimashita",
+        "J'ai fait des achats imprévus et je n'ai plus du tout d'argent."
+      ],
+      [
+        "",
+        "だから、口座 を 開く こと が できなく なりました。",
+        "dakara, kôza o hiraku koto ga dekinaku narimashita",
+        "Je ne peux donc plus ouvrir de compte."
+      ],
+      [
+        "",
+        "それに 空港 まで の バス代 も なく なって しまいました。",
+        "soreni kûkô made no basudai mo nakunatte shimaimashita",
+        "De plus, je n'ai même plus de quoi payer le bus jusqu'à l'aéroport."
+      ],
+      [
+        "",
+        "空港 では 施設 使用料 も 払わなければ なりません。",
+        "kûkô de wa shisetsu shiyôryô mo harawanakereba narimasen",
+        "À l'aéroport, il faut aussi payer la taxe d'utilisation des installations."
+      ],
+      [
+        "",
+        "こんな お願い で 悪い けれど、一万円 貸して くれません か。",
+        "konna onegai de warui keredo, ichiman en kashite kuremasen ka",
+        "Je suis désolé de vous demander cela, mais pourriez-vous me prêter dix mille yens ?"
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288
+    ]
   }
 ];
