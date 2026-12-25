@@ -3130,5 +3130,105 @@ export const japaneseSupplementaryLessons = [
       109,
       110
     ]
+  },
+  {
+    "id": "ja-manuel-21",
+    "sourceLessonNumber": 21,
+    "title": "Révision 3",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "二 年 前 に 家内 と フランス へ 行きました。",
+        "ni nen mae ni kanai to furansu e ikimashita",
+        "Il y a deux ans, je suis allé en France avec ma femme."
+      ],
+      [
+        "",
+        "お坊ちゃん も 一緒 に 行きました か。",
+        "obôchan mo issho ni ikimashita ka",
+        "Votre petit garçon est-il venu aussi ?"
+      ],
+      [
+        "",
+        "いいえ、行きません でした。",
+        "iie, ikimasen deshita",
+        "Non."
+      ],
+      [
+        "",
+        "駅 は 遠く ありません。近い です。",
+        "eki wa tôku arimasen. chikai desu",
+        "La gare n'est pas loin. Elle est proche."
+      ],
+      [
+        "",
+        "右 の 道 で は ありません。左 の 道 です。",
+        "migi no michi de wa arimasen. hidari no michi desu",
+        "Ce n'est pas la rue de droite. C'est celle de gauche."
+      ],
+      [
+        "",
+        "この 写真 の 人 は 隣 の 人 の お嬢さん です。",
+        "kono shashin no hito wa tonari no hito no ojôsan desu",
+        "La personne sur cette photo est la fille de notre voisin."
+      ],
+      [
+        "",
+        "うつくしい 人 より おもしろい 人 が いい です。",
+        "utsukushii hito yori omoshiroi hito ga ii desu",
+        "Plutôt qu'une belle personne, je préfère une personne intéressante."
+      ],
+      [
+        "",
+        "土曜日 です か、日曜日 です か。",
+        "doyôbi desu ka, nichiyôbi desu ka",
+        "C'est samedi ou dimanche ?"
+      ],
+      [
+        "",
+        "この 映画 は おもしろく ありません。",
+        "kono eiga wa omoshiroku arimasen",
+        "Ce film n'est pas intéressant."
+      ],
+      [
+        "",
+        "この 古い 本 を 一万 円 で 買いました。高い 本 でした。",
+        "kono furui hon o ichi man en de kaimashita. takai hon deshita",
+        "J'ai acheté ce vieux livre pour 10 000 yens. C'était un livre cher."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Les kanji ou caractères chinois."
+      },
+      {
+        "number": 2,
+        "text": "Les adjectifs : forme négative et place de l'adjectif."
+      },
+      {
+        "number": 3,
+        "text": "Les particules enclitiques : より et は."
+      },
+      {
+        "number": 4,
+        "text": "Les verbes : système à trois degrés, plein, moyen et modeste."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116
+    ]
   }
 ];
