@@ -2488,5 +2488,186 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-16",
+    "sourceLessonNumber": 16,
+    "title": "Развлечения — Les loisirs",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Какво ще правим цяла седмица в това лошо време? (1)(2)",
+        "Kakvo shte pravim tsyala sedmitsa v tova losho vreme?",
+        "Que ferons-nous toute une semaine par ce mauvais temps ?"
+      ],
+      [
+        "2",
+        "Не се тревожи, вечер ще слушаме музика, ще играем на карти. (3)",
+        "Ne se trevozhi, vecher shte slushame muzika, shte igraem na karti.",
+        "Ne t'inquiète pas, le soir nous écouterons de la musique, nous jouerons aux cartes."
+      ],
+      [
+        "3",
+        "Ще каним приятели, ще излизаме с колата. (4)",
+        "Shte kanim priyateli, shte izlizame s kolata.",
+        "Nous inviterons des amis, nous sortirons en voiture."
+      ],
+      [
+        "4",
+        "Това е ваканция! (5)",
+        "Tova e vakantsiya!",
+        "Ça, c'est des vacances !"
+      ],
+      [
+        "5",
+        "Добре, тръгвам.",
+        "Dobre, tragvam.",
+        "Bon, je pars."
+      ],
+      [
+        "6",
+        "Дано от утре да не вали. (6)",
+        "Dano ot utre da ne vali.",
+        "Pourvu qu'il ne pleuve pas à partir de demain."
+      ],
+      [
+        "7",
+        "Може би ще имаме късмет!",
+        "Mozhe bi shte imame kasmet!",
+        "Nous aurons peut-être de la chance !"
+      ],
+      [
+        "8",
+        "Кога идваш?",
+        "Koga idvash?",
+        "Quand viens-tu ?"
+      ],
+      [
+        "9",
+        "Пристигам в петък вечер.",
+        "Pristigam v petak vecher.",
+        "J'arrive vendredi soir."
+      ],
+      [
+        "10",
+        "Чакам те. (7)",
+        "Chakam te.",
+        "Je t'attends."
+      ],
+      [
+        "11",
+        "До скоро виждане. (8)",
+        "Do skoro vizhdane.",
+        "À bientôt !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Le futur se forme avec la particule invariable ще suivie du présent."
+      },
+      {
+        "number": 2,
+        "text": "Цял : entier ; лош : mauvais. Accord des adjectifs."
+      },
+      {
+        "number": 3,
+        "text": "Не се тревожи : impératif négatif. Вечер : le soir. Играя на карти : jouer aux cartes."
+      },
+      {
+        "number": 4,
+        "text": "Каня : inviter. Излизам : sortir. Кола : voiture."
+      },
+      {
+        "number": 5,
+        "text": "Ваканция : vacances, nom au singulier en bulgare."
+      },
+      {
+        "number": 6,
+        "text": "Дано да exprime un souhait ; може би signifie peut-être."
+      },
+      {
+        "number": 7,
+        "text": "Те : pronom personnel complément de deuxième personne du singulier."
+      },
+      {
+        "number": 8,
+        "text": "До скоро виждане : formule de séparation, à bientôt."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Какво ще правим през ваканцията?",
+        "solution": "Que ferons-nous pendant les vacances ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще слушаме музика.",
+        "solution": "Nous écouterons de la musique.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не се тревожи!",
+        "solution": "Ne t'inquiète pas !",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Кога идваш?",
+        "solution": "Quand viens-tu ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Вали ли?",
+        "solution": "Est-ce qu'il pleut ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Pourvu que nous ayons de la chance !",
+        "prompt": "... да имаме ...!",
+        "solution": "Дано — късмет",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que tu vas lire ou tu vas écrire ?",
+        "prompt": "... ... ли или ... ...?",
+        "solution": "Ще четеш — ще пишеш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quand arrives-tu ?",
+        "prompt": "Кога ...?",
+        "solution": "пристигаш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je t'attendrai !",
+        "prompt": "Ще ... чакам!",
+        "solution": "те",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ne t'inquiète pas !",
+        "prompt": "Не се ...!",
+        "solution": "тревожи",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
