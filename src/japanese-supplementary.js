@@ -3705,5 +3705,166 @@ export const japaneseSupplementaryLessons = [
       135,
       136
     ]
+  },
+  {
+    "id": "ja-manuel-25",
+    "sourceLessonNumber": 25,
+    "title": "Le roman",
+    "sourceTitle": "小説",
+    "sourceTitleLatin": "shôsetsu",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "今 小説 を 書いて います。",
+        "ima shôsetsu o kaite imasu",
+        "En ce moment j'écris un roman."
+      ],
+      [
+        "",
+        "へえ、どんな 小説 です か。",
+        "hee, donna shôsetsu desu ka",
+        "Ah ! Quelle sorte de roman ?"
+      ],
+      [
+        "",
+        "推理 小説 です。",
+        "suiri shôsetsu desu",
+        "Un roman policier."
+      ],
+      [
+        "",
+        "出版 する つもり です か。",
+        "shuppan suru tsumori desu ka",
+        "Vous avez l'intention de le publier ?"
+      ],
+      [
+        "",
+        "まだ わかりません。",
+        "mada wakarimasen",
+        "Je ne sais pas encore."
+      ],
+      [
+        "",
+        "どんな 話 です か。",
+        "donna hanashi desu ka",
+        "Qu'est-ce que ça raconte ?"
+      ],
+      [
+        "",
+        "主人公 は ファッション モデル です。",
+        "shujinkô wa fasshon moderu desu",
+        "L'héroïne est un mannequin."
+      ],
+      [
+        "",
+        "知らないで スパイ と 結婚 します。",
+        "shiranaide supai to kekkon shimasu",
+        "Sans le savoir elle épouse un espion."
+      ],
+      [
+        "",
+        "おもしろそう です ね。",
+        "omoshirosô desu ne",
+        "Ça a l'air passionnant !"
+      ],
+      [
+        "",
+        "何 ページ ぐらい に なります か。",
+        "nan pêji gurai ni narimasu ka",
+        "Il y aura combien de pages à peu près ?"
+      ],
+      [
+        "",
+        "五百 ページ ぐらい に なる と 思います。",
+        "gohyaku pêji gurai ni naru to omoimasu",
+        "Je pense que ça fera à peu près cinq cents pages."
+      ],
+      [
+        "",
+        "へえ、長い です ね。",
+        "hee, nagai desu ne",
+        "Ouah ! C'est long !"
+      ],
+      [
+        "",
+        "もう どのぐらい 書きました か。",
+        "mô dono gurai kakimashita ka",
+        "Combien en avez-vous déjà écrit ?"
+      ],
+      [
+        "",
+        "まだ 五 ページ です。",
+        "mada go pêji desu",
+        "Seulement cinq pages."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "駅 まで どのぐらい です か。",
+        "solution": "Il y a combien jusqu'à la gare ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この お菓子 は おいしそう です ね。",
+        "solution": "Ce gâteau a l'air délicieux.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どんな 本 を 買いました か。",
+        "solution": "Vous avez acheté quel genre de livre ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "帰国 する つもり です。",
+        "solution": "J'ai l'intention de rentrer.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "来週 退院 する と 思います。",
+        "solution": "Je pense qu'il sortira de l'hôpital la semaine prochaine.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je pense que je vais le publier.",
+        "prompt": "shuppan … … … omoimasu",
+        "solution": "suru to",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J'ai l'intention de devenir chanteur.",
+        "prompt": "kashu … … tsumori desu",
+        "solution": "ni naru",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est quel genre de personne ?",
+        "prompt": "…",
+        "solution": "donna hito desu ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je suis en train d'écrire une carte postale.",
+        "prompt": "hagaki o … …",
+        "solution": "kaite imasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Ces sandwichs ont l'air chers.",
+        "prompt": "kono sandoitchi wa … desu",
+        "solution": "takasô",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ]
   }
 ];
