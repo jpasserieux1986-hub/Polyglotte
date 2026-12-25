@@ -5181,5 +5181,94 @@ export const japaneseSupplementaryLessons = [
       223,
       224
     ]
+  },
+  {
+    "id": "ja-manuel-37",
+    "sourceLessonNumber": 37,
+    "title": "Hachikō (suite)",
+    "sourceTitle": "ハチ公（続き）",
+    "sourceTitleLatin": "hachikô (tsuzuki)",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "ハチ公 は 秋田犬 です から、飼い主 に よく なつきます。",
+        "hachikô wa akitaken desu kara, kainushi ni yoku natsukimasu",
+        "Étant un chien d'Akita, Hachikō était très fidèle à son maître."
+      ],
+      [
+        "",
+        "でも そのうち に 上野 さん は 亡くなりました。",
+        "demo sonouchi ni ueno san wa nakunarimashita",
+        "Mais peu après, M. Ueno mourut."
+      ],
+      [
+        "",
+        "それでも ハチ公 は 毎日 上野 さん を 迎え に 行きました。",
+        "soredemo hachikô wa mainichi ueno san o mukae ni ikimashita",
+        "Pourtant, tous les jours, Hachikō allait à sa rencontre."
+      ],
+      [
+        "",
+        "毎日 何時間 も 待ちました が、上野 さん は 帰って きません でした。",
+        "mainichi nanjikan mo machimashita ga, ueno san wa kaette kimasen deshita",
+        "Il attendait chaque jour des heures, mais M. Ueno ne revenait pas."
+      ],
+      [
+        "",
+        "何年間 も の 間、ハチ公 は 毎日 上野 さん を 迎え に 行きました。",
+        "nannenkan mo no aida, hachikô wa mainichi ueno san o mukae ni ikimashita",
+        "Pendant des années, Hachikō alla chaque jour à sa rencontre."
+      ],
+      [
+        "",
+        "ある 日、ハチ公 も 死にました。",
+        "aru hi, hachikô mo shinimashita",
+        "Un jour, Hachikō mourut aussi."
+      ],
+      [
+        "",
+        "渋谷 の 人々 は ハチ公 に 感心 した ので、駅 の 前 に ハチ公 の 銅像 を 建てる こと に しました。",
+        "shibuya no hitobito wa hachikô ni kanshin shita node, eki no mae ni hachikô no dôzô o tateru koto ni shimashita",
+        "Les habitants de Shibuya, admiratifs, décidèrent d'ériger sa statue devant la gare."
+      ],
+      [
+        "",
+        "今 で は ハチ公 の 銅像 は 有名 です。日本中 の 人 が 皆 その 話 を 知って います。",
+        "ima de wa hachikô no dôzô wa yûmei desu. nihonjû no hito ga mina sono hanashi o shitte imasu",
+        "Aujourd'hui sa statue est célèbre et tout le Japon connaît son histoire."
+      ],
+      [
+        "",
+        "渋谷 駅 の 前 で 人 と 会う 約束 を する 時、人々 は 必ず ハチ公 の 銅像 の 前 で 会いましょう と 言います。",
+        "shibuya eki no mae de hito to au yakusoku o suru toki, hitobito wa kanarazu hachikô no dôzô no mae de aimashô to iimasu",
+        "Quand on se donne rendez-vous devant la gare de Shibuya, on propose de se retrouver devant la statue de Hachikō."
+      ],
+      [
+        "",
+        "今度 渋谷 の 辺り で 一杯 いかが です か。",
+        "kondo shibuya no atari de ippai ikaga desu ka",
+        "Que diriez-vous de boire un verre du côté de Shibuya ?"
+      ],
+      [
+        "",
+        "じゃ、ハチ公 の 前 で 会いましょう。",
+        "ja, hachikô no mae de aimashô",
+        "Alors, retrouvons-nous devant Hachikō."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230
+    ]
   }
 ];
