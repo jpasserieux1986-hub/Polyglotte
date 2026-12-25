@@ -4222,5 +4222,118 @@ export const japaneseSupplementaryLessons = [
       161,
       162
     ]
+  },
+  {
+    "id": "ja-manuel-29",
+    "sourceLessonNumber": 29,
+    "title": "L'anniversaire",
+    "sourceTitle": "誕生日",
+    "sourceTitleLatin": "tanjôbi",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "今度 の 火曜日 は、あなた の 誕生日 だから、どこか で 食事 を しましょう。",
+        "kondo no kayôbi wa, anata no tanjôbi dakara, dokoka de shokuji o shimashô",
+        "Mardi prochain, c'est ton anniversaire, allons dîner quelque part."
+      ],
+      [
+        "",
+        "それから お 芝居 か 音楽会 に 行かない？",
+        "sorekara oshibai ka ongakukai ni ikanai",
+        "Et si on allait au théâtre ou au concert après ?"
+      ],
+      [
+        "",
+        "てんぷら が 食べたい な。",
+        "tenpura ga tabetai na",
+        "Je mangerais bien des tempuras !"
+      ],
+      [
+        "",
+        "じゃ それなら 上原 さん が 教えて くれた お 店 に 行きましょう。",
+        "ja sorenara uehara san ga oshiete kureta omise ni ikimashô",
+        "Dans ce cas, allons au restaurant que m'a indiqué Mme Uehara."
+      ],
+      [
+        "",
+        "ぴあ は どこ？",
+        "pia wa doko",
+        "Où est le Pia ?"
+      ],
+      [
+        "",
+        "そこ の ピアノ の 上 に ある から 取って。",
+        "soko no piano no ue ni aru kara totte",
+        "Sur le piano, là, passe-le-moi."
+      ],
+      [
+        "",
+        "お 芝居 は 何 ページ に 出て いる の？ 音楽会 は？",
+        "oshibai wa nan pêji ni dete iru no? ongakukai wa?",
+        "Les théâtres sont à quelle page ? Et les concerts ?"
+      ],
+      [
+        "",
+        "音楽会 なら 今 サモロビッチ が 日本 に 来て いる から、聞き に 行きましょう。",
+        "ongakukai nara ima samorobitchi ga nihon ni kite iru kara, kiki ni ikimashô",
+        "Pour les concerts, Samorovitch est au Japon en ce moment, allons l'écouter."
+      ],
+      [
+        "",
+        "それとも 歌舞伎 なら 今 五三郎 が「四谷 怪談」を やって いる わ よ。",
+        "soretomo kabuki nara ima gosaburô ga yotsuya kaidan o yatte iru wa yo",
+        "Ou alors, au kabuki, Gosaburô joue en ce moment Yotsuya kaidan."
+      ],
+      [
+        "",
+        "あなた は サモロビッチ と 五三郎 と どちら が いい の？",
+        "anata wa samorobitchi to gosaburô to dochira ga ii no",
+        "Qu'est-ce que tu préfères, Samorovitch ou Gosaburô ?"
+      ],
+      [
+        "",
+        "あ、ちょっと 待って。",
+        "a, chotto matte",
+        "Ah, attends un peu."
+      ],
+      [
+        "",
+        "火曜日 は サモロビッチ の 演奏 は ない わ。歌舞伎 に しましょう。",
+        "kayôbi wa samorobitchi no ensô wa nai wa. kabuki ni shimashô",
+        "Mardi, il n'y a pas de récital de Samorovitch. Choisissons le kabuki."
+      ],
+      [
+        "",
+        "あたし が 切符 を 買って おく わ。",
+        "atashi ga kippu o katte oku wa",
+        "Je vais acheter les billets à l'avance."
+      ],
+      [
+        "",
+        "じゃ たのむ よ。",
+        "ja tanomu yo",
+        "Bon, d'accord."
+      ],
+      [
+        "",
+        "あ、これ 先週 の ぴあ よ。",
+        "a, kore senshû no pia yo",
+        "Ah, c'est le Pia de la semaine dernière !"
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ]
   }
 ];
