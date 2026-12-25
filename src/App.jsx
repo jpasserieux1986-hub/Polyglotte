@@ -194,7 +194,7 @@ export default function App(){
  let methodNumber=0, reviewNumber=0;
  const methodOptions=visibleSupplementaryLessons.map((item,index)=>{
   const review=item.isReview||/r[ée]visions?/i.test(item.title);
-  return {key:'supp:'+item.id,level:item.level.split(/[-–]/)[0],lesson:item.sourceLessonNumber||index+1,supplementary:true,id:item.id,label:review?'Révision '+(++reviewNumber):'Méthode '+(++methodNumber)};
+  return {key:'supp:'+item.id,level:(item.level || language.levels[0] || 'A0').split(/[-–]/)[0],lesson:item.sourceLessonNumber||index+1,supplementary:true,id:item.id,label:review?'Révision '+(++reviewNumber):'Méthode '+(++methodNumber)};
  });
  if(methodOptions.length)lessonOptionGroups.push({label:'Méthodes',levels:[{level:'method',options:methodOptions}]});
  const lessonOptions=lessonOptionGroups.flatMap(group=>group.levels.flatMap(level=>level.options));
