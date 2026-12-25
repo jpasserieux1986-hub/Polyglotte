@@ -70,7 +70,7 @@ exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
-const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages']);
+const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages']);
 for(const file of layers){
  const layerNo=file.match(/(\d{4})\.enc$/)[1];
  const envKey='POLYGLOTTE_OVERLAY_KEY_L'+layerNo;
@@ -125,6 +125,7 @@ for(const file of layers){
     assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
     const fields=Object.entries(entry.fields);
     assert(fields.every(([k])=>patchable.has(k)),'Private layer attempted disallowed field');
+    if(Object.hasOwn(entry.fields,'isReview'))assert(typeof entry.fields.isReview==='boolean','Invalid review marker');
     if(Object.hasOwn(entry.fields,'dialogue'))assert(Array.isArray(entry.fields.dialogue)&&entry.fields.dialogue.every(r=>Array.isArray(r)&&r.length>=4&&r.slice(0,4).every(v=>typeof v==='string')),'Invalid replacement dialogue');
     Object.assign(matches[0],entry.fields);
    }

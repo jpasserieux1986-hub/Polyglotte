@@ -30,7 +30,21 @@
         "portuguese": "patches 2; lesson 1 source gap shown in UI",
         "hausa": "5 original course corrections"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0003.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0003",
+      "scope": {
+        "turkish": "37–50",
+        "russian": "39–50",
+        "german": "patches 10,11,12,13,14,15,16,17",
+        "armenian": "patches 7,22,23,24,25,26,27,28,29,30,31",
+        "portuguese": "patches 3,4,5,6,7,7,8,9,10,11,12,13,14,14",
+        "greek": "patches 11,12,13,14,15,15,22,23,24,25,26,27,28,28",
+        "xhosa": "patches 12,13,14,15; source reading passages completed where paper source exists, audio/image constraints flagged",
+        "shona": "patches 6,10,2; 8 source prompts corrected"
+      }
     }
   ],
-  "maintenance": "Append new independently encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
+  "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
 }
