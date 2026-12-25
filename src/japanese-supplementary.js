@@ -5270,5 +5270,130 @@ export const japaneseSupplementaryLessons = [
       229,
       230
     ]
+  },
+  {
+    "id": "ja-manuel-38",
+    "sourceLessonNumber": 38,
+    "title": "Le formulaire",
+    "sourceTitle": "書類",
+    "sourceTitleLatin": "shorui",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "この 書類 は わからない ところ が たくさん あります から、説明 して ください。",
+        "kono shorui wa wakaranai tokoro ga takusan arimasu kara, setsumei shite kudasai",
+        "Dans ce formulaire, il y a beaucoup de choses que je ne comprends pas. Pouvez-vous m'expliquer ?"
+      ],
+      [
+        "",
+        "名前 と 苗字 の 意味 は わかります が、国籍 と は 何 です か。",
+        "namae to myôji no imi wa wakarimasu ga, kokuseki to wa nan desu ka",
+        "Je comprends le prénom et le nom, mais que signifie nationalité ?"
+      ],
+      [
+        "",
+        "国籍 と いう の は あなた は どこ の 国 の 人 です か と いう こと です。",
+        "kokuseki to iu no wa anata wa doko no kuni no hito desu ka to iu koto desu",
+        "La nationalité indique de quel pays vous êtes."
+      ],
+      [
+        "",
+        "必ずしも 生まれた 国 で は ありません。",
+        "kanarazushimo umareta kuni de wa arimasen",
+        "Ce n'est pas nécessairement le pays où vous êtes né."
+      ],
+      [
+        "",
+        "たとえば 由美 さん は オーストラリア で 生まれました が、国籍 は 日本 です。",
+        "tatoeba yumi san wa ôsutoraria de umaremashita ga, kokuseki wa nihon desu",
+        "Par exemple, Yumi est née en Australie, mais sa nationalité est japonaise."
+      ],
+      [
+        "",
+        "あなた の 国籍 は スペイン です。",
+        "anata no kokuseki wa supein desu",
+        "Votre nationalité est espagnole."
+      ],
+      [
+        "",
+        "住所 は わかります。住んで いる 所 です ね。",
+        "jûsho wa wakarimasu. sunde iru tokoro desu ne",
+        "Je comprends l'adresse : c'est l'endroit où l'on habite."
+      ],
+      [
+        "",
+        "職業 と は どう いう 意味 です か。",
+        "shokugyô to wa dô iu imi desu ka",
+        "Que signifie profession ?"
+      ],
+      [
+        "",
+        "あなた が して いる 仕事 の こと です。",
+        "anata ga shite iru shigoto no koto desu",
+        "C'est le travail que vous faites."
+      ],
+      [
+        "",
+        "この 書類 は 何 の ため の もの です か。",
+        "kono shorui wa nan no tame no mono desu ka",
+        "À quoi sert ce formulaire ?"
+      ],
+      [
+        "",
+        "滞在 許可証 の ため です か。",
+        "taizai kyokashô no tame desu ka",
+        "Est-ce pour un permis de séjour ?"
+      ],
+      [
+        "",
+        "大学 に 入学 する ため です か。",
+        "daigaku ni nyûgaku suru tame desu ka",
+        "Est-ce pour entrer à l'université ?"
+      ],
+      [
+        "",
+        "いいえ、テニス クラブ に 入る ため です。",
+        "iie, tenisu kurabu ni hairu tame desu",
+        "Non, c'est pour m'inscrire à un club de tennis."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "意味 が わからない 言葉 が たくさん あります。",
+        "solution": "Il y a beaucoup de mots dont je ne comprends pas le sens.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "住所 と は 住んで いる ところ です。",
+        "solution": "L'adresse est l'endroit où l'on habite.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "書類 と は どう いう 意味 です か。",
+        "solution": "Que signifie formulaire ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "仕事 の ため です。",
+        "solution": "C'est pour le travail.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この 道 は 犬 を 散歩 させる ため の 道 です。",
+        "solution": "Ce chemin sert à promener les chiens.",
+        "direction": "ja-fr"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      231,
+      232,
+      233,
+      234,
+      235,
+      236
+    ]
   }
 ];
