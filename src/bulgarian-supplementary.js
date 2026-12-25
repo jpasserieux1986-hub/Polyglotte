@@ -2829,5 +2829,159 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-18",
+    "sourceLessonNumber": 18,
+    "title": "Да учим български! — Apprenons le bulgare !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Какво ще правиш утре?",
+        "Kakvo shte pravish utre?",
+        "Que vas-tu faire demain ?"
+      ],
+      [
+        "2",
+        "Утре ли? Ще работя. (1)",
+        "Utre li? Shte rabotya.",
+        "Demain ? Je vais travailler."
+      ],
+      [
+        "3",
+        "Ще уча цяла сутрин български език, българската азбука. (2)",
+        "Shte ucha tsyala sutrin balgarski ezik, balgarskata azbuka.",
+        "Je vais étudier toute la matinée le bulgare, l’alphabet bulgare."
+      ],
+      [
+        "4",
+        "Ще чета и ще пиша.",
+        "Shte cheta i shte pisha.",
+        "Je vais lire et écrire."
+      ],
+      [
+        "5",
+        "Ще четеш и ще пишеш на български, така ли?",
+        "Shte chetesh i shte pishesh na balgarski, taka li?",
+        "Tu vas lire et écrire en bulgare, c’est ça ?"
+      ],
+      [
+        "6",
+        "Ами да. Искам да говоря добре. (3)",
+        "Ami da. Iskam da govorya dobre.",
+        "Mais oui. Je veux bien le parler."
+      ],
+      [
+        "7",
+        "Аз разбирам и мога да пиша малко.",
+        "Az razbiram i moga da pisha malko.",
+        "Je comprends et je peux écrire un peu."
+      ],
+      [
+        "8",
+        "Искаш ли да учим заедно? Не е трудно!",
+        "Iskash li da uchim zaedno? Ne e trudno!",
+        "Veux-tu que nous apprenions ensemble ? Ce n’est pas difficile !"
+      ],
+      [
+        "9",
+        "След три месеца ще можем ли да говорим и да пишем добре, как мислиш? (4)",
+        "Sled tri mesetsa shte mozhem li da govorim i da pishem dobre, kak mislish?",
+        "Dans trois mois, pourrons-nous bien parler et écrire, qu’en penses-tu ?"
+      ],
+      [
+        "10",
+        "Разбира се. На български четем и пишем всички букви, както ги чуваме. (5)",
+        "Razbira se. Na balgarski chetem i pishem vsichki bukvi, kakto gi chuvame.",
+        "Bien sûr. En bulgare, nous lisons et écrivons toutes les lettres comme nous les entendons."
+      ],
+      [
+        "11",
+        "Наистина ли? Идеята ти е хубава. (6)",
+        "Naistina li? Ideyata ti e hubava.",
+        "C’est vrai ? Ton idée est bonne."
+      ],
+      [
+        "12",
+        "Още утре започваме!",
+        "Oshte utre zapochvame!",
+        "On commence dès demain !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Работя : travailler ; futur avec ще."
+      },
+      {
+        "number": 2,
+        "text": "Сутрин : matin, matinée ; азбука : alphabet."
+      },
+      {
+        "number": 3,
+        "text": "Искам да : vouloir ; говоря : parler."
+      },
+      {
+        "number": 4,
+        "text": "След три месеца : dans trois mois ; как мислиш : qu’en penses-tu ?"
+      },
+      {
+        "number": 5,
+        "text": "Разбира се : bien sûr ; както : comme ; ги : pronom complément pluriel."
+      },
+      {
+        "number": 6,
+        "text": "Идеята ти : ton idée ; ти est ici un possessif court."
+      }
+    ],
+    "exercises": [
+      {
+        "translation": "Quand vas-tu étudier ?",
+        "prompt": "Кога ще ...?",
+        "solution": "учиш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je vais étudier toute la matinée.",
+        "prompt": "... ... ... сутрин.",
+        "solution": "Ще уча цяла",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ton idée est bonne.",
+        "prompt": "Идеята ... е ... .",
+        "solution": "ти — хубава",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Pourrons-nous bien parler dans trois mois ?",
+        "prompt": "... три месеца ще можем ли ... ... добре?",
+        "solution": "След — да говорим",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que vous connaissez bien toutes les lettres ?",
+        "prompt": "... ли добре всички ...?",
+        "solution": "Знаете — букви",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
