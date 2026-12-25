@@ -16,3 +16,6 @@ export const romanianSupplementaryLessons=[];
 
 export const turkishSupplementaryAdditions=[];
 export const russianSupplementaryAdditions=[];
+export { germanSupplementaryLessons } from './german-supplementary.js';
+export { greekSupplementaryLessons } from './greek-supplementary.js';
+export { portugueseSupplementaryLessons } from './portuguese-supplementary.js';

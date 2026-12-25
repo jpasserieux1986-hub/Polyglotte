@@ -61,11 +61,16 @@ for(const name of allowedExtras){
 assert(Object.keys(extra).every(k=>allowedExtras.includes(k)),'Unexpected extra language export');
 // Private additions are independently encrypted so subsequent work does not
 // need access to earlier secret keys. Vercel builds decrypt each layer in order.
+// Existing public base modules are read without changing their source bytes;
+// source-fidelity corrections to these courses can be applied privately.
+for(const [file,name] of [['german-supplementary','germanSupplementaryLessons'],['greek-supplementary','greekSupplementaryLessons'],['portuguese-supplementary','portugueseSupplementaryLessons']]){
+ const source=(await import(new URL('../src/'+file+'.js',here).href))[name];assert(Array.isArray(source),'Missing method '+name);exported[name]=source;
+}
 exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
-const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises']);
+const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages']);
 for(const file of layers){
  const layerNo=file.match(/(\d{4})\.enc$/)[1];
  const envKey='POLYGLOTTE_OVERLAY_KEY_L'+layerNo;
@@ -80,6 +85,27 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='coursePatch'){
+   assert(op.exportName==='hausaCourse','Only the original Hausa course is patchable by this operation');
+   assert(Array.isArray(op.entries),'Missing course patch entries');
+   const course=exported[op.exportName];
+   for(const edit of op.entries){
+    const path=edit.path.match(/^\/(A0|A1)\/([1-5])\/(grammar|dialogue|vocabulary)\/(\d+|-)(?:\/(explanation|fr|meaning))?$/);
+    assert(path,'Invalid Hausa course patch path');
+    const [,level,lesson,section,index,field]=path;
+    assert(Object.hasOwn(course,level)&&Object.hasOwn(course[level],lesson),'Unknown Hausa lesson');
+    const rows=course[level][lesson][section];assert(Array.isArray(rows),'Invalid Hausa section');
+    if(edit.op==='add'){
+     assert(section==='grammar'&&index==='-'&&!field&&typeof edit.value.title==='string'&&typeof edit.value.example==='string'&&typeof edit.value.explanation==='string','Invalid grammar addition');
+     rows.push(edit.value);
+    }else if(edit.op==='replace'){
+     const n=Number(index);assert(Number.isInteger(n)&&n>=0&&n<rows.length&&field&&Object.hasOwn(rows[n],field)&&typeof edit.value==='string','Unknown Hausa field');
+     rows[n][field]=edit.value;
+    }else throw new Error('Unsupported Hausa patch operation.');
+   }
+   console.log('Polyglotte: layer '+layerNo+' Hausa original course patched '+op.entries.length+' fields.');
+   continue;
+  }
   const list=exported[op.exportName];assert(Array.isArray(list),'Layer requires a method array');
   if(op.kind==='append'){
    const latest=Math.max(0,...list.map(x=>Number(x.sourceLessonNumber)||0));
@@ -99,6 +125,7 @@ for(const file of layers){
     assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
     const fields=Object.entries(entry.fields);
     assert(fields.every(([k])=>patchable.has(k)),'Private layer attempted disallowed field');
+    if(Object.hasOwn(entry.fields,'dialogue'))assert(Array.isArray(entry.fields.dialogue)&&entry.fields.dialogue.every(r=>Array.isArray(r)&&r.length>=4&&r.slice(0,4).every(v=>typeof v==='string')),'Invalid replacement dialogue');
     Object.assign(matches[0],entry.fields);
    }
    console.log('Polyglotte: layer '+layerNo+' '+op.exportName+' patched '+op.entries.length+' entries.');

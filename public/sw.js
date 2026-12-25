@@ -22,7 +22,17 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;
  event.respondWith((async()=>{
  const cache=await caches.open(CACHE);
- if(req.mode==='navigate'){try{const response=await fetch(req,{cache:'no-store'});if(response.ok)return response;}catch(error){}return await cache.match('/index.html')||Response.error();}
+ if(req.mode==='navigate'){
+  // Respect authentication, redirects and HTTP errors when connected.
+  // Manual redirect preserves the browser's Vercel sign-in navigation.
+  try{return await fetch(req,{cache:'no-store',redirect:'manual'});}
+  catch(error){
+   // Offline access is deliberately opt-in. Do not mask an online
+   // authentication failure with previously cached private content.
+   if(self.navigator.onLine!==false)return Response.error();
+   return await cache.match('/index.html')||Response.error();
+  }
+ }
  return await cache.match(req)||fetch(req);
  })());
 });

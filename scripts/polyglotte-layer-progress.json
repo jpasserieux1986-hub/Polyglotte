@@ -13,7 +13,24 @@
         "romanian": "1–21",
         "turkish": "11–14"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0002.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0002",
+      "scope": {
+        "zulu": "16–25",
+        "romanian": "22–46 (27 partial: printed pp101–102 missing)",
+        "turkish": "15–33",
+        "russian": "7–33 (21 partial: printed pp95–96 missing)",
+        "xhosa": "patches 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; some passages and audio tasks remain partial",
+        "armenian": "patches 1,2,3,4,5,6,8,9,10,11,12,13,14,15,16,17,18,19,20,21",
+        "japanese": "patches 29,30,33,34,36,37,39,40,41,43,44,45,46,47,15,17,26,27,31,32,38,50,7,35,42; printed pp77–78 absent (15–16)",
+        "german": "patches 9",
+        "greek": "patches 10",
+        "portuguese": "patches 1,2",
+        "hausa": "5 original course corrections"
+      }
     }
   ],
-  "maintenance": "Append a new independently encrypted layer with a fresh random AES-256-GCM key scoped to Vercel protected Preview/Production. Do not overwrite or decrypt previous layers outside the protected build, and do not commit plaintext transcriptions or keys. Keep source modules unchanged and verify final protected deployment before aliasing."
+  "maintenance": "Append new independently encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
 }
