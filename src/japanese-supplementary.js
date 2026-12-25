@@ -5072,5 +5072,114 @@ export const japaneseSupplementaryLessons = [
       215,
       216
     ]
+  },
+  {
+    "id": "ja-manuel-36",
+    "sourceLessonNumber": 36,
+    "title": "Les noms de famille",
+    "sourceTitle": "苗字",
+    "sourceTitleLatin": "myôji",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "日本人 の 苗字 は 自然 の 物 を 表す 名前 が 多い です ね。",
+        "nihonjin no myôji wa shizen no mono o arawasu namae ga ôi desu ne",
+        "Beaucoup de noms de famille japonais représentent des éléments naturels."
+      ],
+      [
+        "",
+        "そう です ね。それに 同じ 苗字 を 持って いる 人 が たくさん います。",
+        "sô desu ne. soreni onaji myôji o motte iru hito ga takusan imasu",
+        "Oui, et beaucoup de gens portent le même nom."
+      ],
+      [
+        "",
+        "電話帳 に は 同じ 苗字 が 何 ページ も 続く こと が あります。",
+        "denwachô ni wa onaji myôji ga nan pêji mo tsuzuku koto ga arimasu",
+        "Dans l'annuaire, le même nom se répète parfois sur plusieurs pages."
+      ],
+      [
+        "",
+        "たとえば、山田 とか 田中 とか 鈴木 など と いう 名前。",
+        "tatoeba yamada toka tanaka toka suzuki nado to iu namae",
+        "Par exemple, Yamada, Tanaka ou Suzuki."
+      ],
+      [
+        "",
+        "どうして そんな に 同じ 苗字 の 人 が いる の です か。皆 親戚 の 人 です か。",
+        "dôshite sonna ni onaji myôji no hito ga iru no desu ka. mina shinseki no hito desu ka",
+        "Pourquoi tant de gens portent-ils le même nom ? Sont-ils tous parents ?"
+      ],
+      [
+        "",
+        "いいえ、必ずしも そう いう わけ で は ありません。",
+        "iie, kanarazushimo sô iu wake de wa arimasen",
+        "Non, pas nécessairement."
+      ],
+      [
+        "",
+        "昔 は 公家 と 武家 の 人 しか 苗字 が ありません でした。",
+        "mukashi wa kuge to buke no hito shika myôji ga arimasen deshita",
+        "Autrefois, seuls les nobles de la cour et les guerriers avaient un nom de famille."
+      ],
+      [
+        "",
+        "段々 平民 も 苗字 を 持つ こと に なりました。",
+        "dandan heimin mo myôji o motsu koto ni narimashita",
+        "Peu à peu, les gens du peuple ont aussi acquis des noms de famille."
+      ],
+      [
+        "",
+        "平民 は 田舎 に 住んで いる 人 が ほとんど でした。",
+        "heimin wa inaka ni sunde iru hito ga hotondo deshita",
+        "La plupart des gens du peuple vivaient à la campagne."
+      ],
+      [
+        "",
+        "どう いう 苗字 を 付けよう か と 思った 時、自然 に 関係 が ある 苗字 を 作りました。",
+        "dô iu myôji o tsukeyô ka to omotta toki, shizen ni kankei ga aru myôji o tsukurimashita",
+        "Lorsqu'ils ont choisi un nom, ils en ont créé en rapport avec la nature."
+      ],
+      [
+        "",
+        "たとえば、山 に 田 を 持って いた 人 は 山田 と いう 名前 に なりました。",
+        "tatoeba yama ni ta o motte ita hito wa yamada to iu namae ni narimashita",
+        "Par exemple, quelqu'un qui possédait une rizière dans la montagne a pris le nom de Yamada."
+      ],
+      [
+        "",
+        "渡辺 と いう 名前 は 川 を 渡る 所 に 住んで いた 人 に 付けた 名前 です。",
+        "watanabe to iu namae wa kawa o wataru tokoro ni sunde ita hito ni tsuketa namae desu",
+        "Watanabe est un nom donné à quelqu'un qui habitait près d'un passage de rivière."
+      ],
+      [
+        "",
+        "山中 と いう 名前 は 山 の 中 に 住んで いる と いう 意味 です。",
+        "yamanaka to iu namae wa yama no naka ni sunde iru to iu imi desu",
+        "Yamanaka signifie habiter dans la montagne."
+      ],
+      [
+        "",
+        "だから 日本人 の 苗字 を 覚える こと は むずかしく ありません。",
+        "dakara nihonjin no myôji o oboeru koto wa muzukashiku arimasen",
+        "C'est pourquoi les noms japonais ne sont pas difficiles à retenir."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224
+    ]
   }
 ];
