@@ -16,6 +16,7 @@ function Lines({rows,url}){
 export default function Albanian({item,url}){
  const tabs=['I · Situations','II · Grammaire',...(item.readingSection?['III · Lecture','IV · Dialogue','V · Exercices']:[item.reading?'III · Lecture':'III · Dialogue','IV · Exercices'])]
  const [tab,setTab]=useState(0),[answers,setAnswers]=useState({})
+ if(item.sourceSupplementaryReading)return <section className="supplementary-workspace"><section className="paper"><div className="section-kicker">ALBANAIS · LECTURES COMPLÉMENTAIRES</div><h3>{item.title}</h3><p className="muted">{item.sourcePages} · {item.sourceTranslationStatus}</p>{item.readingGroups.map((g,i)=><section key={i}><h3 lang="sq">{g.title}</h3><p className="title-translation">{g.frTitle}</p>{g.credit&&<p className="muted">{g.credit}</p>}<Lines rows={g.lines} url={url}/></section>)}</section></section>;
  const dialogue=item.dialogueSection
  const currentText=tab===2&&item.readingSection?item.readingSection:dialogue
  const textTab=tab===2||(item.readingSection&&tab===3)

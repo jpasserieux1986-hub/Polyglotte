@@ -24,3 +24,6 @@ export const darijaSourceMeta={questionDetails:{},vocabularyPatches:{},sourceExe
 export const originalCourseAdditions={};
 export const originalCourseMetadata={titles:{},corrections:[]};
 export const albanianMethodAdditions=[];
+export {default as georgianCourseData} from './kaContent.js';
+export const georgianSourceLatin={};
+export const albanianReadingAdditions=[];

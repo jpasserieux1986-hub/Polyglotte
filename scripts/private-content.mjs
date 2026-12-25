@@ -69,6 +69,9 @@ for(const [file,name] of [['german-supplementary','germanSupplementaryLessons'],
 exported.darijaSourceMeta={questionDetails:{},vocabularyPatches:{},sourceExercisePatches:{}};
 exported.originalCourseAdditions={};
 exported.albanianMethodAdditions=[];
+exported.albanianReadingAdditions=[];
+exported.georgianCourseData=(await import(new URL('../src/kaContent.js',here).href)).default;
+exported.georgianSourceLatin={};
 exported.originalCourseMetadata={titles:{},corrections:[]};
 exported.russianSupplementaryBase=(await import(new URL('../src/russian-supplementary.js',here).href)).russianSupplementaryLessons;
 exported.romanianSupplementaryLessons=[];
@@ -90,6 +93,17 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='georgianPatch'){
+   assert(op.exportName==='georgianCourseData'&&op.patch&&typeof op.patch==='object','Invalid Georgian patch');const data=exported.georgianCourseData,p=op.patch;
+   const change=(e,field,value,expected)=>{assert(e.lesson>=1&&e.lesson<=10&&Number.isInteger(e.turn)&&e.turn>0,'Invalid Georgian source turn');const lines=data[e.lesson][0].split('\n'),i=e.turn+1;assert(i<lines.length,'Unknown Georgian dialogue row');const row=lines[i].split('|');assert(row.length>=3&&(!expected||row[field]===expected),'Georgian source changed');row[field]=value;lines[i]=row.join('|');data[e.lesson][0]=lines.join('\n');};
+   for(const e of p.dialoguePatches)change(e,2,e.french,e.oldFrench);for(const e of p.georgianPatches)change(e,1,e.georgian);
+   for(const e of p.introductionPatches){const lines=data[e.lesson][0].split('\n'),row=lines[1].split('|');assert(row.length>=2,'Georgian introduction missing');row[1]=e.french;lines[1]=row.join('|');data[e.lesson][0]=lines.join('\n');}
+   if(p.removeInventedGloss)for(let n=1;n<=10;n++){const lines=data[n][0].split('\n');data[n][0]=lines.map((l,i)=>i>1?l.split('|').slice(0,3).join('|'):l).join('\n');}
+   assert(p.sourceLatinLesson1?.turns?.length===21,'Printed Georgian pronunciation missing');exported.georgianSourceLatin={1:p.sourceLatinLesson1};console.log('Polyglotte: layer '+layerNo+' verified Georgian source dialogue correction.');continue;
+  }
+  if(op.kind==='albanianReadings'){
+   assert(op.exportName==='albanianReadingAdditions'&&op.entries.length===1,'Invalid Albanian reading addendum');const x=op.entries[0];assert(x.id==='sq-lectures-complementaires'&&x.sourceLessonNumber===null&&x.sourceSupplementaryReading&&x.readingGroups.length===3&&x.exerciseGroups.length===0,'Invalid source reading');exported.albanianReadingAdditions=op.entries;console.log('Polyglotte: layer '+layerNo+' added three unnumbered Albanian readings.');continue;
+  }
   if(op.kind==='albanianRestore'){
    assert(op.exportName==='albanianMethodAdditions'&&Array.isArray(op.entries),'Invalid Albanian restoration');
    const list=exported.albanianMethodAdditions;let last=list.at(-1)?.sourceLessonNumber??16;

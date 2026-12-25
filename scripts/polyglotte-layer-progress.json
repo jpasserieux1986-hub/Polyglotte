@@ -84,6 +84,14 @@
         "albanian": "source 17–20 restored, 21–24 new verified units",
         "originalCourses": "60 new original lessons, requested levels and bilingual titles audit"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0007.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0007",
+      "scope": {
+        "georgian": "source corrections to ten method dialogues and printed pronunciation lesson 1",
+        "albanian": "three supplementary readings, printed pages 242–248, unnumbered"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
