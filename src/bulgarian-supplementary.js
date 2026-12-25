@@ -2669,5 +2669,165 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-17",
+    "sourceLessonNumber": 17,
+    "title": "При лекаря — Chez le médecin",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Докторе, мога ли да излизам вече? (2)",
+        "Doktore, moga li da izlizam veche?",
+        "Docteur, est-ce que je peux sortir maintenant ?"
+      ],
+      [
+        "2",
+        "Да, можете. Още след обяд ще излезете. (3)",
+        "Da, mozhete. Oshte sled obyad shte izlezete.",
+        "Oui, vous pouvez. Vous sortirez dès cet après-midi."
+      ],
+      [
+        "3",
+        "Каква диета трябва да пазя? (4)",
+        "Kakva dieta tryabva da pazya?",
+        "Quel régime dois-je suivre ?"
+      ],
+      [
+        "4",
+        "Не пазете никаква специална диета. (5)",
+        "Ne pazete nikakva spetsialna dieta.",
+        "Ne faites aucun régime spécial."
+      ],
+      [
+        "5",
+        "Яжте зеленчуци и плодове, (6)",
+        "Yazhte zelenchutsi i plodove,",
+        "Mangez des légumes et des fruits ;"
+      ],
+      [
+        "6",
+        "храна, богата на витамини. (7)",
+        "Hrana, bogata na vitamini.",
+        "Une nourriture riche en vitamines."
+      ],
+      [
+        "7",
+        "А алкохол мога ли да пия?",
+        "A alkohol moga li da piya?",
+        "Et de l’alcool, puis-je en boire ?"
+      ],
+      [
+        "8",
+        "По малко.",
+        "Po malko.",
+        "Un peu."
+      ],
+      [
+        "9",
+        "Благодаря Ви, докторе. Докога ще бъда в отпуск? (8)",
+        "Blagodarya Vi, doktore. Dokoga shte bada v otpusk?",
+        "Je vous remercie, docteur. Jusqu’à quand serai-je en congé ?"
+      ],
+      [
+        "10",
+        "Операцията Ви беше сериозна.",
+        "Operatsiyata Vi beshe seriozna.",
+        "Votre opération était sérieuse."
+      ],
+      [
+        "11",
+        "Няма да ходите на работа още десет дни. (9)",
+        "Nyama da hodite na rabota oshte deset dni.",
+        "Vous n’irez pas au travail pendant encore dix jours."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Лекар : médecin ; лекаря est la forme définie courte."
+      },
+      {
+        "number": 2,
+        "text": "Мога да : pouvoir. Introduction aux aspects perfectif et imperfectif."
+      },
+      {
+        "number": 3,
+        "text": "След обяд : après-midi ; още marque ici une action dès cet après-midi."
+      },
+      {
+        "number": 4,
+        "text": "Пазя диета : suivre un régime."
+      },
+      {
+        "number": 5,
+        "text": "L’impératif négatif se construit notamment avec не et un verbe imperfectif."
+      },
+      {
+        "number": 6,
+        "text": "Яжте : impératif pluriel de ям, manger."
+      },
+      {
+        "number": 7,
+        "text": "Богат на : riche en."
+      },
+      {
+        "number": 8,
+        "text": "Докога : jusqu’à quand ; отпуск : congé."
+      },
+      {
+        "number": 9,
+        "text": "Няма да suivi du présent exprime le futur négatif."
+      }
+    ],
+    "exercises": [
+      {
+        "translation": "Docteur, est-ce que je peux sortir ?",
+        "prompt": "..., мога ли ... излизам вече?",
+        "solution": "Докторе — да",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Oui, vous sortirez demain.",
+        "prompt": "Да, ... ... утре.",
+        "solution": "ще излезете",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quel régime dois-je suivre ?",
+        "prompt": "Каква диета трябва ... ...?",
+        "solution": "да пазя",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Puis-je boire de l’alcool ?",
+        "prompt": "Мога ли да ... ...?",
+        "solution": "пия алкохол",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous n’irez pas travailler.",
+        "prompt": "Няма да ... на работа.",
+        "solution": "ходите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
