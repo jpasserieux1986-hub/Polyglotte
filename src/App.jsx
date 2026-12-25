@@ -1,3 +1,4 @@
+import { japaneseSupplementaryLessons, armenianSupplementaryLessons, dutchSupplementaryLessons, bulgarianSupplementaryLessons, swahiliSupplementaryLessons, wolofSupplementaryLessons, supplementaryLessons } from './private-methods.js';
 import Georgian from './Georgian.jsx'
 import Amharic from './Amharic.jsx'
 import Albanian from './Albanian.jsx'
@@ -8,7 +9,7 @@ import {Reference,LessonNote} from './Reference.jsx'
 import React, { useEffect, useMemo, useState } from 'react';
 import { languages as baseLanguages, resources, lessonContent } from './data';
 import { darijaVerbs } from './darija-verbs';
-import { supplementaryLessons, supplementaryExercises, supplementaryQuestionAnswers, familyVocabulary, marketVocabulary, travelVocabulary, hotelVocabulary, housingVocabulary, postVocabulary, restaurantVocabulary, jobsVocabulary, emergencyVocabulary, dayVocabulary, katiVocabulary, taxiStandVocabulary, taxiStandExpressions, groceryVocabulary, shoppingExpressions } from './supplementary-darija';
+import { supplementaryExercises, supplementaryQuestionAnswers, familyVocabulary, marketVocabulary, travelVocabulary, hotelVocabulary, housingVocabulary, postVocabulary, restaurantVocabulary, jobsVocabulary, emergencyVocabulary, dayVocabulary, katiVocabulary, taxiStandVocabulary, taxiStandExpressions, groceryVocabulary, shoppingExpressions } from './supplementary-darija';
 import { greekLessons } from './greek';
 import { greekA1Lessons } from './greek-a1';
 import { greekB1Lessons } from './greek-b1';
@@ -46,11 +47,11 @@ import { dutchLessons } from './dutch';
 import { dutchA2Lessons } from './dutch-a2';
 import { dutchB1Lessons } from './dutch-b1';
 import { dutchB2Lessons } from './dutch-b2';
-import { dutchSupplementaryLessons } from './dutch-supplementary';
+
 import { germanSupplementaryLessons } from './german-supplementary';
 import { greekSupplementaryLessons } from './greek-supplementary';
 import { portugueseSupplementaryLessons } from './portuguese-supplementary';
-import { armenianSupplementaryLessons } from './armenian-supplementary';
+
 import { turkishSupplementaryLessons as trBase } from './turkish-supplementary';
 import { russianSupplementaryLessons } from './russian-supplementary';
 const turkishSupplementaryLessons=[...trBase,{id:'tr-les-7',level:'A0',sourceLessonNumber:7,sourceTitle:'Gözden geçirme',title:'Révisions 1',dialogue:[],exercises:[],grammar:[],reviewPages:true}];
@@ -63,10 +64,10 @@ function TurkishReview(){
  <button aria-pressed={zoom} onClick={()=>setZoom(!zoom)}>{zoom?'Ajuster à la largeur':'Agrandir le texte'}</button>
  <div style={{overflowX:'auto',maxWidth:'100%'}}>{pages.map((src,i)=><img key={i} src={src} style={{display:'block',width:zoom?'1120px':'100%',maxWidth:'none',margin:'12px auto'}} alt={'Révisions 1 · '+['Ordre des mots, article, genre et nombre','Pluriel et cas','Pronoms personnels et verbe','Interrogation et harmonie vocalique','Démonstratifs et nombres'][i]}/>)}</div></>}</section>
 }
-import { bulgarianSupplementaryLessons } from './bulgarian-supplementary';
-import { japaneseSupplementaryLessons } from './japanese-supplementary';
-import { swahiliSupplementaryLessons } from './swahili-supplementary';
-import { wolofSupplementaryLessons } from './wolof-supplementary';
+
+
+
+
 import { hebrewA1Lessons } from './hebrew-a1';
 import { hebrewA2Lessons } from './hebrew-a2';
 import { hebrewB1Lessons } from './hebrew-b1';
