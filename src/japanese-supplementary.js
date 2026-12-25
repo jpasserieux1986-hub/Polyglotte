@@ -6499,5 +6499,194 @@ export const japaneseSupplementaryLessons = [
       301,
       302
     ]
+  },
+  {
+    "id": "ja-manuel-48",
+    "sourceLessonNumber": 48,
+    "title": "De l’automne…",
+    "sourceTitle": "秋の日の…",
+    "sourceTitleLatin": "aki no hi no",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "もう そろそろ 夏 が 終わります ね。",
+        "mô sorosoro natsu ga owarimasu ne",
+        "L’été va bientôt s’en aller."
+      ],
+      [
+        "",
+        "秋 の 足音 が 聞こえる みたい です ね。",
+        "aki no ashioto ga kikoeru mitai desu ne",
+        "C’est comme si l’on entendait les bruits de pas de l’automne."
+      ],
+      [
+        "",
+        "いわし雲 が 浮かんで いる 空 や 夕焼け を 見る と、",
+        "iwashigumo ga ukande iru sora ya yûyake o miru to",
+        "Lorsque je vois le ciel où flottent les nuages d’automne, et les couchers de soleil"
+      ],
+      [
+        "",
+        "この 世 が 空しく なります。",
+        "kono yo ga munashiku narimasu",
+        "ce monde me semble bien vain."
+      ],
+      [
+        "",
+        "枯葉 が 落ちる の を 見て いる と 悲しく なります。",
+        "kareha ga ochiru no o mite iru to kanashiku narimasu",
+        "Lorsque je regarde tomber les feuilles mortes, je deviens triste."
+      ],
+      [
+        "",
+        "全く「秋 の 日 の ビオロン の 溜息…」の 詩 の よう です。",
+        "mattaku aki no hi no bioron no tameiki no shi no yô desu",
+        "C’est exactement comme le poème : « Les sanglots longs des violons de l’automne… »"
+      ],
+      [
+        "",
+        "夏 の 終わり の 日暮れ の 太陽 の 光 が 庭 の 柿 の 木 の 葉 に 輝いて いる の を 見る と、",
+        "natsu no owari no higure no taiyô no hikari ga niwa no kaki no ki no ha ni kagayaite iru no o miru to",
+        "Lorsque je regarde les rayons du soleil, au déclin d’un jour de fin d’été, briller sur les feuilles de l’arbre à kaki du jardin"
+      ],
+      [
+        "",
+        "もう 秋 に なって しまった の か と 思います。",
+        "mô aki ni natte shimatta no ka to omoimasu",
+        "je vois bien que l’automne est là."
+      ],
+      [
+        "",
+        "時 が あまりにも はやく 過ぎる ので、寂しい 気持 に なります。",
+        "toki ga amarini mo hayaku sugiru node, sabishii kimochi ni narimasu",
+        "Le temps passe trop vite, cela me rend mélancolique."
+      ],
+      [
+        "",
+        "人 の 命 なんて はかない もの です ね。",
+        "hito no inochi nante hakanai mono desu ne",
+        "La vie humaine est vraiment peu de choses !"
+      ],
+      [
+        "",
+        "あら、あなた の ご主人 は ロマンティック な 方 です ね。",
+        "ara, anata no goshujin wa romantikku na kata desu ne",
+        "Eh bien, votre mari est quelqu’un de romantique !"
+      ],
+      [
+        "",
+        "いつも こんな 風 です か。",
+        "itsumo konna fû desu ka",
+        "Il est toujours comme ça ?"
+      ],
+      [
+        "",
+        "いいえ。酔っ払った 時 だけ です。お酒 を 飲んで いない 時 は 現実的 な 人 です よ。",
+        "iie. yopparatta toki dake desu. osake o nonde inai toki wa genjitsuteki na hito desu yo",
+        "Non. Seulement quand il a bu. Quand il est à jeun c’est plutôt quelqu’un de réaliste."
+      ],
+      [
+        "",
+        "そう で なければ、どう やって 冷凍 食品 を 売る 商売 が できます か。",
+        "sô de nakereba, dô yatte reitô shokuhin o uru shôbai ga dekimasu ka",
+        "Sinon, comment pourrait-il faire son travail qui est de vendre des produits surgelés ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "いわし雲 : cirrocumulus, littéralement nuage-sardine."
+      },
+      {
+        "number": 2,
+        "text": "の nominalise une proposition, le fait de."
+      },
+      {
+        "number": 3,
+        "text": "ビオロン, emprunt au français violon, remplacé par バイオリン."
+      },
+      {
+        "number": 4,
+        "text": "柿 : kaki, fruit d’automne."
+      },
+      {
+        "number": 5,
+        "text": "方 : terme plus poli que 人 pour désigner une personne."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "そう で なければ、どう やって この 工場 で 働く こと が できます か。",
+        "solution": "Sinon, comment pourrait-il travailler dans cette usine ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "水族館 の 中 に 入る みたい です。",
+        "solution": "On dirait entrer dans un aquarium.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "銀行 に 入る と、すぐ 右 に あります。",
+        "solution": "C’est tout de suite à droite quand on entre dans la banque.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "一人 で 散歩 する の が 大好き です。",
+        "solution": "J’adore me promener tout seul.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "海 の よう です。",
+        "solution": "On dirait la mer.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Quand je vois la lune se lever, je deviens triste.",
+        "prompt": "… deru no …",
+        "solution": "tsuki ga — o miru to, kanashiku narimasu",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Votre mari est quelqu’un de réaliste.",
+        "prompt": "go shujin …",
+        "solution": "wa genjitsuteki na kata desu ne",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "C’est seulement quand il a beaucoup mangé.",
+        "prompt": "takusan …",
+        "solution": "tabeta toki dake desu",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "C’est difficile de fabriquer quelque chose de bien.",
+        "prompt": "ii mono …",
+        "solution": "o tsukuru no wa muzukashii desu",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je regarde la pluie tomber.",
+        "prompt": "… futte iru … mi …",
+        "solution": "ame ga — no o — te imasu",
+        "direction": "fr-ja",
+        "exerciseType": "mots"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ]
   }
 ];
