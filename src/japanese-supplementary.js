@@ -3985,5 +3985,109 @@ export const japaneseSupplementaryLessons = [
       145,
       146
     ]
+  },
+  {
+    "id": "ja-manuel-28",
+    "sourceLessonNumber": 28,
+    "title": "Révision 4",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "いつ 大学 の 後ろ の 郵便局 へ 行きます か。",
+        "itsu daigaku no ushiro no yûbinkyoku e ikimasu ka",
+        "Quand irez-vous à la poste derrière l'université ?"
+      ],
+      [
+        "",
+        "来週 の 月曜日 に 自動車 で 行く と 思います。",
+        "raishû no getsuyôbi ni jidôsha de iku to omoimasu",
+        "Je pense que j'irai en voiture lundi prochain."
+      ],
+      [
+        "",
+        "駅 の 前 に ある 店 だけ で 買物 を します。",
+        "eki no mae ni aru mise dake de kaimono o shimasu",
+        "Je fais mes courses uniquement dans le magasin devant la gare."
+      ],
+      [
+        "",
+        "あそこ の 小さい バッグ を 見せて ください。",
+        "asoko no chiisai baggu o misete kudasai",
+        "Montrez-moi le petit sac là-bas."
+      ],
+      [
+        "",
+        "明日 の 午前 中国人 の 友達 を 迎え に 行く つもり です。",
+        "ashita no gozen chûgokujin no tomodachi o mukae ni iku tsumori desu",
+        "Demain matin, j'ai l'intention d'aller chercher mon ami chinois."
+      ],
+      [
+        "",
+        "どのぐらい 待ちました か。三十五 分 ぐらい 待ちました。",
+        "dono gurai machimashita ka. sanjûgo fun gurai machimashita",
+        "Combien de temps avez-vous attendu ? Environ trente-cinq minutes."
+      ],
+      [
+        "",
+        "ビル の 十六 階 に 住んで います から、道 の 音 が 全然 聞こえません。",
+        "biru no jûroku kai ni sunde imasu kara, michi no oto ga zenzen kikoemasen",
+        "Comme j'habite au seizième niveau de l'immeuble, je n'entends pas du tout le bruit de la rue."
+      ],
+      [
+        "",
+        "この おいしい 魚 を 食べましょう。",
+        "kono oishii sakana o tabemashô",
+        "Mangeons ce délicieux poisson."
+      ],
+      [
+        "",
+        "葉書 は 三十 枚 いくら です か。",
+        "hagaki wa sanjû mai ikura desu ka",
+        "Combien coûtent trente cartes postales ?"
+      ],
+      [
+        "",
+        "電車 と バス と どちら が 速い です か。",
+        "densha to basu to dochira ga hayai desu ka",
+        "Lequel est le plus rapide, le train ou le bus ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Noms et adjectifs de nationalité, noms des langues."
+      },
+      {
+        "number": 2,
+        "text": "Les mots interrogatifs."
+      },
+      {
+        "number": 3,
+        "text": "Ajouter une précision à un nom : nom, adjectif, verbe ou proposition."
+      },
+      {
+        "number": 4,
+        "text": "Les degrés moyen et neutre des verbes et des adjectifs."
+      },
+      {
+        "number": 5,
+        "text": "Quand employer chaque degré ? En fin de phrase et à l'intérieur d'une proposition."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162
+    ]
   }
 ];
