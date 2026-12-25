@@ -5395,5 +5395,144 @@ export const japaneseSupplementaryLessons = [
       235,
       236
     ]
+  },
+  {
+    "id": "ja-manuel-39",
+    "sourceLessonNumber": 39,
+    "title": "Lettre aux parents",
+    "sourceTitle": "両親への手紙",
+    "sourceTitleLatin": "ryôshin e no tegami",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "おととい の 木曜日 は お祖父さん と お祖母さん と 上野 動物園 へ 行って きました。",
+        "ototoi no mokuyôbi wa ojiisan to obaasan to ueno dôbutsuen e itte kimashita",
+        "Avant-hier, jeudi, nous sommes allés au zoo d'Ueno avec grand-père et grand-mère."
+      ],
+      [
+        "",
+        "私達 は 初めて 動物園 へ 行った ので、大喜び でした。",
+        "watakushitachi wa hajimete dôbutsuen e itta node, ôyorokobi deshita",
+        "Comme c'était notre première visite au zoo, nous étions ravis."
+      ],
+      [
+        "",
+        "一時間 以上 並びました。",
+        "ichijikan ijô narabimashita",
+        "Nous avons fait la queue plus d'une heure."
+      ],
+      [
+        "",
+        "どうして こんな に 皆 並ぶ の です か と お祖父さん に 聞きました。",
+        "dôshite konna ni minna narabu no desu ka to ojiisan ni kikimashita",
+        "J'ai demandé à grand-père pourquoi tant de gens faisaient la queue."
+      ],
+      [
+        "",
+        "春 は 子供 が 生まれる 季節 な ので、皆 見 に 来る の です と お祖父さん が 答えました。",
+        "haru wa kodomo ga umareru kisetsu na node, minna mi ni kuru no desu to ojiisan ga kotaemashita",
+        "Grand-père a répondu que le printemps est la saison des naissances et que tout le monde vient voir les petits."
+      ],
+      [
+        "",
+        "先ず 首 が 長い きりん を 見ました。",
+        "mazu kubi ga nagai kirin o mimashita",
+        "Nous avons d'abord vu les girafes au long cou."
+      ],
+      [
+        "",
+        "それから しわ だらけ の 二頭 の 象 を 見ました。",
+        "sorekara shiwa darake no nitô no zô o mimashita",
+        "Puis nous avons vu deux éléphants tout ridés."
+      ],
+      [
+        "",
+        "一頭 は 耳 が 小さい アフリカ 象 でした。",
+        "ittô wa mimi ga chiisai afurika zô deshita",
+        "L'un était un éléphant d'Afrique aux petites oreilles."
+      ],
+      [
+        "",
+        "もう 一頭 は 耳 が 大きい インド 象 でした。",
+        "mô ittô wa mimi ga ôkii indo zô deshita",
+        "L'autre était un éléphant des Indes aux grandes oreilles."
+      ],
+      [
+        "",
+        "愛嬌 が いい 熊 は ピーナッツ を むしゃむしゃ 食べて いました。",
+        "aikyô ga ii kuma wa pînattsu o mushamusha tabete imashita",
+        "Un ours sympathique mangeait des cacahuètes."
+      ],
+      [
+        "",
+        "川崎 先生 に よく 似た 猿 が 木 の 枝 から 枝 へ 飛び移って いました。",
+        "kawasaki sensei ni yoku nita saru ga ki no eda kara eda e tobiutsutte imashita",
+        "Un singe ressemblant au professeur Kawasaki sautait de branche en branche."
+      ],
+      [
+        "",
+        "眠そう な 目 を した らくだ が ゆっくり 歩いて いました。",
+        "nemusô na me o shita rakuda ga yukkuri aruite imashita",
+        "Un chameau aux yeux ensommeillés marchait lentement."
+      ],
+      [
+        "",
+        "ライオン が 檻 の 中 で 吠えた 時 に は、",
+        "raion ga ori no naka de hoeta toki ni wa",
+        "Quand le lion a rugi dans sa cage,"
+      ],
+      [
+        "",
+        "妹 の かおる ちゃん が 驚いて 泣きました。",
+        "imôto no kaoru chan ga odoroite nakimashita",
+        "Ma petite sœur Kaoru a eu peur et a pleuré."
+      ],
+      [
+        "",
+        "きっと こわかった の でしょう。",
+        "kitto kowakatta no deshô",
+        "Elle a certainement eu peur."
+      ],
+      [
+        "",
+        "パンダ の 檻 の 前 は たくさん の 人 が 並んで いた ので、",
+        "panda no ori no mae wa takusan no hito ga narande ita node",
+        "Comme beaucoup de gens faisaient la queue devant la cage des pandas,"
+      ],
+      [
+        "",
+        "見る こと が できません でした。",
+        "miru koto ga dekimasen deshita",
+        "Nous n'avons pas pu les voir."
+      ],
+      [
+        "",
+        "その 代わり、お祖父さん が パンダ の 絵葉書 を 一枚 ずつ 買って くれました。",
+        "sono kawari, ojiisan ga panda no ehagaki o ichimai zutsu katte kuremashita",
+        "À la place, grand-père nous a acheté à chacun une carte postale de panda."
+      ],
+      [
+        "",
+        "とても 楽しい 一日 でした。",
+        "totemo tanoshii ichinichi deshita",
+        "Ce fut une très agréable journée."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246
+    ]
   }
 ];
