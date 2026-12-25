@@ -23,7 +23,7 @@ if ('serviceWorker' in navigator) {
       const channel=new MessageChannel();
       channel.port1.onmessage=({data})=>{
         updateAvailable=Boolean(pageVersion&&data.version&&data.version!==pageVersion);
-        renderStatus(updateAvailable?'Nouvelle version disponible':data.ready?'✓ Leçons disponibles hors connexion · '+(data.bytes/1048576).toFixed(1)+' Mo':'Téléchargement hors connexion incomplet',pageVersion||data.version);
+        renderStatus(updateAvailable?'Nouvelle version disponible':data.ready?'✓ Leçons disponibles hors connexion · '+(data.bytes/1048576).toFixed(1)+' Mo':data.downloading?'Mise à jour des leçons hors connexion…':'Téléchargement hors connexion incomplet',pageVersion||data.version);
       };
       worker.postMessage('OFFLINE_STATUS',[channel.port2]);
     }

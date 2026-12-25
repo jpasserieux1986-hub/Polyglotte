@@ -9,12 +9,12 @@ async function walk(dir, prefix='') {
  } return out;
 }
 const assets=(await walk('dist')).sort();
-const hash=createHash('sha256');let bytes=0;
-for(const path of assets){const b=await readFile('dist'+path);hash.update(path).update(b);bytes+=b.length;}
+const hash=createHash('sha256');let bytes=0;const hashes={};
+for(const path of assets){const b=await readFile('dist'+path);hash.update(path).update(b);bytes+=b.length;hashes[path]=createHash('sha256').update(b).digest('hex');}
 const version=hash.digest('hex').slice(0,16);
 const html=await readFile('dist/index.html','utf8');
 const tagged=html.replace('</head>','<meta name="polyglotte-release" content="'+version+'"></head>');
-await writeFile('dist/index.html',tagged);bytes+=Buffer.byteLength(tagged)-Buffer.byteLength(html);
+await writeFile('dist/index.html',tagged);bytes+=Buffer.byteLength(tagged)-Buffer.byteLength(html);hashes['/index.html']=createHash('sha256').update(tagged).digest('hex');
 const sw=await readFile('dist/sw.js','utf8');
-await writeFile('dist/sw.js', 'const BUILD='+JSON.stringify({version,assets,bytes})+';\n'+sw);
-await writeFile('dist/offline-assets.json',JSON.stringify({version,assets,bytes}));
+await writeFile('dist/sw.js', 'const BUILD='+JSON.stringify({version,assets,hashes,bytes})+';\n'+sw);
+await writeFile('dist/offline-assets.json',JSON.stringify({version,assets,hashes,bytes}));
