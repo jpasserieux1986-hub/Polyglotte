@@ -6213,5 +6213,172 @@ export const japaneseSupplementaryLessons = [
       287,
       288
     ]
+  },
+  {
+    "id": "ja-manuel-46",
+    "sourceLessonNumber": 46,
+    "title": "Chez le médecin",
+    "sourceTitle": "医者",
+    "sourceTitleLatin": "isha",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "あなた が 胃 が 痛い と 言って いました ので、",
+        "anata ga i ga itai to itte imashita node",
+        "Puisque vous me disiez avoir mal à l'estomac,"
+      ],
+      [
+        "",
+        "私 が 知って いる お医者 さま に 予約 を 取りました。",
+        "watakushi ga shitte iru oisha sama ni yoyaku o torimashita",
+        "J'ai pris rendez-vous chez un médecin que je connais."
+      ],
+      [
+        "",
+        "ありがとう ございます。胃潰瘍 では ない か と 心配 して います。",
+        "arigatô gozaimasu. ikaiyô de wa nai ka to shinpai shite imasu",
+        "Merci beaucoup. Je crains d'avoir un ulcère à l'estomac."
+      ],
+      [
+        "",
+        "それ は 早く お医者 さん に 行った 方 が いい です ね。",
+        "sore wa hayaku oisha san ni itta hô ga ii desu ne",
+        "Il vaut mieux aller rapidement chez le médecin."
+      ],
+      [
+        "",
+        "このごろ は 胃潰瘍 でも 早く 治療 する と、問題 なく 治る そう です から。",
+        "konogoro wa ikaiyô demo hayaku chiryô suru to, mondai naku naoru sô desu kara",
+        "De nos jours, même un ulcère guérit sans problème si on le traite rapidement."
+      ],
+      [
+        "",
+        "それで 予約 は いつ です か。",
+        "sorede yoyaku wa itsu desu ka",
+        "Et quand est le rendez-vous ?"
+      ],
+      [
+        "",
+        "再来週 の 水曜日 の 午後 四時 十五分 前 です。",
+        "saraishû no suiyôbi no gogo yoji jûgofun mae desu",
+        "Mercredi dans quinze jours, à quatre heures moins le quart."
+      ],
+      [
+        "",
+        "（病院で）",
+        "byôin de",
+        "À l'hôpital."
+      ],
+      [
+        "",
+        "おかけ ください。どう なさいました か。",
+        "okake kudasai. dô nasaimashita ka",
+        "Asseyez-vous, je vous prie. Qu'est-ce qui vous amène ?"
+      ],
+      [
+        "",
+        "食後 一時間 ぐらい 経つ と、",
+        "shokugo ichijikan gurai tatsu to",
+        "Environ une heure après le repas,"
+      ],
+      [
+        "",
+        "胃 が じんと 痛く なります。",
+        "i ga jinto itaku narimasu",
+        "J'ai une douleur à l'estomac."
+      ],
+      [
+        "",
+        "胃潰瘍 では ない でしょう か。",
+        "ikaiyô de wa nai deshô ka",
+        "Ne serait-ce pas un ulcère ?"
+      ],
+      [
+        "",
+        "ちょっと 見て みましょう。舌 を 出して ください。",
+        "chotto mite mimashô. shita o dashite kudasai",
+        "Voyons un peu. Tirez la langue."
+      ],
+      [
+        "",
+        "その ベッド に 横 に なって ください。",
+        "sono beddo ni yoko ni natte kudasai",
+        "Allongez-vous sur ce lit."
+      ],
+      [
+        "",
+        "ここ を 押す と、痛い です か。",
+        "koko o osu to, itai desu ka",
+        "Avez-vous mal quand j'appuie ici ?"
+      ],
+      [
+        "",
+        "いいえ。",
+        "iie",
+        "Non."
+      ],
+      [
+        "",
+        "ここ は？",
+        "koko wa",
+        "Et ici ?"
+      ],
+      [
+        "",
+        "いいえ。",
+        "iie",
+        "Non."
+      ],
+      [
+        "",
+        "ここ は？",
+        "koko wa",
+        "Et là ?"
+      ],
+      [
+        "",
+        "いいえ。",
+        "iie",
+        "Non."
+      ],
+      [
+        "",
+        "大丈夫 です。わかりました。",
+        "daijôbu desu. wakarimashita",
+        "Ce n'est pas grave. J'ai compris."
+      ],
+      [
+        "",
+        "何でも ありません。ただ の 食べすぎ です。",
+        "nandemo arimasen. tada no tabesugi desu",
+        "Ce n'est rien. Vous avez simplement trop mangé."
+      ],
+      [
+        "",
+        "一週間 ぐらい 胃 を 休ませる ため に、少し 食物 を 控えて ください。",
+        "isshûkan gurai i o yasumaseru tame ni, sukoshi tabemono o hikaete kudasai",
+        "Mangez un peu moins pendant une semaine pour laisser reposer votre estomac."
+      ],
+      [
+        "",
+        "でも 今晩、昇進 祝い に フランス レストラン に 行く こと に なって います が。",
+        "demo konban, shôshin iwai ni furansu resutoran ni iku koto ni natte imasu ga",
+        "Mais ce soir, je dois aller dans un restaurant français pour fêter ma promotion."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294
+    ]
   }
 ];
