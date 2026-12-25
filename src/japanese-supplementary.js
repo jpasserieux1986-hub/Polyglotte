@@ -5647,5 +5647,154 @@ export const japaneseSupplementaryLessons = [
       251,
       252
     ]
+  },
+  {
+    "id": "ja-manuel-41",
+    "sourceLessonNumber": 41,
+    "title": "Quelqu'un d'original",
+    "sourceTitle": "変わった人",
+    "sourceTitleLatin": "kawatta hito",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "私 の 友達 の マノリータ に 会った こと が あります か。",
+        "watakushi no tomodachi no manorîta ni atta koto ga arimasu ka",
+        "Avez-vous déjà rencontré mon amie Manolita ?"
+      ],
+      [
+        "",
+        "会った こと が ありません。",
+        "atta koto ga arimasen",
+        "Non, jamais."
+      ],
+      [
+        "",
+        "とても おもしろい アルゼンチン人 です。",
+        "totemo omoshiroi aruzenchinjin desu",
+        "C'est une Argentine très intéressante."
+      ],
+      [
+        "",
+        "職業 は？",
+        "shokugyô wa",
+        "Quelle est sa profession ?"
+      ],
+      [
+        "",
+        "作曲家 です。",
+        "sakkyokuka desu",
+        "Elle est compositrice."
+      ],
+      [
+        "",
+        "女 の 作曲家 です か。めずらしい です ね。",
+        "onna no sakkyokuka desu ka. mezurashii desu ne",
+        "Une femme compositrice ? C'est rare."
+      ],
+      [
+        "",
+        "そう です ね。でも マノリータ は 変わった 人 です。",
+        "sô desu ne. demo manorîta wa kawatta hito desu",
+        "Oui, mais Manolita est quelqu'un d'original."
+      ],
+      [
+        "",
+        "今 オペラ を 作曲 して いる そう です。",
+        "ima opera o sakkyoku shite iru sô desu",
+        "Il paraît qu'elle compose actuellement un opéra."
+      ],
+      [
+        "",
+        "とても いそがしい と 言って います。",
+        "totemo isogashii to itte imasu",
+        "Elle dit qu'elle est très occupée."
+      ],
+      [
+        "",
+        "他 の 約束 は 断る のに、",
+        "hoka no yakusoku wa kotowaru noni",
+        "Bien qu'elle refuse les autres rendez-vous,"
+      ],
+      [
+        "",
+        "マージャン に 誘う と 必ず 来ます。",
+        "mâjan ni sasou to kanarazu kimasu",
+        "Quand on l'invite à jouer au mah-jong, elle vient toujours."
+      ],
+      [
+        "",
+        "この 間 も、アルゼンチン 料理 を ごちそう して くれる と 言った ので、",
+        "kono aida mo, aruzenchin ryôri o gochisô shite kureru to itta node",
+        "L'autre jour, elle a dit qu'elle nous offrirait un repas argentin."
+      ],
+      [
+        "",
+        "楽しみ に して いました。",
+        "tanoshimi ni shite imashita",
+        "Nous nous en réjouissions."
+      ],
+      [
+        "",
+        "三時間 前 に 電話 が かかって きました。",
+        "sanjikan mae ni denwa ga kakatte kimashita",
+        "Trois heures avant, le téléphone a sonné."
+      ],
+      [
+        "",
+        "前 の 日 から 病気 だった そう です。",
+        "mae no hi kara byôki datta sô desu",
+        "Il paraît qu'elle était malade depuis la veille."
+      ],
+      [
+        "",
+        "ですから お料理 は 作れなく なった そう です。",
+        "desukara oryôri wa tsukurenaku natta sô desu",
+        "Elle ne pouvait donc plus préparer le repas."
+      ],
+      [
+        "",
+        "でも 食後 に する マージャン は 大丈夫 だ と 言う の です。",
+        "demo shokugo ni suru mâjan wa daijôbu da to iu no desu",
+        "Mais elle disait pouvoir jouer au mah-jong après le dîner."
+      ],
+      [
+        "",
+        "マノリータ は いつも この 調子 です が、",
+        "manorîta wa itsumo kono chôshi desu ga",
+        "Manolita est toujours comme ça, mais"
+      ],
+      [
+        "",
+        "とても 温かい 人 な ので、",
+        "totemo atatakai hito na node",
+        "comme c'est une personne très chaleureuse,"
+      ],
+      [
+        "",
+        "友達 が たくさん います。",
+        "tomodachi ga takusan imasu",
+        "elle a beaucoup d'amis."
+      ],
+      [
+        "",
+        "今度 紹介 します。",
+        "kondo shôkai shimasu",
+        "Je vous la présenterai la prochaine fois."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260
+    ]
   }
 ];
