@@ -5872,5 +5872,118 @@ export const japaneseSupplementaryLessons = [
       265,
       266
     ]
+  },
+  {
+    "id": "ja-manuel-43",
+    "sourceLessonNumber": 43,
+    "title": "La science-fiction",
+    "sourceTitle": "S.F.",
+    "sourceTitleLatin": "esu efu",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "あさって 映画 を 見 に 行きます。",
+        "asatte eiga o mi ni ikimasu",
+        "Après-demain, je vais au cinéma."
+      ],
+      [
+        "",
+        "どんな 映画 を 見る の です か。",
+        "donna eiga o miru no desu ka",
+        "Quel genre de film allez-vous voir ?"
+      ],
+      [
+        "",
+        "僕 は S.F. が 大好き です。",
+        "boku wa esu efu ga daisuki desu",
+        "J'adore la science-fiction."
+      ],
+      [
+        "",
+        "あさって 見 に 行こう と 思って いる 映画 は「宇宙 冒険」と いいます。",
+        "asatte mi ni ikô to omotte iru eiga wa uchû bôken to iimasu",
+        "Le film que je compte aller voir après-demain s'appelle Aventures dans l'espace."
+      ],
+      [
+        "",
+        "僕 は もう 見ました。おもしろい です よ。",
+        "boku wa mô mimashita. omoshiroi desu yo",
+        "Je l'ai déjà vu. Il est intéressant."
+      ],
+      [
+        "",
+        "それ は 二千 五百 六年 に 起こる 物語 です。",
+        "sore wa nisen gohyaku roku nen ni okoru monogatari desu",
+        "C'est une histoire qui se déroule en 2506."
+      ],
+      [
+        "",
+        "地球 の ロケット の 出発 点 は 月 です。",
+        "chikyû no roketto no shuppatsuten wa tsuki desu",
+        "Le point de départ des fusées terrestres est la Lune."
+      ],
+      [
+        "",
+        "そして 他 の 星 と 惑星 へ そこ から 飛び立つ の です。",
+        "soshite hoka no hoshi to wakusei e soko kara tobitatsu no desu",
+        "De là, elles décollent vers les autres étoiles et planètes."
+      ],
+      [
+        "",
+        "でも 宇宙 の 果て から 地球 を 侵略 する 悪者 が 出て きます。",
+        "demo uchû no hate kara chikyû o shinryaku suru warumono ga dete kimasu",
+        "Mais des méchants venus des confins de l'univers apparaissent pour envahir la Terre."
+      ],
+      [
+        "",
+        "ヒーロー は 地球 の 安全 を 守る ため に、宇宙 の かなた まで 冒険 に 行く の です。",
+        "hîrô wa chikyû no anzen o mamoru tame ni, uchû no kanata made bôken ni iku no desu",
+        "Pour protéger la Terre, le héros part à l'aventure aux confins de l'univers."
+      ],
+      [
+        "",
+        "そして 敵国 の 悪者 の 娘 と 恋 を する の です。最後 は ハッピー エンド です。",
+        "soshite tekikoku no warumono no musume to koi o suru no desu. saigo wa happî endo desu",
+        "Il tombe amoureux de la fille du méchant du pays ennemi. Tout finit bien."
+      ],
+      [
+        "",
+        "それなら 宇宙 冒険 では ありません ね。",
+        "sorenara uchû bôken de wa arimasen ne",
+        "Alors ce n'est pas une aventure spatiale."
+      ],
+      [
+        "",
+        "恋 の 冒険 です ね。",
+        "koi no bôken desu ne",
+        "C'est une aventure amoureuse."
+      ],
+      [
+        "",
+        "話 の 内容 を 全部 聞いて しまった ので もう 見 に 行く 気 が しません。",
+        "hanashi no naiyô o zenbu kiite shimatta node mô mi ni iku ki ga shimasen",
+        "Maintenant que j'ai entendu toute l'histoire, je n'ai plus envie d'aller voir le film."
+      ],
+      [
+        "",
+        "僕 には 恋 の 冒険 など 興味 が ありません。",
+        "boku ni wa koi no bôken nado kyômi ga arimasen",
+        "Les aventures amoureuses ne m'intéressent pas."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274
+    ]
   }
 ];
