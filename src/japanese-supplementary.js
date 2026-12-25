@@ -4335,5 +4335,136 @@ export const japaneseSupplementaryLessons = [
       169,
       170
     ]
+  },
+  {
+    "id": "ja-manuel-30",
+    "sourceLessonNumber": 30,
+    "title": "Les vacances d'été",
+    "sourceTitle": "夏休み",
+    "sourceTitleLatin": "natsu yasumi",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "お久しぶり です ね。",
+        "ohisashiburi desu ne",
+        "Cela fait un moment que je ne vous ai pas vu !"
+      ],
+      [
+        "",
+        "きれい に 小麦色 に 焼けました ね。",
+        "kirei ni komugiiro ni yakemashita ne",
+        "Quel magnifique bronzage !"
+      ],
+      [
+        "",
+        "夏休み は どこ へ 行った の です か。",
+        "natsuyasumi wa doko e itta no desu ka",
+        "Où êtes-vous allé pour les vacances ?"
+      ],
+      [
+        "",
+        "大島 へ 行って きました。",
+        "ôshima e itte kimashita",
+        "Je suis allé à Ôshima."
+      ],
+      [
+        "",
+        "瀬戸内海 の 西 に ある 島 です。",
+        "setonaikai no nishi ni aru shima desu",
+        "C'est une île à l'ouest de la mer Intérieure."
+      ],
+      [
+        "",
+        "そこ の 名物 は みかん です。",
+        "soko no meibutsu wa mikan desu",
+        "Les mandarines sont la spécialité de l'île."
+      ],
+      [
+        "",
+        "そこ は 太陽 の 光 が 強い です。",
+        "soko wa taiyô no hikari ga tsuyoi desu",
+        "Le soleil y est très fort."
+      ],
+      [
+        "",
+        "ですから、一日中 泳ぐ か 昼寝 しか できません。",
+        "desukara ichinichijû oyogu ka hirune shika dekimasen",
+        "On ne peut que nager ou faire la sieste toute la journée."
+      ],
+      [
+        "",
+        "毎朝、六時 半 に 起きました。",
+        "maiasa rokuji han ni okimashita",
+        "Tous les matins, je me levais à six heures et demie."
+      ],
+      [
+        "",
+        "そして 海 へ 泳ぎ に 行きました。",
+        "soshite umi e oyogi ni ikimashita",
+        "Puis j'allais me baigner dans la mer."
+      ],
+      [
+        "",
+        "その 時間 は 海岸 に だれも いません。",
+        "sono jikan wa kaigan ni daremo imasen",
+        "À cette heure-là, il n'y a personne sur la plage."
+      ],
+      [
+        "",
+        "朝日 が 水平線 から 出て くる 眺め は すばらしい です。",
+        "asahi ga suiheisen kara dete kuru nagame wa subarashii desu",
+        "Le spectacle du soleil levant à l'horizon est magnifique."
+      ],
+      [
+        "",
+        "日中 は とても 暑い です。",
+        "nitchû wa totemo atsui desu",
+        "Il fait très chaud dans la journée."
+      ],
+      [
+        "",
+        "村 の 人 は 働いて います が、私 は 昼寝 を して いました。",
+        "mura no hito wa hataraite imasu ga, watakushi wa hirune o shite imashita",
+        "Les gens du village travaillent, mais moi, je faisais la sieste."
+      ],
+      [
+        "",
+        "島 で 食べた 魚 や 貝類 は とても おいしかった です。",
+        "shima de tabeta sakana ya kairui wa totemo oishikatta desu",
+        "Les poissons et coquillages que j'ai mangés dans l'île étaient délicieux."
+      ],
+      [
+        "",
+        "その 日 に とれた 魚 です から、とても 新鮮 です。",
+        "sono hi ni toreta sakana desu kara, totemo shinsen desu",
+        "Comme ce sont des poissons pêchés le jour même, ils sont très frais."
+      ],
+      [
+        "",
+        "また 来年 の 夏 も 行く つもり です。",
+        "mata rainen no natsu mo iku tsumori desu",
+        "J'ai l'intention d'y retourner l'été prochain."
+      ],
+      [
+        "",
+        "うらやましい です ね。",
+        "urayamashii desu ne",
+        "Comme je vous envie !"
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178
+    ]
   }
 ];
