@@ -5796,5 +5796,81 @@ export const japaneseSupplementaryLessons = [
       259,
       260
     ]
+  },
+  {
+    "id": "ja-manuel-42",
+    "sourceLessonNumber": 42,
+    "title": "Révision 6",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "何年間 も 同じ 事務所 で 働いて いました。",
+        "nannenkan mo onaji jimusho de hataraite imashita",
+        "J'ai travaillé plusieurs années dans le même bureau."
+      ],
+      [
+        "",
+        "どうして 失業者 が 出なかった の です か と 先生 に 聞きました。",
+        "dôshite shitsugyôsha ga denakatta no desu ka to sensei ni kikimashita",
+        "J'ai demandé au professeur pourquoi il n'y avait pas eu de chômage."
+      ],
+      [
+        "",
+        "ほとんど みんな 今 ロボット の 工場 で 働いて いる そう です と 先生 が 答えました。",
+        "hotondo minna ima robotto no kôjô de hataraite iru sô desu to sensei ga kotaemashita",
+        "Le professeur a répondu que presque tous travaillent maintenant dans une usine de robots."
+      ],
+      [
+        "",
+        "職業 に する つもり で 毎日 ピアノ の 練習 を 何時間 も して いる そう です。",
+        "shokugyô ni suru tsumori de mainichi piano no renshû o nanjikan mo shite iru sô desu",
+        "Il paraît qu'il s'exerce au piano plusieurs heures chaque jour pour en faire son métier."
+      ],
+      [
+        "",
+        "この 写真 の 人 を もう どこか で 見た こと が ある と 思います。",
+        "kono shashin no hito o mô dokoka de mita koto ga aru to omoimasu",
+        "Je pense avoir déjà vu quelque part la personne sur cette photo."
+      ],
+      [
+        "",
+        "昨日 電話会社 に 電話 を かけました。でも だれも 出ません でした。",
+        "kinô denwagaisha ni denwa o kakemashita. demo daremo demasen deshita",
+        "Hier, j'ai appelé la compagnie de téléphone, mais personne n'a répondu."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "L'écriture : les kanji particuliers."
+      },
+      {
+        "number": 2,
+        "text": "L'emploi du mot こと (koto)."
+      },
+      {
+        "number": 3,
+        "text": "Les mots interrogatifs et les indéfinis."
+      },
+      {
+        "number": 4,
+        "text": "Les verbes : constructions avec する et formes dérivées."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266
+    ]
   }
 ];
