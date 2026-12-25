@@ -92,6 +92,13 @@
         "georgian": "source corrections to ten method dialogues and printed pronunciation lesson 1",
         "albanian": "three supplementary readings, printed pages 242–248, unnumbered"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0008.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0008",
+      "scope": {
+        "culture": "11 user-provided methods rescanned; 223 verified source passages, 224 entries including retained former note, 217 source lessons; 19 earlier excerpts preserved; summaries and exact page references"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

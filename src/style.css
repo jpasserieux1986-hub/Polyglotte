@@ -865,3 +865,5 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
  .lesson-resources :is(a,button){font-size:10px;padding:2px}
  .compact-workspace .tabs button{font-size:11px;min-height:29px;padding:5px 7px}
 }
+
+.culture-original{margin:8px 0 2px;color:#52616d;font-size:12px}.culture-original summary{cursor:pointer;color:#286e69;font-weight:600}.culture-original p{margin:6px 0;white-space:pre-line}
