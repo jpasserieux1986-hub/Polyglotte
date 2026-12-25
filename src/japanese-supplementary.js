@@ -5534,5 +5534,118 @@ export const japaneseSupplementaryLessons = [
       245,
       246
     ]
+  },
+  {
+    "id": "ja-manuel-40",
+    "sourceLessonNumber": 40,
+    "title": "La visite d'une usine",
+    "sourceTitle": "工場見学",
+    "sourceTitleLatin": "kôjô kengaku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "ようこそ いらっしゃいました。",
+        "yôkoso irasshaimashita",
+        "Bienvenue !"
+      ],
+      [
+        "",
+        "これから 私共 の 工場 を 案内 しましょう。",
+        "korekara watakushidomo no kôjô o annai shimashô",
+        "Nous allons vous faire visiter notre usine."
+      ],
+      [
+        "",
+        "ここ では 電気 製品 を 主に 作って います。",
+        "koko de wa denki seihin o omoni tsukutte imasu",
+        "Nous fabriquons principalement du matériel électrique."
+      ],
+      [
+        "",
+        "どうぞ、こちら へ。足元 に 気 を つけて ください。",
+        "dôzo, kochira e. ashimoto ni ki o tsukete kudasai",
+        "Par ici, je vous prie. Faites attention où vous marchez."
+      ],
+      [
+        "",
+        "ここ は できあがった 電気 製品 の 倉庫 です。",
+        "koko wa dekiagatta denki seihin no sôko desu",
+        "Voici l'entrepôt des produits finis."
+      ],
+      [
+        "",
+        "できた 年代 ごと に 置いて あります。",
+        "dekita nendai goto ni oite arimasu",
+        "Ils sont rangés par année de fabrication."
+      ],
+      [
+        "",
+        "右 の 建物 は 事務所 です。",
+        "migi no tatemono wa jimusho desu",
+        "Le bâtiment de droite abrite les bureaux."
+      ],
+      [
+        "",
+        "左 の 建物 は 製造 工場 です。",
+        "hidari no tatemono wa seizô kôjô desu",
+        "À gauche se trouve l'atelier de fabrication."
+      ],
+      [
+        "",
+        "すみません が、ちょっと 質問 が ある の です けれども。",
+        "sumimasen ga, chotto shitsumon ga aru no desu keredomo",
+        "Excusez-moi, j'aurais une question."
+      ],
+      [
+        "",
+        "どうぞ、何 です か。",
+        "dôzo, nan desu ka",
+        "Je vous en prie, laquelle ?"
+      ],
+      [
+        "",
+        "工員 が 全然 見えません が、どこ に いる の です か。",
+        "kôin ga zenzen miemasen ga, doko ni iru no desu ka",
+        "Je ne vois aucun ouvrier. Où sont-ils ?"
+      ],
+      [
+        "",
+        "前 は 工員 が して いた 仕事 を 今 は ロボット が 全部 して います。",
+        "mae wa kôin ga shite ita shigoto o ima wa robotto ga zenbu shite imasu",
+        "Les robots font maintenant tout le travail autrefois effectué par les ouvriers."
+      ],
+      [
+        "",
+        "コンピュータ が ロボット を 動かして います。",
+        "konpyûta ga robotto o ugokashite imasu",
+        "Des ordinateurs commandent les robots."
+      ],
+      [
+        "",
+        "失業者 は 出なかった の です か。",
+        "shitsugyôsha wa denakatta no desu ka",
+        "Cela n'a-t-il pas entraîné de chômage ?"
+      ],
+      [
+        "",
+        "工員 は 私達 が 持って いる ロボット を 作る 工場 と コンピュータ を 組み立てる 工場 で 働いて います。",
+        "kôin wa watakushitachi ga motte iru robotto o tsukuru kôjô to konpyûta o kumitateru kôjô de hataraite imasu",
+        "Les ouvriers travaillent dans nos usines de fabrication de robots et d'assemblage d'ordinateurs."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252
+    ]
   }
 ];
