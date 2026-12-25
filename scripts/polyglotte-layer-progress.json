@@ -59,6 +59,19 @@
         "dutch": "patches 12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50; only printed phonetic aids, review/no-guide rows intentionally blank",
         "bulgarian": "patches 1,2,3,4"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0005.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0005",
+      "scope": {
+        "wolof": "full source audit 1–5",
+        "swahili": "audit 29–51",
+        "bulgarian": "audit 15–52; 34 partial source",
+        "japanese": "visual audit 29–51, source review sections",
+        "dutch": "audit 1–50",
+        "russian": "early source 1–6",
+        "romanian": "source corrections 1 and 3"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

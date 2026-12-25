@@ -66,11 +66,12 @@ assert(Object.keys(extra).every(k=>allowedExtras.includes(k)),'Unexpected extra 
 for(const [file,name] of [['german-supplementary','germanSupplementaryLessons'],['greek-supplementary','greekSupplementaryLessons'],['portuguese-supplementary','portugueseSupplementaryLessons']]){
  const source=(await import(new URL('../src/'+file+'.js',here).href))[name];assert(Array.isArray(source),'Missing method '+name);exported[name]=source;
 }
+exported.russianSupplementaryBase=(await import(new URL('../src/russian-supplementary.js',here).href)).russianSupplementaryLessons;
 exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
-const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers']);
+const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers','sourceAnchorReconstructedNumbers','sourcePronunciationStatus','sourceContext','sourceEditorialNote','sourceAdditionalReading','sourceGrammarRecap','sourceUnpairedCorrections','writingPractice','sourceMethodNotes','titleOriginal','pronunciationNotes']);
 for(const file of layers){
  const layerNo=file.match(/(\d{4})\.enc$/)[1];
  const envKey='POLYGLOTTE_OVERLAY_KEY_L'+layerNo;
@@ -107,7 +108,26 @@ for(const file of layers){
    continue;
   }
   const list=exported[op.exportName];assert(Array.isArray(list),'Layer requires a method array');
-  if(op.kind==='append'){
+  if(op.kind==='wolofPatch'){
+   assert(op.exportName==='wolofSupplementaryLessons'&&op.entries.length===5&&list.length===5,'Invalid Wolof source collection');
+   const keys=new Set(['title','subtitle','sourcePages','dialogue','grammar','vocabulary','exerciseGroups','notes','sourceTitle','sourceSubtitle','sourceLessonNumber','sourceNotes','sourceInlineRefs','sourceRefs','rowNumbers','notesStatus','determinerTable','placeMannerTable']);
+   for(const [i,entry] of op.entries.entries()){
+    assert(entry.id==='wo-les-'+(i+1)&&entry.sourceLessonNumber===i+1,'Unexpected Wolof source ID');
+    const item=list.find(x=>x.id===entry.id);assert(item,'Unknown Wolof lesson');const f=entry.fields;
+    assert(Object.keys(f).every(k=>keys.has(k))&&f.sourceLessonNumber===i+1,'Bad Wolof fields');
+    assert(Array.isArray(f.dialogue)&&f.dialogue.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')),'Invalid Wolof dialogue');
+    assert(f.rowNumbers.length===f.dialogue.length&&f.sourceInlineRefs.length===f.dialogue.length,'Wrong Wolof numbering');
+    for(const [j,refs] of f.sourceInlineRefs.entries()){let at=0;for(const [anchor,nums] of refs||[]){const n=f.dialogue[j][1].indexOf(anchor,at);assert(n>=0&&nums.every(x=>f.sourceNotes.some(z=>Number(z.number)===Number(x))),'Unmatched Wolof source note');at=n+anchor.length;}}
+    assert(Array.isArray(f.exerciseGroups)&&f.exerciseGroups.every(g=>Array.isArray(g.items)&&g.items.every(r=>Array.isArray(r)&&r.length>=2&&r.every(v=>typeof v==='string'))),'Invalid Wolof printed exercises');
+    Object.assign(item,f);
+   }
+   console.log('Polyglotte: layer '+layerNo+' patched 5 Wolof source lessons.');
+  }else if(op.kind==='earlyRussian'){
+   assert(op.exportName==='russianSupplementaryBase'&&list.length===2&&op.entries.length===6,'Unexpected Russian source baseline');
+   for(const [i,item] of op.entries.entries()){assert(item.id==='ru-les-'+(i+1)&&item.sourceLessonNumber===i+1&&Array.isArray(item.dialogue)&&Array.isArray(item.exercises),'Invalid early Russian source');}
+   exported[op.exportName]=op.entries;
+   console.log('Polyglotte: layer '+layerNo+' verified 6 early Russian source lessons.');
+  }else if(op.kind==='append'){
    const latest=Math.max(0,...list.map(x=>Number(x.sourceLessonNumber)||0));
    assert.equal(latest,op.expectedLast,'Private layer source number changed '+op.exportName);
    const ids=new Set(list.map(x=>x.id));let last=latest||((op.firstSourceNumber??1)-1);
@@ -130,6 +150,7 @@ for(const file of layers){
    for(const entry of op.entries){
     const matches=list.filter(x=>x.id===entry.id);
     assert.equal(matches.length,1,'Unknown lesson for private layer '+op.exportName+' '+entry.id);
+    if(op.exportName==='dutchSupplementaryLessons'&&matches[0].sourceLessonNumber==null){assert(entry.id==='nl-les-'+entry.sourceLessonNumber&&entry.sourceLessonNumber>=1&&entry.sourceLessonNumber<=10,'Unexpected Dutch source number');matches[0].sourceLessonNumber=entry.sourceLessonNumber;}
     assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
     const fields=Object.entries(entry.fields);
     assert(fields.every(([k])=>patchable.has(k)),'Private layer attempted disallowed field');
