@@ -3548,5 +3548,162 @@ export const japaneseSupplementaryLessons = [
       129,
       130
     ]
+  },
+  {
+    "id": "ja-manuel-24",
+    "sourceLessonNumber": 24,
+    "title": "L'appartement",
+    "sourceTitle": "アパート",
+    "sourceTitleLatin": "apâto",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "やっと いい アパート が みつかりました。",
+        "yatto ii apâto ga mitsukarimashita",
+        "J'ai enfin trouvé un appartement bien."
+      ],
+      [
+        "",
+        "とても 狭い です。",
+        "totemo semai desu",
+        "Il est très petit."
+      ],
+      [
+        "",
+        "けれども 駅 から 歩いて 五分 です。",
+        "keredomo eki kara aruite go fun desu",
+        "Cependant, il est à cinq minutes de la gare, à pied."
+      ],
+      [
+        "",
+        "それ は 便利 です ね。",
+        "sore wa benri desu ne",
+        "Ça c'est pratique !"
+      ],
+      [
+        "",
+        "でも うるさく ありません か。",
+        "demo urusaku arimasen ka",
+        "Mais ce n'est pas bruyant ?"
+      ],
+      [
+        "",
+        "電車 の 音 は 全然 聞こえません が、",
+        "densha no oto wa zenzen kikoemasen ga",
+        "Je n'entends absolument pas le bruit des trains, mais…"
+      ],
+      [
+        "",
+        "隣 の 幼稚園 の 子供 が うるさい です。",
+        "tonari no yôchien no kodomo ga urusai desu",
+        "Les enfants de la maternelle d'à côté sont bruyants."
+      ],
+      [
+        "",
+        "何 階 です か。",
+        "nan gai desu ka",
+        "C'est à quel étage ?"
+      ],
+      [
+        "",
+        "四 階 です。",
+        "yon kai desu",
+        "Au troisième."
+      ],
+      [
+        "",
+        "眺め は いかが です か。",
+        "nagame wa ikaga desu ka",
+        "Comment est la vue ?"
+      ],
+      [
+        "",
+        "それ が… ちょうど 向かい に 十 階 の ビル が 建って います から、何も 見えません。",
+        "sore ga… chôdo mukai ni jukkai no biru ga tatte imasu kara, nanimo miemasen",
+        "Ah ça… Comme il y a un immeuble de dix étages juste en face, je ne vois rien."
+      ],
+      [
+        "",
+        "家賃 だけ が 気 に 入って います。",
+        "yachin dake ga ki ni itte imasu",
+        "Seul le loyer me plaît."
+      ],
+      [
+        "",
+        "それほど 高く ありません。",
+        "sorehodo takaku arimasen",
+        "Ce n'est pas tellement cher."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "私 の アパート は 十二 階 に あります。",
+        "solution": "Mon appartement se trouve au onzième étage.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "電車 の 音 は 聞こえません が、自動車 の 音 は 聞こえます。",
+        "solution": "Je n'entends pas le bruit du train, mais j'entends celui des voitures.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "眼鏡 を 忘れました から、何も 見えません。",
+        "solution": "Comme j'ai oublié mes lunettes, je ne vois rien.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "デパート まで バス で 七分 です から、便利 です。",
+        "solution": "Comme c'est à sept minutes en bus du grand magasin, c'est pratique.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "うるさく ありません か。全然 うるさく ありません。",
+        "solution": "Ce n'est pas bruyant ? Pas du tout.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Je n'achète rien.",
+        "prompt": "… …",
+        "solution": "nanimo kaimasen",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "J'entends le bruit du jardin d'enfants.",
+        "prompt": "yôchien … … … …",
+        "solution": "no oto ga kikoemasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Comme c'est loin, j'y vais en bus.",
+        "prompt": "tôi desu … … … …",
+        "solution": "kara, basu de ikimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Ce n'est pas tellement bien.",
+        "prompt": "… … …",
+        "solution": "sorehodo yoku arimasen",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Je vois seulement le bâtiment de droite.",
+        "prompt": "… … … … ga miemasu",
+        "solution": "migi no biru dake",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ]
   }
 ];
