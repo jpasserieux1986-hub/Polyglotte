@@ -4988,5 +4988,89 @@ export const japaneseSupplementaryLessons = [
       207,
       208
     ]
+  },
+  {
+    "id": "ja-manuel-35",
+    "sourceLessonNumber": 35,
+    "title": "Révision 5",
+    "sourceTitle": "まとめ",
+    "sourceTitleLatin": "matome",
+    "isReview": true,
+    "dialogue": [
+      [
+        "",
+        "先週 旅行 に 行った 時、伯父 が 大きい トランク を 貸して くれました。",
+        "senshû ryokô ni itta toki, oji ga ôkii toranku o kashite kuremashita",
+        "La semaine dernière, quand je suis parti en voyage, mon oncle m'a prêté une grande valise."
+      ],
+      [
+        "",
+        "お金 が ない ので、何も 買いません。",
+        "okane ga nai node, nanimo kaimasen",
+        "Comme je n'ai pas d'argent, je n'achète rien."
+      ],
+      [
+        "",
+        "この 間 中国 旅行 に 行った 友達 から とても いい おみやげ を もらいました。",
+        "kono aida chûgoku ryokô ni itta tomodachi kara totemo ii omiyage o moraimashita",
+        "J'ai reçu un très beau souvenir d'un ami qui est allé récemment en Chine."
+      ],
+      [
+        "",
+        "ぜひ 歌舞伎 を 見 に 行きたい と 思います から、自分 で 切符 を 買って おく こと に しました。",
+        "zehi kabuki o mi ni ikitai to omoimasu kara, jibun de kippu o katte oku koto ni shimashita",
+        "Comme je tiens à aller voir du kabuki, j'ai décidé d'acheter moi-même les billets à l'avance."
+      ],
+      [
+        "",
+        "トラック も 自動車 も 全然 進みません。道 が とても 混んで いる の です。",
+        "torakku mo jidôsha mo zenzen susumimasen. michi ga totemo konde iru no desu",
+        "Les camions et les voitures n'avancent pas du tout. La route est très encombrée."
+      ],
+      [
+        "",
+        "テレビ を 見て も いい です か。",
+        "terebi o mite mo ii desu ka",
+        "Puis-je regarder la télévision ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Les particules enclitiques."
+      },
+      {
+        "number": 2,
+        "text": "Les adjectifs : formes fondamentales et adjectif いい."
+      },
+      {
+        "number": 3,
+        "text": "Les verbes : formes du degré moyen et du degré neutre."
+      },
+      {
+        "number": 4,
+        "text": "Remarques sur certains verbes."
+      },
+      {
+        "number": 5,
+        "text": "Les conjonctions から et ので."
+      },
+      {
+        "number": 6,
+        "text": "Prononciation."
+      }
+    ],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216
+    ]
   }
 ];
