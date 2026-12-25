@@ -2762,5 +2762,192 @@ export const japaneseSupplementaryLessons = [
       97,
       98
     ]
+  },
+  {
+    "id": "ja-manuel-19",
+    "sourceLessonNumber": 19,
+    "title": "Le concert",
+    "sourceTitle": "コンサート",
+    "sourceTitleLatin": "konsâto",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "この うつくしい 人 は だれ です か。",
+        "kono utsukushii hito wa dare desu ka",
+        "Qui est cette ravissante personne ?"
+      ],
+      [
+        "",
+        "この 写真 の 人 です か。",
+        "kono shashin no hito desu ka",
+        "La jeune femme de la photo ?"
+      ],
+      [
+        "",
+        "はい、そう です。",
+        "hai, sô desu",
+        "Oui, c'est ça."
+      ],
+      [
+        "",
+        "山口 文子 です。",
+        "yamaguchi fumiko desu",
+        "C'est Yamaguchi Fumiko."
+      ],
+      [
+        "",
+        "女優 です か。",
+        "joyû desu ka",
+        "C'est une actrice ?"
+      ],
+      [
+        "",
+        "いいえ、女優 で は ありません。歌手 です。",
+        "iie, joyû de wa arimasen. kashu desu",
+        "Non, c'est une chanteuse."
+      ],
+      [
+        "",
+        "どんな 歌 を 歌います か。",
+        "donna uta o utaimasu ka",
+        "Qu'est-ce qu'elle chante ?"
+      ],
+      [
+        "",
+        "ジャズ です。",
+        "jazu desu",
+        "Du jazz."
+      ],
+      [
+        "",
+        "こんど の 土曜日 に サンプラザ で コンサート が あります。",
+        "kondo no doyôbi ni sanpuraza de konsâto ga arimasu",
+        "Samedi prochain elle donne un concert au Sunplaza."
+      ],
+      [
+        "",
+        "一緒 に いかが です か。",
+        "issho ni ikaga desu ka",
+        "Vous venez avec moi ?"
+      ],
+      [
+        "",
+        "とても ざんねん です が、都合 が わるい です。",
+        "totemo zannen desu ga, tsugô ga warui desu",
+        "C'est vraiment dommage, mais je ne peux pas."
+      ],
+      [
+        "",
+        "ざんねん です ね。",
+        "zannen desu ne",
+        "C'est dommage."
+      ],
+      [
+        "",
+        "写真 より もっと うつくしい 人 です よ。",
+        "shashin yori motto utsukushii hito desu yo",
+        "Elle est bien plus belle que la photo."
+      ],
+      [
+        "",
+        "ほんとう？",
+        "hontô",
+        "Vraiment ?"
+      ],
+      [
+        "",
+        "約束 を やめよう か な。",
+        "yakusoku o yameyô ka na",
+        "Si je décommandais mon rendez-vous ?"
+      ],
+      [
+        "",
+        "でも それ は むり だ なあ。",
+        "demo sore wa muri da naa",
+        "Mais non, c'est impossible."
+      ],
+      [
+        "",
+        "それでは また この 次 の 機会 に お 誘い しましょう。",
+        "soredewa mata kono tsugi no kikai ni osasoi shimashô",
+        "Bien, je vous inviterai à la prochaine occasion."
+      ],
+      [
+        "",
+        "ぜひ お願い します。",
+        "zehi onegai shimasu",
+        "Oh oui, je vous en prie."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "ビール は いかが です か。",
+        "solution": "Que diriez-vous d'une bière ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "今度 の 日曜日 に どこ へ 行きます か。",
+        "solution": "Où allez-vous dimanche prochain ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "どんな 映画 が 好き です か。",
+        "solution": "Quelle sorte de films aimez-vous ?",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "私 は 都合 が いい です。",
+        "solution": "Pour moi, cette heure me convient.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "昨日 より 暑い です ね。",
+        "solution": "Il fait plus chaud qu'hier.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Aujourd'hui, c'est samedi ou dimanche ?",
+        "prompt": "… wa … desu ka, … desu ka",
+        "solution": "kyô — doyôbi — nichiyôbi",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est quelle sorte de personne ?",
+        "prompt": "… … desu ka",
+        "solution": "donna hito",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Qui est cette personne ?",
+        "prompt": "kono … wa … desu ka",
+        "solution": "hito — dare",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Ce n'est pas un café, c'est une librairie.",
+        "prompt": "kissaten … …, hon'ya …",
+        "solution": "de wa arimasen — desu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Les feuilletons sont plus amusants que les informations.",
+        "prompt": "dor ama wa nyûsu … … … desu",
+        "solution": "yori omoshiroi",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ]
   }
 ];
