@@ -3147,5 +3147,275 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-20",
+    "sourceLessonNumber": 20,
+    "title": "Аида под звездите на София — Aïda sous les étoiles de Sofia",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Хайде да отидем на опера. Дават „Аида“. (1)",
+        "Hayde da otidem na opera. Davat Aida.",
+        "Allons à l’opéra. On donne Aïda."
+      ],
+      [
+        "2",
+        "С удоволствие. Кои участват? (2)",
+        "S udovolstvie. Koi uchastvat?",
+        "Avec plaisir. Qui sont les interprètes ?"
+      ],
+      [
+        "3",
+        "Ще пее Никола Гюзелев в ролята на Рамфис. (3)",
+        "Shte pee Nikola Gyuzelev v rolyata na Ramfis.",
+        "Nikola Gyuzelev jouera le rôle de Ramphis."
+      ],
+      [
+        "4",
+        "Той е много известен бас не само у нас, но и в чужбина. (4)",
+        "Toy e mnogo izvesten bas ne samo u nas, no i v chuzhbina.",
+        "C’est une basse très célèbre chez nous et à l’étranger."
+      ],
+      [
+        "5",
+        "Продължава ли спектакълът на площад „Александър Батенберг“? (5)",
+        "Prod alzhava li spektakalat na ploshtad Aleksandar Batenberg?",
+        "Le spectacle place Alexandre Battenberg continue-t-il ?"
+      ],
+      [
+        "6",
+        "Да, за последен път ще го дават в събота вечер. (6)",
+        "Da, za posleden pat shte go davat v sabota vecher.",
+        "Oui, on le donnera pour la dernière fois samedi soir."
+      ],
+      [
+        "7",
+        "Ще намериш ли билети? (7)",
+        "Shte namerish li bileti?",
+        "Trouveras-tu des billets ?"
+      ],
+      [
+        "8",
+        "Интересът е голям, защото за първи път в София има такъв спектакъл на открито. (8)",
+        "Interesat e golyam, zashtoto za parvi pat v Sofiya ima takav spektakal na otkrito.",
+        "Il y a beaucoup de gens intéressés car c’est la première fois qu’il y a un tel spectacle en plein air à Sofia."
+      ],
+      [
+        "9",
+        "Тогава утре трябва да купя билети. (9)",
+        "Togava utre tryabva da kupya bileti.",
+        "Alors il faut que j’achète des billets demain."
+      ],
+      [
+        "10",
+        "Дано да намериш.",
+        "Dano da namerish.",
+        "Pourvu que tu en trouves."
+      ],
+      [
+        "11",
+        "Много ми се ходи! (10)",
+        "Mnogo mi se hodi!",
+        "J’ai très envie d’y aller !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Хайде да : invitation à agir."
+      },
+      {
+        "number": 2,
+        "text": "Участвам : participer."
+      },
+      {
+        "number": 3,
+        "text": "Пея : chanter ; роля : rôle."
+      },
+      {
+        "number": 4,
+        "text": "Не само… но и : non seulement… mais aussi."
+      },
+      {
+        "number": 5,
+        "text": "Спектакъл : spectacle."
+      },
+      {
+        "number": 6,
+        "text": "За последен път : pour la dernière fois."
+      },
+      {
+        "number": 7,
+        "text": "Намеря : trouver, perfectif."
+      },
+      {
+        "number": 8,
+        "text": "За първи път : pour la première fois."
+      },
+      {
+        "number": 9,
+        "text": "Купя : acheter, perfectif."
+      },
+      {
+        "number": 10,
+        "text": "Ми се ходи : expression impersonnelle du désir."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      114
+    ],
+    "partial": true,
+    "notesStatus": "résumé provisoire",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-21",
+    "sourceLessonNumber": 21,
+    "title": "Преговор — Révision 3",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Ало, Лили? Ела при мене!",
+        "Alo, Lili? Ela pri mene!",
+        "Allô, Lili ? Viens me rejoindre !"
+      ],
+      [
+        "2",
+        "Къде си?",
+        "Kade si?",
+        "Où es-tu ?"
+      ],
+      [
+        "3",
+        "На море.",
+        "Na more.",
+        "À la mer."
+      ],
+      [
+        "4",
+        "Времето хубаво ли е?",
+        "Vremeto hubavo li e?",
+        "Fait-il beau ?"
+      ],
+      [
+        "5",
+        "Не. Сега вали дъжд, студено е. Но морето е топло.",
+        "Ne. Sega vali dazhd, studeno e. No moreto e toplo.",
+        "Non. Il pleut, il fait froid. Mais la mer est chaude."
+      ],
+      [
+        "6",
+        "Какво ще правим в това лошо време?",
+        "Kakvo shte pravim v tova losho vreme?",
+        "Que ferons-nous par ce mauvais temps ?"
+      ],
+      [
+        "7",
+        "Ще играем на карти и ще каним приятели.",
+        "Shte igraem na karti i shte kanim priyateli.",
+        "Nous jouerons aux cartes et inviterons des amis."
+      ],
+      [
+        "8",
+        "Докога си там?",
+        "Dokoga si tam?",
+        "Jusqu’à quand es-tu là ?"
+      ],
+      [
+        "9",
+        "До месец септември. А ти какво правиш в София?",
+        "Do mesets septemvri. A ti kakvo pravish v Sofiya?",
+        "Jusqu’en septembre. Et toi, que fais-tu à Sofia ?"
+      ],
+      [
+        "10",
+        "Всяка вечер излизам. Ходя често на опера. Сега дават Аида.",
+        "Vsyaka vecher izlizam. Hodya chesto na opera. Sega davat Aida.",
+        "Je sors tous les soirs. Je vais souvent à l’opéra. En ce moment on donne Aïda."
+      ],
+      [
+        "11",
+        "Уча български. Пиша и чета на български.",
+        "Ucha balgarski. Pisha i cheta na balgarski.",
+        "J’apprends le bulgare. J’écris et je lis en bulgare."
+      ],
+      [
+        "12",
+        "Имаш ли планове за ваканцията?",
+        "Imash li planove za vakantsiyata?",
+        "As-tu des projets pour les vacances ?"
+      ],
+      [
+        "13",
+        "Не, нямам.",
+        "Ne, nyamam.",
+        "Non, je n’en ai pas."
+      ],
+      [
+        "14",
+        "Тогава не се колебай! Вземи пуловер и тръгвай! Ще бъде весело.",
+        "Togava ne se kolebay! Vzemi pulover i tragvay! Shte bade veselo.",
+        "Alors n’hésite pas ! Prends un pull et pars ! Ce sera joyeux !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Le futur avec ще."
+      },
+      {
+        "number": 2,
+        "text": "Perfectif et imperfectif."
+      },
+      {
+        "number": 3,
+        "text": "Pronoms personnels compléments."
+      },
+      {
+        "number": 4,
+        "text": "Constructions impersonnelles."
+      },
+      {
+        "number": 5,
+        "text": "Impératif."
+      },
+      {
+        "number": 6,
+        "text": "Pluriel."
+      },
+      {
+        "number": 7,
+        "text": "Article défini."
+      },
+      {
+        "number": 8,
+        "text": "Expression de la possession."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "partial": true,
+    "notesStatus": "résumé provisoire",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
