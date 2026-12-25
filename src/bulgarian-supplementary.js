@@ -3417,5 +3417,297 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumé provisoire",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-22",
+    "sourceLessonNumber": 22,
+    "title": "Умирам от глад! — Je meurs de faim !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Часът е 1. Време е за обяд. (2)",
+        "Chasat e edin. Vreme e za obyad.",
+        "Il est une heure. Il est temps de déjeuner."
+      ],
+      [
+        "2",
+        "Гладен ли си? (3)",
+        "Gladen li si?",
+        "As-tu faim ?"
+      ],
+      [
+        "3",
+        "Да, закусвам много малко. (4)",
+        "Da, zakusvam mnogo malko.",
+        "Oui, je mange très peu au petit déjeuner."
+      ],
+      [
+        "4",
+        "А аз сутрин ям най-много. (5)",
+        "A az sutrin yam nay-mnogo.",
+        "Moi, je mange surtout le matin."
+      ],
+      [
+        "5",
+        "Винаги закусвам с топли сандвичи с кашкавал или сирене. (6)",
+        "Vinagi zakusvam s topli sandvichi s kashkaval ili sirene.",
+        "Je prends toujours des sandwichs chauds au fromage."
+      ],
+      [
+        "6",
+        "После пия кафе. Затова не съм много гладна.",
+        "Posle piya kafe. Zatova ne sam mnogo gladna.",
+        "Ensuite je bois du café. C’est pourquoi je n’ai pas très faim."
+      ],
+      [
+        "7",
+        "Няма ли да обядваш? (7)",
+        "Nyama li da obyadvash?",
+        "Tu ne vas pas déjeuner ?"
+      ],
+      [
+        "8",
+        "Ще дойда с тебе. Трябва да хапна нещо. (8)",
+        "Shte doyda s tebe. Tryabva da hapna neshto.",
+        "Je vais venir avec toi. Je dois avaler quelque chose."
+      ],
+      [
+        "9",
+        "Къде ще обядваме?",
+        "Kade shte obyadvame?",
+        "Où allons-nous déjeuner ?"
+      ],
+      [
+        "10",
+        "Нали знаеш, обикновено отивам на пл. „Славейков“.",
+        "Nali znaesh, obiknoveno otivam na ploshtad Slaveykov.",
+        "Tu sais bien, d’habitude je vais place Slaveykov."
+      ],
+      [
+        "11",
+        "Там има ресторант на самообслужване, не е скъпо. (9)",
+        "Tam ima restorant na samoobsluzhvane, ne e skapo.",
+        "Il y a un restaurant en libre-service, ce n’est pas cher."
+      ],
+      [
+        "12",
+        "Но има и опашки. Предлагам ти днес да ме поканиш на бул. „Витоша“. (10)",
+        "No ima i opashki. Predlagam ti dnes da me pokanish na bulevard Vitosha.",
+        "Mais il y a aussi des queues. Je te propose de m’inviter aujourd’hui boulevard Vitosha."
+      ],
+      [
+        "13",
+        "Там има много малки ресторанти, с по-богат избор. (11)",
+        "Tam ima mnogo malki restoranti, s po-bogat izbor.",
+        "Il y a beaucoup de petits restaurants avec un choix plus riche."
+      ],
+      [
+        "14",
+        "Съгласен съм. (12)",
+        "Saglasen sam.",
+        "Je suis d’accord."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Умирам от глад : mourir de faim."
+      },
+      {
+        "number": 2,
+        "text": "Време е за : il est temps de."
+      },
+      {
+        "number": 3,
+        "text": "Гладен : affamé, masculin."
+      },
+      {
+        "number": 4,
+        "text": "Закусвам : prendre le petit déjeuner."
+      },
+      {
+        "number": 5,
+        "text": "Най-много : le plus."
+      },
+      {
+        "number": 6,
+        "text": "Кашкавал et сирене : deux types de fromage."
+      },
+      {
+        "number": 7,
+        "text": "Обядвам : déjeuner."
+      },
+      {
+        "number": 8,
+        "text": "Дойда : venir, perfectif ; хапна : manger un peu."
+      },
+      {
+        "number": 9,
+        "text": "Самообслужване : libre-service."
+      },
+      {
+        "number": 10,
+        "text": "Бул. : abréviation de булевард."
+      },
+      {
+        "number": 11,
+        "text": "По-богат : comparatif de богат."
+      },
+      {
+        "number": 12,
+        "text": "Съгласен съм : je suis d’accord."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-23",
+    "sourceLessonNumber": 23,
+    "title": "В ресторанта — Au restaurant",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Ти си права, тук е приятно. (1)",
+        "Ti si prava, tuk e priyatno.",
+        "Tu as raison, ici c’est agréable."
+      ],
+      [
+        "2",
+        "Да, чиниите са винаги чисти, а приборите ги слагат върху хубави салфетки. (2)",
+        "Da, chiniite sa vinagi chisti, a priborite gi slagat varhu hubavi salfetki.",
+        "Oui, les assiettes sont toujours propres et les couverts sont posés sur de jolies serviettes."
+      ],
+      [
+        "3",
+        "Няма и много хора. Какво ще ядеш? (3)",
+        "Nyama i mnogo hora. Kakvo shte yadesh?",
+        "Il n’y a pas beaucoup de monde. Que vas-tu manger ?"
+      ],
+      [
+        "4",
+        "Аз ще ям една шопска салата и една мусака. (4)",
+        "Az shte yam edna shopska salata i edna musaka.",
+        "Je mangerai une salade chope et une moussaka."
+      ],
+      [
+        "5",
+        "Ще изпия една чаша вино. (5)",
+        "Shte izpiya edna chasha vino.",
+        "Je boirai un verre de vin."
+      ],
+      [
+        "6",
+        "За десерт ще взема крем-карамел.",
+        "Za desert shte vzema krem-karamel.",
+        "Comme dessert je prendrai une crème caramel."
+      ],
+      [
+        "7",
+        "На мене ми се яде мешана салата. (6)",
+        "Na mene mi se yade meshana salata.",
+        "Moi, j’ai envie de manger une salade mélangée."
+      ],
+      [
+        "8",
+        "Тук сервират много разнообразни и вкусни салати. (7)",
+        "Tuk servirat mnogo raznoobrazni i vkusni salati.",
+        "Ici on sert beaucoup de salades variées et bonnes."
+      ],
+      [
+        "9",
+        "Ще изпия една газирана вода. Жадна съм. (8)",
+        "Shte izpiya edna gazirana voda. Zhadna sam.",
+        "Je boirai une eau gazeuse. J’ai soif."
+      ],
+      [
+        "10",
+        "Ще се нахраниш ли само с една салата? (9)",
+        "Shte se nahranish li samo s edna salata?",
+        "Cela te suffira, une salade ?"
+      ],
+      [
+        "11",
+        "Разбира се. Тя е гарнирана понякога с варени яйца. (10)",
+        "Razbira se. Tya e garnirana ponyakoga s vareni yaytsa.",
+        "Bien sûr. Parfois elle est garnie d’œufs durs."
+      ],
+      [
+        "12",
+        "Е… вие, жените, винаги смятате калориите, нали? (11)",
+        "E… vie, zhenite, vinagi smyatate kaloriite, nali?",
+        "Ah, vous les femmes, vous comptez toujours les calories, n’est-ce pas ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Прав : avoir raison avec съм."
+      },
+      {
+        "number": 2,
+        "text": "Слагам : poser ; върху : sur."
+      },
+      {
+        "number": 3,
+        "text": "Ям : manger."
+      },
+      {
+        "number": 4,
+        "text": "Шопска салата : salade chope."
+      },
+      {
+        "number": 5,
+        "text": "Изпия : boire, perfectif."
+      },
+      {
+        "number": 6,
+        "text": "Ми се яде : avoir envie de manger."
+      },
+      {
+        "number": 7,
+        "text": "Сервирам : servir ; разнообразен : varié."
+      },
+      {
+        "number": 8,
+        "text": "Газирана вода : eau gazeuse ; жаден : assoiffé."
+      },
+      {
+        "number": 9,
+        "text": "Нахраня се : se rassasier."
+      },
+      {
+        "number": 10,
+        "text": "Варени яйца : œufs cuits."
+      },
+      {
+        "number": 11,
+        "text": "Смятам : compter, calculer."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136
+    ],
+    "partial": true,
+    "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
