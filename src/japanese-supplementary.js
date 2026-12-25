@@ -5985,5 +5985,112 @@ export const japaneseSupplementaryLessons = [
       273,
       274
     ]
+  },
+  {
+    "id": "ja-manuel-44",
+    "sourceLessonNumber": 44,
+    "title": "L'hôtel",
+    "sourceTitle": "ホテル",
+    "sourceTitleLatin": "hoteru",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "おはよう ございます。プリンス ホテル で ございます。",
+        "ohayô gozaimasu. purinsu hoteru de gozaimasu",
+        "Bonjour ! Ici l'hôtel Prince."
+      ],
+      [
+        "",
+        "部屋 の 予約 を お願い したい の です けれども。",
+        "heya no yoyaku o onegai shitai no desu keredomo",
+        "Je voudrais réserver une chambre."
+      ],
+      [
+        "",
+        "お一人 さま です か。",
+        "ohitori sama desu ka",
+        "Pour une personne ?"
+      ],
+      [
+        "",
+        "いいえ、家内 と 子供 が 二人 います。",
+        "iie, kanai to kodomo ga futari imasu",
+        "Non, il y a aussi ma femme et mes deux enfants."
+      ],
+      [
+        "",
+        "大人 二人、子供 二人、全部 で 四人 さま です ね。ご滞在 は いつ から いつ まで です か。",
+        "otona futari, kodomo futari, zenbu de yonin sama desu ne. gotaizai wa itsu kara itsu made desu ka",
+        "Deux adultes et deux enfants, quatre personnes en tout. Quelles sont les dates de votre séjour ?"
+      ],
+      [
+        "",
+        "来月 の 十二日 から 十五日 まで お願い したい の です が。",
+        "raigetsu no jûninichi kara jûgonichi made onegai shitai no desu ga",
+        "Je voudrais réserver du 12 au 15 du mois prochain."
+      ],
+      [
+        "",
+        "来月 は 大変 混んで おります ので、ちょっと 離れた 二部屋 です が、よろしい でしょう か。",
+        "raigetsu wa taihen konde orimasu node, chotto hanareta futaheya desu ga, yoroshii deshô ka",
+        "Nous avons beaucoup de monde le mois prochain. Deux chambres un peu éloignées vous conviendraient-elles ?"
+      ],
+      [
+        "",
+        "同じ 階 です か。",
+        "onaji kai desu ka",
+        "Sont-elles au même étage ?"
+      ],
+      [
+        "",
+        "はい、そう で ございます。",
+        "hai, sô de gozaimasu",
+        "Oui, tout à fait."
+      ],
+      [
+        "",
+        "よろしく お願い します。",
+        "yoroshiku onegai shimasu",
+        "Bien, je compte sur vous."
+      ],
+      [
+        "",
+        "チェック イン の 時間 は 正午 から で ございます。",
+        "chekku in no jikan wa shôgo kara de gozaimasu",
+        "Vous pouvez arriver à partir de midi."
+      ],
+      [
+        "",
+        "（妻に）",
+        "tsuma ni",
+        "À sa femme."
+      ],
+      [
+        "",
+        "部屋 の 予約 を した よ。ちょっと 離れて いる 部屋 だけど、同じ フロア だって。",
+        "heya no yoyaku o shita yo. chotto hanarete iru heya da kedo, onaji furoa datte",
+        "J'ai réservé les chambres. Elles sont un peu éloignées, mais au même étage."
+      ],
+      [
+        "",
+        "それじゃ、仕方 が ない わ ね。まあ、いい わ。",
+        "soreja, shikata ga nai wa ne. maa, ii wa",
+        "On n'y peut rien. Bon, d'accord."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [],
+    "partial": true,
+    "leaves": [
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280
+    ]
   }
 ];
