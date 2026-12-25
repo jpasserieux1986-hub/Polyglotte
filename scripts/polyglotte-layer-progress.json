@@ -1,0 +1,19 @@
+{
+  "base": "polyglotte-private-overlay.enc",
+  "layers": [
+    {
+      "file": "polyglotte-private-layer-0001.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0001",
+      "scope": {
+        "dutch": "24–50",
+        "bulgarian": "34–52 (34 partial; printed page 195)",
+        "xhosa": "6–16 (dialogues; selected notes/exercises)",
+        "zulu": "6–15",
+        "shona": "notes/exercises 6–12, additional source exercises 1–5",
+        "romanian": "1–21",
+        "turkish": "11–14"
+      }
+    }
+  ],
+  "maintenance": "Append a new independently encrypted layer with a fresh random AES-256-GCM key scoped to Vercel protected Preview/Production. Do not overwrite or decrypt previous layers outside the protected build, and do not commit plaintext transcriptions or keys. Keep source modules unchanged and verify final protected deployment before aliasing."
+}

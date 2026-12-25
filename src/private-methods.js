@@ -11,3 +11,8 @@ export const shonaSupplementaryLessons=[];
 export const zuluSupplementaryLessons=[];
 export const hausaCourse={};
 export const farsiCourse={};
+
+export const romanianSupplementaryLessons=[];
+
+export const turkishSupplementaryAdditions=[];
+export const russianSupplementaryAdditions=[];

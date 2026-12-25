@@ -1,9 +1,9 @@
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { createDecipheriv, createHash } from 'node:crypto';
 import { gunzipSync } from 'node:zlib';
 import assert from 'node:assert/strict';
 const rawKey=process.env.POLYGLOTTE_OVERLAY_KEY_V2;
-if(!rawKey){console.log('Polyglotte: no private content configured; keeping base modules.');process.exit(0);}
+if(!rawKey){if(process.env.VERCEL)throw new Error('Private content key unavailable for Vercel build.');console.log('Polyglotte: no private content configured; keeping base modules.');process.exit(0);}
 const here=new URL('.',import.meta.url);
 const key=Buffer.from(rawKey,'base64');assert.equal(key.length,32,'Invalid private overlay key');
 const envelope=JSON.parse(await readFile(new URL('polyglotte-private-overlay.enc',here),'utf8'));assert.equal(envelope.version,2);
@@ -12,7 +12,7 @@ decipher.setAAD(Buffer.from('Polyglotte private overlay v2'));decipher.setAuthTa
 const gz=Buffer.concat([decipher.update(Buffer.from(envelope.data,'base64')),decipher.final()]);
 const payload=JSON.parse(gunzipSync(gz));assert.equal(payload.version,2);
 const files=Object.entries(payload.modules);assert.equal(files.length,7);
-const output=[];
+const exported={};
 for(const [file,spec] of files){
  assert(/^[a-z-]+$/.test(file)&&/^[A-Za-z][A-Za-z0-9]+$/.test(spec.exportName),'Invalid private overlay module');
  const url=new URL('../src/'+file+'.js',here);
@@ -40,7 +40,7 @@ for(const [file,spec] of files){
    assert(Array.isArray(item.dialogue)&&Array.isArray(item.exercises),'Invalid appended lesson sections');
    ids.add(item.id);next.push(item);
  }
- output.push('export const '+spec.exportName+' = '+JSON.stringify(next)+';');
+ exported[spec.exportName]=next;
  const lines=next.filter(x=>!x.isReview).reduce((n,x)=>n+(x.dialogue?.length||0),0);
  console.log('Polyglotte: '+file+' updated '+seen.size+' entries; '+lines+' dialogue rows.');
 }
@@ -54,10 +54,78 @@ for(const name of allowedExtras){
    const ids=new Set();
    for(const lesson of value){assert(typeof lesson.id==='string'&&!ids.has(lesson.id),'Invalid new lesson ID');ids.add(lesson.id);assert(Array.isArray(lesson.dialogue)&&Array.isArray(lesson.exercises),'Missing method sections');}
  }
- output.push('export const '+name+' = '+JSON.stringify(value)+';');
+ exported[name]=value;
  if(name.endsWith('Lessons'))console.log('Polyglotte: '+name+' '+value.length+' source lessons.');
  else console.log('Polyglotte: '+name+' '+Object.values(value).reduce((n,l)=>n+Object.keys(l).length,0)+' original lessons.');
 }
 assert(Object.keys(extra).every(k=>allowedExtras.includes(k)),'Unexpected extra language export');
+// Private additions are independently encrypted so subsequent work does not
+// need access to earlier secret keys. Vercel builds decrypt each layer in order.
+exported.romanianSupplementaryLessons=[];
+exported.turkishSupplementaryAdditions=[];
+exported.russianSupplementaryAdditions=[];
+const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
+const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises']);
+for(const file of layers){
+ const layerNo=file.match(/(\d{4})\.enc$/)[1];
+ const envKey='POLYGLOTTE_OVERLAY_KEY_L'+layerNo;
+ const layerKey=Buffer.from(process.env[envKey]||'','base64');
+ assert.equal(layerKey.length,32,'Missing private layer key '+layerNo);
+ const packet=JSON.parse(await readFile(new URL(file,here),'utf8'));
+ assert.equal(packet.version,3);assert.equal(packet.layer,layerNo);
+ const d=createDecipheriv('aes-256-gcm',layerKey,Buffer.from(packet.nonce,'base64'));
+ d.setAAD(Buffer.from('Polyglotte private layer '+layerNo));
+ d.setAuthTag(Buffer.from(packet.tag,'base64'));
+ const ops=JSON.parse(gunzipSync(Buffer.concat([d.update(Buffer.from(packet.data,'base64')),d.final()])));
+ assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
+ for(const op of ops.operations){
+  assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  const list=exported[op.exportName];assert(Array.isArray(list),'Layer requires a method array');
+  if(op.kind==='append'){
+   const latest=Math.max(0,...list.map(x=>Number(x.sourceLessonNumber)||0));
+   assert.equal(latest,op.expectedLast,'Private layer source number changed '+op.exportName);
+   const ids=new Set(list.map(x=>x.id));let last=latest||((op.firstSourceNumber??1)-1);
+   for(const item of op.entries){
+    assert(item&&typeof item.id==='string'&&!ids.has(item.id),'Duplicate method lesson');
+    assert(Number.isInteger(item.sourceLessonNumber)&&item.sourceLessonNumber===last+1,'Non-contiguous method layer');
+    assert(typeof item.title==='string'&&Array.isArray(item.dialogue)&&Array.isArray(item.exercises),'Invalid method content');
+    ids.add(item.id);list.push(item);last=item.sourceLessonNumber;
+   }
+   console.log('Polyglotte: layer '+layerNo+' '+op.exportName+' appended '+op.entries.length+' lessons through '+last);
+  }else if(op.kind==='patch'){
+   for(const entry of op.entries){
+    const matches=list.filter(x=>x.id===entry.id);
+    assert.equal(matches.length,1,'Unknown lesson for private layer');
+    assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
+    const fields=Object.entries(entry.fields);
+    assert(fields.every(([k])=>patchable.has(k)),'Private layer attempted disallowed field');
+    Object.assign(matches[0],entry.fields);
+   }
+   console.log('Polyglotte: layer '+layerNo+' '+op.exportName+' patched '+op.entries.length+' entries.');
+  }else if(op.kind==='exerciseAdditions'){
+   for(const entry of op.entries){
+    const matches=list.filter(x=>x.id===entry.id);assert.equal(matches.length,1,'Unknown lesson for exercise additions');
+    const item=matches[0];assert.equal(item.sourceLessonNumber,entry.sourceLessonNumber);
+    for(const [field,additions] of Object.entries(entry.fields)){
+     assert(['exercises','fillExercises','sourceOtherExercises'].includes(field)&&Array.isArray(additions),'Invalid exercise additions');
+     const existing=item[field]||[];
+     const keys=new Set(existing.map(e=>JSON.stringify([e.prompt,e.solution??e.answer??''])));
+     for(const e of additions){assert(typeof e.prompt==='string','Missing additional prompt');const k=JSON.stringify([e.prompt,e.solution??e.answer??'']);if(!keys.has(k)){existing.push(e);keys.add(k)}}
+     item[field]=existing;
+    }
+   }
+   console.log('Polyglotte: layer '+layerNo+' '+op.exportName+' added source exercises to '+op.entries.length+' entries.');
+  }else throw new Error('Invalid private layer operation.');
+ }
+}
+// The Shona source separates translation, completion and transformation tasks.
+for(const item of exported.shonaSupplementaryLessons||[]){
+ const ex=item.exercises||[];
+ const extras=[...(item.fillExercises||[]).map(e=>({...e,direction:'fr-sn'})),...(item.sourceOtherExercises||[]).map(e=>({...e,prompt:[e.instruction,e.prompt].filter(Boolean).join(' — ')}))];
+ const keys=new Set(ex.map(e=>JSON.stringify([e.prompt,e.solution??e.answer??''])));
+ for(const e of extras){const k=JSON.stringify([e.prompt,e.solution??e.answer??'']);if(!keys.has(k)){ex.push(e);keys.add(k)}}
+ item.exercises=ex;
+}
+const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
-console.log('Polyglotte: authenticated private content and added languages applied.');
+console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
