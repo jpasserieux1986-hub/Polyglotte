@@ -6785,5 +6785,172 @@ export const japaneseSupplementaryLessons = [
     ],
     "partial": true,
     "notesStatus": "résumé des sections originales, transcription intégrale et furigana à compléter"
+  },
+  {
+    "id": "ja-manuel-50",
+    "sourceLessonNumber": 50,
+    "title": "Au musée",
+    "sourceTitle": "美術館",
+    "sourceTitleLatin": "bijutsukan",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "ところで 新しい 現代 美術館 に 行った こと が あります (1) か。",
+        "tokoro de atarashii gendai bijutsukan ni itta koto ga arimasu ka",
+        "À propos, avez-vous visité le nouveau musée d’art moderne ?"
+      ],
+      [
+        "2",
+        "いいえ、まだ です。",
+        "iie, mada desu",
+        "Non, pas encore."
+      ],
+      [
+        "3",
+        "明日 または あさって 一緒 に 見 に 行きましょう。",
+        "ashita matawa asatte issho ni mi ni ikimashô",
+        "Allons-y ensemble demain ou après-demain."
+      ],
+      [
+        "4",
+        "はい、では さっそく 明日 の 午後 行きましょう。",
+        "hai, dewa sassoku ashita no gogo ikimashô",
+        "D’accord, alors allons-y sans tarder, demain après-midi."
+      ],
+      [
+        "5",
+        "（美術館 の 中 で）",
+        "bijutsukan no naka de",
+        "(Dans le musée)"
+      ],
+      [
+        "6",
+        "何 を 見て います か。",
+        "nani o mite imasu ka",
+        "Qu’est-ce que vous regardez ?"
+      ],
+      [
+        "7",
+        "この 緑色 の 絵 を 見て います。",
+        "kono midoriiro no e o mite imasu",
+        "Je regarde ce tableau vert."
+      ],
+      [
+        "8",
+        "何 です か、これ は。非常 に 不思議 な (2) 絵 です ね。",
+        "nan desu ka, kore wa. hijô ni fushigi na e desu ne",
+        "Qu’est-ce que c’est ça ? C’est un tableau tout à fait étrange !"
+      ],
+      [
+        "9",
+        "顔 だ (3) と 思います。",
+        "kao da to omoimasu",
+        "Je pense que c’est un visage."
+      ],
+      [
+        "10",
+        "あ、そう です か。私 に は、猫 に 見えます。",
+        "a, sô desu ka. watashi ni wa, neko ni miemasu",
+        "Ah bon ! Moi j’y vois plutôt un chat."
+      ],
+      [
+        "11",
+        "これ が 足 で (4)、これ が 頭 でしょう (5)。",
+        "kore ga ashi de, kore ga atama deshô",
+        "Ceci doit être une patte, et ceci doit être la tête."
+      ],
+      [
+        "12",
+        "いいえ、そう で は ありません。これ は 人 の 目 で (6)、これ は 鼻 です よ。",
+        "iie, sô de wa arimasen. kore wa hito no me de, kore wa hana desu yo",
+        "Non ce n’est pas ça ! Ceci est l’œil de quelqu’un, ceci est son nez."
+      ],
+      [
+        "13",
+        "猫 の 頭 で は ない (7) と 思います。",
+        "neko no atama de wa nai to omoimasu",
+        "Je ne pense pas que ce soit une tête de chat."
+      ],
+      [
+        "14",
+        "絵 の 題 を 見ましょう。何 と 書いて あります か。",
+        "e no dai o mimashô. nan to kaite arimasu ka",
+        "Regardons le titre du tableau. Qu’est-ce qui est écrit ?"
+      ],
+      [
+        "15",
+        "「夢 の 森 の 鳥」",
+        "yume no mori no tori",
+        "Oiseaux de la forêt du rêve."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "ことがあります : structure correspondant à « il arrive que »."
+      },
+      {
+        "number": 2,
+        "text": "な : forme de degré moins de です employée à l’intérieur d’une proposition devant un nom."
+      },
+      {
+        "number": 3,
+        "text": "だ : degré moins de です, obligatoire devant と思います dans cet exemple."
+      },
+      {
+        "number": 4,
+        "text": "で : forme de liaison entre deux propositions, indiquant que la phrase continue."
+      },
+      {
+        "number": 5,
+        "text": "でしょう : exprime une supposition ou une affirmation atténuée."
+      },
+      {
+        "number": 6,
+        "text": "で en fin de proposition est invariable et ne marque pas le temps."
+      },
+      {
+        "number": 7,
+        "text": "ではない : degré moins de ではありません, négation de です."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "後ろ の 大きい 建物 は 現代 美術館 で は ない よ。駅 だ よ。",
+        "solution": "Ce grand bâtiment derrière n’est pas un musée d’art moderne. C’est une gare !",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "来月 まで に は できあがらない と 思います。",
+        "solution": "Je ne pense pas que ce sera prêt d’ici le mois prochain.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この 新しい ビル は 銀行 で、その 隣 の 白い 建物 は 病院 です。",
+        "solution": "Cet immeuble neuf est une banque et le bâtiment blanc d’à côté est une clinique.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "この 新しい ビル は 銀行 で、その 隣 の 白い 建物 は 病院 だ と 聞きました。",
+        "solution": "J’ai entendu dire que cet immeuble neuf était une banque et que le bâtiment blanc à côté était une clinique.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "月曜日 に 妹 と 財布 を 買い に 行きました。",
+        "solution": "Lundi, je suis allé avec ma petite sœur acheter un porte-monnaie.",
+        "direction": "ja-fr"
+      }
+    ],
+    "leaves": [
+      317,
+      318,
+      319,
+      320,
+      321,
+      322
+    ],
+    "partial": true,
+    "notesStatus": "résumées ; mots à mots, furigana et exercice 2 à compléter"
   }
 ];
