@@ -3230,5 +3230,160 @@ export const japaneseSupplementaryLessons = [
       115,
       116
     ]
+  },
+  {
+    "id": "ja-manuel-22",
+    "sourceLessonNumber": 22,
+    "title": "À la poste",
+    "sourceTitle": "郵便局",
+    "sourceTitleLatin": "yûbinkyoku",
+    "isReview": false,
+    "dialogue": [
+      [
+        "",
+        "郵便局 は どこ に あります か。",
+        "yûbinkyoku wa doko ni arimasu ka",
+        "Où se trouve la poste ?"
+      ],
+      [
+        "",
+        "すぐ 後ろ に あります。",
+        "sugu ushiro ni arimasu",
+        "Juste derrière vous."
+      ],
+      [
+        "",
+        "あ、これ は、どうも ありがとう。",
+        "a, kore wa, dômo arigatô",
+        "Ah ! Merci beaucoup."
+      ],
+      [
+        "",
+        "ギリシャ へ の 航空 郵便 葉書 の 料金 は いくら です か。",
+        "girisha e no kôkû yûbin hagaki no ryôkin wa ikura desu ka",
+        "Quel est le tarif d'une carte postale par avion pour la Grèce ?"
+      ],
+      [
+        "",
+        "イギリス まで です か。",
+        "igirisu made desu ka",
+        "Pour l'Angleterre ?"
+      ],
+      [
+        "",
+        "いいえ、イギリス まで で は ありません。",
+        "iie, igirisu made de wa arimasen",
+        "Non, pas pour l'Angleterre."
+      ],
+      [
+        "",
+        "ギリシャ まで です。",
+        "girisha made desu",
+        "Pour la Grèce."
+      ],
+      [
+        "",
+        "ああ、ギリシャ です か。ちょっと お 待ち ください。",
+        "aa, girisha desu ka. chotto omachi kudasai",
+        "Ah, pour la Grèce. Attendez un instant."
+      ],
+      [
+        "",
+        "今 調べます から。",
+        "ima shirabemasu kara",
+        "Je cherche."
+      ],
+      [
+        "",
+        "はい、ありました。ギリシャ まで は、葉書 一 枚、百 十 円 です。",
+        "hai, arimashita. girisha made wa, hagaki ichi mai, hyaku jû en desu",
+        "Ah, voilà. Pour la Grèce, une carte postale coûte cent dix yens."
+      ],
+      [
+        "",
+        "十 枚 で 千 百 円 に なります。",
+        "jû mai de sen hyaku en ni narimasu",
+        "Pour dix, ça fait mille cent yens."
+      ],
+      [
+        "",
+        "はい、千 百 円 です。",
+        "hai, sen hyaku en desu",
+        "Voilà mille cent yens."
+      ],
+      [
+        "",
+        "ありがとう ございます。",
+        "arigatô gozaimasu",
+        "Merci beaucoup."
+      ]
+    ],
+    "sourceNotes": [],
+    "exercises": [
+      {
+        "prompt": "いいえ、郵便局 で は ありません。",
+        "solution": "Non, ce n'est pas la poste.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "船橋 駅 の 隣 の デパート の 後ろ に 住んで います。",
+        "solution": "J'habite derrière le grand magasin à côté de la gare de Funabashi.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "葉書 を 二十 枚 買いました。",
+        "solution": "J'ai acheté vingt cartes postales.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ギリシャ 料理 は 駅 の 後ろ の タバコ屋 の 左 に あります。",
+        "solution": "Le restaurant grec se trouve à gauche du bureau de tabac derrière la gare.",
+        "direction": "ja-fr"
+      },
+      {
+        "prompt": "ちょっと 見せて ください。",
+        "solution": "Montrez-moi un peu.",
+        "direction": "ja-fr"
+      },
+      {
+        "translation": "Quel est le tarif d'une carte postale pour les États-Unis ?",
+        "prompt": "amerika made … hagaki … ryôkin wa … … …",
+        "solution": "no — no — ikura desu ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Où se trouve la librairie ?",
+        "prompt": "hon'ya wa doko … … …",
+        "solution": "ni arimasu ka",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Donnez-moi cinq cartes postales.",
+        "prompt": "hagaki … … … …",
+        "solution": "o go mai kudasai",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "Cela fait mille yens.",
+        "prompt": "… … ni …",
+        "solution": "sen en — narimasu",
+        "direction": "fr-ja"
+      },
+      {
+        "translation": "C'est juste à droite.",
+        "prompt": "… … … …",
+        "solution": "sugu migi ni arimasu",
+        "direction": "fr-ja"
+      }
+    ],
+    "partial": true,
+    "leaves": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122
+    ]
   }
 ];
