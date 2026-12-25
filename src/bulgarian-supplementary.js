@@ -2142,5 +2142,176 @@ export const bulgarianSupplementaryLessons = [
     "notesStatus": "résumées, à vérifier",
     "pronunciationStatus": "translittération standard provisoire, prononciation du manuel à contrôler",
     "partial": true
+  },
+  {
+    "id": "bg-manuel-14",
+    "sourceLessonNumber": 14,
+    "title": "Преговор — Révision 2",
+    "isReview": true,
+    "sourceTitle": "Обичам да ходя пеша",
+    "dialogue": [
+      [
+        "1",
+        "Здравейте!",
+        "Zdraveyte!",
+        "Salut !"
+      ],
+      [
+        "2",
+        "Говорите ли български език?",
+        "Govorite li bǎlgarski ezik?",
+        "Parlez-vous bulgare ?"
+      ],
+      [
+        "3",
+        "Говоря го малко. Сега уча.",
+        "Govorya go malko. Sega ucha.",
+        "Je le parle un peu. En ce moment, j'étudie."
+      ],
+      [
+        "4",
+        "Защо учите български език?",
+        "Zashto uchite bǎlgarski ezik?",
+        "Pourquoi apprenez-vous le bulgare ?"
+      ],
+      [
+        "5",
+        "Защото след три месеца откриваме бюро в София.",
+        "Zashtoto sled tri mesetsa otkrivame byuro v Sofiya.",
+        "Parce que dans trois mois, nous ouvrons un bureau à Sofia."
+      ],
+      [
+        "6",
+        "Труден ли е този език?",
+        "Truden li e tozi ezik?",
+        "Cette langue est-elle difficile ?"
+      ],
+      [
+        "7",
+        "Не. Казват, че чужденците бързо започват да говорят български.",
+        "Ne. Kazvat, che chuzhdentsite bǎrzo zapochvat da govoryat bǎlgarski.",
+        "Non. On dit que les étrangers commencent vite à parler bulgare."
+      ],
+      [
+        "8",
+        "Къде живеете?",
+        "Kǎde zhiveete?",
+        "Où habitez-vous ?"
+      ],
+      [
+        "9",
+        "На улица „Елин Пелин“ № 28.",
+        "Na ulitsa Elin Pelin nomer dvadeset i osem.",
+        "Au 28, rue Elin-Pelin."
+      ],
+      [
+        "10",
+        "С какво отивате до там?",
+        "S kakvo otivate do tam?",
+        "Comment y allez-vous ?"
+      ],
+      [
+        "11",
+        "С трамвай, но когато имам време, ходя пеша.",
+        "S tramvay, no kogato imam vreme, hodya pesha.",
+        "En tramway, mais quand j'ai le temps, je marche."
+      ],
+      [
+        "12",
+        "И аз обичам да ходя пеша.",
+        "I az obicham da hodya pesha.",
+        "Moi aussi, j'aime marcher."
+      ],
+      [
+        "13",
+        "Свободен ли сте днес?",
+        "Svoboden li ste dnes?",
+        "Êtes-vous libre aujourd'hui ?"
+      ],
+      [
+        "14",
+        "Не, не съм. Отивам в Пловдив. Започва панаирът.",
+        "Ne, ne sǎm. Otivam v Plovdiv. Zapochva panairǎt.",
+        "Non. Je vais à Plovdiv. La foire commence."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Présent des verbes : trois groupes de conjugaison."
+      },
+      {
+        "number": 2,
+        "text": "Expression de l'infinitif : да suivi du verbe conjugué."
+      },
+      {
+        "number": 3,
+        "text": "Phrases complexes : notamment че après les verbes de déclaration."
+      },
+      {
+        "number": 4,
+        "text": "Imparfait du verbe être : бях, беше, бяхме, бяхте, бяха."
+      },
+      {
+        "number": 5,
+        "text": "Pluriel des noms et pluriel numéral masculin."
+      },
+      {
+        "number": 6,
+        "text": "Noms de peuples."
+      },
+      {
+        "number": 7,
+        "text": "Article défini."
+      },
+      {
+        "number": 8,
+        "text": "Adjectifs : accord en genre et en nombre."
+      },
+      {
+        "number": 9,
+        "text": "Adverbes."
+      },
+      {
+        "number": 10,
+        "text": "Interrogatifs."
+      },
+      {
+        "number": 11,
+        "text": "Prépositions."
+      },
+      {
+        "number": 12,
+        "text": "Expressions usuelles de conversation."
+      },
+      {
+        "number": 13,
+        "text": "Expressions impersonnelles."
+      },
+      {
+        "number": 14,
+        "text": "Expression de l'heure."
+      },
+      {
+        "number": 15,
+        "text": "Nombres de 10 à 20."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "partial": true,
+    "notesStatus": "rubriques et résumés provisoires",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
