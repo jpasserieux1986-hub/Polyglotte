@@ -947,7 +947,8 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 /* Reduce only the original-language column, preserving transliteration/French. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line{font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ja),:lang(zh-CN),:lang(hy),:lang(ps),:lang(ti),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th)){font-size:17px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(el),:lang(ru),:lang(ka),:lang(am)){font-size:16px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ru),:lang(ka),:lang(am)){font-size:16px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(el){font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg){font-size:10px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ar),:lang(he)){font-size:18px!important}
 .compact-workspace .method-study-section a[lang="am"],.compact-workspace .ka-study a[lang="ka"]{font-size:16px!important}
