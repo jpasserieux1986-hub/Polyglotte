@@ -946,8 +946,8 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 @media(max-width:760px){.lesson-resource-strip{min-height:29px;gap:4px}.lesson-title-row{min-height:25px;padding:2px 4px}}
 /* Reduce only the original-language column, preserving transliteration/French. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line{font-size:13px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(el),:lang(ja),:lang(zh-CN),:lang(hy),:lang(ps),:lang(ti),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th)){font-size:17px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ru),:lang(ka),:lang(am)){font-size:16px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ja),:lang(zh-CN),:lang(hy),:lang(ps),:lang(ti),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th)){font-size:17px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(el),:lang(ru),:lang(ka),:lang(am)){font-size:16px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg){font-size:10px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ar),:lang(he)){font-size:18px!important}
 .compact-workspace .method-study-section a[lang="am"],.compact-workspace .ka-study a[lang="ka"]{font-size:16px!important}
@@ -956,3 +956,10 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(bg)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(am)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:10px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(am):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:16px!important}
+
+/* Amharic source text uses the same normal reading color as other dialogues. */
+.compact-workspace .method-study-section a[lang="am"],
+.compact-workspace .method-study-section a[lang="am"]:visited,
+.compact-workspace .method-study-section a[lang="am"]:hover,
+.compact-workspace .method-study-section a[lang="am"]:active{color:#253d50;text-decoration:none;background-color:transparent}
+.compact-workspace .method-study-section a[lang="am"]:focus-visible{outline:2px solid #367d78;outline-offset:2px}
