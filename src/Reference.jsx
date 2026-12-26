@@ -105,7 +105,7 @@ function Note({data,lesson}){
 export function CulturePanel({language,item,options,go}){
  const id=typeof language==='string'?language:language.id;
  const n=item?.sourceLessonNumber;
- if(item){const data=cultureFor(id,n);return <section className="paper culture-panel" aria-label="Clin d’œil">{data.length?data.map((note,i)=><Note key={i} data={note} lesson={n}/>):<p className="muted">Aucun passage culturel intégré à cette leçon.</p>}</section>}
+ if(item){const data=item.newSourceMethod?item.cultureNotes||[]:cultureFor(id,n);return <section className="paper culture-panel" aria-label="Clin d’œil">{data.length?data.map((note,i)=><Note key={i} data={note} lesson={n}/>):<p className="muted">Aucun passage culturel intégré à cette leçon.</p>}</section>}
  const nums=Object.keys(cultureNotes[id]||{}).map(Number).filter(Number.isFinite).sort((a,b)=>a-b);
  return <section className="paper culture-panel" aria-label="Clin d’œil">{!nums.length&&<p className="muted">Aucun repère culturel intégré pour cette langue.</p>}{nums.map(n=><section key={n}>{cultureFor(id,n).map((note,i)=><Note key={i} data={note} lesson={n}/>)}{options?.find(o=>o.supplementary&&o.lesson===n)&&go&&<button className="pg-jump" onClick={()=>go(options.find(o=>o.supplementary&&o.lesson===n))}>Ouvrir la leçon {n} →</button>}</section>)}</section>
 }
@@ -124,10 +124,11 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {books.some(b=>b.scans||b.reviewPages)&&<small>Les pages en image sont partiellement indexées.</small>}
  {!results.length&&<p>Essaie une forme plus courte ou les deux sens de recherche.</p>}
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
- const local=<div><a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
+ const local=<div><a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian','english','spanish'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
  const french=<div>{r.fr}</div>
  return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
 }
+

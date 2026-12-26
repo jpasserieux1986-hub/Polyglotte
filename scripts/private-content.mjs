@@ -78,6 +78,7 @@ exported.romanianSupplementaryLessons=[];
 exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 exported.cultureNotes={};
+exported.newSourceMethods={};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
 const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers','sourceAnchorReconstructedNumbers','sourcePronunciationStatus','sourceContext','sourceEditorialNote','sourceAdditionalReading','sourceGrammarRecap','sourceUnpairedCorrections','writingPractice','sourceMethodNotes','titleOriginal','pronunciationNotes']);
 for(const file of layers){
@@ -94,6 +95,23 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='newSourceMethods'){
+   assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech']);
+   for(const [language,entries] of Object.entries(op.courses)){
+    assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
+    const list=exported.newSourceMethods[language]??=[];
+    const method=['german','dutch'].includes(language)?2:1;
+    const ids=new Set(list.map(x=>x.id));let last=Math.max(0,...list.map(x=>x.sourceLessonNumber));
+    for(const entry of entries){
+     assert(typeof entry.id==='string'&&!ids.has(entry.id)&&entry.methodNumber===method&&entry.newSourceMethod===true&&entry.sourceLessonNumber===last+1,'Duplicate or non-contiguous new source lesson: '+language);
+     assert(typeof entry.title==='string'&&typeof entry.sourceTitle==='string'&&Array.isArray(entry.dialogue)&&entry.dialogue.every(r=>Array.isArray(r)&&r.length>=4)&&Array.isArray(entry.sourceNotes)&&Array.isArray(entry.exercises),'Invalid source content: '+entry.id);
+     list.push(entry);ids.add(entry.id);last++;
+    }
+    console.log('Polyglotte: new method '+language+' through '+last);
+   }
+   continue;
+  }
   if(op.kind==='cultureNotes'){
    assert(op.exportName==='cultureNotes'&&op.notes&&typeof op.notes==='object','Invalid private culture notes');
    const allowed=new Set(['german','bulgarian','armenian','japanese','russian','portuguese','greek','dutch','romanian','swahili','turkish']);
@@ -254,3 +272,4 @@ for(const item of exported.shonaSupplementaryLessons||[]){
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
+

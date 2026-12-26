@@ -29,3 +29,6 @@ export const georgianSourceLatin={};
 export const albanianReadingAdditions=[];
 
 export const cultureNotes={};
+
+
+export const newSourceMethods={};
