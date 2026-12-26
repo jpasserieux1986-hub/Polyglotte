@@ -151,7 +151,7 @@ function jumpToSourceNote(item,number,show){
 function SourceRefNumbers({item,refs,onJump}){
  return <sup className="source-reference">{(refs||[]).map((n,i)=><React.Fragment key={i}>{i>0&&','}{hasSourceNote(item,n)?<button type="button" className="source-note-link" aria-label={'Voir la note grammaticale '+n} title={'Voir la note '+n} aria-controls={sourceNoteId(item,n)} onClick={e=>{e.preventDefault();e.stopPropagation();(onJump||((number)=>jumpToSourceNote(item,number)))(n)}}>{n}</button>:<span title={'Note '+n+' non disponible'}>{n}</span>}</React.Fragment>)}</sup>
 }
-const renderOriginalSourceText=(value,item)=>item?.newSourceMethod&&item.id.startsWith('en-les-')?String(value??''):renderFrenchItalics(value);
+const renderOriginalSourceText=(value,item)=>item?.newSourceMethod?String(value??''):renderFrenchItalics(value);
 const renderSourceRefs = (value, anchors,item,onJump) => {
  const phrase=String(value??'');let cursor=0;const segments=[];
  for(const [anchor,refs] of anchors){const at=phrase.indexOf(anchor,cursor);if(at<0)continue;const end=at+anchor.length;segments.push(<React.Fragment key={end}>{renderOriginalSourceText(phrase.slice(cursor,end),item)}<SourceRefNumbers item={item} refs={refs} onJump={onJump}/></React.Fragment>);cursor=end}
@@ -233,7 +233,7 @@ const googleTranslateUrl = (languageId, phrase) =>
 function cleanAudioText(value,item){
  const known=new Set((item?.sourceNotes||[]).map(g=>String(g.number)));
  const text=String(value??'').replace(/\((\d+)\)/g,(m,n)=>known.has(n)?'':m).replace(item?.newSourceMethod?/[\[(]N\.?\s*\d+[\])]/gi:/$^/g,'');
- return (item?.newSourceMethod&&item.id.startsWith('en-les-')?text.replace(/\*/g,''):text.replace(/\*([^*]+)\*/g,'$1')).trim();
+ return (item?.newSourceMethod?text.replace(/\*/g,''):text.replace(/\*([^*]+)\*/g,'$1')).trim();
 }
 function dialogueAudioText(content,item){
  let rows=item?item.dialogue:content?.dialogue;

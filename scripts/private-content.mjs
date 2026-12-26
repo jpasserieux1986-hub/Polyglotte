@@ -16,10 +16,26 @@ const exported={};
 for(const [file,spec] of files){
  assert(/^[a-z-]+$/.test(file)&&/^[A-Za-z][A-Za-z0-9]+$/.test(spec.exportName),'Invalid private overlay module');
  const url=new URL('../src/'+file+'.js',here);
- const raw=await readFile(url);
- const sha=createHash('sha1').update(Buffer.from('blob '+raw.length+'\0')).update(raw).digest('hex');
- assert.equal(sha,spec.sha,'Source changed since private overlay was prepared: '+file);
- const source=(await import(url.href))[spec.exportName];
+ let raw=await readFile(url);
+ const blobSha=bytes=>createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');
+ let importUrl=url.href;
+ if(blobSha(raw)!==spec.sha&&file==='bulgarian-supplementary'){
+   // The public branch may receive independently prepared Bulgarian source edits.
+   // Preserve the branch changes, but load the exact pinned base for the already
+   // source-audited private overlay; no duplicate public source text is added.
+   const pinned=JSON.parse(await readFile(new URL('polyglotte-private-base-bg-0015.enc',here),'utf8'));
+   assert.equal(pinned.version,1);assert.equal(pinned.file,file);
+   const pinKey=Buffer.from(process.env.POLYGLOTTE_OVERLAY_KEY_L0015||'','base64');assert.equal(pinKey.length,32);
+   const pinDecipher=createDecipheriv('aes-256-gcm',pinKey,Buffer.from(pinned.nonce,'base64'));
+   pinDecipher.setAAD(Buffer.from('Polyglotte private base Bulgarian'));
+   pinDecipher.setAuthTag(Buffer.from(pinned.tag,'base64'));
+   raw=gunzipSync(Buffer.concat([pinDecipher.update(Buffer.from(pinned.data,'base64')),pinDecipher.final()]));
+   assert.equal(blobSha(raw),spec.sha,'Pinned Bulgarian base mismatch');
+   importUrl='data:text/javascript;base64,'+raw.toString('base64');
+   console.log('Polyglotte: preserved independent public Bulgarian edits; using authenticated source-audited private base.');
+ }
+ assert.equal(blobSha(raw),spec.sha,'Source changed since private overlay was prepared: '+file);
+ const source=(await import(importUrl))[spec.exportName];
  assert(Array.isArray(source));assert.equal(source.length,spec.lessonCount);
  const seen=new Set();
  const next=source.map(item=>{
