@@ -3263,7 +3263,73 @@ export const bulgarianSupplementaryLessons = [
         "text": "Ми се ходи : expression impersonnelle du désir."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Какво дават в операта утре?",
+        "solution": "Que donne-t-on à l’opéra demain ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Травиата на Верди.",
+        "solution": "La Traviata de Verdi.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бяхте ли на този спектакъл на открито?",
+        "solution": "Vous étiez à ce spectacle en plein air ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Можете ли да купите два билета?",
+        "solution": "Pouvez-vous acheter deux billets ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ходи ли Ви се на опера?",
+        "solution": "Avez-vous envie d’aller à l’opéra ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, много ми се ходи!",
+        "solution": "Oui, j’ai très envie d’y aller !",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Allez, on va à l’opéra !",
+        "prompt": "Хайде да ...... на опера!",
+        "solution": "отидем",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Allez, on va prendre un taxi !",
+        "prompt": "Хайде да ...... такси!",
+        "solution": "вземем",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Allez, on va acheter des fruits !",
+        "prompt": "Хайде да ..... плодове!",
+        "solution": "купим",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai envie d’aller à l’opéra.",
+        "prompt": "Ходи .. се на ..... .",
+        "solution": "ми – опера",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ce soir, on donne Aïda.",
+        "prompt": "Тази вечер ..... Аида.",
+        "solution": "дават",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       109,
       110,
@@ -3559,7 +3625,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Съгласен съм : je suis d’accord."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Отивам на обяд.",
+        "solution": "Je vais déjeuner.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Сутрин закусваме, на обед обядваме.",
+        "solution": "Le matin, nous prenons le petit déjeuner, à midi nous déjeunons.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Всяка сутрин закусвам в осем часа и петнадесет минути.",
+        "solution": "Tous les matins, je déjeune à huit heures quinze.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще ме поканиш ли на обяд?",
+        "solution": "Est-ce que tu vas m’inviter à déjeuner ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Този ресторант е на самообслужване.",
+        "solution": "Ce restaurant est en libre-service.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Tous les matins, je mange du pain, du beurre et du fromage.",
+        "prompt": "Всяка сутрин ........ с хляб, ..... и сирене.",
+        "solution": "закусвам – масло",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tu déjeunes chez toi ?",
+        "prompt": "Вкъщи ли ....... ?",
+        "solution": "обядваш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Parfois, je vais déjeuner au restaurant.",
+        "prompt": "Понякога ...... да ....... на ресторант.",
+        "solution": "отивам – обядвам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai faim. Je meurs de faim.",
+        "prompt": "Гладен съм. ...... от .... .",
+        "solution": "Умирам – глад",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Veux-tu que nous allions au restaurant ce soir ?",
+        "prompt": "Искаш ли да ...... на ресторант тази вечер?",
+        "solution": "отидем",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       125,
       126,
@@ -3697,7 +3824,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Смятам : compter, calculer."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Ще се нахраниш ли само с една салата?",
+        "solution": "Ça te suffira, une salade ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, защото не съм много гладна.",
+        "solution": "Oui, parce que je n’ai pas très faim.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какво ще ядеш?",
+        "solution": "Que vas-tu manger ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Умирам от глад, ще изям една мусака!",
+        "solution": "Je meurs de faim, je mangerai une moussaka !",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще пиеш ли вино?",
+        "solution": "Est-ce que tu boiras du vin ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "C’est agréable, ici, n’est-ce pas ?",
+        "prompt": "Тук е ....... , нали?",
+        "solution": "приятно",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Qu’as-tu envie de manger ?",
+        "prompt": "Какво ти .. ... ?",
+        "solution": "се яде",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Les couverts sont propres.",
+        "prompt": "......... са чисти.",
+        "solution": "Приборите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Qu’avez-vous envie de boire ?",
+        "prompt": "Какво .. се ... ?",
+        "solution": "ви – пие",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Moi, je boirai du vin blanc.",
+        "prompt": "Аз ще пия .... вино.",
+        "solution": "бяло",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       131,
       132,
@@ -3816,7 +4004,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "По-сериозни : plus sérieux."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "На колко си години?",
+        "solution": "Quel âge as-tu ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Аз съм на осем години.",
+        "solution": "J’ai huit ans.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Имаш ли братя?",
+        "solution": "As-tu des frères ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Брат ми е студент във втори курс.",
+        "solution": "Mon frère est étudiant en deuxième année.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Болни ли сте?",
+        "solution": "Êtes-vous malades ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Quel âge a votre fils ?",
+        "prompt": "На колко години е ..... Ви?",
+        "solution": "синът",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Avez-vous des fils, des filles ?",
+        "prompt": "Имате ли ...... , ...... ?",
+        "solution": "синове – дъщери",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Oui, j’ai trois filles.",
+        "prompt": "Да, .... три дъщери.",
+        "solution": "имам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Mes filles n’ont envie que de jouer.",
+        "prompt": "На дъщерите ми само .. се ..... .",
+        "solution": "им – играе",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Nous rentrons chez nous.",
+        "prompt": "Прибираме се . нас.",
+        "solution": "у",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       135,
       136,
@@ -3941,7 +4190,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Блазе ти : tu as de la chance."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Всеки ден ставам рано.",
+        "solution": "Tous les jours, je me lève tôt.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Като се измия, влизам в кухнята.",
+        "solution": "Une fois lavé, j’entre dans la cuisine.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Щом вляза, закусвам бързо.",
+        "solution": "Une fois entré, je déjeune en vitesse.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "След като изпия кафето си, излизам ли?",
+        "solution": "Après avoir bu mon café, est-ce que je sors ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Като излезете, тръгнете по бул. “Витоша”.",
+        "solution": "En sortant, allez sur le bd Vitocha.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Je me lève tôt tous les jours.",
+        "prompt": "Всеки ден ...... рано.",
+        "solution": "ставам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Dès que je me lève, j’entre dans la cuisine.",
+        "prompt": "Щом ..... , влизам в кухнята.",
+        "solution": "стана",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "En prenant mon petit déjeuner, je bois du café.",
+        "prompt": "Като ........ , пия кафе.",
+        "solution": "закусвам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Après avoir bu mon café, je sors.",
+        "prompt": ".... .... изпия кафето .. , излизам.",
+        "solution": "След като – си",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "En partant, je suis toujours pressé.",
+        "prompt": "Като ...... , винаги бързам.",
+        "solution": "тръгна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       141,
       142,
@@ -5718,7 +6028,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Смея се signifie rire. Различен signifie différent."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Вчера се разходихме из стария Пловдив.",
+        "solution": "Hier, nous nous sommes promenés dans le vieux Plovdiv.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Влязохме в етнографския музей.",
+        "solution": "Nous sommes entrés dans le musée ethnographique.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Беше много интересно.",
+        "solution": "C’était très intéressant.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "В Пловдив има много приятни ресторантчета.",
+        "solution": "À Plovdiv, il y a beaucoup de petits restaurants agréables.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Видяхме хубави стари къщи и тесни улички.",
+        "solution": "Nous avons vu de belles maisons anciennes et des ruelles étroites.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Qu’as-tu vu, hier, à Plovdiv ?",
+        "prompt": "Какво .... вчера в Пловдив?",
+        "solution": "видя",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ils se sont promenés dans la vieille ville.",
+        "prompt": "......... се в старата .... на града.",
+        "solution": "Разходиха – част",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ils ont déjeuné dans un petit restaurant agréable.",
+        "prompt": "........ в приятно ресторантче.",
+        "solution": "Обядваха",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "À Plovdiv, j’ai fait la connaissance de trois peintres.",
+        "prompt": "В Пловдив се ........ с ..... художници.",
+        "solution": "запознах – трима",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Nous avons beaucoup bu et beaucoup chanté.",
+        "prompt": "..... много и много ..... .",
+        "solution": "Пихме – пяхме",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       203,
       204,
@@ -5831,7 +6202,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Прочета indique une lecture menée à son terme. Глава signifie tête ou chapitre."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Хремав съм.",
+        "solution": "Je suis enrhumé.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ходи ли на лекар?",
+        "solution": "Tu es allé chez le médecin ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Лекарят ми даде отпуск по болест.",
+        "solution": "Le médecin m’a mis en congé de maladie.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Лежах вкъщи три седмици.",
+        "solution": "Je suis restée couchée à la maison pendant trois semaines.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бронхопневмонията е сериозна болест.",
+        "solution": "La bronchopneumonie est une maladie sérieuse.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Tu étais malade ?",
+        "prompt": "Ти ..... ли беше?",
+        "solution": "болен",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Oui, j’avais une bronchopneumonie.",
+        "prompt": "Да, .... бронхопневмония.",
+        "solution": "имах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’avais beaucoup de fièvre.",
+        "prompt": "Имах висока ........... .",
+        "solution": "температура",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Pourvu que tu te remettes vite !",
+        "prompt": "Дано да .. ....... бързо!",
+        "solution": "се оправиш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai lu pas mal de livres.",
+        "prompt": "........ доста книги.",
+        "solution": "Прочетох",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       209,
       210,
@@ -5964,7 +6396,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Притесня се signifie s’inquiéter."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Намери ли хубав хотел?",
+        "solution": "Tu as trouvé un bon hôtel ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Случи ми се нещо неприятно.",
+        "solution": "Il m’est arrivé quelque chose de désagréable.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какво ти се случи?",
+        "solution": "Qu’est-ce qui t’est arrivé ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Когато отворих куфара си, видях, че не е мой.",
+        "solution": "Lorsque j’ai ouvert ma valise, j’ai vu que ce n’était pas la mienne.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Извиниха ли ти се?",
+        "solution": "Est-ce qu’on t’a présenté des excuses ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Le congrès s’est bien passé.",
+        "prompt": "Конгресът .... добре.",
+        "solution": "мина",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Les communications étaient intéressantes.",
+        "prompt": "......... бяха интересни.",
+        "solution": "Докладите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il s’est passé quelque chose de désagréable, on n’a pas trouvé ma valise.",
+        "prompt": "..... се нещо неприятно: .. ........ куфара ми.",
+        "solution": "Случи – не намериха",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai tout de suite informé la réception.",
+        "prompt": "Веднага ....... на рецепцията.",
+        "solution": "съобщих",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "On a échangé les bagages.",
+        "prompt": "....... багажа.",
+        "solution": "Смениха",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       213,
       214,
@@ -6075,7 +6568,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Помощ est féminin, forme définie помощта."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Искам да изпратя писма за Франция.",
+        "solution": "Je veux envoyer des lettres en France.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще трябва да купиш марки от пощата.",
+        "solution": "Il faudra que tu achètes des timbres à la poste.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "В пощата имаше опашка.",
+        "solution": "À la poste, il y avait la queue.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не успях да купя марки.",
+        "solution": "Je n’ai pas réussi à acheter des timbres.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Хората много бързаха.",
+        "solution": "Les gens étaient très pressés.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Je voulais me débrouiller seul, mais je n’ai pas pu.",
+        "prompt": "..... да се оправя сам, но не ..... .",
+        "solution": "Исках – можах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je devais envoyer des lettres hier, mais je n’ai pas réussi.",
+        "prompt": "........ да изпратя писма вчера, но не ..... .",
+        "solution": "Трябваше – успях",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je ne comprenais pas ce que l’on me demandait.",
+        "prompt": "Не ........ какво ме питат.",
+        "solution": "разбирах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je n’ai pas compris ce que tu m’as demandé.",
+        "prompt": "Не ....... какво ме питаш.",
+        "solution": "разбрах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je vous remercie de m’avoir aidé.",
+        "prompt": "Благодаря Ви за ....... .",
+        "solution": "помощта",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       217,
       218,
@@ -6200,7 +6754,68 @@ export const bulgarianSupplementaryLessons = [
         "text": "Действителност est féminin, forme définie действителността."
       }
     ],
-    "exercises": [],
+    "exercises": [
+      {
+        "prompt": "Когато бях в Париж, всеки ден ходех на кино.",
+        "solution": "Lorsque j’étais à Paris, j’allais chaque jour au cinéma.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Гледах по два или три филма на ден.",
+        "solution": "Je voyais deux ou trois films par jour.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Предпочитах американските трилъри.",
+        "solution": "Je préférais les thrillers américains.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Всяка година през ноември дават в София предпремиерни филми.",
+        "solution": "Chaque année, en novembre, on donne à Sofia des films en avant-première.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Това е голямо събитие.",
+        "solution": "C’est un grand événement.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Es-tu allé au cinéma hier ?",
+        "prompt": ".... ли на кино вчера?",
+        "solution": "Ходи",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "On donnait de bons films du monde entier.",
+        "prompt": "...... хубави филми от цял свят.",
+        "solution": "Даваха",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Hier, je suis allé au cinéma et j’ai vu un film intéressant.",
+        "prompt": "Вчера ..... на кино и ...... интересен филм.",
+        "solution": "ходих – гледах",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Chaque année, je viens à Sofia pour « Cinémanie ».",
+        "prompt": "..... година идвам в София по повод на Киномания.",
+        "solution": "Всяка",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’aime regarder des films.",
+        "prompt": "Обичам да ...... филми.",
+        "solution": "гледам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
     "sourcePrintedPages": [
       221,
       222,
