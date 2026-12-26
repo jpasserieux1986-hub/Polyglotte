@@ -1,3 +1,4 @@
+import { frenchLabel } from './french-labels.js';
 import React,{useState} from 'react'
 import {CulturePanel} from './Reference.jsx'
 import {georgianCourseData as lessons,georgianSourceLatin} from './private-methods.js'
@@ -31,7 +32,7 @@ export default function Georgian({item,url,Course}){
  tab===3?lesson[tab].split("\n\n").map((text,i)=><Course key={i} text={text}/>):<>
  {tab===4&&<p>Écris ta réponse, puis compare-la à la correction proposée pour Polyglotte.</p>}
  {lesson[tab].split('\n').map((line,i)=>{
- if(line.startsWith('#'))return <h3 key={i}>{line.slice(1)}</h3>
+ if(line.startsWith('#'))return <h3 key={i}>{frenchLabel(line.slice(1))}</h3>
  const [s,f,note]=(line.includes('|')?line:line.replace(' ','|')).split('|')
  return <article key={i} style={{borderTop:'1px solid #ccd5dc',paddingBlock:12}}>
  {tab===4?<><label style={{display:'block',fontSize:16}}>{s}<textarea rows={2} style={{display:'block',width:'100%',boxSizing:'border-box',fontSize:18}} lang="ka" defaultValue={answers[i]||''} onChange={e=>{answers[i]=e.target.value}}/></label><details><summary>Voir la correction</summary><Original s={f} url={url}/></details></>:

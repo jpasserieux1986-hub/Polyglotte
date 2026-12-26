@@ -1,3 +1,4 @@
+import { frenchLabel } from './french-labels.js';
 import React,{useState,useMemo} from 'react'
 import './reference.css'
 import {cultureNotes} from './private-methods.js'
@@ -125,7 +126,7 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
  const local=<div><a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
  const french=<div>{r.fr}</div>
- return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{r.kind||(r.example?'Exemple':'Lexique')}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
+ return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
