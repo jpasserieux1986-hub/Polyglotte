@@ -47,7 +47,7 @@ export function translationSpeechText(anchor){
   return url.searchParams.get('text')||'';
  }catch{return '';}
 }
-const idle={active:false,error:'',text:'',kind:'',voice:'',dialect:false};
+const idle={active:false,error:'',text:'',kind:'',voice:'',dialect:false,automatic:false,diagnostic:''};
 export function useInPageAudio(languageId,lessonKey){
  const [state,setState]=useState(idle);
  const run=useRef(null),generation=useRef(0),highlight=useRef(null),timer=useRef(null);
@@ -69,8 +69,8 @@ export function useInPageAudio(languageId,lessonKey){
   window.addEventListener('keydown',esc);
   return ()=>{window.removeEventListener('pagehide',stop);window.removeEventListener('keydown',esc);reset(false);};
  },[languageId,lessonKey]);
- function fail(text,kind,error){
-  reset(false);setState({...idle,error,text,kind});
+ function fail(text,kind,error,diagnostic=''){
+  reset(false);setState({...idle,error,text,kind,diagnostic});
  }
  function play(text,kind='line',element=null){
   text=String(text||'').trim();
@@ -79,33 +79,41 @@ export function useInPageAudio(languageId,lessonKey){
   reset(false);
   const engine=synth();
   if(!engine||typeof window.SpeechSynthesisUtterance!=='function'){
-   fail(text,kind,'La lecture intégrée n’est pas disponible dans ce navigateur.');return;
+   fail(text,kind,'Ce navigateur ne permet pas la lecture intégrée. Essaie dans Chrome.','Synthèse vocale non prise en charge.');return;
   }
-  let voice=null;
-  try{voice=chooseVoice(engine.getVoices(),languageId);}catch{}
-  if(!voice){
-   fail(text,kind,'Aucune voix de cette langue n’est disponible sur cet appareil.');return;
+  let voices=[];
+  try{voices=engine.getVoices()||[];}catch{}
+  const voice=chooseVoice(voices,languageId);
+  const desiredLocale=locales[languageId];
+  // Some Android browsers expose an empty voice list even when the OS TTS
+  // engine works. Ask the engine to select the explicitly requested locale.
+  // If known voices exist but none matches, never knowingly choose a different language.
+  const automatic=!voice&&voices.length===0&&Boolean(desiredLocale);
+  const diagnostic=voices.length+' voix signalée(s) · langue '+(desiredLocale||'inconnue');
+  if(!voice&&!automatic){
+   fail(text,kind,'La voix de cette langue n’est pas installée sur cet appareil. Vérifie les données vocales du moteur Google ou Samsung.',diagnostic);return;
   }
   const chunks=speechChunks(text);
   if(!chunks.length){setState(idle);return;}
   const token=++generation.current;
-  const dialect=['darija','masri','sudanese'].includes(languageId)&&normalizeLocale(voice.lang)!==normalizeLocale(locales[languageId]);
+  const dialect=['darija','masri','sudanese'].includes(languageId)&&normalizeLocale(voice?.lang)!==normalizeLocale(desiredLocale);
   run.current={token,text,kind,utterance:null};
   if(element){highlight.current=element.closest('article')||element;highlight.current.classList.add('speech-playing-line');}
-  setState({...idle,active:true,text,kind,voice:voice.name||voice.lang,dialect});
+  setState({...idle,active:true,text,kind,voice:voice?.name||voice?.lang||desiredLocale,dialect,automatic});
   const valid=()=>run.current?.token===token&&generation.current===token;
   function read(index){
    if(!valid())return;
    if(index>=chunks.length){reset();return;}
    clearTimer();
    const utterance=new SpeechSynthesisUtterance(chunks[index]);
-   utterance.voice=voice;utterance.lang=voice.lang||locales[languageId];utterance.rate=0.93;
+   if(voice)utterance.voice=voice;
+   utterance.lang=voice?.lang||desiredLocale;utterance.rate=0.93;
    run.current.utterance=utterance;
-   const noAudio=()=>{if(valid())fail(text,kind,'La voix de l’appareil n’a pas répondu. Tu peux réessayer ou utiliser Google Traduction.');};
+   const noAudio=()=>{if(valid())fail(text,kind,'La voix de l’appareil n’a pas répondu. Essaie Chrome ou vérifie la synthèse vocale dans les paramètres du téléphone.',diagnostic+' · délai dépassé');};
    timer.current=setTimeout(noAudio,12000);
    utterance.onstart=()=>{if(valid()){clearTimer();timer.current=setTimeout(noAudio,Math.max(45000,chunks[index].length*350));}};
    utterance.onend=()=>{if(valid()){clearTimer();read(index+1);}};
-   utterance.onerror=()=>{if(valid())fail(text,kind,'La lecture sur cet appareil a échoué. Tu peux réessayer ou utiliser Google Traduction.');};
+   utterance.onerror=event=>{if(valid())fail(text,kind,'La lecture sur cet appareil a échoué. Vérifie que le moteur de synthèse vocale et les données de langue sont installés.',diagnostic+' · '+String(event?.error||'erreur du moteur'));};
    try{engine.speak(utterance);}catch{noAudio();}
   }
   // Start synchronously from the user's tap (important on mobile browsers).

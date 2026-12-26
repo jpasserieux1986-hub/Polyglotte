@@ -972,3 +972,5 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .speech-feedback button,.speech-feedback a{border:0;border-radius:4px;background:#edf7f5;color:#286e69;padding:5px 8px;font:600 12px Arial,sans-serif;text-decoration:none;cursor:pointer}
 .speech-feedback-actions{display:flex;flex-wrap:wrap;gap:6px}
 .speech-accent-note{font:10px/1.2 Arial,sans-serif;color:#65717a;margin:0 3px 2px}
+
+.speech-diagnostic{display:block;color:#65717a;margin:0 0 7px;font:11px/1.3 Arial,sans-serif}

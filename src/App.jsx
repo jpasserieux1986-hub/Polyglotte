@@ -247,10 +247,11 @@ function FullDialogueAudio({languageId,text,audio}){
 }
 function AudioFeedback({languageId,audio}){
  const {state}=audio;
- if(!state.error&&!state.dialect)return null;
+ if(!state.error&&!state.dialect&&!state.automatic)return null;
+ if(state.automatic&&state.active)return <div className="speech-accent-note" role="status">Voix automatique ({state.voice}) : prononciation à vérifier.</div>;
  if(state.dialect&&state.active)return <div className="speech-accent-note" role="status">Voix arabe de l’appareil, accent dialectal non garanti.</div>;
  const parts=splitDialogueAudio(state.text);
- return <aside className="speech-feedback" role="status"><div><strong>Lecture sur place indisponible</strong><button type="button" aria-label="Fermer" onClick={audio.dismiss}>×</button></div><p>{state.error}</p><div className="speech-feedback-actions"><button type="button" onClick={()=>audio.play(state.text,state.kind)}>Réessayer</button>{parts.map((part,index)=><a key={index} href={googleTranslateUrl(languageId,part)} target="_blank" rel="noreferrer" onClick={audio.dismiss}>{parts.length===1?'Google Traduction ↗':'Partie '+(index+1)+' ↗'}</a>)}</div></aside>;
+ return <aside className="speech-feedback" role="status"><div><strong>Lecture sur place indisponible</strong><button type="button" aria-label="Fermer" onClick={audio.dismiss}>×</button></div><p>{state.error}</p>{state.diagnostic&&<small className="speech-diagnostic">{state.diagnostic}</small>}<div className="speech-feedback-actions"><button type="button" onClick={()=>audio.play(state.text,state.kind)}>Réessayer</button>{parts.map((part,index)=><a key={index} href={googleTranslateUrl(languageId,part)} target="_blank" rel="noreferrer" onClick={audio.dismiss}>{parts.length===1?'Google Traduction ↗':'Partie '+(index+1)+' ↗'}</a>)}</div></aside>;
 }
 function LessonTitleScroll({children}){
  const ref=useRef(null);
