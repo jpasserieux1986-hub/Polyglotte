@@ -4812,5 +4812,788 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-31",
+    "sourceLessonNumber": 31,
+    "level": "A1",
+    "title": "Добър апетит, приятели! — Bon appétit, [mes] amis !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Какво ще ни предложите за вечеря? (1)",
+        "Kakvo shte ni predlozhite za vecherya?",
+        "Qu’allez-vous *(à-)* nous proposer pour [le] dîner ?"
+      ],
+      [
+        "2",
+        "Чудесна скара: кебапчета, шишчета, кюфтета. Изберете си! (2)",
+        "Chudesna skara: kebapcheta, shishcheta, kyufteta. Izberete si!",
+        "Une excellente *(Magnifique)* grillade de boulettes de viande, brochettes, croquettes de viande. Choisissez *(pour-vous)* !"
+      ],
+      [
+        "3",
+        "На мене четири кюфтета.",
+        "Na mene chetiri kyufteta.",
+        "Pour moi, quatre croquettes de viande."
+      ],
+      [
+        "4",
+        "Аз пък искам по едно от всичко. (3)",
+        "Az pak iskam po edno ot vsichko.",
+        "Quant à moi *(Je mais)*, je veux un peu de tout *(chacun un de tout)*."
+      ],
+      [
+        "5",
+        "Значи за Вас мешана скара. А Вие, какво ще поръчате, моля? (4)",
+        "Znachi za Vas meshana skara. A Vie, kakvo shte porachate, molya?",
+        "Donc *(Signifie)*, pour vous, une grillade variée. Et vous, que commandez *(vous)*, s’il vous plaît ?"
+      ],
+      [
+        "6",
+        "Три шишчета. Искам да Ви попитам, моля: каква е гарнитурата? (5)",
+        "Tri shishcheta. Iskam da Vi popitam, molya: kakva e garniturata?",
+        "Trois brochettes. Je voudrais vous demander, s’il vous plaît, quelle est la garniture."
+      ],
+      [
+        "7",
+        "Пържени картофи или ориз. За пиене ще поръчате ли нещо? (6)",
+        "Parzheni kartofi ili oriz. Za piene shte porachate li neshto?",
+        "[Des] pommes de terre frites ou [du] riz. Vous commanderez quelque chose à boire *(Pour boire, est-ce-que commanderez quelque chose)* ?"
+      ],
+      [
+        "8",
+        "Донесете ни една бутилка „Гъмза“ и една бутилка бяло вино. (7)",
+        "Donesete ni edna butilka „Gamza“ i edna butilka byalo vino.",
+        "Apportez-nous une bouteille de « Gueumza » et une bouteille de vin blanc."
+      ],
+      [
+        "9",
+        "Добър апетит на всички! Момче, за десерт по една мелба и кафе!",
+        "Dobar apetit na vsichki! Momche, za desert po edna melba i kafe!",
+        "Bon appétit à tous ! Garçon, pour [le] dessert, chacun une coupe melba et un café !"
+      ],
+      [
+        "10",
+        "Сметката, моля!",
+        "Smetkata, molya!",
+        "L’addition *(Compte-le)*, s’il vous plaît !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Предлагам / предложа signifie proposer."
+      },
+      {
+        "number": 2,
+        "text": "Кебапче est une boulette allongée, шишче une brochette et кюфте une boulette ronde. Изберете си signifie choisissez pour vous."
+      },
+      {
+        "number": 3,
+        "text": "По едно от всичко indique une unité de chaque chose."
+      },
+      {
+        "number": 4,
+        "text": "Значи signifie donc. Поръчвам / поръчам signifie commander."
+      },
+      {
+        "number": 5,
+        "text": "Питам / попитам se construit avec un complément direct pour la personne interrogée."
+      },
+      {
+        "number": 6,
+        "text": "Пържени картофи désigne les frites."
+      },
+      {
+        "number": 7,
+        "text": "Донесете est l’impératif de донеса. Бял donne бяла, бяло, бели."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Моля, какво ще ни предложите за обяд?",
+        "solution": "Que nous proposerez-vous pour le déjeuner, s’il vous plaît ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какво ще поръчате, моля?",
+        "solution": "Qu’allez-vous commander, s’il vous plaît ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какво ще пиете, бяло вино или червено вино?",
+        "solution": "Que boirez-vous, du vin blanc ou du vin rouge ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Донесете ни по една мешана салата, моля!",
+        "solution": "Apportez-nous une salade variée à chacun, s’il vous plaît !",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Сметката, моля!",
+        "solution": "L’addition, s’il vous plaît !",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Ce soir, nous vous proposons des boulettes de viande, des grillades variées, choisissez !",
+        "prompt": "Тази вечер ви ... кебапчета, мешана скара. ... ... !",
+        "solution": "предлагаме – изберете си",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Qu’allez-vous commander à boire ?",
+        "prompt": "Какво ще ... за пиене?",
+        "solution": "поръчате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je propose que nous prenions tous un apéritif.",
+        "prompt": "Предлагам да ... по един аперитив.",
+        "solution": "пием",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Bon appétit !",
+        "prompt": "... апетит!",
+        "solution": "Добър",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Voulez-vous un dessert ?",
+        "prompt": "Искате ли ... ?",
+        "solution": "десерт",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      175,
+      176,
+      177,
+      178,
+      179,
+      180
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-32",
+    "sourceLessonNumber": 32,
+    "level": "A1",
+    "title": "На Рила (1) — Au Rila",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Иво, търсих те вчера по телефона, за да ви поканя да отидем заедно на Рила. (2)",
+        "Ivo, tarsih te vchera po telefona, za da vi pokanya da otidem zaedno na Rila.",
+        "Ivo, j’ai cherché à te joindre *(t’ai cherché)* hier au téléphone pour vous inviter à aller avec nous *(pour que je vous invite qu’allons ensemble)* au Rila."
+      ],
+      [
+        "2",
+        "Не бяхме вкъщи. А вие ходихте ли там? (3)",
+        "Ne byahme vkashti. A vie hodihte li tam?",
+        "Nous n’étions pas à la maison. Mais vous, vous y êtes allés *(êtes-allés est-ce-que là-bas)* ?"
+      ],
+      [
+        "3",
+        "Да, рано сутринта. Закусихме и тръгнахме. (4)",
+        "Da, rano sutrinta. Zakusihme i tragnahme.",
+        "Oui, tôt le matin. Nous avons déjeuné et nous sommes partis."
+      ],
+      [
+        "4",
+        "Минахме през Самоков и стигнахме до Говедарци. Оттам се качихме пеша. (5)",
+        "Minahme prez Samokov i stignahme do Govedartsi. Ottam se kachihme pesha.",
+        "Nous sommes passés par Samokov et nous sommes arrivés jusqu’à Govédartsi. De là, nous sommes montés à pied."
+      ],
+      [
+        "5",
+        "Времето беше ясно и видяхме връх Мусала. (6)",
+        "Vremeto beshe yasno i vidyahme vrah Musala.",
+        "Le temps était clair et nous avons vu le mont Moussala."
+      ],
+      [
+        "6",
+        "А ние с Лили ходихме в Боровец. Цял ден карахме ски. (7)",
+        "A nie s Lili hodihme v Borovets. Tsyal den karahme ski.",
+        "Et nous, avec Lili, [nous] sommes allés à Borovets. Nous avons fait du ski toute la journée *(Toute journée avons-conduit ski)*."
+      ],
+      [
+        "7",
+        "Запознахме се с един французин, отличен скиор. Поканихме го в нашата компания. (8)",
+        "Zapoznahme se s edin frantsuzin, otlichen skior. Pokanihme go v nashata kompaniya.",
+        "Nous avons fait la connaissance d’un Français *(Avons connu avec Français)*, excellent skieur. Nous l’avons invité à se joindre à nous *(dans notre-la compagnie)*."
+      ],
+      [
+        "8",
+        "Следващата седмица искате ли да отидем заедно в Банско? (9)",
+        "Sledvashtata sedmitsa iskate li da otidem zaedno v Bansko?",
+        "La semaine prochaine *(Prochaine-la semaine)*, voulez-vous que nous allions *(allons)* ensemble à Bansko ?"
+      ],
+      [
+        "9",
+        "Има хубави квартири, можем да останем там за една вечер. (9)",
+        "Ima hubavi kvartiri, mozhem da ostanem tam za edna vecher.",
+        "Il y a [de] belles chambres [à louer], on peut y rester un soir *(nous pouvons rester là-bas pour un soir)*."
+      ],
+      [
+        "10",
+        "Има влек и чудесна писта. (10)",
+        "Ima vlek i chudesna pista.",
+        "Il y a [un] remonte-pente et [une] piste extraordinaire."
+      ],
+      [
+        "11",
+        "Добре. Но ще се чуем отново. Има време до тогава. (11)",
+        "Dobre. No shte se chuem otnovo. Ima vreme do togava.",
+        "Bon. Mais on va se retéléphoner *(Mais nous nous entendrons de-nouveau)*. Il y a [le] temps d’ici là *(jusqu’alors)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Рила s’emploie sans article défini."
+      },
+      {
+        "number": 2,
+        "text": "Търсих est l’aoriste de търся, chercher. За да suivi du verbe conjugué indique le but."
+      },
+      {
+        "number": 3,
+        "text": "Бяхме est l’imparfait de съм. Ходихте est la deuxième personne du pluriel de l’aoriste de ходя."
+      },
+      {
+        "number": 4,
+        "text": "Закусихме et тръгнахме sont des aoristes perfectifs à la première personne du pluriel."
+      },
+      {
+        "number": 5,
+        "text": "Минавам през signifie passer par, стигам до arriver jusqu’à, качвам се monter."
+      },
+      {
+        "number": 6,
+        "text": "Видяхме est l’aoriste de видя. Връх signifie sommet."
+      },
+      {
+        "number": 7,
+        "text": "Карам ски signifie faire du ski. Карахме est ici à l’aoriste."
+      },
+      {
+        "number": 8,
+        "text": "Запознахме се signifie nous avons fait connaissance. Поканихме vient de поканя, inviter."
+      },
+      {
+        "number": 9,
+        "text": "Квартира désigne une chambre à louer. Оставам / остана signifie rester."
+      },
+      {
+        "number": 10,
+        "text": "Влек signifie remonte-pente et чудесен merveilleux."
+      },
+      {
+        "number": 11,
+        "text": "Ще се чуем est le futur de чуя се, littéralement nous nous entendrons."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Ти ли ме търси вчера?",
+        "solution": "C’est toi qui m’as cherché hier ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ходихте ли на ски в неделя?",
+        "solution": "Êtes-vous allés au ski dimanche ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Търся хубава квартира за две нощи.",
+        "solution": "Je cherche une belle chambre à louer pour deux nuits.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Вчера тръгнахме рано за Рила.",
+        "solution": "Hier nous sommes partis tôt pour le Rila.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Карахте ли ски?",
+        "solution": "Vous avez fait du ski ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Êtes-vous allés à Borovets ?",
+        "prompt": "Вие ... ли в Боровец?",
+        "solution": "ходихте",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Avez-vous vu le mont Moussala ?",
+        "prompt": "... ли връх Мусала?",
+        "solution": "Видяхте",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Nous les avons invités à venir avec nous à Bansko dimanche prochain.",
+        "prompt": "... ги да отидем заедно в Банско ... неделя.",
+        "solution": "Поканихме – следващата",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous allez faire du ski ?",
+        "prompt": "... ... ли ски?",
+        "solution": "Ще карате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Avez-vous trouvé facilement une chambre à louer ?",
+        "prompt": "... ли лесно ... ?",
+        "solution": "Намерихте – квартира",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-33",
+    "sourceLessonNumber": 33,
+    "level": "A1",
+    "title": "На изложба — À une exposition",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Стояне, ти обади ли се на Боян? (1)",
+        "Stoyane, ti obadi li se na Boyan?",
+        "Stoyan, tu as appelé *(tu as-fait-signe est-ce-que à)* Boyan ?"
+      ],
+      [
+        "2",
+        "Снощи не го намерих, но тази сутрин го срещнах и му казах да дойде на изложбата. (2)",
+        "Snoshti ne go namerih, no tazi sutrin go sreshtnah i mu kazah da doyde na izlozhbata.",
+        "Je ne l’ai pas trouvé hier soir *(Hier-soir ne le ai-trouvé)*, mais ce matin, je l’ai rencontré et je lui ai dit de venir à l’exposition."
+      ],
+      [
+        "3",
+        "Поканих го и го предупредих, че утре е последен ден. После закриват изложбата. (3)",
+        "Pokanih go i go predupredih, che utre e posleden den. Posle zakrivat izlozhbata.",
+        "Je l’ai invité et l’ai averti *(ai le averti)* que demain, [c’est] [le] dernier jour. Après, on clôt *(ensuite closent)* l’exposition."
+      ],
+      [
+        "4",
+        "Жалко, че не можахте да дойдете на откриването. Беше много интересно и приятно. (4)",
+        "Zhalko, che ne mozhahte da doydete na otkrivaneto. Beshe mnogo interesno i priyatno.",
+        "Dommage que vous n’ayez pas pu *(n’avez pas pu)* venir au vernissage. C’était très intéressant et [très] agréable."
+      ],
+      [
+        "5",
+        "Обясни ли му, че млади талантливи художници излагат своите картини и скулптури? (5)",
+        "Obyasni li mu, che mladi talantlivi hudozhnitsi izlagat svoite kartini i skulpturi?",
+        "Est-ce que tu lui as expliqué que [de] jeunes peintres doués exposaient leurs tableaux et sculptures *(exposent ses-les tableaux et sculptures)* ?"
+      ],
+      [
+        "6",
+        "Ще изпусне много, ако не ги види. (6)",
+        "Shte izpusne mnogo, ako ne gi vidi.",
+        "Il manquera beaucoup s’il ne les voit pas."
+      ],
+      [
+        "7",
+        "Каза ли му къде се намира Крида Арт?",
+        "Kaza li mu kade se namira Krida Art?",
+        "Est-ce que tu lui as dit où se trouve Krida Art ?"
+      ],
+      [
+        "8",
+        "Да, разбира се. Знам колко е разсеян. Дадох му точния адрес. (7)",
+        "Da, razbira se. Znam kolko e razseyan. Dadoh mu tochniya adres.",
+        "Oui, bien sûr. Je sais combien il est distrait. Je lui ai donné l’adresse exacte *(exacte adresse)*."
+      ],
+      [
+        "9",
+        "Казах му, че ще се чакаме там. (8)",
+        "Kazah mu, che shte se chakame tam.",
+        "Je lui ai dit qu’on s’attendrait *(que s’attendrons)* là-bas."
+      ],
+      [
+        "10",
+        "Той разбра ли? (9)",
+        "Toy razbra li?",
+        "A-t-il compris ?"
+      ],
+      [
+        "11",
+        "Това ние ще разберем утре. (10)",
+        "Tova nie shte razberem utre.",
+        "Ça, c’est nous qui le comprendrons *(nous comprendrons)* demain."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Стояне est le vocatif de Стоян. Обади est identique aux deuxième et troisième personnes du singulier de l’aoriste."
+      },
+      {
+        "number": 2,
+        "text": "Снощи signifie hier soir. Намерих est l’aoriste de намеря."
+      },
+      {
+        "number": 3,
+        "text": "Le pronom court го ne commence pas la phrase. Закривам signifie clore et откривам ouvrir."
+      },
+      {
+        "number": 4,
+        "text": "Мога devient можах à l’aoriste."
+      },
+      {
+        "number": 5,
+        "text": "Обяснявам / обясня signifie expliquer."
+      },
+      {
+        "number": 6,
+        "text": "Изпускам / изпусна signifie manquer. Ако introduit une condition."
+      },
+      {
+        "number": 7,
+        "text": "Дадох est l’aoriste de дам. Точен signifie exact."
+      },
+      {
+        "number": 8,
+        "text": "Чакам се indique ici une attente réciproque."
+      },
+      {
+        "number": 9,
+        "text": "Разбра est l’aoriste de разбера. Разбира се signifie bien sûr."
+      },
+      {
+        "number": 10,
+        "text": "Ние met le sujet en relief."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Обади се по телефона на Боян!",
+        "solution": "Téléphone à Boyan !",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Казах му да отиде на откриването на изложбата.",
+        "solution": "Je lui ai dit d’aller au vernissage de l’exposition.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Дадох му адреса на галерията.",
+        "solution": "Je lui ai donné l’adresse de la galerie.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Той разбра къде се намира галерията и ще дойде.",
+        "solution": "Il a compris où se trouvait la galerie et va venir.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Този художник е много интересен.",
+        "solution": "Ce peintre est très intéressant.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Est-ce que tu as rencontré Boyan hier ?",
+        "prompt": "... ли Боян вчера?",
+        "solution": "Срещна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Non, mais il m’a téléphoné hier soir.",
+        "prompt": "Не, но той ми се ... по ... снощи.",
+        "solution": "обади – телефона",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je l’ai prévenu que demain est le dernier jour.",
+        "prompt": "... го, че утре е ... ден.",
+        "solution": "Предупредих – последен",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il connaît beaucoup de jeunes peintres.",
+        "prompt": "Той познава много ... ... .",
+        "solution": "млади художници",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Viens-tu avec moi à l’exposition ?",
+        "prompt": "Ще дойдеш ли с ... на ... ?",
+        "solution": "мене – изложбата",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-34",
+    "sourceLessonNumber": 34,
+    "level": "A1",
+    "title": "Внимавай, слънцето лъже! (1) — Fais attention, le soleil est trompeur (ment) !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Здравей, Калина, как си?",
+        "Zdravey, Kalina, kak si?",
+        "Salut, Kalina, comment vas-[tu] ?"
+      ],
+      [
+        "2",
+        "Горе-долу. (2)",
+        "Gore-dolu.",
+        "Comme ci comme ça *(En-haut-en-bas)*."
+      ],
+      [
+        "3",
+        "Нещо гласът ти не е твоят? (3)",
+        "Neshto glasat ti ne e tvoyat?",
+        "On dirait que ta voix n’est pas comme d’habitude *(Quelque-chose voix-la ta n’est tienne-la)* ?"
+      ],
+      [
+        "4",
+        "Вчера излязох много рано, не се облякох добре и се простудих. (4)",
+        "Vchera izlyazoh mnogo rano, ne se oblyakoh dobre i se prostudih.",
+        "Hier, je suis sortie très tôt, je ne me suis pas bien habillée et j’ai attrapé froid."
+      ],
+      [
+        "5",
+        "Как не се облече добре? Нали е зима. (5)",
+        "Kak ne se obleche dobre? Nali e zima.",
+        "Comment [ça], tu ne t’es pas bien habillée ? C’est pourtant l’hiver *(N’est-ce-pas est hiver)*."
+      ],
+      [
+        "6",
+        "Просто си съблякох топлия пуловер и не си обух ботуши, защото видях, че има слънце. (6)",
+        "Prosto si sablyakoh topliya pulover i ne si obuh botushi, zashtoto vidyah, che ima slantse.",
+        "[Tout] simplement, j’ai enlevé mon gros *(chaud)* pullover et je n’ai pas mis de bottes *(n’ai pas à-soi chaussé bottes)*, parce que j’ai vu qu’il y avait *(qu’il-y-a)* du soleil."
+      ],
+      [
+        "7",
+        "Излязох с обувки, студено ми беше на краката. И сега си плащам. (7)",
+        "Izlyazoh s obuvki, studeno mi beshe na krakata. I sega si plashtam.",
+        "Je suis sortie en chaussures, j’avais froid aux pieds *(froid à-moi était aux pieds)*. Maintenant, *(à-soi)* je paye."
+      ],
+      [
+        "8",
+        "През зимата слънцето лъже. Времето е променливо.",
+        "Prez zimata slantseto lazhe. Vremeto e promenlivo.",
+        "En hiver le soleil est trompeur *(ment)*. Le temps est changeant."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Внимавам signifie prendre garde. Лъжа signifie tromper ou mentir."
+      },
+      {
+        "number": 2,
+        "text": "Горе-долу signifie à peu près, comme ci comme ça."
+      },
+      {
+        "number": 3,
+        "text": "La question porte sur le changement de voix."
+      },
+      {
+        "number": 4,
+        "text": "Облека се signifie s’habiller et простудя се prendre froid. Les trois verbes sont à l’aoriste perfectif."
+      },
+      {
+        "number": 5,
+        "text": "Облече est la deuxième personne du singulier de l’aoriste de облека."
+      },
+      {
+        "number": 6,
+        "text": "Dans видях, че има слънце, le présent est maintenu après че."
+      },
+      {
+        "number": 7,
+        "text": "Студено ми беше на краката signifie j’avais froid aux pieds."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      191,
+      192,
+      193,
+      194,
+      195,
+      196
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire",
+    "missingDialogueLines": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "bg-manuel-35",
+    "sourceLessonNumber": 35,
+    "level": "A1",
+    "title": "Преговор — Révision 5 · В Боровец — À Borovets",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Здравей, Калина, честит рожден ден! (30)",
+        "Zdravey, Kalina, chestit rozhden den!",
+        "Salut Kalina, joyeux anniversaire *(heureux de-naissance jour)* !"
+      ],
+      [
+        "2",
+        "Здравей, Лили, къде бяхте вчера? Търсих те по телефона. (32)",
+        "Zdravey, Lili, kade byahte vchera? Tarsih te po telefona.",
+        "Salut Lili, où étiez-vous hier ? Je t’ai cherchée au téléphone."
+      ],
+      [
+        "3",
+        "Не бяхме вкъщи. Ходихме в Боровец. Цял ден карахме ски. (32)",
+        "Ne byahme vkashti. Hodihme v Borovets. Tsyal den karahme ski.",
+        "Nous n’étions pas à la maison. Nous sommes allés à Borovets. Nous avons fait du ski toute la journée *(Toute journée avons-conduit ski)*."
+      ],
+      [
+        "4",
+        "Аз пък исках да направя един лечебен курс в топлите минерални извори на Банкя. (29)",
+        "Az pak iskah da napravya edin lecheben kurs v toplite mineralni izvori na Bankya.",
+        "Quant à moi, je voulais faire une cure *(un cours thérapeutique)* aux sources thermales *(dans chaudes-les minérales sources)* de Bankia."
+      ],
+      [
+        "5",
+        "С какво пътува до Банкя? (29)",
+        "S kakvo patuva do Bankya?",
+        "Avec quoi es-tu allée *(tu as voyagé)* jusqu’à Bankia ?"
+      ],
+      [
+        "6",
+        "С влак от централната гара. (29)",
+        "S vlak ot tsentralnata gara.",
+        "Par le train *(Avec train)* à partir de la gare centrale."
+      ],
+      [
+        "7",
+        "В Боровец открихме хубав ресторант.",
+        "V Borovets otkrihme hubav restorant.",
+        "À Borovets, nous avons découvert un bon *(beau)* restaurant."
+      ],
+      [
+        "8",
+        "Там ядохме чудесна скара, пихме много троянска ракия! (31)",
+        "Tam yadohme chudesna skara, pihme mnogo troyanska rakiya!",
+        "Là-bas, nous avons mangé une grillade excellente *(magnifique grillade)*, nous avons bu beaucoup [d’]eau-de-vie de Troïan !"
+      ],
+      [
+        "9",
+        "Лили, ще дойдеш ли утре на изложбата в Крида Арт? (33)",
+        "Lili, shte doydesh li utre na izlozhbata v Krida Art?",
+        "Lili, est-ce que tu viendras *(viendras est-ce-que)* demain à l’exposition à Krida Art ?"
+      ],
+      [
+        "10",
+        "Да, зная, че млади художници ще изложат своите картини. (33)",
+        "Da, znaya, che mladi hudozhnitsi shte izlozhat svoite kartini.",
+        "Oui, je sais que de jeunes peintres exposeront leurs tableaux."
+      ],
+      [
+        "11",
+        "Добре, ще се чакаме там утре. (33)",
+        "Dobre, shte se chakame tam utre.",
+        "Bien, on s’y attendra *(s’attendrons là-bas)* demain."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Les couples imperfectif et perfectif peuvent différer par un préfixe, un suffixe ou une voyelle du radical."
+      },
+      {
+        "number": 2,
+        "text": "Дам, вляза et изляза présentent des irrégularités."
+      },
+      {
+        "number": 3,
+        "text": "L’aoriste situe une action dans un moment déterminé du passé. Exemples търсих, тръгнах, дадох."
+      },
+      {
+        "number": 4,
+        "text": "L’alternance я / е dépend notamment de l’accent et de la syllabe suivante, comme dans бял et бели."
+      },
+      {
+        "number": 5,
+        "text": "Les masculins en -тел comme приятел prennent -ят ou -я."
+      },
+      {
+        "number": 6,
+        "text": "Свой et си indiquent que le possesseur est le sujet."
+      },
+      {
+        "number": 7,
+        "text": "Après че, le temps de la subordonnée peut rester celui du discours direct. Знаех, че ще дойдеш signifie « Je savais que tu viendrais »."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
