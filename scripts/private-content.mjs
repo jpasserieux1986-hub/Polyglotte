@@ -95,6 +95,13 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='newSourceMethodPatch'){
+   assert(op.exportName==='newSourceMethods'&&typeof op.language==='string'&&Array.isArray(op.entries),'Invalid new source patch');
+   const list=exported.newSourceMethods[op.language];assert(Array.isArray(list),'Unknown new source patch language');
+   const permitted=new Set(['sourceExtraDialogue','sourceExtraDialoguePronunciationSource','sourcePronunciationFragments','pronunciationSource','pronunciationStatus','dialogue','cultureNotes','sourceNotes','sourceRefs','sourceInlineRefs','sourceTitleRefs','exercises','sourceOtherExercises','sourceExerciseInstructions','sourcePages','partialNotes','sourceReviewRefs','sourceTitle','title','sourceStructures','sourceFootnotes']);
+   for(const e of op.entries){const item=list.find(x=>x.id===e.id);assert(item&&e.fields&&Object.keys(e.fields).every(k=>permitted.has(k)),'Invalid new source patch fields');Object.assign(item,e.fields);}
+   continue;
+  }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
    const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech']);
