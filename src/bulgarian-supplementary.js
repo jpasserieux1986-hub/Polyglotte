@@ -7111,5 +7111,1192 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-46",
+    "sourceLessonNumber": 46,
+    "level": "A1",
+    "title": "Апартамент под наем — Appartement à louer",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добър ден, господине. Търсим апартамент под наем.",
+        "Dobar den, gospodine. Tarsim apartament pod naem.",
+        "Bonjour Monsieur. Nous cherchons un appartement à louer *(sous loyer)*."
+      ],
+      [
+        "2",
+        "Добър ден. Заповядайте, седнете моля.",
+        "Dobar den. Zapovyadayte, sednete molya.",
+        "Bonjour. Entrez *(Tenez)*, asseyez-vous, je vous en prie."
+      ],
+      [
+        "3",
+        "Какъв апартамент търсите?",
+        "Kakav apartament tarsite?",
+        "Quel appartement cherchez-vous ?"
+      ],
+      [
+        "4",
+        "Тристаен, с хол, кухня, баня и две спални. (1)",
+        "Tristaen, s hol, kuhnya, banya i dve spalni.",
+        "Un trois-pièces, avec séjour, cuisine, salle de bains et deux chambres."
+      ],
+      [
+        "5",
+        "В кой квартал предпочитате? (2)",
+        "V koy kvartal predpochitate?",
+        "Dans quel quartier préférez-vous ?"
+      ],
+      [
+        "6",
+        "В Лозенец.",
+        "V Lozenets.",
+        "À Lozenets."
+      ],
+      [
+        "7",
+        "Мога да Ви предложа един хубав апартамент, близо до бул. “Христо Смирненски”.",
+        "Moga da Vi predlozha edin hubav apartament, blizo do bul. “Hristo Smirnenski”.",
+        "Je peux vous proposer un bel appartement, près du bd Christo Smirnenski."
+      ],
+      [
+        "8",
+        "Голям е около 90 квадратни метра и е много светъл. (3)",
+        "Golyam e okolo 90 kvadratni metra i e mnogo svetal.",
+        "Il fait *(grand est)* environ 90 mètres carrés et il est très clair."
+      ],
+      [
+        "9",
+        "Собственикът завърши ремонта преди две седмици. (4)",
+        "Sobstvenikat zavarshi remonta predi dve sedmitsi.",
+        "Le propriétaire a terminé les travaux *(réfection)* il y a *(avant)* deux semaines."
+      ],
+      [
+        "10",
+        "Как се отоплява? (5)",
+        "Kak se otoplyava?",
+        "Comment est-il chauffé *(Comment se chauffe)* ?"
+      ],
+      [
+        "11",
+        "С парно. Мога да Ви го покажа още днес, след осемнадесет часа. (6)",
+        "S parno. Moga da Vi go pokazha oshte dnes, sled osemnadeset chasa.",
+        "Avec le chauffage central *(Avec vapeur)*. Je peux vous le montrer dès *(encore)* aujourd’hui, après dix-huit heures."
+      ],
+      [
+        "12",
+        "Много добре. Довиждане!",
+        "Mnogo dobre. Dovizhdane!",
+        "Très bien. Au revoir !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Тристаен signifie à trois pièces."
+      },
+      {
+        "number": 2,
+        "text": "Какъв interroge sur le type de logement, кой sur l’identité du quartier."
+      },
+      {
+        "number": 3,
+        "text": "Квадратен метър signifie mètre carré. Светъл signifie clair."
+      },
+      {
+        "number": 4,
+        "text": "Собственик signifie propriétaire. Завършвам / завърша signifie terminer."
+      },
+      {
+        "number": 5,
+        "text": "Отоплявам signifie chauffer. Парно abrège парно отопление, chauffage central."
+      },
+      {
+        "number": 6,
+        "text": "Показвам / покажа signifie montrer."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Живеем в апартамент под наем.",
+        "solution": "Nous habitons dans un appartement en location.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Колко е голям?",
+        "solution": "Il est grand comment ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Сто квадратни метра.",
+        "solution": "Cent mètres carrés.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Светъл ли е?",
+        "solution": "Est-ce qu’il est clair ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Имаме три спални и хол.",
+        "solution": "Nous avons trois chambres et un séjour.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Nous cherchons un trois-pièces.",
+        "prompt": "Търсим ........ апартамент.",
+        "solution": "тристаен",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Cet appartement est très clair.",
+        "prompt": "Този апартамент е много ...... .",
+        "solution": "светъл",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Y a-t-il le chauffage central ?",
+        "prompt": "Има ли ..... ?",
+        "solution": "парно",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Dans quel genre de quartier habitez-vous ?",
+        "prompt": "В ..... квартал живеете?",
+        "solution": "какъв",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Dans quel quartier se trouve cet appartement ?",
+        "prompt": "В ... квартал се намира този апартамент?",
+        "solution": "кой",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      249,
+      250,
+      251,
+      252
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-47",
+    "sourceLessonNumber": 47,
+    "level": "A1",
+    "title": "На път към Народния театър — En route vers le Théâtre national",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Прощавайте, госпожо, как да стигна до Народния театър?",
+        "Proshtavayte, gospozho, kak da stigna do Narodniya teatar?",
+        "Excusez-moi, Madame, comment puis-je aller *(comme que atteins)* jusqu’au Théâtre national ?"
+      ],
+      [
+        "2",
+        "До Народния театър? Много е просто. (1)",
+        "Do Narodniya teatar? Mnogo e prosto.",
+        "Jusqu’au Théâtre national ? C’est très simple *(Beaucoup est simple)*."
+      ],
+      [
+        "3",
+        "Не можете да сбъркате пътя. (2)",
+        "Ne mozhete da sbarkate patya.",
+        "Vous ne pouvez pas vous tromper *(que confondez chemin-le)*."
+      ],
+      [
+        "4",
+        "Продължете направо по този булевард, после ще тръгнете вляво.",
+        "Prodalzhete napravo po tozi bulevard, posle shte tragnete vlyavo.",
+        "Continuez tout droit sur ce boulevard, ensuite vous irez à gauche."
+      ],
+      [
+        "5",
+        "Но защо искате да отидете до театъра?",
+        "No zashto iskate da otidete do teatara?",
+        "Mais pourquoi voulez-vous aller jusqu’au théâtre ?"
+      ],
+      [
+        "6",
+        "Виждам, че не познавате София, нали?",
+        "Vizhdam, che ne poznavate Sofiya, nali?",
+        "Je vois que vous ne connaissez pas Sofia, n’est-ce pas ?"
+      ],
+      [
+        "7",
+        "Храмът “Александър Невски” наистина заслужава да се види. (3)",
+        "Hramat “Aleksandar Nevski” naistina zasluzhava da se vidi.",
+        "La cathédrale *(Temple-le)* Alexandre Nevski mérite vraiment d’être vue *(vraiment mérite que se voit)*."
+      ],
+      [
+        "8",
+        "На първия светофар завивате вдясно. (4)",
+        "Na parviya svetofar zavivate vdyasno.",
+        "Au premier feu vous tournez à droite."
+      ],
+      [
+        "9",
+        "После продължавате направо.",
+        "Posle prodalzhavate napravo.",
+        "Ensuite vous continuez tout droit."
+      ],
+      [
+        "10",
+        "Минавате покрай антикварен пазар и тръгвате вдясно... (5)",
+        "Minavate pokray antikvaren pazar i tragvate vdyasno...",
+        "Vous passez le long d’un marché aux puces *(marché antiquaire)* et vous allez à droite…"
+      ],
+      [
+        "11",
+        "Извинете, госпожо, но... имам среща пред Народния театър.",
+        "Izvinete, gospozho, no... imam sreshta pred Narodniya teatar.",
+        "Excusez-moi, Madame, mais… J’ai rendez-vous devant le Théâtre national…"
+      ],
+      [
+        "12",
+        "О, разбирам! Извинете.",
+        "O, razbiram! Izvinete.",
+        "Oh, je comprends ! Excusez-moi."
+      ],
+      [
+        "13",
+        "Няма за какво. Довиждане!",
+        "Nyama za kakvo. Dovizhdane!",
+        "Il n’y a pas de quoi. Au revoir !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Прост signifie simple."
+      },
+      {
+        "number": 2,
+        "text": "Сбърквам / сбъркам prend un complément direct. Сбърках пътя signifie je me suis trompé de chemin."
+      },
+      {
+        "number": 3,
+        "text": "Заслужавам / заслужа signifie mériter."
+      },
+      {
+        "number": 4,
+        "text": "Завивам вляво signifie tourner à gauche, завивам вдясно tourner à droite."
+      },
+      {
+        "number": 5,
+        "text": "Антикварен пазар désigne un marché aux puces."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Искам да отида до храм “Александър Невски”.",
+        "solution": "Je veux aller à la cathédrale Alexandre Nevski.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Сбърках пътя.",
+        "solution": "Je me suis trompé de chemin.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Продължете направо.",
+        "solution": "Continuez tout droit.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Завийте вдясно.",
+        "solution": "Tournez à droite.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Къде имате среща?",
+        "solution": "Où avez-vous rendez-vous ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Excusez-moi, Monsieur, comment puis-je me rendre à la Banque nationale ?",
+        "prompt": "Извинете, Господине, как да ...... .. Народната банка?",
+        "solution": "стигна до",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Au second feu, tournez à gauche.",
+        "prompt": "На втория светофар ....... вляво.",
+        "solution": "завийте",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous longerez un grand parc.",
+        "prompt": "Ще минете ...... голям парк.",
+        "solution": "покрай",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ensuite, continuez tout droit.",
+        "prompt": "После продължете ....... .",
+        "solution": "направо",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous ne pouvez pas vous tromper de chemin.",
+        "prompt": "Не можете да ........ пътя.",
+        "solution": "сбъркате",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      251,
+      252,
+      253,
+      254,
+      255,
+      256
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-48",
+    "sourceLessonNumber": 48,
+    "level": "A1",
+    "title": "Една провалена сватба (1) — Un mariage manqué",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Елена...",
+        "Elena...",
+        "Elena…"
+      ],
+      [
+        "2",
+        "Да, Георги...",
+        "Da, Georgi...",
+        "Oui, Guéorgui…"
+      ],
+      [
+        "3",
+        "Искаш ли да се оженим? (2)",
+        "Iskash li da se ozhenim?",
+        "Veux-tu que nous nous mariions *(Veux est-ce-que que se marions)* ?"
+      ],
+      [
+        "4",
+        "Да, разбира се. На 21 юни, нали? След три седмици.",
+        "Da, razbira se. Na 21 yuni, nali? Sled tri sedmitsi.",
+        "Oui, bien sûr. Le 21 juin, n’est-ce pas ? Dans *(Après)* trois semaines."
+      ],
+      [
+        "5",
+        "Ами... тъкмо на 21 юни трябва да участвам в един конгрес в Атина...",
+        "Ami... takmo na 21 yuni tryabva da uchastvam v edin kongres v Atina...",
+        "Eh bien… justement, le 21 juin, je dois participer à un congrès à Athènes…"
+      ],
+      [
+        "6",
+        "Не мога да се откажа, разбираш ли?",
+        "Ne moga da se otkazha, razbirash li?",
+        "Je ne peux pas refuser *(Ne peux que se refuse)*, tu comprends ?"
+      ],
+      [
+        "7",
+        "Няма значение, Георги. Тогава на 23 юни?",
+        "Nyama znachenie, Georgi. Togava na 23 yuni?",
+        "Cela n’a pas d’importance, Guéorgui. Dans ce cas *(Alors)* le 23 juin ?"
+      ],
+      [
+        "8",
+        "Съжалявам много, но няма да бъде възможно: (3)",
+        "Sazhalyavam mnogo, no nyama da bade vazmozhno:",
+        "Je regrette beaucoup, mais ce ne sera pas possible,"
+      ],
+      [
+        "9",
+        "имам лекция в университета.",
+        "imam lektsiya v universiteta.",
+        "j’ai un cours à l’université."
+      ],
+      [
+        "10",
+        "А в събота на 26 юни? (4)",
+        "A v sabota na 26 yuni?",
+        "Et le samedi 26 juin ?"
+      ],
+      [
+        "11",
+        "Елена, знаеш, че всяка събота...",
+        "Elena, znaesh, che vsyaka sabota...",
+        "Elena, tu sais bien que tous les samedis *(chaque samedi)*…"
+      ],
+      [
+        "12",
+        "... ходиш при майка си.",
+        "... hodish pri mayka si.",
+        "… tu vas chez ta mère *(chez mère à-soi)*."
+      ],
+      [
+        "13",
+        "Предлагам ти на 3 юли, мила Елена.",
+        "Predlagam ti na 3 yuli, mila Elena.",
+        "Je te propose le 3 juillet, chère Elena."
+      ],
+      [
+        "14",
+        "Съжалявам, Георги, но през юли ще бъда много заета!",
+        "Sazhalyavam, Georgi, no prez yuli shte bada mnogo zaeta!",
+        "Je regrette, Guéorgui, mais en juillet, je serai très occupée."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Провален signifie raté, manqué."
+      },
+      {
+        "number": 2,
+        "text": "Женя се / оженя се signifie se marier, ici pour un homme."
+      },
+      {
+        "number": 3,
+        "text": "Съжалявам signifie regretter. Възможно signifie possible."
+      },
+      {
+        "number": 4,
+        "text": "Comparer в събота на 26 юни, le samedi 26 juin, et през юли, en juillet."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Кога ще се ожените?",
+        "solution": "Quand allez-vous vous marier ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Искаш ли да се оженим през септември?",
+        "solution": "Veux-tu que nous nous mariions en septembre ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Няма да бъде възможно.",
+        "solution": "Ce ne sera pas possible.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "През април ще участваме в един конгрес в Париж.",
+        "solution": "En avril, nous participerons à un congrès à Paris.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Кога имате лекция?",
+        "solution": "Quand avez-vous cours ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Mon fils va se marier en août.",
+        "prompt": "Синът ми ще .. ..... през август.",
+        "solution": "се ожени",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce qu’on se verra samedi ?",
+        "prompt": "Ще се видим ли . ...... ?",
+        "solution": "в събота",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Le mariage ne se fera pas le 24 août.",
+        "prompt": "Сватбата няма да бъде .. 24 август.",
+        "solution": "на",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Elena sera occupée en juin.",
+        "prompt": "Елена ще бъде заета .... юни.",
+        "solution": "през",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Que ferez-vous le 1er janvier ?",
+        "prompt": "Какво ще правите .. 1 януари?",
+        "solution": "на",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      255,
+      256,
+      257,
+      258,
+      259,
+      260
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-49",
+    "sourceLessonNumber": 49,
+    "level": "A1",
+    "title": "Преговор · Мечта — Révision · Un rêve",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Елена, скъпа, искаш ли да се оженим през юни? (48)",
+        "Elena, skapa, iskash li da se ozhenim prez yuni?",
+        "Elena, chérie, veux-tu que nous nous mariions en juin ?"
+      ],
+      [
+        "2",
+        "Да, Георги...",
+        "Da, Georgi...",
+        "Oui, Guéorgui…"
+      ],
+      [
+        "3",
+        "Ще имаме деца...",
+        "Shte imame detsa...",
+        "Nous aurons des enfants…"
+      ],
+      [
+        "4",
+        "Ти ще чистиш къщата, а аз ще ходя на пазара. (43)",
+        "Ti shte chistish kashtata, a az shte hodya na pazara.",
+        "Toi, tu feras le ménage et moi, j’irai au marché."
+      ],
+      [
+        "5",
+        "Ще търсим голям и хубав апартамент... (46)",
+        "Shte tarsim golyam i hubav apartament...",
+        "Nous chercherons un grand et bel appartement…"
+      ],
+      [
+        "6",
+        "Аз ще бъда добър зъболекар. (45)",
+        "Az shte bada dobar zabolekar.",
+        "Je serai un bon dentiste."
+      ],
+      [
+        "7",
+        "А аз ще играя в Народния театър...",
+        "A az shte igraya v Narodniya teatar...",
+        "Et moi, je jouerai au Théâtre national…"
+      ],
+      [
+        "8",
+        "Нашите деца няма да си подреждат стаята, като всички деца. (44)",
+        "Nashite detsa nyama da si podrezhdat stayata, kato vsichki detsa.",
+        "Nos enfants ne rangeront pas leur chambre, comme tous les enfants…"
+      ],
+      [
+        "9",
+        "А ти няма да пушиш вече. (43)",
+        "A ti nyama da pushish veche.",
+        "Et toi, tu ne fumeras plus."
+      ],
+      [
+        "10",
+        "Хайде да се оженим още утре!",
+        "Hayde da se ozhenim oshte utre!",
+        "Alors, marions-nous dès demain !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Кой sert à identifier, какъв interroge sur le genre ou la qualité."
+      },
+      {
+        "number": 2,
+        "text": "Le bulgare n’a ni article indéfini ni article partitif. Кило грозде signifie un kilo de raisin."
+      },
+      {
+        "number": 3,
+        "text": "L’imperfectif exprime notamment une habitude, le perfectif une action précise dans un contexte donné."
+      },
+      {
+        "number": 4,
+        "text": "В précède le jour de la semaine, на une date chiffrée et през un mois, une saison ou une année."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      259,
+      260,
+      261,
+      262
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-50",
+    "sourceLessonNumber": 50,
+    "level": "A1",
+    "title": "Боянската църква — L’église de Boïana",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Ходил ли си в Боянската църква? (1)",
+        "Hodil li si v Boyanskata tsarkva?",
+        "Es-tu allé à l’église de Boïana *(dans de-Boïana-la église)* ?"
+      ],
+      [
+        "2",
+        "Не, не съм ходил, но съм чувал за нея. (2)",
+        "Ne, ne sam hodil, no sam chuval za neya.",
+        "Non, je n’y suis pas allé, mais j’en ai entendu parler *(ai entendu pour elle)*."
+      ],
+      [
+        "3",
+        "Оливие вече я е посетил. (3)",
+        "Olivie veche ya e posetil.",
+        "Olivier l’a déjà visitée."
+      ],
+      [
+        "4",
+        "Каза, че му е харесала. (4)",
+        "Kaza, che mu e haresala.",
+        "Il a dit qu’elle lui a plu *(que à-lui a plu)*."
+      ],
+      [
+        "5",
+        "Не се съмнявам. (5)",
+        "Ne se samnyavam.",
+        "Je n’en doute pas *(Ne se doute)*."
+      ],
+      [
+        "6",
+        "Той е бил там с Марта, която е специалист по архитектура. (6)",
+        "Toy e bil tam s Marta, koyato e spetsialist po arhitektura.",
+        "Il y a été avec Marta qui est spécialiste en architecture."
+      ],
+      [
+        "7",
+        "Сигурно е научил много интересни неща от нея. (7)",
+        "Sigurno e nauchil mnogo interesni neshta ot neya.",
+        "Il a sûrement appris beaucoup de choses intéressantes d’elle."
+      ],
+      [
+        "8",
+        "Ако искаш, можем да я помолим да дойде с нас в неделя.",
+        "Ako iskash, mozhem da ya pomolim da doyde s nas v nedelya.",
+        "Si tu veux, on peut lui demander de venir avec nous dimanche."
+      ],
+      [
+        "9",
+        "Тя ще ти разкаже каквото знае за църквата. (8)",
+        "Tya shte ti razkazhe kakvoto znae za tsarkvata.",
+        "Elle te racontera tout ce qu’elle sait sur l’église *(pour église-la)*."
+      ],
+      [
+        "10",
+        "Да не я безпокоим сега. Тя е много заета: (9)",
+        "Da ne ya bezpokoim sega. Tya e mnogo zaeta:",
+        "Ne la dérangeons pas *(Que ne la dérangions)* en ce moment. Elle est très occupée,"
+      ],
+      [
+        "11",
+        "след пет дена има тежък изпит.",
+        "sled pet dena ima tezhak izpit.",
+        "dans *(après)* cinq jours, elle passe un examen difficile *(a lourd examen)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Le parfait associe съм au présent et un participe en -л accordé avec le sujet. Dans Ходил ли си, ли précède l’auxiliaire."
+      },
+      {
+        "number": 2,
+        "text": "Не précède l’auxiliaire dans не съм ходил. Чувал съм за signifie avoir entendu parler de."
+      },
+      {
+        "number": 3,
+        "text": "Посетил est le participe de посетя, visiter. La date de la visite reste indéterminée."
+      },
+      {
+        "number": 4,
+        "text": "Каза rapporte une parole entendue directement, е харесала présente l’information transmise."
+      },
+      {
+        "number": 5,
+        "text": "Съмнявам се signifie douter."
+      },
+      {
+        "number": 6,
+        "text": "Бил, била, било, били sont les formes du participe de съм. Специалист по signifie spécialiste en."
+      },
+      {
+        "number": 7,
+        "text": "Научил est le participe de науча, apprendre."
+      },
+      {
+        "number": 8,
+        "text": "Разказвам / разкажа signifie raconter. За peut signifier à propos de."
+      },
+      {
+        "number": 9,
+        "text": "Безпокоя signifie déranger, inquiéter."
+      },
+      {
+        "number": 10,
+        "text": "Réplique 11 : пет signifie cinq. La traduction imprimée indique dix par erreur."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Ходили ли сте в Боянската църква?",
+        "solution": "Êtes-vous allés à l’église de Boïana ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не, още не сме ходили.",
+        "solution": "Non, nous n’y sommes pas encore allés.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Марта е била много пъти там.",
+        "solution": "Marta y a été plusieurs fois.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Оливие посетил ли е църквата?",
+        "solution": "Est-ce qu’Olivier a visité l’église ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще го помоля да ми разкаже за нея.",
+        "solution": "Je vais lui demander de m’en parler.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Je suis allé plusieurs fois à Plovdiv.",
+        "prompt": "Аз съм ..... няколко пъти в Пловдив.",
+        "solution": "ходил",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Et toi, Marta, y es-tu allée ?",
+        "prompt": "А ти, Марта, ...... ли си там?",
+        "solution": "ходила",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Viens avec moi, depuis quand n’es-tu pas sorti de chez toi ?",
+        "prompt": "Ела с мене: откога не си ....... от къщи?",
+        "solution": "излизал",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Qu’as-tu appris sur l’église ?",
+        "prompt": "Какво .. ...... за църквата?",
+        "solution": "си научил",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tu me raconteras tout ce que tu sais.",
+        "prompt": "Ще ми разкажеш ....... знаеш.",
+        "solution": "каквото",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      263,
+      264,
+      265,
+      266,
+      267,
+      268
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-51",
+    "sourceLessonNumber": 51,
+    "level": "A1",
+    "title": "На кино или на театър? — Au cinéma ou au théâtre ?",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Борисе, казаха ми, че си се обаждал. (1)",
+        "Borise, kazaha mi, che si se obazhdal.",
+        "Boris, on m’a dit que tu avais *(as)* téléphoné."
+      ],
+      [
+        "2",
+        "Да, утре ходи ли ти се на театър?",
+        "Da, utre hodi li ti se na teatar?",
+        "Oui, est-ce que tu as envie d’aller *(va est-ce-que à-toi se)* au théâtre demain ?"
+      ],
+      [
+        "3",
+        "Да не си взел билети? (2)",
+        "Da ne si vzel bileti?",
+        "N’aurais-tu pas pris des billets, par hasard *(Que n’as pris billets)* ?"
+      ],
+      [
+        "4",
+        "Взех два билета за “Много шум за нищо” от Шекспир.",
+        "Vzeh dva bileta za “Mnogo shum za nishto” ot Shekspir.",
+        "J’ai pris deux billets pour « Beaucoup de bruit pour rien » de Shakespeare."
+      ],
+      [
+        "5",
+        "Хубава е пиесата, но вече съм я гледала няколко пъти. (3)",
+        "Hubava e piesata, no veche sam ya gledala nyakolko pati.",
+        "La pièce est belle mais je l’ai déjà vue *(ai regardée)* plusieurs *(quelques)* fois."
+      ],
+      [
+        "6",
+        "Предлагам ти да отидем на кино.",
+        "Predlagam ti da otidem na kino.",
+        "Je te propose *(Propose à-toi)* que nous allions au cinéma."
+      ],
+      [
+        "7",
+        "А, ти пък си купила билети за кино? (4)",
+        "A, ti pak si kupila bileti za kino?",
+        "Ah, toi *(toi, mais)* tu as acheté des billets de cinéma *(billets pour cinéma)* ?"
+      ],
+      [
+        "8",
+        "Да, два билета за един италиански филм.",
+        "Da, dva bileta za edin italianski film.",
+        "Oui, deux billets pour un film italien *(pour un italien film)*."
+      ],
+      [
+        "9",
+        "Значи имаме четири билета за същата вечер.",
+        "Znachi imame chetiri bileta za sashtata vecher.",
+        "Donc, nous avons quatre billets pour le même soir."
+      ],
+      [
+        "10",
+        "Какво ще правим?",
+        "Kakvo shte pravim?",
+        "Qu’allons-nous faire *(Quoi ferons)* ?"
+      ],
+      [
+        "11",
+        "Много просто! В седем часа започва пиесата.",
+        "Mnogo prosto! V sedem chasa zapochva piesata.",
+        "Très simple ! La pièce commence à sept heures *(À sept heures commence pièce-la)*."
+      ],
+      [
+        "12",
+        "Филма ще го гледаме от 11 ч. (5)",
+        "Filma shte go gledame ot 11 ch.",
+        "On verra le film *(Film-le le regarderons)* à partir de onze heures."
+      ],
+      [
+        "13",
+        "Можем и да продължим вечерта в един ресторант.",
+        "Mozhem i da prodalzhim vecherta v edin restorant.",
+        "On pourra aussi prolonger *(Pouvons et que continuons)* la soirée dans un restaurant."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Казаха est à l’aoriste. Си се обаждал rapporte au parfait un fait appris indirectement. L’imperfectif suggère des appels répétés."
+      },
+      {
+        "number": 2,
+        "text": "Да не си взел… ? exprime une hypothèse sous forme de question négative."
+      },
+      {
+        "number": 3,
+        "text": "Гледала съм est le parfait féminin de гледам. L’imperfectif marque la répétition."
+      },
+      {
+        "number": 4,
+        "text": "Си купила est le parfait féminin du perfectif купя, acheter."
+      },
+      {
+        "number": 5,
+        "text": "Dans Филма ще го гледаме, го reprend le complément placé en tête pour le mettre en relief."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Кой се е обаждал по телефона?",
+        "solution": "Qui a téléphoné ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Гледали ли сте вече тази пиеса?",
+        "solution": "Avez-vous déjà vu cette pièce ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Взел ли си билети за театър?",
+        "solution": "Est-ce que tu as pris des billets pour le théâtre ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да не си купил билети за кино?",
+        "solution": "Tu n’aurais pas acheté des billets de cinéma, par hasard ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Аз съм гледала вече този филм.",
+        "solution": "J’ai déjà vu ce film.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "C’est vous qui avez appelé ?",
+        "prompt": "Вие ли сте се ........ ?",
+        "solution": "обаждали",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce qu’il a pris des billets ?",
+        "prompt": "Той .... ли . билети?",
+        "solution": "взел – е",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Elle a téléphoné plusieurs fois à Marta.",
+        "prompt": "Тя се е ........ много пъти на Марта.",
+        "solution": "обаждала",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "As-tu déjà vu « Beaucoup de bruit pour rien » ?",
+        "prompt": "...... ли си вече “Много шум за нищо”?",
+        "solution": "Гледал",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai déjà vu cette pièce plusieurs fois.",
+        "prompt": "Вече ... ...... тази пиеса няколко пъти.",
+        "solution": "съм гледал",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      269,
+      270,
+      271,
+      272,
+      273,
+      274
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-52",
+    "sourceLessonNumber": 52,
+    "level": "A1",
+    "title": "Къде е ключът? — Où est la clef ?",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде си сложила ключа на колата? (1)",
+        "Kade si slozhila klyucha na kolata?",
+        "Où as-tu mis la clef de voiture *(clef-le de voiture-la)* ?"
+      ],
+      [
+        "2",
+        "Не мога да го намеря.",
+        "Ne moga da go namerya.",
+        "Je n’arrive pas à la trouver *(Ne peux que le trouve)*."
+      ],
+      [
+        "3",
+        "Попитай дъщеря ни. Тя последна го е взела. (2)",
+        "Popitay dashterya ni. Tya posledna go e vzela.",
+        "Demande à notre fille *(fille à-nous)*. C’est elle qui l’a prise la dernière *(Elle dernière l’a-pris)*."
+      ],
+      [
+        "4",
+        "Не знам къде го е сложила.",
+        "Ne znam kade go e slozhila.",
+        "Je ne sais pas où elle l’a posée *(Ne sais où le a-mis)*."
+      ],
+      [
+        "5",
+        "Ира, къде си сложила ключа на колата?",
+        "Ira, kade si slozhila klyucha na kolata?",
+        "Ira, où as-tu mis la clef de la voiture ?"
+      ],
+      [
+        "6",
+        "Бързам, вече съм закъсняла. (3)",
+        "Barzam, veche sam zakasnyala.",
+        "Je suis pressée *(Dépêche)*, je suis déjà en retard *(déjà ai-retardé)*."
+      ],
+      [
+        "7",
+        "Нали си има определено място.",
+        "Nali si ima opredeleno myasto.",
+        "Tu sais bien qu’elle a une place particulière *(N’est-ce-pas à-soi a défini endroit)*."
+      ],
+      [
+        "8",
+        "Вероятно съм го оставила там. (4)",
+        "Veroyatno sam go ostavila tam.",
+        "Je l’y ai sans doute laissée *(Sans-doute ai le laissé là-bas)*."
+      ],
+      [
+        "9",
+        "Момент... Извинявай, мамо, забравила съм го в чантата си. (5)",
+        "Moment... Izvinyavay, mamo, zabravila sam go v chantata si.",
+        "Un moment… Excuse-moi, maman, je l’ai oubliée dans mon sac *(oublié ai le dans sac-le à-soi)*."
+      ],
+      [
+        "10",
+        "Искаше да те оставя в центъра, но още не си се облякла. (6)",
+        "Iskashe da te ostavya v tsentara, no oshte ne si se oblyakla.",
+        "Tu voulais que je te laisse dans le centre, mais tu ne t’es pas encore habillée."
+      ],
+      [
+        "11",
+        "След три минути съм готова!",
+        "Sled tri minuti sam gotova!",
+        "Dans *(Après)* trois minutes, je suis prête !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Сложила си est le parfait féminin du perfectif сложа, poser, mettre."
+      },
+      {
+        "number": 2,
+        "text": "À la troisième personne du singulier, le pronom bref à l’accusatif précède е dans го е взела."
+      },
+      {
+        "number": 3,
+        "text": "Закъсняла съм signifie je suis en retard. Comparer закъснял, закъсняла, закъсняло, закъснели."
+      },
+      {
+        "number": 4,
+        "text": "Вероятно signifie probablement. Le parfait съм го оставила présente ici une supposition."
+      },
+      {
+        "number": 5,
+        "text": "Забравила съм го indique le résultat présent d’un oubli. Le pronom го suit съм."
+      },
+      {
+        "number": 6,
+        "text": "Облека, s’habiller à la forme réfléchie, donne облякъл, облякла, облякло, облекли au participe."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Къде си сложил ключа на колата?",
+        "solution": "Où as-tu mis la clef de la voiture ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Сложил съм го на определеното място.",
+        "solution": "Je l’ai posée à sa place.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не чух къде го е сложил.",
+        "solution": "Je n’ai pas entendu où il l’a posée.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Каза, че го е оставил там.",
+        "solution": "Il a dit qu’il l’a mise là-bas.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Може би го е забравил в офиса си.",
+        "solution": "Peut-être l’a-t-il oubliée dans son bureau.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Il est 9 h 10, Ana est déjà en retard pour son travail.",
+        "prompt": "Часът е девет . ..... : Ана вече е ......... за работа.",
+        "solution": "и десет – закъсняла",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Elle n’est pas encore là, peut-être a-t-elle oublié sa clef de voiture.",
+        "prompt": "Няма я още: може да е ......... ключа на колата.",
+        "solution": "забравила",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "C’est peut-être sa fille qui l’a prise.",
+        "prompt": "Може би дъщеря ѝ .. е ..... .",
+        "solution": "го – взела",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Elle l’a oubliée dans son sac.",
+        "prompt": "Тя го . ......... в чантата си.",
+        "solution": "е – забравила",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ils ne l’ont pas trouvée.",
+        "prompt": "Те не са .. ........ .",
+        "solution": "го намерили",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      273,
+      274,
+      275,
+      276,
+      277,
+      278
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
