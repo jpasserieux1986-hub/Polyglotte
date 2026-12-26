@@ -3181,7 +3181,7 @@ export const bulgarianSupplementaryLessons = [
       [
         "5",
         "Продължава ли спектакълът на площад „Александър Батенберг“? (5)",
-        "Prod alzhava li spektakalat na ploshtad Aleksandar Batenberg?",
+        "Prodalzhava li spektakalat na ploshtad Aleksandar Batenberg?",
         "Le spectacle place Alexandre Battenberg continue-t-il ?"
       ],
       [
@@ -3774,7 +3774,7 @@ export const bulgarianSupplementaryLessons = [
       [
         "10",
         "Момичетата са по-сериозни. (9)",
-        "Mom ichetata sa po-seriozni.",
+        "Momichetata sa po-seriozni.",
         "Les filles sont plus sérieuses !"
       ]
     ],
@@ -3869,7 +3869,7 @@ export const bulgarianSupplementaryLessons = [
       [
         "6",
         "След като закусиш, не излизаш ли поне за малко? (4)",
-        "Sled kato zakusish, ne izl izash li pone za malko?",
+        "Sled kato zakusish, ne izlizash li pone za malko?",
         "Après le petit déjeuner, ne sors-tu pas au moins un peu ?"
       ],
       [
@@ -3952,6 +3952,865 @@ export const bulgarianSupplementaryLessons = [
     ],
     "partial": true,
     "notesStatus": "résumées, à vérifier",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-26",
+    "sourceLessonNumber": 26,
+    "level": "A1",
+    "title": "Обмяна на валута (1) — Change (de devise)",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добър ден, госпожо, искам да обменя валута. (2)",
+        "Dobar den, gospozho, iskam da obmenya valuta.",
+        "Bonjour, Madame, je veux changer [des] devise[s]."
+      ],
+      [
+        "2",
+        "Вземате ли комисионна?",
+        "Vzemate li komisionna?",
+        "Vous prenez une commission ?"
+      ],
+      [
+        "3",
+        "Не, работим без комисионна. (3)",
+        "Ne, rabotim bez komisionna.",
+        "Non, nous travaillons sans commission."
+      ],
+      [
+        "4",
+        "Каква валута и колко пари искате да обмените? (4)",
+        "Kakva valuta i kolko pari iskate da obmenite?",
+        "Quelle devise et combien [d’]argent voulez-vous changer ?"
+      ],
+      [
+        "5",
+        "Ами... долари. Какъв е курсът на долара днес? (5)",
+        "Ami... dolari. Kakav e kursat na dolara dnes?",
+        "Eh bien... des dollars. Quel est le cours du *(au)* dollar, aujourd’hui ?"
+      ],
+      [
+        "6",
+        "Ето, вижте на таблото. (6)",
+        "Eto, vizhte na tabloto.",
+        "Tenez *(Voici)*, regardez sur le tableau."
+      ],
+      [
+        "7",
+        "Искам да обменя 100 долара, ако обичате.",
+        "Iskam da obmenya 100 dolara, ako obichate.",
+        "Je veux changer 100 dollars, s’il vous plaît *(si vous voulez bien)*."
+      ],
+      [
+        "8",
+        "Заповядайте. Ето Ви сумата. Можете да преброите. (6)",
+        "Zapovyadayte. Eto Vi sumata. Mozhete da prebroite.",
+        "Tenez. Voici [pour vous] les levs *(somme-la)*. Vous pouvez recompter."
+      ],
+      [
+        "9",
+        "Искате ли по-едри банкноти? Така устройва ли Ви? (8)",
+        "Iskate li po-edri banknoti? Taka ustroyva li Vi?",
+        "Voulez-vous [de] plus gros billets ? Ça vous arrange ?"
+      ],
+      [
+        "10",
+        "Да, напълно. Много сте любезна. Довиждане! (9)",
+        "Da, napalno. Mnogo ste lyubezna. Dovizhdane!",
+        "Oui, tout à fait *(entièrement)*. Vous êtes très aimable *(Très êtes aimable)*. Au revoir !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Валута désigne une devise et s’emploie rarement au pluriel."
+      },
+      {
+        "number": 2,
+        "text": "Госпожо est le vocatif de госпожа. Обменям / обменя signifie changer."
+      },
+      {
+        "number": 3,
+        "text": "Без signifie « sans » ou « moins » pour l’heure."
+      },
+      {
+        "number": 4,
+        "text": "Пари au sens d’argent est toujours au pluriel."
+      },
+      {
+        "number": 5,
+        "text": "Долари est le pluriel ordinaire, долара la forme après un nombre. Курсът désigne le cours."
+      },
+      {
+        "number": 6,
+        "text": "Ето signifie voici, voilà. Преброявам / преброя signifie compter ou recompter."
+      },
+      {
+        "number": 8,
+        "text": "Банкнота désigne un billet. Едър s’oppose à дребен. Устройва ме signifie « ça m’arrange »."
+      },
+      {
+        "number": 9,
+        "text": "Любезен, любезна, любезно signifie aimable, courtois."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "В София има много бюра за обмяна на валута.",
+        "solution": "Il y a beaucoup de bureaux de change à Sofia.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Какъв е курсът на долара днес?",
+        "solution": "Quel est le cours du dollar aujourd’hui ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Можете ли да ми дадете по-едри банкноти?",
+        "solution": "Vous pouvez me donner de plus gros billets ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Пребройте си парите!",
+        "solution": "Comptez votre argent !",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Без комисионна!",
+        "solution": "Sans commission !",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Je veux changer de l’argent.",
+        "prompt": "Искам да ... пари.",
+        "solution": "обменя",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Où y a-t-il un bureau de change ?",
+        "prompt": "Къде има бюро за ... на валута?",
+        "solution": "обмяна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ce bureau ne prend pas de commission.",
+        "prompt": "Това бюро работи ... ... .",
+        "solution": "без комисионна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quel est le cours de l’euro ?",
+        "prompt": "... е ... на еврото?",
+        "solution": "Какъв – курсът",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous avez de la monnaie ?",
+        "prompt": "Имате ли ... пари?",
+        "solution": "по-дребни",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-27",
+    "sourceLessonNumber": 27,
+    "level": "A1",
+    "title": "Една хубава рецепта — Une bonne recette",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Не ходиш ли на Витоша? (1)",
+        "Ne hodish li na Vitosha?",
+        "Tu ne vas pas au Vitocha ?"
+      ],
+      [
+        "2",
+        "Понякога ходя. Но обикновено всяка неделя се разхождам по булевард Витоша. (2)",
+        "Ponyakoga hodya. No obiknoveno vsyaka nedelya se razhozhdam po bulevard Vitosha.",
+        "J’y vais parfois *(Parfois vais)*. Mais habituellement, tous les dimanches, je me promène sur le boulevard Vitocha."
+      ],
+      [
+        "3",
+        "Срещам познати, приятели, колеги, с които разговарям. (3)",
+        "Sreshtam poznati, priyateli, kolegi, s koito razgovaryam.",
+        "Je rencontre des connaissances, des amis, des collègues avec qui je bavarde."
+      ],
+      [
+        "4",
+        "И не се връщаш до вечерта? (4)",
+        "I ne se vrashtash do vecherta?",
+        "Et tu ne rentres pas jusqu’au soir ?"
+      ],
+      [
+        "5",
+        "Не. Ако се върна, сигурно ще легна да спя, а не ми се иска. (5)",
+        "Ne. Ako se varna, sigurno shte legna da spya, a ne mi se iska.",
+        "Non. Si je rentre, je vais sûrement me coucher *(sûrement vais coucher)* pour dormir, ce que je ne veux pas *(or à-moi ne se veut)*."
+      ],
+      [
+        "6",
+        "Какво правиш тогава?",
+        "Kakvo pravish togava?",
+        "Qu’est-ce que tu fais, alors ?"
+      ],
+      [
+        "7",
+        "Преди да стигна НДК, влизам в парка. Там също има много хора. (6)",
+        "Predi da stigna NDK, vlizam v parka. Tam sashto ima mnogo hora.",
+        "Avant d’arriver *(Avant que j’arrive)* au Palais de la culture, j’entre dans le parc. Là aussi, il y a beaucoup de gens."
+      ],
+      [
+        "8",
+        "Приятно ми е да разговарям с деца, с възрастни. (7)",
+        "Priyatno mi e da razgovaryam s detsa, s vazrastni.",
+        "J’aime bien *(Agréable à-moi est que)* bavarder avec des enfants, des adultes."
+      ],
+      [
+        "9",
+        "Да, умееш да общуваш с всякакви хора. (8)",
+        "Da, umeesh da obshtuvash s vsyakakvi hora.",
+        "Oui, tu sais *(tu es capable de)* communiquer avec toutes sortes de gens."
+      ],
+      [
+        "10",
+        "Няма ли да ми дадеш своята рецепта? (9)",
+        "Nyama li da mi dadesh svoyata retsepta?",
+        "Tu ne vas pas me donner ta recette ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Витоша désigne ici la montagne."
+      },
+      {
+        "number": 2,
+        "text": "Обикновено, habituellement, vient de обикновен, habituel."
+      },
+      {
+        "number": 3,
+        "text": "Срещам / срещна signifie rencontrer. Колега est masculin. Който s’accorde avec son antécédent et la relative est précédée d’une virgule. Разговарям signifie bavarder."
+      },
+      {
+        "number": 4,
+        "text": "Dans вечерта, l’article défini porte l’accent car вечер est féminin et finit par une consonne."
+      },
+      {
+        "number": 5,
+        "text": "Лягам / легна signifie se coucher. Не ми се иска exprime l’absence d’envie."
+      },
+      {
+        "number": 6,
+        "text": "Преди да introduit une proposition de temps, généralement au perfectif. Стигам / стигна signifie atteindre."
+      },
+      {
+        "number": 7,
+        "text": "Възрастни désigne les adultes. Деца est le pluriel de дете."
+      },
+      {
+        "number": 8,
+        "text": "Умея да exprime un savoir-faire. Всякакъв signifie de toutes sortes."
+      },
+      {
+        "number": 9,
+        "text": "Дам est le perfectif de давам. Своята est le possessif réfléchi qui renvoie au sujet."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Понякога ходите ли на Витоша?",
+        "solution": "Est-ce que vous allez parfois au Vitocha ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Много ми е приятно като вляза в някоя галерия.",
+        "solution": "Il m’est très agréable d’entrer dans une galerie.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "В колко часа се връщате вечер?",
+        "solution": "À quelle heure rentrez-vous le soir ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Като се върнете, какво правите?",
+        "solution": "Quand vous rentrez, qu’est-ce que vous faites ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Срещате ли се с приятели?",
+        "solution": "Est-ce que vous rencontrez des amis ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Je me promène tous les dimanches.",
+        "prompt": "... неделя се разхождам.",
+        "solution": "Всяка",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Sur le boulevard Vitocha, je rencontre des amis.",
+        "prompt": "По булевард Витоша ... приятели.",
+        "solution": "срещам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quand me donneras-tu ta recette ?",
+        "prompt": "Кога ... ... ... своята рецепта?",
+        "solution": "ще ми дадеш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous savez parler aux enfants ?",
+        "prompt": "... ли да говорите с децата?",
+        "solution": "Умеете",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Veux-tu dormir ?",
+        "prompt": "Искаш ли да ... ?",
+        "solution": "спиш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-28",
+    "sourceLessonNumber": 28,
+    "level": "A1",
+    "title": "Преговор — Révision 4 · Една неделя — Un dimanche",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Как прекарваш в неделя?",
+        "Kak prekarvash v nedelya?",
+        "Comment passes-tu le dimanche ?"
+      ],
+      [
+        "2",
+        "Ставам късно. Мия се, а после влизам в кухнята и пия кафето си. (25) Закусвам с топли сандвичи с кашкавал. (22)",
+        "Stavam kasno. Miya se, a posle vlizam v kuhnyata i piya kafeto si. Zakusvam s topli sandvichi s kashkaval.",
+        "Je [me] lève tard. Je me lave *(Lave se)* et ensuite, j’entre dans la cuisine et je bois mon café *(café à-soi)*. Je déjeune *(Petit-déjeune)* avec des sandwiches chauds au fromage *(avec fromage)*."
+      ],
+      [
+        "3",
+        "После не излизаш ли поне за малко? (25)",
+        "Posle ne izlizash li pone za malko?",
+        "Ensuite, tu ne sors pas *(ne sors est-ce-que)* au moins un peu *(pour petit)* ?"
+      ],
+      [
+        "4",
+        "Да, разбира се. Разхождам се по бул. \"Витоша\" (25). Там има много ресторанти с богат избор. (22)",
+        "Da, razbira se. Razhozhdam se po bul. \"Vitosha\". Tam ima mnogo restoranti s bogat izbor.",
+        "Si *(Oui)*, bien sûr. Je me promène *(Promène se)* sur [le] boulevard Vitocha. Là, il y a beaucoup de restaurants avec un grand *(riche)* choix."
+      ],
+      [
+        "5",
+        "Какво обядваш обикновено?",
+        "Kakvo obyadvash obiknoveno?",
+        "Qu’est-ce que tu prends habituellement au déjeuner *(Quoi déjeunes habituellement)* ?"
+      ],
+      [
+        "6",
+        "Шопска салата и мусака. Пия една чаша вино. (23)",
+        "Shopska salata i musaka. Piya edna chasha vino.",
+        "[De la] salade chope et [de la] moussaka. Je bois un verre [de] vin."
+      ],
+      [
+        "7",
+        "Не излизаш ли с децата си?",
+        "Ne izlizash li s detsata si?",
+        "Tu ne sors pas avec tes enfants *(avec enfants à-soi)* ?"
+      ],
+      [
+        "8",
+        "Да, понякога. Но близнаците са на седем години (24) и с тях не е лесно! Десислава все чете нещо, но на брат ѝ само му се играе. (24)",
+        "Da, ponyakoga. No bliznatsite sa na sedem godini i s tyah ne e lesno! Desislava vse chete neshto, no na brat ѝ samo mu se igrae.",
+        "Si *(Oui)*, parfois. Mais les jumeaux ont sept ans *(sont à sept ans)* et ce n’est pas facile avec eux *(avec eux n’est facile)* ! Dessislava est toujours en train de lire *(toujours lit)* quelque chose mais son frère n’a envie que de jouer *(à frère à-elle seulement lui se joue)*."
+      ],
+      [
+        "9",
+        "Какво прави сега синът ти?",
+        "Kakvo pravi sega sinat ti?",
+        "Que fait ton fils, maintenant ?"
+      ],
+      [
+        "10",
+        "Следва математика. Той е студент в първи курс. (24)",
+        "Sledva matematika. Toy e student v parvi kurs.",
+        "Il fait des études *(suit)* [de] mathématiques. Il est étudiant en première année *(cours)*."
+      ],
+      [
+        "11",
+        "Не ходиш ли на Витоша? (27)",
+        "Ne hodish li na Vitosha?",
+        "Est-ce que tu ne vas pas *(Ne vas est-ce-que)* au Vitocha ?"
+      ],
+      [
+        "12",
+        "С жена ми предпочитаме да се разхождаме в парка на НДК. (27) Там има много хора: срещаме приятели и колеги. (27) Приятно ни е да разговаряме с деца, с възрастни.",
+        "S zhena mi predpochitame da se razhozhdame v parka na NDK. Tam ima mnogo hora: sreshtame priyateli i kolegi. Priyatno ni e da razgovaryame s detsa, s vazrastni.",
+        "Ma femme et moi *(Avec femme à-moi)*, nous préférons nous promener *(que se promenons)* au parc du Palais de la Culture. Là-bas, il y a beaucoup [de] gens. Nous rencontrons [des] amis et [des] collègues. Nous aimons bavarder *(Agréable est à-nous que bavardons)* avec [des] enfants, [des] adultes."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Le perfectif est fréquent pour un ordre ponctuel et une action future envisagée dans son ensemble. L’imperfectif exprime notamment la durée ou la répétition."
+      },
+      {
+        "number": 2,
+        "text": "Който, която, което, които s’accordent avec l’antécédent. Une virgule sépare la relative de la principale."
+      },
+      {
+        "number": 3,
+        "text": "Identité et qualité se distinguent dans кой / какъв, някой / някакъв, никой / никакъв et всеки / всякакъв."
+      },
+      {
+        "number": 4,
+        "text": "Les formes courtes ne commencent pas la phrase. Le datif précède l’accusatif dans Дай му я ! Après une préposition, on emploie la forme longue."
+      },
+      {
+        "number": 5,
+        "text": "По- forme le comparatif, най- le superlatif. Pour deux éléments, le bulgare emploie le comparatif."
+      },
+      {
+        "number": 6,
+        "text": "Avec un possessif court, les noms de parenté restent généralement sans article au singulier. Синът ми fait exception."
+      },
+      {
+        "number": 7,
+        "text": "Жена си renvoie à la femme du sujet, жена му à celle d’un tiers."
+      },
+      {
+        "number": 8,
+        "text": "Като peut introduire des actions simultanées ou successives selon l’aspect du verbe."
+      },
+      {
+        "number": 9,
+        "text": "Двадесет и едно vaut 21, сто vaut 100, хиляда vaut 1 000, един милион vaut un million."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-29",
+    "sourceLessonNumber": 29,
+    "level": "A1",
+    "title": "Банкя: при извора на здравето — Bankia : à la source de la santé",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "С какво пътувате до Банкя?",
+        "S kakvo patuvate do Bankya?",
+        "Comment *(Avec quoi)* allez-vous à Bankia ?"
+      ],
+      [
+        "2",
+        "С автобус. Можеш да използваш същата карта, както в София. (1)",
+        "S avtobus. Mozhesh da izpolzvash sashtata karta, kakto v Sofiya.",
+        "En autobus *(Avec autobus)*. Tu peux utiliser la même carte qu’à Sofia *(comme à Sofia)*."
+      ],
+      [
+        "3",
+        "Има ли друг транспорт? (2)",
+        "Ima li drug transport?",
+        "Est-ce qu’il y a un autre [moyen de] transport ?"
+      ],
+      [
+        "4",
+        "Можеш да отидеш с влак от Централната гара, но билетът е малко по-скъп. (3)",
+        "Mozhesh da otidesh s vlak ot Tsentralnata gara, no biletat e malko po-skap.",
+        "Tu peux [y] aller par le train *(avec train)* à partir de la gare centrale, mais le billet est un peu plus cher."
+      ],
+      [
+        "5",
+        "Искам да направя един лечебен курс в топлите минерални бани на Банкя. (4)",
+        "Iskam da napravya edin lecheben kurs v toplite mineralni bani na Bankya.",
+        "Je veux suivre une cure *(Veux que faire un cours thérapeutique)* aux bains minéraux chauds *(chauds minéraux bains)* de Bankia."
+      ],
+      [
+        "6",
+        "Само лекар може да каже колко бани са необходими за твоето заболяване. (5)",
+        "Samo lekar mozhe da kazhe kolko bani sa neobhodimi za tvoeto zabolyavane.",
+        "Seul *(Seulement)* [un] médecin peut dire combien de bains sont nécessaires pour ta maladie."
+      ],
+      [
+        "7",
+        "С минералната вода шега не бива. Иди на преглед. (6)",
+        "S mineralnata voda shega ne biva. Idi na pregled.",
+        "Avec l’eau minérale, il ne faut pas plaisanter *(plaisanterie ne convient pas)*. Va te faire ausculter *(Va à auscultation)*."
+      ],
+      [
+        "8",
+        "Да, зная. Вече бях на лекар. Той ми препоръчва 10 бани. (7)",
+        "Da, znaya. Veche byah na lekar. Toy mi preporachva 10 bani.",
+        "Oui, je sais. J’ai déjà été chez [un] médecin. Il me recommande 10 bains."
+      ],
+      [
+        "9",
+        "Като пристигнеш в Банкя, трябва да попиташ къде е топлата минерална вода. (8)",
+        "Kato pristignesh v Bankya, tryabva da popitash kade e toplata mineralna voda.",
+        "En arrivant *(Quand arrives)* à Bankia, tu dois demander où se trouve *(est)* l’eau chaude minérale."
+      ],
+      [
+        "10",
+        "Много е полезна за пиене. (9)",
+        "Mnogo e polezna za piene.",
+        "Elle est très *(Très est)* salutaire à boire."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Използвам signifie utiliser. Същата карта désigne la même carte."
+      },
+      {
+        "number": 2,
+        "text": "Друг, друга, друго, други signifie autre."
+      },
+      {
+        "number": 3,
+        "text": "Влак a pour pluriel влакове. Централен signifie central."
+      },
+      {
+        "number": 4,
+        "text": "Лечебен signifie thérapeutique. Лечебен курс désigne une cure."
+      },
+      {
+        "number": 5,
+        "text": "Необходим signifie indispensable, nécessaire."
+      },
+      {
+        "number": 6,
+        "text": "Бива signifie il convient. Иди et идете sont les impératifs irréguliers de отида."
+      },
+      {
+        "number": 7,
+        "text": "Препоръчвам / препоръчам signifie recommander."
+      },
+      {
+        "number": 8,
+        "text": "Пристигам / пристигна signifie arriver. Après като, on emploie ici le perfectif. Питам / попитам signifie demander."
+      },
+      {
+        "number": 9,
+        "text": "Полезен signifie utile, salutaire. За пиене signifie à boire."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "С какво ще пътувате до Банкя, с влак или с автобус?",
+        "solution": "Comment voyagerez-vous jusqu’à Bankia, par le train ou en autobus ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Колко бани са необходими за моето заболяване?",
+        "solution": "Combien de bains sont nécessaires pour ma maladie ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Бяхте ли на лекар?",
+        "solution": "Vous avez été chez un médecin ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, бях на преглед.",
+        "solution": "Oui, j’ai passé une visite médicale.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "В България има много минерални извори.",
+        "solution": "En Bulgarie, il y a beaucoup de sources minérales.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Avec quoi iras-tu jusqu’à Bankia ?",
+        "prompt": "С какво ... ... до Банкя?",
+        "solution": "ще пътуваш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Vous devez aller chez un médecin pour une visite [médicale].",
+        "prompt": "Трябва да отидете ... ... за ... .",
+        "solution": "на лекар – преглед",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quand tu arriveras à Bankia, demande où est la source minérale.",
+        "prompt": "Като ... в Банкя, попитай къде е минералният ... .",
+        "solution": "пристигнеш – извор",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "L’eau, à Bankia, est salutaire (utile à boire).",
+        "prompt": "Водата в Банкя е ... за здравето.",
+        "solution": "полезна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Le médecin me recommande quinze bains.",
+        "prompt": "Лекарят ми ... петнадесет бани.",
+        "solution": "препоръчва",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-30",
+    "sourceLessonNumber": 30,
+    "level": "A1",
+    "title": "Честит рожден ден! — Joyeux anniversaire !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Заповядайте, тук има една свободна маса.",
+        "Zapovyadayte, tuk ima edna svobodna masa.",
+        "Je vous en prie, ici il y a une table libre."
+      ],
+      [
+        "2",
+        "Да седнем. Вие сте мои гости. Аз черпя! (2)",
+        "Da sednem. Vie ste moi gosti. Az cherpya!",
+        "Asseyons-nous *(Qu’asseyons)*. Vous êtes mes invités. C’est moi qui offre à boire *(Je régale)* !"
+      ],
+      [
+        "3",
+        "Колко е приятно да се видим, да не се забравяме! (3)",
+        "Kolko e priyatno da se vidim, da ne se zabravyame!",
+        "Comme il est *(Combien est)* agréable de se voir, de ne pas s’oublier !"
+      ],
+      [
+        "4",
+        "Какво ще вземем за аперитив?",
+        "Kakvo shte vzemem za aperitiv?",
+        "Qu’allons-nous prendre pour [l’] apéritif ?"
+      ],
+      [
+        "5",
+        "Една малка гроздова и шопска салата. (4)",
+        "Edna malka grozdova i shopska salata.",
+        "Un petit verre de marc *(Un petit marc)* et une salade chope."
+      ],
+      [
+        "6",
+        "Аз ще пия една троянска ракия с кьопоолу.",
+        "Az shte piya edna troyanska rakiya s kyopoolu.",
+        "Moi, je boirai une eau-de-vie de prune de Troïan avec du caviar d’aubergine."
+      ],
+      [
+        "7",
+        "И по една сода за всички. (5)",
+        "I po edna soda za vsichki.",
+        "Et une eau gazeuse pour chacun *(chaque un soda pour tous)*."
+      ],
+      [
+        "8",
+        "Хайде да се чукнем. (6)",
+        "Hayde da se chuknem.",
+        "Allons, trinquons."
+      ],
+      [
+        "9",
+        "За какво?",
+        "Za kakvo?",
+        "En quel honneur *(Pour quoi)* ?"
+      ],
+      [
+        "10",
+        "Днес имам рожден ден.",
+        "Dnes imam rozhden den.",
+        "Aujourd’hui, c’est mon anniversaire *(ai jour de naissance)*."
+      ],
+      [
+        "11",
+        "Е, честит рожден ден! Да си жив и здрав още дълги години! (7)",
+        "E, chestit rozhden den! Da si zhiv i zdrav oshte dalgi godini!",
+        "Oh, joyeux anniversaire ! Longue vie et santé *(Que sois en vie et en bonne santé encore de longues années)* !"
+      ],
+      [
+        "12",
+        "И пак така да се събираме! Хайде наздраве! (8)",
+        "I pak taka da se sabirame! Hayde nazdrave!",
+        "Et souhaitons qu’on se réunisse encore comme ça *(Et encore comme ça que se rassemblons)* ! Allez, santé !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Приятел prend l’article -ят ou -я. Да седнем permet de formuler une invitation à la première personne du pluriel."
+      },
+      {
+        "number": 2,
+        "text": "Гост donne гости au pluriel. L’attribut après съм ne prend en principe pas l’article défini."
+      },
+      {
+        "number": 3,
+        "text": "Колко introduit une exclamation. Видя est perfectif pour une rencontre ponctuelle, забравям est imperfectif pour une action générale."
+      },
+      {
+        "number": 4,
+        "text": "Гроздова sous-entend ракия, eau-de-vie de raisin."
+      },
+      {
+        "number": 5,
+        "text": "По a un sens distributif, un pour chacun."
+      },
+      {
+        "number": 6,
+        "text": "Чукам / чукна signifie frapper. Avec се, le verbe signifie ici trinquer."
+      },
+      {
+        "number": 7,
+        "text": "Да си жив и здрав est un souhait de longue vie et de bonne santé."
+      },
+      {
+        "number": 8,
+        "text": "Събирам се / събера се signifie se réunir. L’imperfectif indique une action qui peut se répéter. Наздраве signifie à votre santé."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Искате ли да седнем на тази маса?",
+        "solution": "Voulez-vous que nous nous asseyions à cette table ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Днес имам рожден ден и вие ще бъдете мои гости.",
+        "solution": "Aujourd’hui, c’est mon anniversaire et c’est moi qui offre la tournée.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще пиете ли една ракия?",
+        "solution": "Est-ce que vous prendrez une eau-de-vie ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Да, една малка гроздова.",
+        "solution": "Oui, un petit verre de marc.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Хайде наздраве! Бъдете всички живи и здрави!",
+        "solution": "Allez, santé ! Longue vie et bonne santé à tous !",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Quand est-ce que tu as ton anniversaire ?",
+        "prompt": "Кога имаш ... ден?",
+        "solution": "рожден",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Voulez-vous une eau-de-vie de prune avec une salade ?",
+        "prompt": "Искате ли ... ракия със ... ?",
+        "solution": "сливова – салата",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Allons, trinquons à notre santé !",
+        "prompt": "... да се чукнем, ... !",
+        "solution": "Хайде – наздраве",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que tu prendras quelque chose pour l’apéritif ?",
+        "prompt": "... ... ли нещо за аперитив?",
+        "solution": "Ще вземеш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Joyeux anniversaire !",
+        "prompt": "... рожден ... !",
+        "solution": "Честит – ден",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      169,
+      170,
+      171,
+      172,
+      173,
+      174
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
     "pronunciationStatus": "translittération standard provisoire"
   }
 ];
