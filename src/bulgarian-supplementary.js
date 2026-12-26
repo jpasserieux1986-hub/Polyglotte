@@ -6212,5 +6212,904 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-41",
+    "sourceLessonNumber": 41,
+    "level": "A1",
+    "title": "На плажа — À la plage",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Как прекарахте ваканцията? (1)",
+        "Kak prekarahte vakantsiyata?",
+        "Comment se sont passées vos vacances ? *(Comment avez-passé vacances-la ?)*"
+      ],
+      [
+        "2",
+        "Чудесно. Бяхме на море. Времето беше хубаво.",
+        "Chudesno. Byahme na more. Vremeto beshe hubavo.",
+        "Formidablement. Nous étions à la mer. Il faisait *(Temps-le était)* beau."
+      ],
+      [
+        "3",
+        "Всеки ден ходехме на плажа.",
+        "Vseki den hodehme na plazha.",
+        "Tous les jours *(Chaque jour)*, nous allions à la plage."
+      ],
+      [
+        "4",
+        "Четяхме разни списания, плувахме, играехме на пясъка с децата. (2)",
+        "Chetyahme razni spisaniya, pluvahme, igraehme na pyasaka s detsata.",
+        "Nous lisions diverses revues, nous nagions, nous jouions sur le sable avec les enfants."
+      ],
+      [
+        "5",
+        "Много сме доволни. А ти? (3)",
+        "Mnogo sme dovolni. A ti?",
+        "Nous sommes très contents. Et toi ?"
+      ],
+      [
+        "6",
+        "Аз нямах отпуск през лятото.",
+        "Az nyamah otpusk prez lyatoto.",
+        "Moi, je n’ai pas eu de congés cet été *(pendant l’été)*."
+      ],
+      [
+        "7",
+        "Нали познаваш Еми, от нашата фирма? Тя беше болна и я замествах. (4)",
+        "Nali poznavash Emi, ot nashata firma? Tya beshe bolna i ya zamestvah.",
+        "Tu connais Émie, de notre entreprise, n’est-ce pas *(N’est-ce-pas connais Émie, de notre-la entreprise)* ? Elle était malade et je la remplaçais."
+      ],
+      [
+        "8",
+        "Работех за двама.",
+        "Raboteh za dvama.",
+        "Je travaillais pour deux."
+      ],
+      [
+        "9",
+        "Болна ли? Аз я виждах всеки ден на плажа.",
+        "Bolna li? Az ya vizhdah vseki den na plazha.",
+        "Malade ? Je la voyais tous les jours à la plage."
+      ],
+      [
+        "10",
+        "Четеше романи под чадъра и се разхождаше с приятеля си на плажа. (5)",
+        "Cheteshe romani pod chadara i se razhozhdashe s priyatelya si na plazha.",
+        "Elle lisait des romans sous le parasol et se promenait avec son ami sur la plage."
+      ],
+      [
+        "11",
+        "Плуваше, печеше се на слънце... (6)",
+        "Pluvashe, pecheshe se na slantse...",
+        "Elle nageait, bronzait *(se cuisait)* au soleil…"
+      ],
+      [
+        "12",
+        "Не може да бъде! (7)",
+        "Ne mozhe da bade!",
+        "Pas possible *(ne peut être)* !"
+      ],
+      [
+        "13",
+        "Така е. Следващото лято ти можеш да бъдеш болна!",
+        "Taka e. Sledvashtoto lyato ti mozhesh da badesh bolna!",
+        "C’est comme ça. L’été prochain *(Prochain-le été)*, c’est toi qui peux être malade *(tu peux que tu seras malade)* !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "прекарвам / прекарам, passer ses vacances. Прекарахте est un aoriste perfectif."
+      },
+      {
+        "number": 2,
+        "text": "Четяхме, плувахме et играехме sont à l’imparfait. Пясък signifie sable."
+      },
+      {
+        "number": 3,
+        "text": "Доволен, доволна, доволно, доволни signifie content."
+      },
+      {
+        "number": 4,
+        "text": "Познавам signifie connaître. Замествах est l’imparfait de замествам, remplacer."
+      },
+      {
+        "number": 5,
+        "text": "Чадър signifie parasol ou parapluie. Разхождам се signifie se promener."
+      },
+      {
+        "number": 6,
+        "text": "Пека се на слънце signifie bronzer au soleil."
+      },
+      {
+        "number": 7,
+        "text": "Не може да бъде ! exprime la surprise."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Прекарахме ваканцията много хубаво.",
+        "solution": "Nous avons passé de très bonnes vacances.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Морето беше топло.",
+        "solution": "La mer était chaude.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Плувахме всеки ден.",
+        "solution": "Nous nagions tous les jours.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ходех на плажа и се печах.",
+        "solution": "J’allais à la plage et je bronzais.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Времето беше лошо и само вчера ходих на плажа.",
+        "solution": "Il faisait mauvais et je ne suis allée à la plage qu’hier.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Émie n’était pas malade, elle allait tous les jours à la plage.",
+        "prompt": "Еми не .... болна: всеки ден ...... на плажа.",
+        "solution": "беше – ходеше",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Ma collègue était malade.",
+        "prompt": "Колежката ми беше ..... .",
+        "solution": "болна",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Je travaillais pour deux.",
+        "prompt": "Работех за ..... .",
+        "solution": "двама",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Cette année, je n’ai pas eu de congés.",
+        "prompt": "Тази година ..... ...... .",
+        "solution": "нямах отпуск",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quand il faisait beau, nous jouions sur le sable avec les enfants.",
+        "prompt": "Когато времето .... хубаво, ........ на пясъка с децата.",
+        "solution": "беше – играехме",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      225,
+      226,
+      227,
+      228,
+      229,
+      230
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-42",
+    "sourceLessonNumber": 42,
+    "level": "A1",
+    "title": "Преговор · Една трудна седмица — Révision · Une semaine difficile",
+    "isReview": true,
+    "dialogue": [
+      [
+        "1",
+        "Силви, защо не се обаждаш? (37)",
+        "Silvi, zashto ne se obazhdash?",
+        "Sylvie, pourquoi ne fais-tu pas signe ?"
+      ],
+      [
+        "2",
+        "Прекарах една трудна седмица.",
+        "Prekarah edna trudna sedmitsa.",
+        "J’ai passé une semaine difficile."
+      ],
+      [
+        "3",
+        "Защо?",
+        "Zashto?",
+        "Pourquoi ?"
+      ],
+      [
+        "4",
+        "В понеделник бях в София на конгрес.",
+        "V ponedelnik byah v Sofiya na kongres.",
+        "Lundi, j’étais à Sofia à un congrès."
+      ],
+      [
+        "5",
+        "Как мина конгресът? (38)",
+        "Kak mina kongresat?",
+        "Comment s’est passé le congrès ?"
+      ],
+      [
+        "6",
+        "Добре, но не без притеснение: когато отворих куфара си в хотела, нямаше никакви доклади вътре! Куфарът не беше мой. (38)",
+        "Dobre, no ne bez pritesnenie: kogato otvorih kufara si v hotela, nyamashe nikakvi dokladi vatre! Kufarat ne beshe moy.",
+        "Bien, mais non sans inquiétude. Lorsque j’ai ouvert ma valise *(valise-à-soi)* à l’hôtel, il n’y avait dedans aucune communication ! Ce n’était pas ma valise *(valise-la n’était pas mienne)*."
+      ],
+      [
+        "7",
+        "А твоят багаж намери ли се? (38)",
+        "A tvoyat bagazh nameri li se?",
+        "Et tes bagages, on les a trouvés *(Mais à-toi bagage s’est trouvé est-ce-que)* ?"
+      ],
+      [
+        "8",
+        "Да. Сменихме бързо куфарите. (38) После бях в Пловдив за три дни.",
+        "Da. Smenihme barzo kufarite. Posle byah v Plovdiv za tri dni.",
+        "Oui, on a vite échangé les valises. Ensuite, j’ai été à Plovdiv pour trois jours."
+      ],
+      [
+        "9",
+        "Влезе ли в етнографския музей? (36)",
+        "Vleze li v etnografskiya muzey?",
+        "Es-tu entrée dans le musée ethnographique ?"
+      ],
+      [
+        "10",
+        "Да. После обядвах в едно приятно ресторантче. (36)",
+        "Da. Posle obyadvah v edno priyatno restorantche.",
+        "Oui. Ensuite, j’ai déjeuné dans un petit restaurant agréable."
+      ],
+      [
+        "11",
+        "Значи, прекара една хубава седмица!",
+        "Znachi, prekara edna hubava sedmitsa!",
+        "Donc, tu as passé une bonne *(belle)* semaine !"
+      ],
+      [
+        "12",
+        "Да, но преди два дена се простудих и сега лежа вкъщи с бронхопневмония. Много съм болна. (37)",
+        "Da, no predi dva dena se prostudih i sega lezha vkashti s bronhopnevmoniya. Mnogo sam bolna.",
+        "Oui, mais il y a *(avant)* deux jours, j’ai attrapé froid *(se suis refroidie)* et maintenant, je reste couchée à la maison avec une bronchopneumonie. Je suis très malade."
+      ],
+      [
+        "13",
+        "А ти какво прави?",
+        "A ti kakvo pravi?",
+        "Et toi, qu’as-tu fait ?"
+      ],
+      [
+        "14",
+        "Аз дойдох в София за киномания. (40)",
+        "Az doydoh v Sofiya za kinomaniya.",
+        "Moi, je suis venue à Sofia pour « cinémanie »."
+      ],
+      [
+        "15",
+        "Цялата седмица ходех на кино и гледах по два-три филма на ден. (40)",
+        "Tsyalata sedmitsa hodeh na kino i gledah po dva-tri filma na den.",
+        "*(Pendant)* toute la semaine, je suis allée *(allais)* au cinéma et j’ai regardé *(regardais)* deux à trois films par jour."
+      ],
+      [
+        "16",
+        "Дано да се оправя бързо, за да отидем заедно на театър! (37)",
+        "Dano da se opravya barzo, za da otidem zaedno na teatar!",
+        "Pourvu que je me rétablisse vite, pour que nous allions ensemble au théâtre !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "L’aoriste se traduit souvent par un passé composé. Comparer четох, j’ai lu, et взех, j’ai pris."
+      },
+      {
+        "number": 2,
+        "text": "L’imparfait décrit notamment les habitudes. Comparer четях, je lisais, et ходех, j’allais."
+      },
+      {
+        "number": 3,
+        "text": "Pour compter des personnes au masculin, on emploie двама, трима, четирима…"
+      },
+      {
+        "number": 4,
+        "text": "Diminutifs neutres en -че, comme ресторантче, et féminins en -ичка ou -ка, comme сестричка et книжка."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-43",
+    "sourceLessonNumber": 43,
+    "level": "A1",
+    "title": "На пазара — Au marché",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Скъпи, какво предпочиташ: да отидеш на пазара или да чистиш къщата? (1)",
+        "Skapi, kakvo predpochitash: da otidesh na pazara ili da chistish kashtata?",
+        "Chéri, qu’est-ce que tu préfères, aller *(que ailles)* au marché ou faire le ménage *(que nettoies maison-la)* ?"
+      ],
+      [
+        "2",
+        "Добре, ще отида на пазара. Какво трябва да купя?",
+        "Dobre, shte otida na pazara. Kakvo tryabva da kupya?",
+        "Bon, j’irai au marché. Qu’est-ce que je dois acheter *(Que faut que achète)* ?"
+      ],
+      [
+        "3",
+        "Ами... сирене и кашкавал, по 500 грама... (2)",
+        "Ami... sirene i kashkaval, po 500 grama...",
+        "Eh bien… de la feta et du gouda, 500 grammes de chaque *(chacun 500 grammes)*…"
+      ],
+      [
+        "4",
+        "... шунка, хляб, масло.",
+        "... shunka, hlyab, maslo.",
+        "… du jambon, du pain et du beurre."
+      ],
+      [
+        "5",
+        "Децата много обичат плодове. Да взема ли?",
+        "Detsata mnogo obichat plodove. Da vzema li?",
+        "Les enfants aiment beaucoup les fruits. Dois-je en prendre *(Que prenne)* ?"
+      ],
+      [
+        "6",
+        "Да, разбира се; вземи например едно кило грозде, ябълки и круши, ако не са много твърди. (3)",
+        "Da, razbira se; vzemi naprimer edno kilo grozde, yabalki i krushi, ako ne sa mnogo tvardi.",
+        "Oui, bien sûr, prends par exemple un kilo de raisin, des pommes et des poires, si elles ne sont pas trop *(très)* dures."
+      ],
+      [
+        "7",
+        "Вземи кисело мляко, две-три кофички. (4)",
+        "Vzemi kiselo mlyako, dve-tri kofichki.",
+        "Prends du yaourt *(aigre lait)*, deux ou trois pots *(petits seaux)*."
+      ],
+      [
+        "8",
+        "Не забравяй и препарати за миене на пода и прозорците. (5)",
+        "Ne zabravyay i preparati za miene na poda i prozortsite.",
+        "N’oublie pas non plus *(N’oublie et)* des produits pour nettoyer le sol et les fenêtres *(lavage de sol-le et de fenêtres-les)*."
+      ],
+      [
+        "9",
+        "Добре, добре.",
+        "Dobre, dobre.",
+        "Oui, oui ! *(Bon, bon)*."
+      ],
+      [
+        "10",
+        "Имаш ли достатъчно пари? (6)",
+        "Imash li dostatachno pari?",
+        "Tu as assez d’argent ?"
+      ],
+      [
+        "11",
+        "Мисля, че да. Ще купя и цигари.",
+        "Mislya, che da. Shte kupya i tsigari.",
+        "Je pense que oui. Je vais acheter aussi *(Achèterai et)* des cigarettes."
+      ],
+      [
+        "12",
+        "Цигари? Но нали от миналата седмица не пушиш? (7)",
+        "Tsigari? No nali ot minalata sedmitsa ne pushish?",
+        "Des cigarettes ? Mais je croyais que tu ne fumais plus depuis la semaine dernière *(Mais n’est-ce-pas depuis passée-la semaine ne fumes)* ?"
+      ],
+      [
+        "13",
+        "Кой? Аз???",
+        "Koy? Az???",
+        "Qui, moi *(je)* ???"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Скъпи est le vocatif masculin de скъп, cher. Чистя signifie nettoyer."
+      },
+      {
+        "number": 2,
+        "text": "По a ici un sens distributif, « de chaque »."
+      },
+      {
+        "number": 3,
+        "text": "Едно кило грозде, un kilo de raisin, se construit sans préposition. Твърд signifie dur."
+      },
+      {
+        "number": 4,
+        "text": "Кисело мляко désigne le yaourt, прясно мляко le lait frais. Кофичка est le diminutif de кофа."
+      },
+      {
+        "number": 5,
+        "text": "Миене désigne le lavage. Под signifie sol, прозорец signifie fenêtre."
+      },
+      {
+        "number": 6,
+        "text": "Достатъчно signifie assez, suffisamment."
+      },
+      {
+        "number": 7,
+        "text": "Пуша signifie fumer."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Не обичам да чистя къщата.",
+        "solution": "Je n’aime pas faire le ménage.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Кой ще отиде на пазара днес?",
+        "solution": "Qui ira au marché aujourd’hui ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Нямаме вече плодове: ще купиш ли?",
+        "solution": "Nous n’avons plus de fruits, tu vas en acheter ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "От кога не пушите?",
+        "solution": "Depuis quand ne fumez-vous plus ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Той пуши много.",
+        "solution": "Il fume beaucoup.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Que dois-je acheter ?",
+        "prompt": "Какво трябва да .... ?",
+        "solution": "купя",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Des fruits, du pain et du jambon.",
+        "prompt": "....... хляб и шунка.",
+        "solution": "Плодове",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tu achèteras des cigarettes ?",
+        "prompt": "Ще купиш ли ...... ?",
+        "solution": "цигари",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Non, je ne fume pas.",
+        "prompt": "Не, не .... .",
+        "solution": "пуша",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Mais moi, j’en veux !",
+        "prompt": "Но аз ..... !",
+        "solution": "искам",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      237,
+      238,
+      239,
+      240
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-44",
+    "sourceLessonNumber": 44,
+    "level": "A1",
+    "title": "Безредие — Désordre",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Деца, какво е това?",
+        "Detsa, kakvo e tova?",
+        "Les enfants, qu’est-ce que c’est que ça ?"
+      ],
+      [
+        "2",
+        "Пола, чорапи, фланелка и панталони... И всичко това на пода! (1)",
+        "Pola, chorapi, flanelka i pantaloni... I vsichko tova na poda!",
+        "Une jupe, des chaussettes, un tee-shirt et un pantalon *(pantalons)*… Et tout ça par terre *(sur sol)* !"
+      ],
+      [
+        "3",
+        "Но това са дрехите на Юлия!",
+        "No tova sa drehite na Yuliya!",
+        "Mais ce sont les vêtements de Youlia !"
+      ],
+      [
+        "4",
+        "Не, това са дрехите на вас двамата!",
+        "Ne, tova sa drehite na vas dvamata!",
+        "Non, ce sont vos vêtements à tous les deux *(ce sont vêtements-les à vous deux-les)* !"
+      ],
+      [
+        "5",
+        "Виж черните панталони, нали са твои?",
+        "Vizh chernite pantaloni, nali sa tvoi?",
+        "Regarde le pantalon noir *(Vois noirs-les pantalons)*, il est bien à toi *(n’est-ce-pas sont tiens)* ?"
+      ],
+      [
+        "6",
+        "А синият пуловер, да не би да не е твой? (2)",
+        "A siniyat pulover, da ne bi da ne e tvoy?",
+        "Et le pull-over bleu *(bleu-le pull-over)*, ne me dis pas que ce n’est pas le tien *(que ne serait que n’est tien)* ?"
+      ],
+      [
+        "7",
+        "Но къде изчезна Юлия? (3)",
+        "No kade izchezna Yuliya?",
+        "Mais où est passée *(a-disparu)* Youlia ?"
+      ],
+      [
+        "8",
+        "Тя е в хола. Говори по телефона.",
+        "Tya e v hola. Govori po telefona.",
+        "Elle est dans le salon. Elle est *(Parle)* au téléphone."
+      ],
+      [
+        "9",
+        "Юли, ела веднага! (4)",
+        "Yuli, ela vednaga!",
+        "Youli ! Viens tout de suite !"
+      ],
+      [
+        "10",
+        "Идвам, мамо! (5)",
+        "Idvam, mamo!",
+        "J’arrive *(Viens)*, maman !"
+      ],
+      [
+        "11",
+        "Искам да си подредиш стаята! Довечера ще имаме гости. (6)",
+        "Iskam da si podredish stayata! Dovechera shte imame gosti.",
+        "Je veux que tu ranges ta chambre *(que à-soi ranges chambre-la)* ! Ce soir, nous aurons des invités !"
+      ],
+      [
+        "12",
+        "Кои гости?",
+        "Koi gosti?",
+        "Quels invités ?"
+      ],
+      [
+        "13",
+        "Петя и Румен.",
+        "Petya i Rumen.",
+        "Pétia et Roumène."
+      ],
+      [
+        "14",
+        "Но това са ваши гости! Няма да влязат в нашата стая!",
+        "No tova sa vashi gosti! Nyama da vlyazat v nashata staya!",
+        "Mais ce sont vos invités à vous ! Ils n’entreront pas *(Il-n’y-a-pas que entrent)* dans notre chambre !"
+      ],
+      [
+        "15",
+        "Защо тогава да я подреждам?",
+        "Zashto togava da ya podrezhdam?",
+        "Dans ce cas, pourquoi est-ce que je la rangerais *(Pourquoi alors que la range)* ?"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Панталони, pantalon, est presque toujours au pluriel."
+      },
+      {
+        "number": 2,
+        "text": "Син signifie bleu. Да не би да exprime une supposition interrogative."
+      },
+      {
+        "number": 3,
+        "text": "Изчезвам / изчезна signifie disparaître."
+      },
+      {
+        "number": 4,
+        "text": "Юли est le diminutif de Юлия."
+      },
+      {
+        "number": 5,
+        "text": "Мамо est le vocatif de мама."
+      },
+      {
+        "number": 6,
+        "text": "Подреждам / подредя signifie ranger, mettre en ordre."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Децата не обичат да си подреждат стаята.",
+        "solution": "Les enfants n’aiment pas ranger leur chambre.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Мамо, ще имаме ли гости довечера?",
+        "solution": "Maman, est-ce que nous aurons des invités ce soir ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Трябва да ти купя панталони.",
+        "solution": "Il faut que je t’achète un pantalon.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Синият пуловер твой ли е?",
+        "solution": "Est-ce que le pull-over bleu est à toi ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не, моят е черен.",
+        "solution": "Non, le mien est noir.",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Pourquoi ne ranges-tu pas ta chambre ?",
+        "prompt": "Защо не си ......... стаята?",
+        "solution": "подреждаш",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Tes vêtements sont par terre !",
+        "prompt": "Дрехите ти са .. .... !",
+        "solution": "на пода",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que les invités entreront dans notre chambre ?",
+        "prompt": "Гостите ще ...... ли в нашата стая?",
+        "solution": "влязат",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Qui viendra ce soir ?",
+        "prompt": "Кой ще дойде ........ ?",
+        "solution": "довечера",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Est-ce que le pantalon bleu est à toi ?",
+        "prompt": "Сините ......... твои ли са?",
+        "solution": "панталони",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      241,
+      242,
+      243,
+      244
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-45",
+    "sourceLessonNumber": 45,
+    "level": "A1",
+    "title": "При зъболекаря (1) — Chez le dentiste",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Добър ден, докторе.",
+        "Dobar den, doktore.",
+        "Bonjour, docteur."
+      ],
+      [
+        "2",
+        "Добър ден, Г-н Иванов. Седнете, моля.",
+        "Dobar den, G-n Ivanov. Sednete, molya.",
+        "Bonjour, M. Ivanov. Asseyez-vous, je vous en prie."
+      ],
+      [
+        "3",
+        "От какво се оплаквате? (2)",
+        "Ot kakvo se oplakvate?",
+        "Qu’est-ce qui ne va pas *(De quoi se plaignez)* ?"
+      ],
+      [
+        "4",
+        "Падна ми една пломба вчера. (3)",
+        "Padna mi edna plomba vchera.",
+        "Hier, j’ai un plombage qui est tombé *(Est-tombé à-moi un plombage hier)*."
+      ],
+      [
+        "5",
+        "Много ме боли зъбът. (4)",
+        "Mnogo me boli zabat.",
+        "J’ai très mal à la dent *(Beaucoup me fait-mal dent-la)*."
+      ],
+      [
+        "6",
+        "Кой зъб точно Ви боли?",
+        "Koy zab tochno Vi boli?",
+        "À quelle dent avez-vous mal exactement *(Quelle dent exactement vous fait-mal)* ?"
+      ],
+      [
+        "7",
+        "Горе, вляво.",
+        "Gore, vlyavo.",
+        "En haut, à gauche."
+      ],
+      [
+        "8",
+        "Сега ще видим... Отворете широко устата... Да... (5)",
+        "Sega shte vidim... Otvorete shiroko ustata... Da...",
+        "On va voir ça tout de suite *(Maintenant verrons)*… Ouvrez grand *(largement)* la bouche… C’est ça *(Oui)*…"
+      ],
+      [
+        "9",
+        "... Трябва първо да почистя зъба Ви.",
+        "... Tryabva parvo da pochistya zaba Vi.",
+        "… Je dois d’abord vous nettoyer la dent *(Il-faut premièrement que nettoie dent à-vous)*."
+      ],
+      [
+        "10",
+        "После ще сложа нова пломба.",
+        "Posle shte slozha nova plomba.",
+        "Ensuite, je vais mettre un nouveau plombage."
+      ],
+      [
+        "11",
+        "Ще Ви боли. Да Ви сложа ли упойка?",
+        "Shte Vi boli. Da Vi slozha li upoyka?",
+        "Vous aurez mal *(Fera vous mal)*. Dois-je vous faire *(Que vous mette)* une anesthésie ?"
+      ],
+      [
+        "12",
+        "Упойка? Не, няма смисъл. (6)",
+        "Upoyka? Ne, nyama smisal.",
+        "Une anesthésie ? Non, ce n’est pas la peine *(n’a sens)*."
+      ],
+      [
+        "13",
+        "Не ме боли вече. Довиждане! (7)",
+        "Ne me boli veche. Dovizhdane!",
+        "Je n’ai plus mal *(Ne me fait-mal déjà)*. Au revoir !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Зъболекар associe зъб, dent, et лекар, médecin. При зъболекаря signifie chez le dentiste."
+      },
+      {
+        "number": 2,
+        "text": "Оплаквам се от signifie se plaindre de."
+      },
+      {
+        "number": 3,
+        "text": "Падам / падна signifie tomber. Пломба est féminin."
+      },
+      {
+        "number": 4,
+        "text": "Боли ме, те, го signifie j’ai mal, tu as mal, il a mal."
+      },
+      {
+        "number": 5,
+        "text": "Широк signifie large, широко signifie largement."
+      },
+      {
+        "number": 6,
+        "text": "Няма смисъл signifie ce n’est pas la peine."
+      },
+      {
+        "number": 7,
+        "text": "Не… вече signifie ne… plus."
+      }
+    ],
+    "exercises": [
+      {
+        "prompt": "Много ме болят зъбите.",
+        "solution": "J’ai très mal aux dents.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще ходиш ли на зъболекар?",
+        "solution": "Est-ce que tu vas aller chez le dentiste ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Не обичам да ходя на зъболекар.",
+        "solution": "Je n’aime pas aller chez le dentiste.",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Боли ли Ви?",
+        "solution": "Avez-vous mal ?",
+        "direction": "bg-fr"
+      },
+      {
+        "prompt": "Ще ми сложите ли упойка?",
+        "solution": "Est-ce que vous allez me faire une anesthésie ?",
+        "direction": "bg-fr"
+      },
+      {
+        "translation": "Qu’est-ce qui lui fait mal ?",
+        "prompt": "Какво го .... ?",
+        "solution": "боли",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il a mal à la tête.",
+        "prompt": "Боли .. главата.",
+        "solution": "го",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "J’ai mal aux dents depuis deux jours.",
+        "prompt": "От два .... ме болят ...... .",
+        "solution": "дена – зъбите",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Il faut que j’aille chez le dentiste.",
+        "prompt": "...... да ходя .. зъболекар.",
+        "solution": "Трябва – на",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      },
+      {
+        "translation": "Quelle dent vous fait mal ?",
+        "prompt": "Кой зъб .. боли?",
+        "solution": "Ви",
+        "direction": "fr-bg",
+        "exerciseType": "mots"
+      }
+    ],
+    "sourcePrintedPages": [
+      245,
+      246,
+      247,
+      248
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
