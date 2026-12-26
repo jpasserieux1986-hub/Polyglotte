@@ -930,3 +930,23 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
  .compact-workspace .method-study-section>article>strong{margin-bottom:2px!important}
  .compact-workspace .method-study-section p,.compact-workspace .ka-study p{margin:2px 0}
 }
+
+/* Full-dialogue audio at the end of the resource row; scroll the title itself. */
+.lesson-resource-strip{gap:6px;min-height:32px}
+.lesson-resource-strip .lesson-resources{flex:1 1 0;min-width:0;width:auto;max-width:none;overflow-x:auto}
+.lesson-resource-strip > .full-dialogue-audio,.lesson-resource-strip > .full-audio-menu{flex:none;margin-inline-start:auto}
+.lesson-title-row{min-height:28px;position:relative}
+.lesson-title-slider{position:relative;flex:1 1 auto;width:100%;min-width:0}
+.lesson-title-row .lesson-title-scroll{display:flex;width:100%;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;white-space:nowrap;touch-action:pan-x pan-y;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;scroll-padding-inline:20px}
+.lesson-title-row .lesson-title-scroll > *{flex:none;white-space:nowrap}
+.title-swipe-cue{position:absolute;top:50%;transform:translateY(-50%);z-index:2;border:0;padding:0 2px;width:18px;height:24px;line-height:24px;font:700 19px/24px Arial,sans-serif;color:#286e69;background:#fff;cursor:pointer}
+.title-swipe-start{left:0;box-shadow:4px 0 7px #fff}
+.title-swipe-end{right:0;box-shadow:-4px 0 7px #fff}
+.title-swipe-cue:focus-visible{outline:2px solid #367d78;outline-offset:-2px}
+@media(max-width:760px){.lesson-resource-strip{min-height:29px;gap:4px}.lesson-title-row{min-height:25px;padding:2px 4px}}
+/* Reduce only the original-language column, preserving transliteration/French. */
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line{font-size:13px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(el),:lang(ru),:lang(ja),:lang(zh-CN),:lang(ka),:lang(hy),:lang(ps),:lang(ti),:lang(am),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th)){font-size:17px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg){font-size:11px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ar),:lang(he)){font-size:18px!important}
+.compact-workspace .method-study-section a[lang="am"],.compact-workspace .ka-study a[lang="ka"]{font-size:17px!important}
