@@ -5595,5 +5595,622 @@ export const bulgarianSupplementaryLessons = [
     "partial": true,
     "notesStatus": "résumées",
     "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-36",
+    "sourceLessonNumber": 36,
+    "level": "A1",
+    "title": "Из стария Пловдив (1) — Dans le vieux Plovdiv",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Къде ходи вчера? Много пъти звъних по телефона. (2)",
+        "Kade hodi vchera? Mnogo pati zvanih po telefona.",
+        "Où es-tu allée hier ? Je t’ai appelée plusieurs fois *(Plusieurs fois ai-sonné au téléphone)*."
+      ],
+      [
+        "2",
+        "Ходих в Пловдив с една приятелка. Останахме там цял ден.",
+        "Hodih v Plovdiv s edna priyatelka. Ostanahme tam tsyal den.",
+        "Je suis allée à Plovdiv avec une amie. Nous y sommes restées *(Sommes-restées là-bas)* toute [la] journée."
+      ],
+      [
+        "3",
+        "Като пристигнахме, взехме автобус от гарата и отидохме в центъра.",
+        "Kato pristignahme, vzehme avtobus ot garata i otidohme v tsentara.",
+        "En arrivant *(Quand sommes-arrivées)*, nous avons pris [l’]autobus à partir de la gare et nous sommes allées au centre[-ville]."
+      ],
+      [
+        "4",
+        "После вървяхме пеша до старата част на града. (3)",
+        "Posle varvyahme pesha do starata chast na grada.",
+        "Ensuite, nous avons marché jusqu’à la vieille ville *(jusqu’à vieille-la partie de ville-la)*."
+      ],
+      [
+        "5",
+        "Не влязохте ли в етнографския музей? (4)",
+        "Ne vlyazohte li v etnografskiya muzey?",
+        "Vous n’êtes pas entrées dans le musée ethnographique *(dans ethnographique-le musée)* ?"
+      ],
+      [
+        "6",
+        "Разбира се, че влязохме.",
+        "Razbira se, che vlyazohme.",
+        "Bien sûr que nous [y] sommes entrées."
+      ],
+      [
+        "7",
+        "Разгледахме старите дрехи, запознахме се с бита на българите. (5)",
+        "Razgledahme starite drehi, zapoznahme se s bita na balgarite.",
+        "Nous avons regardé les vêtements traditionnels *(vieux-les vêtements)*, nous avons fait connaissance avec le mode de vie des Bulgares."
+      ],
+      [
+        "8",
+        "Значи, музеят ви хареса. А къде обядвахте? (6)",
+        "Znachi, muzeyat vi haresa. A kade obyadvahte?",
+        "Donc *(Veut dire)*, le musée vous a plu. Et où avez-vous déjeuné ?"
+      ],
+      [
+        "9",
+        "В едно много приятно ресторантче. (7)",
+        "V edno mnogo priyatno restorantche.",
+        "Dans un petit restaurant très agréable."
+      ],
+      [
+        "10",
+        "Запознахме се с двама пловдивчани. (8)",
+        "Zapoznahme se s dvama plovdivchani.",
+        "Nous avons fait la connaissance de deux Plovdiviens."
+      ],
+      [
+        "11",
+        "Разходихме се из тесните улички на стария град, пихме кафе с тях. (9)",
+        "Razhodihme se iz tesnite ulichki na stariya grad, pihme kafe s tyah.",
+        "Nous nous sommes promenés dans les ruelles étroites de la vieille ville, nous avons bu un café avec eux."
+      ],
+      [
+        "12",
+        "Смяхме се, говорихме за различни неща, пяхме, изобщо беше много весело! (10)",
+        "Smyahme se, govorihme za razlichni neshta, pyahme, izobshto beshe mnogo veselo!",
+        "Nous avons ri, discuté de tas de choses *(pour différentes choses)*, chanté, bref *(en-général)*, c’était très joyeux !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Из exprime le parcours d’un lieu."
+      },
+      {
+        "number": 2,
+        "text": "Звъня по телефона signifie téléphoner. L’aoriste imperfectif traduit ici la répétition."
+      },
+      {
+        "number": 3,
+        "text": "Част est féminin, forme définie частта."
+      },
+      {
+        "number": 4,
+        "text": "Музей prend les articles -ят et -я."
+      },
+      {
+        "number": 5,
+        "text": "Бит désigne le mode de vie."
+      },
+      {
+        "number": 6,
+        "text": "Харесва ми signifie ça me plaît."
+      },
+      {
+        "number": 7,
+        "text": "Ресторантче est un diminutif neutre."
+      },
+      {
+        "number": 8,
+        "text": "Двама s’emploie pour deux personnes de sexe masculin."
+      },
+      {
+        "number": 9,
+        "text": "Тесен signifie étroit. Уличка est le diminutif de улица."
+      },
+      {
+        "number": 10,
+        "text": "Смея се signifie rire. Различен signifie différent."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-37",
+    "sourceLessonNumber": 37,
+    "level": "A1",
+    "title": "Една сериозна болест (1) — Une grave (sérieuse) maladie",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Здравей, Мила! Защо не се обаждаш?",
+        "Zdravey, Mila! Zashto ne se obazhdash?",
+        "Salut, Mila ! Pourquoi n’appelles-tu pas *(ne se fais-signe)* ?"
+      ],
+      [
+        "2",
+        "Беше хремава. Оправи ли се? (2)",
+        "Beshe hremava. Opravi li se?",
+        "Tu étais enrhumée. Tu t’es remise *(A-arrangé est-ce-que soi)* ?"
+      ],
+      [
+        "3",
+        "Бях зле! Вдигнах висока температура и накрая отидох на лекар. (3)",
+        "Byah zle! Vdignah visoka temperatura i nakraya otidoh na lekar.",
+        "J’étais mal ! J’ai eu une grosse fièvre *(Ai-levé haute température)* et finalement, je suis allée chez un médecin *(à médecin)*."
+      ],
+      [
+        "4",
+        "Като ме преслуша, той ме изпрати на рентген. (4)",
+        "Kato me preslusha, toy me izprati na rentgen.",
+        "Quand il m’a auscultée, il m’a envoyée faire une radio *(à radio)*."
+      ],
+      [
+        "5",
+        "Имах бронхопневмония. Бях много болна!",
+        "Imah bronhopnevmoniya. Byah mnogo bolna!",
+        "J’avais [une] bronchopneumonie. J’étais très malade !"
+      ],
+      [
+        "6",
+        "Ама това е нещо много сериозно. (5)",
+        "Ama tova e neshto mnogo seriozno.",
+        "Mais c’est quelque chose [de] très sérieux."
+      ],
+      [
+        "7",
+        "Дадоха ми две седмици отпуск по болест. (6)",
+        "Dadoha mi dve sedmitsi otpusk po bolest.",
+        "On m’a donné deux semaines de congé de maladie *(Ont-donné à-moi deux semaines repos pour maladie)*."
+      ],
+      [
+        "8",
+        "Не ти ли беше скучно? Аз не мога да стоя вкъщи цял ден. (7)",
+        "Ne ti li beshe skuchno? Az ne moga da stoya vkashti tsyal den.",
+        "Tu ne t’es pas ennuyée *(Ne à-toi est-ce-que était ennuyeux)* ? [Moi,] je ne peux pas rester toute la journée à la maison."
+      ],
+      [
+        "9",
+        "Не, напротив. Лежах три дена. (8)",
+        "Ne, naprotiv. Lezhah tri dena.",
+        "Non, au contraire. Je suis restée couchée *(Ai-été-couchée)* trois jours."
+      ],
+      [
+        "10",
+        "Можах да прочета доста книги, успях да преведа няколко глави от романа, за който ти говорих вече. (9)",
+        "Mozhah da procheta dosta knigi, uspyah da preveda nyakolko glavi ot romana, za koyto ti govorih veche.",
+        "J’ai pu *(de)* lire pas mal de *(assez)* livres, j’ai réussi à traduire quelques chapitres du roman dont je t’ai déjà parlé *(pour lequel à-toi ai-parlé déjà)*."
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Болест est féminin, forme définie болестта."
+      },
+      {
+        "number": 2,
+        "text": "Хремав signifie enrhumé. Оправям се signifie se remettre."
+      },
+      {
+        "number": 3,
+        "text": "Вдигам / вдигна signifie lever."
+      },
+      {
+        "number": 4,
+        "text": "Преслушвам signifie ausculter. Изпращам signifie envoyer."
+      },
+      {
+        "number": 7,
+        "text": "Скучно ми е exprime l’ennui par une tournure impersonnelle."
+      },
+      {
+        "number": 8,
+        "text": "Лежа signifie être couché."
+      },
+      {
+        "number": 9,
+        "text": "Прочета indique une lecture menée à son terme. Глава signifie tête ou chapitre."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      209,
+      210,
+      211,
+      212
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-38",
+    "sourceLessonNumber": 38,
+    "level": "A1",
+    "title": "Една неприятна случка! — Un incident désagréable !",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Василе, как мина конгресът? (1)",
+        "Vasile, kak mina kongresat?",
+        "Vassil, comment [s’]est passé le congrès ?"
+      ],
+      [
+        "2",
+        "Много добре, но не без притеснение.",
+        "Mnogo dobre, no ne bez pritesnenie.",
+        "Très bien, mais non sans inquiétude."
+      ],
+      [
+        "3",
+        "Какво ти се случи? (2)",
+        "Kakvo ti se sluchi?",
+        "Que t’est-il arrivé *(Quoi à-toi se est-passé)* ?"
+      ],
+      [
+        "4",
+        "Като пристигнах в София, веднага потърсих хотел със свободна стая. (3)",
+        "Kato pristignah v Sofiya, vednaga potarsih hotel sas svobodna staya.",
+        "En arrivant *(Quand suis-arrivé)* à Sofia, j’ai tout de suite cherché [un] hôtel avec [une] chambre [de] libre."
+      ],
+      [
+        "5",
+        "Намерих, взех ключа, качих се в стаята и пиколото ми донесе багажа. (4)",
+        "Namerih, vzeh klyucha, kachih se v stayata i pikoloto mi donese bagazha.",
+        "J’ai trouvé, j’ai pris la clef, je suis monté dans la chambre et le chasseur m’a apporté [mes] bagages *(bagage)*."
+      ],
+      [
+        "6",
+        "И после?",
+        "I posle?",
+        "Et ensuite ?"
+      ],
+      [
+        "7",
+        "Когато отворих куфара, какво открих вътре? (5)",
+        "Kogato otvorih kufara, kakvo otkrih vatre?",
+        "Lorsque j’ai ouvert la valise, qu’est-ce que j’ai découvert *(quoi ai-découvert)* dedans ?"
+      ],
+      [
+        "8",
+        "Блузи, дамски обувки, бельо. Никакъв доклад! (6)",
+        "Bluzi, damski obuvki, belyo. Nikakav doklad!",
+        "[Des] chemisiers, [des] chaussures pour dame, [des] sous-vêtements *(féminins chaussures, sous-vêtements)*. Pas trace de ma communication *(Aucun rapport)* !"
+      ],
+      [
+        "9",
+        "А твоят багаж намери ли се? (7)",
+        "A tvoyat bagazh nameri li se?",
+        "Et tes bagages, on les a trouvés *(Mais ton bagage trouvé est-ce-que s’est)* ?"
+      ],
+      [
+        "10",
+        "Да. След като съобщих на рецепцията за случката, (8)",
+        "Da. Sled kato saobshtih na retseptsiyata za sluchkata,",
+        "Oui. Après que j’ai informé la réception de l’incident,"
+      ],
+      [
+        "11",
+        "веднага ми се извиниха за грешката и смениха куфарите. (9)",
+        "vednaga mi se izviniha za greshkata i smeniha kufarite.",
+        "on m’a tout de suite présenté des excuses *(à-moi se-sont-excusés)* pour l’erreur et on a changé *(ont-changé)* les valises."
+      ],
+      [
+        "12",
+        "Но много се притесних! (10)",
+        "No mnogo se pritesnih!",
+        "Mais je me suis fait beaucoup de souci *(beaucoup me suis-inquiété)* !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Минавам signifie ici se passer."
+      },
+      {
+        "number": 2,
+        "text": "Случи ми се signifie il m’est arrivé."
+      },
+      {
+        "number": 3,
+        "text": "Потърся est le perfectif de търся."
+      },
+      {
+        "number": 4,
+        "text": "Ключ signifie clef, au pluriel ключове."
+      },
+      {
+        "number": 5,
+        "text": "Отварям / отворя signifie ouvrir."
+      },
+      {
+        "number": 6,
+        "text": "Дамски qualifie un article pour dame."
+      },
+      {
+        "number": 7,
+        "text": "La construction réfléchie peut traduire le français « on »."
+      },
+      {
+        "number": 8,
+        "text": "Съобщя signifie informer et случка désigne un incident."
+      },
+      {
+        "number": 9,
+        "text": "Извиня се signifie présenter ses excuses. Сменя signifie échanger."
+      },
+      {
+        "number": 10,
+        "text": "Притесня се signifie s’inquiéter."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      213,
+      214,
+      215,
+      216
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-39",
+    "sourceLessonNumber": 39,
+    "level": "A1",
+    "title": "В пощата — À la poste",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Пламене, искам да те помоля за една услуга. Ще дойдеш ли с мене в пощата? (1)",
+        "Plamene, iskam da te pomolya za edna usluga. Shte doydesh li s mene v poshtata?",
+        "Plamène, je veux *(de)* te demander un service. Est-ce que tu viendras avec moi à la poste ?"
+      ],
+      [
+        "2",
+        "Да, Оливие. Писма ли искаш да изпратиш?",
+        "Da, Olivie. Pisma li iskash da izpratish?",
+        "Oui, Olivier. Ce sont [des] lettres que tu veux envoyer *(Des-lettres est-ce-que veux que envoies)* ?"
+      ],
+      [
+        "3",
+        "Вчера трябваше да изпратя едно писмо за Франция: баба ми имаше рожден ден. (2)",
+        "Vchera tryabvashe da izpratya edno pismo za Frantsiya: baba mi imashe rozhden den.",
+        "Hier, je devais envoyer *(il-fallait que envoie)* une lettre en France. C’était l’anniversaire de ma grand-mère *(grand-mère à-moi avait anniversaire)*."
+      ],
+      [
+        "4",
+        "Мислех, че ще се справя сам, но имаше опашка. (3)",
+        "Misleh, che shte se spravya sam, no imashe opashka.",
+        "Je pensais que je me débrouillerais *(se débrouillerai)* seul, mais il y avait la queue."
+      ],
+      [
+        "5",
+        "Успя ли поне да купиш марка?",
+        "Uspya li pone da kupish marka?",
+        "Est-ce que tu as au moins réussi *(As-réussi est-ce-que au-moins)* à acheter [un] timbre ?"
+      ],
+      [
+        "6",
+        "Не. Жената на гишето бързаше. (4)",
+        "Ne. Zhenata na gisheto barzashe.",
+        "Non. La femme au guichet était pressée *(dépêchait)*."
+      ],
+      [
+        "7",
+        "Непрекъснато ме питаше за нещо, което не разбирах. (5)",
+        "Neprekasnato me pitashe za neshto, koeto ne razbirah.",
+        "Elle me demandait sans arrêt quelque chose que je ne comprenais pas."
+      ],
+      [
+        "8",
+        "Ела с мене. Но първо ми кажи, как искаш да го изпратиш:",
+        "Ela s mene. No parvo mi kazhi, kak iskash da go izpratish:",
+        "Viens avec moi. Mais d’abord, dis-moi comment tu veux l’envoyer *(me dis, comment veux que le envoies)*,"
+      ],
+      [
+        "9",
+        "обикновена поща, бърза поща, препоръчано...",
+        "obiknovena poshta, barza poshta, preporachano...",
+        "en ordinaire *(ordinaire poste)*, en express *(rapide poste)*, ou en recommandé *(recommandé)*..."
+      ],
+      [
+        "10",
+        "Искам да го изпратя препоръчано. Благодаря ти за помощта! (6)",
+        "Iskam da go izpratya preporachano. Blagodarya ti za pomoshtta!",
+        "Je veux l’envoyer *(Veux que le envoie)* [en] recommandé. Je te remercie pour [ton] aide !"
+      ],
+      [
+        "11",
+        "Следващия път ще мога да се справя сам!",
+        "Sledvashtiya pat shte moga da se spravya sam!",
+        "[La] prochaine fois, je pourrai me débrouiller [tout] seul !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Моля / помоля signifie prier, demander."
+      },
+      {
+        "number": 2,
+        "text": "Трябваше est l’imparfait de трябва. Баба ми ne prend pas d’article."
+      },
+      {
+        "number": 3,
+        "text": "Мислех est l’imparfait de мисля. Il exprime ici une pensée en cours dans le passé."
+      },
+      {
+        "number": 4,
+        "text": "Бързаше est l’imparfait de бързам."
+      },
+      {
+        "number": 5,
+        "text": "Питаше et разбирах sont des imparfaits."
+      },
+      {
+        "number": 6,
+        "text": "Помощ est féminin, forme définie помощта."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      217,
+      218,
+      219,
+      220,
+      221,
+      222
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
+  },
+  {
+    "id": "bg-manuel-40",
+    "sourceLessonNumber": 40,
+    "level": "A1",
+    "title": "Киномания (1) — Cinémanie",
+    "isReview": false,
+    "dialogue": [
+      [
+        "1",
+        "Ти откога си в София?",
+        "Ti otkoga si v Sofiya?",
+        "Depuis quand es-tu à Sofia ?"
+      ],
+      [
+        "2",
+        "Дойдох преди десет дена по повод на „Киномания“. (2)",
+        "Doydoh predi deset dena po povod na „Kinomaniya“.",
+        "Je suis venu il y a *(avant)* dix jours pour *(à propos de)* Cinémanie."
+      ],
+      [
+        "3",
+        "Това е събитие, което никога не пропускам. (3)",
+        "Tova e sabitie, koeto nikoga ne propuskam.",
+        "C’est un événement que je ne manque jamais *(que jamais ne manque)*."
+      ],
+      [
+        "4",
+        "Дават хубави предпремиерни филми от цял свят. (4)",
+        "Davat hubavi predpremierni filmi ot tsyal svyat.",
+        "On donne *(Donnent)* [de] beaux films du monde entier en avant-première *(beaux d’avant-première films de entier monde)*."
+      ],
+      [
+        "5",
+        "Успя ли да гледаш някои? (5)",
+        "Uspya li da gledash nyakoi?",
+        "Tu as réussi à [en] voir certains ?"
+      ],
+      [
+        "6",
+        "Някои ли? Всеки ден ходех в НДК и гледах по два филма! (6)",
+        "Nyakoi li? Vseki den hodeh v NDK i gledah po dva filma!",
+        "Certains ? J’allais chaque jour au Palais de la Culture et je voyais *(regardais)* (chaque fois) deux films,"
+      ],
+      [
+        "7",
+        "френски комедии, американски трилъри, италиански драми...",
+        "frenski komedii, amerikanski trilari, italianski drami...",
+        "[Des] comédies françaises, [des] thrillers américains, [des] drames italiens..."
+      ],
+      [
+        "8",
+        "Не ти ли омръзна? (7)",
+        "Ne ti li omrazna?",
+        "Tu n’en as pas eu assez *(Ne à-toi est-ce-que a-ennuyé)* ?"
+      ],
+      [
+        "9",
+        "Не! Смеех се, страхувах се, плачех с героите. (8)",
+        "Ne! Smeeh se, strahuvah se, placheh s geroite.",
+        "Non ! Je riais, j’avais peur, je pleurais avec les héros."
+      ],
+      [
+        "10",
+        "Забравях действителността! (9)",
+        "Zabravyah deystvitelnostta!",
+        "J’oubliais la réalité !"
+      ],
+      [
+        "11",
+        "Браво! Това се казва истинска „киномания“!",
+        "Bravo! Tova se kazva istinska „kinomaniya“!",
+        "Bravo ! C’est ce qu’on appelle de la vraie « cinémanie » !"
+      ]
+    ],
+    "sourceNotes": [
+      {
+        "number": 1,
+        "text": "Киномания désigne une manifestation cinématographique."
+      },
+      {
+        "number": 2,
+        "text": "По повод на signifie à l’occasion de."
+      },
+      {
+        "number": 3,
+        "text": "Пропускам signifie manquer."
+      },
+      {
+        "number": 4,
+        "text": "Предпремиерен signifie en avant-première."
+      },
+      {
+        "number": 5,
+        "text": "Гледам филм signifie voir un film."
+      },
+      {
+        "number": 6,
+        "text": "По два indique deux à chaque fois."
+      },
+      {
+        "number": 7,
+        "text": "Омръзна ми signifie j’en ai eu assez."
+      },
+      {
+        "number": 8,
+        "text": "Смеех се, страхувах се et плачех sont à l’imparfait."
+      },
+      {
+        "number": 9,
+        "text": "Действителност est féminin, forme définie действителността."
+      }
+    ],
+    "exercises": [],
+    "sourcePrintedPages": [
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "partial": true,
+    "notesStatus": "résumées",
+    "pronunciationStatus": "translittération standard provisoire"
   }
 ];
