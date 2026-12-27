@@ -192,7 +192,7 @@ for(const file of layers){
      assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
      assert(language!=='masri'||entry.hieroglyphic===true&&entry.textOnly===true,'Ancient Egyptian must remain separate and text-only');
      assert(language!=='uzbek'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?16:20)&&entry.id===(method===1?'uz-les-':'uz-m2-les-')+entry.sourceLessonNumber),'Invalid Uzbek method');
-     const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:language==='bulgarian'||language==='japanese'?53:1;
+     const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:language==='bulgarian'?53:language==='japanese'?52:1;
      const last=lastByMethod.get(method)??(start-1);
      assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
      assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
