@@ -448,6 +448,16 @@
           "wolof": 332
         }
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0055.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0055",
+      "scope": {
+        "newSourceMethods": "thai units 15–15; finnish units 13–13 (source dialogue, translations, notes, exercises).",
+        "workbookQuizAdditions": {
+          "pashto": 332
+        }
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
