@@ -221,9 +221,14 @@ const renderPrintedSourceMarkers = (value,item,onJump) => {
   return m&&known.has(m[1])?<SourceRefNumbers key={i} item={item} refs={[m[1]]} onJump={onJump}/>:<React.Fragment key={i}>{renderOriginalSourceText(part,item)}</React.Fragment>;
  });
 };
+function sourceImageUrl(crop){
+ if(!crop)return null;
+ if(/^\/private-source-images\/[a-f0-9]{64}\.(?:png|webp|jpg)$/.test(crop.url||''))return crop.url;
+ return ['image/png','image/webp','image/jpeg'].includes(crop.mimeType)&&/^[A-Za-z0-9+/=]+$/.test(crop.data||'')?'data:'+crop.mimeType+';base64,'+crop.data:null;
+}
 function AncientCrop({crop}){
- if(!crop||!['image/png','image/webp','image/jpeg'].includes(crop.mimeType)||!(/^[A-Za-z0-9+/=]+$/.test(crop.data||'')))return null;
- return <figure className="source-note-crop" style={{margin:'5px 0'}}><img loading="lazy" decoding="async" src={'data:'+crop.mimeType+';base64,'+crop.data} alt={crop.alt||'Signes du manuel'} style={{maxWidth:'100%',height:'auto',display:'block'}}/><figcaption className="muted" style={{fontSize:11}}>{crop.alt}{crop.printedPage?' · p. '+crop.printedPage:''}</figcaption></figure>;
+ const src=sourceImageUrl(crop);if(!src)return null;
+ return <figure className="source-note-crop" style={{margin:'5px 0'}}><img loading="lazy" decoding="async" src={src} alt={crop.alt||'Signes du manuel'} style={{maxWidth:'100%',height:'auto',display:'block'}}/><figcaption className="muted" style={{fontSize:11}}>{crop.alt}{crop.printedPage?' · p. '+crop.printedPage:''}</figcaption></figure>;
 }
 function SourceNoteCrops({item,number}){
  return <>{(item.sourceNoteCrops||[]).filter(c=>String(c.noteNumber)===String(number)).map((c,i)=><AncientCrop key={i} crop={c}/>)}</>;
@@ -239,14 +244,14 @@ function SourceGrammar({item,languageId,compact=true,onlyNotes=false}){
  return <div className={'grammar-list '+(compact?'compact-source-grammar':'')} aria-label="Notes grammaticales du dialogue">{compact&&<div className="source-grammar-heading"><h4>Grammaire — Notes du dialogue</h4><button type="button" onClick={()=>document.querySelector('.supplementary-workspace .dialogue-list')?.scrollIntoView({block:'start',behavior:'smooth'})}>↑ Dialogue</button></div>}{rows.map((g,i)=><article className="grammar-point" id={sourceNoteId(item,g.number??(item.newSourceMethod?'unnumbered-'+(i+1):i+1))} tabIndex={-1} key={i}><div className="grammar-index">{item.newSourceMethod&&g.number==null?'':String(g.number??i+1).padStart(2,'0')}</div><div>{g.title&&<h4>{frenchLabel(g.title)}</h4>}{g.example&&<div className="grammar-example" lang={googleLanguageCodes[languageId]||'und'}>{g.example}</div>}<p style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(g.text??g[2])}</p><SourceNoteCrops item={item} number={g.number??i+1}/></div></article>)}{item.sourceNoteCrops?.some(c=>String(c.noteNumber)==="0")&&!rows.some(g=>String(g.number)==="0")&&<section><h4>Document complémentaire du manuel</h4><SourceNoteCrops item={item} number={0}/></section>}<SourceAncientVocabulary item={item}/>{pronunciationNotes.length>0&&<section className="paper"><h4>Remarques de prononciation du manuel</h4>{pronunciationNotes.map((n,i)=><p key={i}>{renderFrenchItalics(typeof n==='string'?n:n.text)}</p>)}</section>}</div>
 }
 function SourceExerciseCrops({item}){
- const crops=(item.sourceExerciseCrops||[]).filter(c=>['image/png','image/webp','image/jpeg'].includes(c.mimeType)&&/^[A-Za-z0-9+/=]+$/.test(c.data||''));
- return crops.length?<section className="source-exercise-crops"><h4>Signes et modèles du manuel</h4>{crops.map((c,i)=><figure key={i} style={{margin:'6px 0'}}><img loading="lazy" decoding="async" src={'data:'+c.mimeType+';base64,'+c.data} alt={c.alt||'Modèle hiéroglyphique du manuel'} style={{maxWidth:'100%',height:'auto',display:'block'}}/><figcaption className="muted" style={{fontSize:11}}>{c.alt}{c.printedPage||c.page?' · p. '+(c.printedPage||c.page):''}</figcaption></figure>)}</section>:null;
+ const crops=(item.sourceExerciseCrops||[]).filter(c=>sourceImageUrl(c));
+ return crops.length?<section className="source-exercise-crops"><h4>Signes et modèles du manuel</h4>{crops.map((c,i)=><figure key={i} style={{margin:'6px 0'}}><img loading="lazy" decoding="async" src={sourceImageUrl(c)} alt={c.alt||'Modèle hiéroglyphique du manuel'} style={{maxWidth:'100%',height:'auto',display:'block'}}/><figcaption className="muted" style={{fontSize:11}}>{c.alt}{c.printedPage||c.page?' · p. '+(c.printedPage||c.page):''}</figcaption></figure>)}</section>:null;
 }
 function SourcePhrase({item,row,index,languageId,onJump}){
  const phrase=row[1],url=googleTranslateUrl(languageId,cleanAudioText(phrase,item)),jump=onJump||((number)=>jumpToSourceNote(item,number));
  if(item.hieroglyphic){
  const crop=item.sourceGlyphCrops?.find(c=>c.row===index);
- const sourceImage=crop&&['image/png','image/webp','image/jpeg'].includes(crop.mimeType)&&/^[A-Za-z0-9+/=]+$/.test(crop.data||'')?'data:'+crop.mimeType+';base64,'+crop.data:null;
+ const sourceImage=sourceImageUrl(crop);
  return <span className="original-line source-original" lang="egy" dir="ltr" style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere'}}>{sourceImage?<img loading="lazy" decoding="async" src={sourceImage} alt={crop.alt||('Hiéroglyphes du manuel, ligne '+(index+1))} style={{display:'block',maxWidth:'100%',height:'auto',margin:'2px 0',objectFit:'contain'}}/>:phrase}{item.sourceRefs?.[index]?.length>0&&<SourceRefNumbers item={item} refs={item.sourceRefs[index]} onJump={jump}/>}</span>;
  }
  if(item.textOnly||item.sourceTextOnlyRows?.includes(index))return <span className="original-line source-original" lang={googleLanguageCodes[languageId]||'und'} dir={isArabicScript(languageId)?'rtl':'ltr'}>{item.sourceInlineRefs?.[index]?.length?renderSourceRefs(phrase,item.sourceInlineRefs[index],item,jump):renderPrintedSourceMarkers(phrase,item,jump)}{!item.sourceInlineRefs?.[index]?.length&&item.sourceRefs?.[index]?.length>0&&<SourceRefNumbers item={item} refs={item.sourceRefs[index]} onJump={jump}/>}</span>;
@@ -386,7 +391,7 @@ function PrivateGuidePages({item}){
  const [index,setIndex]=useState(0),[zoom,setZoom]=useState(false);
  const current=pages[index];
  if(!current)return null;
- const img=['image/png','image/webp','image/jpeg'].includes(current.mimeType)&&/^[A-Za-z0-9+/=]+$/.test(current.data||'')?'data:'+current.mimeType+';base64,'+current.data:null;
+ const img=sourceImageUrl(current);
  const move=delta=>setIndex(i=>Math.max(0,Math.min(pages.length-1,i+delta)));
  return <section className="supplementary-workspace private-guide" aria-label="Guide de poche original" style={{minWidth:0}}>
   <nav className="tabs"><button className="active" type="button">Guide de poche</button></nav>
@@ -394,7 +399,7 @@ function PrivateGuidePages({item}){
    <p className="muted" style={{fontSize:12,margin:'2px 0'}}>Pages du document fourni, avec graphie, prononciation et français imprimés. Les renseignements pratiques reflètent l’édition de 2007.</p>
    <div style={{display:'flex',gap:6,alignItems:'center',flexWrap:'wrap',margin:'4px 0'}}>
     <button type="button" onClick={()=>move(-1)} disabled={index===0} aria-label="Page précédente">‹</button>
-    <label htmlFor="guide-page-select" style={{fontSize:12}}>Page</label><select id="guide-page-select" value={index} onChange={e=>setIndex(Number(e.target.value))} aria-label="Page du guide">{pages.map((p,i)=><option key={i} value={i}>{p.printedPage}</option>)}</select>
+    <details style={{position:"relative"}} className="guide-page-picker"><summary aria-label="Choisir la page du guide" style={{cursor:"pointer",fontSize:12}}>Page {current.printedPage} ▾</summary><div style={{position:"absolute",zIndex:5,background:"white",border:"1px solid #aebfbc",borderRadius:5,padding:5,width:160,maxHeight:240,overflowY:"auto",display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:3}}>{pages.map((p,i)=><button type="button" aria-label={"Aller à la page "+p.printedPage} aria-pressed={i===index} key={i} onClick={e=>{setIndex(i);e.currentTarget.closest("details").open=false}}>{p.printedPage}</button>)}</div></details>
     <button type="button" onClick={()=>move(1)} disabled={index===pages.length-1} aria-label="Page suivante">›</button>
     <button type="button" aria-pressed={zoom} onClick={()=>setZoom(z=>!z)}>{zoom?'Réduire':'Agrandir'}</button>
    </div>

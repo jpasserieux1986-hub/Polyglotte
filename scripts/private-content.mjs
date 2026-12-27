@@ -1,4 +1,4 @@
-import { readFile, writeFile, readdir } from 'node:fs/promises';
+import { readFile, writeFile, readdir, mkdir } from 'node:fs/promises';
 import { createDecipheriv, createHash } from 'node:crypto';
 import { gunzipSync } from 'node:zlib';
 import assert from 'node:assert/strict';
@@ -362,6 +362,29 @@ for(const item of exported.shonaSupplementaryLessons||[]){
  for(const e of extras){const k=JSON.stringify([e.prompt,e.solution??e.answer??'']);if(!keys.has(k)){ex.push(e);keys.add(k)}}
  item.exercises=ex;
 }
+// Keep authenticated source images out of the initial JS bundle. They are emitted
+// only inside the protected Vercel build, never as plaintext in the repository.
+const imageDir=new URL('../public/private-source-images/',here);
+await mkdir(imageDir,{recursive:true});
+let sourceImageCount=0,sourceImageBytes=0;
+for(const entries of Object.values(exported.newSourceMethods||{})){
+ for(const item of entries){
+  for(const field of ['sourceGlyphCrops','sourceNoteCrops','sourceExerciseCrops','sourceGuidePages']){
+   for(const crop of item[field]||[]){
+    if(!crop.data)continue;
+    const ext=({'image/png':'png','image/webp':'webp','image/jpeg':'jpg'})[crop.mimeType];
+    assert(ext&&/^[A-Za-z0-9+/=]+$/.test(crop.data),'Invalid authenticated image');
+    const bytes=Buffer.from(crop.data,'base64');
+    const hash=createHash('sha256').update(bytes).digest('hex');
+    const file=hash+'.'+ext;
+    await writeFile(new URL(file,imageDir),bytes);
+    crop.url='/private-source-images/'+file; delete crop.data;
+    sourceImageCount++; sourceImageBytes+=bytes.length;
+   }
+  }
+ }
+}
+console.log('Polyglotte: deferred '+sourceImageCount+' protected source images ('+sourceImageBytes+' bytes).');
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
