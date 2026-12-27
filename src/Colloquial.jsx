@@ -15,10 +15,10 @@ function Pairs({rows=[],headers,language,url,audio=true}) {
  const labels=headers||(n===3?[language.name,'Prononciation','Français']:[language.name,'Français']);
  return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%',minWidth:labels.length>=4?labels.length*105:undefined}}><thead><tr>{labels.map((h,i)=><th key={i} scope="col">{frenchLabel(h)}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{(Array.isArray(row)?row:[row]).map((cell,j)=><td key={j} style={sizes}>{j===0&&audio&&cell?<Audio text={cell} language={language} url={url}/>:<Text text={cell}/>}</td>)}</tr>)}</tbody></table></div>;
 }
-function Lines({rows=[],language,url}) {
+function Lines({rows=[],language,url,audio=true}) {
  return <div className="dialogue-list">{rows.map((row,i)=>{
  const [who,term,latin,fr]=row.length>=4?row:[row[0],row[1],'',row[2]];
- return <article className="dialogue-line dialogue-line-bilingual" key={i}><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={term} language={language} url={url}/>{latin&&language.id!=='catalan'&&<p className="transliteration" dir="ltr"><Text text={latin}/></p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}><Text text={fr}/></p></article>;
+ return <article className="dialogue-line dialogue-line-bilingual" key={i}><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column">{audio?<Audio text={term} language={language} url={url}/>:<span className="original-line" style={{whiteSpace:"pre-wrap",overflowWrap:"anywhere",color:"#253d50"}}><Text text={term}/></span>}{latin&&language.id!=='catalan'&&<p className="transliteration" dir="ltr"><Text text={latin}/></p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}><Text text={fr}/></p></article>;
  })}</div>;
 }
 function Passage({section,language,url}) {
@@ -26,10 +26,10 @@ function Passage({section,language,url}) {
  {section.title&&<h4 className="method-inline-title">{section.title}{section.frTitle&&section.frTitle!==section.title&&<span> · {section.frTitle}</span>}</h4>}
  {section.label&&!section.title&&<h4>{frenchLabel(section.label)}</h4>}
  {section.context&&<p style={sizes}><Text text={section.context}/></p>}{section.text&&<p style={sizes}><Text text={section.text}/></p>}
- <Lines rows={section.lines||[]} language={language} url={url}/>
+ <Lines rows={section.lines||[]} language={language} url={url} audio={section.audio!==false}/>
  {section.vocabulary?.length>0&&<><h4>Vocabulaire</h4><Pairs rows={section.vocabulary} language={language} url={url}/></>}
  {section.note&&<p className="muted" style={sizes}><Text text={section.note}/></p>}
- {section.rows?.length>0&&<Pairs rows={section.rows} headers={section.headers} language={language} url={url} audio={section.audio!==false}/>}
+ {section.rows?.length>0&&<Pairs rows={section.rows} headers={section.headers} language={language} url={url} audio={section.audio!==false&&section.tableAudio!==false}/>}
  {section.extra?.map((e,i)=><Passage key={i} section={e} language={language} url={url}/>)}
  </section>;
 }
@@ -37,13 +37,23 @@ function balticSectionKind(s) {
  const label=String(s.title||'').toLocaleLowerCase('fr');
  if(/^(dialogue|conversation)/.test(label))return 'dialogue';
  if(/^(vocabulaire|lexique)/.test(label))return 'vocabulary';
- if(/^(grammaire|en pratique|langue|prononciation)/.test(label))return 'grammar';
- if(/^(exercice|corrigé|révision)/.test(label))return 'exercise';
+ if(/^(grammaire|en pratique|mise en pratique|langue|prononciation)/.test(label))return 'grammar';
+ if(/exercice|^(corrigé|révision|questions)/.test(label))return 'exercise';
  if(/^(clin d[’']œil|culture|repères culturels)/.test(label))return 'culture';
  return 'reading';
 }
+function LatvianExercise({section,language,url,index}){
+ const separateAnswers=section.audio===false||/corrigé|proverbes/i.test(section.title||'');
+ const rows=section.rows||[];
+ return <section className="method-study-section" style={{marginTop:8}}>
+ <h4>{frenchLabel(section.title)}</h4>{section.text&&<p style={sizes}><Text text={section.text}/></p>}
+ <Lines rows={section.lines||[]} language={language} url={url} audio={section.audio!==false}/>
+ {rows.map((r,j)=><article className="exercise-card" key={j}><p style={sizes}><Text text={r[0]}/></p>{r.length>2&&r[1]&&<p className="transliteration"><Text text={r[1]}/></p>}{!separateAnswers&&r.length>2&&r[2]&&<p className="french-line"><Text text={r[2]}/></p>}<textarea aria-label={'Ma réponse '+(index+1)+'-'+(j+1)} placeholder="Votre réponse…" rows={2} style={{width:'100%',boxSizing:'border-box',fontSize:12}}/>{separateAnswers&&r.at(-1)&&r.length>1&&<details><summary>Voir la correction ou la traduction</summary><p className="answer-feedback correct" style={sizes}><Text text={r.at(-1)}/></p></details>}</article>)}
+ {!rows.length&&<textarea aria-label={'Ma réponse '+(index+1)} placeholder="Votre réponse…" rows={4} style={{width:'100%',boxSizing:'border-box',fontSize:12}}/>}
+ </section>;
+}
 function LatvianGroup({sections,tab,language,url}){
- return <>{sections.filter(s=>balticSectionKind(s)===tab).map((s,i)=>tab==='exercise'&&/^corrigé/i.test(s.title||'')?<details key={i} className="lesson-source-details"><summary>Afficher {s.title.toLocaleLowerCase('fr')}</summary><Passage section={s} language={language} url={url}/></details>:<React.Fragment key={i}><Passage section={{...s,audio:tab==='grammar'||tab==='exercise'?false:s.audio}} language={language} url={url}/>{tab==='exercise'&&<textarea aria-label={'Ma réponse '+(i+1)} placeholder="Votre réponse…" rows={4} style={{width:'100%',boxSizing:'border-box',fontSize:12}}/>}</React.Fragment>)}</>;
+ return <>{sections.filter(s=>balticSectionKind(s)===tab).map((s,i)=>tab==='exercise'?(/^corrigé/i.test(s.title||'')?<details key={i} className="lesson-source-details"><summary>Afficher {s.title.toLocaleLowerCase('fr')}</summary><Passage section={s} language={language} url={url}/></details>:<LatvianExercise key={i} section={s} language={language} url={url} index={i}/>):<Passage key={i} section={{...s,tableAudio:tab!=='grammar'}} language={language} url={url}/>)}</>;
 }
 export default function Colloquial({item,language,url}) {
  const fon=language.id==='fon';
