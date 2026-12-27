@@ -19,6 +19,7 @@ for(const [lang,prefix,k,n,starts,last,shared] of collections){
   list.push({id:prefix+'-les-'+num,sourceLessonNumber:num,level:['armenian','german'].includes(lang)?'A1':'A0',
     title:revision?'Révisions '+num/7:'Leçon '+num+(name?' · '+name:''),dialogue:[],scans,grammar:[],exercises:[],
     ...(lang==='georgian'?{
+      audioIntro:kaLessons[num][0].split('\n')[1]?.split('|')[0]||'',
       dialogue:kaLessons[num][0].split('\n').slice(2).map((row,i)=>{const [who,s,fr]=row.split('|');return [who,s,georgianSourceLatin[num]?.turns?.[i]||'',fr]}),
       vocabulary:kaLessons[num][1].split('\n').map(row=>row.replace(/^([^| ]+) (?!.*\|)/,'$1|').split('|').map(x=>x.trim()))
     }:{})})

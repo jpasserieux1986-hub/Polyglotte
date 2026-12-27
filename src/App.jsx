@@ -235,13 +235,16 @@ const googleLanguageCodes = {norwegian:'no',english:'en',spanish:'es',basque:'eu
  romanian:'ro', russian:'ru', swahili:'sw', tigrinya:'ti', turkish:'tr', wolof:'wo', xhosa:'xh', shona:'sn', zulu:'zu', hausa:'ha', farsi:'fa'
 };
 const isArabicScript = (id) => ['darija','masri','sudanese','hebrew','farsi','pashto'].includes(id);
+// A single paragraph reaches Google Translate's mobile listener as one text,
+ // rather than separate newline-delimited playback segments.
+const audioParagraph = (value) => String(value ?? '').replace(/\*([^*]+)\*/g, '$1').replace(/\s+/gu,' ').trim();
 const googleTranslateUrl = (languageId, phrase) =>
- 'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(String(phrase ?? '').replace(/\*([^*]+)\*/g, '$1'))+'&op=translate';
+ 'https://translate.google.com/?sl='+(googleLanguageCodes[languageId] || 'auto')+'&tl=fr&text='+encodeURIComponent(audioParagraph(phrase))+'&op=translate';
 
 function cleanAudioText(value,item){
  const known=new Set((item?.sourceNotes||[]).map(g=>String(g.number)));
  const text=String(value??'').replace(/\((\d+)\)/g,(m,n)=>known.has(n)?'':m).replace(item?.newSourceMethod?/[\[(]N\.?\s*\d+[\])]/gi:/$^/g,'');
- const cleaned=(item?.newSourceMethod?text.replace(/\*/g,''):text.replace(/\*([^*]+)\*/g,'$1')).trim();
+ const cleaned=audioParagraph(item?.newSourceMethod?text.replace(/\*/g,''):text);
  return item?.id?.startsWith('no-m1-les-')?cleaned.replace(/`/g,''):cleaned;
 }
 function dialogueAudioText(content,item){
@@ -249,12 +252,16 @@ function dialogueAudioText(content,item){
  if(item?.dialogueSection?.lines?.length)rows=item.dialogueSection.lines;
  else if(item?.dialogues?.length)rows=item.dialogues.flatMap(d=>d.lines||[]);
  else if(item?.readingSection?.lines?.length&&!rows?.length)rows=item.readingSection.lines;
+ if(item?.sourceSupplementaryReading&&item.readingGroups?.length)rows=item.readingGroups.flatMap(g=>g.lines||[]);
+ // These readings are displayed alongside the Amharic dialogues, not in another tab.
+ if(item?.id?.startsWith('am-les-')&&item.readings?.length)rows=[...(rows||[]),...item.readings.flatMap(r=>(r.lines||[]).map(row=>['',...row]))];
+ if(item?.audioIntro)rows=[['',item.audioIntro],...(rows||[])];
  if(item?.newSourceMethod&&item.sourceExtraDialogue?.length)rows=[...(rows||[]),...item.sourceExtraDialogue.map(r=>['',...r])];
- return (rows||[]).map(row=>cleanAudioText(Array.isArray(row)?row[1]:row.original,item)).filter(Boolean).join('\n');
+ return (rows||[]).map(row=>cleanAudioText(Array.isArray(row)?row[1]:row.original,item)).filter(Boolean).join(' ');
 }
 
 function splitDialogueAudio(text){
- const limits=s=>s.length<=4500&&encodeURIComponent(s).length<=12000;
+ const limits=s=>s.length<=4500&&encodeURIComponent(s).length<=8000;
  const parts=[];let current='';
  const flush=()=>{if(current){parts.push(current);current='';}};
  for(const line of text.match(/[^\n]*\n|[^\n]+$/g)||[]){

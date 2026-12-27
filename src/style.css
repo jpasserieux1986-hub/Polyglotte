@@ -946,11 +946,12 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 @media(max-width:760px){.lesson-resource-strip{min-height:29px;gap:4px}.lesson-title-row{min-height:25px;padding:2px 4px}}
 /* Reduce only the original-language column, preserving transliteration/French. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line{font-size:13px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ja),:lang(zh-CN),:lang(hy),:lang(ps),:lang(ti),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th)){font-size:17px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ps),:lang(ti),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th),:lang(ar)){font-size:17px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(hy),:lang(ja),:lang(zh-CN)){font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ru),:lang(ka),:lang(am)){font-size:16px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(el){font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg){font-size:10px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ar),:lang(he)){font-size:18px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(he){font-size:18px!important}
 .compact-workspace .method-study-section a[lang="am"],.compact-workspace .ka-study a[lang="ka"]{font-size:16px!important}
 
 /* Match the legacy long-form selectors so the requested type reduction wins consistently. */
