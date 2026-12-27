@@ -95,6 +95,7 @@ exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 exported.cultureNotes={};
 exported.newSourceMethods={};
+exported.workbookData={quizzes:{},verbs:{},darijaGrammar:[]};
 exported.greekVerbTable={sections:[]};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
 const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers','sourceAnchorReconstructedNumbers','sourcePronunciationStatus','sourceContext','sourceEditorialNote','sourceAdditionalReading','sourceGrammarRecap','sourceUnpairedCorrections','writingPractice','sourceMethodNotes','titleOriginal','pronunciationNotes']);
@@ -112,6 +113,28 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='workbookData'){
+   assert(op.exportName==='workbookData'&&op.data&&typeof op.data==='object','Invalid workbook data');
+   const d=op.data, target=exported.workbookData;
+   assert(!Object.keys(target.quizzes).length&&!Object.keys(target.verbs).length&&!target.darijaGrammar.length,'Unexpected workbook overwrite');
+   assert(d.quizzes&&d.verbs&&Array.isArray(d.darijaGrammar)&&d.darijaGrammar.length,'Invalid workbook sections');
+   for(const [language,rows] of Object.entries(d.quizzes)){
+    assert(language!=='darija'&&Array.isArray(rows)&&rows.length<=360&&new Set(rows.map(r=>r.id)).size===rows.length&&rows.every(r=>typeof r.id==='string'&&typeof r.french==='string'&&r.french.trim()&&typeof r.target==='string'&&r.target.trim()),'Invalid workbook quiz '+language);
+   }
+   for(const [language,rows] of Object.entries(d.verbs))assert(Array.isArray(rows)&&rows.every(r=>typeof r.id==='string'&&typeof r.verb==='string'&&(typeof r.target==='string'||typeof r.forms==='string')),'Invalid workbook verbs '+language);
+   exported.workbookData=d;
+   continue;
+  }
+  if(op.kind==='workbookQuizAdditions'){
+   assert(op.exportName==='workbookData'&&op.quizzes&&typeof op.quizzes==='object','Invalid workbook additions');
+   for(const [language,rows] of Object.entries(op.quizzes)){
+    const dest=exported.workbookData.quizzes[language];assert(Array.isArray(dest)&&Array.isArray(rows)&&dest.length+rows.length<=360&&language!=='darija','Invalid workbook quiz addition language');
+    const ids=new Set(dest.map(r=>r.id));
+    for(const r of rows){assert(typeof r.id==='string'&&!ids.has(r.id)&&typeof r.french==='string'&&r.french.trim()&&typeof r.target==='string'&&r.target.trim(),'Duplicate or invalid workbook addition');ids.add(r.id);dest.push(r);}
+    dest.sort((a,b)=>parseInt(a.id.replace('phr-',''),10)-parseInt(b.id.replace('phr-',''),10));
+   }
+   continue;
+  }
   if(op.kind==='greekVerbTable'){
    assert(op.exportName==='greekVerbTable'&&op.table&&Array.isArray(op.table.sections)&&op.table.sections.length>0,'Invalid Greek verb table');
    assert(exported.greekVerbTable.sections.length===0,'Greek verb table must not be overwritten');
@@ -125,7 +148,7 @@ for(const file of layers){
   if(op.kind==='newSourceMethodPatch'){
    assert(op.exportName==='newSourceMethods'&&typeof op.language==='string'&&Array.isArray(op.entries),'Invalid new source patch');
    const list=exported.newSourceMethods[op.language];assert(Array.isArray(list),'Unknown new source patch language');
-   const permitted=new Set(['sourceExtraDialogue','sourceExtraDialoguePronunciationSource','sourcePronunciationFragments','pronunciationSource','pronunciationStatus','dialogue','cultureNotes','sourceNotes','sourceRefs','sourceInlineRefs','sourceTitleRefs','exercises','sourceOtherExercises','sourceExerciseInstructions','sourcePages','partialNotes','sourceReviewRefs','sourceTitle','title','sourceStructures','sourceFootnotes']);
+   const permitted=new Set(['sourceExtraDialogue','sourceExtraDialoguePronunciationSource','sourcePronunciationFragments','pronunciationSource','pronunciationStatus','dialogue','cultureNotes','sourceNotes','sourceRefs','sourceInlineRefs','sourceTitleRefs','exercises','sourceOtherExercises','sourceExerciseInstructions','sourcePages','partialNotes','sourceReviewRefs','sourceTitle','title','sourceStructures','sourceFootnotes','situations','dialogueSection','sourceBook','sourceStatus','sourceAuditNotes']);
    for(const e of op.entries){const item=list.find(x=>x.id===e.id);assert(item&&e.fields&&Object.keys(e.fields).every(k=>permitted.has(k)),'Invalid new source patch fields');Object.assign(item,e.fields);}
    continue;
   }
