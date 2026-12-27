@@ -1021,12 +1021,19 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 /* Khmer letter clusters need a readable source size; French and romanization remain unchanged. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(km){font-family:"Noto Sans Khmer",Arial,sans-serif;font-size:17px!important;font-weight:400!important;line-height:1.55}
 
-/* Latest compact reading preference: original text only, on mobile and desktop. */
+/* Compact reading on every device: only the original dialogue text changes size.
+   Arabic-script languages are grouped, Hebrew remains 18, all other scripts 13.
+   French and transliteration stay at 12. */
 @layer polyglotte-reading-size {
- .app-shell[data-source-size="13"] .dialogue-line .original-line,
- .app-shell[data-source-size="13"] .basics-workspace .original-line,
- .app-shell[data-source-size="13"] .supplementary-table .original-line {
-  font-size:13px!important;
- }
+ .app-shell[data-source-size="13"] .original-line,
+ .app-shell[data-source-size="13"] .method-study-section a[lang]:not(:lang(fr)),
+ .app-shell[data-source-size="13"] .ka-study a[lang]:not(:lang(fr)) {font-size:13px!important}
+ .app-shell[data-source-size="17"] .original-line,
+ .app-shell[data-source-size="17"] .method-study-section a[lang]:not(:lang(fr)) {font-size:17px!important}
+ .app-shell[data-source-size="18"] .original-line,
+ .app-shell[data-source-size="18"] .method-study-section a[lang]:not(:lang(fr)) {font-size:18px!important}
+ .app-shell .dialogue-line .french-line,
+ .app-shell .dialogue-line .transliteration,
+ .app-shell .basics-workspace .french-line,
+ .app-shell .basics-workspace .transliteration {font-size:12px!important}
 }
-
