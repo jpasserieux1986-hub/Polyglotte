@@ -323,7 +323,8 @@ for(const file of layers){
    list.push(item);console.log('Polyglotte: layer '+layerNo+' inserted verified Turkish revision 7.');
   }else if(op.kind==='patch'){
    for(const entry of op.entries){
-    const matches=list.filter(x=>x.id===entry.id);
+    const sourceId=op.exportName==='bulgarianSupplementaryLessons'&&entry.id==='bg-les-34'&&entry.sourceLessonNumber===34?'bg-manuel-34':entry.id;
+    const matches=list.filter(x=>x.id===sourceId);
     assert.equal(matches.length,1,'Unknown lesson for private layer '+op.exportName+' '+entry.id);
     if(op.exportName==='dutchSupplementaryLessons'&&matches[0].sourceLessonNumber==null){assert(entry.id==='nl-les-'+entry.sourceLessonNumber&&entry.sourceLessonNumber>=1&&entry.sourceLessonNumber<=10,'Unexpected Dutch source number');matches[0].sourceLessonNumber=entry.sourceLessonNumber;}
     assert.equal(matches[0].sourceLessonNumber,entry.sourceLessonNumber);
