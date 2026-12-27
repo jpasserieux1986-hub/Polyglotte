@@ -58,42 +58,84 @@ const extra={
 const clean=s=>String(s??'').replace(/[\[\]*]/g,'').trim()
 const fold=s=>clean(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f\u0591-\u05bd\u05bf-\u05c7\u0640\u064b-\u065f\u0670]/g,'').replace(/ı/g,'i').replace(/œ/g,'oe').replace(/ς/g,'σ').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim()
 export function buildIndex(options,base,books,special){
- const seen=new Map()
+ const seen=new Map(),bookById=new Map(books.map(b=>[b.id,b]))
  for(const o of options){
-  const x=o.supplementary?books.find(b=>b.id===o.id):base?.[o.level]?.[o.lesson]
+  const x=o.supplementary?bookById.get(o.id):base?.[o.level]?.[o.lesson]
   if(!x)continue
-  function add(t,f,l='',kind='',example=false){
-   const term=clean(t),fr=clean(f),latin=clean(l)
+  const wholeTextOnly=Boolean(x.textOnly||x.hieroglyphic)
+  function add(t,f,l='',kind='',example=false,noAudio=false){
+   const term=clean(t),fr=clean(f),latin=clean(l);kind=String(kind??'')
    if(!term||!fr)return
    const id=JSON.stringify([term,fr,latin,example])
-   if(!seen.has(id))seen.set(id,{id,term,fr,latin,kind,example,src:[fold(term),fold(latin)],dest:fold(fr),refs:[]})
+   if(!seen.has(id))seen.set(id,{id,term,fr,latin,kind,example,noAudio:Boolean(wholeTextOnly||noAudio),src:[fold(term),fold(latin),...(kind.startsWith('Note grammaticale')?[fold(fr)]:[])],dest:fold(fr),refs:[]})
    const row=seen.get(id)
-   if(!row.refs.includes(o))row.refs.push(o)
+   row.noAudio=row.noAudio||wholeTextOnly||noAudio
+   if(!row.refs.some(ref=>ref.key===o.key))row.refs.push(o)
   }
-  if(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz|lt|et|lv|fon)-les-/.test(x.id||'')){
-   const collect=(section)=>{for(const r of section?.vocabulary||[]){if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');else add(r.term,r.meaning,r.latin,r.kind)}for(const extra of section?.extra||[])collect(extra)};
-   for(const section of [...(x.situations||[]),...(x.dialogues||[]),...(x.readings||[]),x.dialogueSection,x.readingSection,...(x.exerciseGroups||[]),...(x.chapterTabs||[])])collect(section);
+  function vocab(r,kind='Lexique'){
+   if(!r)return
+   if(Array.isArray(r)){
+    if(r.length===2)add(r[0],r[1],'',kind)
+    else if(r.length>=3&&x.id?.startsWith('wo-'))add(r[0],r[1],'',r[2]||kind)
+    else if(r.length>=3)add(r[0],r[2],r[1],r[3]||kind)
+   }else{
+    const native=r.term??r.native??r.original??r.word??r.transliteration
+    const french=r.meaning??r.fr??r.french??r.translation??r.definition
+    add(native,french,r.latin??(r.native?r.transliteration:'')??r.pronunciation??'',r.kind||kind,false,r.textOnly||r.noAudio)
+   }
   }
-  if(/^(uz|lv)-/.test(x.id||''))for(const section of x.chapterTabs||[])if(section.audio!==false&&(!x.id.startsWith('lv-')||/^(Vocabulaire|Lexique|Lecture)/i.test(section.title||'')))for(const r of section.rows||[])if(Array.isArray(r)&&r.length>=2)add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
-  for(const section of x.vocabularySections||[])for(const r of section.rows||[])if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
-  for(const w of x.vocabulary||[]){
-   if(!Array.isArray(w))add(w.term,w.meaning,w.latin,w.kind)
-   else if(x.id?.startsWith('wo-')||(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz|lt|et|lv|fon)-les-/.test(x.id||'')&&w.length===2))add(w[0],w[1],'',w[2])
-   else add(w[0],w[2],w[1],w[3])
+  function line(d,kind='Dialogue',noAudio=false,reading=false){
+   if(!d)return
+   if(Array.isArray(d)){
+    if(d.length>=4)add(d[1]||(wholeTextOnly?d[2]:''),d[3],d[1]?d[2]:'',kind,true,noAudio)
+    else if(d.length===2)add(d[0],d[1],'',kind,true,noAudio)
+    else if(d.length===3&&reading&&x.id?.startsWith('am-les-'))add(d[0],d[2],d[1],kind,true,noAudio)
+    else if(d.length===3)add(d[1],d[2],'',kind,true,noAudio)
+   }else add(d.original??d.native??d.term??d.text,d.fr??d.french??d.translation,d.latin??d.transliteration??d.pronunciation,kind,true,noAudio||d.textOnly)
   }
+  function collect(section,kind='Lecture',reading=false){
+   if(!section)return
+   for(const r of section.vocabulary||[])vocab(r)
+   for(const [i,d] of (section.lines||section.dialogue||[]).entries())line(d,kind,section.audio===false||section.textOnly||section.sourceTextOnlyRows?.includes(i),reading)
+   // Source tables with explicit bilingual headers are paired, not arbitrary notes.
+   const headers=section.headers||[]
+   if(section.rows&&(/^(Vocabulaire|Lexique|Lecture|Expressions)/i.test(section.title||'')||headers.some(h=>/fran[cç]ais|french/i.test(h)))){
+    const frIndex=headers.findIndex(h=>/fran[cç]ais|french/i.test(h))
+    const localIndex=headers.findIndex(h=>/^(fran[cç]ais|french|prononciation|translittération)$/i.test(h)===false)
+    for(const row of section.rows)if(Array.isArray(row)){
+     if(frIndex>=0&&localIndex>=0&&localIndex!==frIndex){const pronIndex=headers.findIndex(h=>/prononciation|translittération/i.test(h));add(row[localIndex],row[frIndex],pronIndex>=0?row[pronIndex]:'','Lexique',false,section.audio===false)}
+     else vocab(row)
+    }
+   }
+   for(const extra of section.extra||[])collect(extra,kind,reading)
+  }
+  // All available lexicons, including the introductory Basics and pocket guides.
+  for(const section of x.vocabularySections||[])for(const r of section.rows||[])vocab(r)
+  for(const w of x.vocabulary||[])vocab(w)
+  for(const w of x.sourceVocabulary||[])vocab(w,x.hieroglyphic?'Hiéroglyphes — lexique':'Lexique du manuel')
+  for(const section of [...(x.situations||[]),...(x.dialogues||[]),x.dialogueSection])collect(section,'Dialogue')
+  for(const section of [...(x.readings||[]),x.readingSection,...(x.readingGroups||[]),...(x.chapterTabs||[])])collect(section,'Lecture',true)
+  for(const section of x.exerciseGroups||[])collect(section,'Exercice')
+  for(const r of x.sourceReadings||[])add(r.original??r.text,r.french??r.translation,r.transliteration,'Lecture',true,r.textOnly)
+  for(const r of x.sourceExtraDialogue||[])if(Array.isArray(r)&&r.length>=3)add(r[0],r[2],r[1],'Dialogue complémentaire',true)
   if(o.supplementary){
    for(const [f,l,t] of special?.[o.id]||[])add(t,f,l)
    for(const pair of extra[o.id]?.split(';')||[])add(...pair.split('='))
   }
-  for(const [index,d] of (x.dialogue||[]).entries()){
-   if(x.textOnly||x.sourceTextOnlyRows?.includes(index))continue;
-   if(Array.isArray(d)){if(x.id?.startsWith('wo-'))add(d[1],d[2],'','Dialogue',true);else add(d[1],d[3]??d[2],d.length>3?d[2]:'','Dialogue',true)}
-   else add(d.original,d.fr,d.latin,'Dialogue',true)
-  }
+  for(const [index,d] of (x.dialogue||[]).entries())line(d,x.hieroglyphic?'Hiéroglyphes — contexte':'Dialogue',wholeTextOnly||x.sourceTextOnlyRows?.includes(index))
   for(const e of x.exercises||[]){
-   if(x.textOnly||e.textOnly)continue;
-   if(e.direction?.endsWith('-fr'))add(e.prompt,e.solution,'','Exercice',true)
-   if(e.direction?.startsWith('fr-')&&e.translation)add(e.solution,e.translation,'','Exercice',true)
+   if(e.sourceUnanswered||!e.solution)continue
+   const noAudio=wholeTextOnly||e.textOnly||x.sourceAudioLanguage==='jv'
+   const translation=/traduction|traduire/i.test(e.group||e.instruction||'')
+   if(e.direction?.endsWith('-fr')&&!/écriture|dictée|prononciation/i.test(e.group||''))add(e.prompt,e.solution,e.pronunciation??e.transliteration,'Exercice — traduction',true,noAudio)
+   else if(e.direction?.startsWith('fr-')&&translation)add(e.solution,e.prompt,e.pronunciation??e.transliteration,'Exercice — traduction',true,noAudio)
+   else if(!e.direction&&x.generatedCourse&&translation)add(e.solution,e.prompt,'','Exercice — traduction',true,noAudio)
+   else if(e.translation&&e.prompt)add(e.prompt,e.translation,e.pronunciation??e.transliteration,'Exercice — contexte (texte à trous)',true,true)
+  }
+  // Grammar examples are a context lookup, not falsely advertised as word-for-word dictionary definitions.
+  for(const g of x.sourceNotes||[]){
+   if(g.text)add(g.example||g.title||'Note grammaticale',g.text,'','Note grammaticale — contexte',true,true)
+   for(const v of g.vocabulary||[])vocab(v)
   }
  }
  return [...seen.values()]
@@ -104,7 +146,7 @@ export function lookup(index,q,mode){
  return index.map(row=>{
   const a=mode==='fr'?9:Math.min(...row.src.map(rank)),b=mode==='local'?9:rank(row.dest)
   return {row,score:Math.min(a,b),reverse:b<a}
- }).filter(r=>r.score<9).sort((a,b)=>a.score-b.score||Number(a.row.example)-Number(b.row.example)||a.row.term.localeCompare(b.row.term))
+ }).filter(r=>r.score<9).sort((a,b)=>a.score-b.score||Number(a.row.example)-Number(b.row.example)||Number(a.row.kind.startsWith('Note grammaticale'))-Number(b.row.kind.startsWith('Note grammaticale'))||a.row.term.localeCompare(b.row.term))
 }
 function cultureFor(language,lesson){return cultureNotes[language]?.[String(lesson)]||[]}
 function Note({data,lesson}){
@@ -129,16 +171,17 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  <input autoFocus type="search" dir="auto" aria-label="Rechercher dans le dictionnaire" placeholder="Mot, expression ou translittération…" value={q} onChange={e=>{setQ(e.target.value);setLimit(25)}}/>
  <div className="pg-modes">{[['both','Les deux sens'],['local',language.name+' → Français'],['fr','Français → '+language.name]].map(([id,label])=><button key={id} aria-pressed={mode===id} onClick={()=>{setMode(id);setLimit(25)}}>{label}</button>)}</div>
  <p className="muted" role="status">{q?results.length+' résultat(s)':count?count+' mots et expressions · '+(index.length-count)+' exemples':index.length+' phrases et exemples (lexique à compléter)'}</p>
- {books.some(b=>b.scans||b.reviewPages)&&<small>Les pages en image sont partiellement indexées.</small>}
+ {books.some(b=>b.scans||b.reviewPages||b.sourceGuidePages)&&<small>Les pages uniquement scannées restent à consulter dans les leçons ; les entrées transcrites sont indexées. Les phrases servent de contexte, sans inventer de traduction mot à mot.</small>}
  {!results.length&&<p>Essaie une forme plus courte ou les deux sens de recherche.</p>}
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
- const local=<div>{language.id==='darija'&&r.refs.every(o=>o.id?.startsWith('darija-pocket-'))&&!/\p{Script=Arabic}/u.test(r.term)?<span dir="ltr">{r.term}</span>:<a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>}{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian','english','spanish','catalan'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
- const french=<div>{r.fr}</div>
- return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
+ const local=<div className="pg-native">{r.noAudio||(language.id==='darija'&&r.refs.every(o=>o.id?.startsWith('darija-pocket-'))&&!/\p{Script=Arabic}/u.test(r.term))?<span dir="auto">{r.term}</span>:<a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>}{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian','english','spanish','catalan'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
+ const french=<div className="pg-french">{r.fr}</div>
+ return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs"><small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}{r.noAudio?' · Texte seul':''}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
 }
+
 
 
 

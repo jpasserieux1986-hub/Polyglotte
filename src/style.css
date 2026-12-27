@@ -1037,3 +1037,10 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
  .app-shell .basics-workspace .french-line,
  .app-shell .basics-workspace .transliteration {font-size:12px!important}
 }
+
+@layer polyglotte-reading-size {
+ .app-shell[data-source-size="13"] .pg-native {font-size:13px!important}
+ .app-shell[data-source-size="17"] .pg-native {font-size:17px!important}
+ .app-shell[data-source-size="18"] .pg-native {font-size:18px!important}
+ .app-shell .pg-french,.app-shell .pg-native small{font-size:12px!important}
+}
