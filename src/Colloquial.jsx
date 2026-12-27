@@ -1,0 +1,64 @@
+import React,{useState} from 'react';
+import {frenchLabel} from './french-labels.js';
+import {CulturePanel} from './Reference.jsx';
+
+const sizes={fontSize:12,lineHeight:1.45,verticalAlign:'top',whiteSpace:'pre-wrap',overflowWrap:'anywhere'};
+const clean=s=>String(s??'').replace(/\*\*/g,'').trim();
+const Text=({text})=>String(text??'').split(/(\*\*[^*]+\*\*|\*[^*]+\*|\(litt\.[^)]*\))/g).map((part,i)=>part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part.startsWith('*')?<em key={i}>{part.slice(1,-1)}</em>:part.startsWith('(litt.')?<em key={i}>{part}</em>:part);
+function Audio({text,language,url}) {
+ const native=language.id==='korean'?'ko':'id';
+ return <a className="original-line" lang={native} href={url(language.id,clean(text))} target="_blank" rel="noreferrer" aria-label="Écouter sur Google Traduction" style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere',color:'#253d50',background:'transparent',boxShadow:'none',textDecoration:'none'}}><Text text={text}/> <small className="audio-link" aria-hidden="true">▶</small></a>;
+}
+function Pairs({rows=[],headers,language,url,audio=true}) {
+ if(!rows.length)return null;
+ const n=Math.max(...rows.map(r=>Array.isArray(r)?r.length:0));
+ const labels=headers||(n===3?[language.name,'Prononciation','Français']:[language.name,'Français']);
+ return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%',minWidth:labels.length>=4?labels.length*105:undefined}}><thead><tr>{labels.map((h,i)=><th key={i} scope="col">{frenchLabel(h)}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{(Array.isArray(row)?row:[row]).map((cell,j)=><td key={j} style={sizes}>{j===0&&audio&&cell?<Audio text={cell} language={language} url={url}/>:<Text text={cell}/>}</td>)}</tr>)}</tbody></table></div>;
+}
+function Lines({rows=[],language,url}) {
+ return <div className="dialogue-list">{rows.map((row,i)=>{
+ const [who,term,latin,fr]=row.length>=4?row:[row[0],row[1],'',row[2]];
+ return <article className="dialogue-line dialogue-line-bilingual" key={i}><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={term} language={language} url={url}/>{latin&&<p className="transliteration" dir="ltr"><Text text={latin}/></p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}><Text text={fr}/></p></article>;
+ })}</div>;
+}
+function Passage({section,language,url}) {
+ return <section className="method-study-section" style={{marginTop:8}}>
+ {section.title&&<h4 className="method-inline-title">{section.title}{section.frTitle&&section.frTitle!==section.title&&<span> · {section.frTitle}</span>}</h4>}
+ {section.label&&!section.title&&<h4>{frenchLabel(section.label)}</h4>}
+ {section.context&&<p style={sizes}><Text text={section.context}/></p>}{section.text&&<p style={sizes}><Text text={section.text}/></p>}
+ <Lines rows={section.lines||[]} language={language} url={url}/>
+ {section.vocabulary?.length>0&&<><h4>Vocabulaire</h4><Pairs rows={section.vocabulary} language={language} url={url}/></>}
+ {section.note&&<p className="muted" style={sizes}><Text text={section.note}/></p>}
+ {section.rows?.length>0&&<Pairs rows={section.rows} headers={section.headers} language={language} url={url} audio={section.audio!==false}/>}
+ {section.extra?.map((e,i)=><Passage key={i} section={e} language={language} url={url}/>)}
+ </section>;
+}
+export default function Colloquial({item,language,url}) {
+ const sourceSituations=item.situations||[];
+ const hasMain=Boolean(item.dialogues?.length||item.dialogueSection?.lines?.length);
+ const dialogue=item.dialogues?.length?item.dialogues:item.dialogueSection?.lines?.length?[item.dialogueSection]:sourceSituations.length?sourceSituations:item.dialogue?.length?[{lines:item.dialogue}]:[];
+ const readings=item.readings?.length?item.readings:item.readingSection?[item.readingSection]:[];
+ const situations=hasMain?sourceSituations:[];
+ const grammar=item.grammar?.length?item.grammar:item.sourceNotes||[];
+ const exercises=item.exerciseGroups||[];
+ const vocab=item.vocabulary||[];
+ const tabs=[dialogue.length&&['dialogue','Dialogue'],situations.length&&['situations','Situations'],readings.length&&['reading','Lecture'],grammar.length&&['grammar','Grammaire'],vocab.length&&['vocabulary','Vocabulaire'],exercises.length&&['exercise','Exercices'],item.cultureNotes?.length&&['culture','Clin d’œil']].filter(Boolean);
+ const [tab,setTab]=useState(tabs[0]?.[0]||'dialogue'),[answers,setAnswers]=useState({});
+ return <section className="supplementary-workspace colloquial-workspace" style={{minWidth:0}}>
+ <nav className="tabs" aria-label={'Rubriques du manuel de '+language.name.toLowerCase()}>{tabs.map(([id,label])=><button type="button" className={tab===id?'active':''} aria-pressed={tab===id} key={id} onClick={()=>setTab(id)}>{label}</button>)}</nav>
+ {tab==='culture'?<CulturePanel language={language.id} item={item}/>:<section className="paper" style={{minWidth:0}}>
+ {item.partialNotes&&<p className="muted" role="note">{String(item.partialNotes)}</p>}{tab==='dialogue'&&item.introduction&&<p className="muted" style={sizes}><Text text={item.introduction}/></p>}
+ {tab==='dialogue'&&item.romanizationNote&&<p className="muted" style={sizes}>{item.romanizationNote}</p>}{tab==='dialogue'&&dialogue.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
+ {tab==='situations'&&situations.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
+ {tab==='reading'&&readings.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
+ {tab==='grammar'&&grammar.map((s,i)=><section key={i} className="method-study-section" style={{marginTop:8}}><h4>{s.number!=null?s.number+'. ':''}{frenchLabel(s.title)||'Grammaire'}</h4>{s.text&&<p style={sizes}><Text text={s.text}/></p>}{s.example&&<p style={sizes}><Text text={s.example}/></p>}<Pairs rows={s.rows||[]} headers={s.headers} language={language} url={url} audio={false}/>{s.lines?.length>0&&<Lines rows={s.lines} language={language} url={url}/>}</section>)}
+ {tab==='vocabulary'&&<Pairs rows={vocab} language={language} url={url}/>}
+ {tab==='exercise'&&<>{item.answerPages&&<p className="muted">Corrigé du manuel : {Array.isArray(item.answerPages)?item.answerPages.join(', '):item.answerPages}. Les consignes et les traductions anglaises sont adaptées au français.</p>}{item.sourceAnswerNotes?.map((n,i)=><p key={i} className="muted"><Text text={n}/></p>)}{exercises.map((g,i)=><section key={i} style={{marginTop:10}}><h4>{frenchLabel(g.title)||'Exercice '+(i+1)}</h4>{g.example&&<p style={sizes}><Text text={g.example}/></p>}{g.note&&<p style={sizes}><Text text={g.note}/></p>}<Pairs rows={g.vocabulary||[]} language={language} url={url}/><Pairs rows={g.choices||[]} headers={['Option','Choix']} language={language} url={url} audio={false}/>{(g.rows||[]).map((r,j)=>{
+ const prompt=Array.isArray(r)?r[0]:r.prompt, solution=Array.isArray(r)?r[1]:r.solution;
+ const key=i+'-'+j, inputId=item.id+'-answer-'+key;
+ return <article className="exercise-card" key={key}><label htmlFor={inputId} style={{...sizes,display:'block',marginBottom:6}}>{j+1}. <Text text={prompt}/></label><textarea id={inputId} className="answer-input" rows={String(prompt).length>180?4:2} style={{width:'100%',boxSizing:'border-box',fontSize:12}} placeholder="Votre réponse…" value={answers[key]||''} onChange={e=>setAnswers(a=>({...a,[key]:e.target.value}))}/>{solution?<details style={{marginTop:6}}><summary>Voir la correction</summary><p className="answer-feedback correct" style={sizes}><Text text={solution}/></p></details>:<p className="muted">Corrigé non fourni dans le document.</p>}</article>;
+ })}</section>)}</>}
+ <details className="lesson-source-details"><summary>Source du document</summary><p>{item.sourceBook||('Colloquial '+language.name)} · Unité {item.sourceLessonNumber}{item.sourcePages&&' · '+(Array.isArray(item.sourcePages)?item.sourcePages.join(', '):item.sourcePages)}</p>{(item.sourceTranslationStatus||item.translationNote)&&<p>{item.sourceTranslationStatus||item.translationNote}</p>}{item.sourceAuditNotes&&<p style={sizes}>{Array.isArray(item.sourceAuditNotes)?item.sourceAuditNotes.join(" · "):item.sourceAuditNotes}</p>}</details>
+ </section>}
+ </section>;
+}

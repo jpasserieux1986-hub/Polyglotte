@@ -295,6 +295,13 @@
       "scope": {
         "newSourceMethods": "Greek Méth.2 lessons 67–92 complete, final crossword and L49 source crossword clue correction."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0037.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0037",
+      "scope": {
+        "newSourceMethods": "korean units 1–2; indonesian units 1–2 (Colloquial original source dialogue, French translations, grammar, vocabulary, answer groups and culture)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
