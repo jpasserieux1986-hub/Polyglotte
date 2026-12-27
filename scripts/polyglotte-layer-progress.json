@@ -761,6 +761,13 @@
       "scope": {
         "newSourceMethods": "swedish through lesson 81; greek_ancient through lesson 101; indonesian through lesson 100; japanese through lesson 87; arabic through lesson 47; occitan through lesson 77"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0098.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0098",
+      "scope": {
+        "newSourceMethods": "swedish through lesson 100; japanese through lesson 99; kabyle through lesson 25; arabic through lesson 99"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

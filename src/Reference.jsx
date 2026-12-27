@@ -79,7 +79,7 @@ export function buildIndex(options,base,books,special){
     else if(r.length>=3&&x.id?.startsWith('wo-'))add(r[0],r[1],'',r[2]||kind)
     else if(r.length>=3)add(r[0],r[2],r[1],r[3]||kind)
    }else{
-    const native=r.term??r.native??r.original??r.word??r.transliteration
+    const native=r.term||r.native||r.original||r.word||r.transliteration
     const french=r.meaning??r.fr??r.french??r.translation??r.definition
     add(native,french,r.latin??(r.native?r.transliteration:'')??r.pronunciation??'',r.kind||kind,false,r.textOnly||r.noAudio)
    }
@@ -87,7 +87,7 @@ export function buildIndex(options,base,books,special){
   function line(d,kind='Dialogue',noAudio=false,reading=false){
    if(!d)return
    if(Array.isArray(d)){
-    if(d.length>=4)add(d[1]||(wholeTextOnly?d[2]:''),d[3],d[1]?d[2]:'',kind,true,noAudio)
+    if(d.length>=4){add(d[1]||(wholeTextOnly?d[2]:''),d[3],d[1]?d[2]:'',kind,true,noAudio);if(x.sourceAudioLanguage==='jv'&&d[4])add(d[4],d[3],'','Version indonésienne — source',true,true)}
     else if(d.length===2)add(d[0],d[1],'',kind,true,noAudio)
     else if(d.length===3&&reading&&x.id?.startsWith('am-les-'))add(d[0],d[2],d[1],kind,true,noAudio)
     else if(d.length===3)add(d[1],d[2],'',kind,true,noAudio)
