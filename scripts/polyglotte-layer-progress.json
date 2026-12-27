@@ -281,6 +281,13 @@
       "scope": {
         "newSourceMethods": "Greek Méth.2 lessons 44–49, matching exercise options, authentic revision and crossword."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0035.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0035",
+      "scope": {
+        "newSourceMethods": "Greek Méth.2 lessons 50–66, active second-wave source references, printed verb lists and revised source exercises."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
