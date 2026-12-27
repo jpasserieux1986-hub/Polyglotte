@@ -511,7 +511,7 @@ body{background:#f7f9f8;color:#24352f}
   font-size: 10px !important;
   line-height: 1.55;
 }
-.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)) {
+.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)) {
   font-size: 10px !important;
   line-height: 1.55;
 }
@@ -548,7 +548,7 @@ body{background:#f7f9f8;color:#24352f}
 
 /* Tailles définitives des dialogues : latin et translittération 12 px,
    écritures non latines 18 px ; le français reste à 12 px. */
-.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)) {
+.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)) {
   font-size: 12px !important;
   line-height: 1.6;
 }
@@ -671,7 +671,7 @@ body,.app-shell{background:#f8f7f2;color:#253d50}
 
 /* Studio: accessible classical typography and parallel reading */
 body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
-.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(bg)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(am)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-family:Arial,Helvetica,sans-serif;font-size:14px!important}
+.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(bg)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(am)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)){font-family:Arial,Helvetica,sans-serif;font-size:14px!important}
 .dialogue-line.dialogue-line-bilingual .transliteration,.dialogue-line.dialogue-line-bilingual .french-line{font-family:Arial,Helvetica,sans-serif;font-size:14px!important;line-height:1.55}
 @media(min-width:700px){
 .dialogue-line.dialogue-line-bilingual:has(.language-column .transliteration){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
@@ -689,7 +689,7 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .compact-source-grammar{margin-top:12px;gap:4px;font-size:11px;line-height:1.35}.compact-source-grammar .grammar-point{padding:3px 0;gap:6px;margin:0}.compact-source-grammar .grammar-point :is(h4,p,div,em){font-size:11px;line-height:1.35;margin:0}.language-resource-inline{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}.language-resource-inline:empty{display:none}
 
 /* Latin-script dialogue: distinguish original from French */
-.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)) {font-weight:600!important}
+.dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)) {font-weight:600!important}
 .dialogue-line.dialogue-line-bilingual .french-line,.dialogue-line.dialogue-line-bilingual .transliteration{font-weight:400}
 
 /* Compact reading layout: exactly two navigation rows; all extras live in Outils. */
@@ -946,7 +946,7 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 @media(max-width:760px){.lesson-resource-strip{min-height:29px;gap:4px}.lesson-title-row{min-height:25px;padding:2px 4px}}
 /* Reduce only the original-language column, preserving transliteration/French. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line{font-size:13px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ps),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th),:lang(ar)){font-size:17px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ps),:lang(fa),:lang(ur),:lang(hi),:lang(ko),:lang(th),:lang(km),:lang(ar)){font-size:17px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(hy),:lang(ja),:lang(zh-CN)){font-size:13px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:is(:lang(ka),:lang(am)){font-size:15px!important}
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(ti){font-size:16px!important}
@@ -957,9 +957,9 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .compact-workspace .method-study-section a[lang="am"],.compact-workspace .ka-study a[lang="ka"]{font-size:15px!important}
 
 /* Match the legacy long-form selectors so the requested type reduction wins consistently. */
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(bg)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(am)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:13px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:15px!important}
-.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(am):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:15px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(bg)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(am)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)){font-size:13px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)){font-size:15px!important}
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(am):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)){font-size:15px!important}
 
 /* Amharic source text uses the same normal reading color as other dialogues. */
 .compact-workspace .method-study-section a[lang="am"],
@@ -971,7 +971,7 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 /* Russian and Bulgarian: one CSS pixel above the existing French column on each viewport. */
 @media(max-width:760px){
  .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(ru){font-size:13px!important}
- .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)){font-size:13px!important}
+ .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(bg):not(:lang(ar)):not(:lang(he)):not(:lang(el)):not(:lang(ru)):not(:lang(ja)):not(:lang(zh-CN)):not(:lang(ka)):not(:lang(hy)):not(:lang(ps)):not(:lang(ti)):not(:lang(fa)):not(:lang(ur)):not(:lang(hi)):not(:lang(ko)):not(:lang(th)):not(:lang(km)){font-size:13px!important}
 }
 
 /* Private Greek verb appendix: small, searchable, horizontally scrollable table. */
@@ -1017,3 +1017,6 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 .compact-workspace a.original-line:focus-visible,.compact-workspace .ka-study a[lang]:focus-visible,.compact-workspace .method-study-section a[lang]:focus-visible{outline:2px solid #367d78;outline-offset:2px}
 
 .greek-verb-table .greek-verb-group th{position:static;background:#dce7e3;text-align:left;padding-block:3px;font-size:12px;max-width:none}
+
+/* Khmer letter clusters need a readable source size; French and romanization remain unchanged. */
+.compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(km){font-family:"Noto Sans Khmer",Arial,sans-serif;font-size:17px!important;font-weight:400!important;line-height:1.55}
