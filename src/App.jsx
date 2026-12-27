@@ -167,8 +167,8 @@ function NewSourceRowHeading({item,index}){
  if(!item.newSourceMethod)return null;
  const n=item.rowNumbers?.[index]??index+1;
  const breaks=(Array.isArray(item.sourceSceneBreaks)?item.sourceSceneBreaks:[]).filter(r=>r.beforeRow===n);
- const sections=(Array.isArray(item.sourceSections)?item.sourceSections:[]).filter(r=>r.startRow===n);
- return <>{[...breaks.map(r=>[r.text,r.translation]),...sections.map(r=>[r.title,r.titleFr??r.titleFrench])].map(([title,fr],i)=><div key={i} style={{padding:'4px 6px',fontSize:12,background:'#edf1f0'}}><b>{title}</b>{fr&&<> · {fr}</>}</div>)}</>;
+ const sections=(Array.isArray(item.sourceSections)?item.sourceSections:[]).filter(r=>(r.startRow??r.beforeRow)===n);
+ return <>{[...breaks.map(r=>[r.text,r.translation,r.sourceRefs]),...sections.map(r=>[r.title,r.titleFr??r.titleFrench,r.sourceRefs])].map(([title,fr,refs],i)=><div key={i} style={{padding:'4px 6px',fontSize:12,background:'#edf1f0'}}><b>{title}</b>{refs?.length>0&&<SourceRefNumbers item={item} refs={refs}/>} {fr&&<> · {fr}</>}</div>)}</>;
 }
 function HebrewSourceExercises({item,languageId}){
  const blocks=item.sourceExerciseBlocks||[];

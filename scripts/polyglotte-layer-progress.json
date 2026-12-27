@@ -204,6 +204,13 @@
       "scope": {
         "newSourceMethods": "Norwegian 20–26, Hebrew Tome 1 lessons 17–23 and Tome 2 lessons 71–76."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0024.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0024",
+      "scope": {
+        "newSourceMethods": "Norwegian 27–32, Hebrew Tome 1 lessons 24–53 and Tome 2 lessons 77–82."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
