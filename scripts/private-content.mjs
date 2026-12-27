@@ -120,18 +120,23 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','breton','hebrew']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
-    const method=['german','dutch'].includes(language)?2:1;
-    const ids=new Set(list.map(x=>x.id));let last=Math.max(0,...list.map(x=>x.sourceLessonNumber));
+    const ids=new Set(list.map(x=>x.id));
+    const lastByMethod=new Map();
+    for(const item of list)lastByMethod.set(item.methodNumber,Math.max(lastByMethod.get(item.methodNumber)||0,item.sourceLessonNumber));
     for(const entry of entries){
-     assert(typeof entry.id==='string'&&!ids.has(entry.id)&&entry.methodNumber===method&&entry.newSourceMethod===true&&entry.sourceLessonNumber===last+1,'Duplicate or non-contiguous new source lesson: '+language);
+     const method=language==='hebrew'?entry.sourceVolume:['german','dutch'].includes(language)?2:1;
+     const start=language==='hebrew'&&method===2?64:1;
+     const last=lastByMethod.get(method)??(start-1);
+     assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
+     assert(typeof entry.id==='string'&&!ids.has(entry.id)&&entry.methodNumber===method&&entry.newSourceMethod===true&&entry.sourceLessonNumber===last+1,'Duplicate or non-contiguous new source lesson: '+language+' volume '+method);
      assert(typeof entry.title==='string'&&typeof entry.sourceTitle==='string'&&Array.isArray(entry.dialogue)&&entry.dialogue.every(r=>Array.isArray(r)&&r.length>=4)&&Array.isArray(entry.sourceNotes)&&Array.isArray(entry.exercises),'Invalid source content: '+entry.id);
-     list.push(entry);ids.add(entry.id);last++;
+     list.push(entry);ids.add(entry.id);lastByMethod.set(method,entry.sourceLessonNumber);
     }
-    console.log('Polyglotte: new method '+language+' through '+last);
+    console.log('Polyglotte: new method '+language+' through '+[...lastByMethod].map(([m,n])=>m+':'+n).join(', '));
    }
    continue;
   }
@@ -295,4 +300,5 @@ for(const item of exported.shonaSupplementaryLessons||[]){
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
+
 

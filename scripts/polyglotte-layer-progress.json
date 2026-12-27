@@ -176,6 +176,13 @@
       "scope": {
         "newSourceMethods": "Final verified source lessons: Italian 73–105, Vietnamese 53–63, Czech 47–92; all 804 numbered lessons in nine methods."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0020.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0020",
+      "scope": {
+        "newSourceMethods": "Norwegian 1–7, Hebrew Tome 1 lessons 1–4 and Tome 2 lesson 64; first verified source batch."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
