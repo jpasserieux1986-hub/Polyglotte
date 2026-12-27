@@ -137,8 +137,11 @@ const getSupplementaryLessons = (languageId) => {
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
 const renderFrenchItalics = (value) => String(value ?? '').split(/(\*[^*]+\*)/g).map((part,index) => part.startsWith('*') && part.endsWith('*') ? <em key={index}>{part.slice(1,-1)}</em> : part);
 const sourceGrammarRows=item=>item?.sourceNotes?.length?item.sourceNotes:(item?.grammar||[]).map((g,i)=>Array.isArray(g)?{number:i+1,text:g[2],title:g[0],example:g[1]}:{...g,number:g.number??i+1,text:g.text??g.explanation});
-const sourceNoteId=(item,number)=>'source-note-'+item.id+'-'+encodeURIComponent(String(number));
-const hasSourceNote=(item,number)=>sourceGrammarRows(item).some(g=>String(g.number)===String(number));
+// A printed combined note, such as (4)(5), has two references but one authentic entry.
+const sourceNoteNumbers=value=>{const s=String(value??'').trim();return /^\d+(?:\s*[,;&]\s*\d+)+$/.test(s)?s.split(/\s*[,;&]\s*/):s?[s]:[];};
+const sourceNoteRow=(item,number)=>sourceGrammarRows(item).find(g=>String(g.number)===String(number))||sourceGrammarRows(item).find(g=>sourceNoteNumbers(g.number).includes(String(number)));
+const sourceNoteId=(item,number)=>'source-note-'+item.id+'-'+encodeURIComponent(String(sourceNoteRow(item,number)?.number??number));
+const hasSourceNote=(item,number)=>Boolean(sourceNoteRow(item,number));
 function jumpToSourceNote(item,number,show){
  if(!hasSourceNote(item,number))return;
  show?.();
@@ -179,11 +182,17 @@ function HebrewSourceExercises({item,languageId}){
  for(const ex of item.exercises||[]){const name=ex.group||ex.instruction||(ex.direction?.endsWith('-fr')?'Traduction':ex.direction?.startsWith('fr-')?'Phrases à compléter':'Exercices du manuel');if(!groups.has(name))groups.set(name,[]);groups.get(name).push(ex)}
  return <div className="exercise-list">{item.exerciseNote&&<p className="muted">{item.exerciseNote}</p>}{item.sourceExerciseInstructions&&<p className="muted">{typeof item.sourceExerciseInstructions==='string'?item.sourceExerciseInstructions:Object.values(item.sourceExerciseInstructions).join(' · ')}</p>}{blocks.map((block,i)=><section key={'block'+i} className="paper"><h4>{frenchLabel(block.title||'Choix du manuel')}</h4>{[block.leftChoices,block.rightChoices].filter(v=>Array.isArray(v)&&v.length).map((choices,j)=><ul key={j} dir="rtl" lang="he">{choices.map((v,k)=><li key={k}>{v}</li>)}</ul>)}</section>)}{[...groups].map(([name,examples],i)=><section key={i}><h4>{frenchLabel(name)}</h4>{examples.map((ex,j)=><article className="exercise-card" key={j}><div className="exercise-heading">EXERCICE {ex.number??j+1}</div><p dir="auto" style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(ex.prompt)}</p>{ex.translation&&ex.translation!==ex.prompt&&<p className="french-line">{renderFrenchItalics(ex.translation)}</p>}{Array.isArray(ex.options)&&ex.options.length>0&&<div aria-label="Choix du manuel" dir="auto" className="muted">{ex.options.map((v,k)=><span key={k}>{k>0?' · ':''}{typeof v==='string'?v:JSON.stringify(v)}</span>)}</div>}<textarea aria-label={'Ma réponse '+(j+1)} placeholder="Ma réponse" rows={2} style={{width:'100%',boxSizing:'border-box',fontSize:14}}/><details><summary>Afficher la correction</summary><p dir="auto" style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(ex.solution??ex.answer??'Correction non fournie dans le manuel.')}</p>{(ex.solutionLatin||ex.answerLatin||ex.sourcePronunciation||ex.pronunciation)&&<p className="transliteration" dir="ltr">{renderFrenchItalics(ex.solutionLatin||ex.answerLatin||ex.sourcePronunciation||ex.pronunciation)}</p>}{(ex.solutionFrench||ex.answerFrench)&&<p className="french-line">{renderFrenchItalics(ex.solutionFrench||ex.answerFrench)}</p>}{ex.sourceSolutionKind&&<p className="muted">{ex.sourceSolutionKind}</p>}{ex.sourceAuditNotes&&<p className="muted">{Array.isArray(ex.sourceAuditNotes)?ex.sourceAuditNotes.join(' · '):ex.sourceAuditNotes}</p>}</details></article>)}</section>)}{!groups.size&&<p className="muted">Aucun exercice distinct dans cette leçon du manuel.</p>}</div>
 }
+function NewSourceVerbTable({item,languageId}){
+ const rows=item.sourceVerbTable;
+ if(!item.newSourceMethod||!Array.isArray(rows)||!rows.length)return null;
+ const fields=[['present','Présent'],['imperfect','Imparfait'],['aorist','Aoriste'],['future','Futur'],['french','Français']].filter(([key])=>rows.some(r=>Object.hasOwn(r,key)));
+ return <section className="source-verb-table" aria-label="Verbes de la leçon"><h4>Verbes de la leçon</h4><div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table"><thead><tr>{fields.map(([key,label])=><th key={key} scope="col">{label}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{fields.map(([key])=><td key={key} lang={key==='french'?'fr':googleLanguageCodes[languageId]} style={{whiteSpace:'pre-line',fontSize:key==='french'?12:13}}>{renderFrenchItalics(r[key])}</td>)}</tr>)}</tbody></table></div></section>;
+}
 function NewSourceExtras({item,languageId}){
  if(!item.newSourceMethod)return null;
  const fragments=item.sourcePronunciationFragments;
  const pairs=fragments?Object.entries(fragments).filter(([,v])=>typeof v==='string'&&v.trim()).map(([k,v])=>[Array.isArray(fragments)?Number(k)+1:k,v]):[];
- return <>{pairs.length>0&&<details className="lesson-source-details"><summary>Prononciation figurée des mots du manuel</summary>{pairs.map(([n,v])=><p key={n}><b>{n}.</b> {v}</p>)}</details>}{item.sourceStructures?.length>0&&<div className="grammar-list"><h4>Structures du manuel</h4>{item.sourceStructures.map((table,i)=><div key={i} className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table"><tbody>{Array.from({length:Math.max(...table.map(col=>col.length))},(_,j)=><tr key={j}>{table.map((col,k)=><td key={k} lang={googleLanguageCodes[languageId]}>{col[j]||''}</td>)}</tr>)}</tbody></table></div>)}</div>}{Array.isArray(item.sourceReadings)&&item.sourceReadings.length>0&&<section className="method-study-section"><h4>Lectures complémentaires du manuel</h4>{item.sourceReadings.map((reading,i)=><details className="lesson-source-details" key={i}><summary>{reading.title||'Lecture complémentaire'}</summary><div style={{display:'grid',gridTemplateColumns:'minmax(0,1fr) minmax(0,1fr)',gap:8}}><div><p lang={googleLanguageCodes[languageId]} dir="auto" style={{fontSize:13,whiteSpace:'pre-wrap',overflowWrap:'anywhere',color:'#253d50'}}>{reading.original??reading.text}</p>{reading.transliteration&&<p className="transliteration" style={{whiteSpace:'pre-wrap',fontSize:12}}>{renderFrenchItalics(reading.transliteration)}</p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(reading.french??reading.translation)}</p></div>{reading.pages&&<small>Source : pp. {reading.pages}</small>}</details>)}</section>}{item.sourceFootnotes?.length>0&&<section className="paper"><h4>Autres remarques</h4>{item.sourceFootnotes.map((n,i)=><p key={i}><b>{n.anchor}</b> {n.text}</p>)}</section>}</>;
+ return <><NewSourceVerbTable item={item} languageId={languageId}/>{pairs.length>0&&<details className="lesson-source-details"><summary>Prononciation figurée des mots du manuel</summary>{pairs.map(([n,v])=><p key={n}><b>{n}.</b> {v}</p>)}</details>}{item.sourceStructures?.length>0&&<div className="grammar-list"><h4>Structures du manuel</h4>{item.sourceStructures.map((table,i)=><div key={i} className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table"><tbody>{Array.from({length:Math.max(...table.map(col=>col.length))},(_,j)=><tr key={j}>{table.map((col,k)=><td key={k} lang={googleLanguageCodes[languageId]}>{col[j]||''}</td>)}</tr>)}</tbody></table></div>)}</div>}{Array.isArray(item.sourceReadings)&&item.sourceReadings.length>0&&<section className="method-study-section"><h4>Lectures complémentaires du manuel</h4>{item.sourceReadings.map((reading,i)=><details className="lesson-source-details" key={i}><summary>{reading.title||'Lecture complémentaire'}</summary><div style={{display:'grid',gridTemplateColumns:'minmax(0,1fr) minmax(0,1fr)',gap:8}}><div><p lang={googleLanguageCodes[languageId]} dir="auto" style={{fontSize:13,whiteSpace:'pre-wrap',overflowWrap:'anywhere',color:'#253d50'}}>{reading.original??reading.text}</p>{reading.transliteration&&<p className="transliteration" style={{whiteSpace:'pre-wrap',fontSize:12}}>{renderFrenchItalics(reading.transliteration)}</p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(reading.french??reading.translation)}</p></div>{reading.pages&&<small>Source : pp. {reading.pages}</small>}</details>)}</section>}{item.sourceFootnotes?.length>0&&<section className="paper"><h4>Autres remarques</h4>{item.sourceFootnotes.map((n,i)=><p key={i}><b>{n.anchor}</b> {n.text}</p>)}</section>}</>;
 }
 function NewSourceExtraDialogue({item,languageId}){
  if(!item.newSourceMethod||!item.sourceExtraDialogue?.length)return null;
@@ -192,10 +201,10 @@ function NewSourceExtraDialogue({item,languageId}){
 }
 const sourceRowNumber = (item,i) => {const n=Array.isArray(item.rowNumbers)&&i<item.rowNumbers.length?item.rowNumbers[i]:i+1;return n===null||n===''?'':String(n).padStart(2,'0');};
 const renderPrintedSourceMarkers = (value,item,onJump) => {
- const known=new Set((item?.sourceNotes||[]).map(n=>Number(n.number)));
+ const known=new Set((item?.sourceNotes||[]).flatMap(n=>sourceNoteNumbers(n.number)));
  return String(value??'').split(/(\(\d+\))/g).map((part,i)=>{
   const m=part.match(/^\((\d+)\)$/);
-  return m&&known.has(Number(m[1]))?<SourceRefNumbers key={i} item={item} refs={[m[1]]} onJump={onJump}/>:<React.Fragment key={i}>{renderOriginalSourceText(part,item)}</React.Fragment>;
+  return m&&known.has(m[1])?<SourceRefNumbers key={i} item={item} refs={[m[1]]} onJump={onJump}/>:<React.Fragment key={i}>{renderOriginalSourceText(part,item)}</React.Fragment>;
  });
 };
 function SourceGrammar({item,languageId,compact=true,onlyNotes=false}){
@@ -259,7 +268,7 @@ function copyAudioFromClick(event){
  if(link&&link.target==='_blank')copyGoogleAudioText(link.href);
 }
 function cleanAudioText(value,item){
- const known=new Set((item?.sourceNotes||[]).map(g=>String(g.number)));
+ const known=new Set((item?.sourceNotes||[]).flatMap(g=>sourceNoteNumbers(g.number)));
  const text=String(value??'').replace(/\((\d+)\)/g,(m,n)=>known.has(n)?'':m).replace(item?.newSourceMethod?/[\[(]N\.?\s*\d+[\])]/gi:/$^/g,'');
  const cleaned=audioParagraph(item?.newSourceMethod?text.replace(/\*/g,''):text);
  return item?.id?.startsWith('no-m1-les-')?cleaned.replace(/`/g,''):cleaned;
@@ -499,6 +508,7 @@ function Review({item,language,languageId,noteRequest}){
  {supplementaryTab==='review'?<>
  {item.partialNotes&&<p className="muted">{item.partialNotes}</p>}
  {item.newSourceMethod&&item.introduction&&<p style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(item.introduction)}</p>}
+ <NewSourceVerbTable item={item} languageId={languageId}/>
  {item.newSourceMethod&&item.sourceAuditNotes&&<p className="muted" role="note">{Array.isArray(item.sourceAuditNotes)?item.sourceAuditNotes.join(' · '):item.sourceAuditNotes}</p>}
  {item.course?<Course text={item.course}/>:<>
  {!inlineNotes&&item.sourceNotes?.map((n,i)=><p id={sourceNoteId(item,n.number??(item.newSourceMethod?'unnumbered-'+(i+1):i+1))} tabIndex={-1} key={i} style={{whiteSpace:'pre-wrap'}}><strong>{n.number??''} {item.newSourceMethod&&n.title&&frenchLabel(n.title)+' — '}</strong>{renderFrenchItalics(n.text)}</p>)}
