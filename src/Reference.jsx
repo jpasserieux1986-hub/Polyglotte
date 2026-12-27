@@ -72,7 +72,7 @@ export function buildIndex(options,base,books,special){
   }
   if(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz)-les-/.test(x.id||'')){
    const collect=(section)=>{for(const r of section?.vocabulary||[]){if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');else add(r.term,r.meaning,r.latin,r.kind)}for(const extra of section?.extra||[])collect(extra)};
-   for(const section of [...(x.situations||[]),...(x.dialogues||[]),...(x.readings||[]),x.dialogueSection,x.readingSection,...(x.exerciseGroups||[])])collect(section);
+   for(const section of [...(x.situations||[]),...(x.dialogues||[]),...(x.readings||[]),x.dialogueSection,x.readingSection,...(x.exerciseGroups||[]),...(x.chapterTabs||[])])collect(section);
   }
   for(const section of x.vocabularySections||[])for(const r of section.rows||[])if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
   for(const w of x.vocabulary||[]){

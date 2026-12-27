@@ -44,10 +44,13 @@ export default function Colloquial({item,language,url}) {
  const vocab=item.vocabulary||[];
  const exactThree=['finnish','pular'].includes(language.id);
  const tabs=exactThree?[['dialogue','Dialogue'],['grammar',language.id==='finnish'?'Bon à savoir':'Grammaire'],['exercise','Exercices']]:[dialogue.length&&['dialogue','Dialogue'],situations.length&&['situations','Situations'],readings.length&&['reading','Lecture'],grammar.length&&['grammar','Grammaire'],vocab.length&&['vocabulary','Vocabulaire'],exercises.length&&['exercise','Exercices'],item.cultureNotes?.length&&['culture','Clin d’œil']].filter(Boolean);
- const [tab,setTab]=useState(tabs[0]?.[0]||'dialogue'),[answers,setAnswers]=useState({});
+ const customTabs=language.id==='uzbek'&&Array.isArray(item.chapterTabs)&&item.chapterTabs.length?item.chapterTabs.map((s,i)=>['chapter-'+i,frenchLabel(s.title)||'Partie '+(i+1)]):null;
+ const visibleTabs=customTabs||tabs;
+ const [tab,setTab]=useState(visibleTabs[0]?.[0]||'dialogue'),[answers,setAnswers]=useState({});
  return <section className="supplementary-workspace colloquial-workspace" style={{minWidth:0}}>
- <nav className="tabs" aria-label={'Rubriques du manuel de '+language.name.toLowerCase()}>{tabs.map(([id,label])=><button type="button" className={tab===id?'active':''} aria-pressed={tab===id} key={id} onClick={()=>setTab(id)}>{label}</button>)}</nav>
+ <nav className="tabs" aria-label={'Rubriques du manuel de '+language.name.toLowerCase()}>{visibleTabs.map(([id,label])=><button type="button" className={tab===id?'active':''} aria-pressed={tab===id} key={id} onClick={()=>setTab(id)}>{label}</button>)}</nav>
  {tab==='culture'?<CulturePanel language={language.id} item={item}/>:<section className="paper" style={{minWidth:0}}>
+ {customTabs&&tab.startsWith('chapter-')&&<Passage section={item.chapterTabs[Number(tab.slice(8))]} language={language} url={url}/>}
  {item.partialNotes&&<p className="muted" role="note">{String(item.partialNotes)}</p>}{tab==='dialogue'&&item.introduction&&<p className="muted" style={sizes}><Text text={item.introduction}/></p>}
  {tab==='dialogue'&&item.sourceNativeScriptStatus&&<p className="muted" style={sizes}><Text text={item.sourceNativeScriptStatus==='reconstructed from printed romanization'?'Graphie thaïe reconstituée à partir de la romanisation imprimée.':frenchLabel(item.sourceNativeScriptStatus)}/></p>}{tab==='dialogue'&&item.romanizationNote&&<p className="muted" style={sizes}>{item.romanizationNote}</p>}{tab==='dialogue'&&dialogue.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
  {tab==='dialogue'&&exactThree&&situations.map((s,i)=><Passage section={s} language={language} url={url} key={'s'+i}/>)}

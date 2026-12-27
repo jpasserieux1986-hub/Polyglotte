@@ -465,6 +465,13 @@
       "scope": {
         "newSourceMethods": "breton units 8–12; khmer units 1–2; croatian units 1–2; finnish units 14–14 (source dialogue, translations, notes, exercises)."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0057.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0057",
+      "scope": {
+        "newSourceMethods": "breton units 13–18; khmer units 3–3; croatian units 3–4; finnish units 15–16 (source dialogue, translations, notes, exercises)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

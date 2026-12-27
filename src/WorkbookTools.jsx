@@ -48,7 +48,7 @@ export function WorkbookQuiz({rows,language,audio}){
      <textarea key={index} id="wb-quiz-answer" className="answer-input" aria-label={'Ta traduction en '+language.name} placeholder={'Écris ta traduction en '+language.name+'…'} value={answer} onChange={e=>{const value=e.target.value;setAttempts(a=>({...a,[index]:value}))}} dir="auto" rows={2} style={{width:'100%',maxWidth:'none',boxSizing:'border-box',minHeight:45,padding:7,fontSize:14,resize:'vertical'}} autoComplete="off" spellCheck={false}/>
      <div style={buttons}><button type="submit" className="pg-jump" style={buttonStyle}>{isShown?'Comparer ma réponse':'Voir la correction'}</button>{isShown&&<Button onClick={()=>setShown(s=>({...s,[index]:false}))}>Masquer</Button>}</div>
      {isShown&&<div className="answer-feedback" aria-live="polite" style={{...compact,border:'1px solid #d6dfeb',borderRadius:4,padding:'6px 8px',background:'#f0f5f4'}}>
-       <small><b>Réponse attendue</b></small><Target row={row} language={language} audio={audio}/>
+       <small><b>{str(row.source).startsWith('blank filled:')?'Traduction proposée':'Réponse attendue'}</b></small><Target row={row} language={language} audio={audio}/>{str(row.source).startsWith('blank filled:')&&<small className="muted">Traduction indicative ; d’autres formulations peuvent être correctes.{['tigrinya','pashto','wolof','sudanese','armenian','georgian','farsi'].includes(language.id)?' À confirmer avec un locuteur si nécessaire.':''}</small>}
        {rowsOf(row.alternatives).length>0&&<p style={compact}><small>Variantes : </small>{row.alternatives.join(' · ')}</p>}
        {answer.trim()&&<small>{match?'Ta réponse correspond au modèle.':'Compare avec le modèle ; une autre formulation peut être juste.'}</small>}
       </div>}
