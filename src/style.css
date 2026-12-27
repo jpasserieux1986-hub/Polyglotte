@@ -1020,3 +1020,13 @@ body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}
 
 /* Khmer letter clusters need a readable source size; French and romanization remain unchanged. */
 .compact-workspace .dialogue-line.dialogue-line-bilingual .original-line:lang(km){font-family:"Noto Sans Khmer",Arial,sans-serif;font-size:17px!important;font-weight:400!important;line-height:1.55}
+
+/* Latest compact reading preference: original text only, on mobile and desktop. */
+@layer polyglotte-reading-size {
+ .app-shell[data-source-size="13"] .dialogue-line .original-line,
+ .app-shell[data-source-size="13"] .basics-workspace .original-line,
+ .app-shell[data-source-size="13"] .supplementary-table .original-line {
+  font-size:13px!important;
+ }
+}
+

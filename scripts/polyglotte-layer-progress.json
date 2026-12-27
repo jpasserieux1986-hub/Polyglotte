@@ -633,6 +633,13 @@
         "basicsData": "Introduction lesson zero: kabyle, greek_ancient",
         "newSourceMethods": "bulgarian through lesson 100; swedish through lesson 20; italian through lesson 19; greek_ancient through lesson 14; kabyle through lesson 5; german through lesson 10"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0080.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0080",
+      "scope": {
+        "newSourceMethods": "german through lesson 56; italian through lesson 94; swedish through lesson 30; greek_ancient through lesson 24; indonesian through lesson 14"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
