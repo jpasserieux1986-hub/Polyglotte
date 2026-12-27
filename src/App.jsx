@@ -134,7 +134,7 @@ const getSupplementaryLessons = (languageId) => {
   result[index]={...base,dialogueTitle:speaker.dialogueTitle||speaker.sourceTitle,dialogueTitleFrench:speaker.dialogueTitleFrench,sourceRefs:speaker.sourceRefs,sourceInlineRefs:speaker.sourceInlineRefs,rowNumbers:speaker.rowNumbers,dialogue:complete?complete.dialogue:[...(previous.dialogue||[]),...(item.dialogue||[])],sourceNotes:[...(previous.sourceNotes||[]),...(item.sourceNotes||[])],exercises:[...(previous.exercises||[]),...(item.exercises||[])]};
  }
  const withMethod=result.map(item=>['german','dutch','greek'].includes(languageId)?{...item,methodNumber:1}:item);
- return [...withMethod,...(newSourceMethods[languageId]||[])].map(item=>item.id==='pt-les-1'?{...item,partial:true,partialNotes:[item.partialNotes,'Le PDF fourni commence aux pages imprimées 3–4, à la fin de la leçon 1. Les pages 1–2 (dialogue et premières notes) ne figurent pas dans le document.'].filter(Boolean).join(' · '),missingSourcePages:[1,2]}:item).map(prepareReview);
+ return [...withMethod,...(newSourceMethods[languageId]||[])].map(item=>item.id==='pt-les-1'?{...item,partial:true,partialNotes:[item.partialNotes,'Le PDF fourni commence aux pages imprimées 3–4, à la fin de la leçon 1. Les pages 1–2 (dialogue et premières notes) ne figurent pas dans le document.'].filter(Boolean).join(' · '),missingSourcePages:[1,2]}:item).map(item=>item.id==='zh-assimil-les-46'?{...item,isReview:false}:prepareReview(item));
 };
 
 const normalize = (value) => String(value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[\u064B-\u065F\u0670]/g, '').replace(/[؟?.,،؛!]/g, '').replace(/\s+/g, ' ').trim();
@@ -482,7 +482,7 @@ export default function App(){
   const methodLabel=items.some(x=>x.methodLabel==='Perf.')?'Perf.':items.some(x=>x.pocketGuide)?'Guide de poche':items.some(x=>x.hieroglyphic)?'Hiéroglyphes':languageId==='hebrew'&&items.some(x=>x.sourceVolume)?'Tome '+methodNumber:'Méth. '+methodNumber;
   let seq=0,reviewNumber=0;
   const opts=items.map((item,index)=>{
-   const review=item.isReview||/r[ée]visions?/i.test(item.title);
+   const review=item.isReview===true||(item.isReview!==false&&/r[ée]visions?/i.test(item.title));
    const n=item.sourceLessonNumber??index+1;
    const name=item.pocketGuide?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+n:'Méthode '+(++seq);
    return {key:'supp:'+item.id,level:(item.level||language.levels[0]||'A0').split(/[-–]/)[0],lesson:n,supplementary:true,id:item.id,label:numberedMethods||themed?methodLabel+' – '+name:name};
