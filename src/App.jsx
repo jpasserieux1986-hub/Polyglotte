@@ -254,7 +254,7 @@ function dialogueAudioText(content,item){
  else if(item?.readingSection?.lines?.length&&!rows?.length)rows=item.readingSection.lines;
  if(item?.sourceSupplementaryReading&&item.readingGroups?.length)rows=item.readingGroups.flatMap(g=>g.lines||[]);
  // These readings are displayed alongside the Amharic dialogues, not in another tab.
- if(item?.id?.startsWith('am-les-')&&item.readings?.length)rows=[...(rows||[]),...item.readings.flatMap(r=>(r.lines||[]).map(row=>['',...row]))];
+ if(item?.id?.startsWith('am-les-'))rows=[...(item.dialogues||[]).flatMap(d=>d.lines||[]),...(item.readings||[]).flatMap(r=>(r.lines||[]).map(row=>['',...row]))];
  if(item?.audioIntro)rows=[['',item.audioIntro],...(rows||[])];
  if(item?.newSourceMethod&&item.sourceExtraDialogue?.length)rows=[...(rows||[]),...item.sourceExtraDialogue.map(r=>['',...r])];
  return (rows||[]).map(row=>cleanAudioText(Array.isArray(row)?row[1]:row.original,item)).filter(Boolean).join(' ');
