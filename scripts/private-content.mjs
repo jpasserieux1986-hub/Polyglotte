@@ -125,6 +125,14 @@ for(const file of layers){
    exported.workbookData=d;
    continue;
   }
+  if(op.kind==='workbookQuizRepair'){
+   assert(op.exportName==='workbookData'&&Array.isArray(op.entries)&&op.entries.length===1,'Invalid workbook data repair');
+   const {language,id,expected,replacement}=op.entries[0];assert(language==='pashto'&&id==='phr-106','Unexpected workbook repair');
+   const row=exported.workbookData.quizzes[language].find(x=>x.id===id);
+   assert(row&&JSON.stringify(row)===JSON.stringify(expected)&&row.source.startsWith('blank filled:')&&row.raw.normalize('NFC')===replacement.raw.normalize('NFC')&&row.french===replacement.french,'Unexpected existing workbook data');
+   assert(Object.keys(row).every(k=>['target','latin','raw'].includes(k)||row[k]===replacement[k]),'Repair changed original translation');
+   Object.assign(row,replacement);continue;
+  }
   if(op.kind==='workbookQuizAdditions'){
    assert(op.exportName==='workbookData'&&op.quizzes&&typeof op.quizzes==='object','Invalid workbook additions');
    for(const [language,rows] of Object.entries(op.quizzes)){
@@ -162,7 +170,8 @@ for(const file of layers){
     const lastByMethod=new Map();
     for(const item of list)lastByMethod.set(item.methodNumber,Math.max(lastByMethod.get(item.methodNumber)||0,item.sourceLessonNumber));
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:['german','dutch','greek'].includes(language)?2:1;
+     const method=language==='hebrew'?entry.sourceVolume:language==='uzbek'?entry.methodNumber:['german','dutch','greek'].includes(language)?2:1;
+     assert(language!=='uzbek'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?16:20)&&entry.id===(method===1?'uz-les-':'uz-m2-les-')+entry.sourceLessonNumber),'Invalid Uzbek method');
      const start=language==='hebrew'&&method===2?64:language==='breton'?0:1;
      const last=lastByMethod.get(method)??(start-1);
      assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
