@@ -32,3 +32,6 @@ export const cultureNotes={};
 
 
 export const newSourceMethods={};
+
+export const basicsData={};
+

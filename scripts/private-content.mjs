@@ -95,6 +95,7 @@ exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 exported.cultureNotes={};
 exported.newSourceMethods={};
+exported.basicsData={};
 exported.workbookData={quizzes:{},verbs:{},darijaGrammar:[]};
 exported.greekVerbTable={sections:[]};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
@@ -160,9 +161,22 @@ for(const file of layers){
    for(const e of op.entries){const item=list.find(x=>x.id===e.id);assert(item&&e.fields&&Object.keys(e.fields).every(k=>permitted.has(k)),'Invalid new source patch fields');Object.assign(item,e.fields);}
    continue;
   }
+  if(op.kind==='basicsData'){
+   assert(op.exportName==='basicsData'&&op.basics&&typeof op.basics==='object','Invalid lesson zero records');
+   const allowed=new Set(['albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','quechua','portuguese_br']);
+   for(const [language,item] of Object.entries(op.basics)){
+    assert(allowed.has(language)&&item.language===language&&!Object.hasOwn(exported.basicsData,language),'Invalid/duplicate basics '+language);
+    assert(Array.isArray(item.sections)&&item.sections.length>=4&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')&&r[0]&&r[2])),'Invalid basics rows '+language);
+    const numbers=item.sections.find(s=>s.title==='Nombres');
+    assert(numbers&&numbers.rows.length===22&&numbers.rows.every((r,i)=>r[2]===String(i<20?i+1:i===20?100:1000)),'Missing basics numbers '+language);
+    assert(Array.isArray(item.dialogue)&&item.dialogue.length>=4&&item.dialogue.every(r=>Array.isArray(r)&&r.length===4&&r.every(v=>typeof v==='string')&&r[1]&&r[3]),'Invalid basics dialogue '+language);
+    exported.basicsData[language]=item;
+   }
+   continue;
+  }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','quechua','portuguese_br']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -344,6 +358,7 @@ for(const item of exported.shonaSupplementaryLessons||[]){
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
+
 
 
 

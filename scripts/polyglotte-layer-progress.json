@@ -552,6 +552,14 @@
       "scope": {
         "newSourceMethods": "lithuanian method 1 units 12–16 (source dialogue, translations, notes, exercises)."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0069.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0069",
+      "scope": {
+        "basicsData": "Introduction lesson zero: darija, masri, sudanese, amharic, tigrinya, swahili, xhosa, zulu, shona, hausa, wolof, pular, fon, chinese, japanese, korean, turkish, vietnamese, indonesian, farsi, armenian, georgian, hebrew, pashto, thai, khmer, uzbek, english, german, spanish, italian, portuguese, portuguese_br, dutch, romanian, danish, norwegian, catalan, croatian, czech, albanian, bulgarian, greek, russian, basque, irish, breton, finnish, lithuanian, estonian, latvian, lingala, quechua",
+        "newSourceMethods": "lingala through lesson 15; quechua through lesson 15"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
