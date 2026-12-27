@@ -225,6 +225,13 @@
       "scope": {
         "newSourceMethods": "Norwegian 38–41, Hebrew Tome 1 lessons 59–63 complete. Both Hebrew volumes 1–120 complete."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0027.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0027",
+      "scope": {
+        "newSourceMethods": "Norwegian source lessons 42–94 verified; remove deferred Breton from active UI and validator."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
