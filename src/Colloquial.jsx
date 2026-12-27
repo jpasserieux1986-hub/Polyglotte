@@ -6,8 +6,8 @@ const sizes={fontSize:12,lineHeight:1.45,verticalAlign:'top',whiteSpace:'pre-wra
 const clean=s=>String(s??'').replace(/\*\*/g,'').trim();
 const Text=({text})=>String(text??'').split(/(\*\*[^*]+\*\*|\*[^*]+\*|\(litt\.[^)]*\))/g).map((part,i)=>part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part.startsWith('*')?<em key={i}>{part.slice(1,-1)}</em>:part.startsWith('(litt.')?<em key={i}>{part}</em>:part);
 function Audio({text,language,url}) {
- const native=({korean:'ko',indonesian:'id',thai:'th',khmer:'km',catalan:'ca',croatian:'hr',irish:'ga',finnish:'fi',pular:'ff',uzbek:'uz',lithuanian:'lt',estonian:'et',latvian:'lv',fon:'fon'})[language.id]||'und';
- return <a className="original-line" lang={native} href={url(language.id,clean(text))} target="_blank" rel="noreferrer" aria-label="Écouter sur Google Traduction" style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere',color:'#253d50',background:'transparent',boxShadow:'none',textDecoration:'none'}}><Text text={text}/> <small className="audio-link" aria-hidden="true">▶</small></a>;
+ const native=({korean:'ko',indonesian:'id',thai:'th',khmer:'km',catalan:'ca',croatian:'hr',irish:'ga',finnish:'fi',pular:'ff',uzbek:'uz',darija:'ar',lithuanian:'lt',estonian:'et',latvian:'lv',fon:'fon'})[language.id]||'und';
+ return <a className="original-line" lang={native} dir="auto" href={url(language.id,clean(text))} target="_blank" rel="noreferrer" aria-label="Écouter sur Google Traduction" style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere',color:'#253d50',background:'transparent',boxShadow:'none',textDecoration:'none'}}><Text text={text}/> <small className="audio-link" aria-hidden="true">▶</small></a>;
 }
 function Pairs({rows=[],headers,language,url,audio=true}) {
  if(!rows.length)return null;
@@ -67,7 +67,7 @@ export default function Colloquial({item,language,url}) {
  const exercises=item.exerciseGroups||[];
  const vocab=item.vocabulary||[];
  const exactThree=['finnish','pular'].includes(language.id);
- const tabs=exactThree?[['dialogue','Dialogue'],['grammar',language.id==='finnish'?'Bon à savoir':'Grammaire'],['exercise','Exercices']]:[dialogue.length&&['dialogue','Dialogue'],situations.length&&['situations','Situations'],readings.length&&['reading','Lecture'],grammar.length&&['grammar','Grammaire'],vocab.length&&['vocabulary','Vocabulaire'],exercises.length&&['exercise','Exercices'],item.cultureNotes?.length&&['culture','Clin d’œil']].filter(Boolean);
+ const tabs=exactThree?[['dialogue','Dialogue'],['grammar',language.id==='finnish'?'Bon à savoir':'Grammaire'],['exercise','Exercices']]:[dialogue.length&&['dialogue','Dialogue'],situations.length&&['situations','Situations'],readings.length&&['reading','Lecture'],grammar.length&&['grammar','Grammaire'],(vocab.length||item.vocabularySections?.length)&&['vocabulary','Vocabulaire'],exercises.length&&['exercise','Exercices'],item.cultureNotes?.length&&['culture','Clin d’œil']].filter(Boolean);
  const customTabs=language.id==='uzbek'&&Array.isArray(item.chapterTabs)&&item.chapterTabs.length?item.chapterTabs.map((s,i)=>['chapter-'+i,frenchLabel(s.title)||'Partie '+(i+1)]):null;
  const fonTabs=[['vocabulary','Vocabulaire et Expressions'],['grammar','Grammaire'],['dialogue',item.sourceTextKind==='reading'?'Texte':'Dialogue'],['culture','Clin d’œil'],['exercise','Exercices']];
  const lvTabs=latvianSections?[['dialogue','Dialogue'],['grammar','Grammaire'],['vocabulary','Vocabulaire'],['reading','Lecture'],['exercise','Exercices'],['culture','Clin d’œil']].filter(([id])=>latvianSections.some(s=>balticSectionKind(s)===id)):null;
@@ -99,4 +99,5 @@ export default function Colloquial({item,language,url}) {
  </section>}
  </section>;
 }
+
 

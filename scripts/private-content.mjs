@@ -163,7 +163,7 @@ for(const file of layers){
   }
   if(op.kind==='basicsData'){
    assert(op.exportName==='basicsData'&&op.basics&&typeof op.basics==='object','Invalid lesson zero records');
-   const allowed=new Set(['albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','quechua','portuguese_br','malagasy']);
+   const allowed=new Set(['albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin']);
    for(const [language,item] of Object.entries(op.basics)){
     assert(allowed.has(language)&&item.language===language&&!Object.hasOwn(exported.basicsData,language),'Invalid/duplicate basics '+language);
     assert(Array.isArray(item.sections)&&item.sections.length>=4&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')&&r[0]&&r[2])),'Invalid basics rows '+language);
@@ -176,7 +176,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','quechua','portuguese_br','malagasy']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin','turkish','darija','masri']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -184,9 +184,12 @@ for(const file of layers){
     const lastByMethod=new Map();
     for(const item of list)lastByMethod.set(item.methodNumber,Math.max(lastByMethod.get(item.methodNumber)||0,item.sourceLessonNumber));
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:language==='uzbek'?entry.methodNumber:['german','dutch','greek'].includes(language)?2:1;
+     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean'].includes(language)?entry.methodNumber:['german','dutch','greek','darija'].includes(language)?2:1;
+     assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
+     assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
+     assert(language!=='masri'||entry.hieroglyphic===true&&entry.textOnly===true,'Ancient Egyptian must remain separate and text-only');
      assert(language!=='uzbek'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?16:20)&&entry.id===(method===1?'uz-les-':'uz-m2-les-')+entry.sourceLessonNumber),'Invalid Uzbek method');
-     const start=language==='hebrew'&&method===2?64:language==='breton'?0:1;
+     const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:1;
      const last=lastByMethod.get(method)??(start-1);
      assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
      assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
@@ -358,6 +361,7 @@ for(const item of exported.shonaSupplementaryLessons||[]){
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
+
 
 
 
