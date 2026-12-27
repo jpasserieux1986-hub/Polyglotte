@@ -358,6 +358,13 @@
       "scope": {
         "newSourceMethods": "korean units 19–20 (Colloquial original source dialogue, French translations, grammar, vocabulary, answer groups and culture)."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0046.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0046",
+      "scope": {
+        "newSourceMethods": "thai units 1–1; pular units 1–1; irish units 1–1; catalan units 1–1 (source dialogue, translations, notes, exercises)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
