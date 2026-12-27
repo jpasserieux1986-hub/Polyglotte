@@ -163,7 +163,7 @@ for(const file of layers){
     for(const item of list)lastByMethod.set(item.methodNumber,Math.max(lastByMethod.get(item.methodNumber)||0,item.sourceLessonNumber));
     for(const entry of entries){
      const method=language==='hebrew'?entry.sourceVolume:['german','dutch','greek'].includes(language)?2:1;
-     const start=language==='hebrew'&&method===2?64:1;
+     const start=language==='hebrew'&&method===2?64:language==='breton'?0:1;
      const last=lastByMethod.get(method)??(start-1);
      assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
      assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
