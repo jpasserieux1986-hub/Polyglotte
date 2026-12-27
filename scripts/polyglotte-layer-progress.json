@@ -406,6 +406,17 @@
           "chinese": 332
         }
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0051.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0051",
+      "scope": {
+        "newSourceMethods": "thai units 8–10; pular units 10–13; irish units 9–10; catalan units 11–13; finnish units 8–9 (source dialogue, translations, notes, exercises).",
+        "workbookQuizAdditions": {
+          "swahili": 332,
+          "farsi": 332
+        }
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
