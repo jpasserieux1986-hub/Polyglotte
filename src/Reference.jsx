@@ -74,6 +74,7 @@ export function buildIndex(options,base,books,special){
    const collect=(section)=>{for(const r of section?.vocabulary||[]){if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');else add(r.term,r.meaning,r.latin,r.kind)}for(const extra of section?.extra||[])collect(extra)};
    for(const section of [...(x.situations||[]),...(x.dialogues||[]),...(x.readings||[]),x.dialogueSection,x.readingSection,...(x.exerciseGroups||[]),...(x.chapterTabs||[])])collect(section);
   }
+  if((x.id||'').startsWith('uz-'))for(const section of x.chapterTabs||[])if(section.audio!==false)for(const r of section.rows||[])if(Array.isArray(r)&&r.length>=2)add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
   for(const section of x.vocabularySections||[])for(const r of section.rows||[])if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
   for(const w of x.vocabulary||[]){
    if(!Array.isArray(w))add(w.term,w.meaning,w.latin,w.kind)

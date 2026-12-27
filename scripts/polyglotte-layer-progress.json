@@ -482,6 +482,13 @@
           "tigrinya": 332
         }
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0059.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0059",
+      "scope": {
+        "newSourceMethods": "khmer units 7–7; croatian units 6–6; finnish units 18–18; uzbek units 1–5 (source dialogue, translations, notes, exercises)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
