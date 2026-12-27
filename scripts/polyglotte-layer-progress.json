@@ -267,6 +267,13 @@
       "scope": {
         "newSourceMethods": "Greek Méth.2 lessons 31–38, including printed verb tables and combined source note anchors."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0033.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0033",
+      "scope": {
+        "newSourceMethods": "Greek Méth.2 lessons 39–43, including revision and all newly printed future and subjunctive verb fields."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

@@ -185,7 +185,7 @@ function HebrewSourceExercises({item,languageId}){
 function NewSourceVerbTable({item,languageId}){
  const rows=item.sourceVerbTable;
  if(!item.newSourceMethod||!Array.isArray(rows)||!rows.length)return null;
- const fields=[['present','Présent'],['imperfect','Imparfait'],['aorist','Aoriste'],['future','Futur'],['french','Français']].filter(([key])=>rows.some(r=>Object.hasOwn(r,key)));
+ const fields=[['present','Présent'],['imperfect','Imparfait'],['aorist','Aoriste'],['future','Futur'],['futureContinuous','Futur continu'],['futureMomentary','Futur momentané'],['subjunctive','Subjonctif'],['french','Français']].filter(([key])=>rows.some(r=>Object.hasOwn(r,key)));
  return <section className="source-verb-table" aria-label="Verbes de la leçon"><h4>Verbes de la leçon</h4><div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table"><thead><tr>{fields.map(([key,label])=><th key={key} scope="col">{label}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{fields.map(([key])=><td key={key} lang={key==='french'?'fr':googleLanguageCodes[languageId]} style={{whiteSpace:'pre-line',fontSize:key==='french'?12:13}}>{renderFrenchItalics(r[key])}</td>)}</tr>)}</tbody></table></div></section>;
 }
 function NewSourceExtras({item,languageId}){
