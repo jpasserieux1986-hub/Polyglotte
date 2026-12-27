@@ -288,7 +288,7 @@ function cleanAudioText(value,item){
 }
 function dialogueAudioText(content,item){
  let rows=item?item.dialogue:content?.dialogue;
- if(['ko','id'].some(code=>item?.id?.startsWith(code+'-les-')))rows=item.dialogue;
+ if(['ko','id','th','km','ca','hr','ga','fi','ff','pular','uz'].some(code=>item?.id?.startsWith(code+'-les-')))rows=item.dialogue;
  else if(item?.dialogueSection?.lines?.length)rows=item.dialogueSection.lines;
  else if(item?.dialogues?.length)rows=item.dialogues.flatMap(d=>d.lines||[]);
  else if(item?.readingSection?.lines?.length&&!rows?.length)rows=item.readingSection.lines;

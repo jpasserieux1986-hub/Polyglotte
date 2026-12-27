@@ -373,6 +373,17 @@
         "newSourceMethods": "thai units 2–2; pular units 2–3; irish units 2–3; catalan units 2–3; finnish units 1–1 (source dialogue, translations, notes, exercises).",
         "workbookData": "Workbook quizzes, verb dictionaries and Darija grammar; populated cells preserved, partial quizzes in progress."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0048.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0048",
+      "scope": {
+        "newSourceMethods": "thai units 3–4; pular units 4–6; irish units 4–5; catalan units 4–6; finnish units 2–3 (source dialogue, translations, notes, exercises).",
+        "workbookQuizAdditions": {
+          "italian": 97,
+          "portuguese": 97
+        }
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
