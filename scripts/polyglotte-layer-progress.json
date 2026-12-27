@@ -531,6 +531,13 @@
       "scope": {
         "newSourceMethods": "khmer method 1 units 17–18; croatian method 1 units 18–20; uzbek method 2 units 15–20 (source dialogue, translations, notes, exercises)."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0066.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0066",
+      "scope": {
+        "newSourceMethods": "lithuanian method 1 units 1–7; estonian method 1 units 1–15; latvian method 1 units 1–10; fon method 1 units 1–14 (source dialogue, translations, notes, exercises)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

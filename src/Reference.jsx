@@ -70,15 +70,15 @@ export function buildIndex(options,base,books,special){
    const row=seen.get(id)
    if(!row.refs.includes(o))row.refs.push(o)
   }
-  if(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz)-les-/.test(x.id||'')){
+  if(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz|lt|et|lv|fon)-les-/.test(x.id||'')){
    const collect=(section)=>{for(const r of section?.vocabulary||[]){if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');else add(r.term,r.meaning,r.latin,r.kind)}for(const extra of section?.extra||[])collect(extra)};
    for(const section of [...(x.situations||[]),...(x.dialogues||[]),...(x.readings||[]),x.dialogueSection,x.readingSection,...(x.exerciseGroups||[]),...(x.chapterTabs||[])])collect(section);
   }
-  if((x.id||'').startsWith('uz-'))for(const section of x.chapterTabs||[])if(section.audio!==false)for(const r of section.rows||[])if(Array.isArray(r)&&r.length>=2)add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
+  if(/^(uz|lv)-/.test(x.id||''))for(const section of x.chapterTabs||[])if(section.audio!==false&&(!x.id.startsWith('lv-')||/^(Vocabulaire|Lexique|Lecture)/i.test(section.title||'')))for(const r of section.rows||[])if(Array.isArray(r)&&r.length>=2)add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
   for(const section of x.vocabularySections||[])for(const r of section.rows||[])if(Array.isArray(r))add(r[0],r.length===2?r[1]:r[2],r.length>2?r[1]:'','Lexique');
   for(const w of x.vocabulary||[]){
    if(!Array.isArray(w))add(w.term,w.meaning,w.latin,w.kind)
-   else if(x.id?.startsWith('wo-')||(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz)-les-/.test(x.id||'')&&w.length===2))add(w[0],w[1],'',w[2])
+   else if(x.id?.startsWith('wo-')||(/^(ko|id|th|km|ca|hr|ga|fi|ff|pular|uz|lt|et|lv|fon)-les-/.test(x.id||'')&&w.length===2))add(w[0],w[1],'',w[2])
    else add(w[0],w[2],w[1],w[3])
   }
   if(o.supplementary){
@@ -137,4 +137,5 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
 }
+
 

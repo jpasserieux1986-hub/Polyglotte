@@ -162,7 +162,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -344,5 +344,6 @@ for(const item of exported.shonaSupplementaryLessons||[]){
 const output=Object.entries(exported).map(([name,value])=>'export const '+name+' = '+JSON.stringify(value)+';');
 await writeFile(new URL('../src/private-methods.js',here),output.join('\n')+'\n');
 console.log('Polyglotte: authenticated private content and added languages applied, '+layers.length+' later layers.');
+
 
 
