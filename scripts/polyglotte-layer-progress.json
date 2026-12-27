@@ -648,6 +648,104 @@
         "basicsData": "Introduction lesson zero: arabic",
         "newSourceMethods": "swedish through lesson 49; greek_ancient through lesson 53; indonesian through lesson 45; chinese through lesson 34; japanese through lesson 66; arabic through lesson 20; kabyle through lesson 10"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0082.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0082",
+      "scope": {
+        "newSourceMethods": "masri through lesson 63"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0083.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0083",
+      "scope": {
+        "newSourceMethods": "masri through lesson 69"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0084.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0084",
+      "scope": {
+        "newSourceMethods": "masri through lesson 72"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0085.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0085",
+      "scope": {
+        "newSourceMethods": "masri through lesson 76"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0086.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0086",
+      "scope": {
+        "newSourceMethods": "masri through lesson 80"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0087.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0087",
+      "scope": {
+        "newSourceMethods": "masri through lesson 85"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0088.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0088",
+      "scope": {
+        "newSourceMethods": "masri through lesson 89"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0089.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0089",
+      "scope": {
+        "newSourceMethods": "masri through lesson 97"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0090.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0090",
+      "scope": {
+        "newSourceMethods": "masri through lesson 101"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0091.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0091",
+      "scope": {
+        "newSourceMethods": "kabyle through lesson 2"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0092.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0092",
+      "scope": {
+        "newSourceMethods": "kabyle through lesson 3"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0093.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0093",
+      "scope": {
+        "newSourceMethods": "kabyle through lesson 7"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0094.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0094",
+      "scope": {
+        "newSourceMethods": "kabyle through lesson 12"
+      }
+    },
+    {
+      "file": "polyglotte-private-layer-0095.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0095",
+      "scope": {
+        "newSourceMethods": "kabyle through lesson 13"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
