@@ -95,6 +95,7 @@ exported.turkishSupplementaryAdditions=[];
 exported.russianSupplementaryAdditions=[];
 exported.cultureNotes={};
 exported.newSourceMethods={};
+exported.greekVerbTable={sections:[]};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
 const patchable=new Set(['sourceNotes','exercises','partialNotes','subtitle','sourceLimitations','notesStatus','partial','sourceUnpairedFrench','introduction','course','sourceRefs','sourceInlineRefs','rowNumbers','pronunciationStatus','fillExercises','sourceOtherExercises','sourceTitleRefs','titleGloss','sourceTitleLatin','missingPrintedPages','title','dialogue','sourceTitleInlineRefs','sourceTitle','missingSourcePages','sourcePages','dialogueTitle','dialogueTitleFrench','sourcePhysicalPages','sourcePronunciationNotes','isReview','grammar','sourcePrintedPages','leaves','sourcePronunciation','sourcePronunciationPages','missingAnchorNumbers','sourceAnchorReconstructedNumbers','sourcePronunciationStatus','sourceContext','sourceEditorialNote','sourceAdditionalReading','sourceGrammarRecap','sourceUnpairedCorrections','writingPractice','sourceMethodNotes','titleOriginal','pronunciationNotes']);
 for(const file of layers){
@@ -111,6 +112,16 @@ for(const file of layers){
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
+  if(op.kind==='greekVerbTable'){
+   assert(op.exportName==='greekVerbTable'&&op.table&&Array.isArray(op.table.sections)&&op.table.sections.length>0,'Invalid Greek verb table');
+   assert(exported.greekVerbTable.sections.length===0,'Greek verb table must not be overwritten');
+   for(const section of op.table.sections){
+    assert(Array.isArray(section.columns)&&section.columns.length>0&&section.columns.every(c=>typeof c==='string')&&Array.isArray(section.rows)&&section.rows.length>0,'Invalid Greek verb section');
+    for(const row of section.rows)assert(Number.isInteger(row.page)&&row.page>=282&&row.page<=288&&Array.isArray(row.cells)&&row.cells.length===section.columns.length&&row.cells.every(c=>typeof c==='string')&&(row.searchFrench==null||typeof row.searchFrench==='string')&&(row.searchGreek==null||typeof row.searchGreek==='string'),'Invalid Greek verb entry');
+   }
+   assert([282,283,284,285,286,287,288].every(p=>op.table.sections.some(section=>section.rows.some(row=>row.page===p))),'Greek verb pages incomplete');
+   exported.greekVerbTable=op.table;console.log('Polyglotte: Greek verb table '+op.table.sections.reduce((n,s)=>n+s.rows.length,0)+' entries.');continue;
+  }
   if(op.kind==='newSourceMethodPatch'){
    assert(op.exportName==='newSourceMethods'&&typeof op.language==='string'&&Array.isArray(op.entries),'Invalid new source patch');
    const list=exported.newSourceMethods[op.language];assert(Array.isArray(list),'Unknown new source patch language');
@@ -120,7 +131,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -128,9 +139,10 @@ for(const file of layers){
     const lastByMethod=new Map();
     for(const item of list)lastByMethod.set(item.methodNumber,Math.max(lastByMethod.get(item.methodNumber)||0,item.sourceLessonNumber));
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:['german','dutch'].includes(language)?2:1;
+     const method=language==='hebrew'?entry.sourceVolume:['german','dutch','greek'].includes(language)?2:1;
      const start=language==='hebrew'&&method===2?64:1;
      const last=lastByMethod.get(method)??(start-1);
+     assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
      assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
      assert(typeof entry.id==='string'&&!ids.has(entry.id)&&entry.methodNumber===method&&entry.newSourceMethod===true&&entry.sourceLessonNumber===last+1,'Duplicate or non-contiguous new source lesson: '+language+' volume '+method);
      assert(typeof entry.title==='string'&&typeof entry.sourceTitle==='string'&&Array.isArray(entry.dialogue)&&entry.dialogue.every(r=>Array.isArray(r)&&r.length>=4)&&Array.isArray(entry.sourceNotes)&&Array.isArray(entry.exercises),'Invalid source content: '+entry.id);

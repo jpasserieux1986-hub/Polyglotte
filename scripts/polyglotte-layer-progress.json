@@ -239,6 +239,13 @@
       "scope": {
         "newSourceMethods": "Norwegian source lessons 95–100 complete, including final literary reading. All 220 Hebrew and Norwegian lessons."
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0029.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0029",
+      "scope": {
+        "newSourceMethods": "Greek Méth.2 lessons 1–4, complete Greek verb index, PDF pages 282–288 (253 source entries)."
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
