@@ -567,6 +567,14 @@
       "scope": {
         "newSourceMethods": "lingala through lesson 25; quechua through lesson 25; portuguese_br through lesson 20"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0071.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0071",
+      "scope": {
+        "basicsData": "Introduction lesson zero: malagasy",
+        "newSourceMethods": "portuguese_br through lesson 101; malagasy through lesson 30"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."

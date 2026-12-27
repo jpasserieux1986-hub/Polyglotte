@@ -85,11 +85,13 @@ export function buildIndex(options,base,books,special){
    for(const [f,l,t] of special?.[o.id]||[])add(t,f,l)
    for(const pair of extra[o.id]?.split(';')||[])add(...pair.split('='))
   }
-  for(const d of x.dialogue||[]){
+  for(const [index,d] of (x.dialogue||[]).entries()){
+   if(x.textOnly||x.sourceTextOnlyRows?.includes(index))continue;
    if(Array.isArray(d)){if(x.id?.startsWith('wo-'))add(d[1],d[2],'','Dialogue',true);else add(d[1],d[3]??d[2],d.length>3?d[2]:'','Dialogue',true)}
    else add(d.original,d.fr,d.latin,'Dialogue',true)
   }
   for(const e of x.exercises||[]){
+   if(x.textOnly||e.textOnly)continue;
    if(e.direction?.endsWith('-fr'))add(e.prompt,e.solution,'','Exercice',true)
    if(e.direction?.startsWith('fr-')&&e.translation)add(e.solution,e.translation,'','Exercice',true)
   }
@@ -137,5 +139,6 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
 }
+
 
 
