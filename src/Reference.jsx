@@ -83,7 +83,7 @@ export function buildIndex(options,base,books,special){
     const native=r.term||r.native||r.original||r.word||r.transliteration
     const french=r.meaning??r.fr??r.french??r.translation??r.definition
     const entry=add(native,french,r.latin??(r.native?r.transliteration:'')??r.pronunciation??'',r.kind||kind,false,r.textOnly||r.noAudio)
-    if(entry&&x.id==='hu-assimil-les-87'&&Number.isInteger(r.printedPage)){const form={forms:r.sourceForms||'',page:r.printedPage,lesson:r.sourceLessonNumber};entry.sourceLexicon??=[];if(!entry.sourceLexicon.some(v=>v.page===form.page&&v.forms===form.forms))entry.sourceLexicon.push(form)}
+    if(entry&&x.lexicon===true&&Number.isInteger(r.printedPage)){const form={forms:r.sourceForms||'',page:r.printedPage,lesson:r.sourceLessonNumber};entry.sourceLexicon??=[];if(!entry.sourceLexicon.some(v=>v.page===form.page&&v.forms===form.forms))entry.sourceLexicon.push(form)}
    }
   }
   function line(d,kind='Dialogue',noAudio=false,reading=false){

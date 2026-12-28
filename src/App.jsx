@@ -491,7 +491,7 @@ export default function App(){
   const opts=items.map((item,index)=>{
    const review=item.isReview===true||(item.isReview!==false&&/r[ée]visions?/i.test(item.title));
    const n=item.sourceLessonNumber??index+1;
-   const name=(item.pocketGuide||item.sourceAppendix)?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+n:'Méthode '+(++seq);
+   const name=(item.pocketGuide||item.sourceAppendix||item.sourceAnnex)?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+n:'Méthode '+(++seq);
    return {key:'supp:'+item.id,level:(item.level||language.levels[0]||'A0').split(/[-–]/)[0],lesson:n,supplementary:true,id:item.id,label:numberedMethods||themed?methodLabel+' – '+name:name};
   });
   methodOptions.push(...opts);
