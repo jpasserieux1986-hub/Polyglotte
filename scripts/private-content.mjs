@@ -182,7 +182,7 @@ for(const file of layers){
     const list=exported.newSourceMethods[language]??=[];
     const ids=new Set(list.map(x=>x.id));
     const lastByMethod=new Map();
-    const methodKey=(method,item)=>language==='hungarian'&&item.generatedCourse?'original-'+method:method;
+    const methodKey=(method,item)=>['hungarian','kyrgyz'].includes(language)&&item.generatedCourse?'original-'+method:method;
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
      const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle','masri'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
