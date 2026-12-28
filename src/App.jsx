@@ -491,7 +491,7 @@ export default function App(){
   const opts=items.map((item,index)=>{
    const review=item.isReview===true||(item.isReview!==false&&/r[ée]visions?/i.test(item.title));
    const n=item.sourceLessonNumber??index+1;
-   const name=item.pocketGuide?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+n:'Méthode '+(++seq);
+   const name=(item.pocketGuide||item.sourceAppendix)?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+n:'Méthode '+(++seq);
    return {key:'supp:'+item.id,level:(item.level||language.levels[0]||'A0').split(/[-–]/)[0],lesson:n,supplementary:true,id:item.id,label:numberedMethods||themed?methodLabel+' – '+name:name};
   });
   methodOptions.push(...opts);
@@ -612,7 +612,7 @@ function Review({item,language,languageId,noteRequest}){
  const hasBook=item.reviewPages||item.scans?.length||languageId==='portuguese'
  return <section className="supplementary-workspace" style={{minWidth:0}}>
  <nav className="tabs" aria-label="Chapitre de révision">
- <button className={supplementaryTab==='review'?'active':''} onClick={()=>setTab('review')}>Révision</button>
+ <button className={supplementaryTab==='review'?'active':''} onClick={()=>setTab('review')}>{item.sourceAppendix?'Grammaire':'Révision'}</button>
  {!!item.dialogue?.length&&<button className={supplementaryTab==='dialogue'?'active':''} onClick={()=>setTab('dialogue')}>Dialogue</button>}
  <button className={supplementaryTab==='culture'?'active':''} onClick={()=>setTab('culture')}>Clin d’œil</button></nav>
  {supplementaryTab==='culture'&&<CulturePanel language={languageId} item={item}/>}
