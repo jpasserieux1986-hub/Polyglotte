@@ -83,7 +83,7 @@ export function buildIndex(options,base,books,special){
     const native=r.term||r.native||r.original||r.word||r.transliteration
     const french=r.meaning??r.fr??r.french??r.translation??r.definition
     const entry=add(native,french,r.latin??(r.native?r.transliteration:'')??r.pronunciation??'',r.kind||kind,false,r.textOnly||r.noAudio)
-    if(entry&&x.lexicon===true&&Number.isInteger(r.printedPage)){const form={forms:r.sourceForms||'',page:r.printedPage,lesson:r.sourceLessonNumber};entry.sourceLexicon??=[];if(!entry.sourceLexicon.some(v=>v.page===form.page&&v.forms===form.forms))entry.sourceLexicon.push(form)}
+    if(entry&&x.lexicon===true&&Number.isInteger(r.printedPage)){const form={forms:r.sourceForms||'',page:r.printedPage,lesson:r.sourceLessonNumber,englishPage:r.sourceEnglishPrintedPage,formsEdition:r.sourceFormsEdition,lessonEdition:r.sourceLessonNumberEdition};entry.sourceLexicon??=[];if(!entry.sourceLexicon.some(v=>v.page===form.page&&v.forms===form.forms))entry.sourceLexicon.push(form)}
    }
   }
   function line(d,kind='Dialogue',noAudio=false,reading=false){
@@ -178,7 +178,7 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
  const local=<div className="pg-native">{r.noAudio||(language.id==='darija'&&r.refs.every(o=>o.id?.startsWith('darija-pocket-'))&&!/\p{Script=Arabic}/u.test(r.term))?<span dir="auto">{r.term}</span>:<a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>}{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian','english','spanish','catalan'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
  const french=<div className="pg-french">{r.fr}</div>
- return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs">{r.sourceLexicon?.map((v,i)=><small key={'source-lexicon-'+i} style={{display:'block',whiteSpace:'normal'}}>Lexique du manuel · p. {v.page}{v.lesson?' · Leçon '+v.lesson:''}{v.forms?' · Formes : '+v.forms:''}</small>)}<small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}{r.noAudio?' · Texte seul':''}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
+ return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs">{r.sourceLexicon?.map((v,i)=><small key={'source-lexicon-'+i} style={{display:'block',whiteSpace:'normal'}}>Lexique du manuel · p. {v.page}{v.englishPage?' · Mot vérifié dans l’édition anglaise p. '+v.englishPage:''}{v.lesson?' · Leçon '+v.lesson+(v.lessonEdition==='EN'?' (éd. anglaise)':''):''}{v.forms?' · Formes'+(v.formsEdition==='EN'?' (éd. anglaise)':'')+' : '+v.forms:''}</small>)}<small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}{r.noAudio?' · Texte seul':''}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
