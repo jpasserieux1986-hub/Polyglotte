@@ -191,7 +191,7 @@ for(const file of layers){
      assert(language!=='greek_ancient'||entry.textOnly===true,'Ancient Greek source must be text-only');
      assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
      assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
-     assert(language!=='masri'||(method===1&&entry.hieroglyphic===true&&entry.textOnly===true)||(method===2&&!entry.hieroglyphic&&!entry.textOnly&&/^egypt-colloq-les-\d+$/.test(entry.id)),'Egyptian source methods must remain distinct: ancient text-only and modern spoken Egyptian');
+     assert(language!=='masri'||(method===1&&entry.hieroglyphic===true&&entry.textOnly===true)||(method===2&&!entry.hieroglyphic&&!entry.textOnly&&(/^egypt-colloq-les-\d+$/.test(entry.id)||(entry.sourceAnnex===true&&({17:'egypt-colloq-proverbes',18:'egypt-colloq-lecture',19:'egypt-colloq-lexicon'})[entry.sourceLessonNumber]===entry.id))),'Egyptian source methods must remain distinct: ancient text-only and modern spoken Egyptian');
      assert(language!=='uzbek'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?16:20)&&entry.id===(method===1?'uz-les-':'uz-m2-les-')+entry.sourceLessonNumber),'Invalid Uzbek method');
      const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:language==='bulgarian'?53:language==='japanese'?52:1;
      const key=methodKey(method,entry);const last=lastByMethod.get(key)??(start-1);
