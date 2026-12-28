@@ -605,6 +605,17 @@ function Course({text}){
  })}</tr>)}
  </tbody></table></div>)
 }
+function AppendixNote({text}){
+ const lines=String(text??'').split('\n'), chunks=[];
+ for(const line of lines){
+  const cells=line.includes(' | ')?line.split(' | ').map(x=>x.trim()):null;
+  const last=chunks.at(-1);
+  if(cells&&Array.isArray(last)&&last[0].length===cells.length)last.push(cells);
+  else if(cells)chunks.push([cells]);
+  else chunks.push(line);
+ }
+ return <>{chunks.map((chunk,i)=>typeof chunk==='string'?<div key={i} style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(chunk)}</div>:chunk.length>=2?<div key={i} className="source-appendix-table" style={{overflowX:'auto',maxWidth:'100%',marginBlock:8}} tabIndex={0}><table style={{borderCollapse:'collapse',width:'100%',textAlign:'left'}}><tbody>{chunk.map((row,j)=><tr key={j}>{row.map((cell,k)=><td key={k} style={{padding:5,minWidth:65,border:'1px solid #bdc9cd',verticalAlign:'top'}}>{renderFrenchItalics(cell)}</td>)}</tr>)}</tbody></table></div>:<div key={i} style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(chunk[0].join(' | '))}</div>)}</>;
+}
 function Review({item,language,languageId,noteRequest}){
  const [supplementaryTab,setTab]=useState('review')
  const [open,show]=useState(false)
@@ -625,7 +636,7 @@ function Review({item,language,languageId,noteRequest}){
  <NewSourceVerbTable item={item} languageId={languageId}/>
  {item.newSourceMethod&&item.sourceAuditNotes&&<p className="muted" role="note">{Array.isArray(item.sourceAuditNotes)?item.sourceAuditNotes.join(' · '):item.sourceAuditNotes}</p>}
  {item.course?<Course text={item.course}/>:<>
- {!inlineNotes&&item.sourceNotes?.map((n,i)=><React.Fragment key={i}><p id={sourceNoteId(item,n.number??(item.newSourceMethod?'unnumbered-'+(i+1):i+1))} tabIndex={-1} style={{whiteSpace:'pre-wrap'}}><strong>{n.number??''} {item.newSourceMethod&&n.title&&frenchLabel(n.title)+' — '}</strong>{renderFrenchItalics(n.text)}</p><SourceNoteCrops item={item} number={n.number??i+1}/></React.Fragment>)}
+ {!inlineNotes&&item.sourceNotes?.map((n,i)=><React.Fragment key={i}>{item.id==='gd-colloquial-grammar-17'?<div id={sourceNoteId(item,n.number??i+1)} tabIndex={-1} style={{marginBlock:'1em'}}><strong>{n.number??''} {n.title&&frenchLabel(n.title)+' — '}</strong><AppendixNote text={n.text}/></div>:<p id={sourceNoteId(item,n.number??(item.newSourceMethod?'unnumbered-'+(i+1):i+1))} tabIndex={-1} style={{whiteSpace:'pre-wrap'}}><strong>{n.number??''} {item.newSourceMethod&&n.title&&frenchLabel(n.title)+' — '}</strong>{renderFrenchItalics(n.text)}</p>}<SourceNoteCrops item={item} number={n.number??i+1}/></React.Fragment>)}
  {!inlineNotes&&!item.sourceNotes?.length&&item.grammar?.map((g,i)=>{const [title,example,body]=Array.isArray(g)?g:[g.title,g.example,g.text];return <div id={sourceNoteId(item,i+1)} tabIndex={-1} key={i}><h4>{frenchLabel(title)}</h4>{example&&<em style={{whiteSpace:'pre-wrap'}}>{example}</em>}<p style={{whiteSpace:'pre-wrap'}}>{renderFrenchItalics(body)}</p>{g.rows?.length>0&&<SourceVocabularySections item={{vocabularySections:[g]}} languageId={languageId}/>}</div>})}
  
  {hasBook&&<><p>{item.sourceNotes?.length||item.grammar?.length?'Les pages originales restent consultables en complément.':'Transcription en cours. Le cours original reste disponible provisoirement.'}</p>
