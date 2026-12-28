@@ -775,6 +775,14 @@
       "scope": {
         "newSourceMethods": "arabic through lesson 100"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0100.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0100",
+      "scope": {
+        "basicsData": "Introduction hongrois (cours original)",
+        "newSourceMethods": "Hungarian — 5 original A0 lessons, not Assimil"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
