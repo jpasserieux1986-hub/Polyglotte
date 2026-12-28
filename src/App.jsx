@@ -612,7 +612,7 @@ function Review({item,language,languageId,noteRequest}){
  const hasBook=item.reviewPages||item.scans?.length||languageId==='portuguese'
  return <section className="supplementary-workspace" style={{minWidth:0}}>
  <nav className="tabs" aria-label="Chapitre de révision">
- <button className={supplementaryTab==='review'?'active':''} onClick={()=>setTab('review')}>{item.sourceAppendix?'Grammaire':'Révision'}</button>
+ <button className={supplementaryTab==='review'?'active':''} onClick={()=>setTab('review')}>{item.sourceAppendix?(item.lexicon?'Lexique':'Grammaire'):'Révision'}</button>
  {!!item.dialogue?.length&&<button className={supplementaryTab==='dialogue'?'active':''} onClick={()=>setTab('dialogue')}>Dialogue</button>}
  <button className={supplementaryTab==='culture'?'active':''} onClick={()=>setTab('culture')}>Clin d’œil</button></nav>
  {supplementaryTab==='culture'&&<CulturePanel language={languageId} item={item}/>}
