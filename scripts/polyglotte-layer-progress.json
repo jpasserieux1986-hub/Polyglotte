@@ -949,6 +949,13 @@
         "patches": "French Hungarian edition source-fidelity corrections",
         "newSourceMethods": "tamil through lesson 50; slovak through lesson 11; slovenian through lesson 11; scottish_gaelic through lesson 10; gujarati through lesson 7"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0124.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0124",
+      "scope": {
+        "newSourceMethods": "tamil through lesson 56; slovenian through lesson 12; scottish_gaelic through lesson 12; mongolian through lesson 6"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
