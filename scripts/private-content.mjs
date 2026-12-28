@@ -163,7 +163,7 @@ for(const file of layers){
   }
   if(op.kind==='basicsData'){
    assert(op.exportName==='basicsData'&&op.basics&&typeof op.basics==='object','Invalid lesson zero records');
-   const allowed=new Set(['albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian']);
+   const allowed=new Set(['albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati']);
    for(const [language,item] of Object.entries(op.basics)){
     assert(allowed.has(language)&&item.language===language&&!Object.hasOwn(exported.basicsData,language),'Invalid/duplicate basics '+language);
     assert(Array.isArray(item.sections)&&item.sections.length>=4&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')&&r[0]&&r[2])),'Invalid basics rows '+language);
@@ -176,7 +176,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese']);
+   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -185,13 +185,13 @@ for(const file of layers){
     const methodKey=(method,item)=>language==='hungarian'&&item.generatedCourse?'original-'+method:method;
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
+     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle','masri'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
      assert(language!=='german'||[2,3].includes(method),'Invalid German method');
      assert(!['italian','indonesian','kabyle'].includes(language)||[1,2].includes(method),'Invalid method number');
      assert(language!=='greek_ancient'||entry.textOnly===true,'Ancient Greek source must be text-only');
      assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
      assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
-     assert(language!=='masri'||entry.hieroglyphic===true&&entry.textOnly===true,'Ancient Egyptian must remain separate and text-only');
+     assert(language!=='masri'||(method===1&&entry.hieroglyphic===true&&entry.textOnly===true)||(method===2&&!entry.hieroglyphic&&!entry.textOnly&&/^egypt-colloq-les-\d+$/.test(entry.id)),'Egyptian source methods must remain distinct: ancient text-only and modern spoken Egyptian');
      assert(language!=='uzbek'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?16:20)&&entry.id===(method===1?'uz-les-':'uz-m2-les-')+entry.sourceLessonNumber),'Invalid Uzbek method');
      const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:language==='bulgarian'?53:language==='japanese'?52:1;
      const key=methodKey(method,entry);const last=lastByMethod.get(key)??(start-1);
