@@ -783,6 +783,13 @@
         "basicsData": "Introduction hongrois (cours original)",
         "newSourceMethods": "Hungarian — 5 original A0 lessons, not Assimil"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0101.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0101",
+      "scope": {
+        "newSourceMethods": "Hungarian supplied English Assimil — lessons 1–7 (French translation; includes revision 7)"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
