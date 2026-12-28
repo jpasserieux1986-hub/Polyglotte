@@ -846,6 +846,13 @@
       "scope": {
         "patches": "French Hungarian edition source-fidelity corrections"
       }
+    },
+    {
+      "file": "polyglotte-private-layer-0110.enc",
+      "keyName": "POLYGLOTTE_OVERLAY_KEY_L0110",
+      "scope": {
+        "newSourceMethods": "hungarian through lesson 63"
+      }
     }
   ],
   "maintenance": "Add independent encrypted layers; do not overwrite or decrypt predecessor layers outside protected builds. Keep new source data and keys out of public GitHub plaintext. Test the protected deployment before aliasing. Existing source modules stay unchanged."
