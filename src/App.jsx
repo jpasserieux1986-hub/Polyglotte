@@ -480,6 +480,14 @@ function studySelection(id,key){
  return {...route,lesson:first??1};
 }
 
+const languageThemes = {"albanian":["#982e36","#d6a75d","steps"],"german":["#82542b","#d8ac56","weave"],"amharic":["#316942","#d6a842","diamond"],"english":["#32587a","#b47370","stripes"],"masri":["#76602b","#cfa45a","steps"],"sudanese":["#6e4936","#d79b62","diamond"],"arabic":["#47613a","#b9a56b","diamond"],"armenian":["#91433f","#d68e52","weave"],"azeri":["#236679","#83b9aa","diamond"],"bambara":["#795034","#d59b4f","weave"],"basque":["#27694b","#c46c63","cross"],"bhojpuri":["#955022","#dbab52","dots"],"belarusian":["#963d46","#bbc5a2","weave"],"burmese":["#906025","#c8a548","steps"],"bosnian":["#535a91","#d4b75a","diamond"],"breton":["#424852","#9aadb8","stripes"],"bulgarian":["#3d6748","#be8b73","weave"],"catalan":["#93533a","#d5ac4e","stripes"],"chinese":["#9c392c","#d8b05e","steps"],"korean":["#3e608b","#bd7779","cross"],"croatian":["#913a43","#91a8c0","checker"],"danish":["#893c45","#d6a8a9","cross"],"dari":["#6e5346","#9cbeae","diamond"],"darija":["#236657","#c29a56","diamond"],"egyptian_ancient":["#816029","#c9a454","steps"],"spanish":["#9b452e","#dbb253","stripes"],"estonian":["#365c83","#8caabf","stripes"],"finnish":["#385d8e","#97b7d2","cross"],"fon":["#5b6935","#d0a35f","weave"],"scottish_gaelic":["#4b527a","#7ea38d","weave"],"georgian":["#9a4146","#d2a160","cross"],"greek":["#2e6492","#8dbbd2","wave"],"greek_ancient":["#856040","#c1a47c","steps"],"gujarati":["#84502e","#d6a66f","dots"],"hausa":["#396751","#b0a66a","diamond"],"hebrew":["#375a8a","#7ea5cf","stripes"],"hungarian":["#865044","#92ad80","weave"],"igbo":["#664f73","#c79f65","weave"],"indonesian":["#9b3b40","#cfa49a","weave"],"irish":["#366447","#c6a365","wave"],"icelandic":["#3c5a79","#8dacc0","wave"],"italian":["#36704e","#bd8274","stripes"],"japanese":["#9e392e","#d4a999","dots"],"kabyle":["#356976","#d6a44f","diamond"],"kannada":["#8f4d28","#d2b358","steps"],"khmer":["#775338","#c1a875","steps"],"kyrgyz":["#9a4240","#d9ba62","dots"],"kurmanji":["#4a6a40","#d7ae52","diamond"],"lao":["#795376","#c6a771","weave"],"latin":["#8b5341","#c7ae7a","steps"],"latvian":["#853b4f","#b8a2a3","weave"],"lingala":["#37658b","#d3ae50","weave"],"lithuanian":["#526741","#c8a94b","weave"],"macedonian":["#9c4931","#d7b056","dots"],"malayalam":["#43684d","#d5b16a","weave"],"malagasy":["#8c463b","#9eae83","weave"],"maltese":["#9b4546","#c0ada8","cross"],"marathi":["#995323","#d9b55b","dots"],"mongolian":["#435d86","#d6a358","steps"],"dutch":["#9b5525","#e0b06e","stripes"],"nepali":["#8d394a","#819bc2","steps"],"norwegian":["#336078","#9fc0d1","wave"],"occitan":["#954b37","#d5b258","cross"],"odia":["#8d503c","#cba677","weave"],"uzbek":["#327174","#d2a95b","diamond"],"pashto":["#4e654a","#c5a66f","diamond"],"punjabi":["#8d5427","#d9ad60","weave"],"farsi":["#356d70","#80b5b3","diamond"],"polish":["#943b50","#d9a9ae","stripes"],"portuguese_br":["#3e7048","#d5ba5a","wave"],"portuguese":["#4a6747","#b97863","diamond"],"pular":["#6b573c","#d2ad60","weave"],"quechua":["#785167","#d5aa63","steps"],"romanian":["#4b5c8b","#d4ac57","weave"],"russian":["#465d89","#a496b7","stripes"],"serbian":["#8c3d4c","#91a0b7","stripes"],"shona":["#4f683f","#d2ad60","steps"],"sindhi":["#8b4249","#d2a15d","diamond"],"slovak":["#465b96","#bfa0ae","cross"],"slovenian":["#356777","#a2b6bf","cross"],"swedish":["#355f99","#d9b550","cross"],"swahili":["#286b62","#c4a46d","wave"],"tagalog":["#46618a","#d8bb65","dots"],"tamazight":["#366758","#cbb16d","diamond"],"tamil":["#863e3c","#d4a75d","steps"],"czech":["#405b8a","#bf9197","stripes"],"chechen":["#3a6948","#b67d71","diamond"],"telugu":["#825d2b","#d8aa60","steps"],"thai":["#754d6d","#d8b46b","cross"],"tigrinya":["#426b56","#d6b25f","weave"],"turkish":["#993b3b","#d4a39c","dots"],"ukrainian":["#315f96","#d9b84f","stripes"],"vietnamese":["#9a472f","#d7b65a","dots"],"wolof":["#53673b","#d2a754","weave"],"xhosa":["#775035","#c0aa86","checker"],"zulu":["#5b596b","#caae78","checker"]};
+function languageThemeStyle(id){
+ const [accent,ornament,motif]=languageThemes[id]||['#367d78','#b4c9ba','diamond'];
+ const rgb=[1,3,5].map(i=>parseInt(accent.slice(i,i+2),16));
+ const soft='#'+rgb.map(v=>Math.round(255+(v-255)*.08).toString(16).padStart(2,'0')).join('');
+ return {motif,style:{'--pg-accent':accent,'--pg-ornament':ornament,'--pg-soft':soft}};
+}
+
 export default function App(){
  const historyRef=useRef(null);
  if(historyRef.current===null)historyRef.current=readStudyHistory();
@@ -622,7 +630,35 @@ export default function App(){
  function updateAnswer(index,value){setAnswers(prev=>prev.map((answer,i)=>i===index?value:answer))}
  const score=content?content.exercises.reduce((total,exercise,index)=>total+(exercise.accepted.some(answer=>normalize(answer)===normalize(answers[index]))?1:0),0):0;
  const verbDictionaryView=<section className="paper verb-dictionary"><div className="section-kicker">DARija · OUTIL DE RÉFÉRENCE</div><h3>Dictionnaire des verbes</h3><p className="muted">Recherchez en français ou en darija (translittération ou alphabet arabe). Les formes du présent, du passé et du futur sont prises en compte.</p><label className="verb-search-label" htmlFor="verb-search">Rechercher en français ou en darija</label><input id="verb-search" className="verb-search-input" type="search" value={verbSearch} onChange={e=>setVerbSearch(e.target.value)} placeholder="Ex. : dormir, kayn3s, n3s…" autoComplete="off"/><div className="verb-search-meta">{verbSearch.trim()?`${matchingVerbs.length} résultat${matchingVerbs.length>1?'s':''} pour « ${verbSearch.trim()} »`:'Saisissez un mot pour afficher les résultats.'}</div>{verbSearch.trim()&&<div className="verb-results">{matchingVerbs.length?matchingVerbs.map((item,index)=><article className="verb-result" key={`${item.verb}-${index}`}><h4>{item.verb}</h4><div className="verb-result-columns"><div><span className="verb-column-label">Traduction / formes / phrase</span><p>{item.answer||'—'}</p></div>{item.extra&&<div><span className="verb-column-label">Complément</span><p>{item.extra}</p></div>}</div></article>):<p className="verb-no-results">Aucun verbe trouvé. Essayez une autre orthographe.</p>}</div>}</section>;
- return <div className="app-shell" data-dialogue-french-hidden={hideDialogueFrench?"true":undefined} data-source-size={languageId==='hebrew'?'18':languageId==='tamazight'&&currentBook?.generatedCourse?'13':isArabicScript(languageId)?'17':'13'} onClickCapture={copyAudioFromClick}>
+ const theme=languageThemeStyle(languageId);
+ return <div className="app-shell" data-language-theme={theme.motif} style={theme.style} data-dialogue-french-hidden={hideDialogueFrench?"true":undefined} data-source-size={languageId==='hebrew'?'18':languageId==='tamazight'&&currentBook?.generatedCourse?'13':isArabicScript(languageId)?'17':'13'} onClickCapture={copyAudioFromClick}>
+  <style>{`
+/* Polyglotte language identities: only accent UI, no images or layout changes. */
+.app-shell[data-language-theme] .compact-workspace .tabs button.active,
+.app-shell[data-language-theme] .compact-workspace .tabs button[aria-pressed="true"],
+.app-shell[data-language-theme] .compact-workspace .tabs button[aria-current="page"]{
+ color:var(--pg-accent);border-bottom-color:var(--pg-accent);background:var(--pg-soft)
+}
+.app-shell[data-language-theme] :is(.line-number,.grammar-index,.vocab-index,.section-kicker,.source-note-link){color:var(--pg-accent)}
+.app-shell[data-language-theme] .lesson-title-row{
+ border-inline-start-color:var(--pg-accent);box-shadow:inset 2px 0 var(--pg-accent);
+ background-image:linear-gradient(90deg,var(--pg-soft),#fff 90px);
+}
+.app-shell[data-language-theme] .lesson-title-row::before{
+ content:"";display:block;flex:0 0 16px;height:16px;border-radius:3px;
+ background-color:var(--pg-soft);background-image:var(--pg-pattern);background-size:8px 8px;
+ border:1px solid var(--pg-accent);pointer-events:none;opacity:.86
+}
+.app-shell[data-language-theme="diamond"]{--pg-pattern:linear-gradient(45deg,transparent 35%,var(--pg-accent) 36% 48%,transparent 49%),linear-gradient(-45deg,transparent 35%,var(--pg-ornament) 36% 48%,transparent 49%)}
+.app-shell[data-language-theme="weave"]{--pg-pattern:linear-gradient(45deg,var(--pg-accent) 25%,transparent 26% 74%,var(--pg-accent) 75%),linear-gradient(-45deg,var(--pg-ornament) 25%,transparent 26% 74%,var(--pg-ornament) 75%)}
+.app-shell[data-language-theme="stripes"]{--pg-pattern:repeating-linear-gradient(135deg,var(--pg-accent) 0 2px,var(--pg-soft) 2px 4px,var(--pg-ornament) 4px 6px,var(--pg-soft) 6px 8px)}
+.app-shell[data-language-theme="cross"]{--pg-pattern:linear-gradient(90deg,transparent 32%,var(--pg-accent) 33% 55%,transparent 56%),linear-gradient(transparent 32%,var(--pg-ornament) 33% 55%,transparent 56%)}
+.app-shell[data-language-theme="checker"]{--pg-pattern:conic-gradient(var(--pg-accent) 0 25%,var(--pg-soft) 25% 50%,var(--pg-ornament) 50% 75%,var(--pg-soft) 75%)}
+.app-shell[data-language-theme="dots"]{--pg-pattern:radial-gradient(circle at 25% 25%,var(--pg-accent) 0 1.7px,transparent 1.9px),radial-gradient(circle at 75% 75%,var(--pg-ornament) 0 1.7px,transparent 1.9px)}
+.app-shell[data-language-theme="steps"]{--pg-pattern:repeating-conic-gradient(var(--pg-accent) 0 25%,var(--pg-soft) 0 50%,var(--pg-ornament) 0 75%,var(--pg-soft) 0) }
+.app-shell[data-language-theme="wave"]{--pg-pattern:radial-gradient(ellipse at 50% 0,transparent 0 47%,var(--pg-accent) 48% 60%,transparent 61%),radial-gradient(ellipse at 50% 100%,transparent 0 47%,var(--pg-ornament) 48% 60%,transparent 61%)}
+@media(min-width:761px){.app-shell[data-language-theme] .lesson-title-row::before{flex-basis:19px;height:19px;background-size:9px 9px}}
+`}</style>
   <style>{`.app-shell[data-dialogue-french-hidden="true"] .dialogue-line-bilingual > .french-line,
 .app-shell[data-dialogue-french-hidden="true"] .method-study-section .french-line,
 .app-shell[data-dialogue-french-hidden="true"] .supplementary-workspace:has(.tabs[aria-label="Leçon de géorgien"] > button:first-child[aria-pressed="true"]) .ka-study > article > div:last-child > div:last-child{visibility:hidden!important}
