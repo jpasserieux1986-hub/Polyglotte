@@ -16,7 +16,7 @@ function Lines({rows,url}){
  return <div className="dialogue-list">{rows.map(([who,sq,fr],i)=><article key={i} className="dialogue-line dialogue-line-bilingual"><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column"><Audio text={sq} url={url}/></div><p className="french-line"><French text={fr}/></p></article>)}</div>
 }
 export default function Albanian({item,url}){
- const tabs=['I · Situations','II · Grammaire',...(item.readingSection?['III · Lecture','IV · Dialogue','V · Exercices']:[item.reading?'III · Lecture':'III · Dialogue','IV · Exercices'])]
+ const tabs=['Situation','Grammaire',...(item.readingSection?['Lecture','Dialogue','Exercices']:[item.reading?'Lecture':'Dialogue','Exercices'])]
  const exerciseIndex=tabs.length-1;
  tabs.push('Clin d’œil');
  const [tab,setTab]=useState(item.readingSection?3:2),[answers,setAnswers]=useState({})
