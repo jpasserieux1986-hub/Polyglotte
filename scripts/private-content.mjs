@@ -185,9 +185,9 @@ for(const file of layers){
     const methodKey=(method,item)=>['hungarian','kyrgyz'].includes(language)&&item.generatedCourse?'original-'+method:method;
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle','masri'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
+     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
      assert(language!=='german'||[2,3].includes(method),'Invalid German method');
-     assert(!['italian','indonesian','kabyle'].includes(language)||[1,2].includes(method),'Invalid method number');
+     assert(!['italian','indonesian','kabyle','croatian','serbian'].includes(language)||[1,2].includes(method),'Invalid method number');
      assert(language!=='greek_ancient'||entry.textOnly===true,'Ancient Greek source must be text-only');
      assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
      assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
