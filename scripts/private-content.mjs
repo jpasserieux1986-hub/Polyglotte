@@ -176,7 +176,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
+   const allowed=new Set(['farsi','german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
@@ -185,9 +185,9 @@ for(const file of layers){
     const methodKey=(method,item)=>['hungarian','kyrgyz','macedonian','belarusian','azeri','maltese'].includes(language)&&item.generatedCourse?'original-'+method:method;
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
-     const method=language==='hebrew'?entry.sourceVolume:['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
+     const method=language==='hebrew'?(entry.sourceVolume??entry.methodNumber):['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic','azeri','farsi'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
      assert(language!=='german'||[2,3].includes(method),'Invalid German method');
-     assert(!['italian','indonesian','kabyle','icelandic'].includes(language)||[1,2].includes(method),'Invalid method number');
+     assert(!['italian','indonesian','kabyle','icelandic','azeri','farsi'].includes(language)||[1,2].includes(method),'Invalid method number');
      assert(!['croatian','serbian'].includes(language)||[1,2,3].includes(method),'Invalid BCS method number');
      assert(language!=='greek_ancient'||entry.textOnly===true,'Ancient Greek source must be text-only');
      assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
@@ -197,7 +197,7 @@ for(const file of layers){
      const start=language==='hebrew'&&method===2?64:language==='breton'?0:language==='turkish'?51:language==='bulgarian'?53:language==='japanese'?52:1;
      const key=methodKey(method,entry);const last=lastByMethod.get(key)??(start-1);
      assert(language!=='greek'||(entry.sourceLessonNumber<=92&&entry.id==='el-m2-les-'+entry.sourceLessonNumber),'Invalid Greek Méth.2 lesson');
-     assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
+     assert(language!=='hebrew'||([1,2].includes(method)&&entry.sourceLessonNumber<=(method===1?63:120)&&entry.id==='he-t'+method+'-les-'+entry.sourceLessonNumber)||(method===3&&entry.id==='he-ty-les-'+entry.sourceLessonNumber),'Invalid Hebrew source volume');
      assert(typeof entry.id==='string'&&!ids.has(entry.id)&&entry.methodNumber===method&&entry.newSourceMethod===true&&entry.sourceLessonNumber===last+1,'Duplicate or non-contiguous new source lesson: '+language+' volume '+method);
      assert(typeof entry.title==='string'&&typeof entry.sourceTitle==='string'&&Array.isArray(entry.dialogue)&&entry.dialogue.every(r=>Array.isArray(r)&&r.length>=4)&&Array.isArray(entry.sourceNotes)&&Array.isArray(entry.exercises),'Invalid source content: '+entry.id);
      list.push(entry);ids.add(entry.id);lastByMethod.set(key,entry.sourceLessonNumber);
