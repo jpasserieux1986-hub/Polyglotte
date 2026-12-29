@@ -125,7 +125,7 @@ const sourceMethodsForLanguage = id => id==='egyptian_ancient'
  ? (newSourceMethods.masri||[]).filter(x=>x.hieroglyphic)
  : id==='masri'
  ? (newSourceMethods.masri||[]).filter(x=>!x.hieroglyphic).map(x=>x.methodNumber===2?{...x,methodNumber:1}:x)
- : (newSourceMethods[id]||[]);
+ : id==='serbian' ? (newSourceMethods.serbian||[]).map(x=>x.sourceSharedGuide?{...x,sourceGuidePages:(newSourceMethods.croatian||[]).find(y=>y.id===x.sourceSharedGuide)?.sourceGuidePages||[]}:x) : (newSourceMethods[id]||[]);
 const getSupplementaryLessons = (languageId) => {
  const result=[];
  for(const item of includeBooks(languageId,getRawSupplementaryLessons(languageId))){
@@ -412,10 +412,10 @@ function PrivateGuidePages({item}){
  if(!current)return null;
  const img=sourceImageUrl(current);
  const move=delta=>setIndex(i=>Math.max(0,Math.min(pages.length-1,i+delta)));
- return <section className="supplementary-workspace private-guide" aria-label="Guide de poche original" style={{minWidth:0}}>
-  <nav className="tabs"><button className="active" type="button">Guide de poche</button></nav>
+ return <section className="supplementary-workspace private-guide" aria-label={item.sourceAnnex?item.title:"Guide de poche original"} style={{minWidth:0}}>
+  <nav className="tabs"><button className="active" type="button">{item.sourceAnnex?item.title:"Guide de poche"}</button></nav>
   <section className="paper" style={{minWidth:0}}>
-   <p className="muted" style={{fontSize:12,margin:'2px 0'}}>Pages du document fourni, avec graphie, prononciation et français imprimés. Les renseignements pratiques reflètent l’édition de 2007.</p>{item.sourceVocabulary?.length>0&&<p className="muted" style={{fontSize:12,margin:'2px 0'}}>{item.sourceVocabulary.length} entrées transcrites consultables dans Dictionnaire, dans les deux sens. Graphies à vérifier sur la page source en cas de doute.</p>}
+   <p className="muted" style={{fontSize:12,margin:'2px 0'}}>{item.sourceAnnex?"Tableaux originaux du manuel (1972), accessibles séparément des dialogues. Agrandissez une page pour lire les formes imprimées.":"Pages du document fourni, avec graphie, prononciation et français imprimés. Les renseignements pratiques reflètent l’édition de 2007."}</p>{item.sourceVocabulary?.length>0&&<p className="muted" style={{fontSize:12,margin:'2px 0'}}>{item.sourceVocabulary.length} entrées transcrites consultables dans Dictionnaire, dans les deux sens. Graphies à vérifier sur la page source en cas de doute.</p>}
    <div style={{display:'flex',gap:6,alignItems:'center',flexWrap:'wrap',margin:'4px 0'}}>
     <button type="button" onClick={()=>move(-1)} disabled={index===0} aria-label="Page précédente">‹</button>
     <details style={{position:"relative"}} className="guide-page-picker"><summary aria-label="Choisir la page du guide" style={{cursor:"pointer",fontSize:12}}>Page {current.printedPage} ▾</summary><div style={{position:"absolute",zIndex:5,background:"white",border:"1px solid #aebfbc",borderRadius:5,padding:5,width:160,maxHeight:240,overflowY:"auto",display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:3}}>{pages.map((p,i)=><button type="button" aria-label={"Aller à la page "+p.printedPage} aria-pressed={i===index} key={i} onClick={e=>{setIndex(i);e.currentTarget.closest("details").open=false}}>{p.printedPage}</button>)}</div></details>
