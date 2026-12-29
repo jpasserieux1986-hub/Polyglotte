@@ -96,6 +96,7 @@ exported.russianSupplementaryAdditions=[];
 exported.cultureNotes={};
 exported.newSourceMethods={};
 exported.basicsData={};
+exported.pronunciationData={};
 exported.workbookData={quizzes:{},verbs:{},darijaGrammar:[]};
 exported.greekVerbTable={sections:[]};
 const layers=(await readdir(here)).filter(name=>/^polyglotte-private-layer-\d{4}\.enc$/.test(name)).sort();
@@ -163,38 +164,49 @@ for(const file of layers){
   }
   if(op.kind==='basicsData'){
    assert(op.exportName==='basicsData'&&op.basics&&typeof op.basics==='object','Invalid lesson zero records');
-   const allowed=new Set(['nepali','burmese','egyptian_ancient','albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
+   const allowed=new Set(['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','egyptian_ancient','albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
    for(const [language,item] of Object.entries(op.basics)){
     assert(allowed.has(language)&&item.language===language&&!Object.hasOwn(exported.basicsData,language),'Invalid/duplicate basics '+language);
     assert(Array.isArray(item.sections)&&item.sections.length>=4&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')&&r[0]&&r[2])),'Invalid basics rows '+language);
     const numbers=item.sections.find(s=>s.title==='Nombres');
     assert(numbers&&numbers.rows.length===22&&numbers.rows.every((r,i)=>r[2]===String(i<20?i+1:i===20?100:1000)),'Missing basics numbers '+language);
-    assert(Array.isArray(item.dialogue)&&item.dialogue.length>=4&&item.dialogue.every(r=>Array.isArray(r)&&r.length===4&&r.every(v=>typeof v==='string')&&r[1]&&r[3]),'Invalid basics dialogue '+language);
+    assert(Array.isArray(item.dialogue)&&(item.dialogue.length>=2||(item.noDialogue===true&&item.dialogue.length===0))&&item.dialogue.every(r=>Array.isArray(r)&&r.length===4&&r.every(v=>typeof v==='string')&&r[1]&&r[3]),'Invalid basics dialogue '+language);
     exported.basicsData[language]=item;
+   }
+   continue;
+  }
+  if(op.kind==='pronunciationData'){
+   assert(op.exportName==='pronunciationData'&&op.pronunciation&&typeof op.pronunciation==='object','Invalid pronunciation records');
+   for(const [language,item] of Object.entries(op.pronunciation)){
+    assert(item.language===language&&typeof item.summary==='string'&&item.summary.trim()&&Array.isArray(item.sections)&&item.sections.length>=2&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.length>0&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string'&&v.trim()))),'Invalid pronunciation '+language);
+    assert(!Object.hasOwn(exported.pronunciationData,language),'Duplicate pronunciation '+language);
+    exported.pronunciationData[language]=item;
    }
    continue;
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['nepali','burmese','amharic','egyptian_ancient','farsi','german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
+   const allowed=new Set(['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','amharic','egyptian_ancient','farsi','german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
     const ids=new Set(list.map(x=>x.id));
     const lastByMethod=new Map();
-    const newOriginalLanguages=new Set(["amharic", "english", "arabic", "bambara", "basque", "bosnian", "breton", "bulgarian", "catalan", "korean", "croatian", "danish", "egyptian_ancient", "spanish", "estonian", "finnish", "fon", "scottish_gaelic", "greek_ancient", "gujarati", "indonesian", "irish", "icelandic", "khmer", "latin", "latvian", "lithuanian", "malagasy", "mongolian", "norwegian", "occitan", "uzbek", "polish", "portuguese_br", "pular", "serbian", "slovak", "slovenian", "swedish", "tamil", "czech", "thai", "turkish", "ukrainian", "vietnamese", "nepali", "burmese"]);
+    const newOriginalLanguages=new Set(['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri',"amharic", "english", "arabic", "bambara", "basque", "bosnian", "breton", "bulgarian", "catalan", "korean", "croatian", "danish", "egyptian_ancient", "spanish", "estonian", "finnish", "fon", "scottish_gaelic", "greek_ancient", "gujarati", "indonesian", "irish", "icelandic", "khmer", "latin", "latvian", "lithuanian", "malagasy", "mongolian", "norwegian", "occitan", "uzbek", "polish", "portuguese_br", "pular", "serbian", "slovak", "slovenian", "swedish", "tamil", "czech", "thai", "turkish", "ukrainian", "vietnamese", "nepali", "burmese"]);
     const methodKey=(method,item)=>(newOriginalLanguages.has(language)||['hungarian','kyrgyz','macedonian','belarusian','azeri','maltese'].includes(language))&&item.generatedCourse?'original-'+method:method;
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
      const freshOriginal=entry.generatedCourse===true&&newOriginalLanguages.has(language);
-     const method=freshOriginal?entry.methodNumber:language==='hebrew'?(entry.sourceVolume??entry.methodNumber):['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic','azeri','farsi'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
+     const method=freshOriginal?entry.methodNumber:['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','gujarati'].includes(language)?entry.methodNumber:language==='hebrew'?(entry.sourceVolume??entry.methodNumber):['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic','azeri','farsi'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
      if(freshOriginal){
       assert(method===1&&entry.sourceLessonNumber>=1&&entry.sourceLessonNumber<=25&&typeof entry.id==='string'&&/(?:-original-les-)\d+$/.test(entry.id),'Invalid original course entry');
       assert(!['greek_ancient','egyptian_ancient'].includes(language)||entry.textOnly===true,'Historical course is text-only');
      }
      assert(freshOriginal||language!=='german'||[2,3].includes(method),'Invalid German method');
      assert(!['italian','indonesian','kabyle','icelandic','azeri','farsi'].includes(language)||[1,2].includes(method),'Invalid method number');
-     assert(!['croatian','serbian'].includes(language)||[1,2,3].includes(method),'Invalid BCS method number');
+     assert(language!=='croatian'||[1,2,3,4].includes(method),'Invalid Croatian method number');
+     assert(language!=='serbian'||[1,2,3].includes(method),'Invalid Serbian method number');
+     assert(Number.isInteger(method)&&method>=1&&method<=8,'Invalid method index');
      assert(language!=='greek_ancient'||entry.textOnly===true,'Ancient Greek source must be text-only');
      assert(language!=='korean'||[1,2].includes(method),'Invalid Korean source method');
      assert(language!=='darija'||entry.pocketGuide===true,'Invalid Darija pocket guide');
