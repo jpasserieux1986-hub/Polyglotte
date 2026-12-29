@@ -482,7 +482,7 @@ export default function App(){
  const [submitted,setSubmitted]=useState(false);
  const [tool,setTool]=useState("course")
  const content=lessonContent[languageId]?.[level]?.[lesson];
- const visibleSupplementaryLessons=[...getSupplementaryLessons(languageId)].sort((a,b)=>(a.methodNumber??1)-(b.methodNumber??1)||(a.sourceLessonNumber??Number.MAX_SAFE_INTEGER)-(b.sourceLessonNumber??Number.MAX_SAFE_INTEGER));
+ const visibleSupplementaryLessons=[...getSupplementaryLessons(languageId)].sort((a,b)=>(a.methodNumber??1)-(b.methodNumber??1)||(a.sourcePrintedLessonNumber??a.sourceLessonNumber??Number.MAX_SAFE_INTEGER)-(b.sourcePrintedLessonNumber??b.sourceLessonNumber??Number.MAX_SAFE_INTEGER));
  const basic=basicsData[languageId];
  const pronunciation=pronunciationData[languageId];
  const currentBook=!showBasics&&!showPronunciation&&showSupplementary?(visibleSupplementaryLessons.find(x=>x.id===supplementaryId)||visibleSupplementaryLessons[0]):null;

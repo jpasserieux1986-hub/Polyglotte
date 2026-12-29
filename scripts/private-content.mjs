@@ -197,7 +197,7 @@ for(const file of layers){
     for(const item of list){const k=methodKey(item.methodNumber,item);lastByMethod.set(k,Math.max(lastByMethod.get(k)||0,item.sourceLessonNumber));}
     for(const entry of entries){
      const freshOriginal=entry.generatedCourse===true&&newOriginalLanguages.has(language);
-     const method=freshOriginal?entry.methodNumber:['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','gujarati'].includes(language)?entry.methodNumber:language==='hebrew'?(entry.sourceVolume??entry.methodNumber):['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic','azeri','farsi'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
+     const method=freshOriginal?entry.methodNumber:['telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','gujarati','latvian','slovenian'].includes(language)?entry.methodNumber:language==='hebrew'?(entry.sourceVolume??entry.methodNumber):['uzbek','korean','german','italian','indonesian','kabyle','masri','croatian','serbian','icelandic','azeri','farsi'].includes(language)?entry.methodNumber:['dutch','greek','darija'].includes(language)?2:1;
      if(freshOriginal){
       assert(method===1&&entry.sourceLessonNumber>=1&&entry.sourceLessonNumber<=25&&typeof entry.id==='string'&&/(?:-original-les-)\d+$/.test(entry.id),'Invalid original course entry');
       assert(!['greek_ancient','egyptian_ancient'].includes(language)||entry.textOnly===true,'Historical course is text-only');
