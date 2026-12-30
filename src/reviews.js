@@ -488,7 +488,7 @@ const russian=[
  ]
 ]
 export function prepareReview(item){
- if(!/r[ée]visions?/i.test(item.title)&&!item.reviewPages)return item
+ if(item.isReview===false||(!/\br[ée]visions?\b/i.test(item.title)&&!item.reviewPages))return item
  // A newly transcribed source review takes precedence over legacy fallback material.
  const sourceRussian=item.id.startsWith('ru-les-')&&(item.sourceNotes?.length||item.dialogue?.length||item.notesStatus);
  const dialogue=item.id.startsWith('ru-les-')&&!sourceRussian&&russian[item.sourceLessonNumber/7-1];
