@@ -187,7 +187,8 @@ function NewSourceRowHeading({item,index}){
  const n=item.rowNumbers?.[index]??index+1;
  const breaks=(Array.isArray(item.sourceSceneBreaks)?item.sourceSceneBreaks:[]).filter(r=>r.beforeRow===n);
  const sections=(Array.isArray(item.sourceSections)?item.sourceSections:[]).filter(r=>(r.startRow??r.beforeRow)===n);
- return <>{[...breaks.map(r=>[r.text,r.translation,r.sourceRefs]),...sections.map(r=>[r.title,r.titleFr??r.titleFrench,r.sourceRefs])].map(([title,fr,refs],i)=><div key={i} style={{padding:'4px 6px',fontSize:12,background:'#edf1f0'}}><b>{title}</b>{refs?.length>0&&<SourceRefNumbers item={item} refs={refs}/>} {fr&&<> · {fr}</>}</div>)}</>;
+ const headings=breaks.length||sections.length?[]:(Array.isArray(item.sourceRowHeadings)?item.sourceRowHeadings:[]).filter(r=>r.row===index+1&&typeof r.title==='string');
+ return <>{[...breaks.map(r=>[r.text,r.translation,r.sourceRefs]),...sections.map(r=>[r.title,r.titleFr??r.titleFrench,r.sourceRefs]),...headings.map(r=>[r.title,r.titleFr??r.titleFrench,r.sourceRefs])].map(([title,fr,refs],i)=><div key={i} style={{padding:'4px 6px',fontSize:12,background:'#edf1f0'}}><b>{title}</b>{refs?.length>0&&<SourceRefNumbers item={item} refs={refs}/>} {fr&&<> · {fr}</>}</div>)}</>;
 }
 function HebrewSourceExercises({item,languageId}){
  const spokenTarget=(item.colloquialLayout===true||languageId==='hindi')&&!item.textOnly;
