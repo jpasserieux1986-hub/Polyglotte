@@ -1,3 +1,5 @@
+import {FavoriteButton} from './StudyCards.jsx';
+import {grammarFields,vocabFields} from './study-cards.js';
 import React,{useState} from 'react';
 import {frenchLabel} from './french-labels.js';
 import {CulturePanel} from './Reference.jsx';
@@ -12,14 +14,14 @@ function Audio({text,language,url}) {
 function Pairs({rows=[],headers,language,url,audio=true}) {
  if(!rows.length)return null;
  const n=Math.max(...rows.map(r=>Array.isArray(r)?r.length:0));
- if(audio&&language.id==='darija'&&!headers&&n===3)return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%'}}><thead><tr><th>Darija</th><th>Français</th></tr></thead><tbody>{rows.map((row,i)=><tr key={i}><td style={sizes}>{row[0]&&(/\p{Script=Arabic}/u.test(row[0])?<Audio text={row[0]} language={language} url={url}/>:<span className="original-line" dir="ltr"><Text text={row[0]}/></span>)}{row[1]&&<p className="transliteration" style={{margin:row[0]?'1px 0':'0',fontSize:12}}><Text text={row[1]}/></p>}</td><td style={sizes}><Text text={row[2]}/></td></tr>)}</tbody></table></div>;
+ if(audio&&language.id==='darija'&&!headers&&n===3)return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%'}}><thead><tr><th>Darija</th><th>Français</th></tr></thead><tbody>{rows.map((row,i)=><tr key={i}><td style={sizes}>{row[0]&&(/\p{Script=Arabic}/u.test(row[0])?<Audio text={row[0]} language={language} url={url}/>:<span className="original-line" dir="ltr"><Text text={row[0]}/></span>)}{row[1]&&<p className="transliteration" style={{margin:row[0]?'1px 0':'0',fontSize:12}}><Text text={row[1]}/></p>}</td><td style={sizes}><Text text={row[2]}/><FavoriteButton kind="vocabulary" front={row[0]} back={row[2]} extra={row[1]}/></td></tr>)}</tbody></table></div>;
  const labels=headers||(n===3?[language.name,'Prononciation','Français']:[language.name,'Français']);
- return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%',minWidth:labels.length>=4?labels.length*105:undefined}}><thead><tr>{labels.map((h,i)=><th key={i} scope="col">{frenchLabel(h)}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{(Array.isArray(row)?row:[row]).map((cell,j)=><td key={j} style={sizes}>{j===0&&audio&&cell?<Audio text={cell} language={language} url={url}/>:<Text text={cell}/>}</td>)}</tr>)}</tbody></table></div>;
+ return <div className="supplementary-table-wrap" style={{overflowX:'auto'}}><table className="supplementary-table" style={{tableLayout:'fixed',width:'100%',minWidth:labels.length>=4?labels.length*105:undefined}}><thead><tr>{labels.map((h,i)=><th key={i} scope="col">{frenchLabel(h)}</th>)}</tr></thead><tbody>{rows.map((row,i)=><tr key={i}>{(Array.isArray(row)?row:[row]).map((cell,j)=><td key={j} style={sizes}>{j===0&&audio&&cell?<Audio text={cell} language={language} url={url}/>:<Text text={cell}/>}{j===0&&audio&&!headers&&row.length<=3&&<FavoriteButton kind="vocabulary" {...vocabFields(row)}/>}</td>)}</tr>)}</tbody></table></div>;
 }
 function Lines({rows=[],language,url,audio=true}) {
  return <div className="dialogue-list">{rows.map((row,i)=>{
  const [who,term,latin,fr]=row.length>=4?row:[row[0],row[1],'',row[2]];
- return <article className="dialogue-line dialogue-line-bilingual" key={i}><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}</div><div className="language-column">{audio?<Audio text={term} language={language} url={url}/>:<span className="original-line" style={{whiteSpace:"pre-wrap",overflowWrap:"anywhere",color:"#253d50"}}><Text text={term}/></span>}{latin&&language.id!=='catalan'&&<p className="transliteration" dir="ltr"><Text text={latin}/></p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}><Text text={fr}/></p></article>;
+ return <article className="dialogue-line dialogue-line-bilingual" key={i}><div className="line-meta"><span className="line-number">{String(i+1).padStart(2,'0')}</span>{who&&<span className="speaker">{who}</span>}<FavoriteButton front={term} back={fr} extra={latin}/></div><div className="language-column">{audio?<Audio text={term} language={language} url={url}/>:<span className="original-line" style={{whiteSpace:"pre-wrap",overflowWrap:"anywhere",color:"#253d50"}}><Text text={term}/></span>}{latin&&language.id!=='catalan'&&<p className="transliteration" dir="ltr"><Text text={latin}/></p>}</div><p className="french-line" style={{whiteSpace:'pre-wrap'}}><Text text={fr}/></p></article>;
  })}</div>;
 }
 function Passage({section,language,url}) {
@@ -96,7 +98,7 @@ export default function Colloquial({item,language,url}) {
  {tab==='situations'&&situations.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
  {tab==='reading'&&readings.map((s,i)=><Passage section={s} language={language} url={url} key={i}/>)}
  {tab==='grammar'&&!grammar.length&&<p className="muted">Aucune rubrique grammaticale distincte dans le document pour cette partie.</p>}
- {tab==='grammar'&&grammar.map((s,i)=><section key={i} className="method-study-section" style={{marginTop:8}}><h4>{s.number!=null?s.number+'. ':''}{frenchLabel(s.title)||(language.id==='finnish'?'Bon à savoir':'Grammaire')}</h4>{s.text&&<p style={sizes}><Text text={s.text}/></p>}{s.example&&<p style={sizes}><Text text={s.example}/></p>}<Pairs rows={s.rows||[]} headers={s.headers} language={language} url={url} audio={false}/>{s.lines?.length>0&&<Lines rows={s.lines} language={language} url={url}/>}</section>)}
+ {tab==='grammar'&&grammar.map((s,i)=><section key={i} className="method-study-section" style={{marginTop:8}}><h4>{s.number!=null?s.number+'. ':''}{frenchLabel(s.title)||(language.id==='finnish'?'Bon à savoir':'Grammaire')}<FavoriteButton kind="grammar" {...grammarFields(s,i)}/></h4>{s.text&&<p style={sizes}><Text text={s.text}/></p>}{s.example&&<p style={sizes}><Text text={s.example}/></p>}<Pairs rows={s.rows||[]} headers={s.headers} language={language} url={url} audio={false}/>{s.lines?.length>0&&<Lines rows={s.lines} language={language} url={url}/>}</section>)}
  {tab==='grammar'&&exactThree&&item.cultureNotes?.length>0&&<section style={{marginTop:8}}><h4>Repères culturels</h4>{item.cultureNotes.map((n,i)=><article key={i} style={{margin:'6px 0'}}><h4>{n.title||'Repère culturel'}</h4><p style={sizes}><Text text={n.text}/></p>{n.pages&&<small className="muted">Source : {Array.isArray(n.pages)?n.pages.join(', '):n.pages}</small>}</article>)}</section>}
  {tab==='vocabulary'&&<>{item.lexicon&&<><input aria-label="Rechercher dans le lexique" type="search" dir="auto" value={pocketSearch} onChange={e=>{setPocketSearch(e.target.value);setPocketLimit(100)}} placeholder="Mot, expression ou transcription…" style={{width:'100%',boxSizing:'border-box',margin:'6px 0',padding:7,fontSize:13}}/><p className="muted" role="status">{pocketTotal} résultat(s) du lexique</p></>}<Pairs rows={vocab} language={language} url={url}/>{shownPocketSections.map((s,i)=><section key={i}><h4>{frenchLabel(s.title)||'Vocabulaire'}</h4>{s.text&&<p style={sizes}><Text text={s.text}/></p>}<Pairs rows={s.rows||[]} headers={s.headers} language={language} url={url}/></section>)}{item.lexicon&&pocketTotal>pocketLimit&&<button type="button" onClick={()=>setPocketLimit(n=>n+100)}>Voir plus de résultats ↓</button>}{fon&&!vocab.length&&!item.vocabularySections?.length&&<p>Aucune section de vocabulaire fournie.</p>}</>}
  {tab==='exercise'&&!exercises.length&&<p className="muted">Aucun exercice fourni dans le document pour cette partie.</p>}
@@ -109,6 +111,7 @@ export default function Colloquial({item,language,url}) {
  </section>}
  </section>;
 }
+
 
 
 

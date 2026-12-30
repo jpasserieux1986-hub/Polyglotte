@@ -1,3 +1,4 @@
+import {FavoriteButton} from './StudyCards.jsx';
 import { frenchLabel } from './french-labels.js';
 import React,{useState,useMemo} from 'react'
 import './reference.css'
@@ -177,12 +178,13 @@ export function Reference({language,options,base,books,special,go,audio,tool}){
  {!results.length&&<p>Essaie une forme plus courte ou les deux sens de recherche.</p>}
  {results.slice(0,limit).map(({row:r,reverse:flip})=>{
  const local=<div className="pg-native">{r.noAudio||(language.id==='darija'&&r.refs.every(o=>o.id?.startsWith('darija-pocket-'))&&!/\p{Script=Arabic}/u.test(r.term))?<span dir="auto">{r.term}</span>:<a href={audio(language.id,r.term)} target="_blank" rel="noreferrer" dir="auto">{r.term} ↗</a>}{r.latin&&r.latin.trim().toLocaleLowerCase()!==r.term.trim().toLocaleLowerCase()&&!['portuguese','german','italian','english','spanish','catalan'].includes(language.id)&&<small dir="ltr">{r.latin}</small>}</div>
- const french=<div className="pg-french">{r.fr}</div>
+ const french=<div className="pg-french">{r.fr}<FavoriteButton kind={r.example?'phrase':'vocabulary'} front={r.term} back={r.fr} extra={r.latin} lesson={r.refs[0]?.label}/></div>
  return <article className="pg-row" key={r.id}><div>{reverse||flip?french:local}{reverse||flip?local:french}</div><section className="pg-refs">{r.sourceLexicon?.map((v,i)=><small key={'source-lexicon-'+i} style={{display:'block',whiteSpace:'normal'}}>Lexique du manuel · p. {v.page}{v.sense?' · '+v.sense:''}{v.englishPage?' · Mot vérifié dans l’édition anglaise p. '+v.englishPage:''}{v.lesson?' · Leçon '+v.lesson+(v.lessonEdition==='EN'?' (éd. anglaise)':''):''}{v.forms?' · Formes'+(v.formsEdition==='EN'?' (éd. anglaise)':'')+' : '+v.forms:''}</small>)}<small>{frenchLabel(r.kind)||(r.example?'Exemple':'Lexique')}{r.noAudio?' · Texte seul':''}</small>{r.refs.map(o=><button key={o.key} className="pg-jump" onClick={()=>go(o)}>{o.label} ↗</button>)}</section></article>
  })}
  {results.length>limit&&<button className="pg-jump" onClick={()=>setLimit(limit+25)}>Voir plus de résultats ↓</button>}
  </section></main>
 }
+
 
 
 
