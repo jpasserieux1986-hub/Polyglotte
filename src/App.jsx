@@ -597,7 +597,7 @@ export default function App(){
   const opts=items.map((item,index)=>{
    const review=item.isReview===true||(item.isReview!==false&&/r[ée]visions?/i.test(item.title));
    const n=item.sourceLessonNumber??index+1;
-   const name=(item.pocketGuide||item.sourceAppendix||item.sourceAnnex)?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+(item.sourcePrintedLessonNumber??n):'Méthode '+(++seq);
+   const name=item.id==='my-col185-preliminaire'?'Introduction':(item.pocketGuide||item.sourceAppendix||item.sourceAnnex)?item.title:item.sourceSupplementaryReading?'Lectures complémentaires':review?'Révision '+(++reviewNumber):numberedMethods||themed?'Leçon '+(item.sourcePrintedLessonNumber??n):'Méthode '+(++seq);
    return {key:'supp:'+item.id,level:(item.level||language.levels[0]||'A0').split(/[-–]/)[0],lesson:n,supplementary:true,id:item.id,label:numberedMethods||themed?methodLabel+' – '+name:name};
   });
   methodOptions.push(...opts);
@@ -622,7 +622,7 @@ export default function App(){
   if(option.basics){setShowBasics(true);setShowSupplementary(false);setLesson(0);setTab('dialogue');return;}
   setShowBasics(false);
   setLevel(option.level);
-  if(option.supplementary){setLesson(option.lesson);setSupplementaryId(option.id);const selected=getSupplementaryLessons(languageId).find(x=>x.id===option.id);setSupplementaryTab(selected?.sourceAppendix&&(['icelandic','farsi'].includes(languageId)||selected?.id==='he-ty-les-19')?'grammar':selected?.dialogue?.length?'dialogue':selected?.vocabularySections?.length&&!selected?.sourceNotes?.length?'vocabulary':['pt-les-1','conjugaison-passe'].includes(selected?.id)?'exercise':'grammar');setShowSupplementary(true)}
+  if(option.supplementary){setLesson(option.lesson);setSupplementaryId(option.id);const selected=getSupplementaryLessons(languageId).find(x=>x.id===option.id);setSupplementaryTab(selected?.sourceVocabularyOnly?'vocabulary':selected?.sourceAppendix&&(['icelandic','farsi'].includes(languageId)||selected?.id==='he-ty-les-19')?'grammar':selected?.dialogue?.length?'dialogue':selected?.vocabularySections?.length&&!selected?.sourceNotes?.length?'vocabulary':['pt-les-1','conjugaison-passe'].includes(selected?.id)?'exercise':'grammar');setShowSupplementary(true)}
   else{setLesson(option.lesson);setShowSupplementary(false);setTab('dialogue');resetExercises()}
  }
  function moveLesson(direction){selectLessonOption(lessonOptions[selectedLessonIndex+direction])}
