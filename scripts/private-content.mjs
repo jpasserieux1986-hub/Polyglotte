@@ -111,7 +111,12 @@ for(const file of layers){
  const d=createDecipheriv('aes-256-gcm',layerKey,Buffer.from(packet.nonce,'base64'));
  d.setAAD(Buffer.from('Polyglotte private layer '+layerNo));
  d.setAuthTag(Buffer.from(packet.tag,'base64'));
- const ops=JSON.parse(gunzipSync(Buffer.concat([d.update(Buffer.from(packet.data,'base64')),d.final()])));
+ let ciphertext;
+ if(Array.isArray(packet.parts)){
+  assert(packet.parts.length>0&&packet.parts.length<128&&new Set(packet.parts).size===packet.parts.length&&packet.parts.every((part,i)=>part==='polyglotte-private-layer-'+layerNo+'.part-'+String(i).padStart(3,'0')+'.bin'),'Invalid encrypted layer parts '+layerNo);
+  ciphertext=Buffer.concat(await Promise.all(packet.parts.map(part=>readFile(new URL(part,here)))));
+ }else ciphertext=Buffer.from(packet.data,'base64');
+ const ops=JSON.parse(gunzipSync(Buffer.concat([d.update(ciphertext),d.final()])));
  assert.equal(ops.version,3);assert.equal(ops.layer,layerNo);assert(Array.isArray(ops.operations));
  for(const op of ops.operations){
   assert(Object.hasOwn(exported,op.exportName),'Unknown private layer export');
@@ -176,7 +181,7 @@ for(const file of layers){
   }
   if(op.kind==='basicsData'){
    assert(op.exportName==='basicsData'&&op.basics&&typeof op.basics==='object','Invalid lesson zero records');
-   const allowed=new Set(['welsh','somali','afrikaans','urdu','malay','kazakh','swahili','russian','telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','egyptian_ancient','albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
+   const allowed=new Set(['hindi','welsh','somali','afrikaans','urdu','malay','kazakh','swahili','russian','telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','egyptian_ancient','albanian','german','masri','sudanese','armenian','chinese','darija','georgian','greek','hebrew','italian','japanese','dutch','pashto','portuguese','romanian','russian','swahili','tigrinya','wolof','bulgarian','turkish','amharic','english','spanish','basque','danish','vietnamese','czech','norwegian','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','xhosa','shona','zulu','hausa','farsi','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
    for(const [language,item] of Object.entries(op.basics)){
     assert(allowed.has(language)&&item.language===language&&!Object.hasOwn(exported.basicsData,language),'Invalid/duplicate basics '+language);
     assert(Array.isArray(item.sections)&&item.sections.length>=4&&item.sections.every(s=>typeof s.title==='string'&&Array.isArray(s.rows)&&s.rows.every(r=>Array.isArray(r)&&r.length===3&&r.every(v=>typeof v==='string')&&r[0]&&r[2])),'Invalid basics rows '+language);
@@ -198,7 +203,7 @@ for(const file of layers){
   }
   if(op.kind==='newSourceMethods'){
    assert(op.exportName==='newSourceMethods'&&op.courses&&typeof op.courses==='object','Invalid new source courses');
-   const allowed=new Set(['welsh','somali','afrikaans','urdu','malay','kazakh','swahili','russian','telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','amharic','egyptian_ancient','farsi','german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
+   const allowed=new Set(['hindi','romanian','welsh','somali','afrikaans','urdu','malay','kazakh','swahili','russian','telugu','kannada','punjabi','malayalam','igbo','dari','sindhi','odia','tagalog','lao','tamazight','marathi','bhojpuri','nepali','burmese','amharic','egyptian_ancient','farsi','german','dutch','italian','english','spanish','basque','danish','vietnamese','czech','norwegian','hebrew','greek','korean','indonesian','thai','khmer','catalan','croatian','irish','breton','finnish','pular','uzbek','lithuanian','estonian','latvian','fon','lingala','kyrgyz','kurmanji','chechen','quechua','portuguese_br','malagasy','swedish','polish','latin','kabyle','greek_ancient','arabic','occitan','hungarian','turkish','darija','masri','bulgarian','japanese','chinese','tamil','ukrainian','scottish_gaelic','slovenian','slovak','serbian','mongolian','gujarati','icelandic','bambara','bosnian','macedonian','belarusian','azeri','maltese']);
    for(const [language,entries] of Object.entries(op.courses)){
     assert(allowed.has(language)&&Array.isArray(entries),'Unknown new source language');
     const list=exported.newSourceMethods[language]??=[];
