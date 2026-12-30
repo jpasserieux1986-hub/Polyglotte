@@ -296,6 +296,16 @@ for(const file of layers){
    for(const levels of Object.values(op.titles))for(const lessons of Object.values(levels))for(const data of Object.values(lessons))assert(typeof data.title==='string'&&typeof data.titleFr==='string','Invalid bilingual title');
    exported.originalCourseMetadata={titles:op.titles,corrections:op.corrections};console.log('Polyglotte: layer '+layerNo+' verified bilingual titles and corrections.');continue;
   }
+  if(op.kind==='originalQualityPatch'){
+   assert(op.exportName==='originalCourseMetadata'&&Array.isArray(op.corrections)&&Array.isArray(op.exerciseCorrections),'Invalid quality patch');
+   const validKey=e=>typeof e.language==='string'&&/^[a-z_]+$/.test(e.language)&&/^(A0|A1|A2|B1|B2|C1|C2)$/.test(e.level)&&Number.isInteger(e.lesson)&&e.lesson>=1&&e.lesson<=5;
+   for(const e of op.corrections){assert(validKey(e)&&Number.isInteger(e.row)&&e.row>=1&&e.row<=10&&typeof e.expectedOriginal==='string'&&Object.keys(e.fields).length&&Object.entries(e.fields).every(([k,v])=>['fr','original','latin','literalGloss'].includes(k)&&typeof v==='string'&&v.trim()),'Invalid quality dialogue patch');}
+   for(const e of op.exerciseCorrections){assert(validKey(e)&&Number.isInteger(e.index)&&e.index>=0&&e.index<4&&typeof e.expectedPrompt==='string'&&Object.keys(e.fields).length&&Object.entries(e.fields).every(([k,v])=>k==='accepted'?Array.isArray(v)&&v.length&&v.every(a=>typeof a==='string'&&a.trim()):['question','prompt','solution','explanation'].includes(k)&&typeof v==='string'&&v.trim()),'Invalid quality exercise patch');}
+   const meta=exported.originalCourseMetadata;
+   meta.corrections=[...(meta.corrections||[]),...op.corrections];
+   meta.exerciseCorrections=[...(meta.exerciseCorrections||[]),...op.exerciseCorrections];
+   console.log('Polyglotte: original course quality patch '+op.corrections.length+' dialogue rows, '+op.exerciseCorrections.length+' exercises.');continue;
+  }
   if(op.kind==='coursePatch'){
    assert(op.exportName==='hausaCourse','Only the original Hausa course is patchable by this operation');
    assert(Array.isArray(op.entries),'Missing course patch entries');
