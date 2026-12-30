@@ -19,11 +19,11 @@ export function grammarFields(g,i=0){
 export function phraseFields(row){
  return Array.isArray(row)?{front:row[1],back:row.length>=4?row[3]:row[2],extra:row.length>=4?row[2]:''}:{front:row?.original??row?.term??row?.native,back:row?.fr??row?.meaning??row?.translation,extra:row?.latin??row?.transliteration};
 }
-export function vocabFields(row){
+export function vocabFields(row,allowFour=false){
  if(Array.isArray(row)){
   if(row.length===2)return {front:row[0],back:row[1],extra:''};
   if(row.length===3&&/^(nom|verbe|adjectif|adverbe|pronom|expression|salutation|préposition|conjonction|particule|interjection|numéral|article|locution)\b/i.test(clean(row[2])))return {front:row[0],back:row[1],extra:row[2]};
-  if(row.length>=3&&row.length<=4)return {front:row[0],back:row[2],extra:row[1]};
+  if(row.length===3||(allowFour&&row.length===4))return {front:row[0],back:row[2],extra:row[1]};
   return null;
  }
  return {front:row?.term??row?.original??row?.native??row?.transliteration,back:row?.meaning??row?.fr??row?.translation,extra:row?.latin??row?.pronunciation??''};
@@ -32,13 +32,13 @@ export function collectLessonCards(language,lesson,item,base,basic,special=[]){
  const out=new Map();
  function add(kind,fields){if(!fields)return;const card=normalizeCard(language,kind,fields.front,fields.back,fields.extra,lesson);if(card&&!out.has(card.id))out.set(card.id,card);}
  function phrases(rows){if(Array.isArray(rows))rows.forEach(row=>add('phrase',phraseFields(row)));}
- function words(rows){if(Array.isArray(rows))rows.forEach(row=>add('vocabulary',vocabFields(row)));}
+ function words(rows,allowFour=false){if(Array.isArray(rows))rows.forEach(row=>add('vocabulary',vocabFields(row,allowFour)));}
  function notes(rows){if(Array.isArray(rows))rows.forEach((g,i)=>add('grammar',grammarFields(g,i)));}
  function passage(s){if(!s||typeof s!=='object')return;phrases(s.lines);words(s.vocabulary);(s.extra||[]).forEach?.(passage);}
  if(base){phrases(base.dialogue);words(base.vocabulary);notes(base.grammar);}
  if(basic){phrases(basic.dialogue);(basic.sections||[]).forEach(s=>words(s.rows));notes(basic.notes);}
  if(item){
-  phrases(item.dialogue);words(item.vocabulary);words(item.sourceVocabulary);
+  phrases(item.dialogue);words(item.vocabulary,true);words(item.sourceVocabulary);
   (item.vocabularySections||[]).forEach(s=>words(s.rows));
   (item.vocabularyGroups||[]).forEach(s=>words(s.words));
   (item.situations||[]).forEach?.(passage);passage(item.dialogueSection);
