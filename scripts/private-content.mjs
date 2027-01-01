@@ -301,6 +301,22 @@ for(const file of layers){
    for(const levels of Object.values(op.titles))for(const lessons of Object.values(levels))for(const data of Object.values(lessons))assert(typeof data.title==='string'&&typeof data.titleFr==='string','Invalid bilingual title');
    exported.originalCourseMetadata={titles:op.titles,corrections:op.corrections};console.log('Polyglotte: layer '+layerNo+' verified bilingual titles and corrections.');continue;
   }
+  if(op.kind==='darijaOriginalRevision'){
+   assert(op.exportName==='originalCourseMetadata'&&op.lessons&&typeof op.lessons==='object','Invalid Darija original revision');
+   assert.deepEqual(Object.keys(op.lessons),['A1','A2','B1','B2','C1','C2']);
+   for(const [level,lessons] of Object.entries(op.lessons)){
+    assert.deepEqual(Object.keys(lessons),['1','2','3','4','5']);
+    for(const sections of Object.values(lessons)){
+     assert.deepEqual(Object.keys(sections),['dialogue','grammar','vocabulary','exercises']);
+     assert(sections.dialogue.length===10&&sections.dialogue.every(r=>['speaker','original','latin','fr'].every(k=>typeof r[k]==='string'&&r[k].trim())),'Invalid Darija dialogue');
+     assert(sections.grammar.length&&sections.grammar.every(r=>['title','example','explanation'].every(k=>typeof r[k]==='string'&&r[k].trim())),'Invalid Darija grammar');
+     assert(sections.vocabulary.length&&sections.vocabulary.every(r=>['term','latin','meaning'].every(k=>typeof r[k]==='string'&&r[k].trim())),'Invalid Darija vocabulary');
+     assert(sections.exercises.length===4&&sections.exercises.every(r=>typeof r.question==='string'&&Array.isArray(r.accepted)&&r.accepted.length&&r.accepted.every(a=>typeof a==='string'&&a.trim())),'Invalid Darija exercise');
+    }
+   }
+   exported.originalCourseMetadata.darijaOriginalRevision=op.lessons;
+   console.log('Polyglotte: reviewed 30 original Darija lessons (300 dialogue rows).');continue;
+  }
   if(op.kind==='originalQualityPatch'){
    assert(op.exportName==='originalCourseMetadata'&&Array.isArray(op.corrections)&&Array.isArray(op.exerciseCorrections),'Invalid quality patch');
    const validKey=e=>typeof e.language==='string'&&/^[a-z_]+$/.test(e.language)&&/^(A0|A1|A2|B1|B2|C1|C2)$/.test(e.level)&&Number.isInteger(e.lesson)&&e.lesson>=1&&e.lesson<=5;
